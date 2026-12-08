@@ -16,6 +16,10 @@ An automated pipeline for original, well-researched, non-cringe YouTube Shorts a
 ## Instagram skills
 `.claude/skills/ig-*` (MIT, from `Jakeschincariol/instagram-agent-skill`) are for the owner's own upload account: hooks and scripts, captions, a slop check, niche research, plans and audits. They only write drafts; the owner posts. Fill in `templates/instagram/voice.md` once.
 
+## Style and study tools
+- `style/stylesheet.yaml`: fonts, colours, layers, rhythm, visual truth code and audio levels. Every template reads it.
+- `.claude/skills/video-fetcher` (MIT, patched for CPU Whisper): transcript plus frames from a video link or file. Needs `pip install yt-dlp whisper-ctranslate2`.
+
 ## Working rules (from the owner)
 - **Study the real thing.** Never build on assumptions from a title, transcript or thumbnail. If a source is blocked, find a route (public downloader sites, etc.) or ask the owner.
 - Ask the owner whenever they might have a solution or a decision to make; don't push ahead on guesses.

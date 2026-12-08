@@ -1,0 +1,92 @@
+# reelmaker style sheet v1
+# Single source of truth for every render (HyperFrames templates read this).
+# Derived from docs/01-reference-study.md (Stories Unarchived reference short).
+# "measured" = taken from the frame/audio analysis; "estimate" = eyeballed, refine
+# by sampling frames; "choice" = our own decision, not copied.
+#
+# This is a style, not a clone: we copy the grammar (layers, rhythm, truth-coded
+# visuals), not the channel's assets, logo or exact look.
+
+canvas:
+  width: 1080
+  height: 1920
+  fps: 30
+  safe_area: {top: 0.08, bottom: 0.14, sides: 0.06}   # choice: keep text clear of IG/YT UI
+
+fonts:   # all free (SIL Open Font Licence, Google Fonts)
+  caption:   {family: "Montserrat", weight: 900}          # reference: heavy geometric sans, caps
+  kicker:    {family: "Montserrat", weight: 700, letter_spacing: 0.18em}
+  headline:  {family: "Bebas Neue"}                       # reference: condensed bold (Oswald 700 as fallback)
+  place:     {family: "Cinzel", weight: 700}              # reference: classical serif for names and etymology
+  data:      {family: "JetBrains Mono", weight: 500}      # reference: monospace HUD and coordinates
+
+colors:   # estimate: refine by sampling research/reference frames
+  ground:        "#06140F"   # deep green-black void
+  ink:           "#FFFFFF"
+  ink_dim:       "#B8C2BE"   # words not yet spoken
+  accent_emph:   "#FFD23F"   # yellow: normal caption emphasis
+  accent_subject: "#3DF5A0"  # emerald/mint: subject keywords
+  sacred_gold:   "#E9B44C"   # place names, sacred objects
+  pivot_orange:  "#FF8A1F"   # the "but here's what's fascinating" beat only
+  evidence_red:  "#E8322B"   # evidence annotations only (circles, stamps)
+  highlighter:   "#FFE34D"   # translucent swipe on evidence text, 55% opacity
+  rule: "Colour follows the subject: one dominant hue per episode; red only for evidence marks."
+
+layers:   # three text layers per shot (measured)
+  top_block:
+    position_y: 0.12          # estimate
+    kicker: {size_pct_height: 0.030, case: upper, color: ink}
+    headline: {size_pct_height: 0.085, case: upper, gradient: vertical, glow: outer,
+               color_by_meaning: {subject: accent_subject, sacred: sacred_gold, pivot: pivot_orange},
+               enters_after_kicker_s: [0.5, 1.0]}   # measured
+    purpose: "Readable muted: 2-4 words that summarise the beat."
+  captions:
+    position_y: 0.76          # measured
+    words_per_page: [2, 3]    # measured
+    case: upper
+    stroke: {color: "#000000", width_px: 8}
+    shadow: soft
+    highlight: word_by_word   # word lights up as spoken (needs word timings: faster-whisper)
+    entry: {style: pop, duration_s: 0.12}   # choice
+  overlays: [circle, stamp, highlighter, counter, pin, reticle, hud_readout]
+
+rhythm:
+  shot_length_s: {mean: 3.0, min: 1.7, max: 5.1}   # measured: 19 shots in 57 s
+  micro_change_every_s: [0.5, 1.0]   # measured: something moves inside each shot
+  runtime_s: [45, 60]                # choice
+  structure:   # measured share of runtime
+    - {beat: hook,      share: [0.00, 0.13], note: "two surprises, no preamble"}
+    - {beat: grounding, share: [0.13, 0.28], note: "real place: map zoom with coordinates"}
+    - {beat: claims,    share: [0.28, 0.43], note: "each sourced or hedged on screen"}
+    - {beat: legend,    share: [0.43, 0.59], note: "illustration, framed as legend"}
+    - {beat: pivot,     share: [0.59, 0.64], note: "orange headline, sub boom"}
+    - {beat: payoff,    share: [0.64, 0.85], note: "the expensive visual, at about 78%"}
+    - {beat: question,  share: [0.85, 1.00], note: "on-screen comment prompt only"}
+
+motion:
+  default_ease: "power3.out"      # choice
+  enter_s: 0.35
+  exit_s: 0.25
+  camera_push: {scale_per_s: 0.015}   # slow push on photos
+  headline_pop: {ease: "back.out(2)", duration_s: 0.5}
+
+visual_truth_code:   # measured: the anti-cringe device
+  fact:      {visual: real_photo_or_map, label: none}
+  evidence:  {visual: photo_of_source, annotate: [circle, highlighter], label: "on-screen source name"}
+  tradition: {visual: real_photo, annotate: stamp_with_question_mark, label: "e.g. THE TEMPLE'S OWN SIGN"}
+  legend:    {visual: flat_illustration, label: "LEGEND / ACCORDING TO TRADITION"}
+  estimate:  {visual: data_animation, label: "about / estimated"}
+  contested: {visual: any, label: "stamp with ?", review: owner_must_check}
+  unphotographable: {visual: ai_render, disclose: description}
+
+audio:
+  voice: {wps: 2.7, pause_s: [0.3, 0.5], above_bed_db: 20}   # measured
+  narrator_tone: "relaxed, amused, curious; never hype"        # owner
+  bed: {type: ambient_pad, one_key_per_episode: true, level_db: -38}   # measured
+  swell: {at: location_reveal}
+  sub_boom: {freq_hz: [45, 90], at: section_changes}   # measured
+  master_lufs: -14                                     # measured: -14.7
+
+branding:   # choice (ideas from tutorial 01)
+  watermark: {position: bottom_right, opacity: 0.35, size_pct_width: 0.10}
+  end_cta: "FACT OR LEGEND? style question on screen; narrator never asks for likes"
