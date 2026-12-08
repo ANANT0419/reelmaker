@@ -5,11 +5,11 @@ An automated pipeline for original, well-researched, non-cringe YouTube Shorts a
 ## Read first
 - `docs/01-reference-study.md`: frame-by-frame study of our style reference (Stories Unarchived, "Is This the World's First Shiva Temple?"). This is the quality bar.
 - `docs/02-content-bible.md`, `docs/03-tools-and-free-options.md`, `docs/04-roadmap.md`: drafts written *before* the real study. Parts are outdated (they assume a still-image slideshow style). Update them, don't trust them blindly.
-- `research/`: study material (contact sheets, spectrograms, tutorial notes).
+- `research/`: study material (contact sheets, spectrograms). `research/tutorials/`: notes on tutorial videos the owner shares; `docs/06-what-we-adopt.md` summarises what we take from them.
 
 ## Current direction
 - Research and scripting: Claude. Every narrated line maps to a claim labelled fact, tradition, estimate or contested, with a source.
-- Visuals: motion graphics from code, with Remotion planned as reusable templates. Real photos for real places, AI renders only for what can't be photographed, flat illustration for legends.
+- Visuals: motion graphics from code as reusable templates. HyperFrames (Apache-2.0, tested on CPU) is proposed over Remotion, pending the owner's decision; see `docs/06-what-we-adopt.md`. Real photos for real places, AI renders only for what can't be photographed, flat illustration for legends.
 - Voice: free TTS. Kokoro works (via `kokoro-onnx`, since Python 3.13 breaks the torch package). The owner wants a **relaxed, amused** narrator, so test CosyVoice2 and Orpheus.
 - Free and offline preferred; no GPU in cloud sessions.
 

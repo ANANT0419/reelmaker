@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Placeholders: replace all three with the film's own palette and display face. */
+      :root {
+        --ground: #000;
+        --ink: #ffffff;
+        --font-display: sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+      }
+      #title {
+        color: var(--ink);
+        font-size: 72px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="5"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div class="clip" data-start="0" data-duration="5" data-track-index="0" style="text-align:center">
+        <div id="tag" style="display:inline-block;padding:10px 22px;border:3px solid #e9b44c;color:#e9b44c;font:700 34px monospace;letter-spacing:.12em">TRADITION</div>
+        <h1 id="title" style="margin-top:40px">Temple name</h1>
+        <div id="year" style="color:#e9b44c;font:800 160px sans-serif;margin-top:30px">000 CE</div>
+        <div id="src" style="color:#aaa;font:28px sans-serif;margin-top:30px">Source line goes here (demo text only)</div></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#tag",{opacity:0,y:-30},{opacity:1,y:0,duration:.4,ease:"power3.out"},0.2);
+      tl.fromTo("#title",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.5,ease:"power4.out"},0.5);
+      tl.fromTo("#year",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.6,ease:"back.out(2)"},1.2);
+      tl.fromTo("#src",{opacity:0},{opacity:1,duration:.4},2.2);
+      // Example: tl.fromTo("#title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

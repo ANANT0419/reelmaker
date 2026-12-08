@@ -13,6 +13,10 @@ Short answer: **Claude researches and writes; free open-source tools do everythi
 | AI illustrations | **FLUX.1-schnell** (Apache-2.0) or SDXL locally | GPU (≥12 GB VRAM) | Without a GPU, use your connected **Canva** account's image generation (in your plan's limits). |
 | AI motion (optional) | **Wan 2.2 TI2V-5B** (Apache-2.0, 24 GB GPU) · **LTX-2.3** (runs on consumer GPUs) · HunyuanVideo 1.5 (~14 GB, restrictive licence) | GPU | Only for 2–3 s "hero" moments. Stills with camera moves are fine for this genre. |
 | Edit, captions, render | **ffmpeg** + ASS subtitles (this repo) | offline, CPU | about 1.5 min of render per short on 4 CPU cores |
+| Motion graphics (templates) | **HyperFrames** (`heygen-com/hyperframes`, Apache-2.0): HTML + GSAP → MP4, with Claude Code skills. *Proposed over Remotion, whose licence is tiered; owner to confirm.* | offline, CPU | Tested Dec 2026: 5 s 1080×1920 card in 18.6 s. Needs Node ≥22.19 and FFmpeg. Disable telemetry (`npx hyperframes telemetry disable`). See `docs/06-what-we-adopt.md`. |
+| Transcripts and word timings | **faster-whisper** (MIT) | offline, CPU | For caption sync and for studying reference videos |
+| Download references to study | **yt-dlp** (Unlicense) | online | Study only, never re-upload |
+| Script lint | `.claude/skills/ig-reel/hookscore.py`, `ig-human/detect.py` (MIT) | offline | Hook strength and AI-slop check. Advisory only. |
 | Music | YouTube Audio Library or Pixabay Music, downloaded once into `assets/music/` | offline | Ducked under the voice automatically (`--music`) |
 | Upload to YouTube | YouTube Data API v3 `videos.insert` | online | Free. **Catch:** uploads from an *unverified* API project are locked to **private** until Google audits the project, so apply for the audit early. The daily quota limits uploads per day; check the current per-upload cost in Google's quota calculator. |
 | Upload to Instagram | Instagram Graph API (Reels: container → publish) | online | Needs an **Instagram Business or Creator account** linked to a Facebook Page, and a Meta app. Limit is about 50 API posts per 24 h. There is an API flag to disclose AI-generated content. |
