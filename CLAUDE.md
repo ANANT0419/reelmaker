@@ -9,9 +9,12 @@ An automated pipeline for original, well-researched, non-cringe YouTube Shorts a
 
 ## Current direction
 - Research and scripting: Claude. Every narrated line maps to a claim labelled fact, tradition, estimate or contested, with a source.
-- Visuals: motion graphics from code as reusable templates. HyperFrames (Apache-2.0, tested on CPU) is proposed over Remotion, pending the owner's decision; see `docs/06-what-we-adopt.md`. Real photos for real places, AI renders only for what can't be photographed, flat illustration for legends.
+- Visuals: motion graphics from code as reusable templates, built with **HyperFrames** (`heygen-com/hyperframes`, Apache-2.0, CPU render; chosen over Remotion by the owner, Dec 2026). Disable its telemetry. See `docs/06-what-we-adopt.md`. Real photos for real places, AI renders only for what can't be photographed, flat illustration for legends.
 - Voice: free TTS. Kokoro works (via `kokoro-onnx`, since Python 3.13 breaks the torch package). The owner wants a **relaxed, amused** narrator, so test CosyVoice2 and Orpheus.
 - Free and offline preferred; no GPU in cloud sessions.
+
+## Instagram skills
+`.claude/skills/ig-*` (MIT, from `Jakeschincariol/instagram-agent-skill`) are for the owner's own upload account: hooks and scripts, captions, a slop check, niche research, plans and audits. They only write drafts; the owner posts. Fill in `templates/instagram/voice.md` once.
 
 ## Working rules (from the owner)
 - **Study the real thing.** Never build on assumptions from a title, transcript or thumbnail. If a source is blocked, find a route (public downloader sites, etc.) or ask the owner.

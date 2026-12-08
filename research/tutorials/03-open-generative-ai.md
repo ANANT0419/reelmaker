@@ -20,3 +20,23 @@
 ## Decision
 **Skip for now.** It breaks "free and offline" and adds nothing the GPU route in `docs/03` doesn't already cover (FLUX.1-schnell, Wan 2.2, LTX).
 - **Owner question:** if you have, or plan, a gaming PC with an NVIDIA GPU, a local image and video front-end becomes worth testing. Then I'd compare this app against plain ComfyUI.
+
+## Follow-up (owner asked): "people have made it free, even if not officially"?
+Checked Dec 2026: the original code, two popular forks, GitHub search and a 15-project roundup.
+- **Original (`Anil-matcha/Open-Generative-AI`):** `src/lib/muapi.js` sends every cloud job to `api.muapi.ai` with your key. With no key it errors "API Key missing"; with no balance, HTTP 402 "Insufficient credits". There is no free path in the code apart from the local engines.
+- **Forks:**
+  - `omidvarnia/Open-Higgsfield-AI`: a copy, still needs a MuAPI key.
+  - `wide-trace/open-higgsfield` (openhiggsfield.ai): needs your own `id:secret` provider key. "The studio itself is free… expect to pay per generation once [free credits] run out."
+  - Others need Freepik, Gemini, kie.ai, OpenRouter or BeatAPI keys.
+  - Most "open-higgsfield-ai" repos are licence-less copies with 0–1 stars.
+- **Genuinely free = your own GPU**, no key, just electricity and time:
+  - `D3voz/openjutsu` (MIT, ComfyUI; about 6–13 min per 6 s 480p clip on a 16 GB RTX 4060 Ti)
+  - `lucataco/open-source-higgsfield` (Apache-2.0, ComfyUI)
+  - Kawarimi (MIT, Wan 2.2 Animate, NVIDIA)
+  - Lightricks LTX Desktop (Apache-2.0)
+  - plain ComfyUI
+- **Free sign-up credits** on the paid services run out fast; they're good for a test, not for 7–15 reels a day.
+- **What "free" usually means in reels:** a free *app* in front of a paid API. Any version that is free for *cloud* models only gets there with shared or leaked keys or farmed trial accounts. That is someone else's bill, gets banned, and risks your accounts. Not something we'd use.
+- **Verdict:** no legitimate free cloud route exists. Revisit the local GPU tools when a GPU PC is on the table.
+
+Sources: [jutsustudio.com roundup](https://jutsustudio.com/blog/higgsfield-open-source-alternatives/) (vendor-written, not neutral), [eugenetang.com on OpenHiggsfield](https://eugenetang.com/blog/open-higgsfield-free-ai-studio), [omidvarnia fork](https://github.com/omidvarnia/Open-Higgsfield-AI), [wide-trace fork](https://github.com/wide-trace/open-higgsfield), plus the repo code read directly.
