@@ -1,0 +1,119 @@
+"""Fetch freely-licensed images from Wikimedia Commons, with attribution metadata.
+
+Real photos keep factual episodes honest. AI images are used only for things
+nobody can photograph, and they are labelled as illustrations.
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+from pathlib import Path
+
+import time
+
+import requests
+
+API = "https://commons.wikimedia.org/w/api.php"
+UA = {"User-Agent": "reelmaker/0.1 (open-source short-video research tool)"}
+OK_LICENSES = re.compile(r"^(cc0|cc[ -]by([ -]sa)?|public domain|pd)", re.I)
+
+
+def _strip(s: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+
+
+def _get(params: dict, tries: int = 4) -> dict:
+    for i in range(tries):
+        r = requests.get(API, params=params, headers=UA, timeout=30)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return r.json()
+        time.sleep(5 * (i + 1))
+    r.raise_for_status()
+    return {}
+
+
+def _thumb(url: str, width: int, want: int = 1920) -> str:
+    """Commons serves resized copies at /thumb/<hash>/<name>/<W>px-<name>."""
+    url = url.split("?", 1)[0]
+    if width <= want or "/commons/" not in url:
+        return url
+    head, name = url.rsplit("/", 1)
+    return f"{head.replace('/commons/', '/commons/thumb/')}/{name}/{want}px-{name}"
+
+
+def search(query: str, limit: int = 20, min_width: int = 1200) -> list[dict]:
+    params = {
+        "action": "query", "format": "json", "generator": "search",
+        "gsrsearch": f"filetype:bitmap {query}", "gsrnamespace": 6, "gsrlimit": limit,
+        "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime",
+    }
+    pages = (_get(params).get("query") or {}).get("pages", {})
+    out = []
+    for p in sorted(pages.values(), key=lambda p: p.get("index", 0)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata", {})
+        lic = _strip(meta.get("LicenseShortName", {}).get("value", ""))
+        if ii.get("width", 0) < min_width or not OK_LICENSES.match(lic):
+            continue
+        if ii.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        out.append({
+            "title": p["title"],
+            "url": _thumb(ii["url"], ii.get("width", 0)),
+            "page": ii.get("descriptionurl"),
+            "author": _strip(meta.get("Artist", {}).get("value", "unknown")),
+            "license": lic,
+            "description": _strip(meta.get("ImageDescription", {}).get("value", ""))[:200],
+        })
+    return out
+
+
+def download(item: dict, dest: Path) -> Path:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    urls = [item["url"]] if item.get("bytes", 0) < 80_000_000 else []
+    urls.append(item.get("fallback_url") or item["url"])
+    for u in urls:
+        for i in range(5):
+            r = requests.get(u, headers=UA, timeout=120)
+            if r.status_code != 429:
+                break
+            time.sleep(min(20 * 2 ** i, 180))
+        if r.ok:
+            break
+    r.raise_for_status()
+    dest.write_bytes(r.content)
+    dest.with_suffix(".json").write_text(json.dumps(item, indent=2))
+    return dest
+
+
+def by_title(title: str) -> dict:
+    """Look up one exact Commons file title (e.g. 'File:Foo.jpg')."""
+    params = {"action": "query", "format": "json", "titles": title,
+              "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime"}
+    pages = (_get(params).get("query") or {}).get("pages", {})
+    p = next(iter(pages.values()))
+    if "imageinfo" not in p:
+        raise LookupError(f"No such Commons file: {title}")
+    ii = p["imageinfo"][0]
+    meta = ii.get("extmetadata", {})
+    lic = _strip(meta.get("LicenseShortName", {}).get("value", ""))
+    if not OK_LICENSES.match(lic):
+        raise ValueError(f"{title}: licence '{lic}' is not on the allowed list")
+    return {
+        "title": p["title"],
+        "url": ii["url"].split("?", 1)[0],
+        "fallback_url": _thumb(ii["url"], ii.get("width", 0), want=960),
+        "bytes": ii.get("size", 0),
+        "page": ii.get("descriptionurl"),
+        "author": _strip(meta.get("Artist", {}).get("value", "unknown")),
+        "license": lic,
+        "description": _strip(meta.get("ImageDescription", {}).get("value", ""))[:200],
+    }
+
+
+if __name__ == "__main__":
+    import sys
+    for it in search(" ".join(sys.argv[1:]) or "Kailasa temple Ellora"):
+        print(f"{it['license']:<14} {it['title']}  — {it['description'][:80]}")

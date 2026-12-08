@@ -1,0 +1,62 @@
+# Episode file: everything the renderer needs, plus the research that backs it.
+# Rule: every line of narration must trace to a claim below, and the wording
+# must match the claim's status (fact -> state it; tradition -> "legend says";
+# estimate -> "an estimated"; contested -> pose it as a question).
+
+id: "0001"
+slug: kailasa-ellora
+format: impossible-but-real        # see docs/02-content-bible.md
+title_lines: ["CARVED FROM", "ONE ROCK?"]   # line 1 white, line 2 gold
+upload_title: "This Temple Was Carved From the Top Down"
+voice: am_michael
+speed: 1.0
+
+claims:
+  - id: c1
+    text: Kailasa (Cave 16, Ellora) is a single monolith cut out of a basalt cliff, excavated from the top down.
+    status: fact
+    sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]
+  - id: c2
+    text: Generally attributed to Rashtrakuta king Krishna I (r. ~756–773 CE), based on epigraphs naming "Krishnaraja".
+    status: fact            # attribution is the scholarly consensus, not a dedicatory inscription
+    sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]
+  - id: c3
+    text: About 200,000 tonnes of rock is a widely quoted estimate of what was removed.
+    status: estimate
+    sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]
+  - id: c4
+    text: Dhavalikar estimated ~250 workers could have done it in ~5.5 years; duration is debated.
+    status: contested
+    sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]
+  - id: c5
+    text: The Baroda copper plate (~812 CE) praises Krishnaraja's temple at Elapura, saying even the gods and its own architect were amazed; scholars read this as Kailasa.
+    status: tradition       # an inscription's praise, and a scholarly identification
+    sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", "https://www.worldhistory.org/article/874/ellora-caves/"]
+
+scenes:
+  - say: "This temple wasn't built. It was carved, from the top down, out of a single piece of rock."
+    claims: [c1]
+    image: "File:Kailasa temple overview, Ellora.jpg"
+    motion: push_in
+  - say: "This is Kailasa, Cave sixteen at Ellora, in Maharashtra. Around the eighth century, under the Rashtrakuta king Krishna the First, workers began cutting into a basalt hillside."
+    claims: [c1, c2]
+    image: "File:Ellora Caves, India, Kailasa Temple.jpg"
+    motion: pan_right
+  - say: "No blocks. No mortar. No way to put stone back. Every pillar, bridge and elephant you see was simply left behind, while everything around it was chiselled away."
+    claims: [c1]
+    image: "File:Monolithic Elephant at the Kailasa Temple, Ellora (Cave 16).jpg"
+    motion: push_in
+  - say: "By one widely quoted estimate, around two hundred thousand tonnes of rock were removed. And historians still argue about how long it took."
+    claims: [c3, c4]
+    image: "File:Ellora Caves, India, Pillars at Kailasa Temple.jpg"
+    motion: pull_out
+  - say: "A copper plate from around 812 seems to describe it, saying even the gods were amazed, and its own architect wondered how he had made it."
+    claims: [c5]
+    image: "File:Courtyard and Mahabharata Reliefs at the Kailasa Temple, Ellora 01.jpg"
+    motion: pan_left
+  - say: "So the real question isn't who built Kailasa. It's how anyone carved a temple they could only see by removing everything that wasn't it."
+    claims: [c1, c4]
+    image: "File:Ellora Caves, India, Majestic Kailasa Temple.jpg"
+    motion: push_in
+
+hashtags: ["#Ellora", "#Kailasa", "#IndianHistory", "#Architecture", "#Heritage"]
