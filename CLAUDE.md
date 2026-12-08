@@ -1,0 +1,23 @@
+# reelmaker: context for Claude sessions
+
+An automated pipeline for original, well-researched, non-cringe YouTube Shorts and Instagram Reels. The first uploads are manual; later a scheduled bot posts 7–15 a day.
+
+## Read first
+- `docs/01-reference-study.md`: frame-by-frame study of our style reference (Stories Unarchived, "Is This the World's First Shiva Temple?"). This is the quality bar.
+- `docs/02-content-bible.md`, `docs/03-tools-and-free-options.md`, `docs/04-roadmap.md`: drafts written *before* the real study. Parts are outdated (they assume a still-image slideshow style). Update them, don't trust them blindly.
+- `research/`: study material (contact sheets, spectrograms, tutorial notes).
+
+## Current direction
+- Research and scripting: Claude. Every narrated line maps to a claim labelled fact, tradition, estimate or contested, with a source.
+- Visuals: motion graphics from code, with Remotion planned as reusable templates. Real photos for real places, AI renders only for what can't be photographed, flat illustration for legends.
+- Voice: free TTS. Kokoro works (via `kokoro-onnx`, since Python 3.13 breaks the torch package). The owner wants a **relaxed, amused** narrator, so test CosyVoice2 and Orpheus.
+- Free and offline preferred; no GPU in cloud sessions.
+
+## Working rules (from the owner)
+- **Study the real thing.** Never build on assumptions from a title, transcript or thumbnail. If a source is blocked, find a route (public downloader sites, etc.) or ask the owner.
+- Ask the owner whenever they might have a solution or a decision to make; don't push ahead on guesses.
+- Keep updates short and plain.
+- Don't commit third-party videos (copyright); keep them local or in scratch.
+
+## Code (v0, superseded in style)
+`reelmaker/` builds a short from `episodes/*.yaml`: Commons photos, Kokoro voice, ffmpeg Ken Burns and ASS captions. Run `scripts/get-models.sh` once for the voice model.
