@@ -1,0 +1,97 @@
+# Episode 0002: first reel in the studied style (HyperFrames + style/stylesheet.yaml)
+id: "0002"
+slug: kailasa-carved
+upload_title: "This Temple Was Never Built"
+voice: am_michael          # Kokoro; tone target: relaxed, amused (see CLAUDE.md)
+speed: 0.94
+accent: subject            # emerald-mint is the reference's subject colour; ours is basalt gold
+hashtags: ["#Ellora", "#Kailasa", "#IndianHistory", "#Architecture", "#Heritage", "#Shorts"]
+
+claims:
+  - {id: c1, status: fact, text: "Kailasa (Cave 16, Ellora) is a single monolith excavated top-down from a basalt cliff.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
+  - {id: c2, status: fact, text: "Generally attributed to Rashtrakuta king Krishna I (r. ~756–773 CE) via epigraphs naming Krishnaraja.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
+  - {id: c3, status: estimate, text: "About 200,000 tonnes of rock removed is a widely quoted estimate.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
+  - {id: c4, status: tradition, text: "Baroda copper plate (~812 CE) praises Krishnaraja's temple at Elapura; even the gods and its architect were amazed. Scholars read this as Kailasa.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", "https://www.worldhistory.org/article/874/ellora-caves/"]}
+  - {id: c5, status: fact, text: "A subtractive monolith means the full design had to be fixed before cutting; elephants, pillars and bridges are uncut rock left in place.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
+
+# One shot per line. template = which HyperFrames block renders it.
+shots:
+  - id: hook
+    say: "This temple was never built."
+    claims: [c1]
+    template: photo
+    image: overview
+    top: {kicker: "THIS TEMPLE WAS", head: "NEVER BUILT", color: sacred}
+    move: push_in
+  - id: carved
+    say: "Someone carved it. From the top down. Out of one single rock."
+    claims: [c1]
+    template: carve_diagram          # cliff block, cut lines descend top-to-bottom
+    image: fromtop
+    top: {kicker: "CARVED FROM", head: "ONE ROCK", color: subject}
+  - id: where
+    say: "This is Ellora, in Maharashtra."
+    claims: [c1]
+    template: map_zoom
+    map: {lat: 20.0237, lon: 75.1795, label: "ELLORA", pins: [[19.0760, 72.8777, "MUMBAI"], [18.5204, 73.8567, "PUNE"], [19.8762, 75.3433, "CHH. SAMBHAJINAGAR"]]}
+    top: {kicker: "A HILLSIDE NEAR", head: "ELLORA", color: subject}
+  - id: name
+    say: "Cave sixteen. A temple called Kailasa."
+    claims: [c1]
+    template: place_title
+    image: front
+    title: {name: "KAILASA", sub: "CAVE 16 · ELLORA · INDIA"}
+    sfx: [swell, boom]
+  - id: who
+    say: "Historians link it to a Rashtrakuta king, Krishna the First, sometime in the eighth century."
+    claims: [c2]
+    template: photo
+    image: chisel
+    chip: "c. 756–773 CE · SCHOLARLY ATTRIBUTION"
+    top: {kicker: "BUILT UNDER", head: "KRISHNA I", color: sacred}
+    move: pan_left
+  - id: noundo
+    say: "Here's the fun part. No blocks. No mortar. And absolutely no undo button."
+    claims: [c5]
+    template: photo
+    image: elephant
+    stamps: ["NO BLOCKS", "NO MORTAR", "NO UNDO"]
+    top: {kicker: "HERE'S THE FUN PART", head: "NO UNDO", color: emph}
+    move: push_in
+  - id: tonnes
+    say: "By one estimate, around two hundred thousand tonnes of rock were cut away, by hand."
+    claims: [c3]
+    template: counter
+    image: pillars
+    counter: {to: 200000, unit: "TONNES", label: "ESTIMATE"}
+    top: {kicker: "ROCK REMOVED", head: "BY HAND", color: subject}
+    sfx: [boom]
+  - id: plate
+    say: "And a copper plate from around eight twelve seems to say even its own architect was amazed, wondering how he'd made it."
+    claims: [c4]
+    template: evidence
+    image: reliefs
+    evidence: {source: "BARODA COPPER PLATE · c. 812 CE", quote: "even its architect was amazed", stamp: "AS SCHOLARS READ IT?"}
+    top: {kicker: "EVEN ITS ARCHITECT", head: "WAS AMAZED", color: sacred}
+  - id: pivot
+    say: "But honestly? The part that gets me is this."
+    claims: [c5]
+    template: photo
+    image: aerial
+    top: {kicker: "THE PART THAT", head: "GETS ME", color: pivot}
+    move: push_in
+    sfx: [boom]
+  - id: payoff
+    say: "Every pillar, every bridge, every elephant had to be planned before the first cut. Because the only tool they had was taking rock away."
+    claims: [c5]
+    template: carve_reveal          # solid rock layer erodes top-down to reveal the temple
+    image: majestic
+    top: {kicker: "ONLY ONE TOOL", head: "SUBTRACTION", color: subject}
+    sfx: [boom]
+  - id: question
+    say: "So how do you design a temple you can only see by removing everything that isn't it?"
+    claims: [c1, c5]
+    template: end_question
+    image: overview
+    top: {kicker: "COULD YOU", head: "PLAN THIS?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
