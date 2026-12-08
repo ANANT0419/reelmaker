@@ -19,6 +19,8 @@ import subprocess
 from pathlib import Path
 
 import yaml
+
+from reelmaker.pieces import PIECES, keycap
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -119,10 +121,10 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
 
         # --- background photo layer (every template except map) ---
         if sh.get("image") and tpl != "map_zoom":
-            blur = " bgblur" if tpl == "evidence" else ""
-            layers.append(f'<div class="bg{blur}" id="{sid}bg" style="background-image:url({imgs[sh["image"]]})"></div>')
+            blur = " bgblur" if tpl in ("evidence", "piece") else ""
+            layers.append(f'<div class="bgw" id="{sid}bw"><div class="bg{blur}" id="{sid}bg" style="background-image:url({imgs[sh["image"]]})"></div></div>')
             move = sh.get("move", "push_in")
-            if tpl in ("carve_reveal", "carve_diagram", "place_title", "counter", "end_question"):
+            if tpl in ("carve_reveal", "carve_diagram", "place_title", "counter", "end_question", "piece"):
                 move = "push_in"
             if move == "pan_left":
                 js.append(f'tl.fromTo("#{sid}bg",{{xPercent:4,scale:1.12}},{{xPercent:-4,scale:1.12,duration:{d:.3f},ease:"none"}},{s0:.3f});')
@@ -130,7 +132,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.16}},{{scale:1.04,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             else:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.04}},{{scale:1.04+{0.016 * d:.3f},duration:{d:.3f},ease:"none"}},{s0:.3f});')
-            if tpl != "evidence":
+            if tpl not in ("evidence", "piece"):
                 js.append(f'tl.fromTo("#{sid}bg",{{opacity:0.4,filter:"contrast(1.08) saturate(1.12) brightness(1.3) blur(12px)"}},'
                           f'{{opacity:1,filter:"contrast(1.08) saturate(1.12) brightness(0.92) blur(0px)",duration:0.32,ease:"power2.out"}},{s0:.3f});')
             else:
@@ -201,7 +203,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}cut",{{top:0,opacity:1}},{{top:1920,duration:{reveal_to - reveal_from:.3f},ease:"power1.inOut"}},{reveal_from:.3f});')
             js.append(f'tl.to("#{sid}cut",{{opacity:0,duration:0.3}},{reveal_to:.3f});')
             js.append(f'tl.fromTo("#{sid}dust",{{top:-40}},{{top:1900,duration:{reveal_to - reveal_from:.3f},ease:"power1.inOut"}},{reveal_from:.3f});')
-            js.append(f'tl.fromTo("#{sid}dust b",{{y:0,opacity:0.9}},{{y:()=>120+Math.random()*260,x:()=>(Math.random()-.5)*120,opacity:0,duration:0.9,stagger:{{each:{max(0.05, (reveal_to - reveal_from - 0.9) / 26):.3f}}},ease:"power1.in"}},{reveal_from:.3f});')
+            js.append(f'tl.fromTo("#{sid}dust b",{{y:0,opacity:0.9}},{{y:()=>120+rnd()*260,x:()=>(rnd()-.5)*120,opacity:0,duration:0.9,stagger:{{each:{max(0.05, (reveal_to - reveal_from - 0.9) / 26):.3f}}},ease:"power1.in"}},{reveal_from:.3f});')
             if tpl == "carve_reveal":
                 layers.append(f'<div class="rays" id="{sid}rays"></div>')
                 js.append(f'tl.fromTo("#{sid}rays",{{opacity:0,rotation:0}},{{opacity:0.55,rotation:25,duration:{max(0.5, s1 - reveal_to):.3f},ease:"none"}},{reveal_to:.3f});')
@@ -275,6 +277,29 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}top .head",{{scale:1}},{{scale:1.05,duration:0.9,yoyo:true,repeat:3,ease:"sine.inOut"}},{s0 + 1.0:.3f});')
             js.append(f'tl.fromTo("#{sid}cta",{{opacity:0,y:20}},{{opacity:1,y:0,duration:0.5,ease:"power3.out"}},{s0 + 1.4:.3f});')
 
+        at = lambda w, dflt, _t=t: word_time(_t, w, dflt)
+        if tpl == "piece":
+            L, J = PIECES[sh["piece"]](sid, s0, d, at, sh)
+            layers += L; js += J
+        if sh.get("keycap"):
+            L, J = keycap(sid, s0, d, at, sh)
+            layers += L; js += J
+
+        # jump-zoom on every other caption page: a "cut" feel without new footage
+        if sh.get("image") and tpl in ("photo", "evidence", "end_question", "carve_reveal", "place_title"):
+            pages = caption_pages(t["words"])
+            for n, pg in enumerate(pages[1:], 1):
+                ps = pg[0]["s"]
+                if n % 2 and s0 + 0.9 < ps < s1 - 0.5:
+                    js.append(f'tl.to("#{sid}bw",{{scale:{1 + 0.07 * ((n + 1) // 2):.3f},x:{(-1) ** n * 14},duration:0.14,ease:"power4.out"}},{ps - 0.04:.3f});')
+
+        # hits: a short camera shake on the beat
+        for h in sh.get("hits", []):
+            if h["fx"] in ("boom", "thud"):
+                ht = at(h["at"], s0)
+                amp = 14 if h["fx"] == "boom" else 8
+                js.append(f'tl.fromTo("#{sid}stage",{{x:0,y:0}},{{x:{amp},y:{-amp // 2},duration:0.04,repeat:5,yoyo:true,ease:"none",immediateRender:false}},{ht:.3f});')
+
         # --- top block: kicker, then the glowing headline 0.5-1 s later ---
         if sh.get("top"):
             tp = sh["top"]
@@ -287,7 +312,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}top",{{y:0}},{{y:-10,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             js.append(f'tl.fromTo("#{sid}top .head",{{"--glow":0}},{{"--glow":1,duration:0.35,yoyo:true,repeat:1,ease:"sine.inOut"}},{head_at + 0.45:.3f});')
 
-        clips.append(clip(s0, d, 0, "".join(layers), cls="shot", style=f"z-index:{i + 1}"))
+        clips.append(clip(s0, d, 0, f'<div class="stage" id="{sid}stage">' + "".join(layers) + '</div>', cls="shot", style=f"z-index:{i + 1}"))
 
     # --- captions: 1-3 words per page, active word coloured ---
     cap_html = []
@@ -303,7 +328,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             nxt = None
             spans = []
             for k, w in enumerate(page):
-                txt = html.escape(w["w"].upper())
+                txt = html.escape(w["w"].upper().lstrip("-"))
                 kind = "subj" if norm(w["w"]) in SUBJECT_WORDS else "emph"
                 spans.append(f'<span class="w {kind}" data-s="{w["s"]:.3f}">{txt}</span>')
             cid = f"c{i}_{p}"
@@ -335,6 +360,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
 {"".join(cap_html)}
 </div>
 <script>
+let _sd = 7; const rnd = () => (_sd = (_sd * 16807) % 2147483647) / 2147483647;
 const tl = gsap.timeline({{paused:true}});
 {chr(10).join(js)}
 tl.set({{}},{{}},{T:.3f});

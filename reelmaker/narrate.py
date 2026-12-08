@@ -21,10 +21,10 @@ import yaml
 from . import voice
 
 ROOT = Path(__file__).resolve().parent.parent
-LEAD_IN = 0.30      # silence before the first word
-GAP = 0.32          # between shots
-LONG_GAP = {"pivot": 0.55, "payoff": 0.45}   # breathe before/after the turn
-TAIL = 1.6          # hold on the end card
+LEAD_IN = 0.12      # silence before the first word
+GAP = 0.08          # between shots
+LONG_GAP = {"pivot": 0.30, "payoff": 0.22}   # breathe before/after the turn
+TAIL = 1.3          # hold on the end card
 
 
 def words_from_whisper(model, wav: Path, text: str) -> list[dict]:
@@ -57,6 +57,12 @@ def main(path: Path) -> None:
         wav = work / f"line_{sh['id']}.wav"
         voice.speak(sh["say"], wav, voice=ep.get("voice", "am_michael"), speed=ep.get("speed", 1.0))
         a, sr = sf.read(wav, dtype="float32")
+        # trim TTS lead/tail silence (keep 40 ms) so cuts land tight
+        loud = np.flatnonzero(np.abs(a) > 0.01)
+        if loud.size:
+            pad = int(0.04 * sr)
+            a = a[max(0, loud[0] - pad): loud[-1] + pad]
+            sf.write(wav, a, sr)
         ws = words_from_whisper(model, wav, sh["say"])
         dur = len(a) / sr
         gap_before = LONG_GAP.get(sh["id"], 0) if shots else 0

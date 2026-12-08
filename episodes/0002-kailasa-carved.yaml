@@ -3,18 +3,21 @@ id: "0002"
 slug: kailasa-carved
 upload_title: "This Temple Was Never Built"
 voice: am_michael          # Kokoro; tone target: relaxed, amused (see CLAUDE.md)
-speed: 1.04
+speed: 1.16
 accent: subject            # emerald-mint is the reference's subject colour; ours is basalt gold
 hashtags: ["#Ellora", "#Kailasa", "#IndianHistory", "#Architecture", "#Heritage", "#Shorts"]
 
 claims:
-  - {id: c1, status: fact, text: "Kailasa (Cave 16, Ellora) is a single monolith excavated top-down from a basalt cliff.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
-  - {id: c2, status: fact, text: "Generally attributed to Rashtrakuta king Krishna I (r. ~756–773 CE) via epigraphs naming Krishnaraja.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
-  - {id: c3, status: estimate, text: "About 200,000 tonnes of rock removed is a widely quoted estimate.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
-  - {id: c4, status: tradition, text: "Baroda copper plate (~812 CE) praises Krishnaraja's temple at Elapura; even the gods and its architect were amazed. Scholars read this as Kailasa.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", "https://www.worldhistory.org/article/874/ellora-caves/"]}
-  - {id: c5, status: fact, text: "A subtractive monolith means the full design had to be fixed before cutting; elephants, pillars and bridges are uncut rock left in place.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"]}
+  - {id: c1, status: fact, text: "Kailasa (Cave 16, Ellora) is a monolith made by vertical excavation: carvers started at the top of the rock and dug downward.", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora#Construction_method"]}
+  - {id: c2, status: fact, text: "Excavation generally attributed to Rashtrakuta king Krishna I (r. c. 756–773 CE).", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"]}
+  - {id: c6, status: fact, text: "Notre-Dame de Paris construction began in 1163, about 400 years after c. 756–773.", sources: ["https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"]}
+  - {id: c3, status: estimate, text: "Dhavalikar (1982), assuming ~4 cubic feet of rock per person per day, estimated 250 labourers could finish it in about 5.5 years.", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora (Dhavalikar 1982, p.35)"]}
+  - {id: c7, status: estimate, text: "Quarrying a monolith would have involved less effort than transporting large stones for a temple of similar size (Dhavalikar).", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora (Dhavalikar 1982)"]}
+  - {id: c4, status: tradition, text: "Baroda copper plate (c. 812 CE) says the king built a temple so wondrous that even the gods and the architect were astonished; most scholars read this as Kailasa.", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora (Lisa Owen 2012, pp.135-136)"]}
+  - {id: c5, status: estimate, text: "Dhavalikar: no major part appears to be an afterthought; the entire temple was planned at the beginning. Two victory pillars, elephants, (fallen) flying bridges.", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora (Dhavalikar 1982, p.35)"]}
+  # dropped from v2: "200,000 tonnes" (not in the cited source; popular figure only)
 
-# One shot per line. template = which HyperFrames block renders it.
+# One shot per line. template = which HyperFrames block renders it. piece = an animated set-piece.
 shots:
   - id: hook
     say: "This temple was never built."
@@ -24,73 +27,86 @@ shots:
     top: {kicker: "THIS TEMPLE WAS", head: "NEVER BUILT", color: sacred}
     move: push_in
   - id: carved
-    say: "Someone carved it. From the top down. Out of one single rock."
+    say: "It was carved. Out of one hill. Starting at the top, and digging down."
     claims: [c1]
-    template: carve_diagram          # cliff block, cut lines descend top-to-bottom
-    image: fromtop
-    top: {kicker: "CARVED FROM", head: "ONE ROCK", color: subject}
+    template: piece
+    piece: iso_carve
+    top: {kicker: "CARVED FROM", head: "ONE HILL", color: subject}
+    hits: [{at: STARTING, fx: chisel}, {at: DOWN, fx: boom}]
   - id: where
-    say: "This is Ellora, in Maharashtra."
+    say: "This is Ellora, in India."
     claims: [c1]
     template: map_zoom
     map: {lat: 20.0237, lon: 75.1795, label: "ELLORA", pins: [[19.0760, 72.8777, "MUMBAI"], [18.5204, 73.8567, "PUNE"], [19.8762, 75.3433, "CHH. SAMBHAJINAGAR"]]}
     top: {kicker: "A HILLSIDE NEAR", head: "ELLORA", color: subject}
   - id: name
-    say: "Cave sixteen. A temple called Kailasa."
+    say: "Cave sixteen. Kailasa."
     claims: [c1]
     template: place_title
-    image: chisel            # temple framed by the cliff arch
+    image: chisel
     title: {name: "KAILASA", sub: "CAVE 16 · ELLORA · INDIA"}
     sfx: [swell, boom]
-  - id: who
-    say: "Historians link it to a Rashtrakuta king, Krishna the First, sometime in the eighth century."
-    claims: [c2]
-    template: photo
-    image: front             # visitors looking up at the walls
-    chip: "c. 756–773 CE · SCHOLARLY ATTRIBUTION"
-    top: {kicker: "BUILT UNDER", head: "KRISHNA I", color: sacred}
-    move: pan_left
+  - id: when
+    say: "Carved around seven sixty. Four hundred years before Notre-Dame was even started."
+    claims: [c2, c6]
+    template: piece
+    piece: timeline
+    image: front
+    timeline: {from: 700, to: 1220, marks: [[760, "KAILASA", "c. 756–773 · KRISHNA I"], [1163, "NOTRE-DAME", "BEGUN 1163"]], span: "≈ 400 YEARS"}
+    top: {kicker: "CARVED AROUND", head: "760 CE", color: sacred}
+    hits: [{at: FOUR, fx: whoosh}, {at: STARTED, fx: thud}]
   - id: noundo
-    say: "Here's the fun part. No blocks. No mortar. And absolutely no undo button."
-    claims: [c5]
+    say: "No blocks. No mortar. And no undo button."
+    claims: [c1]
     template: photo
     image: elephant
-    stamps: ["NO BLOCKS", "NO MORTAR", "NO UNDO"]
-    icons: [blocks, mortar, undo]   # each icon draws on, then gets struck through
-    top: {kicker: "HERE'S THE FUN PART", head: "NO UNDO", color: emph}
-    move: push_in
-  - id: tonnes
-    say: "By one estimate, around two hundred thousand tonnes of rock were cut away, by hand."
+    stamps: ["NO BLOCKS", "NO MORTAR"]
+    icons: [blocks, mortar]
+    keycap: {at: UNDO, keys: ["CTRL", "Z"], err: "NOT INVENTED YET"}
+    top: {kicker: "THE RULES", head: "NO UNDO", color: emph}
+    hits: [{at: BLOCKS, fx: thud}, {at: MORTAR, fx: thud}, {at: UNDO, fx: boom}]
+  - id: workers
+    say: "And the maths is wild. One archaeologist worked out that two hundred and fifty people could have done it in about five and a half years."
     claims: [c3]
-    template: counter
+    template: piece
+    piece: workers
     image: pillars
-    counter: {to: 200000, unit: "TONNES", label: "ESTIMATE"}
-    top: {kicker: "ROCK REMOVED", head: "BY HAND", color: subject}
-    sfx: [boom]
+    workers: {count: 250, years: 5.5, note: "AT ~4 CU FT OF ROCK EACH, PER DAY · DHAVALIKAR 1982 ESTIMATE"}
+    top: {kicker: "ONE SCHOLAR'S MATHS", head: "250 PEOPLE", color: subject}
+    hits: [{at: FIFTY, fx: tick}, {at: YEARS, fx: boom}]
+  - id: twist
+    say: "Because carving it was actually less work than hauling in stone."
+    claims: [c7]
+    template: piece
+    piece: balance
+    image: elephant
+    balance: {left: "HAUL & STACK BLOCKS", right: "CARVE IN PLACE", note: "DHAVALIKAR'S ARGUMENT"}
+    top: {kicker: "PLOT TWIST", head: "LESS WORK", color: pivot}
+    hits: [{at: HAULING, fx: thud}]
   - id: plate
-    say: "And a copper plate from around eight twelve seems to say even its own architect was amazed, wondering how he'd made it."
+    say: "A copper plate from eight twelve says even its architect was astonished."
     claims: [c4]
     template: evidence
     image: reliefs
-    evidence: {source: "BARODA COPPER PLATE · c. 812 CE", quote: "even its architect was amazed", stamp: "AS SCHOLARS READ IT?"}
-    top: {kicker: "EVEN ITS ARCHITECT", head: "WAS AMAZED", color: sacred}
+    evidence: {source: "BARODA COPPER PLATE · c. 812 CE", quote: "even the gods and the architect were astonished", stamp: "AS SCHOLARS READ IT"}
+    top: {kicker: "EVEN ITS ARCHITECT", head: "WAS ASTONISHED", color: sacred}
   - id: pivot
-    say: "But honestly? The part that gets me is this."
+    say: "But here's what gets me."
     claims: [c5]
     template: photo
-    image: majestic          # dim corridor: the quiet beat before the payoff
-    top: {kicker: "THE PART THAT", head: "GETS ME", color: pivot}
+    image: majestic
+    top: {kicker: "HERE'S WHAT", head: "GETS ME", color: pivot}
     move: push_in
     sfx: [boom]
   - id: payoff
-    say: "Every pillar, every bridge, every elephant had to be planned before the first cut. Because the only tool they had was taking rock away."
+    say: "The whole temple was planned before the first cut. Every pillar. Every bridge. Every elephant."
     claims: [c5]
-    template: carve_reveal          # solid rock layer erodes top-down to reveal the temple
-    image: aerial            # vertical: cliff walls + people for scale
-    top: {kicker: "ONLY ONE TOOL", head: "SUBTRACTION", color: subject}
-    sfx: [boom]
+    template: carve_reveal
+    image: aerial
+    top: {kicker: "PLANNED BEFORE", head: "THE FIRST CUT", color: subject}
+    hits: [{at: PILLAR, fx: tick}, {at: BRIDGE, fx: tick}, {at: ELEPHANT, fx: boom}]
   - id: question
-    say: "So how do you design a temple you can only see by removing everything that isn't it?"
+    say: "So how do you design something you can only see by removing everything that isn't it?"
     claims: [c1, c5]
     template: end_question
     image: overview

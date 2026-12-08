@@ -12,6 +12,7 @@ Writes work/<id>/mix.wav
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -98,6 +99,29 @@ def whoosh(dur: float = 0.9) -> np.ndarray:
     return noise * np.sin(np.pi * t / dur) ** 2 * 0.7
 
 
+def tick(dur: float = 0.12) -> np.ndarray:
+    t = np.arange(int(dur * SR)) / SR
+    return np.sin(2 * np.pi * 1900 * t) * np.exp(-t * 55) * 0.8
+
+
+def thud(dur: float = 0.6) -> np.ndarray:
+    t = np.arange(int(dur * SR)) / SR
+    f = 50 + 60 * np.exp(-t * 18)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 9)
+    return body + lowpass(rng.normal(0, 1, len(t)), 1200) * np.exp(-t * 70) * 0.5
+
+
+def chisel(taps: int = 3, gap: float = 0.17) -> np.ndarray:
+    one_t = np.arange(int(0.25 * SR)) / SR
+    one = sum(np.sin(2 * np.pi * f * one_t) * a for f, a in ((2140, .5), (3410, .35), (5230, .2))) * np.exp(-one_t * 28)
+    one = one + rng.normal(0, 1, len(one_t)) * np.exp(-one_t * 120) * 0.4
+    out = np.zeros(int((taps * gap + 0.3) * SR))
+    for k in range(taps):
+        i = int(k * gap * SR)
+        out[i:i + len(one)] += one * (1 - 0.15 * k)
+    return out
+
+
 def place(track: np.ndarray, clip: np.ndarray, at: float, gain_db: float) -> None:
     i = max(0, int(at * SR))
     j = min(len(track), i + len(clip))
@@ -138,9 +162,17 @@ def main(path: Path) -> None:
             place(sfx, boom(), s["start"] - 0.02, -9)
         if yml.get("template") == "map_zoom":
             place(sfx, whoosh(1.4), s["start"] - 0.1, -22)
-    # soft whoosh on every other cut keeps the micro-rhythm without being busy
-    for s in tl["shots"][1::2]:
-        place(sfx, whoosh(), s["start"] - 0.35, -30)
+        for h in yml.get("hits", []):                     # word-anchored hits
+            key = re.sub(r"[^A-Za-z0-9']", "", h["at"]).upper()
+            ht = next((w["s"] for w in s["words"] if re.sub(r"[^A-Za-z0-9']", "", w["w"]).upper() == key), None)
+            if ht is None:
+                continue
+            gen, gain = {"tick": (tick, -22), "thud": (thud, -12), "chisel": (chisel, -20),
+                         "boom": (boom, -11), "whoosh": (lambda: whoosh(0.7), -22)}[h["fx"]]
+            place(sfx, gen(), ht - 0.03, gain)
+    # soft whoosh on every cut keeps the micro-rhythm
+    for s in tl["shots"][1:]:
+        place(sfx, whoosh(0.6), s["start"] - 0.25, -31)
 
     mix = voice + music + sfx
     stereo = np.stack([mix, mix], axis=1)

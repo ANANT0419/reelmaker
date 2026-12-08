@@ -126,3 +126,83 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .icard .strike { stroke: var(--red); stroke-width: 10; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; filter: drop-shadow(0 0 6px rgba(232,50,43,.8)); }
 .icard span { font: 400 104px/1 "Bebas Neue"; color: #fff; letter-spacing: .03em; }
 .ring i:nth-child(odd) { border-style: dashed; }
+
+/* ---- v3: stage wrappers ---- */
+.stage { position: absolute; inset: 0; }
+.bgw { position: absolute; inset: 0; overflow: hidden; }
+
+/* iso carving explainer */
+.blueprint { position: absolute; inset: 0; background:
+  radial-gradient(ellipse at 50% 45%, #1a2430 0%, #0a0f14 70%),
+  #0a0f14; }
+.blueprint::after { content: ""; position: absolute; inset: 0; opacity: .35; background:
+  repeating-linear-gradient(0deg, transparent 0 59px, rgba(143,227,255,.10) 59px 60px),
+  repeating-linear-gradient(90deg, transparent 0 59px, rgba(143,227,255,.10) 59px 60px); }
+.iso { position: absolute; inset: 0; width: 1080px; height: 1920px; transform-origin: 540px 900px;
+       filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); }
+.isostep { position: absolute; top: 1310px; left: 0; right: 0; text-align: center; z-index: 21;
+           font: 700 34px "JetBrains Mono"; letter-spacing: .12em; color: var(--emph); text-shadow: 0 2px 10px #000; }
+.isoarrow { position: absolute; left: 70px; top: 420px; width: 40px; height: 420px; z-index: 21; }
+.isoarrow i { position: absolute; left: 18px; top: 0; bottom: 0; width: 4px; background: linear-gradient(var(--emph), transparent); opacity: .6; }
+.isoarrow b { position: absolute; left: 2px; top: 0; width: 0; height: 0; border-left: 18px solid transparent; border-right: 18px solid transparent;
+              border-top: 30px solid var(--emph); filter: drop-shadow(0 0 10px var(--emph)); }
+
+/* timeline */
+.tline { position: absolute; left: 0; right: 0; top: 760px; height: 420px; z-index: 12; }
+.ttrack { position: absolute; left: 0; top: 0; height: 420px; width: 4000px; }
+.ttrack::before { content: ""; position: absolute; left: -2000px; right: -2000px; top: 250px; height: 3px; background: rgba(255,255,255,.55); }
+.tbar { position: absolute; top: 244px; height: 15px; border-radius: 8px; background: linear-gradient(90deg, var(--sacred), var(--emph));
+        box-shadow: 0 0 24px rgba(255,210,63,.7); }
+.tk { position: absolute; top: 238px; width: 2px; height: 26px; background: rgba(255,255,255,.5); }
+.tk.mj { top: 226px; height: 50px; background: #fff; }
+.tk em { position: absolute; top: 62px; left: 50%; transform: translateX(-50%); font: 600 30px "JetBrains Mono"; font-style: normal; color: rgba(255,255,255,.75); }
+.tmark { position: absolute; top: 0; width: 0; transform-origin: 0 250px; }
+.tmark s { position: absolute; left: -16px; top: 234px; width: 32px; height: 32px; border-radius: 50%; background: var(--emph);
+           box-shadow: 0 0 0 8px rgba(255,210,63,.25), 0 0 30px var(--emph); }
+.tmark b { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap;
+           font: 400 92px "Bebas Neue"; color: #fff; text-shadow: 0 4px 20px #000; top: 90px; }
+.tmark span { position: absolute; top: 190px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+              font: 600 26px "JetBrains Mono"; color: var(--emph); letter-spacing: .08em; }
+.tcount { position: absolute; top: 1210px; left: 0; right: 0; text-align: center; z-index: 21;
+          font: 400 110px "Bebas Neue"; color: var(--emph); text-shadow: 0 0 30px rgba(255,210,63,.5), 0 6px 14px #000; }
+
+/* workers */
+.crowd { position: absolute; inset: 0; width: 1080px; height: 1920px; transform-origin: 540px 700px; }
+.crowd .wk { fill: #c9b796; stroke: #c9b796; transform-box: fill-box; opacity: .8; }
+.bigstat { position: absolute; top: 760px; left: 0; right: 0; text-align: center; z-index: 21; }
+.bigstat b { display: block; font: 400 300px/1 "Bebas Neue"; color: #fff; text-shadow: 0 0 40px rgba(143,227,255,.6), 0 10px 30px #000; }
+.bigstat span { font: 800 44px "Montserrat"; letter-spacing: .3em; color: var(--subject); text-shadow: 0 4px 12px #000; }
+.bigstat.yrs { top: 900px; }
+.bigstat.yrs b { color: var(--emph); text-shadow: 0 0 40px rgba(255,210,63,.6), 0 10px 30px #000; }
+
+/* balance */
+.bal { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 12; }
+.bal .post { stroke: #d8c3a0; stroke-width: 14; stroke-linecap: round; fill: none; }
+.bal .beam { stroke: #f0dcb8; stroke-width: 16; stroke-linecap: round; }
+.bal .pivot { fill: var(--emph); }
+.bal .str { stroke: rgba(240,220,184,.7); stroke-width: 3; fill: none; }
+.bal .pan { fill: #c9a77a; stroke: #6b5338; stroke-width: 3; }
+.bal .blk rect { fill: #8d7a66; stroke: #2a211b; stroke-width: 3; }
+.bal .chis path { fill: #9aa3ab; } .bal .chis .tip { fill: #d9dee2; }
+.ballbl { position: absolute; top: 950px; width: 420px; text-align: center; z-index: 21;
+          font: 800 36px/1.15 "Montserrat"; color: #fff; text-shadow: 0 3px 10px #000; }
+.ballbl.L { left: 0; } .ballbl.R { right: 0; }
+.ballbl em { display: block; margin-top: 10px; font: 400 64px "Bebas Neue"; font-style: normal; }
+.ballbl.L em { color: #ff6b5e; } .ballbl.R em { color: var(--subject); }
+
+/* ctrl+z */
+.keycap { position: absolute; top: 1040px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 22px; z-index: 23; }
+.keycap kbd { font: 800 60px "Montserrat"; color: #222; background: linear-gradient(#fbfbfb, #d9d9d9); padding: 26px 38px; border-radius: 20px;
+              box-shadow: 0 16px 0 #8a8a8a, 0 24px 34px rgba(0,0,0,.7); display: inline-block; }
+.keycap .plus { font: 900 64px "Montserrat"; color: #fff; text-shadow: 0 4px 10px #000; }
+.kerr { position: absolute; top: 1240px; left: 0; right: 0; text-align: center; z-index: 24;
+        font: 400 88px "Bebas Neue"; color: #ff4a3d; letter-spacing: .04em;
+        text-shadow: 4px 0 0 rgba(0,255,255,.55), -4px 0 0 rgba(255,0,80,.7), 0 6px 18px #000; }
+.crack { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 22; }
+.crack path { fill: none; stroke: #fff; stroke-width: 5; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1;
+              filter: drop-shadow(0 0 8px rgba(255,255,255,.9)) drop-shadow(0 0 2px #000); }
+.bigstat::before { content: ""; position: absolute; left: 50%; top: 40%; width: 760px; height: 520px; transform: translate(-50%,-50%); z-index: -1;
+  background: radial-gradient(ellipse, rgba(5,8,7,.85) 0%, rgba(5,8,7,.6) 45%, transparent 70%); }
+.one { position: absolute; top: 520px; left: 0; right: 0; text-align: center; z-index: 21; transform-origin: 50% 40%; }
+.one svg { width: 300px; height: 390px; fill: #f3e2c4; stroke: #f3e2c4; filter: drop-shadow(0 0 30px rgba(143,227,255,.45)); }
+.one span { display: block; margin-top: 30px; font: 700 34px "JetBrains Mono"; color: var(--emph); letter-spacing: .06em; text-shadow: 0 2px 10px #000; }
