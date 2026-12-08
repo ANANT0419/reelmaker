@@ -31,6 +31,14 @@ SUBJECT_WORDS = {"TEMPLE", "CARVED", "ROCK", "KAILASA", "ELLORA", "SUBTRACTION",
                  "TONNES", "CUT", "CARVE", "REMOVING", "SIXTEEN", "MAHARASHTRA"}
 
 
+ICONS = {   # 100x100, stroke-drawn (pathLength=1 so they animate with dashoffset)
+    "blocks": '<rect class="draw" pathLength="1" x="8" y="56" width="40" height="26"/><rect class="draw" pathLength="1" x="52" y="56" width="40" height="26"/>'
+              '<rect class="draw" pathLength="1" x="30" y="26" width="40" height="26"/>',
+    "mortar": '<path class="draw" pathLength="1" d="M18 44 L82 44 L50 88 Z"/><path class="draw" pathLength="1" d="M50 44 L50 26 M42 26 L58 26 L58 10 L42 10 Z"/>',
+    "undo": '<path class="draw" pathLength="1" d="M30 38 A26 26 0 1 1 26 66"/><path class="draw" pathLength="1" d="M30 16 L30 40 L54 40"/>',
+}
+
+
 def norm(w: str) -> str:
     return re.sub(r"[^A-Za-z0-9']", "", w).upper()
 
@@ -122,7 +130,14 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.16}},{{scale:1.04,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             else:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.04}},{{scale:1.04+{0.016 * d:.3f},duration:{d:.3f},ease:"none"}},{s0:.3f});')
-            js.append(f'tl.fromTo("#{sid}bg",{{opacity:0.35}},{{opacity:1,duration:0.22,ease:"power2.out"}},{s0:.3f});')
+            if tpl != "evidence":
+                js.append(f'tl.fromTo("#{sid}bg",{{opacity:0.4,filter:"contrast(1.08) saturate(1.12) brightness(1.3) blur(12px)"}},'
+                          f'{{opacity:1,filter:"contrast(1.08) saturate(1.12) brightness(0.92) blur(0px)",duration:0.32,ease:"power2.out"}},{s0:.3f});')
+            else:
+                js.append(f'tl.fromTo("#{sid}bg",{{opacity:0.35}},{{opacity:1,duration:0.22,ease:"power2.out"}},{s0:.3f});')
+            if "boom" in sh.get("sfx", []):
+                layers.append(f'<div class="flash" id="{sid}fl"></div>')
+                js.append(f'tl.fromTo("#{sid}fl",{{opacity:0.55}},{{opacity:0,duration:0.45,ease:"power2.out"}},{s0:.3f});')
             layers.append('<div class="grade"></div>')
 
         # --- template-specific layers ---
@@ -174,8 +189,8 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             reveal_from = s0 + 0.35
             reveal_to = (s0 + d * 0.55) if tpl == "carve_diagram" else word_time(t, "CUT", s0 + d * 0.5) + 0.3
             layers.append(f'<div class="rock" id="{sid}rock"><svg width="1080" height="1920"><filter id="{sid}n">'
-                          f'<feTurbulence type="fractalNoise" baseFrequency="0.008 0.06" numOctaves="6" seed="{i + 3}"/>'
-                          f'<feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.47  0 0 0 0 0.40  0 0 0 1.6 -0.35"/></filter>'
+                          f'<feTurbulence type="fractalNoise" baseFrequency="0.022 0.03" numOctaves="5" seed="{i + 3}"/>'
+                          f'<feDiffuseLighting surfaceScale="4" lighting-color="#b3a593"><feDistantLight azimuth="235" elevation="50"/></feDiffuseLighting></filter>'
                           f'<rect width="1080" height="1920" filter="url(#{sid}n)"/></svg>'
                           + "".join(f'<div class="stratum" style="top:{y}px"></div>' for y in range(300, 1920, 230))
                           + '</div>')
@@ -202,9 +217,22 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
 
         if sh.get("chip"):
             layers.append(f'<div class="chip" id="{sid}chip">{html.escape(sh["chip"])}</div>')
-            js.append(f'tl.fromTo("#{sid}chip",{{opacity:0,y:20}},{{opacity:1,y:0,duration:0.4,ease:"power3.out"}},{s0 + 1.2:.3f});')
+            js.append(f'tl.fromTo("#{sid}chip",{{opacity:0,clipPath:"inset(0 100% 0 0)"}},{{opacity:1,clipPath:"inset(0 0% 0 0)",duration:0.7,ease:"steps(24)"}},{s0 + 1.2:.3f});')
 
-        if sh.get("stamps"):
+        if sh.get("icons"):
+            for k, (st, ic) in enumerate(zip(sh["stamps"], sh["icons"])):
+                key = norm(st.split()[-1])
+                at = word_time(t, key, s0 + 0.8 + k)
+                layers.append(f'<div class="icard" id="{sid}ic{k}" style="top:{600 + k * 230}px">'
+                              f'<svg viewBox="0 0 100 100">{ICONS[ic]}'
+                              f'<line class="strike" pathLength="1" x1="8" y1="92" x2="92" y2="8"/></svg>'
+                              f'<span>{html.escape(st)}</span></div>')
+                js.append(f'tl.fromTo("#{sid}ic{k}",{{opacity:0,x:120}},{{opacity:1,x:0,duration:0.35,ease:"power3.out"}},{at - 0.35:.3f});')
+                js.append(f'tl.fromTo("#{sid}ic{k} .draw",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.45,stagger:0.08,ease:"power2.out"}},{at - 0.3:.3f});')
+                js.append(f'tl.fromTo("#{sid}ic{k} .strike",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.22,ease:"power3.in"}},{at + 0.15:.3f});')
+                js.append(f'tl.to("#{sid}ic{k}",{{x:"+=8",duration:0.05,repeat:3,yoyo:true,ease:"none"}},{at + 0.37:.3f});')
+                js.append(f'tl.to("#{sid}ic{k} span",{{color:"#ff6b5e",duration:0.2}},{at + 0.3:.3f});')
+        elif sh.get("stamps"):
             for k, st in enumerate(sh["stamps"]):
                 key = norm(st.split()[-1])
                 at = word_time(t, key, s0 + 0.8 + k)
@@ -224,6 +252,8 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'(function(){{const o={{v:0}};const el=document.getElementById("{sid}num");'
                       f'tl.to(o,{{v:{c["to"]},duration:{end_at - start_at:.3f},ease:"power2.out",'
                       f'onUpdate:()=>{{el.textContent=Math.round(o.v/1000)*1000>=1000?Math.round(o.v).toLocaleString("en-US"):Math.round(o.v)}}}},{start_at:.3f});}})();')
+            js.append(f'tl.fromTo("#{sid}ring i",{{rotation:0}},{{rotation:(k)=>(k%2?-1:1)*(40+k*12),duration:{d:.3f},ease:"none"}},{s0:.3f});')
+            js.append(f'tl.fromTo("#{sid}num",{{scale:1}},{{scale:1.12,duration:0.15,yoyo:true,repeat:1,ease:"power2.out"}},{end_at:.3f});')
             js.append(f'tl.fromTo("#{sid}lbl",{{opacity:0}},{{opacity:1,duration:0.3}},{word_time(t, "ESTIMATE", s0 + 0.5):.3f});')
 
         if tpl == "evidence":
@@ -237,9 +267,12 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}hl",{{backgroundSize:"0% 100%"}},{{backgroundSize:"100% 100%",duration:0.6,ease:"power2.out"}},{hl_at - 0.2:.3f});')
             st_at = word_time(t, "WONDERING", s0 + d - 2.5)
             js.append(f'tl.fromTo("#{sid}stamp",{{opacity:0,scale:2.4}},{{opacity:1,scale:1,duration:0.22,ease:"power4.in"}},{st_at - 0.1:.3f});')
+            js.append(f'tl.to("#{sid}doc",{{x:"+=7",duration:0.05,repeat:3,yoyo:true,ease:"none"}},{st_at + 0.12:.3f});')
+            js.append(f'tl.fromTo("#{sid}doc",{{y:0}},{{y:-18,duration:{d:.3f},ease:"none"}},{s0 + 0.8:.3f});')
 
         if tpl == "end_question":
             layers.append(f'<div class="cta" id="{sid}cta">{html.escape(sh["cta"])}</div>')
+            js.append(f'tl.fromTo("#{sid}top .head",{{scale:1}},{{scale:1.05,duration:0.9,yoyo:true,repeat:3,ease:"sine.inOut"}},{s0 + 1.0:.3f});')
             js.append(f'tl.fromTo("#{sid}cta",{{opacity:0,y:20}},{{opacity:1,y:0,duration:0.5,ease:"power3.out"}},{s0 + 1.4:.3f});')
 
         # --- top block: kicker, then the glowing headline 0.5-1 s later ---
@@ -251,6 +284,8 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}top .kick",{{opacity:0,y:-14}},{{opacity:1,y:0,duration:0.35,ease:"power3.out"}},{s0 + 0.05:.3f});')
             head_at = s0 + min(0.85, max(0.5, d * 0.18))
             js.append(f'tl.fromTo("#{sid}top .head",{{opacity:0,scale:0.6}},{{opacity:1,scale:1,duration:0.5,ease:"back.out(2)"}},{head_at:.3f});')
+            js.append(f'tl.fromTo("#{sid}top",{{y:0}},{{y:-10,duration:{d:.3f},ease:"none"}},{s0:.3f});')
+            js.append(f'tl.fromTo("#{sid}top .head",{{"--glow":0}},{{"--glow":1,duration:0.35,yoyo:true,repeat:1,ease:"sine.inOut"}},{head_at + 0.45:.3f});')
 
         clips.append(clip(s0, d, 0, "".join(layers), cls="shot", style=f"z-index:{i + 1}"))
 
@@ -275,7 +310,17 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             cap_html.append(clip(ps, max(0.2, pe - ps), 2, f'<div class="cap" id="{cid}">{" ".join(spans)}</div>', cls="capclip"))
             js.append(f'tl.fromTo("#{cid}",{{scale:1.12,opacity:0}},{{scale:1,opacity:1,duration:0.12,ease:"power2.out"}},{ps:.3f});')
             for k, w in enumerate(page):
+                js.append(f'tl.fromTo("#{cid} .w:nth-child({k + 1})",{{scale:1.08}},{{scale:1,duration:0.18,ease:"power2.out"}},{w["s"]:.3f});')
                 js.append(f'tl.set("#{cid} .w:nth-child({k + 1})",{{className:"w {"subj" if norm(w["w"]) in SUBJECT_WORDS else "emph"} on"}},{w["s"]:.3f});')
+
+    import random
+    rnd = random.Random(int(ep["id"]))
+    motes = []
+    for k in range(34):
+        x, y, sz = rnd.uniform(0, 1080), rnd.uniform(200, 1900), rnd.uniform(3, 9)
+        motes.append(f'<b id="m{k}" style="left:{x:.0f}px;top:{y:.0f}px;width:{sz:.1f}px;height:{sz:.1f}px;opacity:{rnd.uniform(.15, .5):.2f}"></b>')
+        js.append(f'tl.fromTo("#m{k}",{{y:0,x:0}},{{y:-{rnd.uniform(160, 520):.0f},x:{rnd.uniform(-80, 80):.0f},duration:{T:.3f},ease:"none"}},0);')
+    cap_html.append(clip(0, T, 1, "".join(motes), cls="motes"))
 
     css = (ROOT / "reelmaker" / "templates" / "reel.css").read_text()
     for k, v in PALETTE.items():

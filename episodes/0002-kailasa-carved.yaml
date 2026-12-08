@@ -3,7 +3,7 @@ id: "0002"
 slug: kailasa-carved
 upload_title: "This Temple Was Never Built"
 voice: am_michael          # Kokoro; tone target: relaxed, amused (see CLAUDE.md)
-speed: 0.94
+speed: 1.04
 accent: subject            # emerald-mint is the reference's subject colour; ours is basalt gold
 hashtags: ["#Ellora", "#Kailasa", "#IndianHistory", "#Architecture", "#Heritage", "#Shorts"]
 
@@ -39,14 +39,14 @@ shots:
     say: "Cave sixteen. A temple called Kailasa."
     claims: [c1]
     template: place_title
-    image: front
+    image: chisel            # temple framed by the cliff arch
     title: {name: "KAILASA", sub: "CAVE 16 · ELLORA · INDIA"}
     sfx: [swell, boom]
   - id: who
     say: "Historians link it to a Rashtrakuta king, Krishna the First, sometime in the eighth century."
     claims: [c2]
     template: photo
-    image: chisel
+    image: front             # visitors looking up at the walls
     chip: "c. 756–773 CE · SCHOLARLY ATTRIBUTION"
     top: {kicker: "BUILT UNDER", head: "KRISHNA I", color: sacred}
     move: pan_left
@@ -56,6 +56,7 @@ shots:
     template: photo
     image: elephant
     stamps: ["NO BLOCKS", "NO MORTAR", "NO UNDO"]
+    icons: [blocks, mortar, undo]   # each icon draws on, then gets struck through
     top: {kicker: "HERE'S THE FUN PART", head: "NO UNDO", color: emph}
     move: push_in
   - id: tonnes
@@ -77,7 +78,7 @@ shots:
     say: "But honestly? The part that gets me is this."
     claims: [c5]
     template: photo
-    image: aerial
+    image: majestic          # dim corridor: the quiet beat before the payoff
     top: {kicker: "THE PART THAT", head: "GETS ME", color: pivot}
     move: push_in
     sfx: [boom]
@@ -85,7 +86,7 @@ shots:
     say: "Every pillar, every bridge, every elephant had to be planned before the first cut. Because the only tool they had was taking rock away."
     claims: [c5]
     template: carve_reveal          # solid rock layer erodes top-down to reveal the temple
-    image: majestic
+    image: aerial            # vertical: cliff walls + people for scale
     top: {kicker: "ONLY ONE TOOL", head: "SUBTRACTION", color: subject}
     sfx: [boom]
   - id: question
