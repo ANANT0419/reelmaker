@@ -1,0 +1,29 @@
+# Continuous mode (from Dec 9, 2026)
+
+The owner wants the pipeline to run around the clock: 10–20 researched scripts always waiting,
+batches of 5–7 reels built on the Mac, and every finished reel uploaded to YouTube as **private**
+straight away. The owner publishes them by hand in YouTube Studio; that is the review step.
+
+## How it runs
+| Part | What | Where |
+|---|---|---|
+| **Pipeline tick** | A scheduled Claude session (fresh each time, every 4 h; not created yet) runs the steps below. Scheduled task "reelmaker pipeline tick". | Claude cloud |
+| **Builds** | Push to a `render/<batch>` branch: scouts photos, then builds reels; videos go to `~/Desktop/reelmaker`. | Owner's Mac (self-hosted runner) |
+| **Upload** | `produce.yml` (lead chat, Dec 9): a push that makes an episode `status: ready` starts a run; it uploads **private** and chains to the next due one. The free YouTube quota allows about 6 uploads a day; a quota stop retries at the 2-hourly fallback. The Studio can hold one (`approved: false`). | GitHub Actions |
+
+## One tick (do as much as fits; never wait more than ~20 min on a run)
+Read `CLAUDE.md`, `docs/10-status.md`, this file's ledger, `docs/07-pipeline.md`, `docs/09-research-method.md`.
+1. **Finished builds → ready.** For each batch in the ledger at *building*: when its latest `render-check` run on the branch is done, fetch the branch and LOOK at each `review/<id>/sheet.jpg`. Wrong photo or broken text: fix the episode and push again. Good: tick the `checks:`, set `status: ready`, merge only `episodes/<id>*` and `review/<id>/` to `main`. It uploads private at the next slot.
+2. **Scouted → build.** For each batch at *scouting*: when the run is done, look at every contact sheet in `review/<id>/photos/` and fill `photos:` (real place = real photo of that place; every `photos_wanted` key needs an entry, or it scouts again). Merge `origin/main` into the branch first, commit, push: the Mac builds.
+3. **Buffer.** Count scripts not yet ready (drafts on `main` + batches in the ledger). If under 10, research a new batch of 5–7 (method: `docs/09-research-method.md`, leads: `research/leads-temples.md`, `python -m reelmaker.dots`; temple/religion "connection" reels do best). Commit the drafts to `main`, cut `render/<batch>` from `main` with `review/request.txt` listing them, push (it scouts).
+4. **Mac off?** If a `render-check` run has sat *queued* for over 30 min, the Mac is off or asleep: don't push more builds; say so in the ledger.
+5. Update the ledger below and 1–2 lines in `docs/10-status.md`. Commit and push to `main`.
+
+Rules: don't change render code (`reelmaker/compose.py`, `pieces.py`, templates, `style/`) in a tick; that is a module chat's job. Don't commit third-party videos. Next episode id = highest in `episodes/` + 1.
+Pausing: the owner can say "pause" to any chat (it disables the scheduled task), or hold a reel in the Studio.
+
+## Ledger
+| Batch | Branch | Episodes | Stage | Notes |
+|---|---|---|---|---|
+| Temples 1 | `render/temples` | 0012–0017 | ready, posting (Dec 9) | owner approved |
+| Temples 2 | `render/temples2` | 0018–0022 | scouting (Dec 9) | handled by the "temple batch 2" chat until it is built |
