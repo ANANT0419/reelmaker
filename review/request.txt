@@ -1,3 +1,14 @@
-# episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# Dec 9: re-render masters after the photo-module change (render fingerprint changed); same content
+0005-mammoths-pyramid
+0006-fax-1843
+0007-civil-war-pension
+0008-keiunkan-705
+0009-guillotine-1977
+0010-dodo-taj
+0011-samurai-telephone
+0012-ajanta-john-smith
+0013-angkor-notre-dame
+0014-sanchi-colosseum
+0015-brihadeeswarar-hastings
+0016-nalanda-oxford
+0017-abu-simbel-moved
