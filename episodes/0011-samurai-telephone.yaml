@@ -15,7 +15,6 @@ description: |
 photos_wanted:
   armour: {q: "samurai armor museum", need: "full samurai armour (museum photo), portrait-friendly"}
   saigo: {q: "Saigo Takamori statue Ueno", need: "the Saigō Takamori statue in Ueno Park, Tokyo"}
-  shiroyama: {q: "Shiroyama Kagoshima", need: "Shiroyama hill / Kagoshima view with Sakurajima"}
   telephone: {q: "Bell telephone 1876", need: "an early Bell telephone (museum photo)"}
 photos:
   armour: "File:Samurai mask & armor Sieboldhuis.jpg"
