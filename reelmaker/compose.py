@@ -214,7 +214,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
 
         if tpl == "place_title":
             name = sh["title"]["name"]
-            letters = "".join(f'<span class="ltr">{c}</span>' for c in name)
+            letters = "".join(f'<span class="ltr">{c}</span>' if c != " " else '<span class="ltr" style="width:.4em">&nbsp;</span>' for c in name)
             layers.append('<div class="brackets"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>')
             layers.append(f'<div class="place" id="{sid}place"><div class="pname" style="font-size:{min(150, int(1000 / (len(name) * 0.86)))}px">{letters}</div>'
                           f'<div class="psub">{html.escape(sh["title"]["sub"])}</div></div>')

@@ -238,7 +238,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .sclbl.a { top: 120px; } .sclbl.m { bottom: 110px; }
 .scring { position: absolute; left: 160px; top: 420px; width: 760px; height: 760px; border-radius: 50%; z-index: 13;
           border: 18px solid #1c2a36; box-shadow: 0 0 0 4px var(--subject), 0 20px 60px rgba(0,0,0,.8), inset 0 0 40px rgba(0,0,0,.8); }
-.fmlbl { position: absolute; top: 760px; left: 0; right: 0; text-align: center; z-index: 21; font: 400 70px "Bebas Neue"; color: var(--emph);
+.fmlbl { position: absolute; top: 650px; left: 0; right: 0; text-align: center; z-index: 21; font: 400 70px "Bebas Neue"; color: var(--emph);
          text-shadow: 0 4px 14px #000; }
 /* impact */
 .ball { position: absolute; width: 80px; height: 80px; border-radius: 50%; z-index: 22;
@@ -254,7 +254,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .sect .silt { fill: #8a6a45; opacity: .93; transform-origin: 50% 100%; transform-box: fill-box; }
 .sect .man { fill: #fff; }
 .sclbl2 { position: absolute; z-index: 21; font: 700 28px "JetBrains Mono"; color: rgba(255,255,255,.85); letter-spacing: .1em; }
-.gauge { position: absolute; right: 70px; z-index: 21; font: 400 110px "Bebas Neue"; color: var(--subject); text-shadow: 0 4px 14px #000; }
+.gauge { position: absolute; left: 90px; z-index: 21; font: 400 110px "Bebas Neue"; color: var(--subject); text-shadow: 0 4px 14px #000; }
 .schem { position: absolute; top: 1330px; left: 0; right: 0; text-align: center; z-index: 21; font: 600 22px "JetBrains Mono"; color: rgba(255,255,255,.5); letter-spacing: .14em; }
 /* invert */
 .inv { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 12; }

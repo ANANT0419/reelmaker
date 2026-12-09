@@ -79,10 +79,12 @@ def timeline(sid, s0, d, at, sh):
     """Year ruler. Start on Kailasa; the camera races ~400 years to Notre-Dame
     while a gold bar and a year counter run alongside."""
     c = sh["timeline"]
-    y0, y1, PX = c["from"], c["to"], 7.0
+    y0, y1 = c["from"], c["to"]
+    PX = max(7.0, 520 / max(1, c["marks"][-1][0] - c["marks"][0][0]))   # keep the marks ≥ 520 px apart
     ticks = []
-    for y in range(y0 - y0 % 20, y1 + 1, 20):
-        major = y % 100 == 0
+    step = 20 if PX < 10 else 10
+    for y in range(y0 - y0 % step, y1 + 1, step):
+        major = y % (100 if PX < 10 else 20) == 0
         ticks.append(f'<i class="tk{" mj" if major else ""}" style="left:{(y - y0) * PX:.0f}px">'
                      + (f'<em>{y}</em>' if major else '') + '</i>')
     marks = "".join(
@@ -97,17 +99,17 @@ def timeline(sid, s0, d, at, sh):
     t_hit = at(sh.get("timeline_hit", "STARTED"), t_go + 1.6)
     js = [f"""
 (function(){{
-  const PX={PX}, Y0={y0}, F={first};
+  const PX={PX}, Y0={y0}, F={first}, L={last};
   const trk=document.getElementById("{sid}trk"), bar=document.getElementById("{sid}bar"), cnt=document.getElementById("{sid}cnt");
-  const cam={{y:F+28}};
+  const o={{p:0}};
   function draw(){{
-    trk.style.transform="translateX("+(540-(cam.y-Y0)*PX).toFixed(1)+"px)";
-    const head=Math.max(F,cam.y+30);
+    const head=F+o.p*(L-F), sx=270+o.p*540;              // the moving year sweeps from the left third to the right third
+    trk.style.transform="translateX("+(sx-(head-Y0)*PX).toFixed(1)+"px)";
     bar.style.left=((F-Y0)*PX)+"px"; bar.style.width=((head-F)*PX).toFixed(1)+"px";
-    cnt.textContent="+"+Math.max(0,Math.round(head-F))+" YEARS";
+    cnt.textContent="+"+Math.round(head-F)+" YEARS";
   }}
   draw();
-  tl.to(cam,{{y:{last - 30},duration:{max(0.8, t_hit - t_go):.3f},ease:"power2.inOut",onUpdate:draw}},{t_go:.3f});
+  tl.to(o,{{p:1,duration:{max(0.8, t_hit - t_go):.3f},ease:"power2.inOut",onUpdate:draw}},{t_go:.3f});
   tl.call(()=>{{cnt.textContent={json.dumps(c["span"])};}},null,{t_hit + 0.05:.3f});
 }})();""",
           f'tl.fromTo("#{sid}m0",{{opacity:0,scale:0.5}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(2)"}},{s0 + 0.2:.3f});',
@@ -328,7 +330,7 @@ def section(sid, s0, d, at, sh):
     """Side cross-section of a stepwell: 7 stepped levels down to a tank and a deep well.
     mode 'dive': a figure walks down while a depth gauge counts. mode 'silt': a flood fills it."""
     c = sh["section"]
-    G, PX = 520, 20          # ground y, px per metre (vertical exaggeration noted on screen)
+    G, PX = 480, 24          # ground y, px per metre (vertical exaggeration noted on screen)
     X0, X1 = 80, 840          # entrance (east) to well (west)
     steps, x = [], X0
     lv = [0, 3, 6.5, 10, 13.5, 17, 20, 23]          # level depths (m), schematic
@@ -353,7 +355,7 @@ def section(sid, s0, d, at, sh):
               f'</svg>',
               f'<div class="sclbl2" style="top:{G - 60}px;left:60px">ENTRANCE</div>',
               f'<div class="sclbl2" style="top:{G - 60}px;left:820px">WELL</div>',
-              f'<div class="gauge" id="{sid}gg" style="top:{G + 30 * PX + 30}px">0 M</div>',
+              f'<div class="gauge" id="{sid}gg" style="top:{G + 22 * PX}px">0 M</div>',
               f'<div class="schem">SCHEMATIC · NOT TO SCALE</div>']
     js = [f'tl.fromTo("#{sid}sv",{{opacity:0,y:40}},{{opacity:1,y:0,duration:0.45,ease:"power3.out"}},{s0:.3f});',
           f'tl.fromTo("#{sid}stage .steps",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:1.0,ease:"power2.inOut"}},{s0 + 0.15:.3f});']
