@@ -24,7 +24,11 @@ The switch is the repo variable `REVIEW_RUNNER`:
    ./config.sh --url https://github.com/ANANT0419/reelmaker --token <the token GitHub shows> --labels reelmaker-mac
    ```
    Press Enter for the other questions.
-3. Start it at every login, in the background:
+3. Tell the runner where to keep tools (actions/setup-node etc. otherwise try `/Users/runner`), then
+   start it at every login, in the background:
+   ```bash
+   printf 'AGENT_TOOLSDIRECTORY=%s\nRUNNER_TOOL_CACHE=%s\n' "$PWD/_work/_tool" "$PWD/_work/_tool" >> .env
+   ```
    ```bash
    ./svc.sh install && ./svc.sh start
    ```
@@ -33,7 +37,8 @@ The switch is the repo variable `REVIEW_RUNNER`:
 5. Power: **System Settings → Battery → Options**: turn on "Prevent automatic sleeping on power adapter
    when the display is off". Renders are long; plug in while one runs.
 
-The first build on the Mac downloads Python 3.12, Node, the voice model, the Whisper model and Chromium
+Python comes from a venv in `~/.reelmaker/venv`, made once from the Mac's `python3.12` (actions/setup-python
+cannot install on a self-hosted Mac). The first build on the Mac downloads Python 3.12, Node, the voice model, the Whisper model and Chromium
 (~1 GB, once). Later builds start in about a minute. Everything stays under `~/actions-runner/_work`,
 `~/.reelmaker` (models and photos) and `~/.cache`; nothing else on the Mac is touched.
 

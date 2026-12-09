@@ -40,9 +40,17 @@ jobs:
           mkdir -p ~/.reelmaker/bin ~/.reelmaker/models ~/.reelmaker/work models
           echo /opt/homebrew/bin >> "$GITHUB_PATH"; echo ~/.reelmaker/bin >> "$GITHUB_PATH"
           PATH=/opt/homebrew/bin:$PATH command -v gh >/dev/null || { echo "::error::gh missing on the Mac: brew install gh"; exit 1; }
+          # Python: actions/setup-python can't install on a self-hosted Mac (it writes to /Users/runner), so a
+          # venv kept in ~/.reelmaker/venv, made once from the Mac's python3.12 (or uv's)
+          if [ ! -x ~/.reelmaker/venv/bin/python ]; then
+            if command -v python3.12 >/dev/null; then python3.12 -m venv ~/.reelmaker/venv
+            else ~/.local/bin/uv venv --seed --python 3.12 ~/.reelmaker/venv; fi
+          fi
+          echo ~/.reelmaker/venv/bin >> "$GITHUB_PATH"   # added last = first on PATH
           for f in ~/.reelmaker/models/*; do [ -f "$f" ] && ln -f "$f" models/ || true; done
           rsync -a ~/.reelmaker/work/ work/
-      - uses: actions/setup-python@v5
+      - if: runner.os != 'macOS'
+        uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: "${{ runner.environment == 'github-hosted' && 'pip' || '' }}" }
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
