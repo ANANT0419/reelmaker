@@ -45,7 +45,7 @@ shots:
     template: piece
     piece: timeline
     image: lindisfarne
-    timeline: {from: 690, to: 810, marks: [[705, "KEIUNKAN OPENS", "705 CE"], [793, "VIKINGS RAID LINDISFARNE", "793 CE"]], span: "88 YEARS OLD"}
+    timeline: {from: 690, to: 810, marks: [[705, "KEIUNKAN", "OPENS · 705 CE"], [793, "VIKING RAID", "LINDISFARNE · 793"]], span: "88 YEARS OLD"}
     top: {kicker: "ALREADY", head: "88 YEARS OLD", color: sacred}
     timeline_go: VIKINGS
     timeline_hit: ENGLAND

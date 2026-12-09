@@ -62,14 +62,16 @@ shots:
   - id: where
     say: "They hung on here. Wrangel Island, off Arctic Siberia."
     claims: [c3]
-    template: map_zoom
-    map: {lat: 71.24, lon: 179.4, label: "WRANGEL ISLAND", pins: []}
+    template: photo
+    image: wrangel
+    stamps: ["71°N · ARCTIC SIBERIA"]
+    move: push_in
     top: {kicker: "ARCTIC OCEAN", head: "WRANGEL ISLAND", color: subject}
   - id: cut
     say: "Rising seas cut the island off after the Ice Age, and a small herd just kept going."
     claims: [c3]
     template: photo
-    image: wrangel
+    image: mammoth
     top: {kicker: "CUT OFF BY THE SEA", head: "THE LAST HERD", color: subject}
     move: pull_out
     hits: [{at: CUT, fx: whoosh}]
