@@ -25,7 +25,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 # these never change the video; anything else under reelmaker/ (new files too) is in the fingerprint
-NOT_RENDER = {f"reelmaker/{n}.py" for n in ("master", "posting", "upload", "review", "dots", "score")}
+NOT_RENDER = {f"reelmaker/{n}.py" for n in ("master", "posting", "upload", "review", "dots", "score", "scout")}
 
 
 def fingerprint(ep_path: Path) -> str:

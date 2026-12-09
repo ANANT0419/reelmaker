@@ -9,7 +9,7 @@ rewritten without touching the others as long as it reads and writes the same fi
 |---|---|---|---|---|---|---|
 | 1 | **Ideas** | Finds "connect the dots" leads | `reelmaker/dots.py`, `research/anchors.yaml`, `research/leads-*.md`, `topics/requests.yaml` | anchors, owner requests | lead lists | 2 |
 | 2 | **Research & script** | Facts with two sources, labelled; the narration | `docs/09-research-method.md`, `episodes/NNNN-*.yaml` (`claims`, `shots.say`, `checks`) | leads, web sources | episode YAML (`status: draft`) | 3, 5, 6 |
-| 3 | **Photos** | Finds, picks and downloads licensed images | `reelmaker/photos.py`, `reelmaker/commons.py`, `review/<id>/photos/` | `photos_wanted` | candidate sheets; `photos:` refs; `work/<id>/img/` + credits | 6, 9 (credits in description) |
+| 3 | **Photos** | Finds, picks and downloads licensed images | `reelmaker/photos.py` (download), `reelmaker/sources.py` (museums, LoC, Openverse, Wikidata), `reelmaker/scout.py` (ranked sheets; outside the fingerprint), `reelmaker/commons.py`, `review/<id>/photos/` | `photos_wanted` | candidate sheets; `photos:` refs; `work/<id>/img/` + credits | 6, 9 (credits in description) |
 | 4 | **Maps** | Satellite zoom layers | `reelmaker/maptiles.py` | `map` in YAML | `work/<id>/map/` | 6 |
 | 5 | **Voice** | Narration and exact word times | `reelmaker/voice.py`, `reelmaker/narrate.py`, `models/` | `shots.say`, voice, speed | `work/<id>/voice.wav`, `timeline.json` | 6, 7 |
 | 6 | **Visuals** | Templates and set-pieces as HyperFrames HTML | `reelmaker/compose.py`, `reelmaker/pieces.py`, `reelmaker/templates/reel.css`, `style/stylesheet.yaml`, `assets/fonts` | YAML, timeline, images | composition | 8 |
@@ -32,7 +32,7 @@ Legacy: `reelmaker/render.py` (v0 ffmpeg Ken Burns) is superseded by module 6/8;
 - Each module should be runnable alone on one episode (most are: `python -m reelmaker.<module> episodes/…`).
 
 ## Weakest module now: Photos (module 3). Upgrade plan
-Problems seen in the temple batch: keyword search returns off-topic images (fish for "Lake Nasser", stupas
+**Status (Dec 9): steps 1-4 built** (`scout.py`, `sources.py`); CLIP installs itself on the Mac at the first scouting run. Openverse images are often only 1024 px tall (Flickr's mid size), so they rank below big Commons photos. Problems seen in the temple batch: keyword search returns off-topic images (fish for "Lake Nasser", stupas
 from Nepal for "Nalanda cells"), no historic photos (Abu Simbel's 1960s move), and picking from sheets
 by hand takes most of the review time. Plan, in order:
 1. **Exact subject first.** Look up the place on Wikidata (`P18` image, `P373` Commons category) and search

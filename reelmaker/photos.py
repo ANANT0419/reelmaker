@@ -5,8 +5,9 @@ An episode's `photos:` maps a name to a reference:
   "flickr:53412345"   Flickr photo id, CC BY / BY-SA / CC0 / PD only     (FLICKR_API_KEY)
   "pexels:1234567"    Pexels photo id, Pexels licence                    (PEXELS_API_KEY)
   "unsplash:AbC123"   Unsplash photo id, Unsplash licence                (UNSPLASH_ACCESS_KEY)
+  "met:…", "loc:…", "openverse:…"   museums, archives, Openverse: see reelmaker/sources.py
 
-Search across all of them, largest first, while scripting:
+Search across all of them, largest first, while scripting (picking sheets: reelmaker/scout.py):
   python -m reelmaker.photos search "rani ki vav stepwell" [--min-height 1900]
 
 Rules: real places get real photos of that exact place; check each pick before it goes
@@ -23,7 +24,7 @@ from pathlib import Path
 
 import requests
 
-from reelmaker import commons
+from reelmaker import commons, sources
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -156,6 +157,7 @@ SOURCES = {  # name: (env key or None, search, item)
     "flickr": ("FLICKR_API_KEY", flickr_search, flickr_item),
     "pexels": ("PEXELS_API_KEY", pexels_search, pexels_item),
     "unsplash": ("UNSPLASH_ACCESS_KEY", unsplash_search, unsplash_item),
+    **sources.SOURCES,
 }
 
 
@@ -164,7 +166,7 @@ def fetch(ref: str, dest: Path) -> dict:
     src, _, pid = ref.partition(":")
     if src in SOURCES and src != "commons":
         key = SOURCES[src][0]
-        if not _key(key):
+        if key and not _key(key):
             raise RuntimeError(f"{ref}: needs {key} (a free key; see docs/07-pipeline.md)")
         item = SOURCES[src][2](pid)
         r = _get(item["url"], timeout=120)
@@ -201,57 +203,16 @@ def search(q: str, min_height: int = 0, enough: int = 4) -> list[dict]:
     return sorted(out, key=lambda r: -min(r["height"], r["width"] * 1920 / 1080))
 
 
-def scout(ep_path: Path, per: int = 8) -> Path:
-    """For each photos_wanted entry not yet in photos:, search every platform and write a
-    contact sheet + list to review/<id>/photos/ so a person (or Claude) can pick by eye."""
-    import yaml
-    from PIL import Image, ImageDraw, ImageFont
-    ep = yaml.safe_load(ep_path.read_text())
-    out = ROOT / "review" / ep["id"] / "photos"
-    out.mkdir(parents=True, exist_ok=True)
-    md = [f"# Photo candidates for {ep['id']}-{ep['slug']}", ""]
-    for name, want in (ep.get("photos_wanted") or {}).items():
-        if name in (ep.get("photos") or {}):
-            continue
-        rows = [r for r in search(want["q"]) if r.get("thumb")][:per]
-        md += [f"## {name}: {want.get('need', '')}", f"query: `{want['q']}`", ""]
-        tiles = []
-        for k, r in enumerate(rows):
-            md.append(f"{k + 1}. `{r['ref']}` {r['width']}x{r['height']} · {r['license']} · {r['author'][:40]} · {r['page']}")
-            try:
-                resp = _get(r["thumb"], timeout=60)
-                if resp.status_code != 200 or not resp.headers.get("content-type", "").startswith("image/"):
-                    raise RuntimeError(f"HTTP {resp.status_code} {resp.headers.get('content-type', '')}")
-                im = Image.open(__import__("io").BytesIO(resp.content)).convert("RGB")
-                im.thumbnail((300, 400))
-                tile = Image.new("RGB", (300, 430), (20, 20, 24))
-                tile.paste(im, ((300 - im.width) // 2, (400 - im.height) // 2))
-                ImageDraw.Draw(tile).text((6, 408), f"{k + 1} {r['source']} {r['width']}x{r['height']}", fill=(255, 220, 120),
-                                          font=ImageFont.load_default())
-                tiles.append(tile)
-            except Exception as e:
-                md.append(f"   (thumbnail failed: {e})")
-            time.sleep(4 if r["source"] == "commons" else 1)
-        if tiles:
-            sheet = Image.new("RGB", (300 * min(4, len(tiles)), 430 * ((len(tiles) + 3) // 4)), (0, 0, 0))
-            for k, tile in enumerate(tiles):
-                sheet.paste(tile, (300 * (k % 4), 430 * (k // 4)))
-            sheet.save(out / f"{name}.jpg", quality=82)
-            md.append(f"\n![{name}]({name}.jpg)")
-        md.append("")
-    (out / "README.md").write_text("\n".join(md))
-    return out
-
-
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["search", "scout"])
     ap.add_argument("query", nargs="+", help="search words, or an episode YAML for scout")
     ap.add_argument("--min-height", type=int, default=0)
     a = ap.parse_args()
-    if a.cmd == "scout":
+    if a.cmd == "scout":   # moved to reelmaker/scout.py (outside the render fingerprint)
+        from reelmaker import scout
         for q in a.query:
-            print("candidates:", scout(Path(q)))
+            print("candidates:", scout.scout(Path(q)))
         raise SystemExit
     for r in search(" ".join(a.query), a.min_height):
         print(f"{r['width']:>5}x{r['height']:<5} {r['source']:8} {r['license'][:16]:16} {r['ref'][:48]:48} {r['title'][:50]}")
