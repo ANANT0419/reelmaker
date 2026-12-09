@@ -17,7 +17,11 @@ photos_wanted:
   saigo: {q: "Saigo Takamori statue Ueno", need: "the Saigō Takamori statue in Ueno Park, Tokyo"}
   shiroyama: {q: "Shiroyama Kagoshima", need: "Shiroyama hill / Kagoshima view with Sakurajima"}
   telephone: {q: "Bell telephone 1876", need: "an early Bell telephone (museum photo)"}
-photos: {}
+photos:
+  armour: "File:Samurai mask & armor Sieboldhuis.jpg"
+  saigo: "File:Statue of Saigo Takamori in Ueno Park.jpg"
+  shiroyama: "File:Shiroyama (Shiroyamacho, Kagoshima) VLux5 hdsr 12.jpg"
+  telephone: "File:Bell liquid telephone transmitter 1876.png"
 
 claims:
   - {id: c1, status: fact, text: "Bell's telephone patent (US 174,465) was granted on 7 March 1876.", sources: ["https://www.britannica.com/biography/Alexander-Graham-Bell", "https://en.wikipedia.org/wiki/Invention_of_the_telephone"]}

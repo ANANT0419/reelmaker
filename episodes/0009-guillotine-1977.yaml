@@ -17,7 +17,11 @@ photos_wanted:
   blade: {q: "guillotine blade", need: "close-up of the blade or the frame top"}
   marseille: {q: "Baumettes prison Marseille", need: "Baumettes prison exterior, or Marseille old port at night as a fallback"}
   cinema: {q: "1977 cinema marquee", need: "a 1970s cinema or film projector, no Star Wars stills (copyright)"}
-photos: {}
+photos:
+  guillotine: "File:French era guillotine, Hoa Lo Prison Museum, Hanoi (2) (37608437105).jpg"
+  blade: "File:Guillotine blade, France Wellcome L0057368.jpg"
+  marseille: "File:Prison-les-Baumettes-2-Marseille.jpg"
+  cinema: "File:Orpheum Theatre, Main Street and Beale Street, Memphis, TN (53700623255).jpg"
 
 claims:
   - {id: c1, status: fact, text: "Hamida Djandoubi was executed by guillotine at Baumettes Prison, Marseille, on 10 September 1977: France's last execution.", sources: ["https://en.wikipedia.org/wiki/Hamida_Djandoubi", "https://www.history.com/this-day-in-history/september-10/the-guillotine-falls-silent", "https://www.upi.com/Archives/1977/09/10/One-legged-farmhand-dies-on-guillotine/1581567968420/"]}

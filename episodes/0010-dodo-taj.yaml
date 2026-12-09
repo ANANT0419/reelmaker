@@ -17,7 +17,11 @@ photos_wanted:
   dodo2: {q: "Raphus cucullatus painting", need: "17th-century dodo painting (Savery etc., public domain)"}
   taj: {q: "Taj Mahal", need: "the Taj Mahal front, portrait-friendly, great light"}
   mauritius: {q: "Mauritius forest coast", need: "Mauritius landscape: forest or coast"}
-photos: {}
+photos:
+  dodo: "File:Dodo skeleton.jpg"
+  dodo2: "File:Model of a dodo (Raphus cucullatus), Lee Kong Chian Natural History Museum, Singapore - 20150808.jpg"
+  taj: "File:20191204 Taj Mahal Agra 0647 6556.jpg"
+  mauritius: "File:ISS021-E-19487 - View of Mauritius.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The Taj Mahal complex was completed c. 1653 (mausoleum c. 1643).", sources: ["https://www.britannica.com/topic/Taj-Mahal", "https://whc.unesco.org/en/list/252/"]}
