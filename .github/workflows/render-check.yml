@@ -146,12 +146,12 @@ jobs:
         with:
           path: work/*/img
           key: photos-${{ github.run_id }}
-      - name: copy the videos to ~/Movies/reelmaker on the Mac (for the owner to watch)
+      - name: copy the videos to ~/Desktop/reelmaker on the Mac (for the owner to watch)
         continue-on-error: true
         if: always() && runner.os == 'macOS'
         run: |
-          mkdir -p ~/Movies/reelmaker
-          for v in out/*/upload.mp4; do [ -f "$v" ] && cp "$v" ~/Movies/reelmaker/"$(basename "$(dirname "$v")")".mp4 || true; done
+          mkdir -p ~/Desktop/reelmaker
+          for v in out/*/upload.mp4; do [ -f "$v" ] && cp "$v" ~/Desktop/reelmaker/"$(basename "$(dirname "$v")")".mp4 || true; done
       - name: keep photos on the Mac
         continue-on-error: true
         if: always() && runner.os == 'macOS'
