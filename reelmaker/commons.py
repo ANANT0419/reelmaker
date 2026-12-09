@@ -49,6 +49,23 @@ def _thumb(url: str, width: int, want: int = 1920) -> str:
     return f"{head.replace('/commons/', '/commons/thumb/')}/{name}/{want}px-{name}"
 
 
+STEPS = (960, 1280, 1920, 3840)   # Wikimedia's standard thumbnail widths (pre-rendered, cheapest to serve)
+
+
+def sized_url(url: str, width: int, height: int, frame_h: int = 2200) -> str:
+    """Smallest standard thumbnail that still fills a 1080x1920 frame (plus ~15% for push-ins).
+
+    The frame is portrait, so a landscape photo needs its *height* >= frame_h:
+    asking by width alone (old 960/1920) left wide photos upscaled 1.5-2x."""
+    if not width or not height:
+        return _thumb(url, width, 1920)
+    need = max(1080 * 1.15, frame_h * width / height)
+    for w in STEPS:
+        if w >= need:
+            return _thumb(url, width, w)   # returns the original if it is smaller than w
+    return url.split("?", 1)[0]
+
+
 def search(query: str, limit: int = 20, min_width: int = 1200) -> list[dict]:
     params = {
         "action": "query", "format": "json", "generator": "search",
@@ -111,7 +128,7 @@ def by_title(title: str) -> dict:
     return {
         "title": p["title"],
         "url": ii["url"].split("?", 1)[0],
-        "fallback_url": _thumb(ii["url"], ii.get("width", 0), want=1920),
+        "fallback_url": sized_url(ii["url"], ii.get("width", 0), ii.get("height", 0)),
         "bytes": ii.get("size", 0),
         "page": ii.get("descriptionurl"),
         "author": _strip(meta.get("Artist", {}).get("value", "unknown")),
