@@ -75,6 +75,7 @@ jobs:
         env:
           EP: ${{ inputs.episode }}
           UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
         run: |
           set -- --next
           if [ -n "$EP" ]; then set -- "$EP"; fi

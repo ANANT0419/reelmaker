@@ -155,7 +155,7 @@ def main() -> None:
     ap.add_argument("episode", type=Path)
     ap.add_argument("--youtube", action="store_true")
     ap.add_argument("--instagram", action="store_true")
-    ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
+    ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
     a = ap.parse_args()
     ep = yaml.safe_load(a.episode.read_text())
     out = ROOT / "out" / f"{ep['id']}-{ep['slug']}"

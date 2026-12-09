@@ -6,6 +6,7 @@
 Queue: an episode is queued when its YAML has `status: ready` and its id is not in episodes/published.json.
 Steps are skipped when their output already exists, so a failed run can be resumed.
 """
+import os
 import argparse
 import json
 import subprocess
@@ -115,7 +116,7 @@ if __name__ == "__main__":
     ap.add_argument("episode", nargs="?", type=Path)
     ap.add_argument("--next", action="store_true", help="take the next queued episode")
     ap.add_argument("--upload", action="store_true", help="upload to YouTube and Instagram, then mark published")
-    ap.add_argument("--privacy", default="public")
+    ap.add_argument("--privacy", default=os.environ.get("YT_PRIVACY") or "private")
     a = ap.parse_args()
     path = next_episode() if a.next else a.episode
     if path is None:
