@@ -185,6 +185,40 @@ def ig_upload(video: Path, caption: str) -> str:
 
 
 # ---------- main ----------
+def yt_schedule(ids: list[str]) -> None:
+    """Give already-uploaded private videos a public time, 45 min apart, after anything already scheduled.
+    Skips videos that are already public or already scheduled. Records publish_at in episodes/uploads/<id>.json."""
+    tok = yt_token()
+    hdr = {"Authorization": f"Bearer {tok}"}
+    for i in ids:
+        log_path = ROOT / "episodes" / "uploads" / f"{i}.json"
+        log = json.loads(log_path.read_text()) if log_path.exists() else {}
+        yt = log.get("youtube") or {}
+        if not yt.get("id"):
+            print(f"{i}: no YouTube upload recorded, skipped"); continue
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                         params={"part": "status", "id": yt["id"]}).json()
+        if not r.get("items"):
+            print(f"{i}: video {yt['id']} not found, skipped"); continue
+        st = r["items"][0]["status"]
+        if st.get("privacyStatus") != "private" or st.get("publishAt"):
+            print(f"{i}: already {st.get('privacyStatus')} {st.get('publishAt') or ''}, left alone"); continue
+        at = next_publish_at()
+        keep = {k: st[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        body = {"id": yt["id"], "status": {**keep, "privacyStatus": "private", "publishAt": at}}
+        u = requests.put("https://www.googleapis.com/youtube/v3/videos?part=status", headers=hdr, json=body, timeout=30)
+        if not u.ok:
+            print(f"{i}: YouTube refused: {u.status_code} {u.text[:300]}"); continue
+        got = u.json().get("status", {}).get("publishAt")
+        if not got:
+            print(f"{i}: YouTube did not keep the public time (unaudited API project?); publish by hand"); continue
+        yt["publish_at"] = got
+        log["youtube"] = yt
+        log_path.write_text(json.dumps(log, indent=1))
+        print(f"{i}: goes public at {got} (UTC)")
+
+
 def main() -> None:
     if len(sys.argv) > 1 and sys.argv[1] == "auth-youtube":
         return yt_auth()
