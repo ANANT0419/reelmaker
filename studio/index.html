@@ -36,6 +36,7 @@ nav button[aria-selected=true]{color:var(--accent);font-weight:700}
 .chip.due{background:#16402f;color:var(--accent)}
 .chip.scheduled{background:#3a3016;color:var(--gold)}
 .chip.held{background:#2a2a2a;color:#bbb}
+.chip.posting{background:#3a2f12;color:#ffd166}
 .chip.published{background:#1b3346;color:var(--blue)}
 .chip.fact{color:var(--accent)} .chip.tradition{color:var(--gold)} .chip.estimate{color:var(--blue)} .chip.contested{color:var(--red)}
 .thumbs{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
@@ -158,8 +159,12 @@ const dispatch = (workflow, inputs) => gh(`/repos/${REPO}/actions/workflows/${wo
 let DATA = null;
 async function loadAll(){
   const files = (await listDir("episodes")).filter(f => /^\d{4}-[a-z0-9-]+\.yaml$/.test(f.name)).map(f => f.name).sort();
-  const [published, settingsDir, uploadsDir, reviewDir] = await Promise.all([
-    readJSON("episodes/published.json", []), listDir("episodes/settings"), listDir("episodes/uploads"), listDir("review")]);
+  const [published, settingsDir, uploadsDir, reviewDir, runs] = await Promise.all([
+    readJSON("episodes/published.json", []), listDir("episodes/settings"), listDir("episodes/uploads"), listDir("review"),
+    gh(`/repos/${REPO}/actions/workflows/produce.yml/runs?per_page=20`).catch(() => null)]);
+  // a post that is running right now ("post episodes/0004-x.yaml"): its card shows "posting", with no Post button
+  const posting = new Set(((runs && runs.workflow_runs) || []).filter(x => x.status !== "completed")
+    .map(x => (String(x.display_title || "").match(/episodes\/(\d{4})-/) || [])[1]).filter(Boolean));
   const settingsNames = new Set(settingsDir.map(f => f.name)), uploadNames = new Set(uploadsDir.map(f => f.name));
   const reviewIds = new Set(reviewDir.filter(f => f.type === "dir").map(f => f.name));
   const eps = await Promise.all(files.map(async name => {
@@ -167,7 +172,8 @@ async function loadAll(){
     const id = String(y.id || name.slice(0,4));
     const s = settingsNames.has(id + ".json") ? await readJSON(`episodes/settings/${id}.json`, {}) : {};
     const up = uploadNames.has(id + ".json") ? await readJSON(`episodes/uploads/${id}.json`, {}) : {};
-    return {name, slug: name.replace(/\.yaml$/,""), id, y, s, up, hasReview: reviewIds.has(id), published: published.includes(id)};
+    return {name, slug: name.replace(/\.yaml$/,""), id, y, s, up, hasReview: reviewIds.has(id), posting: posting.has(id),
+            published: published.includes(id) || (Object.keys(up).length > 0 && (Array.isArray(s.platforms) ? s.platforms : ["youtube"]).every(p => p in up))};
   }));
   DATA = {eps};
 }
@@ -178,6 +184,7 @@ function settingsOf(ep){
 }
 function stateOf(ep){
   if (ep.published) return "published";
+  if (ep.posting) return "posting";
   if (ep.y.status !== "ready") return "draft";
   const s = settingsOf(ep);
   if (!s.approved || !s.platforms.length) return "held";
@@ -237,7 +244,8 @@ function episodeCard(ep){
       h("div",{}, ...(c.sources||[]).map(u => { const url = String(u).split(" ")[0]; return h("div",{}, safeLink(url, String(u))); }))));
   }
   card.append(claims);
-  if (ep.y.status === "ready") card.append(editor(ep, s), actions(ep));
+  if (ep.posting) card.append(h("p",{class:"hint"},"Posting now (render + upload, about 30 minutes). It moves to History when done."));
+  else if (ep.y.status === "ready") card.append(editor(ep, s), actions(ep));
   else card.append(h("p",{class:"hint"},"Draft: the script isn't marked ready yet, so it can't be scheduled or posted."));
   return card;
 }

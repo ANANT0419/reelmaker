@@ -118,6 +118,10 @@ if __name__ == "__main__":
     if path is None:
         print("nothing due: no approved, ready episode whose publish time has passed")
         sys.exit(0)
+    if a.upload and not a.next and PUBLISHED.exists():   # "Post now" on something already out: don't render it again
+        if yaml.safe_load(path.read_text())["id"] in json.loads(PUBLISHED.read_text()):
+            print(f"{path.name} is already published; nothing to do")
+            sys.exit(0)
     print("episode:", path.name, flush=True)
     video = produce(path)
     print("video:", video)

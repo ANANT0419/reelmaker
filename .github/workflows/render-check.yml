@@ -94,3 +94,10 @@ jobs:
           git config user.name reelmaker-bot && git config user.email noreply@example.com
           [ -d review ] && git add review episodes/*-upload.md || true
           git diff --cached --quiet || (git commit -m "review sheets [skip ci]" && git pull --rebase -X theirs -q && git push)
+          # builds on render/* branches: copy the sheets to main too, so the Studio shows them
+          if [[ "$GITHUB_REF_NAME" == render/* ]] && ls -d review/0*/ >/dev/null 2>&1; then
+            rm -rf "$RUNNER_TEMP/rv" && cp -r review "$RUNNER_TEMP/rv"
+            git fetch -q origin main && git checkout -q -B studio-copy origin/main
+            for d in "$RUNNER_TEMP"/rv/0*/; do rm -rf "review/$(basename "$d")"; cp -r "$d" review/; done
+            git add review/0* && (git diff --cached --quiet || (git commit -qm "review sheets from $GITHUB_REF_NAME [skip ci]" && git push -q origin HEAD:main))
+          fi
