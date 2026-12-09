@@ -22,6 +22,8 @@ from pathlib import Path
 import requests
 import yaml
 
+from reelmaker import posting
+
 ROOT = Path(__file__).resolve().parent.parent
 YT_SCOPE = "https://www.googleapis.com/auth/youtube"   # device-flow alternative to the OAuth Playground route in docs/07
 # graph.facebook.com (Facebook Login for Business, IG account linked to a Page) documents resumable Reels uploads;
@@ -44,6 +46,14 @@ def texts(ep: dict) -> dict:
     title = sec["Title"].strip()
     body = sec["Caption (Instagram) / description (YouTube)"].strip()
     credits = sec.get("Credits (paste in description)", "").strip()
+    # overrides set in the Studio dashboard
+    s = posting.load(ep["id"])
+    if s.get("title"):
+        title = str(s["title"]).strip()
+    if s.get("caption") or s.get("hashtags"):
+        cap = str(s.get("caption") or ep.get("description", "")).strip()
+        tags = s.get("hashtags") or ep.get("hashtags", [])
+        body = (cap + "\n\n" + " ".join(tags)).strip()
     return {"yt_title": (title + " #Shorts")[:100],
             "yt_desc": (body + "\n\n" + credits)[:4900],
             "ig_caption": (body + "\n\nPhoto credits and sources: see the YouTube version or ask in the comments.")[:2150]}
@@ -172,13 +182,20 @@ def main() -> None:
     if a.instagram and not have("IG_USER_ID", "IG_TOKEN"):
         print("Instagram: skipped (secrets not set)"); a.instagram = False
     if a.youtube and "youtube" not in log:
-        vid = yt_upload(video, tx["yt_title"], tx["yt_desc"], [h.lstrip("#") for h in ep.get("hashtags", [])], a.privacy)
+        tags = posting.load(ep["id"]).get("hashtags") or ep.get("hashtags", [])
+        vid = yt_upload(video, tx["yt_title"], tx["yt_desc"], [h.lstrip("#") for h in tags], a.privacy)
         log["youtube"] = {"id": vid, "url": f"https://youtube.com/shorts/{vid}", "at": time.time()}
         log_path.write_text(json.dumps(log, indent=1))
         print("YouTube:", log["youtube"]["url"])
     if a.instagram and "instagram" not in log:
         mid = ig_upload(video, tx["ig_caption"])
         log["instagram"] = {"id": mid, "at": time.time()}
+        try:   # a link for the dashboard's history; the post is already live if this fails
+            link = requests.get(f"{IG_API}/{mid}", timeout=30, params={"fields": "permalink", "access_token": env("IG_TOKEN")}).json()
+            if link.get("permalink"):
+                log["instagram"]["url"] = link["permalink"]
+        except requests.RequestException:
+            pass
         log_path.write_text(json.dumps(log, indent=1))
         print("Instagram media id:", mid)
 

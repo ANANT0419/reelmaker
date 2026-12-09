@@ -1,14 +1,22 @@
 # Push episode files to a branch named render/<anything>: this builds them with real photos
 # (no upload) and commits contact sheets to review/<id>/ on that same branch.
+# Or run it on demand (Studio "Make review", or the Actions tab) for one episode: the sheets are
+# committed to the branch it ran on (main from the Studio).
 name: render-check
+run-name: ${{ inputs.episode && format('review {0}', inputs.episode) || '' }}
 
 on:
   push:
     branches: ["render/**"]
     paths: ["episodes/*.yaml", "review/request.txt", "reelmaker/**", ".github/workflows/render-check.yml"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode to build, e.g. 0003-iron-pillar"
+        required: true
 
 permissions: { contents: write }
-concurrency: { group: "render-${{ github.ref }}", cancel-in-progress: true }
+concurrency: { group: "render-${{ github.ref }}-${{ inputs.episode }}", cancel-in-progress: true }
 
 jobs:
   build:
@@ -33,10 +41,17 @@ jobs:
           key: models-v1
       - run: bash scripts/get-models.sh
       - name: build requested episodes
+        env: { EP_INPUT: "${{ inputs.episode }}" }
         run: |
           set -o pipefail
           mkdir -p review
-          for ep in $(grep -v '^#' review/request.txt); do
+          if [ -n "$EP_INPUT" ]; then
+            case "$EP_INPUT" in *[!A-Za-z0-9-]*) echo "bad episode name"; exit 1;; esac
+            list="$EP_INPUT"
+          else
+            list=$(grep -v '^#' review/request.txt)
+          fi
+          for ep in $list; do
             python -m reelmaker.produce "episodes/$ep.yaml" 2>&1 | grep -v "hf-progress" | tee -a review/build.log
             python -m reelmaker.review "episodes/$ep.yaml" 2>&1 | tee -a review/build.log
           done

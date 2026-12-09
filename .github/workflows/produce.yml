@@ -1,12 +1,13 @@
-# Build the next queued episode and post it to YouTube Shorts and Instagram Reels.
-# Runs on a schedule and on demand (Actions tab, "Run workflow"). No Claude tokens are used here:
+# Build the next due episode and post it to YouTube Shorts and Instagram Reels.
+# Runs on a schedule and on demand (Studio "Post now", or the Actions tab). No Claude tokens are used here:
 # scripts are written ahead of time (see docs/07-pipeline.md); this only renders and uploads.
+# Due = approved in the Studio (episodes/settings/<id>.json) and its publish time has passed.
 name: produce
+run-name: ${{ inputs.episode && format('post {0}', inputs.episode) || 'scheduled slot' }}
 
 on:
   schedule:
-    - cron: "41 6 * * *"     # 12:11 IST
-    - cron: "23 13 * * *"    # 18:53 IST
+    - cron: "33 2-16/2 * * *"   # posting slots: 08:03, 10:03, ... 22:03 IST (every 2 h)
   workflow_dispatch:
     inputs:
       episode:
@@ -21,7 +22,29 @@ concurrency: { group: produce, cancel-in-progress: false }
 permissions: { contents: write }
 
 jobs:
+  # Cheap check (no installs): is anything due? Scheduled runs with nothing due stop here.
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.plan.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "episodes\nreelmaker/posting.py\nreelmaker/__init__.py", sparse-checkout-cone-mode: false }
+      - id: plan
+        env:
+          HAS_SECRETS: ${{ secrets.YT_REFRESH_TOKEN != '' || secrets.IG_TOKEN != '' }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$HAS_SECRETS" != "true" ]; then echo "No upload secrets yet: skipping."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 -m reelmaker.posting list
+          due=$(python3 -m reelmaker.posting next)
+          echo "due: ${due:-nothing}"
+          if [ -n "$due" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+
   produce:
+    needs: plan
+    if: needs.plan.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
@@ -36,30 +59,16 @@ jobs:
       FB_APP_ID: ${{ secrets.FB_APP_ID }}
       FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
     steps:
-      - name: gate (scheduled runs need at least one platform's secrets)
-        id: gate
-        run: |
-          if [ "${{ github.event_name }}" != "schedule" ] || [ -n "$YT_REFRESH_TOKEN" ] || [ -n "$IG_TOKEN" ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "No upload secrets yet: skipping this scheduled run."; echo "go=false" >> "$GITHUB_OUTPUT"
-          fi
       - uses: actions/checkout@v4
-        if: steps.gate.outputs.go == 'true'
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.go == 'true'
         with: { python-version: "3.12", cache: pip }
       - uses: actions/setup-node@v4
-        if: steps.gate.outputs.go == 'true'
         with: { node-version: "22" }
       - name: system packages
-        if: steps.gate.outputs.go == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
       - name: python packages
-        if: steps.gate.outputs.go == 'true'
         run: pip install -q -r requirements.txt faster-whisper
       - name: cache models
-        if: steps.gate.outputs.go == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -68,21 +77,18 @@ jobs:
             ~/.cache/puppeteer
             ~/.npm
           key: models-v1
-      - if: steps.gate.outputs.go == 'true'
-        run: bash scripts/get-models.sh
+      - run: bash scripts/get-models.sh
       - name: produce
-        if: steps.gate.outputs.go == 'true'
         env:
           EP: ${{ inputs.episode }}
           UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
-          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
         run: |
           set -- --next
           if [ -n "$EP" ]; then set -- "$EP"; fi
           if [ "$UPLOAD" = "true" ]; then set -- "$@" --upload; fi
           python -m reelmaker.produce "$@"
       - name: keep the video (14 days)
-        if: always() && steps.gate.outputs.go == 'true'
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: reel-${{ github.run_number }}
@@ -91,7 +97,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
       - name: record what was published
-        if: always() && steps.gate.outputs.go == 'true'
+        if: always()
         run: |
           git config user.name reelmaker-bot
           git config user.email noreply@example.com
