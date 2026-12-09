@@ -7,6 +7,7 @@ Secrets come from environment variables (GitHub Actions secrets in automation):
 Commands:
   python -m reelmaker.upload auth-youtube               one-time device-code login, prints YT_REFRESH_TOKEN
   python -m reelmaker.upload refresh-instagram          extends the 60-day IG token, prints the new one
+  python -m reelmaker.upload schedule ID [ID ...]        already-uploaded private videos: go public 45 min apart
   python -m reelmaker.upload EPISODE.yaml [--youtube] [--instagram] [--privacy private|unlisted|public]
 
 Each successful upload is recorded in episodes/uploads/<id>.json so a rerun never double-posts.
@@ -189,6 +190,8 @@ def main() -> None:
         return yt_auth()
     if len(sys.argv) > 1 and sys.argv[1] == "refresh-instagram":
         return ig_refresh()
+    if len(sys.argv) > 1 and sys.argv[1] == "schedule":
+        return yt_schedule(sys.argv[2:])
     ap = argparse.ArgumentParser()
     ap.add_argument("episode", type=Path)
     ap.add_argument("--youtube", action="store_true")

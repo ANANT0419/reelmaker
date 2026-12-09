@@ -1,0 +1,33 @@
+# Give already-uploaded private YouTube videos a public time, 45 min apart (reelmaker/upload.py schedule).
+# New uploads get one automatically; this is for reels posted before that, or ones YouTube left unscheduled.
+name: schedule-public
+on:
+  workflow_dispatch:
+    inputs:
+      episodes: {description: "episode ids, space separated (e.g. 0012 0013)", required: true}
+permissions:
+  contents: write
+concurrency: {group: produce, cancel-in-progress: false}
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: pip install -q pyyaml requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EPS: ${{ inputs.episodes }}
+        run: |
+          for ep in $EPS; do case "$ep" in *[!0-9]*) echo "bad id $ep"; exit 1;; esac; done
+          python -m reelmaker.upload schedule $EPS
+      - name: record
+        run: |
+          git config user.name "reelmaker-bot"; git config user.email "reelmaker-bot@users.noreply.github.com"
+          git add episodes/uploads
+          git diff --cached --quiet && exit 0
+          git commit -m "record scheduled public times"
+          for n in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
