@@ -1,7 +1,7 @@
 # Episode 0013: the largest religious monument was built as a Hindu temple, outside India, before Notre-Dame began (dot: older than)
 id: "0013"
 slug: angkor-notre-dame
-status: draft
+status: ready
 upload_title: "The World's Biggest Hindu Temple Isn't in India"
 voice: am_michael
 speed: 1.16
@@ -31,7 +31,7 @@ claims:
   - {id: c4, status: fact, text: "Notre-Dame de Paris's cornerstone was laid in 1163.", sources: ["https://en.wikipedia.org/wiki/Notre-Dame_de_Paris", "https://www.britannica.com/topic/Notre-Dame-de-Paris"]}
   - {id: c5, status: fact, text: "From the late 13th century Angkor Wat gradually became Buddhist and remains an active centre of Buddhist worship.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths"]}
   - {id: c6, status: fact, text: "Angkor Wat appears on the national flag of Cambodia.", sources: ["https://en.wikipedia.org/wiki/Flag_of_Cambodia", "https://en.wikipedia.org/wiki/Angkor_Wat"]}
-checks: []   # researched 2026-12-09
+checks: []   # done 2026-12-09: claims sourced (two per hook number); owner watched the full render and approved it
 
 shots:
   - id: hook

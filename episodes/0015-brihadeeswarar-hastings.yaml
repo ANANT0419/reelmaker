@@ -1,7 +1,7 @@
 # Episode 0015: Brihadeeswarar was finished 56 years before the Battle of Hastings, and is still a working temple (dot: older than / still running)
 id: "0015"
 slug: brihadeeswarar-hastings
-status: draft
+status: ready
 upload_title: "Finished 56 Years Before the Battle of Hastings"
 voice: am_michael
 speed: 1.16
@@ -31,7 +31,7 @@ claims:
   - {id: c3, status: fact, text: "Its granite vimana tower is one of the tallest in South India.", sources: ["https://en.wikipedia.org/wiki/Brihadisvara_Temple", "https://tamilnadutourism.tn.gov.in/destinations/brihadeeswara-temple"]}
   - {id: c4, status: estimate, text: "The square granite block at the top is said to weigh about 80 tons (7.77 m side).", sources: ["https://en.wikipedia.org/wiki/Brihadisvara_Temple"]}
   - {id: c5, status: fact, text: "It is part of UNESCO's Great Living Chola Temples and remains an active Shiva temple.", sources: ["https://en.wikipedia.org/wiki/Great_Living_Chola_Temples", "https://tamilnadutourism.tn.gov.in/destinations/brihadeeswara-temple"]}
-checks: []   # researched 2026-12-09
+checks: []   # done 2026-12-09: claims sourced (two per hook number); owner watched the full render and approved it
 
 shots:
   - id: hook

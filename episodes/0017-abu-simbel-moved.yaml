@@ -1,7 +1,7 @@
 # Episode 0017: Abu Simbel was cut into 1,000+ blocks and moved up a hill, and the sun still finds the sanctuary (ahead of its time / second beat)
 id: "0017"
 slug: abu-simbel-moved
-status: draft
+status: ready
 upload_title: "They Cut This Temple Into Blocks and Moved It Up a Hill"
 voice: am_michael
 speed: 1.16
@@ -31,7 +31,7 @@ claims:
   - {id: c3, status: fact, text: "The Great Temple was rebuilt 65 m higher and 208 m further inland.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://www.nationalgeographic.com/history/world-history-magazine/article/egyptian-temples-excavation-abu-simbel"]}
   - {id: c4, status: fact, text: "It was oriented so the rising sun still reaches the inner sanctum twice a year (about 22 Feb and 22 Oct); reassembly tolerance was ±5 mm.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://www.britannica.com/place/Abu-Simbel"]}
   - {id: c5, status: estimate, text: "The temples were built for Ramesses II in the 13th century BCE, over 3,000 years ago.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://www.britannica.com/place/Abu-Simbel"]}
-checks: []   # researched 2026-12-09
+checks: []   # done 2026-12-09: claims sourced (two per hook number); owner watched the full render and approved it
 
 shots:
   - id: hook

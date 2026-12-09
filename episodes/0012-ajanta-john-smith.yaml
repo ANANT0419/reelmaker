@@ -1,7 +1,7 @@
 # Episode 0012: a tiger hunter found Ajanta in 1819 and signed a painted Buddha (dot: living link / myth-flip)
 id: "0012"
 slug: ajanta-john-smith
-status: draft
+status: ready
 upload_title: "He Found These Caves and Signed a 1,000-Year-Old Painting"
 voice: am_michael
 speed: 1.16
@@ -31,7 +31,7 @@ claims:
   - {id: c3, status: estimate, text: "Cave 10 was carved around the 1st century BCE (Spink); its oldest paintings date to about 100 BCE (Kramrisch).", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves", "https://www.britannica.com/place/Ajanta-Caves"]}
   - {id: c4, status: estimate, text: "The standing Buddhas painted on Cave 10's pillars were added in the 5th century CE (Spink), so over 1,300 years old in 1819.", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves"]}
   - {id: c5, status: fact, text: "The caves were already well known to locals; a local shepherd boy guided Smith to Cave 10.", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves", "https://livehistoryindia.com/story/monuments/how-ajanta-caves-were-rediscovered"]}
-checks: []   # researched 2026-12-09 (Wikipedia citing Spink 2007/2009, Cohen 2006, Kramrisch 1994; Live History India)
+checks: []   # done 2026-12-09: claims sourced (two per hook number); owner watched the full render and approved it
 
 shots:
   - id: hook

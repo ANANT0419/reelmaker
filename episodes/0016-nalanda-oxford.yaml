@@ -1,7 +1,7 @@
 # Episode 0016: Nalanda was ~670 years old when Oxford began teaching (dot: older than)
 id: "0016"
 slug: nalanda-oxford
-status: draft
+status: ready
 upload_title: "This Indian University Was 670 Years Old When Oxford Began"
 voice: am_michael
 speed: 1.16
@@ -31,7 +31,7 @@ claims:
   - {id: c3, status: fact, text: "Its library was a key source of the Sanskrit texts carried to East Asia by pilgrims like Xuanzang, who also studied there.", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara", "https://www.britannica.com/biography/Xuanzang"]}
   - {id: c4, status: estimate, text: "It operated for almost a thousand years, from 427 to around 1400 CE.", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara"]}
   - {id: c5, status: contested, text: "It was raided around 1200 (Bakhtiyar Khalji) but kept operating for decades or longer after.", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara"]}
-checks: []   # researched 2026-12-09; avoid 'first university in the world' (popular claim, not consensus)
+checks: []   # done 2026-12-09: claims sourced (two per hook number); owner watched the full render and approved it
 
 shots:
   - id: hook

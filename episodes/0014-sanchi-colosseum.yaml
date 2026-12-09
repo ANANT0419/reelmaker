@@ -1,7 +1,7 @@
 # Episode 0014: Sanchi's Great Stupa was ~330 years old when the Colosseum opened (dot: older than)
 id: "0014"
 slug: sanchi-colosseum
-status: draft
+status: ready
 upload_title: "This Was Already 300 Years Old When the Colosseum Opened"
 voice: am_michael
 speed: 1.16
@@ -29,7 +29,7 @@ claims:
   - {id: c3, status: fact, text: "The Colosseum was inaugurated in 80 CE under Titus.", sources: ["https://en.wikipedia.org/wiki/Colosseum", "https://www.britannica.com/topic/Colosseum"]}
   - {id: c4, status: fact, text: "The four carved gateways (toranas) were added in the 1st century BCE.", sources: ["https://en.wikipedia.org/wiki/Sanchi_Stupa", "https://www.britannica.com/place/Great-Stupa-Buddhist-monument-Sanchi-India"]}
   - {id: c5, status: fact, text: "With the decline of Buddhism the site fell into disuse and was overgrown; General Taylor of the Bengal Cavalry recorded a visit in 1818.", sources: ["https://en.wikipedia.org/wiki/Sanchi_Stupa"]}
-checks: []   # researched 2026-12-09
+checks: []   # done 2026-12-09: claims sourced (two per hook number); owner watched the full render and approved it
 
 shots:
   - id: hook
