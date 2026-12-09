@@ -9,7 +9,7 @@ straight away. The owner publishes them by hand in YouTube Studio; that is the r
 |---|---|---|
 | **Pipeline tick** | A scheduled Claude session (fresh each time, every 4 h; not created yet) runs the steps below. Scheduled task "reelmaker pipeline tick". | Claude cloud |
 | **Builds** | Push to a `render/<batch>` branch: scouts photos, then builds reels; videos go to `~/Desktop/reelmaker`. | Owner's Mac (self-hosted runner) |
-| **Upload** | `produce.yml` (lead chat, Dec 9): a push that makes an episode `status: ready` starts a run; it uploads **private** and chains to the next due one. The free YouTube quota allows about 6 uploads a day; a quota stop retries at the 2-hourly fallback. The Studio can hold one (`approved: false`). | GitHub Actions |
+| **Upload** | `produce.yml` (lead chat, Dec 9): a push that makes an episode `status: ready` starts a run; it uploads **private** and chains to the next due one. The free YouTube quota allows about 6 uploads a day; a quota stop retries at the 2-hourly fallback. The Studio can hold one (`approved: false`). Each upload is also scheduled to go public 45 min after the previous one (`publishAt`, owner via lead chat Dec 9; `YT_PUBLISH_GAP_MIN=0` turns it off; unaudited API projects may keep it private anyway), so a `ready` reel may go public without the owner watching it: keep the checks strict. | GitHub Actions |
 
 ## One tick (do as much as fits; never wait more than ~20 min on a run)
 Read `CLAUDE.md`, `docs/10-status.md`, this file's ledger, `docs/07-pipeline.md`, `docs/09-research-method.md`.
