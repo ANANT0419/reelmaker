@@ -12,10 +12,16 @@ from pathlib import Path
 
 import time
 
+import os
+
 import requests
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "reelmaker/0.1 (open-source short-video research tool)"}
+# Wikimedia's User-Agent policy asks for a way to contact the operator; unidentified
+# clients (especially from cloud IPs) get 429s. Set WIKIMEDIA_CONTACT (repo variable)
+# to a URL or email the owner is happy to share.
+_contact = os.environ.get("WIKIMEDIA_CONTACT", "").strip()
+UA = {"User-Agent": f"reelmaker/0.2 ({_contact + '; ' if _contact else ''}short-video research tool) python-requests"}
 OK_LICENSES = re.compile(r"^(cc0|cc[ -]by([ -]sa)?|public domain|pd)", re.I)
 
 
@@ -72,14 +78,15 @@ def search(query: str, limit: int = 20, min_width: int = 1200) -> list[dict]:
 
 def download(item: dict, dest: Path) -> Path:
     dest.parent.mkdir(parents=True, exist_ok=True)
-    urls = [item["url"]] if item.get("bytes", 0) < 80_000_000 else []
-    urls.append(item.get("fallback_url") or item["url"])
-    for u in urls:
+    # Prefer a standard-size thumbnail (cached at the edge, cheap for Wikimedia), then the original.
+    urls = [u for u in (item.get("fallback_url"), item["url"]) if u]
+    for u in dict.fromkeys(urls):
         for i in range(5):
             r = requests.get(u, headers=UA, timeout=120)
             if r.status_code != 429:
                 break
-            time.sleep(min(20 * 2 ** i, 180))
+            wait = r.headers.get("Retry-After", "")
+            time.sleep(int(wait) if wait.isdigit() and int(wait) < 600 else min(30 * 2 ** i, 300))
         if r.ok:
             break
     r.raise_for_status()
@@ -104,7 +111,7 @@ def by_title(title: str) -> dict:
     return {
         "title": p["title"],
         "url": ii["url"].split("?", 1)[0],
-        "fallback_url": _thumb(ii["url"], ii.get("width", 0), want=960),
+        "fallback_url": _thumb(ii["url"], ii.get("width", 0), want=1920),
         "bytes": ii.get("size", 0),
         "page": ii.get("descriptionurl"),
         "author": _strip(meta.get("Artist", {}).get("value", "unknown")),

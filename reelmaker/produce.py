@@ -38,7 +38,7 @@ def fetch_photos(ep: dict) -> None:
         commons.download(item, dst)
         (img / f"{name}.json").write_text(json.dumps({k: item.get(k) for k in ("title", "page", "author", "license", "url")}, indent=1))
         print(f"  photo {name}: {item.get('author')} · {item.get('license')}", flush=True)
-        time.sleep(1)   # be polite to Wikimedia
+        time.sleep(3)   # be polite to Wikimedia
 
 
 def build_map(ep: dict) -> None:

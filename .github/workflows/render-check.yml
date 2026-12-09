@@ -22,7 +22,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    env: { DO_NOT_TRACK: "1", HYPERFRAMES_TELEMETRY: "0" }
+    env: { DO_NOT_TRACK: "1", HYPERFRAMES_TELEMETRY: "0", WIKIMEDIA_CONTACT: "${{ vars.WIKIMEDIA_CONTACT }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,6 +40,12 @@ jobs:
             ~/.npm
           key: models-v1
       - run: bash scripts/get-models.sh
+      - name: cache photos (each Commons photo is fetched once)
+        uses: actions/cache@v4
+        with:
+          path: work/*/img
+          key: photos-${{ github.run_id }}
+          restore-keys: photos-
       - name: build requested episodes
         env: { EP_INPUT: "${{ inputs.episode }}" }
         run: |
