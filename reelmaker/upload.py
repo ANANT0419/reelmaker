@@ -89,7 +89,7 @@ def yt_token() -> str:
     return t["access_token"]
 
 
-GAP_MIN = int(os.environ.get("YT_PUBLISH_GAP_MIN") or 0)   # owner, Dec 9 night: stay private, no public schedule (they publish by hand); 45 = go public 45 min apart
+GAP_MIN = int(os.environ.get("YT_PUBLISH_GAP_MIN") or 45)   # owner, Dec 9 (confirmed that night): go public 45 min apart; 0 = don't schedule
 
 
 def next_publish_at() -> str | None:

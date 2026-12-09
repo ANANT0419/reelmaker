@@ -2,7 +2,7 @@
 
 The owner wants the pipeline to run around the clock: 10–20 researched scripts always waiting,
 batches of 5–7 reels built on the Mac, and every finished reel uploaded to YouTube as **private**
-straight away. **Private only (owner, Dec 9 night; replaces the earlier auto-public):** uploads stay private with no public schedule (`YT_PUBLISH_GAP_MIN` now defaults to 0); the owner publishes by hand. Keep the checks strict anyway: when in doubt, leave a reel as draft and say why. (The YouTube token has only the upload scope, so a schedule can't be removed by API; `schedule-public` with `action: unschedule` works once the token has the full `youtube` scope.)
+straight away. **Auto-public (owner decision, Dec 9, confirmed that night):** each upload is scheduled to go public 45 min after the previous one (`reelmaker/upload.py`, `publishAt`). The owner reviews after publishing and takes down anything wrong, so the tick's own checks (every sheet, every claim sourced) are the last gate before the public channel: when in doubt, leave a reel as draft and say why. (`schedule-public` with `action: unschedule` can remove a schedule once the YouTube token has the full `youtube` scope; today it has only the upload scope.)
 
 ## How it runs
 | Part | What | Where |
