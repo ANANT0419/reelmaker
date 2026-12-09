@@ -26,5 +26,8 @@ An automated pipeline for original, well-researched, non-cringe YouTube Shorts a
 - Keep updates short and plain.
 - Don't commit third-party videos (copyright); keep them local or in scratch.
 
+## Pipeline (current)
+`docs/07-pipeline.md` is the source of truth: research → `episodes/NNNN-slug.yaml` (`status: ready`) → `python -m reelmaker.produce --next --upload` (GitHub Actions `produce.yml`, scheduled). Set-pieces live in `reelmaker/pieces.py`; review renders by pushing to a `render/*` branch (sheets come back in `review/`). Renders are 60 fps; animate transforms only (never `top`/`left`/letter-spacing), and use eased or keyframed motion, not 0.04 s yoyo shakes.
+
 ## Code (v0, superseded in style)
 `reelmaker/` builds a short from `episodes/*.yaml`: Commons photos, Kokoro voice, ffmpeg Ken Burns and ASS captions. Run `scripts/get-models.sh` once for the voice model.
