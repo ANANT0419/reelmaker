@@ -1,9 +1,11 @@
 """One command from episode YAML to an uploaded reel.
 
   python -m reelmaker.produce episodes/0003-x.yaml            build only (photos, map, voice, music, render)
-  python -m reelmaker.produce --next --upload                 take the next queued episode, build, upload, mark published
+  python -m reelmaker.produce --next --upload                 take the next due episode, build, upload, mark published
 
-Queue: an episode is queued when its YAML has `status: ready` and its id is not in episodes/published.json.
+Queue (reelmaker/posting.py): an episode is due when its YAML has `status: ready`, its id is not in
+episodes/published.json, and episodes/settings/<id>.json says approved, with at least one platform,
+and a publish_at that has passed (or none). Platforms, privacy and text overrides come from that file.
 Steps are skipped when their output already exists, so a failed run can be resumed.
 """
 import argparse
@@ -102,12 +104,8 @@ def produce(ep_path: Path) -> Path:
 
 
 def next_episode() -> Path | None:
-    done = set(json.loads(PUBLISHED.read_text())) if PUBLISHED.exists() else set()
-    for p in sorted((ROOT / "episodes").glob("[0-9][0-9][0-9][0-9]-*.yaml")):
-        ep = yaml.safe_load(p.read_text())
-        if ep.get("status") == "ready" and ep["id"] not in done:
-            return p
-    return None
+    from reelmaker import posting
+    return posting.next_due()
 
 
 if __name__ == "__main__":
@@ -115,18 +113,23 @@ if __name__ == "__main__":
     ap.add_argument("episode", nargs="?", type=Path)
     ap.add_argument("--next", action="store_true", help="take the next queued episode")
     ap.add_argument("--upload", action="store_true", help="upload to YouTube and Instagram, then mark published")
-    ap.add_argument("--privacy", default="public")
+    ap.add_argument("--privacy", choices=["private", "unlisted", "public"], help="override the episode's setting")
     a = ap.parse_args()
     path = next_episode() if a.next else a.episode
     if path is None:
-        print("queue empty: no episode with status: ready left")
+        print("nothing due: no approved, ready episode whose publish time has passed")
         sys.exit(0)
     print("episode:", path.name, flush=True)
     video = produce(path)
     print("video:", video)
     if a.upload:
-        run("reelmaker.upload", str(path), "--youtube", "--instagram", "--privacy", a.privacy)
+        from reelmaker import posting
         ep = yaml.safe_load(path.read_text())
+        s = posting.load(ep["id"])
+        if not s["platforms"]:
+            print("no platforms selected for this episode; nothing to upload")
+            sys.exit(0)
+        run("reelmaker.upload", str(path), *[f"--{p}" for p in s["platforms"]], "--privacy", a.privacy or s["privacy"])
         log = ROOT / "episodes" / "uploads" / f"{ep['id']}.json"
         if not log.exists() or not json.loads(log.read_text()):
             print("nothing was uploaded (no secrets?); the episode stays in the queue")

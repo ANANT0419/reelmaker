@@ -11,13 +11,16 @@
   8. RECORD                   produce.py            episodes/published.json, episodes/uploads/
 ```
 
-Only step 1 uses Claude. Steps 2–8 are one command, run on GitHub Actions on a schedule:
+Only step 1 uses Claude. Steps 2–8 are one command, run on GitHub Actions at posting slots (08:03–22:03 IST, every 2 h):
 
     python -m reelmaker.produce --next --upload
+
+`--next` takes only **due** episodes: `status: ready`, approved in the Studio (`episodes/settings/<id>.json`) and past their publish time. Platforms, privacy and text overrides also come from that file. The owner controls all of this from the phone dashboard: see `docs/08-studio.md`.
 
 ## Step 1: what a script session does (Claude)
 
 Per topic, in one sitting:
+0. **Read `topics/requests.yaml`** (requests from the Studio) and script those first; set each one's `status: done` with `episodes: [ids]`.
 1. **Pick topics** with a real "wait, what?" fact and good free photos. Niche: lost engineering, ancient science, places that shouldn't exist.
 2. **Research from sources**, not memory. Wikipedia (raw wikitext: `index.php?title=X&action=raw`) and the sources it cites. Every narrated line maps to a claim labelled `fact`, `estimate`, `tradition` or `contested`. Drop any number you can't find in the cited source.
 3. **Script**: about 40–46 s, 120–135 words, Kokoro speed 1.16. Hook in the first line. One idea per shot. End with a question.
@@ -37,7 +40,7 @@ Per topic, in one sitting:
 
    Overlays for photo shots: `keycap` (CTRL+Z) and `impact` (cannonball).
 5. **Photos**: search Commons (`reelmaker.commons.search`). Keep only CC0, CC BY, CC BY-SA or PD. List them under `photos:`.
-6. Set `status: ready`, write `description:`, commit. The queue picks it up.
+6. Set `status: ready`, write `description:`, commit. It appears in the Studio as *held* until the owner approves and schedules it.
 
 **Batch it:** a week of scripts in one session is far cheaper than one session per reel. A scheduled Claude session can do this weekly (see "Automating step 1").
 

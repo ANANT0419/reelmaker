@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Reelmaker Studio</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'unsafe-inline'; img-src blob: data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js" integrity="sha384-+pxiN6T7yvpryuJmE1gM9PX7yQit15auDb+ZwwvJOd/4be2Cie5/IuVXgQb/S9du" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<style>
+:root{--bg:#07130f;--card:#0f211a;--line:#1f3a30;--ink:#eef3f0;--dim:#9db3aa;--accent:#3df5a0;--gold:#e9b44c;--red:#ff6b5e;--blue:#7cc4ff;--radius:14px}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{padding:0 16px calc(84px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:8px;padding:14px 0 10px;border-bottom:1px solid var(--line)}
+header h1{font-size:18px;margin:0;flex:1;letter-spacing:.02em}
+header h1 b{color:var(--accent)}
+button,select,input,textarea{font:inherit;color:inherit}
+button{background:var(--line);border:0;border-radius:10px;padding:9px 13px;cursor:pointer}
+button.primary{background:var(--accent);color:#04140d;font-weight:700}
+button.warn{background:var(--gold);color:#1a1200;font-weight:700}
+button.ghost{background:transparent;border:1px solid var(--line)}
+button:disabled{opacity:.5}
+input,select,textarea{width:100%;background:#081a14;border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+textarea{min-height:110px;resize:vertical}
+label{display:block;font-size:12px;color:var(--dim);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0b1c16;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:transparent;border-radius:0;padding:14px 4px;color:var(--dim);font-size:13px}
+nav button[aria-selected=true]{color:var(--accent);font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin:14px 0}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.grow{flex:1}
+.title{font-weight:700;font-size:16px}
+.meta{color:var(--dim);font-size:13px}
+.chip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:99px;background:var(--line);color:var(--dim)}
+.chip.due{background:#16402f;color:var(--accent)}
+.chip.scheduled{background:#3a3016;color:var(--gold)}
+.chip.held{background:#2a2a2a;color:#bbb}
+.chip.published{background:#1b3346;color:var(--blue)}
+.chip.fact{color:var(--accent)} .chip.tradition{color:var(--gold)} .chip.estimate{color:var(--blue)} .chip.contested{color:var(--red)}
+.thumbs{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
+.thumbs img{height:150px;border-radius:8px;border:1px solid var(--line);background:#000}
+.sheet{width:100%;border-radius:10px;border:1px solid var(--line);margin-top:8px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--dim);padding:4px 0}
+.claim{padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.claim a{color:var(--blue);word-break:break-all;font-size:12px}
+.toggle{display:flex;align-items:center;gap:8px;background:#081a14;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.toggle input{width:auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.msg{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));background:#173a2d;border:1px solid var(--accent);border-radius:12px;padding:12px;z-index:9;display:none}
+.msg.err{background:#3a1717;border-color:var(--red)}
+.empty{color:var(--dim);text-align:center;padding:30px 0}
+a{color:var(--blue)}
+.hint{font-size:12px;color:var(--dim);margin-top:6px}
+h2{font-size:15px;margin:18px 0 0;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+</style>
+</head>
+<body>
+<header><h1>Reelmaker <b>Studio</b></h1><button id="refresh" class="ghost" aria-label="Refresh">↻</button><button id="openSettings" class="ghost" aria-label="Settings">⚙︎</button></header>
+
+<main>
+  <section id="setup" class="card" hidden>
+    <div class="title">Connect to your repo</div>
+    <p class="meta">This page talks straight to GitHub from your browser. Your key is stored only on this device (browser storage) and sent only to api.github.com.</p>
+    <label for="repo">Repository (owner/name)</label>
+    <input id="repo" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="owner/repo">
+    <label for="token">Fine-grained access key</label>
+    <input id="token" type="password" autocomplete="off" placeholder="github_pat_…">
+    <p class="hint">Create it at github.com → Settings → Developer settings → Fine-grained tokens. Repository access: only this repo. Permissions: Contents read and write, Actions read and write.</p>
+    <div class="row" style="margin-top:12px"><button id="saveSetup" class="primary">Connect</button><button id="forget" class="ghost">Forget key on this device</button></div>
+  </section>
+
+  <section id="tab-queue"></section>
+  <section id="tab-requests" hidden></section>
+  <section id="tab-history" hidden></section>
+  <section id="tab-activity" hidden></section>
+</main>
+
+<nav role="tablist">
+  <button role="tab" data-tab="queue" aria-selected="true">Queue</button>
+  <button role="tab" data-tab="requests" aria-selected="false">Request</button>
+  <button role="tab" data-tab="history" aria-selected="false">History</button>
+  <button role="tab" data-tab="activity" aria-selected="false">Activity</button>
+</nav>
+<div id="msg" class="msg" role="status"></div>
+
+<script>
+"use strict";
+// ---------- config ----------
+const BRANCH = "main";
+const SLOTS = ["08:03","10:03","12:03","14:03","16:03","18:03","20:03","22:03"];  // must match produce.yml cron (IST)
+const STORE = {repo: "studio.repo", token: "studio.token"};
+const store = {
+  get(k){ try { return localStorage.getItem(k) || ""; } catch { return ""; } },
+  set(k,v){ try { localStorage.setItem(k,v); } catch {} },
+  del(k){ try { localStorage.removeItem(k); } catch {} },
+};
+let REPO = store.get(STORE.repo), TOKEN = store.get(STORE.token);
+const blobCache = new Map();
+
+// ---------- tiny helpers ----------
+const $ = (s, el=document) => el.querySelector(s);
+function h(tag, attrs={}, ...kids){
+  const el = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else if (k === "text") el.textContent = v;
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat()) if (c != null && c !== false) el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return el;
+}
+const safeLink = (u, text) => /^https:\/\//.test(u||"") ? h("a",{href:u,target:"_blank",rel:"noopener noreferrer"}, text||u) : h("span",{}, text||u||"");
+let msgTimer;
+function toast(text, err=false){
+  const m = $("#msg"); m.textContent = text; m.className = "msg" + (err ? " err" : ""); m.style.display = "block";
+  clearTimeout(msgTimer); msgTimer = setTimeout(()=>{ m.style.display = "none"; }, err ? 7000 : 3500);
+}
+const enc = s => { const b = new TextEncoder().encode(s); let bin = ""; for (const x of b) bin += String.fromCharCode(x); return btoa(bin); };
+
+// ---------- GitHub API ----------
+async function gh(path, {method="GET", body, accept="application/vnd.github+json", raw=false}={}){
+  const r = await fetch("https://api.github.com" + path, {
+    method, cache: "no-store",
+    headers: {"Authorization": "Bearer " + TOKEN, "Accept": accept, "X-GitHub-Api-Version": "2022-11-28",
+              ...(body ? {"Content-Type": "application/json"} : {})},
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  if (r.status === 404) return null;
+  if (!r.ok) {
+    let detail = ""; try { detail = (await r.json()).message || ""; } catch {}
+    const e = new Error(`GitHub ${r.status}${detail ? ": " + detail : ""}`); e.status = r.status; throw e;
+  }
+  if (r.status === 204) return true;
+  if (raw === "blob") return r.blob();
+  if (raw) return r.text();
+  return r.json();
+}
+const contents = p => `/repos/${REPO}/contents/${p}?ref=${BRANCH}`;
+const listDir = async p => (await gh(contents(p))) || [];
+const readText = p => gh(contents(p), {accept: "application/vnd.github.raw+json", raw: true});
+async function readJSON(p, fallback){ const t = await readText(p); if (t == null) return fallback; try { return JSON.parse(t); } catch { return fallback; } }
+async function imageURL(p){
+  if (blobCache.has(p)) return blobCache.get(p);
+  const b = await gh(contents(p), {accept: "application/vnd.github.raw+json", raw: "blob"});
+  const u = b ? URL.createObjectURL(b) : ""; blobCache.set(p, u); return u;
+}
+async function writeFile(p, text, message){
+  const cur = await gh(contents(p));            // need the current sha to update
+  return gh(`/repos/${REPO}/contents/${p}`, {method: "PUT", body: {message, content: enc(text), branch: BRANCH, ...(cur && cur.sha ? {sha: cur.sha} : {})}});
+}
+const dispatch = (workflow, inputs) => gh(`/repos/${REPO}/actions/workflows/${workflow}/dispatches`, {method: "POST", body: {ref: BRANCH, inputs}});
+
+// ---------- data ----------
+let DATA = null;
+async function loadAll(){
+  const files = (await listDir("episodes")).filter(f => /^\d{4}-[a-z0-9-]+\.yaml$/.test(f.name)).map(f => f.name).sort();
+  const [published, settingsDir, uploadsDir, reviewDir] = await Promise.all([
+    readJSON("episodes/published.json", []), listDir("episodes/settings"), listDir("episodes/uploads"), listDir("review")]);
+  const settingsNames = new Set(settingsDir.map(f => f.name)), uploadNames = new Set(uploadsDir.map(f => f.name));
+  const reviewIds = new Set(reviewDir.filter(f => f.type === "dir").map(f => f.name));
+  const eps = await Promise.all(files.map(async name => {
+    let y = {}; try { y = jsyaml.load(await readText("episodes/" + name)) || {}; } catch (e) { y = {_error: String(e.message || e)}; }
+    const id = String(y.id || name.slice(0,4));
+    const s = settingsNames.has(id + ".json") ? await readJSON(`episodes/settings/${id}.json`, {}) : {};
+    const up = uploadNames.has(id + ".json") ? await readJSON(`episodes/uploads/${id}.json`, {}) : {};
+    return {name, slug: name.replace(/\.yaml$/,""), id, y, s, up, hasReview: reviewIds.has(id), published: published.includes(id)};
+  }));
+  DATA = {eps};
+}
+function settingsOf(ep){
+  const s = ep.s || {};
+  return {approved: s.approved === true, platforms: Array.isArray(s.platforms) ? s.platforms : ["youtube","instagram"],
+          privacy: s.privacy || "public", publish_at: s.publish_at || null, title: s.title || "", caption: s.caption || "", hashtags: s.hashtags || null};
+}
+function stateOf(ep){
+  if (ep.published) return "published";
+  if (ep.y.status !== "ready") return "draft";
+  const s = settingsOf(ep);
+  if (!s.approved || !s.platforms.length) return "held";
+  if (s.publish_at && new Date(s.publish_at) > new Date()) return "scheduled";
+  return "due";
+}
+function seconds(ep){
+  const words = (ep.y.shots||[]).map(s => String(s.say||"")).join(" ").split(/\s+/).filter(Boolean).length;
+  return Math.round(words / 2.9);
+}
+const IST = 5.5*3600e3;
+function fmtIST(iso){
+  if (!iso) return "next slot after approval";
+  const d = new Date(new Date(iso).getTime() + IST);
+  return d.toISOString().slice(0,10) + " " + d.toISOString().slice(11,16) + " IST";
+}
+
+// ---------- queue ----------
+function renderQueue(){
+  const root = $("#tab-queue"); root.replaceChildren();
+  if (!DATA) return;
+  const list = DATA.eps.filter(e => !e.published).sort((a,b) => a.name.localeCompare(b.name));
+  if (!list.length) { root.append(h("p",{class:"empty"},"No unpublished episodes. Request new reels in the Request tab.")); return; }
+  root.append(h("p",{class:"hint"},`Posting runs at ${SLOTS.join(", ")} IST. An approved reel goes out at the first slot after its publish time (rendering takes about 20 minutes).`));
+  for (const ep of list) root.append(episodeCard(ep));
+}
+function episodeCard(ep){
+  const s = settingsOf(ep), st = stateOf(ep);
+  const card = h("article",{class:"card"});
+  if (ep.y._error) { card.append(h("div",{class:"title"},ep.name), h("p",{class:"meta"},"Could not read this file: " + ep.y._error)); return card; }
+  card.append(
+    h("div",{class:"row"}, h("span",{class:"chip " + st}, st), h("span",{class:"meta"}, `#${ep.id} · ~${seconds(ep)} s · ${(ep.y.shots||[]).length} shots`)),
+    h("div",{class:"title", style:"margin-top:6px"}, s.title || ep.y.upload_title || ep.slug),
+    h("div",{class:"meta"}, st === "scheduled" || st === "due" ? "Publish: " + fmtIST(s.publish_at) + " · " + s.platforms.join(" + ") + " · " + s.privacy : ""),
+  );
+  // review sheet
+  const rev = h("div");
+  if (ep.hasReview) {
+    const img = h("img",{class:"sheet", alt:"Review contact sheet for " + ep.slug});
+    imageURL(`review/${ep.id}/sheet.jpg`).then(u => { if (u) img.src = u; else img.remove(); }).catch(() => img.remove());
+    rev.append(img);
+    const frames = h("details",{}, h("summary",{},"Frame per shot"));
+    let loaded = false;
+    frames.addEventListener("toggle", async () => {
+      if (!frames.open || loaded) return; loaded = true;
+      const strip = h("div",{class:"thumbs"}); frames.append(strip);
+      const files = (await listDir(`review/${ep.id}`)).filter(f => /\.jpg$/.test(f.name) && f.name !== "sheet.jpg");
+      for (const f of files) { const im = h("img",{alt:f.name}); strip.append(im); imageURL(`review/${ep.id}/${f.name}`).then(u => im.src = u); }
+    });
+    rev.append(frames);
+  } else rev.append(h("p",{class:"hint"},"No review render yet. Tap “Make review” to build one (about 20 minutes)."));
+  card.append(rev);
+  // claims
+  const claims = h("details",{}, h("summary",{}, `Claims and sources (${(ep.y.claims||[]).length})`));
+  for (const c of (ep.y.claims||[])) {
+    claims.append(h("div",{class:"claim"}, h("span",{class:"chip " + (c.status||"")}, c.status||"?"), " ", String(c.text||""),
+      h("div",{}, ...(c.sources||[]).map(u => { const url = String(u).split(" ")[0]; return h("div",{}, safeLink(url, String(u))); }))));
+  }
+  card.append(claims);
+  if (ep.y.status === "ready") card.append(editor(ep, s), actions(ep));
+  else card.append(h("p",{class:"hint"},"Draft: the script isn't marked ready yet, so it can't be scheduled or posted."));
+  return card;
+}
+function editor(ep, s){
+  const box = h("details",{}, h("summary",{},"Publishing settings"));
+  const approved = h("input",{type:"checkbox", id:`ap-${ep.id}`}); approved.checked = s.approved;
+  const yt = h("input",{type:"checkbox"}); yt.checked = s.platforms.includes("youtube");
+  const ig = h("input",{type:"checkbox"}); ig.checked = s.platforms.includes("instagram");
+  const privacy = h("select",{}, ...["public","unlisted","private"].map(p => h("option",{value:p}, p)));
+  privacy.value = s.privacy;
+  const date = h("input",{type:"date"});
+  const slot = h("select",{}, h("option",{value:""},"Next slot after approval"), ...SLOTS.map(t => h("option",{value:t}, t + " IST")));
+  if (s.publish_at) {
+    const d = new Date(new Date(s.publish_at).getTime() + IST).toISOString();
+    date.value = d.slice(0,10); const hm = d.slice(11,16); slot.value = SLOTS.includes(hm) ? hm : "";
+  }
+  const title = h("input",{value: s.title || ep.y.upload_title || "", maxlength: "90"});
+  const caption = h("textarea",{}); caption.value = s.caption || String(ep.y.description||"").trim();
+  const tags = h("input",{value: (s.hashtags || ep.y.hashtags || []).join(" ")});
+  const save = h("button",{class:"primary"},"Save");
+  save.addEventListener("click", async () => {
+    const platforms = [yt.checked && "youtube", ig.checked && "instagram"].filter(Boolean);
+    let publish_at = null;
+    if (slot.value) {
+      if (!date.value) { toast("Pick a date for that time slot.", true); return; }
+      publish_at = `${date.value}T${slot.value}:00+05:30`;
+    }
+    const out = {approved: approved.checked, platforms, privacy: privacy.value, publish_at};
+    const t = title.value.trim(); if (t && t !== ep.y.upload_title) out.title = t;
+    const c = caption.value.trim(); if (c && c !== String(ep.y.description||"").trim()) out.caption = c;
+    const hs = tags.value.split(/[\s,]+/).filter(Boolean).map(x => x.startsWith("#") ? x : "#" + x);
+    if (hs.join(" ") !== (ep.y.hashtags||[]).join(" ")) out.hashtags = hs;
+    save.disabled = true;
+    try {
+      await writeFile(`episodes/settings/${ep.id}.json`, JSON.stringify(out, null, 1) + "\n", `studio: settings for ${ep.id}`);
+      ep.s = out; toast("Saved."); const old = save.closest("article"); const fresh = episodeCard(ep); old.replaceWith(fresh);
+    } catch (e) { toast("Save failed: " + e.message, true); }
+    finally { save.disabled = false; }
+  });
+  box.append(
+    h("label",{class:"toggle", for:`ap-${ep.id}`}, approved, h("span",{},"Approved for posting")),
+    h("label",{},"Platforms"), h("div",{class:"grid2"}, h("label",{class:"toggle"}, yt, h("span",{},"YouTube")), h("label",{class:"toggle"}, ig, h("span",{},"Instagram"))),
+    h("label",{},"Privacy (YouTube)"), privacy,
+    h("label",{},"Publish (IST)"), h("div",{class:"grid2"}, date, slot),
+    h("label",{},"Title"), title,
+    h("label",{},"Caption"), caption,
+    h("label",{},"Hashtags"), tags,
+    h("p",{class:"hint"},"YouTube uploads stay private until the API project passes Google's audit, whatever you pick here."),
+    h("div",{class:"row", style:"margin-top:12px"}, save),
+  );
+  return box;
+}
+function actions(ep){
+  const make = h("button",{}, "Make review");
+  make.addEventListener("click", async () => {
+    make.disabled = true;
+    try { await dispatch("render-check.yml", {episode: ep.slug}); toast("Review render started. Check Activity; sheets appear here in about 20 minutes."); }
+    catch (e) { toast("Could not start: " + e.message, true); } finally { make.disabled = false; }
+  });
+  const post = h("button",{class:"warn"}, "Post now");
+  post.addEventListener("click", async () => {
+    const s = settingsOf(ep);
+    const plats = s.platforms.map(p => p === "youtube" ? "YouTube" : "Instagram");
+    if (!plats.length) { toast("No platform selected: open Publishing settings, tick one and Save.", true); return; }
+    if (!confirm(`Render and post “${s.title || ep.y.upload_title}” now to ${plats.join(" and ")} (${s.privacy})?\n\nThis uses the saved settings.`)) return;
+    post.disabled = true;
+    try { await dispatch("produce.yml", {episode: `episodes/${ep.name}`, upload: "true"}); toast("Posting started. Check Activity."); }
+    catch (e) { toast("Could not start: " + e.message, true); } finally { post.disabled = false; }
+  });
+  return h("div",{class:"row", style:"margin-top:12px"}, make, h("span",{class:"grow"}), post);
+}
+
+// ---------- requests ----------
+const REQ_HEADER = `# Reel requests from the Studio dashboard. The weekly scripting session reads this file,
+# researches and scripts what's here, then sets each item's status to done (with the episode ids).
+# kind: idea  -> one reel about \`topic\`
+# kind: niche -> \`count\` reels in \`niche\`
+`;
+async function renderRequests(){
+  const root = $("#tab-requests"); root.replaceChildren();
+  const kind = h("select",{}, h("option",{value:"idea"},"One reel about a topic"), h("option",{value:"niche"},"Several reels in a niche"));
+  const topic = h("input",{placeholder:"e.g. Why the Konark wheel is a sundial"});
+  const count = h("input",{type:"number", min:"1", max:"30", value:"5"});
+  const note = h("textarea",{placeholder:"Optional: angle, sources you trust, things to avoid"}); note.style.minHeight = "70px";
+  const countWrap = h("div",{hidden:true}, h("label",{},"How many"), count);
+  const topicLabel = h("label",{},"Topic");
+  kind.addEventListener("change", () => { countWrap.hidden = kind.value !== "niche"; topicLabel.textContent = kind.value === "niche" ? "Niche" : "Topic"; });
+  const send = h("button",{class:"primary"},"Add request");
+  const listBox = h("div");
+  send.addEventListener("click", async () => {
+    const text = topic.value.trim(); if (!text) { toast("Write a topic or niche first.", true); return; }
+    send.disabled = true;
+    try {
+      const cur = jsyaml.load((await readText("topics/requests.yaml")) || "requests: []") || {};
+      const reqs = Array.isArray(cur.requests) ? cur.requests : [];
+      const item = {id: "r" + Date.now().toString(36), kind: kind.value, created: new Date().toISOString().slice(0,16) + "Z", status: "new"};
+      if (kind.value === "idea") item.topic = text; else { item.niche = text; item.count = Math.max(1, Math.min(30, parseInt(count.value,10) || 1)); }
+      if (note.value.trim()) item.note = note.value.trim();
+      reqs.push(item);
+      await writeFile("topics/requests.yaml", REQ_HEADER + jsyaml.dump({requests: reqs}, {lineWidth: 120}), `studio: request ${item.id}`);
+      topic.value = ""; note.value = ""; toast("Request added."); showRequests(listBox, reqs);
+    } catch (e) { toast("Could not save: " + e.message, true); } finally { send.disabled = false; }
+  });
+  root.append(h("div",{class:"card"}, h("div",{class:"title"},"Request new reels"),
+    h("p",{class:"meta"},"The weekly scripting session researches and writes these, then they show up in the Queue for you to approve."),
+    h("label",{},"What"), kind, topicLabel, topic, countWrap, h("label",{},"Notes"), note, h("div",{class:"row", style:"margin-top:12px"}, send)),
+    h("h2",{},"Requests"), listBox);
+  try {
+    const cur = jsyaml.load((await readText("topics/requests.yaml")) || "requests: []") || {};
+    showRequests(listBox, Array.isArray(cur.requests) ? cur.requests : []);
+  } catch (e) { listBox.append(h("p",{class:"empty"},"Could not read requests: " + e.message)); }
+}
+function showRequests(box, reqs){
+  box.replaceChildren();
+  if (!reqs.length) { box.append(h("p",{class:"empty"},"No requests yet.")); return; }
+  for (const r of [...reqs].reverse()) box.append(h("div",{class:"card"},
+    h("div",{class:"row"}, h("span",{class:"chip " + (r.status === "done" ? "published" : "scheduled")}, String(r.status||"new")), h("span",{class:"meta"}, String(r.created||""))),
+    h("div",{class:"title", style:"margin-top:6px"}, r.kind === "niche" ? `${r.count} reels: ${r.niche}` : String(r.topic||"")),
+    r.note ? h("div",{class:"meta"}, String(r.note)) : null,
+    r.episodes ? h("div",{class:"meta"}, "Episodes: " + [].concat(r.episodes).join(", ")) : null));
+}
+
+// ---------- history ----------
+function renderHistory(){
+  const root = $("#tab-history"); root.replaceChildren();
+  if (!DATA) return;
+  const done = DATA.eps.filter(e => e.published || Object.keys(e.up||{}).length).sort((a,b) => b.name.localeCompare(a.name));
+  if (!done.length) { root.append(h("p",{class:"empty"},"Nothing published yet.")); return; }
+  for (const ep of done) {
+    const links = [];
+    for (const [plat, v] of Object.entries(ep.up||{})) {
+      const when = v && v.at ? new Date(v.at*1000 + IST).toISOString().slice(0,16).replace("T"," ") + " IST" : "";
+      links.push(h("div",{}, h("b",{}, plat === "youtube" ? "YouTube " : "Instagram "), v && v.url ? safeLink(v.url, "open") : h("span",{class:"meta"},"posted (id " + String(v && v.id || "?") + ")"), " ", h("span",{class:"meta"}, when)));
+    }
+    root.append(h("div",{class:"card"}, h("div",{class:"row"}, h("span",{class:"chip published"}, ep.published ? "published" : "partly posted"), h("span",{class:"meta"},"#" + ep.id)),
+      h("div",{class:"title", style:"margin-top:6px"}, settingsOf(ep).title || ep.y.upload_title || ep.slug), ...links));
+  }
+}
+
+// ---------- activity ----------
+async function renderActivity(){
+  const root = $("#tab-activity"); root.replaceChildren(h("p",{class:"empty"},"Loading…"));
+  try {
+    const r = await gh(`/repos/${REPO}/actions/runs?per_page=20`);
+    root.replaceChildren();
+    const runs = (r && r.workflow_runs || []).filter(x => /produce|render-check/.test(x.path || x.name || ""));
+    if (!runs.length) { root.append(h("p",{class:"empty"},"No runs yet.")); return; }
+    for (const x of runs) {
+      const st = x.status === "completed" ? (x.conclusion || "done") : x.status;
+      const cls = st === "success" ? "due" : st === "failure" ? "held" : st === "skipped" ? "held" : "scheduled";
+      root.append(h("div",{class:"card"}, h("div",{class:"row"}, h("span",{class:"chip " + cls}, st), h("span",{class:"meta grow"}, new Date(new Date(x.created_at).getTime()+IST).toISOString().slice(0,16).replace("T"," ") + " IST")),
+        h("div",{class:"title", style:"margin-top:6px"}, String(x.display_title || x.name)), h("div",{class:"meta"}, String(x.name)), safeLink(x.html_url, "Open on GitHub")));
+    }
+  } catch (e) { root.replaceChildren(h("p",{class:"empty"},"Could not load runs: " + e.message)); }
+}
+
+// ---------- shell ----------
+let current = "queue";
+function showTab(t){
+  current = t;
+  for (const b of document.querySelectorAll("nav button")) b.setAttribute("aria-selected", String(b.dataset.tab === t));
+  for (const s of ["queue","requests","history","activity"]) $("#tab-" + s).hidden = s !== t || !TOKEN;
+  if (!TOKEN) return;
+  if (t === "requests") renderRequests();
+  if (t === "activity") renderActivity();
+  if (t === "history") renderHistory();
+  if (t === "queue") renderQueue();
+}
+async function refresh(){
+  if (!TOKEN || !REPO) { $("#setup").hidden = false; showTab(current); return; }
+  $("#tab-queue").replaceChildren(h("p",{class:"empty"},"Loading…"));
+  try { await loadAll(); showTab(current); }
+  catch (e) {
+    $("#tab-queue").replaceChildren(h("p",{class:"empty"}, e.status === 401 ? "The key was refused (expired or wrong). Open ⚙︎ to replace it." : "Could not load: " + e.message));
+  }
+}
+for (const b of document.querySelectorAll("nav button")) b.addEventListener("click", () => showTab(b.dataset.tab));
+$("#refresh").addEventListener("click", refresh);
+$("#openSettings").addEventListener("click", () => { $("#repo").value = REPO; $("#token").value = ""; $("#setup").hidden = !$("#setup").hidden; });
+$("#saveSetup").addEventListener("click", () => {
+  const repo = $("#repo").value.trim().replace(/^https:\/\/github\.com\//,"").replace(/\/$/,"");
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) { toast("Repository should look like owner/name.", true); return; }
+  const t = $("#token").value.trim() || TOKEN;
+  if (!t) { toast("Paste your access key.", true); return; }
+  REPO = repo; TOKEN = t; store.set(STORE.repo, repo); store.set(STORE.token, t); $("#token").value = "";
+  $("#setup").hidden = true; refresh();
+});
+$("#forget").addEventListener("click", () => { store.del(STORE.token); TOKEN = ""; DATA = null; toast("Key removed from this device."); refresh(); });
+refresh();
+</script>
+</body>
+</html>

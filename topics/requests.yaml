@@ -1,0 +1,5 @@
+# Reel requests from the Studio dashboard. The weekly scripting session reads this file,
+# researches and scripts what's here, then sets each item's status to done (with the episode ids).
+# kind: idea  -> one reel about `topic`
+# kind: niche -> `count` reels in `niche`
+requests: []
