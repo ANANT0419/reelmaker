@@ -99,5 +99,5 @@ jobs:
             rm -rf "$RUNNER_TEMP/rv" && cp -r review "$RUNNER_TEMP/rv"
             git fetch -q origin main && git checkout -q -B studio-copy origin/main
             for d in "$RUNNER_TEMP"/rv/0*/; do rm -rf "review/$(basename "$d")"; cp -r "$d" review/; done
-            git add review/0* && (git diff --cached --quiet || (git commit -qm "review sheets from $GITHUB_REF_NAME [skip ci]" && git push -q origin HEAD:main))
+            git add review/0* && (git diff --cached --quiet || (git commit -qm "review sheets from $GITHUB_REF_NAME [skip ci]" && (git push -q origin HEAD:main || (git pull -q --rebase origin main && git push -q origin HEAD:main))))
           fi
