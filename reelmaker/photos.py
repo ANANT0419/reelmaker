@@ -180,9 +180,16 @@ def fetch(ref: str, dest: Path) -> dict:
     return {k: item.get(k) for k in ("title", "page", "author", "license", "url", "source")}
 
 
-def search(q: str, min_height: int = 0) -> list[dict]:
+FALLBACK = {"unsplash"}   # owner: use Unsplash sparingly (its guidelines discourage automated use; 50 req/h)
+
+
+def search(q: str, min_height: int = 0, enough: int = 4) -> list[dict]:
+    """Commons (and any other open source) first; fallback sources only when fewer than
+    `enough` results are tall enough to fill the frame."""
     out = []
-    for name, (key, fn, _) in SOURCES.items():
+    for name, (key, fn, _) in sorted(SOURCES.items(), key=lambda kv: kv[0] in FALLBACK):
+        if name in FALLBACK and sum(r["height"] >= max(min_height, 1900) for r in out) >= enough:
+            continue
         if key and not _key(key):
             print(f"({name}: skipped, no {key})")
             continue

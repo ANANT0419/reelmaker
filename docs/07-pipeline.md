@@ -68,9 +68,9 @@ Per topic, in one sitting:
 
 ### Photo platforms (optional, about 5 minutes each, all free)
 Wikimedia Commons needs no key; it is still the best source for exact historical spots. These add more, often higher-resolution, photos. Find them with `python -m reelmaker.photos search "<place>" --min-height 1900` and reference them in an episode as `flickr:<id>`, `pexels:<id>` or `unsplash:<id>`.
-- **Flickr** (best extra source for real places; CC BY / BY-SA / CC0 / PD only): flickr.com/services/apps/create → *Apply for a non-commercial key* → `FLICKR_API_KEY`.
-- **Pexels**: pexels.com/api → sign up → *Your API key* → `PEXELS_API_KEY`.
-- **Unsplash**: unsplash.com/developers → *New application* → *Access Key* → `UNSPLASH_ACCESS_KEY`. (Demo apps allow 50 requests an hour, which is plenty. We report each download as their terms ask.)
+- **Flickr** (CC BY / BY-SA / CC0 / PD only): `FLICKR_API_KEY`. *Status Dec 2026: Flickr only issues keys to paid Pro accounts, so this is unset.*
+- **Pexels**: `PEXELS_API_KEY`. *Status Dec 2026: Pexels has paused new keys, so this is unset.*
+- **Unsplash**: unsplash.com/developers → *New application* → *Access Key* → `UNSPLASH_ACCESS_KEY`. (Set, Dec 2026. Demo app, 50 requests an hour. The owner asked to use it sparingly: `photos.search` only asks Unsplash when Commons has fewer than 4 frame-filling results. We report each download as their terms ask.)
 - Stock sites mislabel places: check every pick against Commons or a known photo before it goes in a script.
 
 ### Put them in GitHub (never in chat)
