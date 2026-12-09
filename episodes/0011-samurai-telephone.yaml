@@ -20,7 +20,6 @@ photos_wanted:
 photos:
   armour: "File:Samurai mask & armor Sieboldhuis.jpg"
   saigo: "File:Statue of Saigo Takamori in Ueno Park.jpg"
-  shiroyama: "File:Shiroyama (Shiroyamacho, Kagoshima) VLux5 hdsr 12.jpg"
   telephone: "File:Bell liquid telephone transmitter 1876.png"
 
 claims:
@@ -46,7 +45,7 @@ shots:
     template: piece
     piece: timeline
     image: telephone
-    timeline: {from: 1860, to: 1890, marks: [[1876.18, "TELEPHONE", "MAR 1876"], [1877.73, "LAST SAMURAI BATTLE", "SEP 1877"]], span: "18 MONTHS LATER"}
+    timeline: {from: 1860, to: 1890, marks: [[1876.18, "TELEPHONE", "MAR 1876"], [1877.73, "LAST BATTLE", "SEP 1877"]], span: "18 MONTHS LATER"}
     top: {kicker: "THE LAST BATTLE CAME", head: "18 MONTHS LATER", color: sacred}
     timeline_go: LAST
     timeline_hit: SEPTEMBER
@@ -63,7 +62,8 @@ shots:
     say: "It ended on a hill called Shiroyama. Against a modern army with rifles and cannon."
     claims: [c3, c5]
     template: photo
-    image: shiroyama
+    image: armour
+    move: push_in
     stamps: ["24 SEP 1877"]
     top: {kicker: "THE LAST STAND", head: "SHIROYAMA", color: red}
     hits: [{at: SHIROYAMA, fx: thud}, {at: CANNON, fx: boom}]

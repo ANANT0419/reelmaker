@@ -107,7 +107,7 @@ def timeline(sid, s0, d, at, sh):
     const head=F+o.p*(L-F), sx=270+o.p*540;              // the moving year sweeps from the left third to the right third
     trk.style.transform="translateX("+(sx-(head-Y0)*PX).toFixed(1)+"px)";
     bar.style.left=((F-Y0)*PX)+"px"; bar.style.width=((head-F)*PX).toFixed(1)+"px";
-    cnt.textContent="+"+Math.round(head-F)+" YEARS";
+    const n=Math.round(head-F); cnt.textContent="+"+n+(n===1?" YEAR":" YEARS");
   }}
   draw();
   tl.to(o,{{p:1,duration:{max(0.8, t_hit - t_go):.3f},ease:"power2.inOut",onUpdate:draw}},{t_go:.3f});
