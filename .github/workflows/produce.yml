@@ -34,16 +34,30 @@ jobs:
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_API: ${{ vars.IG_API }}
     steps:
+      - name: gate (scheduled runs need at least one platform's secrets)
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ] || [ -n "$YT_REFRESH_TOKEN" ] || [ -n "$IG_TOKEN" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No upload secrets yet: skipping this scheduled run."; echo "go=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'true'
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'true'
         with: { python-version: "3.12", cache: pip }
       - uses: actions/setup-node@v4
+        if: steps.gate.outputs.go == 'true'
         with: { node-version: "22" }
       - name: system packages
+        if: steps.gate.outputs.go == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
       - name: python packages
+        if: steps.gate.outputs.go == 'true'
         run: pip install -q -r requirements.txt faster-whisper
       - name: cache models
+        if: steps.gate.outputs.go == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -52,8 +66,10 @@ jobs:
             ~/.cache/puppeteer
             ~/.npm
           key: models-v1
-      - run: bash scripts/get-models.sh
+      - if: steps.gate.outputs.go == 'true'
+        run: bash scripts/get-models.sh
       - name: produce
+        if: steps.gate.outputs.go == 'true'
         env:
           EP: ${{ inputs.episode }}
           UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
@@ -63,7 +79,7 @@ jobs:
           if [ "$UPLOAD" = "true" ]; then set -- "$@" --upload; fi
           python -m reelmaker.produce "$@"
       - name: keep the video (14 days)
-        if: always()
+        if: always() && steps.gate.outputs.go == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: reel-${{ github.run_number }}
@@ -72,7 +88,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
       - name: record what was published
-        if: always()
+        if: always() && steps.gate.outputs.go == 'true'
         run: |
           git config user.name reelmaker-bot
           git config user.email noreply@example.com
