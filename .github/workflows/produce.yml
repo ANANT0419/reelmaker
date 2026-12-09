@@ -79,8 +79,8 @@ jobs:
             ~/.npm
           key: models-v1
       - run: bash scripts/get-models.sh
-      - name: cache photos (each Commons photo is fetched once)
-        uses: actions/cache@v4
+      - name: restore photos (each Commons photo is fetched once)
+        uses: actions/cache/restore@v4
         with:
           path: work/*/img
           key: photos-${{ github.run_id }}
@@ -94,6 +94,13 @@ jobs:
           if [ -n "$EP" ]; then set -- "$EP"; fi
           if [ "$UPLOAD" = "true" ]; then set -- "$@" --upload; fi
           python -m reelmaker.produce "$@"
+      - name: save photos (even if the build failed, so they are not fetched again)
+        continue-on-error: true
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: work/*/img
+          key: photos-${{ github.run_id }}
       - name: keep the video (14 days)
         if: always()
         uses: actions/upload-artifact@v4

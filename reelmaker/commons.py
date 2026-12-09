@@ -61,9 +61,12 @@ def sized_url(url: str, width: int, height: int, frame_h: int = 2200) -> str:
         return _thumb(url, width, 1920)
     need = max(1080 * 1.15, frame_h * width / height)
     for w in STEPS:
-        if w >= need:
-            return _thumb(url, width, w)   # returns the original if it is smaller than w
-    return url.split("?", 1)[0]
+        if need <= w < width:
+            return _thumb(url, width, w)
+    # The photo is smaller than what we'd like: take the largest standard size below it.
+    # Wikimedia throttles requests for originals and non-standard sizes (w.wiki/GHai).
+    below = [w for w in STEPS if w < width]
+    return _thumb(url, width, below[-1]) if below else url.split("?", 1)[0]
 
 
 def search(query: str, limit: int = 20, min_width: int = 1200) -> list[dict]:
@@ -96,7 +99,7 @@ def search(query: str, limit: int = 20, min_width: int = 1200) -> list[dict]:
 def download(item: dict, dest: Path) -> Path:
     dest.parent.mkdir(parents=True, exist_ok=True)
     # Prefer a standard-size thumbnail (cached at the edge, cheap for Wikimedia), then the original.
-    urls = [u for u in (item.get("fallback_url"), item["url"]) if u]
+    urls = [item.get("fallback_url") or item["url"]]   # never fall back to the original: it is throttled hardest
     for u in dict.fromkeys(urls):
         for i in range(5):
             r = requests.get(u, headers=UA, timeout=120)

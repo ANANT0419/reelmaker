@@ -40,8 +40,8 @@ jobs:
             ~/.npm
           key: models-v1
       - run: bash scripts/get-models.sh
-      - name: cache photos (each Commons photo is fetched once)
-        uses: actions/cache@v4
+      - name: restore photos (each Commons photo is fetched once)
+        uses: actions/cache/restore@v4
         with:
           path: work/*/img
           key: photos-${{ github.run_id }}
@@ -57,10 +57,22 @@ jobs:
           else
             list=$(grep -v '^#' review/request.txt)
           fi
-          for ep in $list; do
-            python -m reelmaker.produce "episodes/$ep.yaml" 2>&1 | grep -v "hf-progress" | tee -a review/build.log
-            python -m reelmaker.review "episodes/$ep.yaml" 2>&1 | tee -a review/build.log
+          failed=""
+          for ep in $list; do   # one failing episode doesn't stop the others
+            if python -m reelmaker.produce "episodes/$ep.yaml" 2>&1 | grep -v "hf-progress" | tee -a review/build.log; then
+              python -m reelmaker.review "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || failed="$failed $ep"
+            else
+              failed="$failed $ep"; echo "FAILED: $ep" | tee -a review/build.log
+            fi
           done
+          if [ -n "$failed" ]; then echo "failed:$failed"; exit 1; fi
+      - name: save photos (even if the build failed, so they are not fetched again)
+        continue-on-error: true
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: work/*/img
+          key: photos-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "review-${{ github.run_number }}", path: "out/*/upload.mp4", retention-days: 14, if-no-files-found: ignore }
