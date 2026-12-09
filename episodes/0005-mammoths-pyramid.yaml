@@ -1,0 +1,88 @@
+# Episode 0005: mammoths were alive when the Great Pyramid was built (dot: overlap)
+id: "0005"
+slug: mammoths-pyramid
+status: draft          # ready once photos are picked and the checks below are ticked
+upload_title: "Mammoths Were Still Alive When the Pyramid Was Built"
+voice: am_michael
+speed: 1.16
+subject_words: [MAMMOTHS, PYRAMID, WRANGEL, ISLAND, SIBERIA, HUMANS]
+hashtags: ["#Mammoth", "#Pyramids", "#Egypt", "#History", "#IceAge", "#Shorts"]
+description: |
+  When the Great Pyramid of Giza was finished (c. 2560 BCE), woolly mammoths were still alive, on Wrangel Island off Arctic Siberia, until about 4,000 years ago. And people didn't reach that island until a few centuries after the last ones died.
+
+  So what finished them off? 👇
+
+photos_wanted:   # picked by `python -m reelmaker.photos scout` (CI), then moved to photos:
+  mammoth: {q: "woolly mammoth model museum", need: "full-body life-size woolly mammoth reconstruction, portrait-friendly"}
+  pyramid: {q: "Great Pyramid of Giza Khufu", need: "the Great Pyramid itself, not Khafre's; dramatic light"}
+  wrangel: {q: "Wrangel Island landscape", need: "tundra/coast of Wrangel Island"}
+  tusk: {q: "mammoth tusk Wrangel Island", need: "tusk or bones in the tundra"}
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Great Pyramid built for Khufu; completion usually dated c. 2560 BCE (estimates 2560-2540 BCE; Khufu reigned c. 2589-2566 BCE).", sources: ["https://www.worldhistory.org/Great_Pyramid_of_Giza/", "https://www.history.com/news/how-long-did-it-take-to-build-the-great-pyramid"]}
+  - {id: c2, status: fact, text: "The last woolly mammoths lived on Wrangel Island until about 4,000 years ago (c. 2000 BCE), after disappearing from the mainland.", sources: ["https://uni-tuebingen.de/en/university/news-and-publications/press-release/the-last-mammoths-died-on-a-remote-island/", "https://www.helsinki.fi/en/luomus/news/last-mammoths-died-remote-island"]}
+  - {id: c3, status: fact, text: "Wrangel Island lies off the coast of Arctic north-east Siberia; it was cut off from the mainland by rising seas after the Ice Age.", sources: ["https://www.helsinki.fi/en/luomus/news/last-mammoths-died-remote-island"]}
+  - {id: c4, status: fact, text: "The earliest archaeological evidence of people on Wrangel Island is c. 3,650-3,350 years ago, several centuries after the mammoths were gone.", sources: ["https://www.pbs.org/wgbh/nova/article/woolly-mammoths-probably-died-off-by-themselves-alone-on-an-isolated-arctic-island"]}
+  - {id: c5, status: contested, text: "Cause of the final extinction unknown; genomes suggest a sudden event rather than slow inbreeding (leading hypothesis, not settled).", sources: ["https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics"]}
+checks:   # read the full source pages before status: ready
+  - "c3: confirm the isolation wording/timing in the Helsinki or Tübingen release (we say only 'after the Ice Age')."
+  - "c4: confirm the 3,650-3,350 BP human date in the NOVA article or the underlying paper."
+
+shots:
+  - id: hook
+    say: "When the Great Pyramid was finished, woolly mammoths were still alive."
+    claims: [c1, c2]
+    template: photo
+    image: mammoth
+    top: {kicker: "STILL ALIVE WHEN", head: "THE PYRAMID ROSE", color: subject}
+    move: push_in
+    hits: [{at: ALIVE, fx: thud}]
+  - id: pyramid
+    say: "Not on a postcard. Actually alive."
+    claims: [c2]
+    template: photo
+    image: pyramid
+    stamps: ["ACTUALLY ALIVE"]
+    top: {kicker: "NOT A MYTH", head: "ACTUALLY ALIVE", color: emph}
+    hits: [{at: ACTUALLY, fx: boom}]
+  - id: when
+    say: "The pyramid went up around twenty five sixty B C E. The last mammoths died around two thousand B C E. More than five hundred years later."
+    claims: [c1, c2]
+    template: piece
+    piece: timeline
+    image: pyramid
+    timeline: {from: -2700, to: -1900, marks: [[-2560, "GREAT PYRAMID", "c. 2560 BCE · KHUFU"], [-2000, "LAST MAMMOTHS", "c. 2000 BCE · WRANGEL ISLAND"]], span: "~560 YEARS LATER"}
+    top: {kicker: "THE GAP", head: "~560 YEARS", color: sacred}
+    timeline_go: LAST
+    timeline_hit: LATER
+    hits: [{at: LATER, fx: thud}]
+  - id: where
+    say: "They hung on here. Wrangel Island, off Arctic Siberia."
+    claims: [c3]
+    template: map_zoom
+    map: {lat: 71.24, lon: 179.4, label: "WRANGEL ISLAND", pins: []}
+    top: {kicker: "ARCTIC OCEAN", head: "WRANGEL ISLAND", color: subject}
+  - id: cut
+    say: "Rising seas cut the island off after the Ice Age, and a small herd just kept going."
+    claims: [c3]
+    template: photo
+    image: wrangel
+    top: {kicker: "CUT OFF BY THE SEA", head: "THE LAST HERD", color: subject}
+    move: pull_out
+    hits: [{at: CUT, fx: whoosh}]
+  - id: pivot
+    say: "And here's the twist. Humans didn't reach the island until centuries after they were gone."
+    claims: [c4]
+    template: photo
+    image: tusk
+    stamps: ["NO HUMANS YET"]
+    top: {kicker: "THE TWIST", head: "NO HUMANS", color: red}
+    hits: [{at: TWIST, fx: boom}, {at: CENTURIES, fx: thud}]
+  - id: question
+    say: "So what finished off the last mammoths?"
+    claims: [c5]
+    template: end_question
+    image: mammoth
+    top: {kicker: "WHAT FINISHED", head: "THE LAST ONES?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

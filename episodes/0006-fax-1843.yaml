@@ -1,0 +1,83 @@
+# Episode 0006: the fax is older than the telephone (dot: older than)
+id: "0006"
+slug: fax-1843
+status: draft
+upload_title: "The Fax Machine Is Older Than the Telephone"
+voice: am_michael
+speed: 1.16
+subject_words: [FAX, BAIN, PENDULUM, TELEPHONE, PARIS, LYON, CIVIL]
+hashtags: ["#Fax", "#Inventions", "#TechHistory", "#Telephone", "#History", "#Shorts"]
+description: |
+  Alexander Bain patented the idea of the fax in 1843: two synchronised pendulums, one scanning a message, one copying it down the line. Bell's telephone came in 1876. And a commercial fax line opened between Paris and Lyon in February 1865, before the American Civil War was over.
+
+  What else is older than you think? 👇
+
+photos_wanted:
+  bain: {q: "Alexander Bain inventor", need: "portrait of the Scottish clockmaker Alexander Bain (1810-1877), not the philosopher"}
+  pantel: {q: "Caselli pantelegraph", need: "the pantelegraph machine (museum photo or 19th-c. engraving, PD)"}
+  telephone: {q: "Bell telephone 1876", need: "early Bell telephone or Bell with telephone"}
+  pendulum: {q: "pendulum clock mechanism", need: "close-up of a swinging pendulum, moody"}
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Alexander Bain's patent of 27 May 1843 covered electric printing telegraphs; it is regarded as the basic concept of the fax machine.", sources: ["https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)", "https://electronics.howstuffworks.com/gadgets/fax/history-of-fax.htm"]}
+  - {id: c2, status: fact, text: "Bell's telephone patent: 1876.", sources: ["https://www.britannica.com/technology/telephone"]}
+  - {id: c3, status: fact, text: "Bain used clocks to synchronise two pendulums for line-by-line scanning of a message.", sources: ["https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)"]}
+  - {id: c4, status: fact, text: "Caselli's pantelegraph began commercial service on the Paris-Lyon line on 16 February 1865 (often called the first commercial fax service).", sources: ["https://en.wikipedia.org/wiki/Pantelegraph", "https://en.wikipedia.org/wiki/Giovanni_Caselli"]}
+  - {id: c5, status: fact, text: "The American Civil War ended in spring 1865 (Lee surrendered at Appomattox on 9 April 1865).", sources: ["https://www.britannica.com/event/American-Civil-War"]}
+  - {id: c6, status: contested, text: "'First fax' priority is debated (Bain's concept vs Bakewell's 1848 copying telegraph vs Caselli's commercial system); we say Bain 'patented the idea'.", sources: ["https://engines.egr.uh.edu/episode/2069"]}
+checks:
+  - "c1/c3: read the Bain article's patent section in full; confirm 'pendulums kept in step by clocks'."
+  - "c4: confirm the 16 Feb 1865 date in the Pantelegraph article's sources."
+
+shots:
+  - id: hook
+    say: "The fax machine is older than the telephone."
+    claims: [c1, c2]
+    template: photo
+    image: pantel
+    top: {kicker: "OLDER THAN THE", head: "TELEPHONE", color: subject}
+    move: push_in
+    hits: [{at: TELEPHONE, fx: thud}]
+  - id: when
+    say: "Alexander Bain patented the idea in eighteen forty three. Bell's telephone came thirty three years later."
+    claims: [c1, c2, c6]
+    template: piece
+    piece: timeline
+    image: bain
+    timeline: {from: 1830, to: 1890, marks: [[1843, "FAX (BAIN)", "PATENT · 27 MAY 1843"], [1876, "TELEPHONE (BELL)", "PATENT · 1876"]], span: "33 YEARS EARLIER"}
+    top: {kicker: "PATENTED", head: "1843", color: sacred}
+    timeline_go: "BELL'S"
+    timeline_hit: LATER
+    hits: [{at: LATER, fx: thud}]
+  - id: how
+    say: "A pendulum swept across the message. Miles away, a second pendulum, kept in step by a clock, copied it line by line."
+    claims: [c3]
+    template: photo
+    image: pendulum
+    stamps: ["IN SYNC"]
+    top: {kicker: "HOW IT WORKED", head: "TWO PENDULUMS", color: emph}
+    hits: [{at: SWEPT, fx: whoosh}, {at: STEP, fx: tick}, {at: LINE, fx: tick}]
+  - id: where
+    say: "By eighteen sixty five, you could send one from Paris to Lyon."
+    claims: [c4]
+    template: photo
+    image: pantel
+    stamps: ["PARIS → LYON"]
+    top: {kicker: "FIRST FAX LINE", head: "1865", color: subject}
+    hits: [{at: PARIS, fx: whoosh}, {at: LYON, fx: thud}]
+  - id: pivot
+    say: "That's before the American Civil War was even over."
+    claims: [c4, c5]
+    template: photo
+    image: pantel
+    stamps: ["FEB 1865"]
+    top: {kicker: "BEFORE THE", head: "CIVIL WAR ENDED", color: red}
+    hits: [{at: CIVIL, fx: boom}]
+  - id: question
+    say: "So what else is older than you think?"
+    claims: [c1]
+    template: end_question
+    image: telephone
+    top: {kicker: "WHAT ELSE IS OLDER THAN YOU THINK?", head: "WHAT ELSE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

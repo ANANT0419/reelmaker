@@ -25,6 +25,8 @@ import requests
 
 from reelmaker import commons
 
+ROOT = Path(__file__).resolve().parent.parent
+
 UA = commons.UA
 FLICKR_OK = {"4": "CC BY 2.0", "5": "CC BY-SA 2.0", "7": "No known copyright restrictions",
              "9": "CC0", "10": "Public Domain Mark"}   # flickr.photos.licenses.getInfo ids
@@ -79,14 +81,15 @@ def flickr_item(pid: str) -> dict:
 
 def flickr_search(q: str, n: int = 15) -> list[dict]:
     d = _flickr("flickr.photos.search", text=q, license=",".join(FLICKR_OK), sort="relevance", content_type=1,
-                media="photos", per_page=n, extras="url_o,url_k,url_h,owner_name,license")
+                media="photos", per_page=n, extras="url_o,url_k,url_h,url_m,owner_name,license")
     out = []
     for p in d["photos"]["photo"]:
         for k in ("o", "k", "h"):
             if p.get(f"url_{k}"):
                 out.append({"ref": f"flickr:{p['id']}", "title": p.get("title", ""), "width": int(p[f"width_{k}"]),
                             "height": int(p[f"height_{k}"]), "license": FLICKR_OK.get(str(p["license"]), "?"),
-                            "author": p.get("ownername", ""), "page": f"https://www.flickr.com/photos/{p['owner']}/{p['id']}"})
+                            "author": p.get("ownername", ""), "page": f"https://www.flickr.com/photos/{p['owner']}/{p['id']}",
+                            "thumb": p.get("url_m")})
                 break
     return out
 
@@ -112,7 +115,7 @@ def pexels_item(pid: str) -> dict:
 def pexels_search(q: str, n: int = 15) -> list[dict]:
     d = _pexels("search", query=q, per_page=n)
     return [{"ref": f"pexels:{p['id']}", "title": p.get("alt", ""), "width": p["width"], "height": p["height"],
-             "license": "Pexels License", "author": p["photographer"], "page": p["url"]} for p in d["photos"]]
+             "license": "Pexels License", "author": p["photographer"], "page": p["url"], "thumb": p["src"]["medium"]} for p in d["photos"]]
 
 
 # ---------- Unsplash ----------
@@ -136,13 +139,14 @@ def unsplash_search(q: str, n: int = 15) -> list[dict]:
     d = _unsplash("search/photos", query=q, per_page=n)
     return [{"ref": f"unsplash:{p['id']}", "title": p.get("alt_description") or "", "width": p["width"],
              "height": p["height"], "license": "Unsplash License", "author": p["user"]["name"],
-             "page": p["links"]["html"]} for p in d["results"]]
+             "page": p["links"]["html"], "thumb": p["urls"]["small"]} for p in d["results"]]
 
 
 # ---------- Commons ----------
 def commons_search(q: str, n: int = 15) -> list[dict]:
     return [{"ref": it["title"], "title": it["description"][:60], "width": it.get("width", 0),
-             "height": it.get("height", 0), "license": it["license"], "author": it["author"], "page": it["page"]}
+             "height": it.get("height", 0), "license": it["license"], "author": it["author"], "page": it["page"],
+             "thumb": commons._thumb(it["url"], it.get("width", 0), 330)}
             for it in commons.search(q, limit=n, min_width=0)]
 
 
@@ -189,12 +193,55 @@ def search(q: str, min_height: int = 0) -> list[dict]:
     return sorted(out, key=lambda r: -min(r["height"], r["width"] * 1920 / 1080))
 
 
+def scout(ep_path: Path, per: int = 8) -> Path:
+    """For each photos_wanted entry not yet in photos:, search every platform and write a
+    contact sheet + list to review/<id>/photos/ so a person (or Claude) can pick by eye."""
+    import yaml
+    from PIL import Image, ImageDraw, ImageFont
+    ep = yaml.safe_load(ep_path.read_text())
+    out = ROOT / "review" / ep["id"] / "photos"
+    out.mkdir(parents=True, exist_ok=True)
+    md = [f"# Photo candidates for {ep['id']}-{ep['slug']}", ""]
+    for name, want in (ep.get("photos_wanted") or {}).items():
+        if name in (ep.get("photos") or {}):
+            continue
+        rows = [r for r in search(want["q"]) if r.get("thumb")][:per]
+        md += [f"## {name}: {want.get('need', '')}", f"query: `{want['q']}`", ""]
+        tiles = []
+        for k, r in enumerate(rows):
+            md.append(f"{k + 1}. `{r['ref']}` {r['width']}x{r['height']} · {r['license']} · {r['author'][:40]} · {r['page']}")
+            try:
+                im = Image.open(__import__("io").BytesIO(_get(r["thumb"], timeout=60).content)).convert("RGB")
+                im.thumbnail((300, 400))
+                tile = Image.new("RGB", (300, 430), (20, 20, 24))
+                tile.paste(im, ((300 - im.width) // 2, (400 - im.height) // 2))
+                ImageDraw.Draw(tile).text((6, 408), f"{k + 1} {r['source']} {r['width']}x{r['height']}", fill=(255, 220, 120),
+                                          font=ImageFont.load_default())
+                tiles.append(tile)
+            except Exception as e:
+                md.append(f"   (thumbnail failed: {e})")
+            time.sleep(1)
+        if tiles:
+            sheet = Image.new("RGB", (300 * min(4, len(tiles)), 430 * ((len(tiles) + 3) // 4)), (0, 0, 0))
+            for k, tile in enumerate(tiles):
+                sheet.paste(tile, (300 * (k % 4), 430 * (k // 4)))
+            sheet.save(out / f"{name}.jpg", quality=82)
+            md.append(f"\n![{name}]({name}.jpg)")
+        md.append("")
+    (out / "README.md").write_text("\n".join(md))
+    return out
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["search"])
-    ap.add_argument("query", nargs="+")
+    ap.add_argument("cmd", choices=["search", "scout"])
+    ap.add_argument("query", nargs="+", help="search words, or an episode YAML for scout")
     ap.add_argument("--min-height", type=int, default=0)
     a = ap.parse_args()
+    if a.cmd == "scout":
+        for q in a.query:
+            print("candidates:", scout(Path(q)))
+        raise SystemExit
     for r in search(" ".join(a.query), a.min_height):
         print(f"{r['width']:>5}x{r['height']:<5} {r['source']:8} {r['license'][:16]:16} {r['ref'][:48]:48} {r['title'][:50]}")
         print(f"{'':12}{r['page']}")

@@ -21,9 +21,9 @@ Only step 1 uses Claude. Steps 2–8 are one command, run on GitHub Actions at p
 
 Per topic, in one sitting:
 0. **Read `topics/requests.yaml`** (requests from the Studio) and script those first; set each one's `status: done` with `episodes: [ids]`.
-1. **Pick topics** with a real "wait, what?" fact and good free photos. Niche: lost engineering, ancient science, places that shouldn't exist.
+1. **Pick topics** worldwide with a real "wait, what?" fact and good free photos: lost engineering, ancient science, places that shouldn't exist, and **dots** (overlaps, inversions, "older than", living links, still running). Method and scoring: `docs/09-research-method.md`. Leads: `python -m reelmaker.dots` over `research/anchors.yaml` (add anchors as you research).
 2. **Research from sources**, not memory. Wikipedia (raw wikitext: `index.php?title=X&action=raw`) and the sources it cites. Every narrated line maps to a claim labelled `fact`, `estimate`, `tradition` or `contested`. Drop any number you can't find in the cited source.
-3. **Script**: about 40–46 s, 120–135 words, Kokoro speed 1.16. Hook in the first line. One idea per shot. End with a question.
+3. **Script**: about 25–45 s, 75–135 words, Kokoro speed 1.16. Photos: list what each shot needs under `photos_wanted:` (query and what it must show), push the episode to a `render/*` branch, and the review build writes candidate sheets to `review/<id>/photos/`. Pick by eye, move the refs to `photos:`, then tick the `checks:`. Hook in the first line. One idea per shot. End with a question.
 4. **One signature animation** per reel. Pick a set-piece from `reelmaker/pieces.py`, or write a new one when the idea needs it.
 
    | Set-piece | What it shows |

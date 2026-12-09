@@ -1,0 +1,78 @@
+# Dated anchors for the dot finder (python -m reelmaker.dots).
+# year: single date; start/end: a span (people, empires, species, things still running: end: now).
+# BCE years are negative. fame 1-3 (3 = everyone has a picture of it). family groups things that
+# feel like "the same era/box"; dots across families are the surprising ones.
+# verified: true only after the sources were read for a script. Unverified rows are leads.
+
+- {id: pyramid, label: "Great Pyramid of Giza finished", year: -2560, fame: 3, family: ancient-egypt, region: Egypt,
+   source: "https://www.worldhistory.org/Great_Pyramid_of_Giza/", verified: true}
+- {id: cleopatra, label: "Cleopatra", start: -69, end: -30, fame: 3, family: ancient-egypt, region: Egypt,
+   source: "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt"}
+- {id: mammoth, label: "woolly mammoths (last, Wrangel Island)", start: -300000, end: -2000, fame: 3, family: ice-age, region: Arctic,
+   source: "https://uni-tuebingen.de/en/university/news-and-publications/press-release/the-last-mammoths-died-on-a-remote-island/", verified: true}
+- {id: stonehenge, label: "Stonehenge sarsens raised", year: -2500, fame: 3, family: prehistory, region: England,
+   source: "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/"}
+- {id: moon, label: "Moon landing", year: 1969, fame: 3, family: modern, region: World,
+   source: "https://www.nasa.gov/mission/apollo-11/"}
+- {id: rome-fall, label: "Western Roman Empire falls", year: 476, fame: 3, family: classical, region: Europe,
+   source: "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"}
+- {id: oxford, label: "teaching at Oxford", start: 1096, end: now, fame: 3, family: medieval-europe, region: England,
+   source: "https://www.ox.ac.uk/about/organisation/history"}
+- {id: tenochtitlan, label: "Aztec Tenochtitlan", start: 1325, end: 1521, fame: 3, family: americas, region: Mexico,
+   source: "https://www.britannica.com/place/Tenochtitlan"}
+- {id: keiunkan, label: "Nishiyama Onsen Keiunkan (hotel)", start: 705, end: now, fame: 2, family: asia-medieval, region: Japan,
+   source: "https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan", verified: true}
+- {id: lindisfarne, label: "first big Viking raid (Lindisfarne)", year: 793, fame: 3, family: vikings, region: England,
+   source: "https://www.britannica.com/place/Lindisfarne"}
+- {id: charlemagne, label: "Charlemagne crowned emperor", year: 800, fame: 3, family: medieval-europe, region: Europe,
+   source: "https://www.britannica.com/biography/Charlemagne"}
+- {id: angkor, label: "Angkor Wat built", year: 1150, fame: 3, family: asia-medieval, region: Cambodia,
+   source: "https://www.britannica.com/topic/Angkor-Wat"}
+- {id: machu-picchu, label: "Machu Picchu built", year: 1450, fame: 3, family: americas, region: Peru,
+   source: "https://www.britannica.com/place/Machu-Picchu"}
+- {id: fax, label: "fax patented (Bain)", year: 1843, fame: 3, family: modern-tech, region: Scotland,
+   source: "https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)", verified: true}
+- {id: pantelegraph, label: "first commercial fax line (Paris–Lyon)", year: 1865, fame: 1, family: modern-tech, region: France,
+   source: "https://en.wikipedia.org/wiki/Pantelegraph", verified: true}
+- {id: telephone, label: "telephone patented (Bell)", year: 1876, fame: 3, family: modern-tech, region: USA,
+   source: "https://www.britannica.com/technology/telephone"}
+- {id: civil-war, label: "American Civil War", start: 1861, end: 1865, fame: 3, family: 19th-century, region: USA,
+   source: "https://www.britannica.com/event/American-Civil-War"}
+- {id: cw-pension, label: "last Civil War pension paid (Irene Triplett)", end: 2020, start: 1885, fame: 2, family: modern, region: USA,
+   source: "https://www.smithsonianmag.com/smart-news/last-person-receive-civil-war-pension-dies-180975049/", verified: true}
+- {id: titanic, label: "Titanic sinks", year: 1912, fame: 3, family: modern, region: Atlantic,
+   source: "https://www.britannica.com/topic/Titanic"}
+- {id: wright, label: "first powered flight", year: 1903, fame: 3, family: modern-tech, region: USA,
+   source: "https://www.britannica.com/technology/Wright-flyer"}
+- {id: samurai, label: "samurai as a class (abolished)", start: 1100, end: 1876, fame: 3, family: asia-medieval, region: Japan,
+   source: "https://www.britannica.com/topic/samurai"}
+- {id: harvard, label: "Harvard founded", start: 1636, end: now, fame: 3, family: early-modern, region: USA,
+   source: "https://www.harvard.edu/about/history/"}
+- {id: calculus, label: "calculus (Newton/Leibniz)", year: 1684, fame: 2, family: early-modern, region: Europe,
+   source: "https://www.britannica.com/science/calculus-mathematics"}
+- {id: sharks, label: "sharks (lineage)", start: -450000000, end: now, fame: 3, family: deep-time, region: World,
+   source: "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees", verified: true}
+- {id: trees, label: "first trees (Wattieza)", year: -385000000, fame: 3, family: deep-time, region: World,
+   source: "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees", verified: true}
+- {id: t-rex, label: "Tyrannosaurus rex", start: -68000000, end: -66000000, fame: 3, family: dinosaurs, region: N. America,
+   source: "https://www.britannica.com/animal/Tyrannosaurus-rex"}
+- {id: stegosaurus, label: "Stegosaurus", start: -155000000, end: -145000000, fame: 3, family: dinosaurs, region: N. America,
+   source: "https://www.britannica.com/animal/Stegosaurus"}
+- {id: kailasa, label: "Kailasa temple carved", year: 760, fame: 2, family: india-medieval, region: India,
+   source: "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", verified: true}
+- {id: notre-dame, label: "Notre-Dame begun", year: 1163, fame: 3, family: medieval-europe, region: France,
+   source: "https://www.britannica.com/topic/Notre-Dame-de-Paris", verified: true}
+- {id: iron-pillar, label: "Iron Pillar of Delhi made", year: 400, fame: 2, family: india-classical, region: India,
+   source: "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi", verified: true}
+- {id: printing-press, label: "Gutenberg press", year: 1450, fame: 3, family: early-modern, region: Germany,
+   source: "https://www.britannica.com/biography/Johannes-Gutenberg"}
+- {id: columbus, label: "Columbus reaches the Americas", year: 1492, fame: 3, family: early-modern, region: Americas,
+   source: "https://www.britannica.com/biography/Christopher-Columbus"}
+- {id: great-wall-ming, label: "Ming Great Wall (main build)", start: 1368, end: 1644, fame: 3, family: asia-medieval, region: China,
+   source: "https://www.britannica.com/topic/Great-Wall-of-China"}
+- {id: dodo, label: "dodo (last sighting)", start: -1000000, end: 1662, fame: 3, family: animals, region: Mauritius,
+   source: "https://www.britannica.com/animal/dodo-extinct-bird"}
+- {id: shakespeare, label: "Shakespeare", start: 1564, end: 1616, fame: 3, family: early-modern, region: England,
+   source: "https://www.britannica.com/biography/William-Shakespeare"}
+- {id: taj, label: "Taj Mahal completed", year: 1653, fame: 3, family: india-mughal, region: India,
+   source: "https://www.britannica.com/topic/Taj-Mahal"}

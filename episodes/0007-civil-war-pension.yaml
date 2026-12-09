@@ -1,0 +1,84 @@
+# Episode 0007: the US paid a Civil War pension until 2020 (dot: living link)
+id: "0007"
+slug: civil-war-pension
+status: draft
+upload_title: "The US Paid a Civil War Pension Until 2020"
+voice: am_michael
+speed: 1.16
+subject_words: [CIVIL, WAR, PENSION, IRENE, MOSE, TRIPLETT, SIDES]
+hashtags: ["#CivilWar", "#History", "#USHistory", "#TIL", "#Shorts"]
+description: |
+  Irene Triplett died on 31 May 2020, the last person drawing a pension from the American Civil War: $73.13 a month. Her father, Mose, born in 1846, fought on both sides of the war, and was 83 when she was born.
+
+  What's the oldest thing your family is connected to? 👇
+
+photos_wanted:
+  soldiers: {q: "American Civil War soldiers photograph Library of Congress", need: "PD period photo of soldiers, portrait crop works"}
+  camp: {q: "Civil War camp photograph 1862", need: "camp or battlefield scene, PD"}
+  cheque: {q: "pension certificate Civil War", need: "pension paperwork/document, PD"}
+  graves: {q: "Civil War cemetery headstones", need: "rows of headstones, quiet mood"}
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Irene Triplett (9 Jan 1930 - 31 May 2020) was the last person receiving a Civil War pension.", sources: ["https://www.smithsonianmag.com/smart-news/last-person-receive-civil-war-pension-dies-180975049/", "https://en.wikipedia.org/wiki/Irene_Triplett"]}
+  - {id: c2, status: fact, text: "The Department of Veterans Affairs paid her $73.13 a month.", sources: ["https://www.spokesman.com/stories/2020/jun/04/the-last-american-to-collect-a-civil-war-pension-7/", "https://en.wikipedia.org/wiki/Irene_Triplett"]}
+  - {id: c3, status: fact, text: "Her father, Mose Triplett (1846-1938), fought on both sides: first for the Confederacy, then for the Union.", sources: ["https://time.com/95195/civil-war-pensioner", "https://en.wikipedia.org/wiki/Irene_Triplett"]}
+  - {id: c4, status: fact, text: "Mose was 83 when Irene was born in 1930 (mother: his second wife, Elida Hall; her age differs by source, so not stated).", sources: ["https://en.wikipedia.org/wiki/Irene_Triplett"]}
+  - {id: c5, status: fact, text: "American Civil War: 1861-1865.", sources: ["https://www.britannica.com/event/American-Civil-War"]}
+checks:
+  - "c3: confirm 'deserted the Confederacy, joined the Union' wording in Time/Wikipedia before using 'switched sides'."
+  - "c2: the pension passed to her because of her disabilities; keep the wording neutral and respectful."
+
+shots:
+  - id: hook
+    say: "The United States was still paying a Civil War pension in twenty twenty."
+    claims: [c1]
+    template: photo
+    image: soldiers
+    top: {kicker: "STILL PAYING IN", head: "2020", color: subject}
+    move: push_in
+    hits: [{at: TWENTY, fx: thud}]
+  - id: span
+    say: "That war ended in eighteen sixty five. The last payment went out a hundred and fifty five years later."
+    claims: [c1, c5]
+    template: piece
+    piece: timeline
+    image: camp
+    timeline: {from: 1855, to: 2030, marks: [[1865, "WAR ENDS", "1865"], [2020, "LAST PAYMENT", "MAY 2020"]], span: "155 YEARS"}
+    top: {kicker: "FROM THE WAR TO", head: "THE LAST PAYMENT", color: sacred}
+    timeline_go: LAST
+    timeline_hit: LATER
+    hits: [{at: LATER, fx: thud}]
+  - id: who
+    say: "It went to Irene Triplett. Her father Mose was a Civil War soldier. He was eighty three when she was born."
+    claims: [c1, c4]
+    template: counter
+    image: soldiers
+    counter: {to: 83, unit: "YEARS OLD", label: "MOSE TRIPLETT, WHEN IRENE WAS BORN (1930)"}
+    top: {kicker: "HER FATHER WAS", head: "83", color: emph}
+    counter_from: EIGHTY
+    counter_to: BORN
+    label_at: BORN
+  - id: sides
+    say: "And Mose fought for both sides. Confederate first, then Union."
+    claims: [c3]
+    template: photo
+    image: camp
+    stamps: ["BOTH SIDES"]
+    top: {kicker: "PLOT TWIST", head: "BOTH SIDES", color: red}
+    hits: [{at: BOTH, fx: boom}]
+  - id: amount
+    say: "Her pension? Seventy three dollars and thirteen cents a month."
+    claims: [c2]
+    template: photo
+    image: cheque
+    stamps: ["$73.13 / MONTH"]
+    top: {kicker: "THE PENSION", head: "$73.13", color: emph}
+    hits: [{at: SEVENTY, fx: tick}, {at: MONTH, fx: thud}]
+  - id: question
+    say: "So what's the oldest thing your family is connected to?"
+    claims: [c1]
+    template: end_question
+    image: graves
+    top: {kicker: "WHAT'S YOUR FAMILY'S", head: "OLDEST LINK?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

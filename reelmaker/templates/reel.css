@@ -91,7 +91,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
         font: 700 30px "JetBrains Mono"; color: #fff; padding: 12px 22px; background: rgba(0,0,0,.55);
         border: 2px solid var(--sacred); letter-spacing: .04em; }
 .chip.low { top: 1260px; border-color: var(--emph); color: var(--emph); }
-.stamp { position: absolute; left: 50%; z-index: 22; transform: translateX(-50%) rotate(var(--r));
+.stamp { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; z-index: 22; transform: rotate(var(--r));
          font: 400 118px/1 "Bebas Neue"; color: var(--red); padding: 8px 30px 2px;
          border: 9px solid var(--red); border-radius: 10px; background: rgba(255,255,255,.08);
          text-shadow: 0 0 1px var(--red); box-shadow: 0 10px 30px rgba(0,0,0,.45); white-space: nowrap;

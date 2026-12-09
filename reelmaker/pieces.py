@@ -82,11 +82,12 @@ def timeline(sid, s0, d, at, sh):
     y0, y1 = c["from"], c["to"]
     PX = max(7.0, 520 / max(1, c["marks"][-1][0] - c["marks"][0][0]))   # keep the marks ≥ 520 px apart
     ticks = []
-    step = 20 if PX < 10 else 10
+    step = next(s for s in (10, 20, 50, 100, 200, 500, 1000, 5000, 10000) if s * PX >= 60 or s == 10000)
+    yname = lambda y: f"{-y} BCE" if y < 0 else str(y)
     for y in range(y0 - y0 % step, y1 + 1, step):
-        major = y % (100 if PX < 10 else 20) == 0
+        major = y % (step * next(m for m in (1, 2, 5, 10) if m * step * PX >= 200 or m == 10)) == 0
         ticks.append(f'<i class="tk{" mj" if major else ""}" style="left:{(y - y0) * PX:.0f}px">'
-                     + (f'<em>{y}</em>' if major else '') + '</i>')
+                     + (f'<em>{yname(y)}</em>' if major else '') + '</i>')
     marks = "".join(
         f'<div class="tmark" id="{sid}m{k}" style="left:{(yr - y0) * PX:.0f}px"><s></s>'
         f'<b>{html.escape(name)}</b><span>{html.escape(sub)}</span></div>'

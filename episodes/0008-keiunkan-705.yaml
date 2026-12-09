@@ -1,0 +1,83 @@
+# Episode 0008: a hotel open since 705 (dot: still running)
+id: "0008"
+slug: keiunkan-705
+status: draft
+upload_title: "This Hotel Has Been Open Since 705 AD"
+voice: am_michael
+speed: 1.16
+subject_words: [HOTEL, KEIUNKAN, VIKINGS, GENERATIONS, FAMILY, JAPAN, SPRING]
+hashtags: ["#Japan", "#Onsen", "#OldestHotel", "#History", "#Travel", "#Shorts"]
+description: |
+  Nishiyama Onsen Keiunkan, a hot-spring inn in Yamanashi, Japan, has been taking guests since 705: Guinness named it the world's oldest hotel in 2011. It was nearly 90 years old when the Vikings first raided England, and one family has run it for 52 generations. (The buildings are modern; the business never stopped.)
+
+  What would you keep running for 1,300 years? 👇
+
+photos_wanted:
+  exterior: {q: "Nishiyama Onsen Keiunkan", need: "the inn itself (Commons: File:Wikipedia-Nisiyama-Onsen-705AD.jpg, CC BY-SA 4.0)"}
+  onsen: {q: "Japanese onsen outdoor bath river", need: "steaming outdoor bath, Japan"}
+  valley: {q: "Hayakawa Yamanashi valley", need: "mountain valley around Hayakawa / Southern Alps"}
+  lindisfarne: {q: "Lindisfarne Priory", need: "Lindisfarne priory ruins"}
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Nishiyama Onsen Keiunkan, a hot-spring inn in Hayakawa, Yamanashi, was founded in 705 (Keiun era, 704-708); Guinness recognised it as the world's oldest hotel in 2011.", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan", "https://fortune.com/2016/01/26/oldest-hotel-keiunkan/"]}
+  - {id: c2, status: fact, text: "Run by the same family for 52 generations (counted through blood relatives and adoptions).", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan", "https://www.hospitalitynet.org/opinion/4089575.html"]}
+  - {id: c3, status: fact, text: "The Viking raid on Lindisfarne, 793, is traditionally the start of the Viking Age in England.", sources: ["https://www.britannica.com/place/Lindisfarne"]}
+  - {id: c4, status: fact, text: "The current hotel buildings are modern (renovated in recent decades); the record is for continuous operation.", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan"]}
+checks:
+  - "c2: confirm the 52-generation count and the 'adoption' detail in the Wikipedia article's sources."
+  - "c4: confirm the renovation decade (Wikipedia says the building was renovated in 1997); say just 'modern'."
+  - "map: confirm coordinates of Nishiyama Onsen (approx. 35.45 N, 138.27 E) before rendering."
+
+shots:
+  - id: hook
+    say: "This hotel has been open since the year seven oh five."
+    claims: [c1]
+    template: photo
+    image: exterior
+    top: {kicker: "OPEN SINCE", head: "705 CE", color: subject}
+    move: push_in
+    hits: [{at: FIVE, fx: thud}]
+  - id: vikings
+    say: "It was almost ninety years old when the Vikings first raided England."
+    claims: [c1, c3]
+    template: piece
+    piece: timeline
+    image: lindisfarne
+    timeline: {from: 690, to: 810, marks: [[705, "KEIUNKAN OPENS", "705 CE"], [793, "VIKINGS RAID LINDISFARNE", "793 CE"]], span: "88 YEARS OLD"}
+    top: {kicker: "ALREADY", head: "88 YEARS OLD", color: sacred}
+    timeline_go: VIKINGS
+    timeline_hit: ENGLAND
+    hits: [{at: VIKINGS, fx: boom}]
+  - id: where
+    say: "It's a hot spring inn in the mountains of Yamanashi, Japan."
+    claims: [c1]
+    template: map_zoom
+    map: {lat: 35.45, lon: 138.27, label: "KEIUNKAN", pins: [[35.3606, 138.7274, "MT FUJI"], [35.6762, 139.6503, "TOKYO"]]}
+    top: {kicker: "YAMANASHI", head: "JAPAN", color: subject}
+  - id: family
+    say: "And one family has run it for fifty two generations."
+    claims: [c2]
+    template: counter
+    image: onsen
+    counter: {to: 52, unit: "GENERATIONS", label: "ONE FAMILY · SINCE 705"}
+    top: {kicker: "ONE FAMILY", head: "52 GENERATIONS", color: emph}
+    counter_from: FIFTY
+    counter_to: GENERATIONS
+    label_at: FAMILY
+  - id: honest
+    say: "The buildings are modern. The business just never closed. Guinness called it the oldest hotel on Earth."
+    claims: [c4, c1]
+    template: photo
+    image: valley
+    stamps: ["NEVER CLOSED"]
+    top: {kicker: "IT NEVER", head: "CLOSED", color: subject}
+    move: pull_out
+    hits: [{at: NEVER, fx: thud}, {at: GUINNESS, fx: boom}]
+  - id: question
+    say: "So what would you keep running for thirteen hundred years?"
+    claims: [c1]
+    template: end_question
+    image: exterior
+    top: {kicker: "WHAT WOULD YOU", head: "KEEP RUNNING?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

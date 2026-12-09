@@ -65,6 +65,11 @@ jobs:
           fi
           failed=""
           for ep in $list; do   # one failing episode doesn't stop the others
+            if python -c "import sys,yaml;e=yaml.safe_load(open('episodes/$ep.yaml'));w=e.get('photos_wanted') or {};sys.exit(0 if set(w)-set(e.get('photos') or {}) else 1)"; then
+              echo "photos still to pick for $ep: scouting candidates" | tee -a review/build.log
+              python -m reelmaker.photos scout "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || failed="$failed $ep"
+              continue
+            fi
             if python -m reelmaker.produce "episodes/$ep.yaml" 2>&1 | grep -v "hf-progress" | tee -a review/build.log; then
               python -m reelmaker.review "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || failed="$failed $ep"
             else
