@@ -199,7 +199,8 @@ def yt_schedule(ids: list[str]) -> None:
         r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
                          params={"part": "status", "id": yt["id"]}).json()
         if not r.get("items"):
-            print(f"{i}: video {yt['id']} not found, skipped"); continue
+            print(f"{i}: video {yt['id']} not visible to this login, skipped (the refresh token needs the full "
+                  "youtube scope, not just youtube.upload: docs/07-pipeline.md)"); continue
         st = r["items"][0]["status"]
         if st.get("privacyStatus") != "private" or st.get("publishAt"):
             print(f"{i}: already {st.get('privacyStatus')} {st.get('publishAt') or ''}, left alone"); continue

@@ -55,7 +55,7 @@ Per topic, in one sitting:
 1. console.cloud.google.com → new project "reelmaker" → APIs & Services → Library → **YouTube Data API v3** → Enable.
 2. OAuth consent screen → External → app name, your email → Scopes: skip → Test users: add the channel's Google account. Then **Publish app** ("In production"). In Testing mode the login expires every 7 days. You'll see an "unverified app" warning when you sign in, which is fine for your own channel.
 3. Credentials → Create credentials → OAuth client ID → **Web application** → Authorised redirect URI: `https://developers.google.com/oauthplayground` → copy the Client ID and Client secret.
-4. developers.google.com/oauthplayground → gear icon → tick "Use your own OAuth credentials" → paste both → Step 1: type `https://www.googleapis.com/auth/youtube.upload` → Authorize APIs → sign in with the channel account → Step 2: **Exchange authorization code for tokens** → copy the **Refresh token**.
+4. developers.google.com/oauthplayground → gear icon → tick "Use your own OAuth credentials" → paste both → Step 1: type `https://www.googleapis.com/auth/youtube` (full scope: uploading *and* scheduling already-uploaded videos; `youtube.upload` alone can only upload) → Authorize APIs → sign in with the channel account → Step 2: **Exchange authorization code for tokens** → copy the **Refresh token**.
 5. Optional but needed for public auto-posting: submit the YouTube API Services audit form (until it passes, API uploads are locked to private).
 
 ### Instagram (about 20 minutes)
