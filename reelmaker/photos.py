@@ -147,7 +147,7 @@ def unsplash_search(q: str, n: int = 15) -> list[dict]:
 def commons_search(q: str, n: int = 15) -> list[dict]:
     return [{"ref": it["title"], "title": it["description"][:60], "width": it.get("width", 0),
              "height": it.get("height", 0), "license": it["license"], "author": it["author"], "page": it["page"],
-             "thumb": commons._thumb(it["url"], it.get("width", 0), 330)}
+             "thumb": commons._thumb(it["orig"], it.get("width", 0), 330)}
             for it in commons.search(q, limit=n, min_width=0)]
 
 

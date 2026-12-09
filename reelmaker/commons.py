@@ -88,6 +88,7 @@ def search(query: str, limit: int = 20, min_width: int = 1200) -> list[dict]:
         out.append({
             "title": p["title"],
             "url": _thumb(ii["url"], ii.get("width", 0)),
+            "orig": ii["url"],
             "width": ii.get("width", 0), "height": ii.get("height", 0),
             "page": ii.get("descriptionurl"),
             "author": _strip(meta.get("Artist", {}).get("value", "unknown")),
