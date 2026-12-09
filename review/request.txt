@@ -1,2 +1,7 @@
-# Mac runner test (Dec 9)
-0006-fax-1843
+# masters for the ready reels, built on the Mac (Dec 9)
+0005-mammoths-pyramid
+0007-civil-war-pension
+0008-keiunkan-705
+0009-guillotine-1977
+0010-dodo-taj
+0011-samurai-telephone
