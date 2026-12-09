@@ -67,6 +67,7 @@ jobs:
           fi
           failed=""
           for ep in $list; do   # one failing episode doesn't stop the others
+            echo "${ep:0:4}" >> "$RUNNER_TEMP/built"   # copy-to-main copies only these (not stale sheets on the branch)
             if python -c "import sys,yaml;e=yaml.safe_load(open('episodes/$ep.yaml'));w=e.get('photos_wanted') or {};sys.exit(0 if set(w)-set(e.get('photos') or {}) else 1)"; then
               echo "photos still to pick for $ep: scouting candidates" | tee -a review/build.log
               python -m reelmaker.photos scout "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || failed="$failed $ep"
@@ -125,6 +126,8 @@ jobs:
           if [[ "$GITHUB_REF_NAME" == render/* ]] && ls -d review/0*/ >/dev/null 2>&1; then
             rm -rf "$RUNNER_TEMP/rv" && cp -r review "$RUNNER_TEMP/rv"
             git fetch -q origin main && git checkout -q -B studio-copy origin/main
-            for d in "$RUNNER_TEMP"/rv/0*/; do rm -rf "review/$(basename "$d")"; cp -r "$d" review/; done
+            for id in $(sort -u "$RUNNER_TEMP/built" 2>/dev/null); do
+              [ -d "$RUNNER_TEMP/rv/$id" ] && rm -rf "review/$id" && cp -r "$RUNNER_TEMP/rv/$id" review/
+            done
             git add review/0* && (git diff --cached --quiet || (git commit -qm "review sheets from $GITHUB_REF_NAME [skip ci]" && (git push -q origin HEAD:main || (git pull -q --rebase origin main && git push -q origin HEAD:main))))
           fi
