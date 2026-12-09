@@ -1,7 +1,7 @@
 # Episode 0019: the largest cathedral on Earth for almost 1,000 years; church, mosque, museum, mosque (dot: still standing)
 id: "0019"
 slug: hagia-sophia
-status: draft
+status: ready
 upload_title: "The Biggest Cathedral on Earth for 1,000 Years"
 voice: am_michael
 speed: 1.16
@@ -18,12 +18,18 @@ photos_wanted:
   seville: {q: "Seville Cathedral exterior", need: "Seville Cathedral, wide"}
   mosaic: {q: "Hagia Sophia Deesis mosaic", need: "a Byzantine mosaic inside Hagia Sophia"}
 
+photos:
+  exterior: "File:Hagia Sophia Mars 2013.jpg"
+  interior: "File:Dome Interior Hagia Sophia, Ayasofya Camii (52366344263).jpg"
+  seville: "File:Seville April 2019-11.jpg"
+  mosaic: "File:Deesis mosaic Christ Pantocrator in 2016 9101.jpg"
+
 claims:
   - {id: c1, status: fact, text: "Hagia Sophia was built under Justinian I between 532 and 537.", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://www.britannica.com/topic/Hagia-Sophia"]}
   - {id: c2, status: fact, text: "It was the world's largest cathedral for nearly a thousand years, until Seville Cathedral (completed c. 1520; consecrated 1507).", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://en.wikipedia.org/wiki/Seville_Cathedral"]}
   - {id: c3, status: fact, text: "It was a cathedral until 1453, a mosque 1453-1934, a museum 1934-2020, and was reclassified as a mosque in July 2020.", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://www.britannica.com/topic/Hagia-Sophia"]}
   - {id: c4, status: estimate, text: "The main dome is about 31-33 m in diameter.", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://www.britannica.com/topic/Hagia-Sophia"]}
-checks: []   # researched 2026-12-09
+checks: []   # done 2026-12-09: claims sourced (two per hook number); every frame of the Mac build checked by Claude (owner reviews on YouTube before publishing)
 
 shots:
   - id: hook

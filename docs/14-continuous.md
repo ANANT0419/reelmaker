@@ -26,4 +26,4 @@ Pausing: the owner can say "pause" to any chat (it disables the scheduled task),
 | Batch | Branch | Episodes | Stage | Notes |
 |---|---|---|---|---|
 | Temples 1 | `render/temples` | 0012–0017 | ready, posting (Dec 9) | owner approved |
-| Temples 2 | `render/temples2` | 0018–0022 | scouting (Dec 9) | handled by the "temple batch 2" chat until it is built |
+| Temples 2 | `render/temples2` | 0018–0022 | ready, uploading (Dec 9) | weak spots: 0020 `plots` is a 1953 b/w aerial (low-res), 0020 `carpentry` shows the new 2013 shrine, not carpenters; 0022 is short (~20 s) |

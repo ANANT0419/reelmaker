@@ -1,7 +1,7 @@
 # Episode 0020: Japan's holiest shrine is rebuilt from scratch every 20 years (dot: old and new at once)
 id: "0020"
 slug: ise-rebuilt
-status: draft
+status: ready
 upload_title: "Japan Tears Down Its Holiest Shrine Every 20 Years"
 voice: am_michael
 speed: 1.16
@@ -18,13 +18,19 @@ photos_wanted:
   gate: {q: "Ise Jingu Uji Bridge torii", need: "the torii / Uji Bridge entrance at Ise"}
   carpentry: {q: "Ise Jingu Shikinen Sengu construction", need: "carpenters / cypress wood during a rebuilding"}
 
+photos:
+  shrine: "File:Naiku 04.jpg"
+  plots: "File:Ise Shrine Naiku 1953-8-26.jpg"
+  gate: "File:Ise Ise-jingu Ujibashi Bridge 1.jpg"
+  carpentry: "File:Shikinen-sengu 001.jpg"
+
 claims:
   - {id: c1, status: fact, text: "Ise's main shrine buildings are rebuilt every 20 years on an adjacent plot (Shikinen Sengu), and the old ones dismantled.", sources: ["https://en.wikipedia.org/wiki/Ise_Grand_Shrine", "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years"]}
   - {id: c2, status: fact, text: "The 62nd Shikinen Sengu took place in 2013.", sources: ["https://www.mlit.go.jp/tagengo-db/en/H30-00745.html", "https://www.weather.com/travel/news/ise-jingu-rebuilt-japan-62nd-time-photos-20130917"]}
   - {id: c3, status: estimate, text: "The custom began in the late 7th century under Empress Jitō, about 1,300 years ago.", sources: ["https://www.britannica.com/topic/Ise-Shrine", "https://www.smithsonianmag.com/smart-news/this-japanese-shrine-has-been-torn-down-and-rebuilt-every-20-years-for-the-past-millennium-575558/"]}
   - {id: c4, status: fact, text: "One stated purpose is passing traditional building skills to the next generation.", sources: ["https://www.weforum.org/stories/2019/04/japans-holiest-shrine-is-pulled-down-and-rebuilt-every-20-years-on-purpose/", "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years"]}
   - {id: c5, status: fact, text: "The 63rd rebuilding is scheduled to complete in 2033.", sources: ["https://www.timeout.com/asia/news/why-japans-most-sacred-shrine-is-rebuilt-every-20-years-050726", "https://en.wikipedia.org/wiki/Ise_Grand_Shrine"]}
-checks: []   # researched 2026-12-09
+checks: []   # done 2026-12-09: claims sourced (two per hook number); every frame of the Mac build checked by Claude (owner reviews on YouTube before publishing)
 
 shots:
   - id: hook

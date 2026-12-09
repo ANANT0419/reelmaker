@@ -1,7 +1,7 @@
 # Episode 0021: Ethiopia's churches carved down into solid rock; a pair with Kailasa (dot: carved, not built)
 id: "0021"
 slug: lalibela-carved
-status: draft
+status: ready
 upload_title: "These Churches Were Carved Down Into Solid Rock"
 voice: am_michael
 speed: 1.16
@@ -18,13 +18,19 @@ photos_wanted:
   worship: {q: "Lalibela pilgrims white clothes church", need: "worshippers in white at a Lalibela church"}
   kailasa: {q: "Kailasa temple Ellora", need: "Kailasa temple (Ellora Cave 16), wide"}
 
+photos:
+  george: "File:Bete Giyorgis 02.jpg"
+  trench: "File:Biete Gabriel Raphael (House of Gabriel Raphael) Lalibela Ethiopia (1).jpg"
+  worship: "File:Lalibela, san giorgio, esterno 24.jpg"
+  kailasa: "File:Kailasa Ellora.jpg"
+
 claims:
   - {id: c1, status: fact, text: "The churches were carved from the top down out of solid rock (trenches cut around a block, then carved inside and out).", sources: ["https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela", "https://www.britannica.com/place/Lalibela"]}
   - {id: c2, status: estimate, text: "Eleven churches attributed to King Lalibela (r. c. 1181-1221), dated to the 12th-13th centuries; some may be older (debated).", sources: ["https://whc.unesco.org/en/list/18/", "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela"]}
   - {id: c3, status: tradition, text: "He intended them as a new Jerusalem; his hagiography says angels helped.", sources: ["https://en.wikipedia.org/wiki/Lalibela", "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela"]}
   - {id: c4, status: fact, text: "They remain places of Ethiopian Orthodox worship and pilgrimage.", sources: ["https://whc.unesco.org/en/list/18/", "https://www.britannica.com/place/Lalibela"]}
   - {id: c5, status: fact, text: "Kailasa (Ellora Cave 16), 8th century, was also carved top-down from a single rock.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", "https://www.britannica.com/place/Ellora-Caves"]}
-checks: []   # researched 2026-12-09
+checks: []   # done 2026-12-09: claims sourced (two per hook number); every frame of the Mac build checked by Claude (owner reviews on YouTube before publishing)
 
 shots:
   - id: hook
