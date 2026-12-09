@@ -1,0 +1,20 @@
+# How chats are split (Dec 2026)
+
+Long chats fill up and lose detail. Work is split by module (`docs/12-modules.md`), one chat per job,
+each started with a short prompt and finished with a handoff in `docs/10-status.md`.
+
+| Chat | Owns | Starts from |
+|---|---|---|
+| **Lead chat** (one at a time) | Plans, decides what's next, starts the other chats, keeps `docs/10-status.md` | `docs/10-status.md` |
+| **Batch chat** (one per batch, e.g. "Temple batch 2") | Modules 2-3 + 9 for its episodes: research, script, photo picks, build, fix, report | its episodes + `docs/09-research-method.md` |
+| **Studio chat** | Module 12 (`studio/index.html`, copy in `reelmaker-studio`) | `docs/08-studio.md` |
+| **Module chat** (as needed, e.g. "Photos module", "Voice: test CosyVoice2") | One module's upgrade | `docs/12-modules.md` row + its files |
+
+Rules
+- A chat works on its own branch and merges to `main` only its own files.
+- Before it ends, it writes what changed and what's next into `docs/10-status.md` (2-5 lines).
+- Masters are never re-rendered by code upgrades (render once; `reelmaker/master.py`).
+- The lead chat can message other chats (send_message) and start new ones (create_session); the owner
+  only needs to talk to the lead chat.
+
+Prompt to start a new lead chat: "continue reelmaker as lead: read docs/10-status.md and docs/13-chats.md".
