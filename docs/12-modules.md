@@ -25,9 +25,9 @@ rewritten without touching the others as long as it reads and writes the same fi
 Legacy: `reelmaker/render.py` (v0 ffmpeg Ken Burns) is superseded by module 6/8; keep until nothing imports it.
 
 ## Rules for upgrades
-- **Fingerprint:** any change in `reelmaker/` (except master, posting, upload, review, dots, score) or `style/`
-  changes every reel's fingerprint, so existing masters re-render once (free on the Mac). Batch such
-  changes instead of trickling them.
+- **Render once (owner rule, Dec 9):** a saved master is posted as is. Its fingerprint covers only the
+  episode's video fields (shots, photos, voice, map…), not the code, so upgrading any module never
+  re-renders approved reels. To re-render one on purpose: `masters` workflow with `drop`, then build it again.
 - A module may add new fields to the YAML; it must ignore fields it doesn't know.
 - Each module should be runnable alone on one episode (most are: `python -m reelmaker.<module> episodes/…`).
 

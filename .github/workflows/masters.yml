@@ -1,0 +1,25 @@
+# Maintenance for saved masters (reelmaker/master.py): relabel or drop, no rendering. Runs in seconds.
+name: masters
+on:
+  workflow_dispatch:
+    inputs:
+      cmd: {description: "relabel or drop", required: true, default: relabel}
+      episodes: {description: "episode file names without .yaml, space separated", required: true}
+permissions:
+  contents: write
+jobs:
+  masters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pyyaml
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          CMD: ${{ inputs.cmd }}
+          EPS: ${{ inputs.episodes }}
+        run: |
+          case "$CMD" in relabel|drop) ;; *) echo "bad cmd"; exit 1;; esac
+          for ep in $EPS; do
+            case "$ep" in *[!A-Za-z0-9-]*) echo "bad name $ep"; exit 1;; esac
+            python -m reelmaker.master "$CMD" "episodes/$ep.yaml" || true
+          done
