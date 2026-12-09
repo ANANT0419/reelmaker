@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Reelmaker Studio</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'unsafe-inline'; img-src blob: data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'unsafe-inline'; img-src blob: data:; media-src blob:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js" integrity="sha384-+pxiN6T7yvpryuJmE1gM9PX7yQit15auDb+ZwwvJOd/4be2Cie5/IuVXgQb/S9du" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <style>
 :root{--bg:#07130f;--card:#0f211a;--line:#1f3a30;--ink:#eef3f0;--dim:#9db3aa;--accent:#3df5a0;--gold:#e9b44c;--red:#ff6b5e;--blue:#7cc4ff;--radius:14px}
@@ -236,6 +236,19 @@ function episodeCard(ep){
     });
     rev.append(frames);
   } else rev.append(h("p",{class:"hint"},"No review render yet. Tap “Make review” to build one (about 20 minutes)."));
+  // the review video itself (720p copy on the "previews" branch)
+  const watch = h("button",{}, "▶ Watch preview");
+  watch.addEventListener("click", async () => {
+    watch.disabled = true; watch.textContent = "Loading video…";
+    try {
+      const b = await gh(`/repos/${REPO}/contents/${ep.id}.mp4?ref=previews`, {accept: "application/vnd.github.raw+json", raw: "blob"});
+      if (!b) { watch.textContent = "No preview video yet (made by the next review build)"; return; }
+      const v = h("video",{controls: "", playsinline: "", class: "sheet", style: "width:100%;max-height:80vh;background:#000"});
+      v.src = URL.createObjectURL(new Blob([b], {type: "video/mp4"}));
+      watch.replaceWith(v); v.play().catch(() => {});
+    } catch (e) { watch.disabled = false; watch.textContent = "▶ Watch preview"; toast("Could not load video: " + e.message, true); }
+  });
+  rev.prepend(watch);
   card.append(rev);
   // claims
   const claims = h("details",{}, h("summary",{}, `Claims and sources (${(ep.y.claims||[]).length})`));
