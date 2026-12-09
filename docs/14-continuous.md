@@ -7,12 +7,13 @@ straight away. **Auto-public (owner decision, Dec 9):** each upload is scheduled
 ## How it runs
 | Part | What | Where |
 |---|---|---|
-| **Pipeline tick** | A scheduled Claude session (fresh each time, every 4 h; not created yet) runs the steps below. Scheduled task "reelmaker pipeline tick". | Claude cloud |
+| **Pipeline tick** | A scheduled Claude session (fresh each time, every hour; owner, Dec 9: don't wait 4 h) runs the steps below. Scheduled task "reelmaker pipeline tick". | Claude cloud |
 | **Builds** | Push to a `render/<batch>` branch: scouts photos, then builds reels; videos go to `~/Desktop/reelmaker`. | Owner's Mac (self-hosted runner) |
 | **Upload** | `produce.yml` (lead chat, Dec 9): a push that makes an episode `status: ready` starts a run; it uploads **private** and chains to the next due one. The free YouTube quota allows about 6 uploads a day; a quota stop retries at the 2-hourly fallback. The Studio can hold one (`approved: false`). Each upload is also scheduled to go public 45 min after the previous one (`publishAt`, owner via lead chat Dec 9; `YT_PUBLISH_GAP_MIN=0` turns it off; unaudited API projects may keep it private anyway), so a `ready` reel may go public without the owner watching it: keep the checks strict. | GitHub Actions |
 
 ## One tick (do as much as fits; never wait more than ~20 min on a run)
 Read `CLAUDE.md`, `docs/10-status.md`, this file's ledger, `docs/07-pipeline.md`, `docs/09-research-method.md`.
+0. **Claim before you work.** Ticks run hourly and can overlap. Before starting a batch's step, set its ledger Stage to e.g. `researching (tick 2026-12-09 17:30Z)` and push to `main` at once; skip any batch another tick claimed under 2 h ago. If nothing is due, end in a few lines (keep idle ticks cheap).
 1. **Finished builds → ready.** For each batch in the ledger at *building*: when its latest `render-check` run on the branch is done, fetch the branch and LOOK at each `review/<id>/sheet.jpg`. Wrong photo or broken text: fix the episode and push again. Good: tick the `checks:`, set `status: ready`, merge only `episodes/<id>*` and `review/<id>/` to `main`. It uploads private at the next slot.
 2. **Scouted → build.** For each batch at *scouting*: when the run is done, look at every contact sheet in `review/<id>/photos/` and fill `photos:` (real place = real photo of that place; every `photos_wanted` key needs an entry, or it scouts again). Merge `origin/main` into the branch first, commit, push: the Mac builds.
 3. **Buffer.** Count scripts not yet ready (drafts on `main` + batches in the ledger). If under 10, research a new batch of 5–7 (method: `docs/09-research-method.md`, leads: `research/leads-temples.md`, `python -m reelmaker.dots`; temple/religion "connection" reels do best). Commit the drafts to `main`, cut `render/<batch>` from `main` with `review/request.txt` listing them, push (it scouts).
