@@ -12,11 +12,10 @@ Read this first in a new session, then `CLAUDE.md`, `docs/07-pipeline.md`, `docs
 | | |
 |---|---|
 | Posted (YouTube, public) | 0002 Kailasa, 0003 Iron Pillar, 0004 Rani ki Vav |
-| Ready (fact-checked, reviewed) | 0006 fax 1843, 0007 Civil War pension, 0009 guillotine 1977, 0010 dodo/Taj |
-| Rebuilding after review fixes | 0005 mammoths (map → photo), 0008 Keiunkan (labels), 0011 samurai (label, shot) |
+| Ready (fact-checked, reviewed; previews on the `previews` branch) | 0005 mammoths, 0006 fax 1843, 0007 Civil War pension, 0008 Keiunkan, 0009 guillotine 1977, 0010 dodo/Taj, 0011 samurai |
 
 - Studio is hosted from the separate public repo `ANANT0419/reelmaker-studio` (a copy of `studio/index.html`). **After changing `studio/index.html`, copy it there too**, or the owner won't see the change.
-- Review builds: push episodes to a `render/<name>` branch with `review/request.txt`; sheets land in `review/<id>/` on that branch and are copied to `main`; a 720p preview video goes to the `previews` branch (one commit, overwritten) for the Studio's **Watch preview** button.
+- Review builds: push episodes to a `render/<name>` branch with `review/request.txt`; sheets land in `review/<id>/` on that branch and only the episodes that run built are copied to `main` (copying every folder once overwrote fresh sheets with stale ones); a 720p preview video goes to the `previews` branch (one commit, overwritten) for the Studio's **Watch preview** button.
 - Photos: Wikimedia Commons first; Unsplash only as fallback (owner: use sparingly). Flickr needs a paid Pro account, Pexels has paused new keys: both unset.
 - Secrets on the repo: `UNSPLASH_ACCESS_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`; variable `WIKIMEDIA_CONTACT`.
 
