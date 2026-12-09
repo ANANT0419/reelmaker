@@ -17,7 +17,11 @@ photos_wanted:   # picked by `python -m reelmaker.photos scout` (CI), then moved
   pyramid: {q: "Great Pyramid of Giza Khufu", need: "the Great Pyramid itself, not Khafre's; dramatic light"}
   wrangel: {q: "Wrangel Island landscape", need: "tundra/coast of Wrangel Island"}
   tusk: {q: "mammoth tusk Wrangel Island", need: "tusk or bones in the tundra"}
-photos: {}
+photos:
+  mammoth: "File:Mammoth (3250238096).jpg"
+  pyramid: "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47850683182).jpg"
+  wrangel: "File:Landscape of Wrangel Island Nature Reserve (Chukotka, Russia) 2.png"
+  tusk: "File:Knight with a Mammoth tusk found on Wrangel Island.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Great Pyramid built for Khufu; completion usually dated c. 2560 BCE (estimates 2560-2540 BCE; Khufu reigned c. 2589-2566 BCE).", sources: ["https://www.worldhistory.org/Great_Pyramid_of_Giza/", "https://www.history.com/news/how-long-did-it-take-to-build-the-great-pyramid"]}

@@ -17,7 +17,11 @@ photos_wanted:
   onsen: {q: "Japanese onsen outdoor bath river", need: "steaming outdoor bath, Japan"}
   valley: {q: "Hayakawa Yamanashi valley", need: "mountain valley around Hayakawa / Southern Alps"}
   lindisfarne: {q: "Lindisfarne Priory", need: "Lindisfarne priory ruins"}
-photos: {}
+photos:
+  exterior: "File:Nishiyama Onsen Keiunkan.jpg"
+  onsen: "File:Wikipedia-Nisiyama-Onsen-705AD.jpg"
+  valley: "File:Nishiyama Onsen Keiunkan.jpg"
+  lindisfarne: "File:Holy Island - Lindisfarne Priory - 20220807114220.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Nishiyama Onsen Keiunkan, a hot-spring inn in Hayakawa, Yamanashi, was founded in 705 (Keiun era, 704-708); Guinness recognised it as the world's oldest hotel in 2011.", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan", "https://fortune.com/2016/01/26/oldest-hotel-keiunkan/"]}

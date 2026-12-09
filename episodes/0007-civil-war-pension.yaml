@@ -17,7 +17,11 @@ photos_wanted:
   camp: {q: "Civil War camp photograph 1862", need: "camp or battlefield scene, PD"}
   cheque: {q: "pension certificate Civil War", need: "pension paperwork/document, PD"}
   graves: {q: "Civil War cemetery headstones", need: "rows of headstones, quiet mood"}
-photos: {}
+photos:
+  soldiers: "File:Unidentified Civil War veteran and unidentified World War I soldier) - Schriever, Scranton, Pa LCCN2017659668 (cropped).jpg"
+  camp: 'File:"Pine Cottage", Civil War soldiers winter quarters LCCN2012649019.jpg'
+  cheque: "File:US Bureau of Pensions certificate for Barnett Hook, 1925 - DPLA - 78ce005d79c44df4d2914acc6b0fa0e8 (page 1).jpg"
+  graves: "File:Civil War Headstones Rosehill Cemetery Chicago Acumara-Allen-Tyrrell-Dye.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Irene Triplett (9 Jan 1930 - 31 May 2020) was the last person receiving a Civil War pension.", sources: ["https://www.smithsonianmag.com/smart-news/last-person-receive-civil-war-pension-dies-180975049/", "https://en.wikipedia.org/wiki/Irene_Triplett"]}

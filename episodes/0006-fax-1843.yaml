@@ -17,7 +17,11 @@ photos_wanted:
   pantel: {q: "Caselli pantelegraph", need: "the pantelegraph machine (museum photo or 19th-c. engraving, PD)"}
   telephone: {q: "Bell telephone 1876", need: "early Bell telephone or Bell with telephone"}
   pendulum: {q: "pendulum clock mechanism", need: "close-up of a swinging pendulum, moody"}
-photos: {}
+photos:
+  bain: "File:Electric master clock by Alexander Bain, Scotland, c. 1846 - Clockmakers' Museum - London, UK - DSC05469.jpg"
+  pantel: "File:Pantelegrafo Caselli Museo scienza e tecnologia Milano.jpg"
+  telephone: "File:Bell liquid telephone transmitter 1876.png"
+  pendulum: "File:Regulator clock used for astronomical observations, mechanism by John Shelton, London, 1769-1769, case not original - Science Museum, London - DSC05658.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Alexander Bain's patent of 27 May 1843 covered electric printing telegraphs; it is regarded as the basic concept of the fax machine.", sources: ["https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)", "https://electronics.howstuffworks.com/gadgets/fax/history-of-fax.htm"]}
