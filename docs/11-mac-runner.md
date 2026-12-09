@@ -20,7 +20,7 @@ The switch is the repo variable `REVIEW_RUNNER`:
    mkdir -p ~/.reelmaker/mamba && cd ~/.reelmaker/mamba && curl -fsSL https://micro.mamba.pm/api/micromamba/osx-arm64/latest | tar -xj bin/micromamba && ./bin/micromamba create -y -r ~/.reelmaker/mamba -p ~/.reelmaker/conda -c conda-forge ffmpeg && ~/.reelmaker/conda/bin/ffprobe -version | head -1
    ```
    The workflow uses it if present (else Homebrew's). Claude's sessions are not allowed to download and run
-   this themselves, so this one step is the owner's.
+   this themselves, so this one step is the owner's (done Dec 9: ffmpeg 9.1).
 2. On GitHub: repo **Settings → Actions → Runners → New self-hosted runner → macOS, ARM64**. Run the
    commands it shows, in a folder such as `~/actions-runner`. At `./config.sh`, add the label:
    ```bash
@@ -47,8 +47,8 @@ cannot install on a self-hosted Mac). The first build on the Mac downloads Pytho
 
 ## Notes
 - One build at a time; others queue. GitHub-hosted runs could run several in parallel.
-- The M1 Air has no fan, so long renders slow down a little when it gets hot. Still faster than
-  GitHub's 2-core runner for private repos.
+- Speed: a reel takes ~3 min on the M1 (10–25 min on GitHub's runner). The Air has no fan, so a long
+  batch may slow a little when it gets hot.
 - Only people with push access to this private repo can start jobs on the Mac.
 - Stop it: `cd ~/actions-runner && ./svc.sh stop`. Remove it: `./svc.sh uninstall`, then delete the
   runner under Settings → Actions → Runners, and delete `REVIEW_RUNNER`.
