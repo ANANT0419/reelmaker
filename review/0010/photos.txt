@@ -1,0 +1,4 @@
+dodo: File:Dodo skeleton.jpg
+dodo2: File:Model of a dodo (Raphus cucullatus), Lee Kong Chian Natural History Museum, Singapore - 20150808.jpg
+mauritius: File:ISS021-E-19487 - View of Mauritius.jpg
+taj: File:20191204 Taj Mahal Agra 0647 6556.jpg
