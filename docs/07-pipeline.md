@@ -96,3 +96,5 @@ A scheduled Claude Code session, weekly, with the prompt: "research and script 7
 | Instagram | 100 posts/24 h | |
 
 For 7–15 reels a day, either make the repo public (unlimited Actions minutes) or run the same command on your own computer with cron.
+
+- Photo scouting (Dec 9): `python -m reelmaker.scout episodes/<ep>.yaml` ranks candidates (exact place via Wikidata, then Commons, The Met, Library of Congress, Openverse, Unsplash) and writes `review/<id>/photos/suggested.yaml`; check by eye, then copy into `photos:`.
