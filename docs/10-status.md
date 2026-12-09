@@ -1,6 +1,6 @@
 # Status and next steps (handoff, 9 Dec 2026)
 
-Read this first in a new session, then `CLAUDE.md`, `docs/07-pipeline.md`, `docs/09-research-method.md`.
+Read this first in a new session (chats are split by job: `docs/13-chats.md`), then `CLAUDE.md`, `docs/07-pipeline.md`, `docs/09-research-method.md`.
 
 ## Owner
 - Uses the Studio dashboard **on a laptop only** (never a phone).
