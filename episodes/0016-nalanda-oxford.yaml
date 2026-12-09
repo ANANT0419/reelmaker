@@ -18,6 +18,12 @@ photos_wanted:
   oxford: {q: "Radcliffe Camera Oxford", need: "a classic Oxford university building"}
   cells: {q: "Nalanda monastery cells courtyard", need: "monks' cells / courtyard of a Nalanda monastery"}
   xuanzang: {q: "Xuanzang portrait", need: "old painting of Xuanzang the pilgrim (public domain)"}
+photos:
+  ruins: "File:Temple 3 - Sariputta Stupa - Nalanda Mahavihara (10).jpg"
+  oxford: "File:Radcliffe Camera Oxford 2018 03.jpg"
+  xuanzang: "File:Portrait of Xuanzang (Genjō) with Attendant MET DP-15580-007.jpg"
+  cells: "File:Monastery 5 - Nalanda Mahavihara (1).jpg"
+  temple3: "File:Temple 3 - Sariputta Stupa - Nalanda Mahavihara (6).jpg"
 
 claims:
   - {id: c1, status: estimate, text: "Nalanda was founded c. 427 CE under the Gupta emperor Kumaragupta I (some sources: 5th century).", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara", "https://www.britannica.com/topic/Nalanda"]}

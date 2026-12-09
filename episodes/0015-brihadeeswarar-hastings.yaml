@@ -18,6 +18,12 @@ photos_wanted:
   hastings: {q: "Bayeux Tapestry Battle of Hastings", need: "Bayeux Tapestry scene (Hastings), public domain"}
   nandi: {q: "Thanjavur Nandi mandapam", need: "the big Nandi statue in its pavilion"}
   worship: {q: "Brihadeeswarar temple festival devotees", need: "people worshipping / a festival at the temple today"}
+photos:
+  temple: "File:Brihadeeswarar Temple 3522.jpg"
+  top: "File:Top of Brihadisvara Temple, Thanjavur.jpg"
+  hastings: "File:Bayeux Tapestry scene57 Harold death.jpg"
+  worship: "File:1010 CE Brihadishwara Shiva Temple, Nandi mandapam, built by Rajaraja I, Thanjavur Tamil Nadu India.jpg"
+  nandi: "File:N-TN-C192 Big Temple Framed with Nandi Mandapam ceiling.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Built by the Chola emperor Rajaraja I between 1003 and 1010 CE.", sources: ["https://en.wikipedia.org/wiki/Brihadisvara_Temple", "https://www.britannica.com/place/Brihadishvara-temple"]}

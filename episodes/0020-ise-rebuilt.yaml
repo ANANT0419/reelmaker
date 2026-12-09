@@ -1,0 +1,69 @@
+# Episode 0020: Japan's holiest shrine is rebuilt from scratch every 20 years (dot: old and new at once)
+id: "0020"
+slug: ise-rebuilt
+status: draft
+upload_title: "Japan Tears Down Its Holiest Shrine Every 20 Years"
+voice: am_michael
+speed: 1.16
+subject_words: [ISE, SHRINE, JAPAN, SHINTO, REBUILT, TWENTY]
+hashtags: ["#Ise", "#Japan", "#Shinto", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  The main sanctuaries of Ise Grand Shrine, Shinto's holiest site, are rebuilt on a neighbouring plot every 20 years in a ritual called Shikinen Sengu, then the old ones are taken down. The custom dates to the late 7th century (Empress Jitō); the 62nd rebuilding was in 2013 and the 63rd is due in 2033. One reason given: it passes the old carpentry skills from one generation to the next.
+
+  Is the shrine 1,300 years old, or less than 20? 👇
+
+photos_wanted:
+  shrine: {q: "Ise Grand Shrine Naiku", need: "a thatched Ise shrine building in the forest"}
+  plots: {q: "Ise Jingu new and old shrine side by side", need: "the two plots side by side (old and new shrine), aerial or wide"}
+  gate: {q: "Ise Jingu Uji Bridge torii", need: "the torii / Uji Bridge entrance at Ise"}
+  carpentry: {q: "Ise Jingu Shikinen Sengu construction", need: "carpenters / cypress wood during a rebuilding"}
+
+claims:
+  - {id: c1, status: fact, text: "Ise's main shrine buildings are rebuilt every 20 years on an adjacent plot (Shikinen Sengu), and the old ones dismantled.", sources: ["https://en.wikipedia.org/wiki/Ise_Grand_Shrine", "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years"]}
+  - {id: c2, status: fact, text: "The 62nd Shikinen Sengu took place in 2013.", sources: ["https://www.mlit.go.jp/tagengo-db/en/H30-00745.html", "https://www.weather.com/travel/news/ise-jingu-rebuilt-japan-62nd-time-photos-20130917"]}
+  - {id: c3, status: estimate, text: "The custom began in the late 7th century under Empress Jitō, about 1,300 years ago.", sources: ["https://www.britannica.com/topic/Ise-Shrine", "https://www.smithsonianmag.com/smart-news/this-japanese-shrine-has-been-torn-down-and-rebuilt-every-20-years-for-the-past-millennium-575558/"]}
+  - {id: c4, status: fact, text: "One stated purpose is passing traditional building skills to the next generation.", sources: ["https://www.weforum.org/stories/2019/04/japans-holiest-shrine-is-pulled-down-and-rebuilt-every-20-years-on-purpose/", "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years"]}
+  - {id: c5, status: fact, text: "The 63rd rebuilding is scheduled to complete in 2033.", sources: ["https://www.timeout.com/asia/news/why-japans-most-sacred-shrine-is-rebuilt-every-20-years-050726", "https://en.wikipedia.org/wiki/Ise_Grand_Shrine"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "Japan's holiest shrine is torn down and rebuilt every twenty years. On purpose."
+    claims: [c1]
+    template: photo
+    image: shrine
+    top: {kicker: "REBUILT EVERY", head: "20 YEARS", color: subject}
+    move: push_in
+    hits: [{at: TWENTY, fx: thud}, {at: PURPOSE, fx: whoosh}]
+  - id: how
+    say: "An identical copy goes up on the plot next door. Then the old one comes down."
+    claims: [c1]
+    template: photo
+    image: plots
+    top: {kicker: "OLD AND NEW", head: "SIDE BY SIDE", color: sacred}
+    hits: [{at: NEXT, fx: tick}, {at: DOWN, fx: thud}]
+  - id: count
+    say: "It's been done sixty two times, for about thirteen hundred years."
+    claims: [c2, c3]
+    template: counter
+    image: gate
+    counter: {to: 62, unit: "REBUILDS", label: "SINCE THE LATE 600s"}
+    counter_from: DONE
+    counter_to: TIMES
+    label_at: THIRTEEN
+    top: {kicker: "ISE GRAND SHRINE", head: "62 TIMES", color: emph}
+    hits: [{at: TIMES, fx: thud}]
+  - id: why
+    say: "One reason? Each rebuild passes the old carpentry skills to the next generation."
+    claims: [c4]
+    template: photo
+    image: carpentry
+    top: {kicker: "PASSING ON", head: "THE SKILLS", color: sacred}
+    hits: [{at: CARPENTRY, fx: thud}]
+  - id: question
+    say: "So is it thirteen hundred years old, or less than twenty?"
+    claims: [c3, c5]
+    template: end_question
+    image: shrine
+    top: {kicker: "1,300 YEARS OLD", head: "OR UNDER 20?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

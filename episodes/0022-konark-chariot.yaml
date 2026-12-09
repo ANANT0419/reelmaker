@@ -1,0 +1,69 @@
+# Episode 0022: a temple shaped as the Sun god's stone chariot, with wheels said to tell the time (dot: hidden design)
+id: "0022"
+slug: konark-chariot
+status: draft
+upload_title: "This Temple Is a Giant Stone Chariot"
+voice: am_michael
+speed: 1.16
+subject_words: [KONARK, SUN, TEMPLE, CHARIOT, WHEELS, ODISHA]
+hashtags: ["#Konark", "#SunTemple", "#Odisha", "#IndianTemples", "#DidYouKnow", "#Shorts"]
+description: |
+  The Sun Temple at Konark, Odisha, was built around 1250 by King Narasimhadeva I of the Eastern Ganga dynasty. The whole temple is shaped as the chariot of Surya, the Sun god: 24 carved stone wheels about 3.7 m across, pulled by seven stone horses. Guides say some of the wheels work as sundials (widely reported; how many varies by source). It is a UNESCO World Heritage Site.
+
+  Would you trust a stone wheel to tell the time? 👇
+
+photos_wanted:
+  temple: {q: "Konark Sun Temple", need: "the Konark Sun Temple, wide, good light"}
+  wheel: {q: "Konark Sun Temple wheel", need: "one carved stone wheel, close and sharp"}
+  horse: {q: "Konark Sun Temple horse sculpture", need: "one of the stone horses pulling the chariot"}
+  side: {q: "Konark Sun Temple wheels side view", need: "the side of the temple with several wheels in a row"}
+
+claims:
+  - {id: c1, status: fact, text: "The temple is designed as Surya's chariot, with 24 carved stone wheels and seven horses.", sources: ["https://en.wikipedia.org/wiki/Konark_Sun_Temple", "https://www.worldhistory.org/Konark_Sun_Temple"]}
+  - {id: c2, status: estimate, text: "The wheels are about 3.7 m (12 ft) in diameter.", sources: ["https://en.wikipedia.org/wiki/Konark_Sun_Temple", "https://www.britannica.com/place/Surya-Deula"]}
+  - {id: c3, status: estimate, text: "Built c. 1250 by Narasimhadeva I (r. 1238-1264), Eastern Ganga dynasty.", sources: ["https://www.worldhistory.org/Konark_Sun_Temple", "https://www.britannica.com/place/Surya-Deula"]}
+  - {id: c4, status: tradition, text: "Some wheels can be read as sundials (widely reported; the number varies by source).", sources: ["https://artsandculture.google.com/story/QQWBA0GilmjVKA", "https://en.wikipedia.org/wiki/Konark_Sun_Temple"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "This whole temple is a giant stone chariot for the Sun god."
+    claims: [c1]
+    template: photo
+    image: temple
+    top: {kicker: "A TEMPLE SHAPED LIKE", head: "A CHARIOT", color: subject}
+    move: push_in
+    hits: [{at: CHARIOT, fx: thud}]
+  - id: wheels
+    say: "Twenty four carved stone wheels, each taller than two people."
+    claims: [c1, c2]
+    template: counter
+    image: side
+    counter: {to: 24, unit: "WHEELS", label: "ABOUT 3.7 M ACROSS"}
+    counter_from: TWENTY
+    counter_to: WHEELS
+    label_at: TALLER
+    top: {kicker: "KONARK SUN TEMPLE", head: "24 WHEELS", color: emph}
+    hits: [{at: WHEELS, fx: thud}]
+  - id: horses
+    say: "Pulled by seven stone horses. King Narasimhadeva built it around twelve fifty."
+    claims: [c1, c3]
+    template: photo
+    image: horse
+    top: {kicker: "ODISHA · c. 1250", head: "7 HORSES", color: sacred}
+    hits: [{at: SEVEN, fx: thud}]
+  - id: sundial
+    say: "And guides say some of the wheels are sundials. Read the shadow, and you get the time."
+    claims: [c4]
+    template: photo
+    image: wheel
+    top: {kicker: "GUIDES SAY", head: "IT TELLS TIME", color: red}
+    move: push_in
+    hits: [{at: SUNDIALS, fx: thud}, {at: TIME, fx: tick}]
+  - id: question
+    say: "Would you trust a stone wheel to tell the time?"
+    claims: [c4]
+    template: end_question
+    image: wheel
+    top: {kicker: "WOULD YOU TRUST", head: "A STONE CLOCK?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

@@ -16,7 +16,12 @@ photos_wanted:
   stupa: {q: "Great Stupa Sanchi", need: "the Great Stupa (Stupa No. 1) dome with a gateway, good light"}
   torana: {q: "Sanchi stupa north gateway torana carvings", need: "close-up of a carved Sanchi gateway (torana)"}
   colosseum: {q: "Colosseum Rome exterior", need: "the Colosseum exterior, portrait-friendly"}
-  wide: {q: "Sanchi hill Buddhist monuments", need: "the Sanchi hilltop site, wider view"}
+photos:
+  stupa: "File:Stupa 1, Sanchi 02.jpg"
+  torana: "File:North Torana, Sanchi 02.jpg"
+  colosseum: "File:Colosseum exterior at night, Rome, Italy (Ank Kumar) 10.jpg"
+  stupa3: "File:Stupa 1, Sanchi 03.jpg"
+  gate: "File:The Eastern Gateway of the Sanchi Stupa No. 1.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The Great Stupa at Sanchi was originally commissioned by Ashoka in the 3rd century BCE (Britannica: probably begun mid-3rd century BCE).", sources: ["https://en.wikipedia.org/wiki/Sanchi_Stupa", "https://www.britannica.com/place/Great-Stupa-Buddhist-monument-Sanchi-India"]}
@@ -57,13 +62,13 @@ shots:
     say: "Then it was swallowed by jungle, until a British officer wrote it up in eighteen eighteen."
     claims: [c5]
     template: photo
-    image: wide
+    image: stupa3
     top: {kicker: "OVERGROWN UNTIL", head: "1818", color: red}
     hits: [{at: JUNGLE, fx: thud}]
   - id: question
     say: "What else is older than you'd think?"
     claims: [c1]
     template: end_question
-    image: stupa
+    image: gate
     top: {kicker: "WHAT ELSE IS", head: "OLDER?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

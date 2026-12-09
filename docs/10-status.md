@@ -13,6 +13,7 @@ Read this first in a new session, then `CLAUDE.md`, `docs/07-pipeline.md`, `docs
 |---|---|
 | Posted (YouTube, public) | 0002 Kailasa, 0003 Iron Pillar, 0004 Rani ki Vav |
 | Ready (fact-checked, reviewed; previews on the `previews` branch) | 0005 mammoths, 0006 fax 1843, 0007 Civil War pension, 0008 Keiunkan, 0009 guillotine 1977, 0010 dodo/Taj, 0011 samurai |
+| Draft, built for owner review (Dec 9, branch `render/temples`) | Temple/religion "connection" batch: 0012 Ajanta graffiti, 0013 Angkor vs Notre-Dame, 0014 Sanchi vs Colosseum, 0015 Brihadeeswarar vs Hastings, 0016 Nalanda vs Oxford, 0017 Abu Simbel moved. Owner reviews the videos in `~/Movies/reelmaker/` on the Mac; then tick `checks:` and set `status: ready`. Weak photo spots: 0012 `cave10` (a panorama, not cave 10), 0017 `cutting`/`sanctuary` (modern photos, no historic relocation shot). |
 
 - Studio is hosted from the separate public repo `ANANT0419/reelmaker-studio` (a copy of `studio/index.html`). **After changing `studio/index.html`, copy it there too**, or the owner won't see the change.
 - Review builds: push episodes to a `render/<name>` branch with `review/request.txt`; sheets land in `review/<id>/` on that branch and only the episodes that run built are copied to `main` (copying every folder once overwrote fresh sheets with stale ones); a 720p preview video goes to the `previews` branch (one commit, overwritten) for the Studio's **Watch preview** button.
@@ -25,5 +26,5 @@ Read this first in a new session, then `CLAUDE.md`, `docs/07-pipeline.md`, `docs
    - Masters exist for every ready reel (0005–0011), all built on the Mac Dec 9 and matching `main`'s fingerprints, so posting them is download + upload. Any change to render code (anything in `reelmaker/` except master/posting/upload/review/dots/score, or `style/`) makes them miss: re-run their reviews on the Mac (free) before they post.
    - Cut review branches from current `main` (`render/mac-test` is current; the old `render/batch*` branches predate master.py).
    - Dec 9 cleanup on the Mac: a failed Homebrew ffmpeg build was removed, and Homebrew's autoremove also took ~70 orphaned packages from an earlier source build (cmake, meson, ninja, pkgconf, bison, python@3.15, openssl@4, glib, gnupg, …). Nothing found that uses them; reinstall on request (they compile from source on Sonoma).
-3. **More scripts** for 5–7 a day: leads in `python -m reelmaker.dots`; method in `docs/09-research-method.md` (two sources per hook number, score ≥ 12, `checks:` ticked before `status: ready`).
+3. **More scripts** for 5–7 a day (owner, Dec 9: temple/religion "connection" reels do best; leads in `research/leads-temples.md`): leads in `python -m reelmaker.dots`; method in `docs/09-research-method.md` (two sources per hook number, score ≥ 12, `checks:` ticked before `status: ready`).
 4. Known rough edge: the satellite `map_zoom` breaks near the date line / high Arctic (0005 used a photo instead).

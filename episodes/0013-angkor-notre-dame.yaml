@@ -15,10 +15,14 @@ description: |
 photos_wanted:
   front: {q: "Angkor Wat sunrise reflection", need: "Angkor Wat's five towers, classic front view, great light"}
   towers: {q: "Angkor Wat central towers", need: "close view of the central towers / galleries"}
-  relief: {q: "Angkor Wat bas-relief Vishnu churning", need: "a Vishnu bas-relief at Angkor Wat (Churning of the Ocean of Milk)"}
   notredame: {q: "Notre-Dame de Paris facade", need: "Notre-Dame de Paris west facade"}
   monks: {q: "Angkor Wat monks", need: "Buddhist monks at Angkor Wat (today's worship)"}
-  flag: {q: "Flag of Cambodia", need: "Cambodia's flag with Angkor Wat on it (flown or the SVG)"}
+photos:
+  front: "unsplash:jD2Ft6hqj6s"
+  towers: "File:20171128 Angkor Wat 5562 DxO.jpg"
+  notredame: "File:Cathédrale Notre-Dame de Paris, 20 March 2014.jpg"
+  monks: "File:2016 Angkor, Angkor Wat, Główna świątynia (32).jpg"
+  apsara: "File:Angkor Wat Level A1 Inside 019 018 Kent Davis.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Angkor Wat is considered the largest religious structure in the world (Guinness World Records).", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.britannica.com/topic/Angkor-Wat"]}
@@ -42,7 +46,7 @@ shots:
     say: "It's Angkor Wat, in Cambodia, built for the god Vishnu."
     claims: [c2]
     template: photo
-    image: relief
+    image: towers
     top: {kicker: "CAMBODIA · FOR VISHNU", head: "ANGKOR WAT", color: sacred}
     hits: [{at: VISHNU, fx: thud}]
   - id: race
@@ -67,6 +71,6 @@ shots:
     say: "So what else is older than Notre-Dame?"
     claims: [c4]
     template: end_question
-    image: towers
+    image: apsara
     top: {kicker: "WHAT ELSE IS OLDER THAN", head: "NOTRE-DAME?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
