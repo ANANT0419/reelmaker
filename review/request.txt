@@ -1,3 +1,4 @@
-# episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+0005-mammoths-pyramid
+0006-fax-1843
+0007-civil-war-pension
+0008-keiunkan-705
