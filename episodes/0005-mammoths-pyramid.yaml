@@ -27,11 +27,9 @@ claims:
   - {id: c1, status: fact, text: "Great Pyramid built for Khufu; completion usually dated c. 2560 BCE (estimates 2560-2540 BCE; Khufu reigned c. 2589-2566 BCE).", sources: ["https://www.worldhistory.org/Great_Pyramid_of_Giza/", "https://www.history.com/news/how-long-did-it-take-to-build-the-great-pyramid"]}
   - {id: c2, status: fact, text: "The last woolly mammoths lived on Wrangel Island until about 4,000 years ago (c. 2000 BCE), after disappearing from the mainland.", sources: ["https://uni-tuebingen.de/en/university/news-and-publications/press-release/the-last-mammoths-died-on-a-remote-island/", "https://www.helsinki.fi/en/luomus/news/last-mammoths-died-remote-island"]}
   - {id: c3, status: fact, text: "Wrangel Island lies off the coast of Arctic north-east Siberia; it was cut off from the mainland by rising seas after the Ice Age.", sources: ["https://www.helsinki.fi/en/luomus/news/last-mammoths-died-remote-island"]}
-  - {id: c4, status: fact, text: "The earliest archaeological evidence of people on Wrangel Island is c. 3,650-3,350 years ago, several centuries after the mammoths were gone.", sources: ["https://www.pbs.org/wgbh/nova/article/woolly-mammoths-probably-died-off-by-themselves-alone-on-an-isolated-arctic-island"]}
+  - {id: c4, status: estimate, text: "The only known human site on Wrangel, Chertov Ovrag, dates to c. 3,650-3,350 years ago, centuries after the last mammoths (NOVA; a 2024 re-dating puts it even later; one older account calls it roughly coeval).", sources: ["https://en.wikipedia.org/wiki/Chertov_Ovrag", "https://vestnik.nsu.ru/historyphilology/files/7354ed88286920379bc42e81864aa521.pdf", "https://www.pbs.org/wgbh/nova/article/woolly-mammoths-probably-died-off-by-themselves-alone-on-an-isolated-arctic-island"]}
   - {id: c5, status: contested, text: "Cause of the final extinction unknown; genomes suggest a sudden event rather than slow inbreeding (leading hypothesis, not settled).", sources: ["https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics"]}
-checks:   # read the full source pages before status: ready
-  - "c3: confirm the isolation wording/timing in the Helsinki or Tübingen release (we say only 'after the Ice Age')."
-  - "c4: confirm the 3,650-3,350 BP human date in the NOVA article or the underlying paper."
+checks: []   # done 2026-12-09: isolation 10-12 kyr ago (NOVA, Smithsonian); human date per NOVA + Chertov Ovrag, wording softened to "oldest sign of people"
 
 shots:
   - id: hook
@@ -76,12 +74,12 @@ shots:
     move: pull_out
     hits: [{at: CUT, fx: whoosh}]
   - id: pivot
-    say: "And here's the twist. Humans didn't reach the island until centuries after they were gone."
+    say: "And here's the twist. The oldest sign of people on the island comes centuries after they were gone."
     claims: [c4]
     template: photo
-    image: tusk
-    stamps: ["NO HUMANS YET"]
-    top: {kicker: "THE TWIST", head: "NO HUMANS", color: red}
+    image: wrangel
+    stamps: ["NO SIGN OF PEOPLE"]
+    top: {kicker: "THE TWIST", head: "NOBODY THERE", color: red}
     hits: [{at: TWIST, fx: boom}, {at: CENTURIES, fx: thud}]
   - id: question
     say: "So what finished off the last mammoths?"

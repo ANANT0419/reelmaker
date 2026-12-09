@@ -25,13 +25,10 @@ photos:
 
 claims:
   - {id: c1, status: fact, text: "Nishiyama Onsen Keiunkan, a hot-spring inn in Hayakawa, Yamanashi, was founded in 705 (Keiun era, 704-708); Guinness recognised it as the world's oldest hotel in 2011.", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan", "https://fortune.com/2016/01/26/oldest-hotel-keiunkan/"]}
-  - {id: c2, status: fact, text: "Run by the same family for 52 generations (counted through blood relatives and adoptions).", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan", "https://www.hospitalitynet.org/opinion/4089575.html"]}
+  - {id: c2, status: fact, text: "Run by the same family for 52 generations (counting adopted heirs); in 2017 no family member took over and ownership passed to a holding company, Nishiyama Onsen Keiunkan Ltd.", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan", "https://www.hospitalitynet.org/opinion/4089575.html"]}
   - {id: c3, status: fact, text: "The Viking raid on Lindisfarne, 793, is traditionally the start of the Viking Age in England.", sources: ["https://www.britannica.com/place/Lindisfarne"]}
-  - {id: c4, status: fact, text: "The current hotel buildings are modern (renovated in recent decades); the record is for continuous operation.", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan"]}
-checks:
-  - "c2: confirm the 52-generation count and the 'adoption' detail in the Wikipedia article's sources."
-  - "c4: confirm the renovation decade (Wikipedia says the building was renovated in 1997); say just 'modern'."
-  - "map: confirm coordinates of Nishiyama Onsen (approx. 35.45 N, 138.27 E) before rendering."
+  - {id: c4, status: fact, text: "The record is for continuous operation of the business, not for the age of the building.", sources: ["https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan"]}
+checks: []   # done 2026-12-09: 52 generations incl. adoptions (Wikipedia, Hospitality Net); renovation date unconfirmed, so the script no longer dates the building; coordinates 35°33′16″N 138°18′22″E (Wikipedia)
 
 shots:
   - id: hook
@@ -57,20 +54,20 @@ shots:
     say: "It's a hot spring inn in the mountains of Yamanashi, Japan."
     claims: [c1]
     template: map_zoom
-    map: {lat: 35.45, lon: 138.27, label: "KEIUNKAN", pins: [[35.3606, 138.7274, "MT FUJI"], [35.6762, 139.6503, "TOKYO"]]}
+    map: {lat: 35.554, lon: 138.306, label: "KEIUNKAN", pins: [[35.3606, 138.7274, "MT FUJI"], [35.6762, 139.6503, "TOKYO"]]}
     top: {kicker: "YAMANASHI", head: "JAPAN", color: subject}
   - id: family
-    say: "And one family has run it for fifty two generations."
+    say: "And one family ran it for fifty two generations."
     claims: [c2]
     template: counter
     image: onsen
-    counter: {to: 52, unit: "GENERATIONS", label: "ONE FAMILY · SINCE 705"}
+    counter: {to: 52, unit: "GENERATIONS", label: "ONE FAMILY · 705 TO 2017"}
     top: {kicker: "ONE FAMILY", head: "52 GENERATIONS", color: emph}
     counter_from: FIFTY
     counter_to: GENERATIONS
     label_at: FAMILY
   - id: honest
-    say: "The buildings are modern. The business just never closed. Guinness called it the oldest hotel on Earth."
+    say: "The building isn't from seven oh five. But the business never closed. Guinness called it the oldest hotel on Earth."
     claims: [c4, c1]
     template: photo
     image: valley

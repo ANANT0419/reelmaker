@@ -29,9 +29,7 @@ claims:
   - {id: c3, status: fact, text: "Her father, Mose Triplett (1846-1938), fought on both sides: first for the Confederacy, then for the Union.", sources: ["https://time.com/95195/civil-war-pensioner", "https://en.wikipedia.org/wiki/Irene_Triplett"]}
   - {id: c4, status: fact, text: "Mose was 83 when Irene was born in 1930 (mother: his second wife, Elida Hall; her age differs by source, so not stated).", sources: ["https://en.wikipedia.org/wiki/Irene_Triplett"]}
   - {id: c5, status: fact, text: "American Civil War: 1861-1865.", sources: ["https://www.britannica.com/event/American-Civil-War"]}
-checks:
-  - "c3: confirm 'deserted the Confederacy, joined the Union' wording in Time/Wikipedia before using 'switched sides'."
-  - "c2: the pension passed to her because of her disabilities; keep the wording neutral and respectful."
+checks: []   # done 2026-12-09: Mose served ~2 years as a Confederate, deserted 1863, joined the Union 1864 (The Week, Fox/Wilkes Journal-Patriot); pension wording stays neutral
 
 shots:
   - id: hook
