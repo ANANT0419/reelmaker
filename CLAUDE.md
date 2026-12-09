@@ -3,6 +3,7 @@
 An automated pipeline for original, well-researched, non-cringe YouTube Shorts and Instagram Reels. The first uploads are manual; later a scheduled bot posts 7–15 a day.
 
 ## Read first
+- `docs/10-status.md`: where things stand and what is next (handoff between sessions).
 - `docs/01-reference-study.md`: frame-by-frame study of our style reference (Stories Unarchived, "Is This the World's First Shiva Temple?"). This is the quality bar.
 - `docs/02-content-bible.md`, `docs/03-tools-and-free-options.md`, `docs/04-roadmap.md`: drafts written *before* the real study. Parts are outdated (they assume a still-image slideshow style). Update them, don't trust them blindly.
 - `research/`: study material (contact sheets, spectrograms). `research/tutorials/`: notes on tutorial videos the owner shares; `docs/06-what-we-adopt.md` summarises what we take from them.
