@@ -16,7 +16,7 @@ An automated pipeline for original, well-researched, non-cringe YouTube Shorts a
 ## Instagram skills
 `.claude/skills/ig-*` (MIT, from `Jakeschincariol/instagram-agent-skill`) are for the owner's own upload account: hooks and scripts, captions, a slop check, niche research, plans and audits. They only write drafts; the owner posts. Fill in `templates/instagram/voice.md` once.
 
-## Studio (owner's phone dashboard)
+## Studio (owner's dashboard; used on a laptop, not a phone)
 `studio/index.html` + `docs/08-studio.md`: approve, schedule and post episodes, and request new reels. It writes `episodes/settings/<id>.json` (never the episode YAML) and `topics/requests.yaml`. `reelmaker/posting.py` decides what is due.
 
 ## Style and study tools

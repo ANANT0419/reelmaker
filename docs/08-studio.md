@@ -1,6 +1,6 @@
-# Studio: the phone dashboard
+# Studio: the dashboard (owner uses it on a laptop)
 
-`studio/index.html` is a single web page that drives the pipeline from a phone, with no terminal. It talks straight to the GitHub API from your browser, using a key that lives only on your device.
+`studio/index.html` is a single web page that drives the pipeline from a browser, with no terminal. It talks straight to the GitHub API from your browser, using a key that lives only on your device.
 
 ## What it does
 | Tab | What you can do |
@@ -29,7 +29,7 @@
 1. **Host the page (free).** GitHub Pages on a private repo needs a paid plan, so the page lives in its own small *public* repo. It contains no secrets and no repo names; you type those into the page.
    - On github.com, create a new **public** repo, e.g. `reelmaker-studio`, and add `index.html` (a copy of `studio/index.html`).
    - Repo → Settings → Pages → Source: *Deploy from a branch*, `main`, `/ (root)`.
-   - The page appears at `https://<your-username>.github.io/reelmaker-studio/`. Add it to your phone's home screen.
+   - The page appears at `https://<your-username>.github.io/reelmaker-studio/`.
 2. **Make a key.** github.com → Settings → Developer settings → **Fine-grained tokens** → Generate:
    - Repository access: **Only select repositories** → this repo
    - Permissions: **Contents: Read and write**, **Actions: Read and write** (Metadata read-only is added automatically)
@@ -38,7 +38,7 @@
 
 ## Safety
 - The key is kept in this browser's storage only, and the page only ever sends it to `api.github.com`. A content policy in the page blocks every other host. The one library it loads (js-yaml, from cdnjs) is pinned with an integrity hash, so a tampered copy won't run.
-- The key can only touch this one repo: it can change files and start workflows, nothing else. If your phone is lost, revoke it on GitHub (Settings → Developer settings → Fine-grained tokens).
+- The key can only touch this one repo: it can change files and start workflows, nothing else. If your laptop is lost, revoke it on GitHub (Settings → Developer settings → Fine-grained tokens).
 - Never paste the key into chat or commit it.
 - "Forget key on this device" (⚙︎) removes it from the browser.
 
