@@ -20,7 +20,9 @@ concurrency: { group: "render-${{ github.ref }}-${{ inputs.episode }}", cancel-i
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # REVIEW_RUNNER (repo variable) = reelmaker-mac sends review builds to the owner's Mac (no Actions minutes;
+    # docs/11-mac-runner.md). Unset, or the Mac is off for a while: GitHub's own runner.
+    runs-on: ${{ vars.REVIEW_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 120
     env:
       DO_NOT_TRACK: "1"
@@ -32,13 +34,23 @@ jobs:
       GH_TOKEN: ${{ github.token }}   # reelmaker.master keeps the reviewed render as a release asset
     steps:
       - uses: actions/checkout@v4
+      - name: Mac runner (Homebrew tools on PATH; models and photos kept in ~/.reelmaker between runs)
+        if: runner.os == 'macOS'
+        run: |
+          echo /opt/homebrew/bin >> "$GITHUB_PATH"
+          for t in ffmpeg gh; do PATH=/opt/homebrew/bin:$PATH command -v $t >/dev/null || { echo "::error::$t missing on the Mac: brew install ffmpeg gh"; exit 1; }; done
+          mkdir -p ~/.reelmaker/models ~/.reelmaker/work models
+          for f in ~/.reelmaker/models/*; do [ -f "$f" ] && ln -f "$f" models/ || true; done
+          rsync -a ~/.reelmaker/work/ work/
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip }
+        with: { python-version: "3.12", cache: "${{ runner.environment == 'github-hosted' && 'pip' || '' }}" }
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt faster-whisper
-      - uses: actions/cache@v4
+      - if: runner.environment == 'github-hosted'
+        uses: actions/cache@v4
         with:
           path: |
             models
@@ -47,7 +59,10 @@ jobs:
             ~/.npm
           key: models-v1
       - run: bash scripts/get-models.sh
+      - if: runner.os == 'macOS'
+        run: for f in models/*.onnx models/*.bin; do [ -f "$f" ] && ln -f "$f" ~/.reelmaker/models/ || true; done
       - name: restore photos (each Commons photo is fetched once)
+        if: runner.environment == 'github-hosted'
         uses: actions/cache/restore@v4
         with:
           path: work/*/img
@@ -108,11 +123,15 @@ jobs:
           exit 1
       - name: save photos (even if the build failed, so they are not fetched again)
         continue-on-error: true
-        if: always()
+        if: always() && runner.environment == 'github-hosted'
         uses: actions/cache/save@v4
         with:
           path: work/*/img
           key: photos-${{ github.run_id }}
+      - name: keep photos on the Mac
+        continue-on-error: true
+        if: always() && runner.os == 'macOS'
+        run: for d in work/*/img; do [ -d "$d" ] && mkdir -p ~/.reelmaker/"$d" && rsync -a "$d"/ ~/.reelmaker/"$d"/ || true; done
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "review-${{ github.run_number }}", path: "out/*/upload.mp4", retention-days: 14, if-no-files-found: ignore }

@@ -3,11 +3,14 @@
 The review build (render-check.yml) calls `put` after a reel renders. It stores out/<id>-<slug>/upload.mp4
 as an asset of a GitHub release named master-<id>, with a fingerprint in the release notes. The post run
 (produce.yml) calls `get` first: if the fingerprint still matches, it downloads that file instead of
-rendering again. The fingerprint covers the episode YAML, all code and templates under reelmaker/, and
-style/, so any change that could alter the picture or sound makes it miss, and the reel is rendered fresh.
+rendering again. The fingerprint covers the episode YAML, the code and templates under reelmaker/ that make
+the video, and style/, so any change that could alter the picture or sound makes it miss, and the reel is
+rendered fresh. Files that only post, review or plan (NOT_RENDER) are left out, so fixing them keeps masters.
 
   python -m reelmaker.master put episodes/0006-fax-1843.yaml
   python -m reelmaker.master get episodes/0006-fax-1843.yaml     exit 0 = got it, 1 = must render
+  python -m reelmaker.master check episodes/0006-fax-1843.yaml   same answer, without downloading (lets
+                                                                 produce.yml skip the render toolchain)
 
 Needs the gh CLI and GH_TOKEN (the workflow's own token, contents: write). Masters are prerelease assets in
 this private repo; they don't count against Actions minutes.
@@ -21,6 +24,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+# these never change the video; anything else under reelmaker/ (new files too) is in the fingerprint
+NOT_RENDER = {f"reelmaker/{n}.py" for n in ("master", "posting", "upload", "review", "dots", "score")}
 
 
 def fingerprint(ep_path: Path) -> str:
@@ -29,7 +34,7 @@ def fingerprint(ep_path: Path) -> str:
     h = hashlib.sha256(text.encode())
     files = subprocess.run(["git", "ls-files", "reelmaker", "style"], cwd=ROOT, capture_output=True,
                            text=True, check=True).stdout.split()   # tracked files only: same set on every runner
-    for f in sorted(files):
+    for f in sorted(set(files) - NOT_RENDER):
         h.update(f.encode())
         h.update((ROOT / f).read_bytes())
     return h.hexdigest()[:16]
@@ -66,12 +71,18 @@ def put(ep_path: Path) -> bool:
     return True
 
 
+def check(ep_path: Path) -> bool:
+    tag, _ = _paths(ep_path)
+    r = _gh("release", "view", tag, "--json", "body", "--jq", ".body")
+    if r.returncode != 0 or r.stdout.strip() != f"fingerprint {fingerprint(ep_path)}":
+        print(f"master: no matching reviewed render for {tag}; rendering", flush=True)
+        return False
+    return True
+
+
 def get(ep_path: Path) -> bool:
     tag, video = _paths(ep_path)
-    r = _gh("release", "view", tag, "--json", "body", "--jq", ".body")
-    want = f"fingerprint {fingerprint(ep_path)}"
-    if r.returncode != 0 or r.stdout.strip() != want:
-        print(f"master: no matching reviewed render for {tag}; rendering", flush=True)
+    if not check(ep_path):
         return False
     video.parent.mkdir(parents=True, exist_ok=True)
     r = _gh("release", "download", tag, "--pattern", "upload.mp4", "--dir", str(video.parent), "--clobber")
@@ -83,7 +94,7 @@ def get(ep_path: Path) -> bool:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3 or sys.argv[1] not in ("put", "get") or not os.environ.get("GH_TOKEN"):
-        sys.exit("usage: GH_TOKEN=… python -m reelmaker.master put|get episodes/NNNN-slug.yaml")
-    ok = (put if sys.argv[1] == "put" else get)(Path(sys.argv[2]))
+    if len(sys.argv) != 3 or sys.argv[1] not in ("put", "get", "check") or not os.environ.get("GH_TOKEN"):
+        sys.exit("usage: GH_TOKEN=… python -m reelmaker.master put|get|check episodes/NNNN-slug.yaml")
+    ok = {"put": put, "get": get, "check": check}[sys.argv[1]](Path(sys.argv[2]))
     sys.exit(0 if ok else 1)
