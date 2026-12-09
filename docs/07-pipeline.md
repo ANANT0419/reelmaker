@@ -11,7 +11,7 @@
   8. RECORD                   produce.py            episodes/published.json, episodes/uploads/
 ```
 
-Only step 1 uses Claude. Steps 2–8 are one command, run on GitHub Actions at posting slots (08:03–22:03 IST, every 2 h):
+Render once: the review build keeps its video as release asset `master-<id>` (`reelmaker/master.py`) and the post run uploads that file if nothing changed since; otherwise it renders. Only step 1 uses Claude. Steps 2–8 are one command, run on GitHub Actions at posting slots (08:03–22:03 IST, every 2 h):
 
     python -m reelmaker.produce --next --upload
 

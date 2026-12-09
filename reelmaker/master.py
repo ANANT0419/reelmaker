@@ -1,0 +1,87 @@
+"""Render once: keep the reviewed full-quality video and post that same file.
+
+The review build (render-check.yml) calls `put` after a reel renders. It stores out/<id>-<slug>/upload.mp4
+as an asset of a GitHub release named master-<id>, with a fingerprint in the release notes. The post run
+(produce.yml) calls `get` first: if the fingerprint still matches, it downloads that file instead of
+rendering again. The fingerprint covers the episode YAML, all code and templates under reelmaker/, and
+style/, so any change that could alter the picture or sound makes it miss, and the reel is rendered fresh.
+
+  python -m reelmaker.master put episodes/0006-fax-1843.yaml
+  python -m reelmaker.master get episodes/0006-fax-1843.yaml     exit 0 = got it, 1 = must render
+
+Needs the gh CLI and GH_TOKEN (the workflow's own token, contents: write). Masters are prerelease assets in
+this private repo; they don't count against Actions minutes.
+"""
+import hashlib
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def fingerprint(ep_path: Path) -> str:
+    h = hashlib.sha256(Path(ep_path).read_bytes())
+    files = subprocess.run(["git", "ls-files", "reelmaker", "style"], cwd=ROOT, capture_output=True,
+                           text=True, check=True).stdout.split()   # tracked files only: same set on every runner
+    for f in sorted(files):
+        h.update(f.encode())
+        h.update((ROOT / f).read_bytes())
+    return h.hexdigest()[:16]
+
+
+def _gh(*args: str) -> subprocess.CompletedProcess:
+    return subprocess.run(["gh", *args], cwd=ROOT, capture_output=True, text=True)
+
+
+def _paths(ep_path: Path) -> tuple[str, Path]:
+    ep = yaml.safe_load(Path(ep_path).read_text())
+    return f"master-{ep['id']}", ROOT / "out" / f"{ep['id']}-{ep['slug']}" / "upload.mp4"
+
+
+def put(ep_path: Path) -> bool:
+    tag, video = _paths(ep_path)
+    if not video.exists():
+        print("master: no video to keep", file=sys.stderr)
+        return False
+    fp = fingerprint(ep_path)
+    if _gh("release", "view", tag).returncode != 0:
+        r = _gh("release", "create", tag, "--prerelease", "--title", tag, "--notes", "pending")
+        if r.returncode != 0:
+            print("master: could not create release:", r.stderr.strip(), file=sys.stderr)
+            return False
+    # notes first say "pending", so a half-uploaded asset never matches a fingerprint
+    _gh("release", "edit", tag, "--notes", "pending")
+    r = _gh("release", "upload", tag, str(video), "--clobber")
+    if r.returncode != 0:
+        print("master: upload failed:", r.stderr.strip(), file=sys.stderr)
+        return False
+    _gh("release", "edit", tag, "--notes", f"fingerprint {fp}")
+    print(f"master: kept {video.name} as {tag} ({fp})")
+    return True
+
+
+def get(ep_path: Path) -> bool:
+    tag, video = _paths(ep_path)
+    r = _gh("release", "view", tag, "--json", "body", "--jq", ".body")
+    want = f"fingerprint {fingerprint(ep_path)}"
+    if r.returncode != 0 or r.stdout.strip() != want:
+        print(f"master: no matching reviewed render for {tag}; rendering", flush=True)
+        return False
+    video.parent.mkdir(parents=True, exist_ok=True)
+    r = _gh("release", "download", tag, "--pattern", "upload.mp4", "--dir", str(video.parent), "--clobber")
+    if r.returncode != 0 or not video.exists() or video.stat().st_size < 100_000:
+        print("master: download failed; rendering:", r.stderr.strip(), flush=True)
+        return False
+    print(f"master: using the reviewed render {tag} ({video.stat().st_size // 1_000_000} MB)", flush=True)
+    return True
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 3 or sys.argv[1] not in ("put", "get") or not os.environ.get("GH_TOKEN"):
+        sys.exit("usage: GH_TOKEN=… python -m reelmaker.master put|get episodes/NNNN-slug.yaml")
+    ok = (put if sys.argv[1] == "put" else get)(Path(sys.argv[2]))
+    sys.exit(0 if ok else 1)

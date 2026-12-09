@@ -92,6 +92,7 @@ jobs:
         env:
           EP: ${{ inputs.episode }}
           UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
+          GH_TOKEN: ${{ github.token }}   # to fetch the reviewed render (reelmaker.master) instead of rendering again
         run: |
           set -- --next
           if [ -n "$EP" ]; then set -- "$EP"; fi

@@ -10,6 +10,7 @@ Steps are skipped when their output already exists, so a failed run can be resum
 """
 import argparse
 import json
+import os
 import subprocess
 import sys
 import time
@@ -123,7 +124,14 @@ if __name__ == "__main__":
             print(f"{path.name} is already published; nothing to do")
             sys.exit(0)
     print("episode:", path.name, flush=True)
-    video = produce(path)
+    from reelmaker import master
+    if a.upload and os.environ.get("GH_TOKEN") and master.get(path):   # render once: post the file that was reviewed
+        ep = yaml.safe_load(path.read_text())
+        fetch_photos(ep)              # only for the credits; cached photos aren't fetched again
+        write_upload_text(path, ep)
+        video = master._paths(path)[1]
+    else:
+        video = produce(path)
     print("video:", video)
     if a.upload:
         from reelmaker import posting

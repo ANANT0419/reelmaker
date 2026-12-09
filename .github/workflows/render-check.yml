@@ -29,6 +29,7 @@ jobs:
       FLICKR_API_KEY: ${{ secrets.FLICKR_API_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+      GH_TOKEN: ${{ github.token }}   # reelmaker.master keeps the reviewed render as a release asset
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -73,6 +74,7 @@ jobs:
             fi
             if python -m reelmaker.produce "episodes/$ep.yaml" 2>&1 | grep -v "hf-progress" | tee -a review/build.log; then
               python -m reelmaker.review "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || failed="$failed $ep"
+              python -m reelmaker.master put "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || true   # post this exact file later
             else
               failed="$failed $ep"; echo "FAILED: $ep" | tee -a review/build.log
             fi

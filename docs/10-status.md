@@ -21,7 +21,7 @@ Read this first in a new session, then `CLAUDE.md`, `docs/07-pipeline.md`, `docs
 - Secrets on the repo: `UNSPLASH_ACCESS_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`; variable `WIKIMEDIA_CONTACT`.
 
 ## Next (in this order)
-1. **Render once, post that file.** Today a reel is rendered for review (~11 min) and rendered *again* when posted (~10–40 min). Instead: the review build uploads the full-quality `upload.mp4` as a release asset (tag `master-<id>`) with a fingerprint (hash of the episode YAML + `reelmaker/` + `style/`); `produce.py --upload` downloads it if the fingerprint matches and only re-renders if something changed. Same file the owner watched, about half the Actions minutes.
+1. **Render once: done (Dec 9).** The review build keeps the full-quality `upload.mp4` as release asset `master-<id>` with a fingerprint (episode YAML + tracked files in `reelmaker/` and `style/`), via `reelmaker/master.py`. `produce.py --upload` downloads it when the fingerprint matches and renders only if something changed (any code edit changes the fingerprint, so masters made before it re-render once). Reels reviewed before this change have no master and render once at posting.
 2. **Actions minutes.** The repo is private; the Free plan includes 2,000 min/month. Owner is deciding between: staying private + paying overage (a few dollars a month at 5–7 reels/day once step 1 is done), GitHub Pro, or a self-hosted runner on the laptop.
 3. **More scripts** for 5–7 a day: leads in `python -m reelmaker.dots`; method in `docs/09-research-method.md` (two sources per hook number, score ≥ 12, `checks:` ticked before `status: ready`).
 4. Known rough edge: the satellite `map_zoom` breaks near the date line / high Arctic (0005 used a photo instead).
