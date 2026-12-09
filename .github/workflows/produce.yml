@@ -66,13 +66,29 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
-      - uses: actions/setup-node@v4
+      - run: pip install -q pyyaml requests
+      # Render once: when the reviewed render (release master-<id>) still matches, posting is only
+      # download + upload, so the render toolchain (ffmpeg, node, whisper, voice model) is skipped.
+      - name: reviewed render available?
+        id: master
+        env:
+          EP: ${{ inputs.episode }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ep="$EP"; [ -n "$ep" ] || ep=$(python -m reelmaker.posting next)
+          if [ -n "$ep" ] && python -m reelmaker.master check "$ep"; then echo "have=true" >> "$GITHUB_OUTPUT"; echo "posting the reviewed render of $ep"
+          else echo "have=false" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.master.outputs.have != 'true'
+        uses: actions/setup-node@v4
         with: { node-version: "22" }
       - name: system packages
+        if: steps.master.outputs.have != 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
       - name: python packages
+        if: steps.master.outputs.have != 'true'
         run: pip install -q -r requirements.txt faster-whisper
       - name: cache models
+        if: steps.master.outputs.have != 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -81,7 +97,8 @@ jobs:
             ~/.cache/puppeteer
             ~/.npm
           key: models-v1
-      - run: bash scripts/get-models.sh
+      - if: steps.master.outputs.have != 'true'
+        run: bash scripts/get-models.sh
       - name: restore photos (each Commons photo is fetched once)
         uses: actions/cache/restore@v4
         with:
