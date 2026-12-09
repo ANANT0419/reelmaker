@@ -29,10 +29,8 @@ claims:
   - {id: c3, status: fact, text: "Bain used clocks to synchronise two pendulums for line-by-line scanning of a message.", sources: ["https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)"]}
   - {id: c4, status: fact, text: "Caselli's pantelegraph began commercial service on the Paris-Lyon line on 16 February 1865 (often called the first commercial fax service).", sources: ["https://en.wikipedia.org/wiki/Pantelegraph", "https://en.wikipedia.org/wiki/Giovanni_Caselli"]}
   - {id: c5, status: fact, text: "The American Civil War ended in spring 1865 (Lee surrendered at Appomattox on 9 April 1865).", sources: ["https://www.britannica.com/event/American-Civil-War"]}
-  - {id: c6, status: contested, text: "'First fax' priority is debated (Bain's concept vs Bakewell's 1848 copying telegraph vs Caselli's commercial system); we say Bain 'patented the idea'.", sources: ["https://engines.egr.uh.edu/episode/2069"]}
-checks:
-  - "c1/c3: read the Bain article's patent section in full; confirm 'pendulums kept in step by clocks'."
-  - "c4: confirm the 16 Feb 1865 date in the Pantelegraph article's sources."
+  - {id: c6, status: contested, text: "'First fax' priority is debated (Bain's concept vs Bakewell's 1848 copying telegraph vs Caselli's commercial system); we say Bain 'patented the idea'.", sources: ["https://engines.egr.uh.edu/episode/2069", "https://patents.google.com/patent/US5957"]}
+checks: []   # done 2026-12-09: 27 May 1843 patent incl. electric printing telegraphs; pendulum stylus scanning, clock-synchronised (Google Patents US5957, Yale unit, UH Engines 2069); Paris-Lyon official service 16 Feb 1865 (public trials from 1863, so "by 1865" stays true)
 
 shots:
   - id: hook
