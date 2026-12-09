@@ -15,7 +15,7 @@ rewritten without touching the others as long as it reads and writes the same fi
 | 6 | **Visuals** | Templates and set-pieces as HyperFrames HTML | `reelmaker/compose.py`, `reelmaker/pieces.py`, `reelmaker/templates/reel.css`, `style/stylesheet.yaml`, `assets/fonts` | YAML, timeline, images | composition | 8 |
 | 7 | **Sound** | Original music bed, SFX, final mix | `reelmaker/score.py` | timeline, `hits` | `work/<id>/mix.wav` | 8 |
 | 8 | **Render** | HyperFrames → 60 fps video, mux | `reelmaker/compose.py` (`render`), `reelmaker/build.py`, `reelmaker/produce.py` | composition, mix | `out/<id>/upload.mp4` | 9, 10 |
-| 9 | **Review** | Contact sheets, preview, owner sign-off | `reelmaker/review.py`, `.github/workflows/render-check.yml`, `review/`, `previews` branch, `~/Movies/reelmaker` | the render | sheets, preview, `checks:` ticked | 10 |
+| 9 | **Review** | Contact sheets, preview, owner sign-off | `reelmaker/review.py`, `.github/workflows/render-check.yml`, `review/`, `previews` branch, `~/Desktop/reelmaker` | the render | sheets, preview, `checks:` ticked | 10 |
 | 10 | **Masters** | Render once, post the reviewed file | `reelmaker/master.py`, releases `master-<id>` | `upload.mp4`, fingerprint | release asset | 11 |
 | 11 | **Posting** | Queue, schedule, upload | `reelmaker/posting.py`, `reelmaker/upload.py`, `.github/workflows/produce.yml`, `episodes/settings/` | ready episodes, settings | YouTube (later Instagram) | – |
 | 12 | **Studio** | Owner dashboard | `studio/index.html` (copy to `reelmaker-studio`), `docs/08-studio.md` | repo files | settings, requests | 1, 11 |
