@@ -93,8 +93,8 @@ def timeline(sid, s0, d, at, sh):
     layers = [f'<div class="tline"><div class="ttrack" id="{sid}trk">'
               f'<div class="tbar" id="{sid}bar"></div>{"".join(ticks)}{marks}</div></div>',
               f'<div class="tcount" id="{sid}cnt">+0 YEARS</div>']
-    t_go = at("FOUR", s0 + d * 0.4) - 0.15
-    t_hit = at("STARTED", t_go + 1.6)
+    t_go = at(sh.get("timeline_go", "FOUR"), s0 + d * 0.4) - 0.15
+    t_hit = at(sh.get("timeline_hit", "STARTED"), t_go + 1.6)
     js = [f"""
 (function(){{
   const PX={PX}, Y0={y0}, F={first};
@@ -210,9 +210,188 @@ def keycap(sid, s0, d, at, sh):
           f'tl.to("#{sid}kc kbd",{{y:14,boxShadow:"0 2px 0 #1b1b1b, 0 6px 14px rgba(0,0,0,.6)",duration:0.08,stagger:0.06}},{t + 0.12:.3f});',
           f'tl.fromTo("#{sid}cr path",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.35,ease:"power4.out"}},{t + 0.25:.3f});',
           f'tl.fromTo("#{sid}ke",{{opacity:0,scale:1.6}},{{opacity:1,scale:1,duration:0.18,ease:"power4.in"}},{t + 0.3:.3f});',
-          f'tl.to("#{sid}ke",{{x:"+=10",duration:0.04,repeat:7,yoyo:true,ease:"none"}},{t + 0.48:.3f});',
-          f'tl.to("#{sid}kc",{{x:"+=12",duration:0.04,repeat:5,yoyo:true,ease:"none"}},{t + 0.3:.3f});']
+          f'tl.to("#{sid}ke",{{keyframes:{{x:[0,14,-0.55*14,0.25*14,0],easeEach:"sine.inOut"}},duration:0.6}},{t + 0.48:.3f});',
+          f'tl.to("#{sid}kc",{{keyframes:{{x:[0,16,-0.55*16,0.25*16,0],easeEach:"sine.inOut"}},duration:0.55}},{t + 0.3:.3f});']
     return layers, js
 
 
+OVERLAYS = {}   # filled below: photo-shot add-ons keyed by YAML field
 PIECES = {"iso_carve": iso_carve, "timeline": timeline, "workers": workers, "balance": balance}
+
+
+def bars(sid, s0, d, at, sh):
+    """Side-by-side bars that grow on cue; values count up."""
+    c = sh["bars"]
+    vmax = c.get("max") or max(it["value"] for it in c["items"])
+    rows, js = [], []
+    for k, it in enumerate(c["items"]):
+        y = 560 + k * 250
+        col = {"emph": "var(--emph)", "subject": "var(--subject)", "red": "var(--red)", "sacred": "var(--sacred)"}.get(it.get("color", "emph"))
+        rows.append(f'<div class="brow" id="{sid}b{k}" style="top:{y}px"><div class="blab">{html.escape(it["label"])}</div>'
+                    f'<div class="btrack"><i id="{sid}bf{k}" style="background:{col};box-shadow:0 0 24px {col}"></i></div>'
+                    f'<div class="bval" id="{sid}bv{k}" style="color:{col}">{html.escape(it["show"])}</div></div>')
+        t = at(it["at"], s0 + 0.4 + k * 0.9) - 0.1
+        w = max(2, 100 * it["value"] / vmax)
+        js += [f'tl.fromTo("#{sid}b{k}",{{opacity:0,x:-40}},{{opacity:1,x:0,duration:0.35,ease:"power3.out"}},{t - 0.15:.3f});',
+               f'tl.fromTo("#{sid}bf{k}",{{scaleX:0}},{{scaleX:{w / 100:.4f},duration:0.9,ease:"power3.out"}},{t:.3f});',
+               f'tl.fromTo("#{sid}bv{k}",{{opacity:0,y:12}},{{opacity:1,y:0,duration:0.3}},{t + 0.5:.3f});']
+    layers = rows
+    if c.get("ratio"):
+        layers.append(f'<div class="bratio" id="{sid}rt">{html.escape(c["ratio"])}</div>')
+        js.append(f'tl.fromTo("#{sid}rt",{{opacity:0,scale:1.8}},{{opacity:1,scale:1,duration:0.3,ease:"power4.in"}},{at(c["ratio_at"], s0 + d - 1.2):.3f});')
+    if c.get("note"):
+        layers.append(f'<div class="chip low" id="{sid}nt">{html.escape(c["note"])}</div>')
+        js.append(f'tl.fromTo("#{sid}nt",{{opacity:0}},{{opacity:1,duration:0.3}},{at(c.get("note_at", ""), s0 + d * 0.55):.3f});')
+    return layers, js
+
+
+def height(sid, s0, d, at, sh):
+    """An object grows from the ground beside a ruler; people stack up next to it for scale."""
+    c = sh["height"]
+    m, person = c["meters"], 1.7
+    base, ppm = 1230, 740 / m
+    n_people = int(m // person)
+    h_obj, h_p = m * ppm, person * ppm
+    ticks = "".join(f'<line x1="150" x2="{176 if k % 5 else 190}" y1="{base - k * ppm:.0f}" y2="{base - k * ppm:.0f}"/>'
+                    for k in range(int(m) + 1))
+    people = "".join(f'<use href="#wkr2" class="pp" x="{650}" y="{base - (k + 1) * h_p:.0f}" width="{h_p * 0.77:.0f}" height="{h_p:.0f}"/>'
+                     for k in range(n_people))
+    w = 0.42 * ppm * 1.3   # shaft drawn slightly wider than true (0.41 m) so it reads on a phone
+    x0 = 470
+    shaft = (f'<g id="{sid}obj" class="obj"><rect x="{x0}" y="{base - h_obj * 0.86:.0f}" width="{w:.0f}" height="{h_obj * 0.86:.0f}" rx="6"/>'
+             f'<path d="M{x0 - 14} {base - h_obj * 0.86:.0f} Q{x0 + w / 2} {base - h_obj * 0.99:.0f} {x0 + w + 14} {base - h_obj * 0.86:.0f} Z"/>'
+             f'<rect x="{x0 - 6}" y="{base - h_obj:.0f}" width="{w + 12:.0f}" height="{h_obj * 0.05:.0f}" rx="3"/></g>')
+    layers = [f'<svg class="hgt" viewBox="0 0 1080 1920"><defs><symbol id="wkr2" viewBox="0 0 40 52"><circle cx="20" cy="8" r="7"/>'
+              f'<path d="M8 52 L11 20 Q20 15 29 20 L32 52 Z"/></symbol></defs>'
+              f'<line x1="60" x2="1020" y1="{base}" y2="{base}" class="ground"/>'
+              f'<line x1="150" x2="150" y1="{base}" y2="{base - h_obj:.0f}" class="ruler"/><g class="ruler">{ticks}</g>'
+              f'{shaft}<g id="{sid}ppl">{people}</g></svg>',
+              f'<div class="hval" id="{sid}hv" style="top:{base - h_obj - 110:.0f}px">0.00 M</div>',
+              f'<div class="hppl" id="{sid}hp" style="top:{base - n_people * h_p - 70:.0f}px">≈ {n_people} PEOPLE TALL</div>']
+    t_grow = at(c.get("at", ""), s0 + 0.2)
+    t_ppl = at(c.get("people_at", ""), t_grow + 1.0)
+    js = [f'tl.fromTo("#{sid}obj",{{scaleY:0,transformOrigin:"50% 100%"}},{{scaleY:1,duration:1.1,ease:"power3.out"}},{t_grow:.3f});',
+          f'(function(){{const o={{v:0}},e=document.getElementById("{sid}hv");tl.to(o,{{v:{m},duration:1.1,ease:"power3.out",onUpdate:()=>e.textContent=o.v.toFixed(2)+" M"}},{t_grow:.3f});}})();',
+          f'tl.fromTo("#{sid}hv",{{opacity:0}},{{opacity:1,duration:0.2}},{t_grow:.3f});',
+          f'tl.fromTo("#{sid}ppl .pp",{{opacity:0,y:-40}},{{opacity:1,y:0,duration:0.3,ease:"bounce.out",stagger:0.22}},{t_ppl:.3f});',
+          f'tl.fromTo("#{sid}hp",{{opacity:0,x:30}},{{opacity:1,x:0,duration:0.3}},{t_ppl + 0.22 * n_people:.3f});']
+    if c.get("weight"):
+        layers.append(f'<div class="chip low" id="{sid}wt">{html.escape(c["weight"])}</div>')
+        js.append(f'tl.fromTo("#{sid}wt",{{opacity:0,scale:1.4}},{{opacity:1,scale:1,duration:0.25,ease:"power3.out"}},{at(c.get("weight_at", ""), s0 + d * 0.5):.3f});')
+    return layers, js
+
+
+def rustfilm(sid, s0, d, at, sh):
+    """Microscope view of the metal surface: wet/dry cycles, rust specks, then a gold
+    protective film grows and the rust stops."""
+    c = sh["rustfilm"]
+    drops = "".join(f'<i class="drop" style="left:{300 + k * 95}px"></i>' for k in range(6))
+    specks = "".join(f'<b class="speck" style="left:{240 + (k * 71) % 600}px;top:{-4 - (k % 3) * 5}px"></b>' for k in range(14))
+    layers = [f'<div class="scope" id="{sid}sc"><div class="air"></div><div class="metal"><div class="film" id="{sid}fm"></div>{specks}</div>{drops}'
+              f'<div class="sclbl a">AIR · RAIN · SUN</div><div class="sclbl m">HIGH-PHOSPHORUS IRON</div></div>',
+              f'<div class="scring"></div>',
+              f'<div class="fmlbl" id="{sid}fl">PROTECTIVE FILM</div>',
+              f'<div class="bigstat yrs" id="{sid}mm" style="top:1080px"><b id="{sid}mmv" style="font-size:150px">0.00</b><span>MM IN 1,600 YEARS</span></div>']
+    t_film = at(c.get("film_at", ""), s0 + d * 0.35)
+    t_mm = at(c.get("mm_at", ""), s0 + d * 0.6)
+    js = [f'tl.fromTo("#{sid}sc",{{opacity:0,scale:0.4,rotation:-20}},{{opacity:1,scale:1,rotation:0,duration:0.6,ease:"power3.out"}},{s0:.3f});',
+          f'tl.fromTo("#{sid}stage .scring",{{opacity:0,scale:0.4}},{{opacity:1,scale:1,duration:0.6,ease:"power3.out"}},{s0:.3f});',
+          f'tl.fromTo("#{sid}stage .drop",{{y:-320,opacity:1}},{{y:0,opacity:1,duration:0.45,ease:"power2.in",stagger:0.12}},{s0 + 0.3:.3f});',
+          f'tl.to("#{sid}stage .drop",{{scaleX:3,scaleY:0.2,opacity:0,duration:0.5,stagger:0.12}},{s0 + 0.75:.3f});',
+          f'tl.fromTo("#{sid}stage .speck",{{scale:0}},{{scale:1,duration:0.3,stagger:0.04,ease:"back.out(3)"}},{s0 + 0.8:.3f});',
+          f'tl.fromTo("#{sid}fm",{{scaleY:0}},{{scaleY:1,duration:1.2,ease:"power2.out"}},{t_film:.3f});',
+          f'tl.to("#{sid}stage .speck",{{opacity:0.15,scale:0.6,duration:0.8,stagger:0.03}},{t_film + 0.3:.3f});',
+          f'tl.fromTo("#{sid}fl",{{opacity:0,x:-30}},{{opacity:1,x:0,duration:0.35}},{t_film + 0.2:.3f});',
+          f'tl.fromTo("#{sid}mm",{{opacity:0}},{{opacity:1,duration:0.3}},{t_mm - 0.2:.3f});',
+          f'(function(){{const o={{v:0}},e=document.getElementById("{sid}mmv");tl.to(o,{{v:0.05,duration:1.0,ease:"power2.out",onUpdate:()=>e.textContent=o.v.toFixed(2)}},{t_mm:.3f});}})();']
+    return layers, js
+
+
+def impact(sid, s0, d, at, sh):
+    """A cannonball arcs in and hits the subject: flash, shock ring, cracks, a date stamp."""
+    c = sh["impact"]
+    t = at(c["at"], s0 + d * 0.45)
+    x, y = c.get("x", 540), c.get("y", 820)
+    layers = [f'<div class="ball" id="{sid}ball" style="left:{x - 40}px;top:{y - 40}px"></div>',
+              f'<div class="shock" id="{sid}shk" style="left:{x - 150}px;top:{y - 150}px"></div>',
+              f'<svg class="crack" id="{sid}icr" viewBox="0 0 1080 1920"><path pathLength="1" d="M{x} {y} l-70 -30 l-60 10 M{x} {y} l80 -40 l50 -60 M{x} {y} l60 50 l90 10 M{x} {y} l-50 60 l-30 70"/></svg>',
+              f'<div class="stamp" id="{sid}ist" style="top:{y + 200}px;--r:-6deg">{html.escape(c["stamp"])}</div>']
+    js = [f'tl.fromTo("#{sid}ball",{{x:700,y:-520,scale:0.5,opacity:1}},{{x:0,y:0,scale:1,duration:0.55,ease:"power2.in"}},{t - 0.55:.3f});',
+          f'tl.to("#{sid}ball",{{scale:0.3,opacity:0,duration:0.25}},{t:.3f});',
+          f'tl.fromTo("#{sid}shk",{{scale:0.2,opacity:1}},{{scale:2.4,opacity:0,duration:0.7,ease:"power2.out"}},{t:.3f});',
+          f'tl.fromTo("#{sid}icr path",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.3,ease:"power4.out"}},{t + 0.02:.3f});',
+          f'tl.fromTo("#{sid}ist",{{opacity:0,scale:2.4}},{{opacity:1,scale:1,duration:0.22,ease:"power4.in"}},{t + 0.45:.3f});']
+    return layers, js
+
+
+def section(sid, s0, d, at, sh):
+    """Side cross-section of a stepwell: 7 stepped levels down to a tank and a deep well.
+    mode 'dive': a figure walks down while a depth gauge counts. mode 'silt': a flood fills it."""
+    c = sh["section"]
+    G, PX = 520, 20          # ground y, px per metre (vertical exaggeration noted on screen)
+    X0, X1 = 80, 840          # entrance (east) to well (west)
+    steps, x = [], X0
+    lv = [0, 3, 6.5, 10, 13.5, 17, 20, 23]          # level depths (m), schematic
+    seg = (X1 - X0) / 7
+    pts = [(X0, G)]
+    for k in range(1, 8):
+        y = G + lv[k] * PX
+        pts += [(X0 + seg * (k - 0.35), G + lv[k - 1] * PX), (X0 + seg * (k - 0.05), y), (X0 + seg * k, y)]
+    path = " ".join(f"{px:.0f},{py:.0f}" for px, py in pts)
+    well = f'<rect x="{X1}" y="{G}" width="140" height="{30 * PX}" class="well"/>'
+    pav = "".join(f'<g class="pav"><line x1="{X0 + seg * k + 18:.0f}" x2="{X0 + seg * k + 18:.0f}" y1="{G + lv[k] * PX:.0f}" y2="{G:.0f}"/>'
+                  f'<line x1="{X0 + seg * k + 68:.0f}" x2="{X0 + seg * k + 68:.0f}" y1="{G + lv[k] * PX:.0f}" y2="{G:.0f}"/>'
+                  + "".join(f'<line x1="{X0 + seg * k + 8:.0f}" x2="{X0 + seg * k + 78:.0f}" y1="{G + j * 3.4 * PX:.0f}" y2="{G + j * 3.4 * PX:.0f}"/>'
+                            for j in range(1, int(lv[k] / 3.4) + 1)) + '</g>' for k in range(2, 8, 2))
+    cut = f'<polygon points="{X0},{G} {path} {X1},{G + lv[7] * PX} {X1},{G}" class="cut"/>'
+    layers = [f'<svg class="sect" id="{sid}sv" viewBox="0 0 1080 1920">'
+              f'<rect x="30" y="{G}" width="1020" height="{32 * PX}" class="earth"/>{cut}{well}{pav}'
+              f'<polyline points="{path}" pathLength="1" class="steps"/><line x1="20" x2="1060" y1="{G}" y2="{G}" class="gline"/>'
+              f'<rect id="{sid}silt" x="30" y="{G}" width="1020" height="{32 * PX}" class="silt"/>'
+              f'<use href="#wkr3" id="{sid}man" x="{X0 - 12}" y="{G - 34}" width="26" height="34" class="man"/>'
+              f'<defs><symbol id="wkr3" viewBox="0 0 40 52"><circle cx="20" cy="8" r="7"/><path d="M8 52 L11 20 Q20 15 29 20 L32 52 Z"/></symbol></defs>'
+              f'</svg>',
+              f'<div class="sclbl2" style="top:{G - 60}px;left:60px">ENTRANCE</div>',
+              f'<div class="sclbl2" style="top:{G - 60}px;left:820px">WELL</div>',
+              f'<div class="gauge" id="{sid}gg" style="top:{G + 30 * PX + 30}px">0 M</div>',
+              f'<div class="schem">SCHEMATIC · NOT TO SCALE</div>']
+    js = [f'tl.fromTo("#{sid}sv",{{opacity:0,y:40}},{{opacity:1,y:0,duration:0.45,ease:"power3.out"}},{s0:.3f});',
+          f'tl.fromTo("#{sid}stage .steps",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:1.0,ease:"power2.inOut"}},{s0 + 0.15:.3f});']
+    if c["mode"] == "dive":
+        route = json.dumps([[px - 12, py - 34] for px, py in pts] + [[X1 + 58, G + 28 * PX - 34]])
+        t0, t1 = at(c.get("at", ""), s0 + 0.5), s0 + d - 0.3
+        js.append(f"""(function(){{const R={route},m=document.getElementById("{sid}man"),g=document.getElementById("{sid}gg"),o={{p:0}};
+  const L=[0];for(let i=1;i<R.length;i++)L.push(L[i-1]+Math.hypot(R[i][0]-R[i-1][0],R[i][1]-R[i-1][1]));
+  function draw(){{const s=o.p*L[L.length-1];let i=1;while(i<R.length-1&&L[i]<s)i++;const f=(s-L[i-1])/Math.max(1e-6,L[i]-L[i-1]);
+    const x=R[i-1][0]+(R[i][0]-R[i-1][0])*f,y=R[i-1][1]+(R[i][1]-R[i-1][1])*f;m.setAttribute("x",x.toFixed(1));m.setAttribute("y",y.toFixed(1));
+    g.textContent=Math.max(0,Math.round((y+34-{G})/{PX}))+" M";}}
+  draw();tl.to(o,{{p:1,duration:{max(1.0, t1 - t0):.3f},ease:"power1.inOut",onUpdate:draw}},{t0:.3f});}})();""")
+        js.append(f'tl.fromTo("#{sid}gg",{{opacity:0}},{{opacity:1,duration:0.3}},{t0:.3f});')
+        js.append(f'tl.set("#{sid}silt",{{scaleY:0}},{s0:.3f});')
+    else:   # silt
+        t0 = at(c.get("at", ""), s0 + 0.6)
+        js.append(f'tl.fromTo("#{sid}silt",{{scaleY:0,transformOrigin:"50% 100%"}},{{scaleY:1,duration:{max(1.2, d * 0.55):.3f},ease:"power2.inOut"}},{t0:.3f});')
+        js.append(f'tl.set("#{sid}man",{{opacity:0}},{s0:.3f});')
+        js.append(f'tl.set("#{sid}gg",{{opacity:0}},{s0:.3f});')
+    return layers, js
+
+
+def invert(sid, s0, d, at, sh):
+    """A temple silhouette flips upside down and sinks into the ground."""
+    G = 980
+    temple = (f'M380 {G} L380 {G - 120} L340 {G - 120} L340 {G - 160} L420 {G - 160} L440 {G - 300} L470 {G - 380} L500 {G - 450} '
+              f'L540 {G - 520} L580 {G - 450} L610 {G - 380} L640 {G - 300} L660 {G - 160} L740 {G - 160} L740 {G - 120} L700 {G - 120} L700 {G} Z')
+    layers = [f'<svg class="inv" viewBox="0 0 1080 1920"><defs><clipPath id="{sid}above"><rect x="0" y="0" width="1080" height="{G}"/></clipPath></defs>'
+              f'<rect x="0" y="{G}" width="1080" height="{1920 - G}" class="earth2"/>'
+              f'<g id="{sid}tpl"><path d="{temple}" class="tpl"/></g>'
+              f'<line x1="0" x2="1080" y1="{G}" y2="{G}" class="gline"/></svg>',
+              f'<div class="sclbl2" style="top:{G + 20}px;left:60px">GROUND LEVEL</div>']
+    t = at(sh["invert"].get("at", ""), s0 + 0.5)
+    js = [f'tl.fromTo("#{sid}tpl",{{opacity:0,y:60}},{{opacity:1,y:0,duration:0.35,ease:"power3.out"}},{s0:.3f});',
+          f'tl.fromTo("#{sid}tpl",{{rotation:0,svgOrigin:"540 {G}"}},{{rotation:180,svgOrigin:"540 {G}",duration:0.8,ease:"power3.inOut"}},{t:.3f});']
+    return layers, js
+
+
+PIECES.update({"bars": bars, "height": height, "rustfilm": rustfilm, "section": section, "invert": invert})
+
+OVERLAYS.update({"keycap": keycap, "impact": impact})

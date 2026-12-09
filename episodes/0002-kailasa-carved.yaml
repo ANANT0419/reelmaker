@@ -7,6 +7,17 @@ speed: 1.16
 accent: subject            # emerald-mint is the reference's subject colour; ours is basalt gold
 hashtags: ["#Ellora", "#Kailasa", "#IndianHistory", "#Architecture", "#Heritage", "#Shorts"]
 
+status: ready               # ready = in the upload queue
+photos:                     # name -> Wikimedia Commons file (fetched by reelmaker.produce)
+  aerial: "File:Aerial view of Ellora Caves, Maharashtra.jpg"
+  chisel: "File:KailasaTemple-Cave-16-Ellora-Maharashtra-JM13.jpg"
+  elephant: "File:Monolithic Elephant at the Kailasa Temple, Ellora (Cave 16).jpg"
+  front: "File:Ellora Caves, India, Kailasa Temple.jpg"
+  majestic: "File:Ellora Caves, India, Majestic Kailasa Temple.jpg"
+  overview: "File:Kailasa temple overview, Ellora.jpg"
+  pillars: "File:Ellora Caves, India, Pillars at Kailasa Temple.jpg"
+  reliefs: "File:Courtyard and Mahabharata Reliefs at the Kailasa Temple, Ellora 01.jpg"
+
 claims:
   - {id: c1, status: fact, text: "Kailasa (Cave 16, Ellora) is a monolith made by vertical excavation: carvers started at the top of the rock and dug downward.", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora#Construction_method"]}
   - {id: c2, status: fact, text: "Excavation generally attributed to Rashtrakuta king Krishna I (r. c. 756–773 CE).", sources: ["https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"]}

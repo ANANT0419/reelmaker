@@ -1,0 +1,128 @@
+# Episode 0003: the Iron Pillar of Delhi
+id: "0003"
+slug: iron-pillar
+status: ready
+upload_title: "1,600 Years in the Rain. Barely Rusted."
+voice: am_michael
+speed: 1.16
+subject_words: [IRON, PILLAR, PHOSPHORUS, DELHI, RUSTED, FILM, CANNON, STANDING]
+hashtags: ["#IronPillar", "#Delhi", "#IndianHistory", "#Metallurgy", "#Science", "#Shorts"]
+description: |
+  The Iron Pillar of Delhi has stood in the open for about 1,600 years and barely rusted. The trick: high-phosphorus iron (no lime in the furnace) that grows a thin protective film, about 1/20 mm in 1,600 years. In 1739 a cannonball hit it. It's still standing.
+
+  What else did ancient smiths know that we're still measuring? 👇
+photos:
+  pillar: "File:The Iron pillar of Delhi.jpg"
+  pillar2: "File:Iron pillar of Delhi 10.jpg"
+  pillar3: "File:Delhi Iron pillar, 2010-09-27.jpg"
+  inscription: "File:4th to 5th century Sanskrit inscription of Chandra, iron pillar at Qutb complex Mehrauli, Delhi.jpg"
+  upper: "File:Iron Pillar of Delhi, upper half, cropped.jpg"
+  old1858: "File:Iron pillar at the Qutb Minar complex, Delhi in 1858.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "Stands in the open in the Qutb complex, Delhi; corrosion-resistant; inscription dated to the Gupta period (late 4th/early 5th c. CE), so ~1,600 years.", sources: ["https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"]}
+  - {id: c2, status: fact, text: "King Chandra of the inscription is generally identified with Gupta king Chandragupta II.", sources: ["https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"]}
+  - {id: c3, status: fact, text: "Western Roman Empire fell in 476 CE.", sources: ["https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"]}
+  - {id: c4, status: fact, text: "7.21 m tall, more than six tonnes, made by forge welding pieces of wrought iron.", sources: ["https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"]}
+  - {id: c5, status: fact, text: "Phosphorus >0.1% (avg 0.25%) vs usually <0.05% in modern blast-furnace iron; due to no lime in the slag (and phosphorus-rich wood).", sources: ["https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi#Scientific_analysis"]}
+  - {id: c6, status: fact, text: "High phosphorus catalyses a protective film (misawite); in 1,600 years the film has grown just 1/20 mm thick.", sources: ["https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi#Scientific_analysis"]}
+  - {id: c7, status: tradition, text: "Indentation shown to be from a close-range cannonball; historians generally agree Nadir Shah likely ordered it during his 1739 invasion; pillar remained intact.", sources: ["https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi#Evidence_of_a_cannonball_strike"]}
+
+shots:
+  - id: hook
+    say: "This iron pillar has stood out in the rain for sixteen hundred years."
+    claims: [c1]
+    template: photo
+    image: pillar
+    top: {kicker: "OUT IN THE RAIN FOR", head: "1,600 YEARS", color: subject}
+    move: push_in
+  - id: rust
+    say: "And it has barely rusted."
+    claims: [c1]
+    template: photo
+    image: pillar2
+    stamps: ["BARELY RUSTED"]
+    top: {kicker: "AND IT HAS", head: "BARELY RUSTED", color: emph}
+    hits: [{at: RUSTED, fx: thud}]
+  - id: where
+    say: "It's in Delhi, in the Qutb complex."
+    claims: [c1]
+    template: map_zoom
+    map: {lat: 28.5246, lon: 77.1851, label: "IRON PILLAR", pins: [[27.1767, 78.0081, "AGRA"], [26.9124, 75.7873, "JAIPUR"]]}
+    top: {kicker: "QUTB COMPLEX", head: "DELHI", color: subject}
+  - id: name
+    say: "The Iron Pillar of Delhi."
+    claims: [c1]
+    template: place_title
+    image: pillar3
+    title: {name: "IRON PILLAR", sub: "QUTB COMPLEX · DELHI · INDIA"}
+    sfx: [swell, boom]
+  - id: when
+    say: "Made around four hundred C E, for a Gupta king. That's before Rome fell."
+    claims: [c2, c3]
+    template: piece
+    piece: timeline
+    image: inscription
+    timeline: {from: 340, to: 520, marks: [[400, "IRON PILLAR", "c. 400 CE · CHANDRAGUPTA II"], [476, "ROME FALLS", "476 CE"]], span: "BEFORE ROME FELL"}
+    top: {kicker: "MADE AROUND", head: "400 CE", color: sacred}
+    timeline_go: "THAT'S"
+    timeline_hit: FELL
+    hits: [{at: ROME, fx: thud}]
+  - id: size
+    say: "Over seven metres tall. More than six tonnes. Hammered together from pieces of red hot iron."
+    claims: [c4]
+    template: piece
+    piece: height
+    image: old1858
+    height: {meters: 7.21, at: SEVEN, people_at: TALL, weight: "6+ TONNES · FORGE-WELDED WROUGHT IRON", weight_at: SIX}
+    top: {kicker: "FORGED BY HAND", head: "7.21 METRES", color: subject}
+    hits: [{at: TONNES, fx: thud}, {at: HAMMERED, fx: chisel}]
+  - id: secret
+    say: "The secret? Phosphorus. Their iron had about five times more of it than modern blast furnace iron."
+    claims: [c5]
+    template: piece
+    piece: bars
+    image: pillar
+    bars:
+      max: 0.25
+      items:
+        - {label: "DELHI PILLAR IRON", value: 0.25, show: "~0.25% P", color: emph, at: THEIR}
+        - {label: "MODERN BLAST-FURNACE IRON", value: 0.05, show: "<0.05% P", color: subject, at: MODERN}
+      ratio: "≈ 5× MORE"
+      ratio_at: FIVE
+      note: "NO LIME IN THE FURNACE, SO THE PHOSPHORUS STAYED"
+      note_at: MODERN
+    top: {kicker: "THE SECRET", head: "PHOSPHORUS", color: emph}
+    hits: [{at: PHOSPHORUS, fx: boom}, {at: FIVE, fx: tick}]
+  - id: film
+    say: "That phosphorus helps grow a thin protective film. In sixteen hundred years, it's reached about one twentieth of a millimetre."
+    claims: [c6]
+    template: piece
+    piece: rustfilm
+    rustfilm: {film_at: PROTECTIVE, mm_at: TWENTIETH}
+    top: {kicker: "UNDER THE MICROSCOPE", head: "A SHIELD", color: emph}
+    hits: [{at: FILM, fx: whoosh}, {at: MILLIMETRE, fx: tick}]
+  - id: pivot
+    say: "And in seventeen thirty nine, someone fired a cannon at it."
+    claims: [c7]
+    template: photo
+    image: upper
+    impact: {at: CANNON, stamp: "1739 · NADIR SHAH? (LIKELY)", x: 560, y: 760}
+    top: {kicker: "1739", head: "CANNON FIRE", color: red}
+    hits: [{at: CANNON, fx: boom}]
+  - id: payoff
+    say: "Historians think it was Nadir Shah's order. The pillar? Dented. Still standing."
+    claims: [c7]
+    template: photo
+    image: pillar3
+    stamps: ["STILL STANDING"]
+    top: {kicker: "THE PILLAR?", head: "STILL STANDING", color: subject}
+    move: pull_out
+    hits: [{at: STANDING, fx: boom}]
+  - id: question
+    say: "So what else did ancient smiths know that we're still measuring?"
+    claims: [c1, c6]
+    template: end_question
+    image: pillar
+    top: {kicker: "WHAT ELSE", head: "DID THEY KNOW?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

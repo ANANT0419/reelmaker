@@ -12,7 +12,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .clip { position: absolute; inset: 0; }
 
 /* photo layer + grade */
-.bg { position: absolute; inset: -40px; background-size: cover; background-position: center;
+.bg { position: absolute; inset: -40px; will-change: transform; backface-visibility: hidden; filter: contrast(1.08) saturate(1.12) brightness(0.92); background-size: cover; background-position: center;
       filter: contrast(1.08) saturate(1.12) brightness(0.92); will-change: transform; }
 .bgblur { filter: blur(14px) brightness(0.45) saturate(1.1); }
 .grade { position: absolute; inset: 0;
@@ -65,10 +65,10 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .rock { position: absolute; inset: 0; z-index: 3; background: linear-gradient(180deg,#2a2420,#3b322a 60%,#2a2420); }
 .rock svg { position: absolute; inset: 0; mix-blend-mode: multiply; opacity: .95; }
 .stratum { position: absolute; left: 0; right: 0; height: 3px; background: rgba(0,0,0,.35); box-shadow: 0 2px 0 rgba(255,255,255,.06); }
-.cutline { position: absolute; left: 0; right: 0; height: 6px; margin-top: -3px; z-index: 4;
+.cutline { position: absolute; top: 0; left: 0; right: 0; will-change: transform; height: 6px; margin-top: -3px; z-index: 4;
            background: linear-gradient(90deg, transparent, #ffd9a0 15%, #fff 50%, #ffd9a0 85%, transparent);
            box-shadow: 0 0 30px 10px rgba(255,190,110,.65); }
-.dust { position: absolute; left: 0; right: 0; height: 10px; z-index: 4; }
+.dust { position: absolute; top: 0; left: 0; right: 0; will-change: transform; height: 10px; z-index: 4; }
 .dust b { position: absolute; top: 0; width: 7px; height: 7px; border-radius: 50%; background: #e8d5b5; opacity: 0; }
 .rays { position: absolute; left: -540px; top: -240px; width: 2160px; height: 2160px; z-index: 2; opacity: 0;
         background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,220,150,.22) 0deg 5deg, transparent 5deg 15deg);
@@ -84,7 +84,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .pname { font: 800 150px "Cinzel"; color: var(--sacred); letter-spacing: .06em;
          text-shadow: 0 0 30px rgba(233,180,76,.55), 0 8px 16px rgba(0,0,0,.8); }
 .pname .ltr { display: inline-block; }
-.psub { margin-top: 8px; font: 700 34px "Montserrat"; letter-spacing: .28em; color: #fff; text-shadow: 0 2px 8px #000; }
+.psub { transform-origin: 50% 50%; margin-top: 8px; font: 700 34px "Montserrat"; letter-spacing: .28em; color: #fff; text-shadow: 0 2px 8px #000; }
 
 /* data chip, stamps, counter ring, evidence card, CTA */
 .chip { position: absolute; top: 520px; left: 50%; transform: translateX(-50%); z-index: 21; white-space: nowrap;
@@ -129,7 +129,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 
 /* ---- v3: stage wrappers ---- */
 .stage { position: absolute; inset: 0; }
-.bgw { position: absolute; inset: 0; overflow: hidden; }
+.bgw { position: absolute; inset: 0; overflow: hidden; will-change: transform, opacity; backface-visibility: hidden; }
 
 /* iso carving explainer */
 .blueprint { position: absolute; inset: 0; background:
@@ -206,3 +206,57 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .one { position: absolute; top: 520px; left: 0; right: 0; text-align: center; z-index: 21; transform-origin: 50% 40%; }
 .one svg { width: 300px; height: 390px; fill: #f3e2c4; stroke: #f3e2c4; filter: drop-shadow(0 0 30px rgba(143,227,255,.45)); }
 .one span { display: block; margin-top: 30px; font: 700 34px "JetBrains Mono"; color: var(--emph); letter-spacing: .06em; text-shadow: 0 2px 10px #000; }
+
+/* bars */
+.brow { position: absolute; left: 90px; right: 90px; height: 210px; z-index: 12; }
+.blab { font: 800 38px "Montserrat"; color: #fff; text-shadow: 0 3px 10px #000; letter-spacing: .02em; }
+.btrack { margin-top: 18px; height: 78px; border-radius: 14px; background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.18); overflow: hidden; }
+.btrack i { display: block; height: 100%; width: 100%; transform-origin: 0 50%; border-radius: 12px; }
+.bval { position: absolute; right: 0; top: 0; font: 400 64px "Bebas Neue"; text-shadow: 0 4px 12px #000; }
+.bratio { position: absolute; top: 1080px; left: 0; right: 0; text-align: center; z-index: 21; font: 400 140px "Bebas Neue"; color: var(--emph);
+          text-shadow: 0 0 40px rgba(255,210,63,.55), 0 8px 18px #000; }
+/* height */
+.hgt { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 12; }
+.hgt .ground { stroke: rgba(255,255,255,.7); stroke-width: 4; }
+.hgt .ruler { stroke: var(--emph); stroke-width: 4; }
+.hgt .obj { fill: #6e655c; stroke: #2a2420; stroke-width: 3; filter: drop-shadow(0 0 22px rgba(143,227,255,.35)); }
+.hgt .pp { fill: #f3e2c4; }
+.hval { position: absolute; left: 110px; z-index: 21; font: 400 96px "Bebas Neue"; color: var(--emph); text-shadow: 0 4px 14px #000; }
+.hppl { position: absolute; left: 600px; z-index: 21; font: 800 34px "Montserrat"; color: var(--subject); text-shadow: 0 3px 10px #000; }
+/* microscope */
+.scope { position: absolute; left: 180px; top: 440px; width: 720px; height: 720px; border-radius: 50%; overflow: hidden; z-index: 12;
+         background: #0d1620; }
+.scope .air { position: absolute; inset: 0 0 45% 0; background: linear-gradient(#20425e, #36607d); }
+.scope .metal { position: absolute; left: 0; right: 0; top: 55%; bottom: 0;
+                background: repeating-linear-gradient(115deg, #4b4f55 0 14px, #565a61 14px 26px), #4b4f55; }
+.scope .film { position: absolute; left: 0; right: 0; top: -26px; height: 26px; transform-origin: 50% 100%;
+               background: linear-gradient(#ffe27a, #d9a021); box-shadow: 0 0 30px rgba(255,210,63,.8); }
+.scope .speck { position: absolute; width: 16px; height: 10px; border-radius: 50%; background: #c4561d; box-shadow: 0 0 6px #ff7a2e; }
+.scope .drop { position: absolute; top: 330px; width: 22px; height: 30px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #9fd8ff;
+               box-shadow: inset -3px -4px 0 rgba(0,0,0,.2); transform-origin: 50% 100%; }
+.sclbl { position: absolute; left: 0; right: 0; text-align: center; font: 700 26px "JetBrains Mono"; color: rgba(255,255,255,.8); letter-spacing: .1em; }
+.sclbl.a { top: 120px; } .sclbl.m { bottom: 110px; }
+.scring { position: absolute; left: 160px; top: 420px; width: 760px; height: 760px; border-radius: 50%; z-index: 13;
+          border: 18px solid #1c2a36; box-shadow: 0 0 0 4px var(--subject), 0 20px 60px rgba(0,0,0,.8), inset 0 0 40px rgba(0,0,0,.8); }
+.fmlbl { position: absolute; top: 760px; left: 0; right: 0; text-align: center; z-index: 21; font: 400 70px "Bebas Neue"; color: var(--emph);
+         text-shadow: 0 4px 14px #000; }
+/* impact */
+.ball { position: absolute; width: 80px; height: 80px; border-radius: 50%; z-index: 22;
+        background: radial-gradient(circle at 35% 30%, #777 0, #222 45%, #000 70%); box-shadow: 0 10px 20px rgba(0,0,0,.7); }
+.shock { position: absolute; width: 300px; height: 300px; border-radius: 50%; border: 10px solid #fff; z-index: 22;
+         box-shadow: 0 0 40px #fff, inset 0 0 40px #ffd23f; }
+/* stepwell section */
+.sect { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 12; }
+.sect .earth { fill: #3a2d22; } .sect .cut { fill: #0f1a24; } .sect .well { fill: #0b1a2a; stroke: var(--subject); stroke-width: 3; }
+.sect .steps { fill: none; stroke: var(--emph); stroke-width: 6; stroke-linejoin: round; stroke-dasharray: 1; }
+.sect .pav line { stroke: #c9a77a; stroke-width: 5; }
+.sect .gline, .inv .gline { stroke: #fff; stroke-width: 4; }
+.sect .silt { fill: #8a6a45; opacity: .93; transform-origin: 50% 100%; transform-box: fill-box; }
+.sect .man { fill: #fff; }
+.sclbl2 { position: absolute; z-index: 21; font: 700 28px "JetBrains Mono"; color: rgba(255,255,255,.85); letter-spacing: .1em; }
+.gauge { position: absolute; right: 70px; z-index: 21; font: 400 110px "Bebas Neue"; color: var(--subject); text-shadow: 0 4px 14px #000; }
+.schem { position: absolute; top: 1330px; left: 0; right: 0; text-align: center; z-index: 21; font: 600 22px "JetBrains Mono"; color: rgba(255,255,255,.5); letter-spacing: .14em; }
+/* invert */
+.inv { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 12; }
+.inv .earth2 { fill: #2e241b; }
+.inv .tpl { fill: #d9b783; stroke: #6b5338; stroke-width: 4; filter: drop-shadow(0 0 24px rgba(255,210,63,.45)); }

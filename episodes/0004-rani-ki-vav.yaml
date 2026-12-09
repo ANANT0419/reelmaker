@@ -1,0 +1,109 @@
+# Episode 0004: Rani ki Vav, the upside-down temple
+id: "0004"
+slug: rani-ki-vav
+status: ready
+upload_title: "They Built This Temple Upside Down"
+voice: am_michael
+speed: 1.16
+subject_words: [TEMPLE, STEPWELL, WATER, PATAN, SILT, DOWN, UNESCO, LEVELS]
+hashtags: ["#RaniKiVav", "#Patan", "#Gujarat", "#IndianHistory", "#Architecture", "#Shorts"]
+description: |
+  Rani ki Vav in Patan, Gujarat is a stepwell designed as an inverted temple: seven levels down, about 28 m deep, with more than 500 main sculptures and over a thousand smaller ones. A 1304 text says it was started in 1063 and took 20 years. Then the Saraswati flooded it and it vanished under silt, until the 1940s. UNESCO World Heritage since 2014.
+
+  Would you walk all seven levels down? 👇
+photos:
+  wide: "File:Rani ki vav 12.jpg"
+  dsc1: "File:Rani ki vav - Patan - Gujarat - DSC001.jpg"
+  dsc6: "File:Rani ki vav - Patan - Gujarat - DSC006.jpg"
+  walls: "File:Rani ki vav - Patan - Gujarat - Wall Decorations.jpg"
+  sculpt: "File:Rani ki vav 10.jpg"
+  level4: "File:GJA25-59-Rani ki vav Sculptures left wall last courtyard 4 levels down.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "Designed as an underground shrine or inverted temple; seven levels of stairs; about 65 m long, 20 m wide, 28 m deep.", sources: ["https://en.wikipedia.org/wiki/Rani_ki_Vav"]}
+  - {id: c2, status: fact, text: "Located in Patan, Gujarat.", sources: ["https://en.wikipedia.org/wiki/Rani_ki_Vav"]}
+  - {id: c3, status: fact, text: "More than 500 principal sculptures and over a thousand minor ones.", sources: ["https://en.wikipedia.org/wiki/Rani_ki_Vav"]}
+  - {id: c4, status: tradition, text: "Prabandha-Chintamani (Merutunga, 1304) says it was commissioned in 1063 and completed after 20 years; attributed to Udayamati, queen of Bhima I.", sources: ["https://en.wikipedia.org/wiki/Rani_ki_Vav"]}
+  - {id: c5, status: fact, text: "Later flooded by the Saraswati river and silted over; rediscovered in the 1940s, restored in the 1980s by the ASI; UNESCO World Heritage Site since 2014.", sources: ["https://en.wikipedia.org/wiki/Rani_ki_Vav"]}
+
+shots:
+  - id: hook
+    say: "This temple was built upside down."
+    claims: [c1]
+    template: piece
+    piece: invert
+    invert: {at: UPSIDE}
+    top: {kicker: "THIS TEMPLE WAS BUILT", head: "UPSIDE DOWN", color: sacred}
+    hits: [{at: UPSIDE, fx: whoosh}, {at: DOWN, fx: boom}]
+  - id: dive
+    say: "Instead of rising up, it goes down. Seven levels. About twenty eight metres into the ground."
+    claims: [c1]
+    template: piece
+    piece: section
+    section: {mode: dive, at: SEVEN}
+    top: {kicker: "SEVEN LEVELS", head: "28 M DOWN", color: subject}
+    hits: [{at: SEVEN, fx: tick}, {at: GROUND, fx: thud}]
+  - id: where
+    say: "This is Patan, in Gujarat."
+    claims: [c2]
+    template: map_zoom
+    map: {lat: 23.8589, lon: 72.1016, label: "RANI KI VAV", pins: [[23.0225, 72.5714, "AHMEDABAD"], [24.5854, 73.7125, "UDAIPUR"]]}
+    top: {kicker: "PATAN", head: "GUJARAT", color: subject}
+  - id: name
+    say: "Rani ki Vav. The queen's stepwell."
+    claims: [c2]
+    template: place_title
+    image: wide
+    title: {name: "RANI KI VAV", sub: "THE QUEEN'S STEPWELL · PATAN"}
+    sfx: [swell, boom]
+  - id: walk
+    say: "You'd walk down all of this to reach the water."
+    claims: [c1]
+    template: photo
+    image: dsc1
+    top: {kicker: "ALL THIS", head: "FOR WATER", color: subject}
+    move: push_in
+  - id: count
+    say: "And the walls hold more than five hundred main sculptures. Plus over a thousand smaller ones."
+    claims: [c3]
+    template: counter
+    image: walls
+    counter: {to: 500, unit: "MAIN SCULPTURES", label: "+ 1,000 SMALLER ONES"}
+    top: {kicker: "CARVED WALLS", head: "500+", color: emph}
+    counter_from: FIVE
+    counter_to: SCULPTURES
+    label_at: THOUSAND
+    hits: [{at: THOUSAND, fx: boom}]
+  - id: when
+    say: "A text from thirteen oh four says it was started in ten sixty three, and took twenty years."
+    claims: [c4]
+    template: piece
+    piece: timeline
+    image: sculpt
+    timeline: {from: 1030, to: 1110, marks: [[1063, "BEGUN", "1063 · PER A 1304 TEXT"], [1083, "FINISHED", "~20 YEARS LATER"]], span: "≈ 20 YEARS"}
+    top: {kicker: "BUILT OVER", head: "20 YEARS", color: sacred}
+    timeline_go: TOOK
+    timeline_hit: YEARS
+  - id: silt
+    say: "Then the Saraswati river flooded it. And the whole thing vanished under silt, for centuries."
+    claims: [c5]
+    template: piece
+    piece: section
+    section: {mode: silt, at: FLOODED}
+    top: {kicker: "THEN IT", head: "VANISHED", color: red}
+    hits: [{at: FLOODED, fx: whoosh}, {at: VANISHED, fx: boom}]
+  - id: found
+    say: "It was dug back out in the nineteen forties. Today it's a UNESCO World Heritage Site."
+    claims: [c5]
+    template: photo
+    image: level4
+    chip: "REDISCOVERED 1940s · RESTORED 1980s · UNESCO 2014"
+    top: {kicker: "DUG BACK OUT", head: "1940s", color: subject}
+    move: pull_out
+  - id: question
+    say: "A whole temple, pointing down, built for water. Would you walk all seven levels?"
+    claims: [c1]
+    template: end_question
+    image: dsc6
+    top: {kicker: "WOULD YOU WALK", head: "ALL 7 LEVELS?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

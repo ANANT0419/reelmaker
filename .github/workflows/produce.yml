@@ -1,0 +1,80 @@
+# Build the next queued episode and post it to YouTube Shorts and Instagram Reels.
+# Runs on a schedule and on demand (Actions tab, "Run workflow"). No Claude tokens are used here:
+# scripts are written ahead of time (see docs/07-pipeline.md); this only renders and uploads.
+name: produce
+
+on:
+  schedule:
+    - cron: "41 6 * * *"     # 12:11 IST
+    - cron: "23 13 * * *"    # 18:53 IST
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode file (blank = next in queue)"
+        required: false
+      upload:
+        description: "upload after rendering"
+        type: boolean
+        default: true
+
+concurrency: { group: produce, cancel-in-progress: false }
+permissions: { contents: write }
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DO_NOT_TRACK: "1"
+      HYPERFRAMES_TELEMETRY: "0"
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_API: ${{ vars.IG_API }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: system packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+      - name: python packages
+        run: pip install -q -r requirements.txt faster-whisper
+      - name: cache models
+        uses: actions/cache@v4
+        with:
+          path: |
+            models
+            ~/.cache/huggingface
+            ~/.cache/puppeteer
+            ~/.npm
+          key: models-v1
+      - run: bash scripts/get-models.sh
+      - name: produce
+        env:
+          EP: ${{ inputs.episode }}
+          UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
+        run: |
+          set -- --next
+          if [ -n "$EP" ]; then set -- "$EP"; fi
+          if [ "$UPLOAD" = "true" ]; then set -- "$@" --upload; fi
+          python -m reelmaker.produce "$@"
+      - name: keep the video (14 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ github.run_number }}
+          path: |
+            out/*/upload.mp4
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: record what was published
+        if: always()
+        run: |
+          git config user.name reelmaker-bot
+          git config user.email noreply@example.com
+          for f in episodes/published.json episodes/uploads episodes/*-upload.md; do [ -e "$f" ] && git add "$f"; done
+          git diff --cached --quiet || (git commit -m "publish: $(date -u +%F)" && git pull --rebase -q && git push)

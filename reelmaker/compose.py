@@ -20,7 +20,7 @@ from pathlib import Path
 
 import yaml
 
-from reelmaker.pieces import PIECES, keycap
+from reelmaker.pieces import OVERLAYS, PIECES
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,8 +54,13 @@ def prep_images(work: Path, hf: Path, names: set[str], draft: bool) -> dict[str,
         if not src.exists():
             if not draft:
                 raise FileNotFoundError(f"missing photo {src} (run without --draft only when all photos exist)")
-            src = work / "img" / "overview.jpg"
-        im = Image.open(src).convert("RGB")
+            src = None
+        if src is None:   # draft placeholder: labelled dark card in place of the photo
+            from PIL import ImageDraw
+            im = Image.new("RGB", (1300, 2300), (40, 44, 52))
+            ImageDraw.Draw(im).text((80, 1100), f"PHOTO: {n}", fill=(150, 160, 170))
+        else:
+            im = Image.open(src).convert("RGB")
         s = max(1300 / im.width, 2300 / im.height)
         im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
         dst = hf / "assets" / f"{n}.jpg"
@@ -133,8 +138,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             else:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.04}},{{scale:1.04+{0.016 * d:.3f},duration:{d:.3f},ease:"none"}},{s0:.3f});')
             if tpl not in ("evidence", "piece"):
-                js.append(f'tl.fromTo("#{sid}bg",{{opacity:0.4,filter:"contrast(1.08) saturate(1.12) brightness(1.3) blur(12px)"}},'
-                          f'{{opacity:1,filter:"contrast(1.08) saturate(1.12) brightness(0.92) blur(0px)",duration:0.32,ease:"power2.out"}},{s0:.3f});')
+                js.append(f'tl.fromTo("#{sid}bw",{{opacity:0,scale:1.06}},{{opacity:1,scale:1,duration:0.42,ease:"power3.out"}},{s0:.3f});')
             else:
                 js.append(f'tl.fromTo("#{sid}bg",{{opacity:0.35}},{{opacity:1,duration:0.22,ease:"power2.out"}},{s0:.3f});')
             if "boom" in sh.get("sfx", []):
@@ -149,10 +153,10 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             mhtml = []
             for L in ls:
                 pins = "".join(
-                    f'<div class="pin{" pin-main" if p["name"] == "ELLORA" else ""}" style="left:{p["x"]}px;top:{p["y"]}px">'
+                    f'<div class="pin{" pin-main" if p["name"] == sh["map"]["label"] else ""}" style="left:{p["x"]}px;top:{p["y"]}px">'
                     f'<i></i><span class="pinlbl" data-z="{L["z"]}">{html.escape(p["name"])}</span></div>'
                     for p in L["pins"] if -200 < p["x"] < 1280 and -200 < p["y"] < 2120
-                    and (p["name"] == "ELLORA" or L["z"] in (7, 9)))
+                    and (p["name"] == sh["map"]["label"] or L["z"] in (7, 9)))
                 mhtml.append(f'<div class="mlayer" id="{sid}z{L["z"]}" data-z="{L["z"]}">'
                              f'<img src="assets/{L["file"]}">{pins}</div>')
             lat, lon = mapmeta["center"]
@@ -200,9 +204,9 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             layers.append(f'<div class="dust" id="{sid}dust">' + "".join(
                 f'<b style="left:{(k * 137) % 1040 + 20}px;animation-delay:0s"></b>' for k in range(26)) + '</div>')
             js.append(f'tl.fromTo("#{sid}rock",{{clipPath:"inset(0% 0 0 0)"}},{{clipPath:"inset(100% 0 0 0)",duration:{reveal_to - reveal_from:.3f},ease:"power1.inOut"}},{reveal_from:.3f});')
-            js.append(f'tl.fromTo("#{sid}cut",{{top:0,opacity:1}},{{top:1920,duration:{reveal_to - reveal_from:.3f},ease:"power1.inOut"}},{reveal_from:.3f});')
+            js.append(f'tl.fromTo("#{sid}cut",{{y:0,opacity:1}},{{y:1920,duration:{reveal_to - reveal_from:.3f},ease:"power1.inOut"}},{reveal_from:.3f});')
             js.append(f'tl.to("#{sid}cut",{{opacity:0,duration:0.3}},{reveal_to:.3f});')
-            js.append(f'tl.fromTo("#{sid}dust",{{top:-40}},{{top:1900,duration:{reveal_to - reveal_from:.3f},ease:"power1.inOut"}},{reveal_from:.3f});')
+            js.append(f'tl.fromTo("#{sid}dust",{{y:-40}},{{y:1900,duration:{reveal_to - reveal_from:.3f},ease:"power1.inOut"}},{reveal_from:.3f});')
             js.append(f'tl.fromTo("#{sid}dust b",{{y:0,opacity:0.9}},{{y:()=>120+rnd()*260,x:()=>(rnd()-.5)*120,opacity:0,duration:0.9,stagger:{{each:{max(0.05, (reveal_to - reveal_from - 0.9) / 26):.3f}}},ease:"power1.in"}},{reveal_from:.3f});')
             if tpl == "carve_reveal":
                 layers.append(f'<div class="rays" id="{sid}rays"></div>')
@@ -212,10 +216,10 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             name = sh["title"]["name"]
             letters = "".join(f'<span class="ltr">{c}</span>' for c in name)
             layers.append('<div class="brackets"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>')
-            layers.append(f'<div class="place" id="{sid}place"><div class="pname">{letters}</div>'
+            layers.append(f'<div class="place" id="{sid}place"><div class="pname" style="font-size:{min(150, int(1000 / (len(name) * 0.86)))}px">{letters}</div>'
                           f'<div class="psub">{html.escape(sh["title"]["sub"])}</div></div>')
             js.append(f'tl.fromTo("#{sid}place .ltr",{{opacity:0,y:24,filter:"blur(10px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:0.45,stagger:0.07,ease:"power3.out"}},{s0 + 0.15:.3f});')
-            js.append(f'tl.fromTo("#{sid}place .psub",{{opacity:0,letterSpacing:"0.6em"}},{{opacity:1,letterSpacing:"0.28em",duration:0.8,ease:"power2.out"}},{s0 + 0.8:.3f});')
+            js.append(f'tl.fromTo("#{sid}place .psub",{{opacity:0,scaleX:1.35}},{{opacity:1,scaleX:1,duration:0.8,ease:"power2.out"}},{s0 + 0.8:.3f});')
 
         if sh.get("chip"):
             layers.append(f'<div class="chip" id="{sid}chip">{html.escape(sh["chip"])}</div>')
@@ -232,7 +236,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 js.append(f'tl.fromTo("#{sid}ic{k}",{{opacity:0,x:120}},{{opacity:1,x:0,duration:0.35,ease:"power3.out"}},{at - 0.35:.3f});')
                 js.append(f'tl.fromTo("#{sid}ic{k} .draw",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.45,stagger:0.08,ease:"power2.out"}},{at - 0.3:.3f});')
                 js.append(f'tl.fromTo("#{sid}ic{k} .strike",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.22,ease:"power3.in"}},{at + 0.15:.3f});')
-                js.append(f'tl.to("#{sid}ic{k}",{{x:"+=8",duration:0.05,repeat:3,yoyo:true,ease:"none"}},{at + 0.37:.3f});')
+                js.append(f'tl.to("#{sid}ic{k}",{{keyframes:{{x:[0,10,-0.55*10,0.25*10,0],easeEach:"sine.inOut"}},duration:0.5}},{at + 0.37:.3f});')
                 js.append(f'tl.to("#{sid}ic{k} span",{{color:"#ff6b5e",duration:0.2}},{at + 0.3:.3f});')
         elif sh.get("stamps"):
             for k, st in enumerate(sh["stamps"]):
@@ -244,8 +248,8 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
 
         if tpl == "counter":
             c = sh["counter"]
-            start_at = word_time(t, "TWO", s0 + 1.0)
-            end_at = word_time(t, "TONNES", start_at + 1.5) + 0.3
+            start_at = word_time(t, sh.get("counter_from", "TWO"), s0 + 1.0)
+            end_at = word_time(t, sh.get("counter_to", "TONNES"), start_at + 1.5) + 0.3
             layers.append(f'<div class="ring" id="{sid}ring">' + "".join(
                 f'<i style="inset:{k * 26}px"></i>' for k in range(8)) +
                 f'<div class="cnum" id="{sid}num">0</div><div class="cunit">{c["unit"]}</div></div>')
@@ -256,7 +260,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                       f'onUpdate:()=>{{el.textContent=Math.round(o.v/1000)*1000>=1000?Math.round(o.v).toLocaleString("en-US"):Math.round(o.v)}}}},{start_at:.3f});}})();')
             js.append(f'tl.fromTo("#{sid}ring i",{{rotation:0}},{{rotation:(k)=>(k%2?-1:1)*(40+k*12),duration:{d:.3f},ease:"none"}},{s0:.3f});')
             js.append(f'tl.fromTo("#{sid}num",{{scale:1}},{{scale:1.12,duration:0.15,yoyo:true,repeat:1,ease:"power2.out"}},{end_at:.3f});')
-            js.append(f'tl.fromTo("#{sid}lbl",{{opacity:0}},{{opacity:1,duration:0.3}},{word_time(t, "ESTIMATE", s0 + 0.5):.3f});')
+            js.append(f'tl.fromTo("#{sid}lbl",{{opacity:0}},{{opacity:1,duration:0.3}},{word_time(t, sh.get("label_at", "ESTIMATE"), s0 + 0.5):.3f});')
 
         if tpl == "evidence":
             e = sh["evidence"]
@@ -269,7 +273,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}hl",{{backgroundSize:"0% 100%"}},{{backgroundSize:"100% 100%",duration:0.6,ease:"power2.out"}},{hl_at - 0.2:.3f});')
             st_at = word_time(t, "WONDERING", s0 + d - 2.5)
             js.append(f'tl.fromTo("#{sid}stamp",{{opacity:0,scale:2.4}},{{opacity:1,scale:1,duration:0.22,ease:"power4.in"}},{st_at - 0.1:.3f});')
-            js.append(f'tl.to("#{sid}doc",{{x:"+=7",duration:0.05,repeat:3,yoyo:true,ease:"none"}},{st_at + 0.12:.3f});')
+            js.append(f'tl.to("#{sid}doc",{{keyframes:{{x:[0,9,-0.55*9,0.25*9,0],easeEach:"sine.inOut"}},duration:0.5}},{st_at + 0.12:.3f});')
             js.append(f'tl.fromTo("#{sid}doc",{{y:0}},{{y:-18,duration:{d:.3f},ease:"none"}},{s0 + 0.8:.3f});')
 
         if tpl == "end_question":
@@ -281,9 +285,10 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
         if tpl == "piece":
             L, J = PIECES[sh["piece"]](sid, s0, d, at, sh)
             layers += L; js += J
-        if sh.get("keycap"):
-            L, J = keycap(sid, s0, d, at, sh)
-            layers += L; js += J
+        for key, fn in OVERLAYS.items():
+            if sh.get(key):
+                L, J = fn(sid, s0, d, at, sh)
+                layers += L; js += J
 
         # jump-zoom on every other caption page: a "cut" feel without new footage
         if sh.get("image") and tpl in ("photo", "evidence", "end_question", "carve_reveal", "place_title"):
@@ -291,14 +296,14 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             for n, pg in enumerate(pages[1:], 1):
                 ps = pg[0]["s"]
                 if n % 2 and s0 + 0.9 < ps < s1 - 0.5:
-                    js.append(f'tl.to("#{sid}bw",{{scale:{1 + 0.07 * ((n + 1) // 2):.3f},x:{(-1) ** n * 14},duration:0.14,ease:"power4.out"}},{ps - 0.04:.3f});')
+                    js.append(f'tl.to("#{sid}bw",{{scale:{1 + 0.045 * ((n + 1) // 2):.3f},x:{(-1) ** n * 10},duration:0.55,ease:"expo.out"}},{ps - 0.06:.3f});')
 
         # hits: a short camera shake on the beat
         for h in sh.get("hits", []):
             if h["fx"] in ("boom", "thud"):
                 ht = at(h["at"], s0)
                 amp = 14 if h["fx"] == "boom" else 8
-                js.append(f'tl.fromTo("#{sid}stage",{{x:0,y:0}},{{x:{amp},y:{-amp // 2},duration:0.04,repeat:5,yoyo:true,ease:"none",immediateRender:false}},{ht:.3f});')
+                js.append(f'tl.to("#{sid}stage",{{keyframes:{{x:[0,{amp},{-0.55 * amp},{0.25 * amp},0],y:[0,{-amp // 2},{0.3 * amp},0,0],easeEach:"sine.inOut"}},duration:0.5}},{ht:.3f});')
 
         # --- top block: kicker, then the glowing headline 0.5-1 s later ---
         if sh.get("top"):
@@ -314,6 +319,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
 
         clips.append(clip(s0, d, 0, f'<div class="stage" id="{sid}stage">' + "".join(layers) + '</div>', cls="shot", style=f"z-index:{i + 1}"))
 
+    subj_words = SUBJECT_WORDS | {w.upper() for w in ep.get("subject_words", [])}
     # --- captions: 1-3 words per page, active word coloured ---
     cap_html = []
     allpages = [(i, p, page) for i, sh in enumerate(ep["shots"])
@@ -329,14 +335,14 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             spans = []
             for k, w in enumerate(page):
                 txt = html.escape(w["w"].upper().lstrip("-"))
-                kind = "subj" if norm(w["w"]) in SUBJECT_WORDS else "emph"
+                kind = "subj" if norm(w["w"]) in subj_words else "emph"
                 spans.append(f'<span class="w {kind}" data-s="{w["s"]:.3f}">{txt}</span>')
             cid = f"c{i}_{p}"
             cap_html.append(clip(ps, max(0.2, pe - ps), 2, f'<div class="cap" id="{cid}">{" ".join(spans)}</div>', cls="capclip"))
             js.append(f'tl.fromTo("#{cid}",{{scale:1.12,opacity:0}},{{scale:1,opacity:1,duration:0.12,ease:"power2.out"}},{ps:.3f});')
             for k, w in enumerate(page):
                 js.append(f'tl.fromTo("#{cid} .w:nth-child({k + 1})",{{scale:1.08}},{{scale:1,duration:0.18,ease:"power2.out"}},{w["s"]:.3f});')
-                js.append(f'tl.set("#{cid} .w:nth-child({k + 1})",{{className:"w {"subj" if norm(w["w"]) in SUBJECT_WORDS else "emph"} on"}},{w["s"]:.3f});')
+                js.append(f'tl.set("#{cid} .w:nth-child({k + 1})",{{className:"w {"subj" if norm(w["w"]) in subj_words else "emph"} on"}},{w["s"]:.3f});')
 
     import random
     rnd = random.Random(int(ep["id"]))
@@ -378,16 +384,23 @@ tl.seek(0);
     return hf, out
 
 
+FPS = 60
+
+
 def render(hf: Path, out: Path, work: Path, draft: bool) -> Path:
     env = dict(os.environ, DO_NOT_TRACK="1", HYPERFRAMES_TELEMETRY="0")
     silent = out / "video_silent.mp4"
-    cmd = ["npx", "--yes", HF, "render", "--output", str(silent), "--fps", "30",
+    cmd = ["npx", "--yes", HF, "render", "--output", str(silent), "--fps", str(FPS),
            "--quality", "draft" if draft else "high", "--workers", "4"]
     subprocess.run(cmd, cwd=hf, env=env, check=True)
     final = out / ("draft.mp4" if draft else "final.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(work / "mix.wav"),
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", "-shortest", str(final)], check=True)
+    if not draft:   # platform copy: H.264 high profile, ~15-25 MB for a minute
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(final), "-c:v", "libx264", "-crf", "19",
+                        "-preset", "slow", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "copy",
+                        "-movflags", "+faststart", str(out / "upload.mp4")], check=True)
     return final
 
 

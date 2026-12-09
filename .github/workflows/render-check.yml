@@ -1,0 +1,48 @@
+# Push episode files to a branch named render/<anything>: this builds them with real photos
+# (no upload) and commits contact sheets to review/<id>/ on that same branch.
+name: render-check
+
+on:
+  push:
+    branches: ["render/**"]
+    paths: ["episodes/*.yaml", "review/request.txt", "reelmaker/**", ".github/workflows/render-check.yml"]
+
+permissions: { contents: write }
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: { DO_NOT_TRACK: "1", HYPERFRAMES_TELEMETRY: "0" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt faster-whisper
+      - uses: actions/cache@v4
+        with:
+          path: |
+            models
+            ~/.cache/huggingface
+            ~/.cache/puppeteer
+            ~/.npm
+          key: models-v1
+      - run: bash scripts/get-models.sh
+      - name: build requested episodes
+        run: |
+          for ep in $(grep -v '^#' review/request.txt); do
+            python -m reelmaker.produce "episodes/$ep.yaml"
+            python -m reelmaker.review "episodes/$ep.yaml"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "review-${{ github.run_number }}", path: "out/*/upload.mp4", retention-days: 14, if-no-files-found: ignore }
+      - name: commit review sheets
+        if: always()
+        run: |
+          git config user.name reelmaker-bot && git config user.email noreply@example.com
+          [ -d review ] && git add review episodes/*-upload.md || true
+          git diff --cached --quiet || (git commit -m "review sheets [skip ci]" && git pull --rebase -q && git push)
