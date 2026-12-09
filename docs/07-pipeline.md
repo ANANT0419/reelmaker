@@ -66,9 +66,16 @@ Per topic, in one sitting:
 5. Same Explorer: run `me/accounts?fields=instagram_business_account` → the number inside `instagram_business_account` is **IG_USER_ID**.
 6. Access Token Debugger → paste the token → **Extend Access Token** → copy the long-lived token (about 60 days) = **IG_TOKEN**. The app's App ID and App Secret (Settings → Basic) let the pipeline renew it.
 
+### Photo platforms (optional, about 5 minutes each, all free)
+Wikimedia Commons needs no key; it is still the best source for exact historical spots. These add more, often higher-resolution, photos. Find them with `python -m reelmaker.photos search "<place>" --min-height 1900` and reference them in an episode as `flickr:<id>`, `pexels:<id>` or `unsplash:<id>`.
+- **Flickr** (best extra source for real places; CC BY / BY-SA / CC0 / PD only): flickr.com/services/apps/create → *Apply for a non-commercial key* → `FLICKR_API_KEY`.
+- **Pexels**: pexels.com/api → sign up → *Your API key* → `PEXELS_API_KEY`.
+- **Unsplash**: unsplash.com/developers → *New application* → *Access Key* → `UNSPLASH_ACCESS_KEY`. (Demo apps allow 50 requests an hour, which is plenty. We report each download as their terms ask.)
+- Stock sites mislabel places: check every pick against Commons or a known photo before it goes in a script.
+
 ### Put them in GitHub (never in chat)
 Repo → Settings → Secrets and variables → Actions → New repository secret:
-`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `IG_USER_ID`, `IG_TOKEN`, `FB_APP_ID`, `FB_APP_SECRET`.
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `IG_USER_ID`, `IG_TOKEN`, `FB_APP_ID`, `FB_APP_SECRET`, and optionally `FLICKR_API_KEY`, `PEXELS_API_KEY`, `UNSPLASH_ACCESS_KEY`.
 
 ### Platform rules to know
 

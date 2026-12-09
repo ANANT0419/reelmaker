@@ -50,6 +50,9 @@ jobs:
     env:
       DO_NOT_TRACK: "1"
       WIKIMEDIA_CONTACT: ${{ vars.WIKIMEDIA_CONTACT }}
+      FLICKR_API_KEY: ${{ secrets.FLICKR_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
       HYPERFRAMES_TELEMETRY: "0"
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

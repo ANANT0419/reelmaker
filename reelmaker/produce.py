@@ -27,18 +27,17 @@ def run(*args: str) -> None:
 
 
 def fetch_photos(ep: dict) -> None:
-    from reelmaker import commons
+    from reelmaker import photos
     img = ROOT / "work" / ep["id"] / "img"
     img.mkdir(parents=True, exist_ok=True)
     for name, title in ep.get("photos", {}).items():
         dst = img / f"{name}.jpg"
         if dst.exists():
             continue
-        item = commons.by_title(title)
-        commons.download(item, dst)
-        (img / f"{name}.json").write_text(json.dumps({k: item.get(k) for k in ("title", "page", "author", "license", "url")}, indent=1))
+        item = photos.fetch(title, dst)
+        (img / f"{name}.json").write_text(json.dumps(item, indent=1))
         print(f"  photo {name}: {item.get('author')} · {item.get('license')}", flush=True)
-        time.sleep(12)   # be polite: unidentified clients get throttled after a few quick requests
+        time.sleep(4)   # be polite to the photo hosts
 
 
 def build_map(ep: dict) -> None:

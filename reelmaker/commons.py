@@ -20,7 +20,7 @@ API = "https://commons.wikimedia.org/w/api.php"
 # Wikimedia's User-Agent policy asks for a way to contact the operator; unidentified
 # clients (especially from cloud IPs) get 429s. Set WIKIMEDIA_CONTACT (repo variable)
 # to a URL or email the owner is happy to share.
-_contact = os.environ.get("WIKIMEDIA_CONTACT", "").strip()
+_contact = os.environ.get("WIKIMEDIA_CONTACT", "").strip() or "https://github.com/ANANT0419"   # owner approved, Dec 2026
 UA = {"User-Agent": f"reelmaker/0.2 ({_contact + '; ' if _contact else ''}short-video research tool) python-requests"}
 OK_LICENSES = re.compile(r"^(cc0|cc[ -]by([ -]sa)?|public domain|pd)", re.I)
 
@@ -88,6 +88,7 @@ def search(query: str, limit: int = 20, min_width: int = 1200) -> list[dict]:
         out.append({
             "title": p["title"],
             "url": _thumb(ii["url"], ii.get("width", 0)),
+            "width": ii.get("width", 0), "height": ii.get("height", 0),
             "page": ii.get("descriptionurl"),
             "author": _strip(meta.get("Artist", {}).get("value", "unknown")),
             "license": lic,
