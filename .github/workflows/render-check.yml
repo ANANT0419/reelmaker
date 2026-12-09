@@ -37,9 +37,9 @@ jobs:
       - name: Mac runner (Homebrew tools on PATH; models and photos kept in ~/.reelmaker between runs)
         if: runner.os == 'macOS'
         run: |
-          echo /opt/homebrew/bin >> "$GITHUB_PATH"
-          for t in ffmpeg gh; do PATH=/opt/homebrew/bin:$PATH command -v $t >/dev/null || { echo "::error::$t missing on the Mac: brew install ffmpeg gh"; exit 1; }; done
-          mkdir -p ~/.reelmaker/models ~/.reelmaker/work models
+          mkdir -p ~/.reelmaker/bin ~/.reelmaker/models ~/.reelmaker/work models
+          echo /opt/homebrew/bin >> "$GITHUB_PATH"; echo ~/.reelmaker/bin >> "$GITHUB_PATH"
+          PATH=/opt/homebrew/bin:$PATH command -v gh >/dev/null || { echo "::error::gh missing on the Mac: brew install gh"; exit 1; }
           for f in ~/.reelmaker/models/*; do [ -f "$f" ] && ln -f "$f" models/ || true; done
           rsync -a ~/.reelmaker/work/ work/
       - uses: actions/setup-python@v5
@@ -49,6 +49,14 @@ jobs:
       - if: runner.os == 'Linux'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt faster-whisper
+      - name: ffmpeg on the Mac (Homebrew's if installed, else the build from PyPI's imageio-ffmpeg; no compiling)
+        if: runner.os == 'macOS'
+        run: |
+          if ! [ -x /opt/homebrew/bin/ffmpeg ]; then
+            pip install -q imageio-ffmpeg
+            ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" ~/.reelmaker/bin/ffmpeg
+          fi
+          ffmpeg -hide_banner -version | head -1
       - if: runner.environment == 'github-hosted'
         uses: actions/cache@v4
         with:

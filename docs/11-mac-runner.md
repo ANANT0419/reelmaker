@@ -10,12 +10,14 @@ The switch is the repo variable `REVIEW_RUNNER`:
   and start when it comes back.
 - unset (delete the variable): review builds run on GitHub again.
 
-## One-time setup on the Mac (about 10 minutes)
+## One-time setup on the Mac (about 10 minutes; done Dec 9: runner "anants-macbook-air" in ~/actions-runner, running as a login service)
 
 1. Homebrew (skip if `brew --version` works), from https://brew.sh. Then:
    ```bash
-   brew install ffmpeg gh
+   brew install gh
    ```
+   ffmpeg is not needed from Homebrew: on macOS 14 it compiles from source for hours. The workflow uses
+   the ready-made Apple Silicon ffmpeg from PyPI's `imageio-ffmpeg` (x264, libass), or Homebrew's if present.
 2. On GitHub: repo **Settings → Actions → Runners → New self-hosted runner → macOS, ARM64**. Run the
    commands it shows, in a folder such as `~/actions-runner`. At `./config.sh`, add the label:
    ```bash
