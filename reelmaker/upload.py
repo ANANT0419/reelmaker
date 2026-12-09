@@ -23,7 +23,7 @@ import requests
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-YT_SCOPE = "https://www.googleapis.com/auth/youtube"   # the device flow allows this scope (it covers uploads)
+YT_SCOPE = "https://www.googleapis.com/auth/youtube"   # device-flow alternative to the OAuth Playground route in docs/07
 # graph.facebook.com (Facebook Login for Business, IG account linked to a Page) documents resumable Reels uploads;
 # graph.instagram.com (Instagram Login) may need it set: IG_API=https://graph.instagram.com/v21.0
 IG_API = os.environ.get("IG_API", "https://graph.facebook.com/v21.0")
@@ -100,8 +100,13 @@ def yt_upload(video: Path, title: str, desc: str, tags: list[str], privacy: str)
 
 # ---------- Instagram ----------
 def ig_refresh() -> None:
-    r = requests.get("https://graph.instagram.com/refresh_access_token", timeout=30,
-                     params={"grant_type": "ig_refresh_token", "access_token": env("IG_TOKEN")}).json()
+    if "graph.instagram.com" in IG_API:     # Instagram Login token
+        r = requests.get("https://graph.instagram.com/refresh_access_token", timeout=30,
+                         params={"grant_type": "ig_refresh_token", "access_token": env("IG_TOKEN")}).json()
+    else:                                   # Facebook Login token: exchange for a fresh 60-day one
+        r = requests.get("https://graph.facebook.com/v21.0/oauth/access_token", timeout=30, params={
+            "grant_type": "fb_exchange_token", "client_id": env("FB_APP_ID"), "client_secret": env("FB_APP_SECRET"),
+            "fb_exchange_token": env("IG_TOKEN")}).json()
     if "access_token" not in r:
         sys.exit(f"refresh failed: {r}")
     print(f"new IG_TOKEN, valid {r.get('expires_in', 0) // 86400} days (store it as a secret):")

@@ -33,6 +33,8 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_API: ${{ vars.IG_API }}
+      FB_APP_ID: ${{ secrets.FB_APP_ID }}
+      FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
     steps:
       - name: gate (scheduled runs need at least one platform's secrets)
         id: gate

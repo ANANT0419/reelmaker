@@ -48,14 +48,24 @@ Per topic, in one sitting:
 
 ## One-time setup (the owner)
 
-### GitHub secrets (repo → Settings → Secrets and variables → Actions)
+### YouTube (about 15 minutes, all in the browser)
+1. console.cloud.google.com → new project "reelmaker" → APIs & Services → Library → **YouTube Data API v3** → Enable.
+2. OAuth consent screen → External → app name, your email → Scopes: skip → Test users: add the channel's Google account. Then **Publish app** ("In production"). In Testing mode the login expires every 7 days. You'll see an "unverified app" warning when you sign in, which is fine for your own channel.
+3. Credentials → Create credentials → OAuth client ID → **Web application** → Authorised redirect URI: `https://developers.google.com/oauthplayground` → copy the Client ID and Client secret.
+4. developers.google.com/oauthplayground → gear icon → tick "Use your own OAuth credentials" → paste both → Step 1: type `https://www.googleapis.com/auth/youtube.upload` → Authorize APIs → sign in with the channel account → Step 2: **Exchange authorization code for tokens** → copy the **Refresh token**.
+5. Optional but needed for public auto-posting: submit the YouTube API Services audit form (until it passes, API uploads are locked to private).
 
-| Secret | Where it comes from |
-|---|---|
-| `YT_CLIENT_ID`, `YT_CLIENT_SECRET` | Google Cloud console → new project → enable **YouTube Data API v3** → OAuth consent screen (External, add yourself as a test user) → Credentials → OAuth client ID → type **TVs and Limited Input devices** |
-| `YT_REFRESH_TOKEN` | run `python -m reelmaker.upload auth-youtube` with the two values above set, open the link, sign in with the channel's Google account |
-| `IG_USER_ID`, `IG_TOKEN` | Instagram **professional** (Creator or Business) account linked to a Facebook Page → developers.facebook.com → app with Instagram (Facebook Login for Business) → Graph API Explorer: token with `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement` → exchange for a long-lived token. Get the IG user id from `GET /me/accounts?fields=instagram_business_account` |
-| variable `IG_API` (optional) | only if you use Instagram Login instead of a Facebook Page: `https://graph.instagram.com/v21.0` |
+### Instagram (about 20 minutes)
+1. Instagram app → Settings → Account type → switch to **Professional** (Creator or Business).
+2. Link it to a **Facebook Page** (create an empty Page if needed): Meta Business Suite or Instagram → Settings → Linked accounts.
+3. developers.facebook.com → My Apps → Create app (type Business) → add the **Instagram** product (API setup with Facebook Login). Development mode is fine for your own account.
+4. Tools → Graph API Explorer → choose your app → Get User Access Token with `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management` → Generate.
+5. Same Explorer: run `me/accounts?fields=instagram_business_account` → the number inside `instagram_business_account` is **IG_USER_ID**.
+6. Access Token Debugger → paste the token → **Extend Access Token** → copy the long-lived token (about 60 days) = **IG_TOKEN**. The app's App ID and App Secret (Settings → Basic) let the pipeline renew it.
+
+### Put them in GitHub (never in chat)
+Repo → Settings → Secrets and variables → Actions → New repository secret:
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `IG_USER_ID`, `IG_TOKEN`, `FB_APP_ID`, `FB_APP_SECRET`.
 
 ### Platform rules to know
 
