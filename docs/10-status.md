@@ -4,7 +4,7 @@ Read this first in a new session (chats are split by job: `docs/13-chats.md`), t
 
 ## Owner
 - Uses the Studio dashboard **on a laptop only** (never a phone).
-- Makes YouTube uploads public by hand in YouTube Studio (API uploads stay private until Google's audit).
+- Wants the pipeline running 24/7, every day (`docs/14-continuous.md`). Uploads are scheduled to go public 45 min apart (auto-public, owner's choice Dec 9); the owner reviews after publishing. If YouTube keeps them private (unaudited API project), the upload log says so and the owner publishes by hand.
 - Wants 5–7 Shorts a day eventually, posted when ready, spaced out (no bursts). Quality first.
 - Instagram: later, on a separate account.
 
