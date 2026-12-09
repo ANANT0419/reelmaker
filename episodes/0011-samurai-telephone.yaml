@@ -29,9 +29,7 @@ claims:
   - {id: c3, status: fact, text: "It ended at the Battle of Shiroyama, 24 September 1877, where Saigō Takamori died.", sources: ["https://en.wikipedia.org/wiki/Battle_of_Shiroyama", "https://www.nationalgeographic.com/history/history-magazine/article/saigo-takamori-the-last-samurai"]}
   - {id: c4, status: tradition, text: "Saigō is popularly called 'the last samurai'; the romantic framing is idealised (NatGeo).", sources: ["https://www.nationalgeographic.com/history/history-magazine/article/saigo-takamori-the-last-samurai"]}
   - {id: c5, status: fact, text: "The government army at Shiroyama was a conscript army with modern rifles and artillery.", sources: ["https://en.wikipedia.org/wiki/Battle_of_Shiroyama"]}
-checks:
-  - "c1: confirm 7 March 1876 (granted) vs 14 Feb 1876 (filed)."
-  - "c3: confirm 24 Sep 1877 and that the last charge was with swords (Shiroyama article)."
+checks: []   # done 2026-12-09: patent 174,465 dated 7 Mar 1876 (1881 court opinion); Shiroyama 24 Sep 1877 after an overnight artillery barrage, Saigō killed by gunfire
 
 shots:
   - id: hook

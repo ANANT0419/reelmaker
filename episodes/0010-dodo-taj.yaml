@@ -29,9 +29,7 @@ claims:
   - {id: c3, status: contested, text: "Statistical estimates put actual extinction later, around 1690 (Roberts & Solow 2003); others hold to 1662.", sources: ["https://pubmed.ncbi.nlm.nih.gov/14628039", "https://www.livescience.com/40253-dodo-extinction-date-revised.html"]}
   - {id: c4, status: fact, text: "Dutch sailors first recorded the dodo in 1598.", sources: ["https://en.wikipedia.org/wiki/Dodo", "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"]}
   - {id: c5, status: fact, text: "Shakespeare was active as a playwright c. 1590-1613 (Hamlet c. 1600).", sources: ["https://www.britannica.com/biography/William-Shakespeare"]}
-checks:
-  - "c1: confirm 1653 completion on the UNESCO / Britannica pages."
-  - "c4: confirm 1598 first record (van Warwijck's fleet) on NHM."
+checks: []   # done 2026-12-09: complex finished 1653 (mausoleum 1643-48 by source; UNESCO dates the main phase 1631-48); first record 1598, van Warwijck's fleet
 
 shots:
   - id: hook

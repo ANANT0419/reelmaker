@@ -29,9 +29,7 @@ claims:
   - {id: c3, status: fact, text: "It was the last execution in Western Europe and the last by beheading in the Western world.", sources: ["https://en.wikipedia.org/wiki/Hamida_Djandoubi"]}
   - {id: c4, status: fact, text: "France abolished capital punishment in 1981 (law of 9 October 1981, under Mitterrand; minister Robert Badinter).", sources: ["https://en.wikipedia.org/wiki/Capital_punishment_in_France", "https://www.euronews.com/2017/09/11/frances-final-guillotine-40-years-since-the-end-of-the-death-penalty"]}
   - {id: c5, status: fact, text: "The guillotine was adopted in France in 1792, during the Revolution.", sources: ["https://www.britannica.com/topic/guillotine"]}
-checks:
-  - "c2: Star Wars opened in France in October 1977 (19 Oct?), i.e. after the execution: keep the line about 'the year', not 'while it was in cinemas'."
-  - "c4: confirm 9 October 1981 date of the abolition law."
+checks: []   # done 2026-12-09: Star Wars opened in the US in May and in France on 19 Oct 1977 (CNC, Allociné), after the 10 Sep execution, so the script says only 'that May' / 'same year'; abolition 1981
 
 shots:
   - id: hook
