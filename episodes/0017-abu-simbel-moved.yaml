@@ -18,6 +18,12 @@ photos_wanted:
   lake: {q: "Abu Simbel Lake Nasser", need: "the temple with Lake Nasser beside it, showing the new setting"}
   sanctuary: {q: "Abu Simbel sanctuary statues sun festival", need: "the inner sanctuary statues lit by the sun (sun festival)"}
   face: {q: "Abu Simbel Ramesses II colossus head", need: "close-up of a Ramesses colossus face"}
+photos:
+  facade: "unsplash:BSv0T4uRWew"
+  cutting: "unsplash:Zv_l0sTAp4M"
+  lake: "File:Lake Nasser from Abu Simbel.jpg"
+  sanctuary: "unsplash:pRWkjbXDBzs"
+  face: "unsplash:YhuDbvhbYPE"
 
 claims:
   - {id: c1, status: fact, text: "In 1964-1968 the Abu Simbel temples were relocated to higher ground to escape Lake Nasser, the Aswan High Dam reservoir.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://whc.unesco.org/en/story-abu-simbel"]}

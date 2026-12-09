@@ -18,6 +18,12 @@ photos_wanted:
   cave10: {q: "Ajanta cave 10 interior stupa", need: "inside Cave 10 (the big early chaitya hall with stupa and pillars)"}
   painting: {q: "Ajanta painting Buddha pillar cave 10", need: "close-up of an Ajanta mural/pillar painting of the Buddha"}
   path: {q: "Ajanta caves Waghur river valley", need: "the green valley/river below the caves, jungle feel"}
+photos:
+  wide: "unsplash:h9EdHhyK6SE"
+  graffiti: "File:Name inscribed by john smith on the pillar in cave no 10 on 28 April 1819.jpg"
+  cave10: "File:Panorama of Ajanta Cave.jpg"
+  painting: "unsplash:EzrzJusdurg"
+  path: "unsplash:rhlyyS8YZUo"
 
 claims:
   - {id: c1, status: fact, text: "On 28 April 1819 John Smith of the 28th Cavalry, hunting tigers, was shown the entrance to Ajanta Cave 10.", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves", "https://livehistoryindia.com/story/monuments/how-ajanta-caves-were-rediscovered"]}
