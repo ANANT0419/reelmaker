@@ -1,0 +1,76 @@
+# Episode 0010: dodos were alive when the Taj Mahal was finished (dot: overlap)
+id: "0010"
+slug: dodo-taj
+status: draft
+upload_title: "Dodos Were Still Alive When the Taj Mahal Was Finished"
+voice: am_michael
+speed: 1.16
+subject_words: [DODO, DODOS, TAJ, MAHAL, MAURITIUS, SHAKESPEARE]
+hashtags: ["#Dodo", "#TajMahal", "#Extinction", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Dutch sailors first described the dodo on Mauritius in 1598, while Shakespeare was writing. The Taj Mahal complex was finished around 1653. The last widely accepted dodo sighting was in 1662. So dodos outlived the building of the Taj Mahal, and were gone within a lifetime of being found.
+
+  What else overlapped that you'd never guess? 👇
+
+photos_wanted:
+  dodo: {q: "dodo skeleton museum", need: "dodo skeleton or reconstruction (museum photo); not a cartoon"}
+  dodo2: {q: "Raphus cucullatus painting", need: "17th-century dodo painting (Savery etc., public domain)"}
+  taj: {q: "Taj Mahal", need: "the Taj Mahal front, portrait-friendly, great light"}
+  mauritius: {q: "Mauritius forest coast", need: "Mauritius landscape: forest or coast"}
+photos: {}
+
+claims:
+  - {id: c1, status: estimate, text: "The Taj Mahal complex was completed c. 1653 (mausoleum c. 1643).", sources: ["https://www.britannica.com/topic/Taj-Mahal", "https://whc.unesco.org/en/list/252/"]}
+  - {id: c2, status: fact, text: "The last widely accepted dodo sighting was in 1662, on an islet off Mauritius.", sources: ["https://en.wikipedia.org/wiki/Dodo", "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"]}
+  - {id: c3, status: contested, text: "Statistical estimates put actual extinction later, around 1690 (Roberts & Solow 2003); others hold to 1662.", sources: ["https://pubmed.ncbi.nlm.nih.gov/14628039", "https://www.livescience.com/40253-dodo-extinction-date-revised.html"]}
+  - {id: c4, status: fact, text: "Dutch sailors first recorded the dodo in 1598.", sources: ["https://en.wikipedia.org/wiki/Dodo", "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"]}
+  - {id: c5, status: fact, text: "Shakespeare was active as a playwright c. 1590-1613 (Hamlet c. 1600).", sources: ["https://www.britannica.com/biography/William-Shakespeare"]}
+checks:
+  - "c1: confirm 1653 completion on the UNESCO / Britannica pages."
+  - "c4: confirm 1598 first record (van Warwijck's fleet) on NHM."
+
+shots:
+  - id: hook
+    say: "Dodos were still alive when the Taj Mahal was finished."
+    claims: [c1, c2]
+    template: photo
+    image: taj
+    top: {kicker: "STILL ALIVE WHEN THE", head: "TAJ MAHAL", color: subject}
+    move: push_in
+    hits: [{at: TAJ, fx: thud}]
+  - id: span
+    say: "The Taj was done around sixteen fifty three. The last accepted dodo sighting? Sixteen sixty two."
+    claims: [c1, c2, c3]
+    template: piece
+    piece: timeline
+    image: dodo
+    timeline: {from: 1590, to: 1680, marks: [[1653, "TAJ MAHAL DONE", "c. 1653"], [1662, "LAST DODO SEEN", "1662"]], span: "9 YEARS"}
+    top: {kicker: "THE DODO OUTLIVED IT BY", head: "9 YEARS", color: sacred}
+    timeline_go: LAST
+    timeline_hit: SIXTY
+    hits: [{at: SIXTY, fx: thud}]
+  - id: found
+    say: "Dutch sailors first wrote about them on Mauritius in fifteen ninety eight, while Shakespeare was still writing plays."
+    claims: [c4, c5]
+    template: photo
+    image: dodo2
+    stamps: ["FOUND 1598"]
+    top: {kicker: "FIRST RECORDED", head: "1598", color: emph}
+    hits: [{at: MAURITIUS, fx: whoosh}, {at: SHAKESPEARE, fx: thud}]
+  - id: gone
+    say: "Sixty four years later, they were gone."
+    claims: [c2, c4]
+    template: counter
+    image: mauritius
+    counter: {to: 64, unit: "YEARS", label: "FROM FIRST RECORD (1598) TO LAST SIGHTING (1662)"}
+    top: {kicker: "FROM DISCOVERY TO GONE", head: "64 YEARS", color: red}
+    counter_from: SIXTY
+    counter_to: GONE
+    label_at: GONE
+  - id: question
+    say: "So what else overlapped that you'd never guess?"
+    claims: [c1]
+    template: end_question
+    image: taj
+    top: {kicker: "WHAT ELSE", head: "OVERLAPPED?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

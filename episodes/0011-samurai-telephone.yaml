@@ -1,0 +1,74 @@
+# Episode 0011: the last samurai fought after the telephone was patented (dot: overlap)
+id: "0011"
+slug: samurai-telephone
+status: draft
+upload_title: "Samurai Were Still Fighting After the Telephone Was Invented"
+voice: am_michael
+speed: 1.16
+subject_words: [SAMURAI, TELEPHONE, SATSUMA, SAIGO, SHIROYAMA, BELL]
+hashtags: ["#Samurai", "#Japan", "#Telephone", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Alexander Graham Bell patented the telephone on 7 March 1876. In 1877, samurai of Satsuma rose against Japan's new government; the rebellion ended at the Battle of Shiroyama on 24 September 1877 with the death of Saigō Takamori, often called "the last samurai".
+
+  What else lasted longer than you'd think? 👇
+
+photos_wanted:
+  armour: {q: "samurai armor museum", need: "full samurai armour (museum photo), portrait-friendly"}
+  saigo: {q: "Saigo Takamori statue Ueno", need: "the Saigō Takamori statue in Ueno Park, Tokyo"}
+  shiroyama: {q: "Shiroyama Kagoshima", need: "Shiroyama hill / Kagoshima view with Sakurajima"}
+  telephone: {q: "Bell telephone 1876", need: "an early Bell telephone (museum photo)"}
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Bell's telephone patent (US 174,465) was granted on 7 March 1876.", sources: ["https://www.britannica.com/biography/Alexander-Graham-Bell", "https://en.wikipedia.org/wiki/Invention_of_the_telephone"]}
+  - {id: c2, status: fact, text: "The Satsuma Rebellion ran from January to September 1877; it was the last major armed uprising of samurai against the Meiji government.", sources: ["https://www.britannica.com/topic/Satsuma-Rebellion", "https://en.wikipedia.org/wiki/Satsuma_Rebellion"]}
+  - {id: c3, status: fact, text: "It ended at the Battle of Shiroyama, 24 September 1877, where Saigō Takamori died.", sources: ["https://en.wikipedia.org/wiki/Battle_of_Shiroyama", "https://www.nationalgeographic.com/history/history-magazine/article/saigo-takamori-the-last-samurai"]}
+  - {id: c4, status: tradition, text: "Saigō is popularly called 'the last samurai'; the romantic framing is idealised (NatGeo).", sources: ["https://www.nationalgeographic.com/history/history-magazine/article/saigo-takamori-the-last-samurai"]}
+  - {id: c5, status: fact, text: "The government army at Shiroyama was a conscript army with modern rifles and artillery.", sources: ["https://en.wikipedia.org/wiki/Battle_of_Shiroyama"]}
+checks:
+  - "c1: confirm 7 March 1876 (granted) vs 14 Feb 1876 (filed)."
+  - "c3: confirm 24 Sep 1877 and that the last charge was with swords (Shiroyama article)."
+
+shots:
+  - id: hook
+    say: "Samurai were still fighting after the telephone was invented."
+    claims: [c1, c2]
+    template: photo
+    image: armour
+    top: {kicker: "STILL FIGHTING AFTER THE", head: "TELEPHONE", color: subject}
+    move: push_in
+    hits: [{at: TELEPHONE, fx: thud}]
+  - id: span
+    say: "Bell patented the telephone in March eighteen seventy six. The last samurai battle was in September eighteen seventy seven."
+    claims: [c1, c3]
+    template: piece
+    piece: timeline
+    image: telephone
+    timeline: {from: 1860, to: 1890, marks: [[1876.18, "TELEPHONE", "MAR 1876"], [1877.73, "LAST SAMURAI BATTLE", "SEP 1877"]], span: "18 MONTHS LATER"}
+    top: {kicker: "THE LAST BATTLE CAME", head: "18 MONTHS LATER", color: sacred}
+    timeline_go: LAST
+    timeline_hit: SEPTEMBER
+    hits: [{at: SEPTEMBER, fx: thud}]
+  - id: who
+    say: "Samurai from Satsuma rose up against Japan's new government, led by Saigo Takamori."
+    claims: [c2, c4]
+    template: photo
+    image: saigo
+    stamps: ["SATSUMA, 1877"]
+    top: {kicker: "THE REBEL", head: "SAIGO TAKAMORI", color: emph}
+    hits: [{at: SATSUMA, fx: whoosh}, {at: SAIGO, fx: thud}]
+  - id: end
+    say: "It ended on a hill called Shiroyama. Against a modern army with rifles and cannon."
+    claims: [c3, c5]
+    template: photo
+    image: shiroyama
+    stamps: ["24 SEP 1877"]
+    top: {kicker: "THE LAST STAND", head: "SHIROYAMA", color: red}
+    hits: [{at: SHIROYAMA, fx: thud}, {at: CANNON, fx: boom}]
+  - id: question
+    say: "So what else lasted way longer than you'd think?"
+    claims: [c2]
+    template: end_question
+    image: armour
+    top: {kicker: "WHAT ELSE LASTED", head: "THIS LONG?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

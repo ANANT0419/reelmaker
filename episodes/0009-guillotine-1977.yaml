@@ -1,0 +1,82 @@
+# Episode 0009: France used the guillotine in the year Star Wars came out (dot: overlap)
+id: "0009"
+slug: guillotine-1977
+status: draft
+upload_title: "France Used the Guillotine the Year Star Wars Came Out"
+voice: am_michael
+speed: 1.16
+subject_words: [GUILLOTINE, FRANCE, STAR, WARS, MARSEILLE, NINETEEN, SEVENTY]
+hashtags: ["#Guillotine", "#France", "#StarWars", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  France's last execution by guillotine took place on 10 September 1977, in Marseille: the same year Star Wars came out. It was the last execution in Western Europe. France abolished the death penalty in 1981.
+
+  What else happened later than you'd think? 👇
+
+photos_wanted:
+  guillotine: {q: "guillotine museum", need: "a real guillotine (museum piece), dark and dramatic, portrait-friendly"}
+  blade: {q: "guillotine blade", need: "close-up of the blade or the frame top"}
+  marseille: {q: "Baumettes prison Marseille", need: "Baumettes prison exterior, or Marseille old port at night as a fallback"}
+  cinema: {q: "1977 cinema marquee", need: "a 1970s cinema or film projector, no Star Wars stills (copyright)"}
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Hamida Djandoubi was executed by guillotine at Baumettes Prison, Marseille, on 10 September 1977: France's last execution.", sources: ["https://en.wikipedia.org/wiki/Hamida_Djandoubi", "https://www.history.com/this-day-in-history/september-10/the-guillotine-falls-silent", "https://www.upi.com/Archives/1977/09/10/One-legged-farmhand-dies-on-guillotine/1581567968420/"]}
+  - {id: c2, status: fact, text: "Star Wars was released in US cinemas on 25 May 1977.", sources: ["https://www.britannica.com/topic/Star-Wars-film-series", "https://en.wikipedia.org/wiki/Star_Wars_(film)"]}
+  - {id: c3, status: fact, text: "It was the last execution in Western Europe and the last by beheading in the Western world.", sources: ["https://en.wikipedia.org/wiki/Hamida_Djandoubi"]}
+  - {id: c4, status: fact, text: "France abolished capital punishment in 1981 (law of 9 October 1981, under Mitterrand; minister Robert Badinter).", sources: ["https://en.wikipedia.org/wiki/Capital_punishment_in_France", "https://www.euronews.com/2017/09/11/frances-final-guillotine-40-years-since-the-end-of-the-death-penalty"]}
+  - {id: c5, status: fact, text: "The guillotine was adopted in France in 1792, during the Revolution.", sources: ["https://www.britannica.com/topic/guillotine"]}
+checks:
+  - "c2: Star Wars opened in France in October 1977 (19 Oct?), i.e. after the execution: keep the line about 'the year', not 'while it was in cinemas'."
+  - "c4: confirm 9 October 1981 date of the abolition law."
+
+shots:
+  - id: hook
+    say: "France was still using the guillotine the year Star Wars came out."
+    claims: [c1, c2]
+    template: photo
+    image: guillotine
+    top: {kicker: "STILL IN USE IN", head: "1977", color: red}
+    move: push_in
+    hits: [{at: STAR, fx: thud}]
+  - id: span
+    say: "It was brought in during the French Revolution, in seventeen ninety two. And it was used for the last time in nineteen seventy seven."
+    claims: [c5, c1]
+    template: piece
+    piece: timeline
+    image: blade
+    timeline: {from: 1780, to: 2000, marks: [[1792, "ADOPTED", "1792"], [1977, "LAST USE", "10 SEP 1977"]], span: "185 YEARS"}
+    top: {kicker: "IN USE FOR", head: "185 YEARS", color: sacred}
+    timeline_go: USED
+    timeline_hit: SEVENTY
+    hits: [{at: SEVENTY, fx: thud}]
+  - id: where
+    say: "Tenth of September, nineteen seventy seven. A prison in Marseille."
+    claims: [c1]
+    template: photo
+    image: marseille
+    stamps: ["10 SEP 1977"]
+    top: {kicker: "THE LAST ONE", head: "MARSEILLE", color: subject}
+    hits: [{at: MARSEILLE, fx: thud}]
+  - id: star
+    say: "Star Wars had opened in American cinemas that May."
+    claims: [c2]
+    template: photo
+    image: cinema
+    stamps: ["MAY 1977"]
+    top: {kicker: "SAME YEAR AS", head: "STAR WARS", color: emph}
+    hits: [{at: MAY, fx: tick}]
+  - id: last
+    say: "It was the last execution in Western Europe. Four years later, France banned the death penalty."
+    claims: [c3, c4]
+    template: photo
+    image: guillotine
+    stamps: ["ABOLISHED 1981"]
+    top: {kicker: "THE END CAME IN", head: "1981", color: sacred}
+    hits: [{at: BANNED, fx: boom}]
+  - id: question
+    say: "So what else happened way later than you'd think?"
+    claims: [c1]
+    template: end_question
+    image: blade
+    top: {kicker: "WHAT ELSE HAPPENED", head: "THIS LATE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
