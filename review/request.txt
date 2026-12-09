@@ -1,3 +1,4 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+0009-guillotine-1977
+0010-dodo-taj
+0011-samurai-telephone
