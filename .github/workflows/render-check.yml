@@ -37,9 +37,13 @@ jobs:
       - name: Mac runner (Homebrew tools on PATH; models and photos kept in ~/.reelmaker between runs)
         if: runner.os == 'macOS'
         run: |
-          mkdir -p ~/.reelmaker/bin ~/.reelmaker/models ~/.reelmaker/work models
-          echo /opt/homebrew/bin >> "$GITHUB_PATH"; echo ~/.reelmaker/bin >> "$GITHUB_PATH"
-          PATH=/opt/homebrew/bin:$PATH command -v gh >/dev/null || { echo "::error::gh missing on the Mac: brew install gh"; exit 1; }
+          mkdir -p ~/.reelmaker/models ~/.reelmaker/work models
+          echo /opt/homebrew/bin >> "$GITHUB_PATH"
+          [ -x /opt/homebrew/bin/gh ] || { echo "::error::gh missing on the Mac: brew install gh"; exit 1; }
+          # ffmpeg + ffprobe (HyperFrames needs both): Homebrew has none for macOS 14, so conda-forge's, kept in
+          # ~/.reelmaker/conda (docs/11-mac-runner.md); Homebrew's is used if it ever appears
+          if [ -x ~/.reelmaker/conda/bin/ffprobe ]; then echo ~/.reelmaker/conda/bin >> "$GITHUB_PATH"
+          elif ! [ -x /opt/homebrew/bin/ffprobe ]; then echo "::error::no ffmpeg/ffprobe on the Mac: see docs/11-mac-runner.md"; exit 1; fi
           # Python: actions/setup-python can't install on a self-hosted Mac (it writes to /Users/runner), so a
           # venv kept in ~/.reelmaker/venv, made once from the Mac's python3.12 (or uv's)
           if [ ! -x ~/.reelmaker/venv/bin/python ]; then
@@ -57,14 +61,6 @@ jobs:
       - if: runner.os == 'Linux'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt faster-whisper
-      - name: ffmpeg on the Mac (Homebrew's if installed, else the build from PyPI's imageio-ffmpeg; no compiling)
-        if: runner.os == 'macOS'
-        run: |
-          if ! [ -x /opt/homebrew/bin/ffmpeg ]; then
-            pip install -q imageio-ffmpeg
-            ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" ~/.reelmaker/bin/ffmpeg
-          fi
-          ffmpeg -hide_banner -version | head -1
       - if: runner.environment == 'github-hosted'
         uses: actions/cache@v4
         with:

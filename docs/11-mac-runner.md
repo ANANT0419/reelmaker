@@ -12,12 +12,15 @@ The switch is the repo variable `REVIEW_RUNNER`:
 
 ## One-time setup on the Mac (about 10 minutes; done Dec 9: runner "anants-macbook-air" in ~/actions-runner, running as a login service)
 
-1. Homebrew (skip if `brew --version` works), from https://brew.sh. Then:
+1. Homebrew (skip if `brew --version` works), from https://brew.sh, then `brew install gh`.
+   ffmpeg + ffprobe (HyperFrames needs both): on macOS 14 Homebrew has no ready-made ffmpeg and its source
+   build fails (x265 vs. Apple's build tools 16.2), and PyPI's imageio-ffmpeg has no ffprobe. So the owner
+   installs conda-forge's ffmpeg into `~/.reelmaker/conda` (a few minutes, ~150 MB, touches nothing else):
    ```bash
-   brew install gh
+   mkdir -p ~/.reelmaker/mamba && cd ~/.reelmaker/mamba && curl -fsSL https://micro.mamba.pm/api/micromamba/osx-arm64/latest | tar -xj bin/micromamba && ./bin/micromamba create -y -r ~/.reelmaker/mamba -p ~/.reelmaker/conda -c conda-forge ffmpeg && ~/.reelmaker/conda/bin/ffprobe -version | head -1
    ```
-   ffmpeg is not needed from Homebrew: on macOS 14 it compiles from source for hours. The workflow uses
-   the ready-made Apple Silicon ffmpeg from PyPI's `imageio-ffmpeg` (x264, libass), or Homebrew's if present.
+   The workflow uses it if present (else Homebrew's). Claude's sessions are not allowed to download and run
+   this themselves, so this one step is the owner's.
 2. On GitHub: repo **Settings → Actions → Runners → New self-hosted runner → macOS, ARM64**. Run the
    commands it shows, in a folder such as `~/actions-runner`. At `./config.sh`, add the label:
    ```bash
