@@ -1,0 +1,73 @@
+# Episode 0016: Nalanda was ~670 years old when Oxford began teaching (dot: older than)
+id: "0016"
+slug: nalanda-oxford
+status: draft
+upload_title: "This Indian University Was 670 Years Old When Oxford Began"
+voice: am_michael
+speed: 1.16
+subject_words: [NALANDA, OXFORD, BIHAR, XUANZANG, UNIVERSITY, LIBRARY]
+hashtags: ["#Nalanda", "#Bihar", "#IndianHistory", "#Oxford", "#Buddhism", "#Shorts"]
+description: |
+  Nalanda mahavihara in Bihar was founded around 427 CE under the Gupta emperor Kumaragupta I. Oxford has evidence of teaching from about 1096. Nalanda's library was a key source for the texts that pilgrims like Xuanzang carried to China, and it ran for almost a thousand years, until around 1400 (it was raided around 1200, and how badly is debated). The ruins are a UNESCO World Heritage Site since 2016.
+
+  What else is older than you'd think? 👇
+
+photos_wanted:
+  ruins: {q: "Nalanda mahavihara ruins", need: "the brick ruins of Nalanda (monastery/temple walls), good light"}
+  temple3: {q: "Nalanda Sariputta stupa temple 3", need: "Nalanda's big stepped stupa (Temple 3 / Sariputta stupa)"}
+  oxford: {q: "Radcliffe Camera Oxford", need: "a classic Oxford university building"}
+  cells: {q: "Nalanda monastery cells courtyard", need: "monks' cells / courtyard of a Nalanda monastery"}
+  xuanzang: {q: "Xuanzang portrait", need: "old painting of Xuanzang the pilgrim (public domain)"}
+
+claims:
+  - {id: c1, status: estimate, text: "Nalanda was founded c. 427 CE under the Gupta emperor Kumaragupta I (some sources: 5th century).", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara", "https://www.britannica.com/topic/Nalanda"]}
+  - {id: c2, status: fact, text: "Oxford has evidence of teaching as early as 1096.", sources: ["https://en.wikipedia.org/wiki/University_of_Oxford", "https://www.ox.ac.uk/about/organisation/history"]}
+  - {id: c3, status: fact, text: "Its library was a key source of the Sanskrit texts carried to East Asia by pilgrims like Xuanzang, who also studied there.", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara", "https://www.britannica.com/biography/Xuanzang"]}
+  - {id: c4, status: estimate, text: "It operated for almost a thousand years, from 427 to around 1400 CE.", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara"]}
+  - {id: c5, status: contested, text: "It was raided around 1200 (Bakhtiyar Khalji) but kept operating for decades or longer after.", sources: ["https://en.wikipedia.org/wiki/Nalanda_mahavihara"]}
+checks: []   # researched 2026-12-09; avoid 'first university in the world' (popular claim, not consensus)
+
+shots:
+  - id: hook
+    say: "When Oxford started teaching, this university in India was already about six hundred and seventy years old."
+    claims: [c1, c2]
+    template: photo
+    image: ruins
+    top: {kicker: "OLDER THAN", head: "OXFORD", color: subject}
+    move: push_in
+    hits: [{at: OXFORD, fx: thud}]
+  - id: race
+    say: "Nalanda, in Bihar, was founded around four twenty seven. Oxford's first teaching? Around ten ninety six."
+    claims: [c1, c2]
+    template: piece
+    piece: timeline
+    image: oxford
+    timeline: {from: 380, to: 1140, marks: [[427, "NALANDA FOUNDED", "c. 427 · GUPTA EMPIRE"], [1096, "OXFORD TEACHING", "c. 1096"]], span: "~670 YEARS"}
+    top: {kicker: "THE GAP", head: "~670 YEARS", color: sacred}
+    timeline_go: OXFORD'S
+    timeline_hit: NINETY
+    hits: [{at: NINETY, fx: thud}]
+  - id: library
+    say: "Its library supplied the texts that pilgrims like Xuanzang carried back to China."
+    claims: [c3]
+    template: photo
+    image: xuanzang
+    top: {kicker: "STUDIED HERE", head: "XUANZANG", color: emph}
+    hits: [{at: CHINA, fx: whoosh}]
+  - id: span
+    say: "And it ran for almost a thousand years."
+    claims: [c4, c5]
+    template: counter
+    image: cells
+    counter: {to: 970, unit: "YEARS", label: "c. 427 TO c. 1400 CE"}
+    top: {kicker: "IN USE FOR", head: "ALMOST 1,000 YEARS", color: sacred}
+    counter_from: ALMOST
+    counter_to: YEARS
+    label_at: THOUSAND
+  - id: question
+    say: "What else is older than you'd think?"
+    claims: [c1]
+    template: end_question
+    image: temple3
+    top: {kicker: "WHAT ELSE IS", head: "OLDER?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

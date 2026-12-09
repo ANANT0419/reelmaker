@@ -76,3 +76,22 @@
    source: "https://www.britannica.com/biography/William-Shakespeare"}
 - {id: taj, label: "Taj Mahal completed", year: 1653, fame: 3, family: india-mughal, region: India,
    source: "https://www.britannica.com/topic/Taj-Mahal"}
+# Dec 9 2026: temples and religion batch (owner: temple/"connecting" reels get the views)
+- {id: angkor-wat, label: "Angkor Wat built", start: 1113, end: 1150, fame: 3, family: asia-medieval, region: Cambodia,
+   source: "https://en.wikipedia.org/wiki/Angkor_Wat", verified: true}
+- {id: sanchi, label: "Sanchi Great Stupa begun", year: -250, fame: 2, family: india-classical, region: India,
+   source: "https://en.wikipedia.org/wiki/Sanchi_Stupa", verified: true}
+- {id: colosseum, label: "Colosseum opens", year: 80, fame: 3, family: classical, region: Italy,
+   source: "https://en.wikipedia.org/wiki/Colosseum", verified: true}
+- {id: brihadeeswarar, label: "Brihadeeswarar Temple finished", year: 1010, fame: 2, family: india-medieval, region: India,
+   source: "https://en.wikipedia.org/wiki/Brihadisvara_Temple", verified: true}
+- {id: hastings, label: "Battle of Hastings", year: 1066, fame: 3, family: medieval-europe, region: England,
+   source: "https://en.wikipedia.org/wiki/Battle_of_Hastings", verified: true}
+- {id: nalanda, label: "Nalanda founded", year: 427, fame: 2, family: india-classical, region: India,
+   source: "https://en.wikipedia.org/wiki/Nalanda_mahavihara", verified: true}
+- {id: oxford, label: "Oxford teaching begins", year: 1096, fame: 3, family: medieval-europe, region: England,
+   source: "https://en.wikipedia.org/wiki/University_of_Oxford", verified: true}
+- {id: ajanta-found, label: "Ajanta caves found by a tiger hunt", year: 1819, fame: 2, family: 19th-century, region: India,
+   source: "https://en.wikipedia.org/wiki/Ajanta_Caves", verified: true}
+- {id: abu-simbel-moved, label: "Abu Simbel moved", start: 1964, end: 1968, fame: 3, family: modern, region: Egypt,
+   source: "https://en.wikipedia.org/wiki/Abu_Simbel", verified: true}

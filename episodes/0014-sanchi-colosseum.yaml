@@ -1,0 +1,69 @@
+# Episode 0014: Sanchi's Great Stupa was ~330 years old when the Colosseum opened (dot: older than)
+id: "0014"
+slug: sanchi-colosseum
+status: draft
+upload_title: "This Was Already 300 Years Old When the Colosseum Opened"
+voice: am_michael
+speed: 1.16
+subject_words: [SANCHI, STUPA, ASHOKA, COLOSSEUM, BUDDHA, ROME]
+hashtags: ["#Sanchi", "#Ashoka", "#Buddhism", "#IndianHistory", "#Colosseum", "#Shorts"]
+description: |
+  The Great Stupa at Sanchi, Madhya Pradesh, was begun by the Mauryan emperor Ashoka in the mid-3rd century BCE as a brick dome over relics of the Buddha. Its famous carved gateways were added in the 1st century BCE. Rome's Colosseum was inaugurated in 80 CE, so the stupa was over 300 years old by then. After Buddhism declined here it was overgrown, until a British officer recorded it in 1818. UNESCO World Heritage since 1989.
+
+  What else is older than you'd think? 👇
+
+photos_wanted:
+  stupa: {q: "Great Stupa Sanchi", need: "the Great Stupa (Stupa No. 1) dome with a gateway, good light"}
+  torana: {q: "Sanchi stupa north gateway torana carvings", need: "close-up of a carved Sanchi gateway (torana)"}
+  colosseum: {q: "Colosseum Rome exterior", need: "the Colosseum exterior, portrait-friendly"}
+  wide: {q: "Sanchi hill Buddhist monuments", need: "the Sanchi hilltop site, wider view"}
+
+claims:
+  - {id: c1, status: estimate, text: "The Great Stupa at Sanchi was originally commissioned by Ashoka in the 3rd century BCE (Britannica: probably begun mid-3rd century BCE).", sources: ["https://en.wikipedia.org/wiki/Sanchi_Stupa", "https://www.britannica.com/place/Great-Stupa-Buddhist-monument-Sanchi-India"]}
+  - {id: c2, status: fact, text: "Its nucleus was a hemispherical brick structure built over relics of the Buddha.", sources: ["https://en.wikipedia.org/wiki/Sanchi_Stupa", "https://www.britannica.com/place/Great-Stupa-Buddhist-monument-Sanchi-India"]}
+  - {id: c3, status: fact, text: "The Colosseum was inaugurated in 80 CE under Titus.", sources: ["https://en.wikipedia.org/wiki/Colosseum", "https://www.britannica.com/topic/Colosseum"]}
+  - {id: c4, status: fact, text: "The four carved gateways (toranas) were added in the 1st century BCE.", sources: ["https://en.wikipedia.org/wiki/Sanchi_Stupa", "https://www.britannica.com/place/Great-Stupa-Buddhist-monument-Sanchi-India"]}
+  - {id: c5, status: fact, text: "With the decline of Buddhism the site fell into disuse and was overgrown; General Taylor of the Bengal Cavalry recorded a visit in 1818.", sources: ["https://en.wikipedia.org/wiki/Sanchi_Stupa"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "This was already over three hundred years old when the Colosseum opened."
+    claims: [c1, c3]
+    template: photo
+    image: stupa
+    top: {kicker: "OLDER THAN THE", head: "COLOSSEUM", color: subject}
+    move: push_in
+    hits: [{at: COLOSSEUM, fx: thud}]
+  - id: race
+    say: "Emperor Ashoka began the great stupa at Sanchi around two fifty B C. Rome opened the Colosseum in eighty A D."
+    claims: [c1, c2, c3]
+    template: piece
+    piece: timeline
+    image: colosseum
+    timeline: {from: -300, to: 120, marks: [[-250, "SANCHI STUPA", "c. 250 BCE · ASHOKA"], [80, "COLOSSEUM OPENS", "80 CE"]], span: "~330 YEARS"}
+    top: {kicker: "THE GAP", head: "~330 YEARS", color: sacred}
+    timeline_go: ROME
+    timeline_hit: EIGHTY
+    hits: [{at: EIGHTY, fx: thud}]
+  - id: gates
+    say: "Even these carved gateways were added before the Colosseum, in the first century B C."
+    claims: [c4]
+    template: photo
+    image: torana
+    top: {kicker: "THE GATEWAYS", head: "1st CENTURY BCE", color: emph}
+    hits: [{at: GATEWAYS, fx: whoosh}]
+  - id: lost
+    say: "Then it was swallowed by jungle, until a British officer wrote it up in eighteen eighteen."
+    claims: [c5]
+    template: photo
+    image: wide
+    top: {kicker: "OVERGROWN UNTIL", head: "1818", color: red}
+    hits: [{at: JUNGLE, fx: thud}]
+  - id: question
+    say: "What else is older than you'd think?"
+    claims: [c1]
+    template: end_question
+    image: stupa
+    top: {kicker: "WHAT ELSE IS", head: "OLDER?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

@@ -1,0 +1,72 @@
+# Episode 0013: the largest religious monument was built as a Hindu temple, outside India, before Notre-Dame began (dot: older than)
+id: "0013"
+slug: angkor-notre-dame
+status: draft
+upload_title: "The World's Biggest Hindu Temple Isn't in India"
+voice: am_michael
+speed: 1.16
+subject_words: [ANGKOR, WAT, VISHNU, CAMBODIA, HINDU, TEMPLE, NOTRE, DAME]
+hashtags: ["#AngkorWat", "#Cambodia", "#HinduTemple", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Angkor Wat in Cambodia is the largest religious monument in the world (Guinness, Britannica). King Suryavarman II built it between about 1113 and 1150 as a Hindu temple to Vishnu. Notre-Dame de Paris laid its first stone in 1163. From the late 13th century it gradually became Buddhist, and it is still an active place of worship. It is on Cambodia's national flag.
+
+  What else is older than Notre-Dame? 👇
+
+photos_wanted:
+  front: {q: "Angkor Wat sunrise reflection", need: "Angkor Wat's five towers, classic front view, great light"}
+  towers: {q: "Angkor Wat central towers", need: "close view of the central towers / galleries"}
+  relief: {q: "Angkor Wat bas-relief Vishnu churning", need: "a Vishnu bas-relief at Angkor Wat (Churning of the Ocean of Milk)"}
+  notredame: {q: "Notre-Dame de Paris facade", need: "Notre-Dame de Paris west facade"}
+  monks: {q: "Angkor Wat monks", need: "Buddhist monks at Angkor Wat (today's worship)"}
+  flag: {q: "Flag of Cambodia", need: "Cambodia's flag with Angkor Wat on it (flown or the SVG)"}
+
+claims:
+  - {id: c1, status: fact, text: "Angkor Wat is considered the largest religious structure in the world (Guinness World Records).", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.britannica.com/topic/Angkor-Wat"]}
+  - {id: c2, status: fact, text: "It was built as a Hindu temple dedicated to Vishnu under Suryavarman II (r. 1113-c. 1150).", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.britannica.com/topic/Angkor-Wat"]}
+  - {id: c3, status: estimate, text: "Construction ran c. 1113-1150; work seems to have ended soon after the king's death, some reliefs unfinished.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.britannica.com/biography/Suryavarman-II"]}
+  - {id: c4, status: fact, text: "Notre-Dame de Paris's cornerstone was laid in 1163.", sources: ["https://en.wikipedia.org/wiki/Notre-Dame_de_Paris", "https://www.britannica.com/topic/Notre-Dame-de-Paris"]}
+  - {id: c5, status: fact, text: "From the late 13th century Angkor Wat gradually became Buddhist and remains an active centre of Buddhist worship.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths"]}
+  - {id: c6, status: fact, text: "Angkor Wat appears on the national flag of Cambodia.", sources: ["https://en.wikipedia.org/wiki/Flag_of_Cambodia", "https://en.wikipedia.org/wiki/Angkor_Wat"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "The biggest religious monument on Earth was built as a Hindu temple. And it isn't in India."
+    claims: [c1, c2]
+    template: photo
+    image: front
+    top: {kicker: "THE WORLD'S BIGGEST", head: "HINDU TEMPLE", color: subject}
+    move: push_in
+    hits: [{at: HINDU, fx: thud}, {at: ISN'T, fx: whoosh}]
+  - id: where
+    say: "It's Angkor Wat, in Cambodia, built for the god Vishnu."
+    claims: [c2]
+    template: photo
+    image: relief
+    top: {kicker: "CAMBODIA · FOR VISHNU", head: "ANGKOR WAT", color: sacred}
+    hits: [{at: VISHNU, fx: thud}]
+  - id: race
+    say: "King Suryavarman the Second finished it around eleven fifty. Notre-Dame in Paris wasn't even started until eleven sixty three."
+    claims: [c3, c4]
+    template: piece
+    piece: timeline
+    image: notredame
+    timeline: {from: 1100, to: 1180, marks: [[1113, "ANGKOR WAT BEGUN", "c. 1113"], [1150, "ANGKOR WAT DONE", "c. 1150"], [1163, "NOTRE-DAME STARTED", "1163"]], span: "50 YEARS"}
+    top: {kicker: "FINISHED BEFORE", head: "NOTRE-DAME BEGAN", color: emph}
+    timeline_go: PARIS
+    timeline_hit: SIXTY
+    hits: [{at: SIXTY, fx: thud}]
+  - id: today
+    say: "Later it turned Buddhist, and monks still worship there today. It's even on Cambodia's flag."
+    claims: [c5, c6]
+    template: photo
+    image: monks
+    top: {kicker: "STILL IN WORSHIP", head: "TODAY", color: sacred}
+    hits: [{at: FLAG, fx: thud}]
+  - id: question
+    say: "So what else is older than Notre-Dame?"
+    claims: [c4]
+    template: end_question
+    image: towers
+    top: {kicker: "WHAT ELSE IS OLDER THAN", head: "NOTRE-DAME?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

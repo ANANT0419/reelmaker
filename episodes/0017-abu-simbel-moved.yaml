@@ -1,0 +1,69 @@
+# Episode 0017: Abu Simbel was cut into 1,000+ blocks and moved up a hill, and the sun still finds the sanctuary (ahead of its time / second beat)
+id: "0017"
+slug: abu-simbel-moved
+status: draft
+upload_title: "They Cut This Temple Into Blocks and Moved It Up a Hill"
+voice: am_michael
+speed: 1.16
+subject_words: [ABU, SIMBEL, RAMESSES, TEMPLE, BLOCKS, SUN, NILE, DAM]
+hashtags: ["#AbuSimbel", "#Egypt", "#Ramesses", "#AncientEgypt", "#Engineering", "#Shorts"]
+description: |
+  The Great Temple of Abu Simbel was cut into the rock for Ramesses II over 3,000 years ago. In 1964-68, to save it from the lake rising behind the new Aswan High Dam, an international team sawed the two temples into more than a thousand blocks (up to 30 tons each), lifted them about 65 m higher and 200 m back, and rebuilt them inside an artificial hill. They aligned it so the rising sun still reaches the sanctuary twice a year, around 22 February and 22 October.
+
+  Would you have moved it, or let it go under? 👇
+
+photos_wanted:
+  facade: {q: "Abu Simbel Great Temple facade colossi", need: "the four seated colossi of the Great Temple, great light"}
+  cutting: {q: "Abu Simbel relocation 1960s blocks", need: "historic photo of the 1960s relocation: a colossus face being lifted or cut blocks"}
+  lake: {q: "Abu Simbel Lake Nasser", need: "the temple with Lake Nasser beside it, showing the new setting"}
+  sanctuary: {q: "Abu Simbel sanctuary statues sun festival", need: "the inner sanctuary statues lit by the sun (sun festival)"}
+  face: {q: "Abu Simbel Ramesses II colossus head", need: "close-up of a Ramesses colossus face"}
+
+claims:
+  - {id: c1, status: fact, text: "In 1964-1968 the Abu Simbel temples were relocated to higher ground to escape Lake Nasser, the Aswan High Dam reservoir.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://whc.unesco.org/en/story-abu-simbel"]}
+  - {id: c2, status: estimate, text: "They were cut into just over a thousand blocks (counts: 1,036; 807 + 235 = 1,042), each up to 20 tons (chambers) or 30 tons (facades).", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://www.voanews.com/a/egypt-s-ancient-temples-rescued-from-the-nile-50-years-ago/4579666.html"]}
+  - {id: c3, status: fact, text: "The Great Temple was rebuilt 65 m higher and 208 m further inland.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://www.nationalgeographic.com/history/world-history-magazine/article/egyptian-temples-excavation-abu-simbel"]}
+  - {id: c4, status: fact, text: "It was oriented so the rising sun still reaches the inner sanctum twice a year (about 22 Feb and 22 Oct); reassembly tolerance was ±5 mm.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://www.britannica.com/place/Abu-Simbel"]}
+  - {id: c5, status: estimate, text: "The temples were built for Ramesses II in the 13th century BCE, over 3,000 years ago.", sources: ["https://en.wikipedia.org/wiki/Abu_Simbel", "https://www.britannica.com/place/Abu-Simbel"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "In the nineteen sixties, engineers sawed this entire temple into blocks and moved it up a hill."
+    claims: [c1, c2]
+    template: photo
+    image: facade
+    top: {kicker: "SAWN UP AND", head: "MOVED", color: subject}
+    move: push_in
+    hits: [{at: SAWED, fx: thud}, {at: HILL, fx: whoosh}]
+  - id: blocks
+    say: "Over a thousand blocks, some of them thirty tonnes each."
+    claims: [c2]
+    template: counter
+    image: cutting
+    counter: {to: 1036, unit: "BLOCKS", label: "UP TO 30 TONNES EACH"}
+    top: {kicker: "CUT INTO", head: "1,000+ BLOCKS", color: emph}
+    counter_from: OVER
+    counter_to: BLOCKS
+    label_at: THIRTY
+  - id: why
+    say: "A new dam on the Nile was about to drown it. So they rebuilt it sixty five metres higher."
+    claims: [c1, c3]
+    template: photo
+    image: lake
+    top: {kicker: "REBUILT", head: "65 M HIGHER", color: sacred}
+    hits: [{at: DROWN, fx: thud}]
+  - id: sun
+    say: "And they lined it up so precisely that twice a year, the sunrise still reaches the statues deep inside, as Ramesses the Second planned over three thousand years ago."
+    claims: [c4, c5]
+    template: photo
+    image: sanctuary
+    top: {kicker: "TWICE A YEAR", head: "THE SUN STILL GETS IN", color: sacred}
+    hits: [{at: SUNRISE, fx: whoosh}]
+  - id: question
+    say: "Would you have moved it, or let it go under?"
+    claims: [c1]
+    template: end_question
+    image: face
+    top: {kicker: "MOVE IT OR", head: "LET IT SINK?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

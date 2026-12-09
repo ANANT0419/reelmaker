@@ -1,0 +1,71 @@
+# Episode 0012: a tiger hunter found Ajanta in 1819 and signed a painted Buddha (dot: living link / myth-flip)
+id: "0012"
+slug: ajanta-john-smith
+status: draft
+upload_title: "He Found These Caves and Signed a 1,000-Year-Old Painting"
+voice: am_michael
+speed: 1.16
+subject_words: [AJANTA, CAVES, CAVE, BUDDHA, SMITH, TIGER, PAINTING]
+hashtags: ["#Ajanta", "#AjantaCaves", "#IndianHistory", "#Buddhism", "#Maharashtra", "#Shorts"]
+description: |
+  On 28 April 1819, John Smith, a British cavalry officer out hunting tigers, was led to Cave 10 at Ajanta by a local shepherd boy. He then scratched "John Smith, 28th Cavalry, 28th April, 1819" across a painted Buddha on one of the pillars, and it is still there. The cave itself was carved around the 1st century BCE; that pillar painting was added in the 5th century CE. Locals had known the caves all along.
+
+  So who really discovered Ajanta? 👇
+
+photos_wanted:
+  wide: {q: "Ajanta caves gorge panorama", need: "the horseshoe gorge with the cave fronts; portrait-friendly crop possible"}
+  graffiti: {q: "Name inscribed by john smith on the pillar in cave no 10", need: "the actual 1819 John Smith inscription on the Cave 10 pillar"}
+  cave10: {q: "Ajanta cave 10 interior stupa", need: "inside Cave 10 (the big early chaitya hall with stupa and pillars)"}
+  painting: {q: "Ajanta painting Buddha pillar cave 10", need: "close-up of an Ajanta mural/pillar painting of the Buddha"}
+  path: {q: "Ajanta caves Waghur river valley", need: "the green valley/river below the caves, jungle feel"}
+
+claims:
+  - {id: c1, status: fact, text: "On 28 April 1819 John Smith of the 28th Cavalry, hunting tigers, was shown the entrance to Ajanta Cave 10.", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves", "https://livehistoryindia.com/story/monuments/how-ajanta-caves-were-rediscovered"]}
+  - {id: c2, status: fact, text: "He scratched 'John Smith, 28th Cavalry, 28th April, 1819' across a painted Buddha on a pillar in Cave 10; it is still visible.", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves", "https://commons.wikimedia.org/wiki/File:Name_inscribed_by_john_smith_on_the_pillar_in_cave_no_10_on_28_April_1819.jpg"]}
+  - {id: c3, status: estimate, text: "Cave 10 was carved around the 1st century BCE (Spink); its oldest paintings date to about 100 BCE (Kramrisch).", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves", "https://www.britannica.com/place/Ajanta-Caves"]}
+  - {id: c4, status: estimate, text: "The standing Buddhas painted on Cave 10's pillars were added in the 5th century CE (Spink), so over 1,300 years old in 1819.", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves"]}
+  - {id: c5, status: fact, text: "The caves were already well known to locals; a local shepherd boy guided Smith to Cave 10.", sources: ["https://en.wikipedia.org/wiki/Ajanta_Caves", "https://livehistoryindia.com/story/monuments/how-ajanta-caves-were-rediscovered"]}
+checks: []   # researched 2026-12-09 (Wikipedia citing Spink 2007/2009, Cohen 2006, Kramrisch 1994; Live History India)
+
+shots:
+  - id: hook
+    say: "In eighteen nineteen, a British officer out hunting tigers was led to these caves."
+    claims: [c1]
+    template: photo
+    image: wide
+    top: {kicker: "FOUND ON A TIGER HUNT", head: "1819", color: subject}
+    move: push_in
+    hits: [{at: TIGERS, fx: thud}]
+  - id: signed
+    say: "Then he scratched his name and the date across a painted Buddha. It's still there."
+    claims: [c2]
+    template: photo
+    image: graffiti
+    stamps: ["JOHN SMITH · 28TH CAVALRY"]
+    top: {kicker: "STILL ON THE WALL", head: "HIS NAME", color: red}
+    hits: [{at: SCRATCHED, fx: thud}, {at: STILL, fx: whoosh}]
+  - id: age
+    say: "That painting was over a thousand years old. The cave around it, about two thousand."
+    claims: [c3, c4]
+    template: piece
+    piece: timeline
+    image: cave10
+    timeline: {from: -150, to: 1880, marks: [[-100, "CAVE 10 CARVED", "c. 1st CENTURY BCE"], [450, "BUDDHA PAINTED", "5th CENTURY CE"], [1819, "JOHN SMITH", "28 APRIL 1819"]], span: "~1,900 YEARS"}
+    top: {kicker: "HE WALKED INTO", head: "~2,000 YEARS", color: sacred}
+    timeline_go: THOUSAND
+    timeline_hit: TWO
+    hits: [{at: TWO, fx: thud}]
+  - id: twist
+    say: "And he didn't really discover it. Locals knew the caves, and a shepherd boy showed him the way."
+    claims: [c5]
+    template: photo
+    image: painting
+    top: {kicker: "\"DISCOVERED\"?", head: "LOCALS KNEW", color: emph}
+    hits: [{at: SHEPHERD, fx: whoosh}]
+  - id: question
+    say: "So who really discovered Ajanta?"
+    claims: [c5]
+    template: end_question
+    image: path
+    top: {kicker: "SO WHO REALLY", head: "FOUND IT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

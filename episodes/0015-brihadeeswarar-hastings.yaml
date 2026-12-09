@@ -1,0 +1,70 @@
+# Episode 0015: Brihadeeswarar was finished 56 years before the Battle of Hastings, and is still a working temple (dot: older than / still running)
+id: "0015"
+slug: brihadeeswarar-hastings
+status: draft
+upload_title: "Finished 56 Years Before the Battle of Hastings"
+voice: am_michael
+speed: 1.16
+subject_words: [THANJAVUR, BRIHADEESWARAR, TEMPLE, RAJARAJA, HASTINGS, GRANITE, CHOLA]
+hashtags: ["#Brihadeeswarar", "#Thanjavur", "#Chola", "#TamilNadu", "#IndianHistory", "#Shorts"]
+description: |
+  The Brihadeeswarar (Brihadisvara) Temple in Thanjavur was built by the Chola emperor Rajaraja I between 1003 and 1010. The Battle of Hastings was in 1066. Its granite tower is one of the tallest in South India, and the block at its top is said to weigh about 80 tonnes. It is part of UNESCO's "Great Living Chola Temples": a thousand years on, it is still a working temple to Shiva.
+
+  What's the oldest place you've stood inside? 👇
+
+photos_wanted:
+  temple: {q: "Brihadeeswarar Temple Thanjavur vimana", need: "the whole temple with its tall tower (vimana), great light"}
+  top: {q: "Top of Brihadisvara Temple Thanjavur", need: "the top of the tower: the dome and its huge capstone"}
+  hastings: {q: "Bayeux Tapestry Battle of Hastings", need: "Bayeux Tapestry scene (Hastings), public domain"}
+  nandi: {q: "Thanjavur Nandi mandapam", need: "the big Nandi statue in its pavilion"}
+  worship: {q: "Brihadeeswarar temple festival devotees", need: "people worshipping / a festival at the temple today"}
+
+claims:
+  - {id: c1, status: fact, text: "Built by the Chola emperor Rajaraja I between 1003 and 1010 CE.", sources: ["https://en.wikipedia.org/wiki/Brihadisvara_Temple", "https://www.britannica.com/place/Brihadishvara-temple"]}
+  - {id: c2, status: fact, text: "The Battle of Hastings was fought on 14 October 1066.", sources: ["https://en.wikipedia.org/wiki/Battle_of_Hastings", "https://www.britannica.com/event/Battle-of-Hastings"]}
+  - {id: c3, status: fact, text: "Its granite vimana tower is one of the tallest in South India.", sources: ["https://en.wikipedia.org/wiki/Brihadisvara_Temple", "https://tamilnadutourism.tn.gov.in/destinations/brihadeeswara-temple"]}
+  - {id: c4, status: estimate, text: "The square granite block at the top is said to weigh about 80 tons (7.77 m side).", sources: ["https://en.wikipedia.org/wiki/Brihadisvara_Temple"]}
+  - {id: c5, status: fact, text: "It is part of UNESCO's Great Living Chola Temples and remains an active Shiva temple.", sources: ["https://en.wikipedia.org/wiki/Great_Living_Chola_Temples", "https://tamilnadutourism.tn.gov.in/destinations/brihadeeswara-temple"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "This temple was finished fifty six years before the Battle of Hastings."
+    claims: [c1, c2]
+    template: photo
+    image: temple
+    top: {kicker: "OLDER THAN THE", head: "BATTLE OF HASTINGS", color: subject}
+    move: push_in
+    hits: [{at: HASTINGS, fx: thud}]
+  - id: race
+    say: "The Chola emperor Rajaraja finished it in ten ten. England's famous battle came in ten sixty six."
+    claims: [c1, c2]
+    template: piece
+    piece: timeline
+    image: hastings
+    timeline: {from: 990, to: 1080, marks: [[1010, "BRIHADEESWARAR DONE", "1010 · RAJARAJA I"], [1066, "BATTLE OF HASTINGS", "1066"]], span: "56 YEARS"}
+    top: {kicker: "THE GAP", head: "56 YEARS", color: sacred}
+    timeline_go: ENGLAND'S
+    timeline_hit: SIXTY
+    hits: [{at: SIXTY, fx: thud}]
+  - id: stone
+    say: "Its granite tower is topped by a single block said to weigh about eighty tonnes."
+    claims: [c3, c4]
+    template: photo
+    image: top
+    top: {kicker: "ONE BLOCK OF GRANITE", head: "~80 TONNES", color: emph}
+    hits: [{at: EIGHTY, fx: thud}]
+  - id: living
+    say: "And it never closed. A thousand years later, it's still a working temple."
+    claims: [c5]
+    template: photo
+    image: worship
+    top: {kicker: "1,000 YEARS ON", head: "STILL IN WORSHIP", color: sacred}
+    hits: [{at: STILL, fx: whoosh}]
+  - id: question
+    say: "What's the oldest place you've ever stood inside?"
+    claims: [c5]
+    template: end_question
+    image: nandi
+    top: {kicker: "THE OLDEST PLACE", head: "YOU'VE BEEN?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
