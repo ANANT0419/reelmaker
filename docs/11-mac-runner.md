@@ -16,8 +16,9 @@ The switch is the repo variable `REVIEW_RUNNER`:
    ```bash
    brew install gh ffmpeg
    ```
-   On macOS 14 Homebrew has no ready-made ffmpeg and compiles it with its parts (30–60 min on the M1, once).
-   HyperFrames needs `ffprobe` as well, so PyPI's `imageio-ffmpeg` (ffmpeg only) is not enough.
+   On macOS 14 Homebrew has no ready-made ffmpeg, and building it fails (x265 with Apple's build tools 16.2),
+   so this needs macOS 15 or later, or ffmpeg from conda-forge (micromamba). HyperFrames needs `ffprobe` as
+   well, so PyPI's `imageio-ffmpeg` (ffmpeg only) is not enough.
 2. On GitHub: repo **Settings → Actions → Runners → New self-hosted runner → macOS, ARM64**. Run the
    commands it shows, in a folder such as `~/actions-runner`. At `./config.sh`, add the label:
    ```bash
