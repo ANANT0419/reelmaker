@@ -3,7 +3,7 @@ name: masters
 on:
   workflow_dispatch:
     inputs:
-      cmd: {description: "relabel or drop", required: true, default: relabel}
+      cmd: {description: "relabel, drop, or clean (delete masters of posted reels)", required: true, default: relabel}
       episodes: {description: "episode file names without .yaml, space separated", required: true}
 permissions:
   contents: write
@@ -18,7 +18,8 @@ jobs:
           CMD: ${{ inputs.cmd }}
           EPS: ${{ inputs.episodes }}
         run: |
-          case "$CMD" in relabel|drop) ;; *) echo "bad cmd"; exit 1;; esac
+          case "$CMD" in relabel|drop|clean) ;; *) echo "bad cmd"; exit 1;; esac
+          if [ "$CMD" = clean ]; then python -m reelmaker.cleanup posted; exit 0; fi
           for ep in $EPS; do
             case "$ep" in *[!A-Za-z0-9-]*) echo "bad name $ep"; exit 1;; esac
             python -m reelmaker.master "$CMD" "episodes/$ep.yaml" || true

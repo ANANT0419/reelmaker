@@ -146,6 +146,14 @@ jobs:
         with:
           path: work/*/img
           key: photos-${{ github.run_id }}
+      - name: tidy the Mac (posted reels need no local copies)
+        if: runner.environment == 'self-hosted'
+        continue-on-error: true
+        run: |
+          for id in $(python -c "import json;print(' '.join(json.load(open('episodes/published.json'))))"); do
+            rm -f ~/Desktop/reelmaker/"$id".mp4 ~/Desktop/reelmaker/"$id"-*.mp4
+            rm -rf ~/.reelmaker/work/"$id"
+          done
       - name: copy the videos to ~/Desktop/reelmaker on the Mac (for the owner to watch)
         continue-on-error: true
         if: always() && runner.os == 'macOS'

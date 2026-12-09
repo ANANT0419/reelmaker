@@ -98,3 +98,5 @@ A scheduled Claude Code session, weekly, with the prompt: "research and script 7
 For 7–15 reels a day, either make the repo public (unlimited Actions minutes) or run the same command on your own computer with cron.
 
 - Photo scouting (Dec 9): `python -m reelmaker.scout episodes/<ep>.yaml` ranks candidates (exact place via Wikidata, then Commons, The Met, Library of Congress, Openverse, Unsplash) and writes `review/<id>/photos/suggested.yaml`; check by eye, then copy into `photos:`.
+
+- Posting (owner, Dec 9): a reel posts **as soon as it is `status: ready`** (YouTube private; the owner makes it public by hand). No time slots: each run posts one and starts the next while more are due (YouTube's daily upload quota is the only limit; the 2-hourly cron retries). After a reel is posted, `reelmaker/cleanup.py` deletes its master release and `review/<id>/`; the Mac drops its Desktop copy and work files. The episode YAML, `episodes/uploads/<id>.json` and `<id>-upload.md` stay.

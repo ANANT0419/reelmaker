@@ -1,13 +1,20 @@
 # Build the next due episode and post it to YouTube Shorts and Instagram Reels.
 # Runs on a schedule and on demand (Studio "Post now", or the Actions tab). No Claude tokens are used here:
 # scripts are written ahead of time (see docs/07-pipeline.md); this only renders and uploads.
-# Due = approved in the Studio (episodes/settings/<id>.json) and its publish time has passed.
+# Due = `status: ready` (the owner approved it) and not held in the Studio (episodes/settings/<id>.json).
+# Owner, Dec 9: post as soon as a reel is ready (uploads land private; the owner makes them public by
+# hand), so a push that makes an episode ready starts a run, and each run posts the next due reel and
+# starts another while more are due. After a successful post, reelmaker/cleanup.py deletes its master
+# and review files.
 name: produce
 run-name: ${{ inputs.episode && format('post {0}', inputs.episode) || 'scheduled slot' }}
 
 on:
+  push:
+    branches: [main]
+    paths: ["episodes/*.yaml", "episodes/settings/**"]
   schedule:
-    - cron: "33 2-16/2 * * *"   # posting slots: 08:03, 10:03, ... 22:03 IST (every 2 h)
+    - cron: "33 2-16/2 * * *"   # fallback every 2 h (e.g. after a YouTube quota stop)
   workflow_dispatch:
     inputs:
       episode:
@@ -19,7 +26,7 @@ on:
         default: true
 
 concurrency: { group: produce, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 
 jobs:
   # Cheap check (no installs): is anything due? Scheduled runs with nothing due stop here.
@@ -30,12 +37,12 @@ jobs:
       go: ${{ steps.plan.outputs.go }}
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "episodes\nreelmaker/posting.py\nreelmaker/__init__.py", sparse-checkout-cone-mode: false }
+        with: { ref: main, sparse-checkout: "episodes\nreelmaker/posting.py\nreelmaker/__init__.py", sparse-checkout-cone-mode: false }
       - id: plan
         env:
           HAS_SECRETS: ${{ secrets.YT_REFRESH_TOKEN != '' || secrets.IG_TOKEN != '' }}
         run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ "$HAS_SECRETS" != "true" ]; then echo "No upload secrets yet: skipping."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           python3 -m reelmaker.posting list
           due=$(python3 -m reelmaker.posting next)
@@ -64,6 +71,7 @@ jobs:
       FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # latest main, not the triggering commit: a queued run must see what the run before it posted
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q pyyaml requests
@@ -108,7 +116,7 @@ jobs:
       - name: produce
         env:
           EP: ${{ inputs.episode }}
-          UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
+          UPLOAD: ${{ github.event_name != 'workflow_dispatch' || inputs.upload }}
           GH_TOKEN: ${{ github.token }}   # to fetch the reviewed render (reelmaker.master) instead of rendering again
         run: |
           set -- --next
@@ -122,8 +130,8 @@ jobs:
         with:
           path: work/*/img
           key: photos-${{ github.run_id }}
-      - name: keep the video (14 days)
-        if: always()
+      - name: keep the video (14 days, only if posting failed)
+        if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: reel-${{ github.run_number }}
@@ -136,5 +144,19 @@ jobs:
         run: |
           git config user.name reelmaker-bot
           git config user.email noreply@example.com
-          for f in episodes/published.json episodes/uploads episodes/*-upload.md; do [ -e "$f" ] && git add "$f"; done
-          git diff --cached --quiet || (git commit -m "publish: $(date -u +%F)" && git pull --rebase -q && git push)
+          before=$(git show HEAD:episodes/published.json 2>/dev/null || echo '[]')
+          new=$(python3 -c "import json,sys;a=set(json.loads(sys.argv[1]));b=set(json.load(open('episodes/published.json')));print(' '.join(sorted(b-a)))" "$before" 2>/dev/null || true)
+          if [ -n "$new" ]; then GH_TOKEN="${{ github.token }}" python -m reelmaker.cleanup $new; fi   # master + review files of what just went up
+          for f in episodes/published.json episodes/uploads episodes/*-upload.md review; do [ -e "$f" ] && git add -A "$f"; done
+          git diff --cached --quiet || (git commit -m "publish: $(date -u +%F) ${new}" && git pull --rebase -q && git push)
+          echo "NEW=$new" >> "$GITHUB_ENV"
+      - name: post the next one too, if more are ready
+        if: success() && env.NEW != '' && inputs.episode == ''
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git pull -q
+          due=$(python -m reelmaker.posting next)
+          if [ -n "$due" ]; then
+            echo "next due: $due"
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/produce.yml/dispatches" -f ref=main >/dev/null
+          fi

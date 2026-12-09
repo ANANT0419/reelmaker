@@ -4,10 +4,10 @@ The Studio dashboard writes one file per episode, episodes/settings/<id>.json. T
 (the script, owned by the writing session) is never rewritten by the dashboard.
 
   {
-    "approved": true,                       # only approved episodes are posted on schedule
+    "approved": true,                       # default true for ready episodes; false = hold it
     "platforms": ["youtube"],
     "privacy": "private",                   # private | unlisted | public (YouTube)
-    "publish_at": "2026-12-12T18:03:00+05:30",   # null = first scheduled run after approval
+    "publish_at": null,                     # null = as soon as ready (owner, Dec 9); a time = not before
     "title": "...", "caption": "...", "hashtags": ["#a", "#b"]   # optional overrides of the upload text
   }
 
@@ -25,7 +25,8 @@ EPISODES = ROOT / "episodes"
 SETTINGS = EPISODES / "settings"
 PUBLISHED = EPISODES / "published.json"
 
-DEFAULTS = {"approved": False, "platforms": ["youtube"], "privacy": "private", "publish_at": None}
+DEFAULTS = {"approved": True,   # status: ready = the owner approved it; the Studio can hold one (approved: false)
+            "platforms": ["youtube"], "privacy": "private", "publish_at": None}
 PLATFORMS = {"youtube", "instagram"}
 PRIVACY = {"private", "unlisted", "public"}
 
