@@ -88,10 +88,33 @@ def yt_token() -> str:
     return t["access_token"]
 
 
-def yt_upload(video: Path, title: str, desc: str, tags: list[str], privacy: str) -> str:
+GAP_MIN = int(os.environ.get("YT_PUBLISH_GAP_MIN") or 45)   # owner, Dec 9: go public 45 min apart; 0 = don't schedule
+
+
+def next_publish_at() -> str | None:
+    """Scheduled public time for the next upload: 45 min after the latest one already scheduled, or 45 min
+    from now. YouTube keeps the video private until then, then makes it public by itself."""
+    if GAP_MIN <= 0:
+        return None
+    from datetime import datetime, timedelta, timezone
+    now = datetime.now(timezone.utc)
+    last = now
+    for f in (ROOT / "episodes" / "uploads").glob("*.json"):
+        at = (json.loads(f.read_text()).get("youtube") or {}).get("publish_at")
+        if at:
+            last = max(last, datetime.fromisoformat(at.replace("Z", "+00:00")))
+    return (last + timedelta(minutes=GAP_MIN)).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def yt_upload(video: Path, title: str, desc: str, tags: list[str], privacy: str,
+              publish_at: str | None = None) -> tuple[str, str | None]:
+    """Returns (video id, publishAt as YouTube accepted it or None)."""
     tok = yt_token()
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
+    if publish_at and privacy == "private":
+        status["publishAt"] = publish_at   # private now, public at this time (YouTube does it)
     meta = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27"},   # 27 = Education
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
+            "status": status}
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                       headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
                                "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(video.stat().st_size)},
@@ -102,10 +125,15 @@ def yt_upload(video: Path, title: str, desc: str, tags: list[str], privacy: str)
                           headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"})
     up.raise_for_status()
     vid = up.json()["id"]
-    got = up.json().get("status", {}).get("privacyStatus")
+    st = up.json().get("status", {})
+    got = st.get("privacyStatus")
     if got != privacy:
         print(f"note: YouTube set privacy to {got!r}, not {privacy!r} (unaudited API projects upload as private)")
-    return vid
+    sched = st.get("publishAt")
+    if publish_at:
+        print(f"YouTube: goes public at {sched} (UTC)" if sched else
+              "note: YouTube did not keep the scheduled public time (unaudited API projects stay private); publish by hand")
+    return vid, sched
 
 
 # ---------- Instagram ----------
@@ -183,8 +211,11 @@ def main() -> None:
         print("Instagram: skipped (secrets not set)"); a.instagram = False
     if a.youtube and "youtube" not in log:
         tags = posting.load(ep["id"]).get("hashtags") or ep.get("hashtags", [])
-        vid = yt_upload(video, tx["yt_title"], tx["yt_desc"], [h.lstrip("#") for h in tags], a.privacy)
+        vid, sched = yt_upload(video, tx["yt_title"], tx["yt_desc"], [h.lstrip("#") for h in tags], a.privacy,
+                               next_publish_at())
         log["youtube"] = {"id": vid, "url": f"https://youtube.com/shorts/{vid}", "at": time.time()}
+        if sched:
+            log["youtube"]["publish_at"] = sched
         log_path.write_text(json.dumps(log, indent=1))
         print("YouTube:", log["youtube"]["url"])
     if a.instagram and "instagram" not in log:
