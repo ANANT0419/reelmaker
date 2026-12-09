@@ -1,0 +1,68 @@
+# Episode 0019: the largest cathedral on Earth for almost 1,000 years; church, mosque, museum, mosque (dot: still standing)
+id: "0019"
+slug: hagia-sophia
+status: draft
+upload_title: "The Biggest Cathedral on Earth for 1,000 Years"
+voice: am_michael
+speed: 1.16
+subject_words: [HAGIA, SOPHIA, JUSTINIAN, ISTANBUL, SEVILLE, CATHEDRAL, MOSQUE]
+hashtags: ["#HagiaSophia", "#Istanbul", "#Byzantine", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Emperor Justinian built Hagia Sophia in Constantinople (Istanbul) between 532 and 537. It was the largest cathedral in the world for nearly a thousand years, until Seville Cathedral was finished in the early 1500s. It has been a cathedral (537-1453), a mosque (1453-1934), a museum (1934-2020) and, since 2020, a mosque again. Its main dome is over 30 metres across.
+
+  Which building is the most impressive ever made? 👇
+
+photos_wanted:
+  exterior: {q: "Hagia Sophia exterior Istanbul", need: "Hagia Sophia with its dome and minarets, great light"}
+  interior: {q: "Hagia Sophia interior dome", need: "the vast interior under the main dome"}
+  seville: {q: "Seville Cathedral exterior", need: "Seville Cathedral, wide"}
+  mosaic: {q: "Hagia Sophia Deesis mosaic", need: "a Byzantine mosaic inside Hagia Sophia"}
+
+claims:
+  - {id: c1, status: fact, text: "Hagia Sophia was built under Justinian I between 532 and 537.", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://www.britannica.com/topic/Hagia-Sophia"]}
+  - {id: c2, status: fact, text: "It was the world's largest cathedral for nearly a thousand years, until Seville Cathedral (completed c. 1520; consecrated 1507).", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://en.wikipedia.org/wiki/Seville_Cathedral"]}
+  - {id: c3, status: fact, text: "It was a cathedral until 1453, a mosque 1453-1934, a museum 1934-2020, and was reclassified as a mosque in July 2020.", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://www.britannica.com/topic/Hagia-Sophia"]}
+  - {id: c4, status: estimate, text: "The main dome is about 31-33 m in diameter.", sources: ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://www.britannica.com/topic/Hagia-Sophia"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "For almost a thousand years, this was the biggest cathedral on Earth."
+    claims: [c2]
+    template: photo
+    image: exterior
+    top: {kicker: "BIGGEST CATHEDRAL FOR", head: "1,000 YEARS", color: subject}
+    move: push_in
+    hits: [{at: THOUSAND, fx: thud}]
+  - id: built
+    say: "Emperor Justinian finished Hagia Sophia in five thirty seven, after only about five years of work."
+    claims: [c1]
+    template: photo
+    image: interior
+    top: {kicker: "CONSTANTINOPLE · 537", head: "HAGIA SOPHIA", color: sacred}
+    hits: [{at: JUSTINIAN, fx: thud}, {at: FIVE, fx: tick}]
+  - id: race
+    say: "Nothing bigger was finished until Seville Cathedral, in the fifteen hundreds."
+    claims: [c2]
+    template: piece
+    piece: timeline
+    image: seville
+    timeline: {from: 500, to: 1560, marks: [[537, "HAGIA SOPHIA", "537"], [1520, "SEVILLE CATHEDRAL", "c. 1520"]], span: "~1,000 YEARS"}
+    top: {kicker: "UNBEATEN UNTIL", head: "SEVILLE", color: emph}
+    timeline_go: NOTHING
+    timeline_hit: FIFTEEN
+    hits: [{at: FIFTEEN, fx: thud}]
+  - id: faiths
+    say: "It's been a cathedral, a mosque, a museum, and since twenty twenty, a mosque again."
+    claims: [c3]
+    template: photo
+    image: mosaic
+    top: {kicker: "CATHEDRAL · MOSQUE · MUSEUM", head: "MOSQUE", color: sacred}
+    hits: [{at: CATHEDRAL, fx: tick}, {at: MUSEUM, fx: tick}, {at: AGAIN, fx: thud}]
+  - id: question
+    say: "So which building is the most impressive ever made?"
+    claims: [c2]
+    template: end_question
+    image: interior
+    top: {kicker: "THE MOST IMPRESSIVE", head: "BUILDING EVER?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

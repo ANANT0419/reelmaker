@@ -1,0 +1,65 @@
+# Episode 0021: Ethiopia's churches carved down into solid rock; a pair with Kailasa (dot: carved, not built)
+id: "0021"
+slug: lalibela-carved
+status: draft
+upload_title: "These Churches Were Carved Down Into Solid Rock"
+voice: am_michael
+speed: 1.16
+subject_words: [LALIBELA, ETHIOPIA, CHURCHES, ROCK, KAILASA, ELLORA]
+hashtags: ["#Lalibela", "#Ethiopia", "#Kailasa", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  The eleven rock-hewn churches of Lalibela, Ethiopia, were cut from the top down: trenches dug around a block of rock, then the block carved inside and out. They are attributed to King Lalibela (reigned c. 1181-1221) and dated to the 12th-13th centuries (some may be older: debated). Tradition says he meant them as a new Jerusalem and that angels helped. They are still used for worship. India's Kailasa temple at Ellora (8th century) was carved the same way, centuries earlier.
+
+  Which is more impressive? 👇
+
+photos_wanted:
+  george: {q: "Church of Saint George Lalibela", need: "the cross-shaped Church of St George seen from above, in its pit"}
+  trench: {q: "Lalibela rock church trench", need: "a trench / passage cut in the rock between churches"}
+  worship: {q: "Lalibela pilgrims white clothes church", need: "worshippers in white at a Lalibela church"}
+  kailasa: {q: "Kailasa temple Ellora", need: "Kailasa temple (Ellora Cave 16), wide"}
+
+claims:
+  - {id: c1, status: fact, text: "The churches were carved from the top down out of solid rock (trenches cut around a block, then carved inside and out).", sources: ["https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela", "https://www.britannica.com/place/Lalibela"]}
+  - {id: c2, status: estimate, text: "Eleven churches attributed to King Lalibela (r. c. 1181-1221), dated to the 12th-13th centuries; some may be older (debated).", sources: ["https://whc.unesco.org/en/list/18/", "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela"]}
+  - {id: c3, status: tradition, text: "He intended them as a new Jerusalem; his hagiography says angels helped.", sources: ["https://en.wikipedia.org/wiki/Lalibela", "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela"]}
+  - {id: c4, status: fact, text: "They remain places of Ethiopian Orthodox worship and pilgrimage.", sources: ["https://whc.unesco.org/en/list/18/", "https://www.britannica.com/place/Lalibela"]}
+  - {id: c5, status: fact, text: "Kailasa (Ellora Cave 16), 8th century, was also carved top-down from a single rock.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", "https://www.britannica.com/place/Ellora-Caves"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "These churches weren't built. They were carved down into solid rock."
+    claims: [c1]
+    template: photo
+    image: george
+    top: {kicker: "NOT BUILT", head: "CARVED DOWN", color: subject}
+    move: push_in
+    hits: [{at: BUILT, fx: whoosh}, {at: ROCK, fx: thud}]
+  - id: how
+    say: "Workers cut deep trenches around a block of stone, then hollowed it out, from the top down."
+    claims: [c1]
+    template: photo
+    image: trench
+    top: {kicker: "FROM THE", head: "TOP DOWN", color: sacred}
+    hits: [{at: TRENCHES, fx: chisel}, {at: DOWN, fx: thud}]
+  - id: when
+    say: "This is Lalibela, in Ethiopia. Eleven churches, from around eight hundred years ago."
+    claims: [c2]
+    template: photo
+    image: george
+    top: {kicker: "ETHIOPIA · 1100s-1200s", head: "LALIBELA", color: sacred}
+    hits: [{at: ELEVEN, fx: thud}]
+  - id: legend
+    say: "Tradition says the king wanted a new Jerusalem. And that angels helped at night."
+    claims: [c3]
+    template: photo
+    image: worship
+    top: {kicker: "TRADITION SAYS", head: "ANGELS HELPED", color: red}
+    hits: [{at: ANGELS, fx: thud}]
+  - id: question
+    say: "India's Kailasa was carved the same way, centuries earlier. Which one is more impressive?"
+    claims: [c5]
+    template: end_question
+    image: kailasa
+    top: {kicker: "LALIBELA OR KAILASA?", head: "WHICH ONE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

@@ -1,0 +1,76 @@
+# Episode 0018: a temple about 6,000 years older than Stonehenge, built by hunter-gatherers (dot: older than)
+id: "0018"
+slug: gobekli-tepe
+status: draft
+upload_title: "The Temple That's 6,000 Years Older Than Stonehenge"
+voice: am_michael
+speed: 1.16
+subject_words: [GOBEKLI, TEPE, TURKEY, STONEHENGE, PYRAMID, TEMPLE]
+hashtags: ["#GobekliTepe", "#Stonehenge", "#AncientHistory", "#Archaeology", "#DidYouKnow", "#Shorts"]
+description: |
+  Göbekli Tepe in southeastern Turkey was raised around 9500 BCE (the excavators estimate c. 9600-8200 BCE), about 6,000 years before Stonehenge was begun (c. 3000 BCE) and about 7,000 before the Great Pyramid (c. 2560 BCE). It was built by hunter-gatherers, before farming, writing or the wheel. Calling it "the first temple" is debated, and only a small part of the site has been excavated.
+
+  What else did we get wrong about the Stone Age? 👇
+
+photos_wanted:
+  pillars: {q: "Göbekli Tepe enclosure pillars", need: "the circle of carved T-shaped pillars, wide"}
+  carving: {q: "Göbekli Tepe pillar relief animal", need: "close-up of an animal carved on a pillar (fox, boar, vulture)"}
+  stonehenge: {q: "Stonehenge", need: "Stonehenge, classic view"}
+  dig: {q: "Göbekli Tepe excavation roof", need: "the excavation site / protective roof, showing how much is still buried"}
+
+claims:
+  - {id: c1, status: estimate, text: "Göbekli Tepe dates to about 9500 BCE (excavators: c. 9600-8200 BCE), roughly 6,000 years before Stonehenge.", sources: ["https://www.britannica.com/place/Gobekli-Tepe", "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"]}
+  - {id: c2, status: estimate, text: "Stonehenge was begun c. 3000 BCE; the Great Pyramid of Giza c. 2560 BCE.", sources: ["https://en.wikipedia.org/wiki/Stonehenge", "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"]}
+  - {id: c3, status: fact, text: "It was built by hunter-gatherers before the adoption of farming, writing (c. 3200 BCE) or the wheel (c. 3500 BCE).", sources: ["https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe", "https://www.history.com/articles/gobekli-tepe"]}
+  - {id: c4, status: estimate, text: "Only a small part of the site (around 5% as of 2021) has been excavated.", sources: ["https://www.historyhit.com/locations/gobekli-tepe/", "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"]}
+  - {id: c5, status: contested, text: "Whether it was a temple ('the world's first temple') is debated; newer work also finds houses on site.", sources: ["https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe", "https://www.britannica.com/place/Gobekli-Tepe"]}
+checks: []   # researched 2026-12-09
+
+shots:
+  - id: hook
+    say: "This place is about six thousand years older than Stonehenge."
+    claims: [c1]
+    template: photo
+    image: pillars
+    top: {kicker: "OLDER THAN STONEHENGE BY", head: "6,000 YEARS", color: subject}
+    move: push_in
+    hits: [{at: THOUSAND, fx: thud}, {at: STONEHENGE, fx: whoosh}]
+  - id: what
+    say: "It's Gobekli Tepe, in Turkey. Giant carved stone pillars, raised around nine thousand five hundred B C."
+    claims: [c1, c5]
+    template: photo
+    image: carving
+    top: {kicker: "TURKEY · c. 9500 BCE", head: "GÖBEKLI TEPE", color: sacred}
+    hits: [{at: PILLARS, fx: thud}]
+  - id: race
+    say: "Stonehenge was begun around three thousand B C. The Great Pyramid, around twenty five sixty."
+    claims: [c1, c2]
+    template: piece
+    piece: timeline
+    image: stonehenge
+    timeline: {from: -10000, to: -2000, marks: [[-9500, "GÖBEKLI TEPE", "c. 9500 BCE"], [-3000, "STONEHENGE BEGUN", "c. 3000 BCE"], [-2560, "GREAT PYRAMID", "c. 2560 BCE"]], span: "~6,500 YEARS"}
+    top: {kicker: "BUILT LONG BEFORE", head: "STONEHENGE", color: emph}
+    timeline_go: STONEHENGE
+    timeline_hit: PYRAMID
+    hits: [{at: PYRAMID, fx: thud}]
+  - id: who
+    say: "And it was built by hunter gatherers. Before farming, before writing, before the wheel."
+    claims: [c3]
+    template: photo
+    image: carving
+    top: {kicker: "BEFORE FARMING", head: "AND WRITING", color: red}
+    hits: [{at: FARMING, fx: tick}, {at: WRITING, fx: tick}, {at: WHEEL, fx: thud}]
+  - id: buried
+    say: "Only a small part has been dug up. Most of it is still underground."
+    claims: [c4]
+    template: photo
+    image: dig
+    top: {kicker: "MOSTLY STILL", head: "UNDERGROUND", color: sacred}
+    hits: [{at: UNDERGROUND, fx: thud}]
+  - id: question
+    say: "So what else did we get wrong about the Stone Age?"
+    claims: [c3]
+    template: end_question
+    image: pillars
+    top: {kicker: "WHAT ELSE DID WE GET WRONG ABOUT", head: "THE STONE AGE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
