@@ -57,6 +57,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p review
+          : > review/build.log   # this run's log only (an appended log conflicts between runs)
           if [ -n "$EP_INPUT" ]; then
             case "$EP_INPUT" in *[!A-Za-z0-9-]*) echo "bad episode name"; exit 1;; esac
             list="$EP_INPUT"
@@ -92,4 +93,4 @@ jobs:
         run: |
           git config user.name reelmaker-bot && git config user.email noreply@example.com
           [ -d review ] && git add review episodes/*-upload.md || true
-          git diff --cached --quiet || (git commit -m "review sheets [skip ci]" && git pull --rebase -q && git push)
+          git diff --cached --quiet || (git commit -m "review sheets [skip ci]" && git pull --rebase -X theirs -q && git push)

@@ -38,12 +38,13 @@ def _key(name: str) -> str | None:
 
 
 def _get(url: str, **kw) -> requests.Response:
+    timeout, headers = kw.pop("timeout", 60), {**UA, **kw.pop("headers", {})}
     for i in range(5):
-        r = requests.get(url, timeout=kw.pop("timeout", 60), headers={**UA, **kw.pop("headers", {})}, **kw)
-        if r.status_code != 429:
+        r = requests.get(url, timeout=timeout, headers=headers, **kw)
+        if r.status_code not in (429, 503):
             return r
         wait = r.headers.get("Retry-After", "")
-        time.sleep(int(wait) if wait.isdigit() and int(wait) < 600 else 30 * 2 ** i)
+        time.sleep(max(int(wait) if wait.isdigit() and int(wait) < 600 else 0, min(20 * 2 ** i, 240)))
     return r
 
 
@@ -211,7 +212,10 @@ def scout(ep_path: Path, per: int = 8) -> Path:
         for k, r in enumerate(rows):
             md.append(f"{k + 1}. `{r['ref']}` {r['width']}x{r['height']} · {r['license']} · {r['author'][:40]} · {r['page']}")
             try:
-                im = Image.open(__import__("io").BytesIO(_get(r["thumb"], timeout=60).content)).convert("RGB")
+                resp = _get(r["thumb"], timeout=60)
+                if resp.status_code != 200 or not resp.headers.get("content-type", "").startswith("image/"):
+                    raise RuntimeError(f"HTTP {resp.status_code} {resp.headers.get('content-type', '')}")
+                im = Image.open(__import__("io").BytesIO(resp.content)).convert("RGB")
                 im.thumbnail((300, 400))
                 tile = Image.new("RGB", (300, 430), (20, 20, 24))
                 tile.paste(im, ((300 - im.width) // 2, (400 - im.height) // 2))
@@ -220,7 +224,7 @@ def scout(ep_path: Path, per: int = 8) -> Path:
                 tiles.append(tile)
             except Exception as e:
                 md.append(f"   (thumbnail failed: {e})")
-            time.sleep(1)
+            time.sleep(4 if r["source"] == "commons" else 1)
         if tiles:
             sheet = Image.new("RGB", (300 * min(4, len(tiles)), 430 * ((len(tiles) + 3) // 4)), (0, 0, 0))
             for k, tile in enumerate(tiles):
