@@ -89,7 +89,7 @@ def yt_token() -> str:
     return t["access_token"]
 
 
-GAP_MIN = int(os.environ.get("YT_PUBLISH_GAP_MIN") or 45)   # owner, Dec 9: go public 45 min apart; 0 = don't schedule
+GAP_MIN = int(os.environ.get("YT_PUBLISH_GAP_MIN") or 0)   # owner, Dec 9 night: stay private, no public schedule (they publish by hand); 45 = go public 45 min apart
 
 
 def next_publish_at() -> str | None:
@@ -220,7 +220,41 @@ def yt_schedule(ids: list[str]) -> None:
         print(f"{i}: goes public at {got} (UTC)")
 
 
+def yt_unschedule(ids: list[str]) -> None:
+    """Remove a scheduled public time: the video stays private until the owner publishes it by hand."""
+    tok = yt_token()
+    hdr = {"Authorization": f"Bearer {tok}"}
+    for i in ids:
+        log_path = ROOT / "episodes" / "uploads" / f"{i}.json"
+        log = json.loads(log_path.read_text()) if log_path.exists() else {}
+        yt = log.get("youtube") or {}
+        if not yt.get("id"):
+            print(f"{i}: no YouTube upload recorded, skipped"); continue
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                         params={"part": "status", "id": yt["id"]}).json()
+        if not r.get("items"):
+            print(f"{i}: video {yt['id']} not visible to this login, skipped"); continue
+        st = r["items"][0]["status"]
+        if st.get("privacyStatus") != "private" or not st.get("publishAt"):
+            print(f"{i}: {st.get('privacyStatus')} {st.get('publishAt') or '(no schedule)'}, left alone"); continue
+        keep = {k: st[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        u = requests.put("https://www.googleapis.com/youtube/v3/videos?part=status", headers=hdr, timeout=30,
+                         json={"id": yt["id"], "status": {**keep, "privacyStatus": "private"}})
+        if not u.ok:
+            print(f"{i}: YouTube refused: {u.status_code} {u.text[:300]}"); continue
+        left = u.json().get("status", {}).get("publishAt")
+        if left:
+            print(f"{i}: YouTube kept the public time {left}; change it by hand in YouTube Studio"); continue
+        yt["publish_at"] = None
+        log["youtube"] = yt
+        log_path.write_text(json.dumps(log, indent=1))
+        print(f"{i}: schedule removed, stays private")
+
+
 def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] == "unschedule":
+        return yt_unschedule(sys.argv[2:])
     if len(sys.argv) > 1 and sys.argv[1] == "auth-youtube":
         return yt_auth()
     if len(sys.argv) > 1 and sys.argv[1] == "refresh-instagram":

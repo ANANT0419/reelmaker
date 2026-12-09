@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       episodes: {description: "episode ids, space separated (e.g. 0012 0013)", required: true}
+      action: {description: "schedule (go public 45 min apart) or unschedule (stay private)", required: false, default: schedule}
 permissions:
   contents: write
 concurrency: {group: produce, cancel-in-progress: false}
@@ -20,14 +21,15 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           EPS: ${{ inputs.episodes }}
+          ACTION: ${{ inputs.action }}
         run: |
           for ep in $EPS; do case "$ep" in *[!0-9]*) echo "bad id $ep"; exit 1;; esac; done
-          python -m reelmaker.upload schedule $EPS
+          case "$ACTION" in unschedule) python -m reelmaker.upload unschedule $EPS;; *) python -m reelmaker.upload schedule $EPS;; esac
       - name: record
         run: |
           git config user.name "reelmaker-bot"; git config user.email "reelmaker-bot@users.noreply.github.com"
           git add episodes/uploads
           git diff --cached --quiet && exit 0
-          git commit -m "record scheduled public times"
+          git commit -m "record public schedule changes"
           for n in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
           exit 1
