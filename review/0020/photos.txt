@@ -1,4 +1,0 @@
-carpentry: File:Shikinen-sengu 001.jpg
-gate: File:Ise Ise-jingu Ujibashi Bridge 1.jpg
-plots: File:Ise Shrine Naiku 1953-8-26.jpg
-shrine: File:Naiku 04.jpg
