@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T09:38:25Z",
+ "at": "2026-12-10T10:06:05Z",
  "by": "tick",
- "summary": "Ready: 0023-0028, 0030-0037 (14 of 15). Rebuilding 0029 (end title). Ticks 06-09Z were missed while the session restarted. Clock: nothing missed, no dispatches."
+ "summary": "All 15 ready (0023-0037); ledger complete, ticks now idle (no new research, no builds). Clock: dispatched watchdog (09:40Z slot missed)."
 }
