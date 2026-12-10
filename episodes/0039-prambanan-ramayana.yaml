@@ -1,7 +1,7 @@
 # Episode 0039: Prambanan (Java, 856 CE) wraps its Shiva temple in the Ramayana, and it is still danced there (trend special: Ramayana in stone, 2/4)
 id: "0039"
 slug: prambanan-ramayana
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md)
 upload_title: "A 1,100-Year-Old Temple in Java Tells the Ramayana in Stone"
 voice: am_michael
@@ -33,7 +33,7 @@ claims:
   - {id: c3, status: fact, text: "Ramayana reliefs run along the inner walls of the balustrade of the Shiva temple and continue on the Brahma temple.", sources: ["https://en.wikipedia.org/wiki/Prambanan", "https://www.roots.gov.sg/Collection-Landing/listing/1220775"]}
   - {id: c4, status: fact, text: "The reliefs follow the Javanese adaptation of the epic, not the Sanskrit text.", sources: ["https://www.roots.gov.sg/Collection-Landing/listing/1220775", "https://en.wikipedia.org/wiki/Kakawin_Ramayana"]}
   - {id: c5, status: fact, text: "The Ramayana Ballet has been staged at Prambanan since 1961, on an open-air stage with the temples as the backdrop (dry season; indoors in the rainy season).", sources: ["https://injourneydestination.id/en/experience/Ramayana-Ballet/", "https://whatsnewindonesia.com/yogyakarta/magical-ramayana-ballet-prambanan-under-full-moon"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat). Weak spot: the Sita slot reuses the same Rama panel (no second usable Prambanan relief photo)
 
 shots:
   - id: hook

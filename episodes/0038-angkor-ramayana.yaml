@@ -1,7 +1,7 @@
 # Episode 0038: the Ramayana's final battle is carved on Angkor Wat, the world's largest religious monument (trend special: Ramayana in stone, 1/4)
 id: "0038"
 slug: angkor-ramayana
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): Ramayana film trending; posts at the midpoint slots
 upload_title: "The Ramayana's Final Battle Is Carved on Angkor Wat"
 voice: am_michael
@@ -33,7 +33,7 @@ claims:
   - {id: c3, status: fact, text: "The western gallery of the outer bas-reliefs shows the Battle of Lanka from the Ramayana.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://helloangkor.com/attractions/angkor-wat-the-bas-relief-galleries/"]}
   - {id: c4, status: fact, text: "In the relief, Rama and his monkey army battle the ten-headed Ravana. (Who carries Rama, Hanuman or Sugriva, is read differently by different guides, so the script doesn't say.)", sources: ["https://www.lonelyplanet.com/points-of-interest/battle-of-lanka/1468979", "https://helloangkor.com/attractions/angkor-wat-the-bas-relief-galleries/"]}
   - {id: c5, status: fact, text: "The flag of Cambodia shows Angkor Wat in white on its red band.", sources: ["https://en.wikipedia.org/wiki/Flag_of_Cambodia", "https://www.crwflags.com/fotw/flags/kh.html"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat)
 
 shots:
   - id: hook
