@@ -1,7 +1,6 @@
 {
  "ok": false,
  "problems": [
-  "instagram.yml slot 19:37 IST ran 31 min late.",
   "1 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48570131812"
  ],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/4"
