@@ -71,5 +71,5 @@ shots:
     claims: [c2]
     template: end_question
     image: tower
-    top: {kicker: "WHAT'S WAITED", head: "LONGEST NEAR YOU?", color: sacred}
+    top: {kicker: "WHAT NEAR YOU HAS", head: "WAITED LONGEST?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

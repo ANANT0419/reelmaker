@@ -1,7 +1,7 @@
 # Episode 0044: Srirangam's Paramapada Vasal, the gate to Vaikuntha, opens once a year, on Vaikuntha Ekadashi (trend special: Vaikuntha Ekadashi, 3/4)
 id: "0044"
 slug: paramapada-vasal
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
 special_at: "2026-12-18T05:00:00Z"   # 10:30 IST Dec 18 (midpoint slot)
 upload_title: "The Temple Door That Opens Once a Year"
@@ -33,7 +33,7 @@ claims:
   - {id: c2, status: fact, text: "At daybreak the processional deity Namperumal is brought through it to the thousand-pillared hall.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}
   - {id: c3, status: tradition, text: "It is believed that whoever passes through the Paramapada Vasal attains Vaikuntha; it is also called the Svarga Vasal.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://hindutone.com/temples/srirangam-ranganatha-temple-grandest-vaikuntha-ekadashi/"]}
   - {id: c4, status: fact, text: "The festival lasts 20 days in two halves of ten: pagal pathu and ira pathu.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://newsable.asianetnews.com/india/vaikunta-ekadasi-festival-begins-at-srirangam-with-grand-fervour-articleshow-n3c5grg"]}
-checks: []   # researched 2026-12-10 (trend chat). Weak spot: no free photo of the Paramapada Vasal itself or of Namperumal; the gate and deity shots show Srirangam gopurams
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat). Weak spot: no free photo of the Paramapada Vasal itself or of Namperumal; the gate and deity shots show Srirangam gopurams
 
 shots:
   - id: hook

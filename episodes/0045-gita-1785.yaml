@@ -23,7 +23,7 @@ photos_wanted:
 
 photos:
   title: "File:Bhagavad Gita Gudartha Deepika, Madhusudana Saraswati, 2.56–57, Sanskrit, Devanagari.jpg"
-  london: "File:Somerset House - panoramio (3).jpg"
+  london: "File:Midlesex - By H. Moll Geographer - btv1b530568320.jpg"
   manuscript: "File:Bhagavad Gita Gudartha Deepika, Madhusudana Saraswati, 2.56–57, Sanskrit, Devanagari.jpg"
   varanasi: "File:Edward Lear - Benares - Google Art Project.jpg"
   chariot: "File:Subhadra, the half sister of Krishna, drives a chariot away from Dwarka with Arjuna and Krishna inside.jpg"
@@ -33,7 +33,7 @@ claims:
   - {id: c2, status: fact, text: "Charles Wilkins learned Sanskrit in Benares and worked with the support of Governor-General Warren Hastings.", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
   - {id: c3, status: fact, text: "Wilkins was helped by the Benares pandit Kasinatha Bhattacharya, whom he did not credit (per historian Richard H. Davis).", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
   - {id: c4, status: fact, text: "Within two years Wilkins's translation had been translated into French and Russian (a French version appeared in 1787).", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Bhagavad_Gita"]}
-checks: []   # researched 2026-12-10 (trend chat). Weak spots: no free scan of the 1785 title page (hook shows a Gita manuscript); London = Somerset House on the Strand (built from 1776)
+checks: []   # researched 2026-12-10 (trend chat). Weak spots: no free scan of the 1785 title page (hook shows a Gita manuscript); London = Herman Moll's early-18th-century map of Middlesex and London
 
 shots:
   - id: hook

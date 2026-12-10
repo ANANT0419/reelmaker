@@ -1,5 +1,4 @@
 # episodes to build on render/* branches (one per line)
-# Vaikuntha: rebuild 0043, 0045 (subject_words fix), 0044 (end title wrapped)
+# Vaikuntha: 0043 end title, 0045 London image (was a fountain close-up)
 0043-srirangam-rajagopuram
-0044-paramapada-vasal
 0045-gita-1785
