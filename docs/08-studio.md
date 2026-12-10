@@ -15,6 +15,8 @@ Live at `https://anant0419.github.io/reelmaker-studio/` (a copy of `studio/index
 | **Controls** | Public times (IST; count = reels a day), keep-scheduled min/max, pause uploads; says what a change means before saving | `config/pipeline.json` |
 | **Request reels** | One topic, or N in a niche | `topics/requests.yaml` (same format as before) |
 | **Production** | Batches by ledger stage (researching / photos / building), time in stage, live Mac run with progress, ready count, scheduled buffer, render branches | `docs/14-continuous.md` ledger, render-check runs, branches |
+| **Can I close my Mac?** | Verdict from live render-check runs: close now (queued builds just wait), or wait ~N min for the build in progress (expected length from the last 30 successful runs: median, then p80, then max), with ETAs after the current one and after all queued. Notes the daily 08:25–08:50 IST offline window | render-check runs |
+| **Where the work runs** | Today / 7 days: run time on the Mac (render-check) vs GitHub servers (everything else, top workflows named), share of each; Claude cloud as the number of tick heartbeats (its time isn't recorded) | Actions runs, commits to `status/tick.json` (refreshed every 10 min) |
 | **Reports** | Newest lines from every chat's `status/reports/<chat>.md`; **NEEDS OWNER** lines from the last 48 h show in an amber strip above Health | `status/reports/` |
 | **Library** | Everything posted, with YouTube links; per reel views, % viewed, shares, subscribers gained (sortable). **Refresh stats** starts `stats.yml`. Without the full YouTube login it says "Stats need the full YouTube login (docs/07, step 4)"; analytics run about 2 days behind | `episodes/published.json`, uploads, `status/stats.json` |
 

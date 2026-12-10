@@ -218,6 +218,23 @@ a.chip:hover{border-color:var(--line2)}
 .needs .r .who{font:11px var(--mono);color:var(--warn);white-space:nowrap}
 .needs .r .when{font:11px var(--mono);color:var(--ink3);white-space:nowrap;margin-left:auto}
 @media (max-width:640px){.feed .r{grid-template-columns:1fr}.needs .r{flex-wrap:wrap}}
+.macrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.verdict{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-top:10px;display:flex;align-items:center;gap:10px}
+.verdict.ok{color:var(--live)}.verdict.wait{color:var(--warn)}
+.why{color:var(--ink2);margin-top:4px;font-size:12.5px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.opt{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.opt b{display:block;font:600 18px var(--mono);margin-top:2px}
+.opt span{color:var(--ink3);font-size:11px}
+.use{margin-top:12px;display:flex;flex-direction:column;gap:12px}
+.use .u{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:12px;align-items:center;font-size:12.5px}
+.use .u small{display:block;color:var(--ink3);font-size:10.5px;margin-top:1px}
+.use .bar{height:6px;border-radius:3px;background:var(--line2);overflow:hidden}
+.use .bar i{display:block;height:100%;width:100%;background:var(--live);transform-origin:left;transition:transform .6s var(--ease)}
+.use .bar.gh i{background:#8fb3ff}.use .bar.cl i{background:#d7a6ff}
+.use .v{text-align:right;font:12px var(--mono);color:var(--ink2)}
+@media (max-width:1100px){.macrow{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.use .u{grid-template-columns:1fr 90px}.use .u .bar{grid-column:1/-1;order:3}.opts{grid-template-columns:1fr}}
 .libbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .stats b{color:var(--ink2);font-weight:500}
 .note{color:var(--ink3);font-size:11.5px;border:1px dashed var(--line2);border-radius:8px;padding:7px 12px}
@@ -275,7 +292,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <header class="top"><div class="wrap">
   <div class="brand">reelmaker <span>/ control room</span></div>
   <nav class="nav" id="nav" hidden>
-    <a href="#health">Health</a><a href="#reports">Reports</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
+    <a href="#health">Health</a><a href="#mac">Mac</a><a href="#reports">Reports</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
   </nav>
   <div class="sp"></div>
   <div class="fresh mono"><span id="fresh">not loaded</span><span class="ver"> · v<span id="ver"></span></span></div>
@@ -312,6 +329,12 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
       <div class="card skel" id="h-mac"><div class="h"><span class="lbl">Mac builder</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-up"><div class="h"><span class="lbl">Uploads</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-dog"><div class="h"><span class="lbl">Watchdog</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
+    </section>
+
+    <section class="row macrow" id="mac">
+      <div class="card" id="maccard"><div class="h"><span class="lbl">Can I close my Mac?</span><span class="meta" id="macstats"></span></div><div id="macbody"></div></div>
+      <div class="card" id="usecard"><div class="h"><span class="lbl">Where the work runs</span>
+        <span class="seg" id="userange"><button aria-pressed="true" data-v="day">Today</button><button aria-pressed="false" data-v="week">7 days</button></span></div><div id="usebody"><p class="empty">Adding up run times…</p></div></div>
     </section>
 
     <section class="row" id="reports">
@@ -392,7 +415,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <script>
 "use strict";
 // ---------------------------------------------------------------- config
-const VERSION = "2026.12.10-5";      // bump on every change; the page warns when the repo has a newer one
+const VERSION = "2026.12.10-6";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
 const REFRESH_MS = 60_000;
 const TZ = "Asia/Kolkata";
@@ -577,11 +600,12 @@ async function load(){
   $("#refresh").classList.add("spin");
   try {
     const soft = p => p.catch(e => { if (e.kind === "auth" || e.kind === "network" || e.kind === "rate") throw e; return {__err: e}; });
-    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, issues, branches, wdog, stats, repDir] = await Promise.all([
+    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, rcRuns, issues, branches, wdog, stats, repDir] = await Promise.all([
       listDir("episodes"), listDir("episodes/uploads"), listDir("episodes/settings"),
       soft(readFile("status/tick.json")), soft(readFile("config/pipeline.json")), soft(readFile("episodes/published.json")),
       soft(readFile("docs/14-continuous.md")), soft(readFile("topics/requests.yaml")),
       soft(gh(R(`/actions/runs?per_page=80`))),
+      soft(gh(R(`/actions/workflows/render-check.yml/runs?per_page=60`))),
       soft(gh(R(`/issues?labels=watchdog&state=all&per_page=5`))),
       soft(gh(R(`/branches?per_page=100`))),
       soft(readFile("status/watchdog.json")),
@@ -611,6 +635,7 @@ async function load(){
       ledger: ledger && !ledger.__err ? parseLedger(ledger.text) : [],
       requests: Array.isArray(reqList) ? reqList : [],
       runs: runs && !runs.__err ? runs.workflow_runs || [] : null, runsErr: runs && runs.__err,
+      rcRuns: rcRuns && !rcRuns.__err ? rcRuns.workflow_runs || null : null,
       issues: Array.isArray(issues) ? issues.filter(i => !i.pull_request) : null, issuesErr: issues && issues.__err,
       branches: Array.isArray(branches) ? branches.map(b => b.name) : [],
       wdog: j(wdog, null),
@@ -678,7 +703,7 @@ function model(){
   }
   const runs = D.runs || [];
   const wf = name => runs.filter(r => (r.path || "").endsWith("/" + name));
-  return {t, slots, byId, scheduled, ready, heldList, posted, projected, renderRuns: wf("render-check.yml"), produceRuns: wf("produce.yml"), watchdogRuns: wf("watchdog.yml")};
+  return {t, slots, byId, scheduled, ready, heldList, posted, projected, renderRuns: D.rcRuns || wf("render-check.yml"), produceRuns: wf("produce.yml"), watchdogRuns: wf("watchdog.yml")};
 }
 
 // ---------------------------------------------------------------- render
@@ -687,7 +712,7 @@ function render(){
   M = model();
   $("#app").hidden = false; $("#connect").hidden = true; $("#nav").hidden = false; $("#pill").hidden = false; $("#refresh").hidden = false;
   document.querySelectorAll(".skel").forEach(x => x.classList.remove("skel"));
-  renderBanners(); renderReports(); renderHealth(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
+  renderBanners(); renderReports(); renderHealth(); renderMac(); renderUsage(); loadUsage(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
   tickClock();
 }
 
@@ -1049,6 +1074,92 @@ function renderProduction(){
   for (const b of D.branches.filter(x => x.startsWith("render/")).sort((a,b) => (active.has(b) - active.has(a)) || a.localeCompare(b)))
     br.append(ext(`https://github.com/${REPO}/tree/${b}`, b + (active.has(b) ? " ●" : ""), ""));
 }
+
+// ---------------------------------------------------------------- can I close my Mac?
+// Only render-check runs on the Mac. Closing it mid-run loses that run (it restarts later); queued runs just wait.
+function quant(a, q){ if (!a.length) return null; const s = [...a].sort((x,y)=>x-y); return s[Math.min(s.length-1, Math.floor(q*(s.length-1)))]; }
+function renderMac(){
+  const t = M.t, rr = M.renderRuns, body = $("#macbody"); body.replaceChildren();
+  const done = rr.filter(r => r.status === "completed" && r.conclusion === "success" && r.run_started_at).slice(0, 30)
+    .map(r => ts(r.updated_at) - ts(r.run_started_at)).filter(x => x > 0);
+  const med = quant(done, .5), p80 = quant(done, .8), mx = done.length ? Math.max(...done) : null;
+  $("#macstats").textContent = done.length ? `builds take ~${dur(med)} (most under ${dur(p80)}, longest ${dur(mx)}; last ${done.length})` : "";
+  const ip = rr.filter(r => r.status === "in_progress");
+  const q = rr.filter(r => ["queued","waiting","pending","requested"].includes(r.status));
+  const istMin = (() => { const d = new Date(t + IST_OFFSET_MIN*MIN); return d.getUTCHours()*60 + d.getUTCMinutes(); })();
+  const offline = istMin >= 8*60+25 && istMin < 8*60+50;
+  const note = h("div",{class:"meta", style:"margin-top:12px"}, offline ? "It's the daily 08:25–08:50 offline window now; that's expected." : "The Mac is offline 08:25–08:50 IST every day; that's expected.");
+  if (D.runs == null && !D.rcRuns) { body.append(h("div",{class:"why", style:"margin-top:10px"}, "Can't see the build runs (the key needs Actions: Read)."), note); return; }
+  if (!ip.length) {
+    body.append(h("div",{class:"verdict ok"}, h("span",{class:"dot"}), "Yes, close it now."),
+      h("div",{class:"why"}, q.length ? `Nothing is building. ${q.length} build${q.length === 1 ? "" : "s"} will wait and lose nothing; they start when the Mac is back.` : "Nothing is building or waiting."), note);
+    return;
+  }
+  const r = ip[0], started = ts(r.run_started_at || r.created_at), el = t - started;
+  const expect = med == null ? null : el < med ? med : el < p80 ? p80 : Math.max(mx, el + 5*MIN);
+  const left = expect == null ? null : Math.max(MIN, expect - el);
+  const all = left == null ? null : left + q.length * (med || 0);
+  const name = String(r.display_title || "a build").slice(0, 60);
+  body.append(
+    h("div",{class:"verdict wait"}, h("span",{class:"dot warn"}), left == null ? "Wait for the current build." : left <= 3*MIN ? "Almost: wait ~" + dur(left) + "." : "Wait ~" + dur(left) + "."),
+    h("div",{class:"why"}, `“${name}” is ${dur(el)} into a ~${dur(expect)} build. Closing now loses it, and it starts again from scratch later.`),
+    h("div",{class:"opts"},
+      h("div",{class:"opt"}, h("span",{}, "After the current one"), h("b",{}, left == null ? "—" : "~" + hm(t + left)), h("span",{}, left == null ? "" : "in about " + dur(left))),
+      h("div",{class:"opt"}, h("span",{}, q.length ? (q.length === 1 ? "After the queued one too" : `After all ${q.length} queued too`) : "Nothing queued behind it"), h("b",{}, q.length && all != null ? "~" + hm(t + all) : "—"), h("span",{}, q.length && all != null ? "in about " + dur(all) : "closing after the current one is enough"))),
+    note);
+}
+
+// ---------------------------------------------------------------- where the work runs
+let U = null, useRange = "day", usageAt = 0, usageBusy = false;
+const CLOUD_GH = {"produce.yml":"upload", "instagram.yml":"instagram", "watchdog.yml":"watchdog", "stats.yml":"stats", "trends.yml":"trends", "masters.yml":"masters", "schedule-public.yml":"schedule-public"};
+async function loadUsage(force){
+  if (usageBusy || (!force && now() - usageAt < 10*MIN && U)) return;
+  usageBusy = true;
+  try {
+    const since = istDayStart(now()) - 6*DAY, sinceISO = new Date(since).toISOString();
+    const runs = [];
+    for (let page = 1; page <= 6; page++) {
+      const j = await gh(R(`/actions/runs?per_page=100&page=${page}&created=>=${sinceISO.slice(0,10)}`));
+      const w = (j && j.workflow_runs) || []; runs.push(...w); if (w.length < 100) break;
+    }
+    let ticks = null;
+    try {
+      const c = [];
+      for (let page = 1; page <= 3; page++) { const j = await gh(R(`/commits?path=status/tick.json&since=${sinceISO}&per_page=100&page=${page}`)); const w = Array.isArray(j) ? j : []; c.push(...w); if (w.length < 100) break; }
+      ticks = c.map(x => ts(x.commit && (x.commit.committer || x.commit.author || {}).date)).filter(Boolean);
+    } catch (e) { if (e.kind === "auth" || e.kind === "network") throw e; }
+    U = {runs, ticks}; usageAt = now();
+    renderUsage();
+  } catch (e) { if (!U) $("#usebody").replaceChildren(h("p",{class:"empty"}, "Couldn't add up run times: " + e.message)); }
+  finally { usageBusy = false; }
+}
+function renderUsage(){
+  if (!U) return;
+  const from = useRange === "day" ? istDayStart(now()) : istDayStart(now()) - 6*DAY;
+  const b = {mac: 0, gh: 0, macN: 0, ghN: 0, wf: {}};
+  for (const r of U.runs) {
+    const st = ts(r.run_started_at || r.created_at); if (!st || st < from) continue;
+    const end = r.status === "completed" ? ts(r.updated_at) : now(); const d = Math.max(0, end - st);
+    const w = (r.path || "").split("/").pop();
+    if (w === "render-check.yml") { b.mac += d; b.macN++; }
+    else { b.gh += d; b.ghN++; const k = CLOUD_GH[w] || w.replace(/\.yml$/, ""); b.wf[k] = (b.wf[k] || 0) + d; }
+  }
+  const ticks = U.ticks ? U.ticks.filter(x => x >= from).length : null;
+  const total = b.mac + b.gh || 1;
+  const top = Object.entries(b.wf).sort((x,y) => y[1]-x[1]).slice(0, 3).map(([k,v]) => k + " " + dur(v)).join(" · ");
+  const row = (name, sub, cls, ms, extra) => h("div",{class:"u"}, h("div",{}, name, h("small",{}, sub)),
+    h("div",{class:"bar " + cls}, h("i",{style:`transform:scaleX(${ms == null ? 0 : (ms/total).toFixed(3)})`})),
+    h("div",{class:"v"}, extra));
+  $("#usebody").replaceChildren(h("div",{class:"use"},
+    row("Your Mac", `building reels · ${b.macN} run${b.macN === 1 ? "" : "s"}`, "", b.mac, dur(b.mac) + " · " + Math.round(100*b.mac/total) + "%"),
+    row("GitHub servers", (top || "uploads, checks, stats") + ` · ${b.ghN} runs`, "gh", b.gh, dur(b.gh) + " · " + Math.round(100*b.gh/total) + "%"),
+    row("Claude cloud", "research, photo picks, checks (hourly ticks + chats)", "cl", null, ticks == null ? "—" : ticks + " tick" + (ticks === 1 ? "" : "s"))),
+    h("div",{class:"meta", style:"margin-top:10px"}, "Run time from start to finish, " + (useRange === "day" ? "today (IST)" : "the last 7 days") + ". Claude's time isn't recorded anywhere, so it shows the number of hourly ticks; chat sessions aren't counted."));
+}
+$("#userange").addEventListener("click", e => {
+  const bt = e.target.closest("button"); if (!bt) return; useRange = bt.dataset.v;
+  $("#userange").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === bt))); renderUsage();
+});
 
 // ---------------------------------------------------------------- reports
 let feedAll = false;
