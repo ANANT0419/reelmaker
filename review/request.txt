@@ -1,3 +1,2 @@
 # episodes to build on render/* branches (one per line)
-# batch 4 rebuild (Dec 10): 0029 end title
-0029-golden-temple-langar
+# batch 4 done (Dec 10): nothing to build

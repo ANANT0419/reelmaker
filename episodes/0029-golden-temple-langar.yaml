@@ -1,7 +1,7 @@
 # Episode 0029: the Golden Temple's free kitchen feeds up to about 100,000 people a day (dot: scale)
 id: "0029"
 slug: golden-temple-langar
-status: draft
+status: ready
 upload_title: "This Kitchen Feeds Up to 100,000 People a Day, Free"
 voice: am_michael
 speed: 1.16
@@ -30,7 +30,7 @@ claims:
   - {id: c3, status: estimate, text: "It produces around 200,000 flatbreads and 1.5 tonnes of lentils a day (Al Jazeera, 2013).", sources: ["https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily", "https://en.wikipedia.org/wiki/Langar_(Sikhism)"]}
   - {id: c4, status: fact, text: "Much of the work is done by volunteers (seva).", sources: ["https://en.wikipedia.org/wiki/Langar_(Sikhism)", "https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily"]}
   - {id: c5, status: fact, text: "The langar tradition was started by Guru Nanak, the first Sikh Guru.", sources: ["https://en.wikipedia.org/wiki/Langar_(Sikhism)", "https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
