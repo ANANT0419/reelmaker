@@ -1,7 +1,7 @@
 # Episode 0023: the world's largest Buddhist temple lay hidden under ash and jungle until 1814 (dot: lost and found)
 id: "0023"
 slug: borobudur-buried
-status: draft
+status: ready
 upload_title: "The World's Largest Buddhist Temple Was Lost Under a Jungle"
 voice: am_michael
 speed: 1.16
@@ -19,13 +19,20 @@ photos_wanted:
   merapi: {q: "Borobudur Merapi volcano", need: "Borobudur with a volcano (Merapi) in the background"}
   pilgrims: {q: "Borobudur Vesak monks", need: "monks or pilgrims at Borobudur (e.g. Vesak)"}
 
+photos:
+  aerial: "unsplash:oEYry6F1QF4"
+  stupas: "File:Buddha Borobudur.jpg"
+  old: "File:Gezicht op de Borobodur voor de restauratie, anoniem, 1850 - 1900 - Rijksmuseum.jpg"
+  merapi: "File:Borobudur Sunrise and Volcano View.jpg"
+  pilgrims: "File:Borobudur, Java, Indonesia, 20220817 1013 8739.jpg"
+
 claims:
   - {id: c1, status: fact, text: "Borobudur is the largest Buddhist temple/monument in the world.", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
   - {id: c2, status: estimate, text: "Built in the 8th-9th centuries under the Sailendra dynasty (c. 780-825 by most accounts).", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
   - {id: c3, status: fact, text: "It originally had 504 Buddha statues (National Geographic: more than 500).", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
   - {id: c4, status: contested, text: "It was abandoned (date and reason debated) and lay hidden for centuries under volcanic ash and jungle.", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
   - {id: c5, status: fact, text: "In 1814 Raffles, British governor of Java, learned of it and sent Hermann Cornelius to clear it; fully unearthed by 1835.", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook

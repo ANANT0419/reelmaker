@@ -1,7 +1,7 @@
 # Episode 0026: Karnak was built and extended for nearly 2,000 years (dot: still running / scale of time)
 id: "0026"
 slug: karnak-2000-years
-status: draft
+status: ready
 upload_title: "This Temple Took Nearly 2,000 Years to Build"
 voice: am_michael
 speed: 1.16
@@ -19,11 +19,18 @@ photos_wanted:
   sphinx: {q: "Karnak avenue of ram-headed sphinxes", need: "the avenue of ram-headed sphinxes at Karnak"}
   person: {q: "Karnak column tourist scale", need: "a person dwarfed by a Karnak column"}
 
+photos:
+  hall: "File:Impressive central 21m. columns (open papyrus flower capitals) - Hypostyle Hall (14024123847).jpg"
+  wide: "File:Corridor of Sphinxes leading to the first pylon Karnak Temple Complex (14210702525).jpg"
+  chapel: "File:Karnak Weiße Kapelle 01.JPG"
+  sphinx: "File:Corridor of Sphinxes leading to the first pylon Karnak Temple Complex (14230699633).jpg"
+  person: "File:Hypostyle Hall, Karnak - panoramio.jpg"
+
 claims:
   - {id: c1, status: estimate, text: "Construction began under Senusret I (r. c. 1971-1926 BCE) and continued into the Ptolemaic period (305-30 BCE): close to 2,000 years.", sources: ["https://en.wikipedia.org/wiki/Karnak", "https://www.historyhit.com/karnak-temple-the-secrets-of-an-ancient-egyptian-sanctuary/"]}
   - {id: c2, status: fact, text: "Successive pharaohs added to it, sometimes demolishing predecessors' work (e.g. Senusret I's White Chapel); Wikipedia says about thirty contributed.", sources: ["https://en.wikipedia.org/wiki/Karnak", "https://www.historyhit.com/karnak-temple-the-secrets-of-an-ancient-egyptian-sanctuary/"]}
   - {id: c3, status: fact, text: "The Great Hypostyle Hall has 134 columns; the 12 central ones are about 20 m tall.", sources: ["https://www.memphis.edu/hypostyle/about-architecture/", "https://en.wikipedia.org/wiki/Karnak"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook

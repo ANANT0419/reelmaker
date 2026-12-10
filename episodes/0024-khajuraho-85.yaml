@@ -1,7 +1,7 @@
 # Episode 0024: Khajuraho once had 85 temples; barely two dozen survive, hidden in jungle until 1838 (dot: lost and found)
 id: "0024"
 slug: khajuraho-85
-status: draft
+status: ready
 upload_title: "85 Temples Were Built Here. Only About 22 Survived"
 voice: am_michael
 speed: 1.16
@@ -18,12 +18,18 @@ photos_wanted:
   carving: {q: "Khajuraho temple sculpture wall", need: "a dense wall of carved figures (not explicit), close"}
   old: {q: "Khajuraho 19th century photograph", need: "an old photo of a Khajuraho temple, overgrown or 1800s"}
 
+photos:
+  kandariya: "File:Kandariya Mahadeva temple khajuraho 10.jpg"
+  group: "File:Western Group of Temples Khajuraho.jpg"
+  carving: "File:Khajuraho India, Lakshman Temple, Sculpture 04.JPG"
+  old: "File:Mahadeo Temple, Kandaria 1882.jpg"
+
 claims:
   - {id: c1, status: estimate, text: "About 85 temples were built at Khajuraho by the Chandela dynasty, c. 950-1050 CE (most; some earlier).", sources: ["https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments", "https://www.historyhit.com/locations/khajuraho/"]}
   - {id: c2, status: estimate, text: "Only about 22-25 temples survive (History Hit and India's Ministry of Culture: 22; Wikipedia: about 25).", sources: ["https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments", "https://www.historyhit.com/locations/khajuraho/"]}
   - {id: c3, status: fact, text: "The site was overgrown by jungle until T. S. Burt, a British officer, reported it in 1838.", sources: ["https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments", "https://www.historyhit.com/locations/khajuraho/"]}
   - {id: c4, status: fact, text: "Kandariya Mahadeva, the largest surviving temple, c. 1025-1050, about 31 m tall.", sources: ["https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple", "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
