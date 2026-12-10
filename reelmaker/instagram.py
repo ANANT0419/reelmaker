@@ -115,7 +115,9 @@ def due(now: datetime | None = None) -> list[tuple[str, datetime]]:
     now = now or datetime.now(timezone.utc)
     if not slot_open(now):
         return []
-    return sorted([r for r in waiting() if r[1] <= now], key=lambda r: (-views_per_hour(r[0]), r[1], r[0]))
+    # trend specials first (date-tied; they have no YouTube track record yet), then best YouTube performer
+    return sorted([r for r in waiting() if r[1] <= now],
+                  key=lambda r: (not posting.upload_log(r[0]).get("youtube", {}).get("special"), -views_per_hour(r[0]), r[1], r[0]))
 
 
 def views_per_hour(eid: str) -> float:
