@@ -17,8 +17,14 @@ photos_wanted:
   temple: {q: "Prambanan temple", need: "the Prambanan temple towers, wide"}
   shiva: {q: "Candi Shiva Prambanan", need: "the tall central Shiva temple at Prambanan"}
   relief: {q: "Prambanan Ramayana relief", need: "a Ramayana bas-relief panel on the Prambanan balustrade"}
-  sita: {q: "Prambanan relief Sita abduction Ravana", need: "the Prambanan relief of Ravana abducting Sita (or another clear Ramayana panel)"}
+  sita: {q: "Prambanan Ramayana relief", need: "a clear Ramayana relief panel on the balustrade of Prambanan's Shiva temple (figures in a story scene), sharp and at least 2000 px"}
   ballet: {q: "Ramayana ballet Prambanan", need: "the Ramayana ballet performed with Prambanan lit up behind"}
+
+photos:
+  shiva: "File:Shiva Temple of Prambanan in Java Indonesia.jpg"
+  ballet: "File:Prambanan Ramayana ballet (6807460364).jpg"
+  temple: "File:Yogyakarta Indonesia Prambanan-temple-complex-02.jpg"
+  relief: "File:Rama, from Candi Prambanan 1087.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Prambanan is linked to the Shivagrha inscription, which records a Shiva temple inaugurated on 12 November 856.", sources: ["https://en.wikipedia.org/wiki/Prambanan", "https://ejournal.brin.go.id/berkalaarkeologi/article/download/4213/3028/12511"]}

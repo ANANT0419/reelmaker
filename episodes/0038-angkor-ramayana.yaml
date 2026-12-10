@@ -14,11 +14,17 @@ description: |
   Part 1 of "The Ramayana in stone". Where else do you think the Ramayana travelled? 👇
 
 photos_wanted:
-  temple: {q: "Angkor Wat west facade towers", need: "Angkor Wat's five towers from the west, wide"}
+  temple: {q: "Angkor Wat sunrise", need: "the classic front view of Angkor Wat: its towers seen across the reflecting pool or from the causeway (not a side gallery)"}
   gallery: {q: "Angkor Wat bas-relief gallery", need: "the long roofed bas-relief gallery of Angkor Wat"}
   lanka: {q: "Angkor Wat Battle of Lanka relief", need: "the Battle of Lanka bas-relief (monkeys and demons fighting)"}
   rama: {q: "Angkor Wat Battle of Lanka Rama relief detail", need: "close-up of the Battle of Lanka relief: Rama, monkeys or ten-headed Ravana"}
   flag: {q: "Flag of Cambodia", need: "the Cambodian flag with Angkor Wat on it (the flag file or a flag flying)"}
+
+photos:
+  gallery: "File:The outer gallery bas-relifs - Angkor Wat (6201893667).jpg"
+  lanka: "File:Angkor Wat-West-Galerie-Lanka-28-2007-gje.jpg"
+  rama: "File:Angkor Wat-West-Galerie-Lanka-22-2007-gje.jpg"
+  flag: "File:Flag of Cambodia (16-9).png"
 
 claims:
   - {id: c1, status: fact, text: "Angkor Wat is listed by Guinness World Records as the largest religious structure in the world.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.guinnessworldrecords.com/world-records/largest-religious-structure"]}

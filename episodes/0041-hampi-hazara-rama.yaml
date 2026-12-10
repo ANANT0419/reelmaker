@@ -20,6 +20,13 @@ photos_wanted:
   landscape: {q: "Hampi boulders Tungabhadra landscape", need: "the boulder-strewn Hampi landscape with the Tungabhadra river"}
   hanuman: {q: "Hampi Hanuman relief", need: "a Hanuman carving at Hampi"}
 
+photos:
+  temple: "File:Hazarama temple, Hampi.jpg"
+  friezes: "File:HAZARARAMA TEMPLE-Dr. Murali Mohan Gurram (23).jpg"
+  procession: "File:15th century Hazara Rama temple outer wall with Maha Ramanavami procession, Hampi Hindu monuments Karnataka 2.jpg"
+  landscape: "File:Hampi, India, Rocky landscape of Hampi, Granite rocks of Matanga Hill.jpg"
+  hanuman: "File:Hampi - Uddana Veerabhadra Temple - Hanuman - 2.jpg"
+
 claims:
   - {id: c1, status: tradition, text: "The name Hazara Rama is popularly read as 'a thousand Ramas', after the many carvings of Rama on its walls.", sources: ["https://karnatakatourism.org/en/attractions/hazara-rama-temple", "https://vgopalan.myportfolio.com/hazara-ramachandra-temple"]}
   - {id: c2, status: fact, text: "The temple (Ramachandra temple in inscriptions) is dated to the early 15th century, built by a Vijayanagara king: Wikipedia (Fritz & Michell) attributes it to Devaraya I, Karnataka Tourism to Devaraya II.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
