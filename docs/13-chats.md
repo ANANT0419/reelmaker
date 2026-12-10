@@ -30,4 +30,5 @@ The lead chat does not do module work. When the owner brings a task there, the l
 - **Reelmaker: Instagram** (session_01JivD56La7cLyn61TxRX5jw): Instagram Reels posting at the slot times; owner does the Meta login.
 - **YouTube access and stats** (`reelmaker/stats.py`, `stats.yml`, the full-scope login): owned by the growth chat from now on.
 - **Reelmaker: growth & algorithm study** (session_01JivD56ZLpZkTsunwhvnjb2): how Shorts/Reels ranking works, niche numbers, next-batch advice in docs/15-growth.md.
+- **Reelmaker: trends & specials** (session_01JivD54o13EAAsKtiUDkfaD): trend radar (`reelmaker/trends.py`, `trends.yml`, `status/trends.json`), special batches of 4-5 on `render/trend-<slug>` after the owner's yes, special posting slots (`docs/16-trends.md`).
 New chats: start them in the cloud with the repo selected.

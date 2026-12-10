@@ -1,0 +1,55 @@
+# Trend radar inputs (reelmaker/trends.py, docs/16-trends.md). Owned by the trend chat.
+# topics: what our niche can own. A signal from any source counts for a topic when one of its keywords
+#   appears in the page/trend/video title (case-insensitive). `wiki` = English Wikipedia articles to
+#   watch for spikes. `youtube` = one search per run (keep the total small: every query costs requests).
+# events: dated festivals and anniversaries. `peak_last_year` = highest English-Wikipedia views/day of
+#   the main article around last year's date (checked Dec 10, 2026 with the Wikimedia pageviews API);
+#   it is our "expected demand" number. Dates: Drik Panchang via the sources noted; regional dates differ.
+
+# Keywords match whole words (plural -s allowed); a trailing * makes a prefix (archaeolog* = archaeology, archaeologists).
+niche_keywords: [temple, mandir, shrine, cave, stepwell, pyramid, tomb, mummy, pharaoh, archaeolog*, excavat*,
+  ancient, inscription, manuscript, relic, idol, deity, shiva, vishnu, krishna, rama, ramayana, ganesh, buddha,
+  buddhis*, jain, gurdwara, sikh, church, cathedral, mosque, monastery, pilgrim, kumbh, mela, unesco,
+  heritage, fort, palace, ruins, solstice, equinox, eclipse, sanskrit, vedic, harappa, indus, gita]
+
+topics:
+  - id: solstice
+    name: Winter solstice and sun-aligned monuments
+    keywords: [solstice, newgrange, stonehenge, chankillo, sun-aligned, sunrise alignment]
+    wiki: [Winter_solstice, Newgrange, Stonehenge]
+    youtube: winter solstice ancient monument
+  - id: vaikuntha-ekadashi
+    name: Vaikuntha Ekadashi and Gita Jayanti
+    keywords: [vaikuntha, vaikunta, mukkoti, gita jayanti, srirangam, vaikunta dwaram, paramapada]
+    wiki: [Vaikuntha_Ekadashi, "Ranganathaswamy_Temple,_Srirangam"]
+    youtube: vaikunta ekadasi
+  - id: arudra
+    name: Arudra Darshan, Nataraja of Chidambaram
+    keywords: [arudra, thiruvathira, nataraja, chidambaram]
+    wiki: [Thiruvathira, Nataraja]
+  - id: sankranti
+    name: Makar Sankranti and Pongal
+    keywords: [sankranti, pongal, uttarayan, lohri, magh mela]
+    wiki: [Makar_Sankranti, Pongal_(festival)]
+  - id: christmas-history
+    name: Christmas history
+    keywords: [christmas, nativity]
+    wiki: [Christmas]
+  - id: archaeology-news
+    name: Archaeology and heritage news
+    keywords: [archaeolog*, excavat*, unearthed, ancient temple, inscription found, discovered tomb]
+    wiki: [Göbekli_Tepe, Hagia_Sophia, Angkor_Wat, "Kailasa_temple,_Ellora"]
+    youtube: archaeologists discover ancient temple
+
+events:
+  - {id: vaikuntha-ekadashi, date: 2026-12-20, name: "Vaikuntha Ekadashi + Gita Jayanti", peak_last_year: 33233,
+     note: "Drik Panchang via LatestLY; some calendars give Dec 19 (Smarta). Tirumala Vaikunta Dwaram open 10 days."}
+  - {id: solstice, date: 2026-12-21, name: "Winter solstice (20:50 UTC)", peak_last_year: 72271,
+     note: "Newgrange peaked 4,489/day and Stonehenge 10,424/day on Dec 21, 2025."}
+  - {id: arudra, date: 2026-12-24, name: "Arudra Darshan (Chidambaram)", peak_last_year: 5291,
+     note: "Prokerala and Drik Panchang; the Jan 3 date seen online was the 2025-26 season."}
+  - {id: christmas-history, date: 2026-12-25, name: "Christmas", peak_last_year: 94674, note: "outside our core niche; only a history angle"}
+  - {id: sankranti, date: 2027-01-15, name: "Makar Sankranti + Thai Pongal", peak_last_year: 110609,
+     note: "Drik Panchang: Jan 15 in India (Sankranti moment 21:14 IST Jan 14); Jan 14 abroad."}
+  - {id: guru-gobind-singh, date: 2027-01-15, name: "Guru Gobind Singh Prakash Purab", peak_last_year: 14171,
+     note: "lunar date per Astrosage; Nanakshahi calendar Jan 5"}

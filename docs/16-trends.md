@@ -1,0 +1,59 @@
+# Trends and specials (trend chat, from Dec 10, 2026)
+
+Owner: "A branch that studies the trends we focus on. If a trend is very high in numbers, we go outside the
+schedule: the regular schedule keeps running, but we make 4-5 special Shorts on that trend, in our own
+version, and post them."
+
+## 1. Trend radar
+`reelmaker/trends.py`, run by `.github/workflows/trends.yml` every 6 h (05:53 11:53 17:53 23:53 IST, about
+1 min on GitHub). Inputs: `research/trends.yaml` (topics, keywords, festival calendar). Output:
+`status/trends.json` (written only when the fired/hot list changes, or daily). Free sources, no logins:
+
+| Source | What we read | Cost |
+|---|---|---|
+| Calendar | `research/trends.yaml` events: festivals and dates, each with last year's Wikipedia peak | none |
+| Wikipedia | per-article daily views for the watch list (30-day median vs yesterday), and the daily top-1000 list | ~15 calls |
+| Google Trends | public daily trending RSS, India and US | 2 calls |
+| YouTube | `yt-dlp` search (this week) per topic, then the 4 most-viewed results' metadata | ~10 calls |
+| Reddit | not used: it now redirects unauthenticated JSON to a login | |
+
+**"Very high in numbers" = the topic fires** when one of these holds:
+- **Planned:** a calendar date 3–14 days away whose main article peaked at **20,000+ English-Wikipedia views/day** around last year's date.
+- **Breaking:** **two independent hot signals** on the same topic in one run, or one extreme signal:
+  - Wikipedia: yesterday ≥ **5×** the 30-day median and ≥ **20,000** views (extreme: 10× and 100,000);
+  - Wikipedia top list: a niche article with ≥ **50,000** views yesterday;
+  - Google Trends: ≥ **20,000** searches (extreme: 100,000+);
+  - YouTube: a video under 72 h old with ≥ **5,000 views/hour** and views ≥ **3×** its channel's subscribers.
+
+A firing topic opens one GitHub issue labelled `trend` (the owner gets a notification). Nothing is built.
+Keywords match whole words (so "rama" is not "Obama"); `archaeolog*` is a prefix.
+
+Run by hand: `python -m reelmaker.trends` (or `--no-youtube`). Wikimedia rate-limits shared cloud IPs now
+and then; the code retries, and a failing source is listed in `source_errors`.
+
+## 2. Specials flow
+1. Radar fires (or a chat spots something). The trend chat checks the numbers and writes **4–5 angles**.
+2. **Owner says yes** (always, for now; after a few batches, ask whether to make it automatic).
+3. Research like any batch (`docs/09-research-method.md`): every line a sourced claim, original angle, never a copy of another video. **No** exploiting tragedies or deaths, **no** religious mockery, **no** communal angles.
+4. Episodes get `special: true` at the top level of the YAML (and optionally `special_at: "<UTC ISO>"`). Build on `render/trend-<slug>` (the owner's Mac builds, as in `docs/14-continuous.md`), check every sheet, tick `checks:`, set `status: ready`, merge to `main`.
+5. Log the batch in the ledger in `docs/14-continuous.md`.
+
+## 3. Posting outside the schedule
+`reelmaker/posting.py` + `reelmaker/upload.py` (tests: `python -m unittest discover tests`):
+- A special goes public in its **own slots**: `special_slots_ist` in `config/pipeline.json`, default the **midpoints between regular slots** (with 00/06/12/18 IST: **03:00 09:00 15:00 21:00 IST**), one per slot, in order. Or at its `special_at` time, if that is 20+ min away, free, and not within 45 min of a regular slot.
+- It is recorded as `youtube.special: true` in `episodes/uploads/<id>.json`.
+- The regular queue ignores specials: `next_slot` and `scheduled_ahead` (the buffer, `buffer_max`) count regular reels only. So specials never move, delay or crowd out a regular reel.
+- A due special uploads first, even when the regular buffer is full. `paused: true` and a hold in the dashboard (`approved: false`) stop specials too.
+- `produce.yml` chaining is unchanged (`posting next` returns specials). Instagram posts at the YouTube public time (`posting.slot_time`), so specials reach Instagram at their own slot; its 60-min minimum gap is below the 3-h spacing.
+
+## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
+- A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.
+- In Schedule/Production, mark reels with `youtube.special` (upload log) or `special: true` (YAML) as **Special**, and leave them out of the regular projection: the "likely slots" model in `studio/index.html` uses every scheduled reel's time; it should use only non-special ones (same rule as `posting.next_slot`).
+- Optional later: `special_slots_ist` in the Controls card.
+
+## Candidates log
+| Date | Topic | Numbers | Owner decision |
+|---|---|---|---|
+| Dec 10 | Winter solstice monuments (Dec 21) | en-Wiki "Winter solstice" peaked 72,271/day on Dec 21, 2025 (32× its base); Stonehenge 10,424, Newgrange 4,489 | proposed |
+| Dec 10 | Vaikuntha Ekadashi / Srirangam (Dec 20) | en-Wiki peak 33,233/day on Dec 30, 2025 (186× base); YouTube: Tirumala "record registrations" videos at 10–24k views in days | proposed |
+| Dec 10 | Ramayana film (out Nov 5) → the Ramayana in stone across Asia | "Ramayana (2026 film)" still #10 on en-Wiki in week 5 (125,585 views in a day); box office past ₹1,700 crore (Outlook, day 19) | proposed |

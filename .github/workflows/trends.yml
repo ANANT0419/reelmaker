@@ -1,0 +1,45 @@
+# Trend radar (reelmaker/trends.py, docs/16-trends.md), every 6 h (~1-2 min, free sources only).
+# Writes status/trends.json (contents API, only when fire/hot change or daily) for the dashboard and the
+# trend chat. A topic that newly reaches "fire" opens one GitHub issue labelled "trend" (notifies the owner).
+# Nothing here researches or posts: the trend chat proposes 4-5 angles and waits for the owner's yes.
+name: trends
+on:
+  schedule: [{cron: "23 0,6,12,18 * * *"}]   # 05:53 11:53 17:53 23:53 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, sparse-checkout: "reelmaker\nresearch/trends.yaml\nstatus", sparse-checkout-cone-mode: false}
+      - run: pip install -q pyyaml yt-dlp
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m reelmaker.trends | tee report.txt
+          python3 -m reelmaker.trends publish "$GITHUB_REPOSITORY" || true
+          R="repos/${GITHUB_REPOSITORY}"
+          gh api "$R/labels" -f name=trend -f color=fbca04 >/dev/null 2>&1 || true
+          python3 - <<'EOF' > fire.tsv
+          import json
+          r = json.load(open("status/trends.json"))
+          for t in r["topics"]:
+              if t["state"] == "fire":
+                  print(f"Trend: {t['name']} ({r['at'][:7]})\t{t['why']}")
+          EOF
+          while IFS=$'\t' read -r title why; do
+            [ -n "$title" ] || continue
+            have=$(gh api "$R/issues?labels=trend&state=all&per_page=100" --jq "[.[] | select(.title == \"$title\")] | length")
+            if [ "$have" = "0" ]; then
+              gh api "$R/issues" -f title="$title" -f "labels[]=trend" -f body="The trend radar says this topic is worth a special batch ($why).
+
+          $(cat report.txt)
+
+          Next: the trend chat researches 4-5 angles and asks the owner before anything is built (docs/16-trends.md)." >/dev/null
+              echo "opened issue: $title"
+            fi
+          done < fire.tsv

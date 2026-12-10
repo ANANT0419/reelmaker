@@ -34,8 +34,15 @@ Pausing: the owner can say "pause" to any chat (it disables the scheduled task),
 | Temples 4 | `render/temples4` | 0029–0032 | building (tick 2026-12-10 02:19Z) | photos picked for 0030-0032 (every sheet looked at); 0029 re-scouting: no candidate showed the langar itself (only the temple), new queries name the Amritsar langar. Weak spots: 0032 has no close-up of the crown (uses the upper stupa); 0030 exterior is a wide 2030-px-tall shot; 0031 "one of the biggest" (largest disputed) |
 | Temples 5 | `render/temples5` | 0033–0037 | building (tick 2026-12-10 03:07Z) | photos picked (every sheet looked at; 0034's "cliff" candidates were all wrong places, used a Commons Ellora cliff). Watch: 0033 "under the wheels" is labelled a traveller's tale; 0035 counts vary (2,200–2,300) |
 
+### Special batches (trend chat, `docs/16-trends.md`)
+Trend specials run beside the regular batches: episodes with `special: true`, built on `render/trend-<slug>`, public at the midpoints between regular slots (03:00 09:00 15:00 21:00 IST). They don't count against the buffer and aren't paused by `research_new_batches: false`. Ticks treat a `render/trend-*` batch like any other at *building* (look at every sheet), but **never start one**: only the trend chat does, after the owner's yes.
+
+| Special batch | Branch | Episodes | Trend (numbers) | Stage |
+|---|---|---|---|---|
+| (none yet) | | | | |
+
 ## How the tick is wired (fixed Dec 10)
 The scheduled task "reelmaker pipeline tick" (`trig_01JXyzphdzn9u46RBhGo9KxP`, hourly at :05) sends "tick" into one standing session, "Reelmaker: pipeline ticks (24/7)" (`session_01JivD544Cp1m92G9icir1rU`), which has the repo attached. Do **not** set it up as "new session on each fire": those sessions start without repo access and fail in 30 s (that is what failed every hour on the night of Dec 9; the old task `trig_01HPh95U3KXK9aPNmyVLzwdn` is disabled). If the standing session is ever archived, create a new one with the repo as its source and point a new task at it.
 
 ## Settings the owner/dashboard can change
-`config/pipeline.json`: `youtube_slots_ist` (public times, India time; since Dec 10: 00:00 06:00 12:00 18:00 = 4 a day, 6 h apart), `buffer_min`/`buffer_max` (reels kept scheduled ahead), `paused` (true = upload nothing new; already-scheduled reels still go public; also stops Instagram posts), `instagram_since` (null = Instagram off), `watchdog_stale_hours`. A push to it starts an upload check at once.
+`config/pipeline.json`: `youtube_slots_ist` (public times, India time; since Dec 10: 00:00 06:00 12:00 18:00 = 4 a day, 6 h apart), `buffer_min`/`buffer_max` (reels kept scheduled ahead), `paused` (true = upload nothing new; already-scheduled reels still go public; also stops Instagram posts), `instagram_since` (null = Instagram off), `watchdog_stale_hours`. `special_slots_ist` (optional; public times for trend specials, default the midpoints between `youtube_slots_ist`). A push to it starts an upload check at once.

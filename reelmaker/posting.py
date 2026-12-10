@@ -11,6 +11,11 @@ The Studio dashboard writes one file per episode, episodes/settings/<id>.json. T
     "title": "...", "caption": "...", "hashtags": ["#a", "#b"]   # optional overrides of the upload text
   }
 
+Specials (trend chat, docs/16-trends.md): an episode YAML with top-level `special: true` is a trend reel.
+It goes public in its own slots (config special_slots_ist, default the midpoints between regular slots,
+or the YAML's `special_at` time), never moves or delays the regular queue and never counts against its
+buffer (BUFFER_MAX). The upload log records it as youtube.special = true.
+
   python -m reelmaker.posting next      print the next due episode path (empty if none)
   python -m reelmaker.posting list      show the queue with each episode's state
 """
@@ -73,6 +78,24 @@ def is_ready(path: Path) -> bool:
     return re.search(r"^status:\s*ready\b", path.read_text(), re.M) is not None
 
 
+def is_special(path: Path) -> bool:
+    """`special: true` at the top level of the YAML: a trend special (docs/16-trends.md)."""
+    return re.search(r"^special:\s*true\b", path.read_text(), re.M) is not None
+
+
+def special_at(path: Path) -> datetime | None:
+    """Optional explicit public time for a special (`special_at: "2026-12-20T03:30:00Z"`); naive = UTC."""
+    m = re.search(r"^special_at:\s*[\"']?([0-9T:\-+.Z ]+?)[\"']?\s*$", path.read_text(), re.M)
+    if not m:
+        return None
+    try:
+        t = datetime.fromisoformat(m.group(1).strip().replace("Z", "+00:00"))
+    except ValueError:
+        print(f"warning: bad special_at in {path.name}; using the next special slot", file=sys.stderr)
+        return None
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+
+
 def published() -> set[str]:
     return set(json.loads(PUBLISHED.read_text())) if PUBLISHED.exists() else set()
 
@@ -99,6 +122,7 @@ def queue(now: datetime | None = None) -> list[tuple[Path, dict, str]]:
         rows.append((p, s, state))
     far = datetime.max.replace(tzinfo=timezone.utc)
     rows.sort(key=lambda r: (publish_time(r[1]) or datetime.min.replace(tzinfo=timezone.utc), r[0].name) if r[2] != "held" else (far, r[0].name))
+    rows.sort(key=lambda r: not (r[2] == "due" and is_special(r[0])))   # stable: due specials first (speed matters)
     return rows
 
 
@@ -106,6 +130,7 @@ def queue(now: datetime | None = None) -> list[tuple[Path, dict, str]]:
 # Owner, Dec 10: 4 morning + 4 evening, 75 min apart, India time; keep 10-15 reels scheduled ahead.
 CONFIG = ROOT / "config" / "pipeline.json"
 _DEFAULT = {"youtube_slots_ist": ["07:00", "08:15", "09:30", "10:45", "18:00", "19:15", "20:30", "21:45"],
+            "special_slots_ist": None,   # None = the midpoints between regular slots (trend specials)
             "buffer_min": 10, "buffer_max": 15, "paused": False,
             "instagram_since": None}   # ISO time: reels whose YouTube slot is on/after it also go to Instagram
 
@@ -118,11 +143,26 @@ def config() -> dict:
         print(f"warning: {CONFIG.name} unreadable ({e}); using defaults", file=sys.stderr)
     slots = [s for s in c["youtube_slots_ist"] if re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(s))]
     c["youtube_slots_ist"] = sorted(set(slots)) or _DEFAULT["youtube_slots_ist"]
+    sp = [s for s in (c.get("special_slots_ist") or []) if re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(s))]
+    c["special_slots_ist"] = sorted(set(sp) - set(c["youtube_slots_ist"])) or midpoints(c["youtube_slots_ist"])
     return c
+
+
+def midpoints(slots: list[str]) -> list[str]:
+    """The times halfway between consecutive regular slots (wrapping past midnight), e.g. 6-hourly
+    00/06/12/18 -> 03/09/15/21. Specials go here so they never sit on top of a regular reel."""
+    mins = sorted(int(h) * 60 + int(m) for h, m in (x.split(":") for x in slots))
+    out = []
+    for i, a in enumerate(mins):
+        b = mins[(i + 1) % len(mins)] + (1440 if i + 1 == len(mins) else 0)
+        mid = (a + (b - a) // 2) % 1440
+        out.append(f"{mid // 60:02d}:{mid % 60:02d}")
+    return sorted(set(out) - set(slots))
 
 
 _C = config()
 SLOTS_IST = _C["youtube_slots_ist"]
+SPECIAL_SLOTS_IST = _C["special_slots_ist"]
 BUFFER_MAX = int(_C["buffer_max"])
 BUFFER_MIN = int(_C["buffer_min"])    # below this, the pipeline tick should be making more
 PAUSED = bool(_C["paused"])           # true = upload nothing new (already-scheduled reels still go public)
@@ -130,17 +170,20 @@ IST = timezone(timedelta(hours=5, minutes=30))
 UPLOADS = EPISODES / "uploads"
 
 
-def scheduled_times() -> list[datetime]:
+def scheduled_times(special: bool | None = False) -> list[datetime]:
+    """Public times recorded in the upload logs. special=False: regular reels only (the default, so the
+    regular queue never sees specials); True: specials only; None: all."""
     out = []
     for f in UPLOADS.glob("*.json"):
-        at = (json.loads(f.read_text()).get("youtube") or {}).get("publish_at")
-        if at:
+        yt = json.loads(f.read_text()).get("youtube") or {}
+        at = yt.get("publish_at")
+        if at and (special is None or bool(yt.get("special")) == special):
             out.append(datetime.fromisoformat(at.replace("Z", "+00:00")))
     return out
 
 
 def scheduled_ahead(now: datetime | None = None) -> int:
-    """How many uploaded reels are still waiting for their public time."""
+    """How many uploaded regular reels are still waiting for their public time (specials don't count)."""
     now = now or datetime.now(timezone.utc)
     return sum(1 for t in scheduled_times() if t > now)
 
@@ -195,13 +238,48 @@ def next_slot(now: datetime | None = None) -> datetime:
     raise RuntimeError("no slot in 30 days")
 
 
+def near_regular(t: datetime, gap: timedelta = timedelta(minutes=45)) -> bool:
+    """True if t is within `gap` of a regular slot time (any day): an explicit special_at there would
+    crowd a regular reel, so it falls back to the next special slot."""
+    loc = t.astimezone(IST)
+    for d in (-1, 0, 1):
+        day = loc.date() + timedelta(days=d)
+        for hm in SLOTS_IST:
+            h, m = map(int, hm.split(":"))
+            if abs(datetime(day.year, day.month, day.day, h, m, tzinfo=IST) - t) < gap:
+                return True
+    return False
+
+
+def next_special_slot(now: datetime | None = None, at: datetime | None = None) -> datetime:
+    """Public time for a trend special: its explicit `at` if that is still 20+ min away and not taken by
+    another reel (regular or special), else the first special slot after now (+20 min) and the last
+    scheduled special, so specials go out in order, one per slot. Regular reels are not looked at
+    beyond that: special slots never coincide with regular ones."""
+    now = now or datetime.now(timezone.utc)
+    taken = set(scheduled_times(special=None))
+    if at and at > now + timedelta(minutes=20) and at not in taken and not near_regular(at):
+        return at
+    after = max([now + timedelta(minutes=20)] + scheduled_times(special=True))
+    day = after.astimezone(IST).date()
+    for d in range(30):
+        for hm in SPECIAL_SLOTS_IST:
+            h, m = map(int, hm.split(":"))
+            t = datetime(day.year, day.month, day.day, h, m, tzinfo=IST) + timedelta(days=d)
+            if t > after and t not in taken:
+                return t.astimezone(timezone.utc)
+    raise RuntimeError("no special slot in 30 days")
+
+
 def next_due(now: datetime | None = None) -> Path | None:
-    """The approved episode whose publish time passed longest ago (unscheduled ones first).
-    None while BUFFER_MAX reels are already scheduled on YouTube."""
-    if PAUSED or scheduled_ahead(now) >= BUFFER_MAX:
+    """The approved episode whose publish time passed longest ago (unscheduled ones first; due specials
+    before everything). Regular reels wait while BUFFER_MAX are already scheduled on YouTube; specials
+    don't (they have their own slots and don't count against the buffer)."""
+    if PAUSED:
         return None
+    full = scheduled_ahead(now) >= BUFFER_MAX
     for p, _, state in queue(now):
-        if state == "due":
+        if state == "due" and (not full or is_special(p)):
             return p
     return None
 
@@ -213,9 +291,10 @@ if __name__ == "__main__":
         print(p.relative_to(ROOT) if p else "")
     elif cmd == "buffer":
         print(f"{scheduled_ahead()} scheduled ahead (keep {BUFFER_MIN}-{BUFFER_MAX}); next slot {next_slot().astimezone(IST):%a %d %b %H:%M} IST"
-              + ("; PAUSED" if PAUSED else ""))
+              + f"; next special slot {next_special_slot().astimezone(IST):%a %d %b %H:%M} IST" + ("; PAUSED" if PAUSED else ""))
     elif cmd == "list":
         for p, s, state in queue():
-            print(f"{state:9} {p.name:32} {','.join(s['platforms']) or '-':18} {s['privacy']:8} {s.get('publish_at') or 'asap'}")
+            print(f"{state:9} {p.name:32} {','.join(s['platforms']) or '-':18} {s['privacy']:8} {s.get('publish_at') or 'asap'}"
+                  + ("  SPECIAL" if is_special(p) else ""))
     else:
         sys.exit(__doc__)
