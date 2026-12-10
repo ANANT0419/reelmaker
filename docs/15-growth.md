@@ -11,6 +11,40 @@ Sources are numbered [n] and listed at the end. The raw numbers are in `research
 
 ---
 
+## Strategy: what to do now (read this first)
+
+**The owner's theory:** "Because we upload so often (every 45–75 min), the feed only gets the most recent Short, so our Shorts compete with each other."
+
+**Answer: no, not in the Shorts feed.** Here is the evidence:
+- **official:** each Short is tested on its own, on "a set of people that may enjoy your video", mostly people who have never watched the channel [12][13]. There is "nothing in our systems" that triggers at 5 or 10 Shorts a day [13], and each video is judged on its own, not averaged with the channel [11]. Nothing official says one of a channel's Shorts pushes out another.
+- **measured, our own:**
+  - 0008 and 0017 went public in the same hour. Both reached ~1.2K (1,257 and 1,219).
+  - 0003 and 0004 went public in the same hour and got 320 and 1,369. That is a content difference, not crowding.
+  - 0015 and 0016 went public 35 min apart. Both picked up views within the hour (159 and 195).
+- **Subscribers' feeds:** with 116 subscribers, this is a tiny share of views either way. YouTube says even subscribers skip about 90% of a channel's uploads [12].
+
+**So what did go wrong with the 8 zero-view reels (0007, 0009, 0011, 0018–0022)?** Spacing doesn't explain it. 0007, 0009 and 0011 went public near 0005, 0008 and 0010, and those got views. Something per video kept them out of the feed: a restriction, a check, or how the scheduled publish happened. Only YouTube Studio can show which (§0). The new stats workflow will help once the token has full scope.
+
+**Spacing is still worth keeping, for three reasons:**
+- **Instagram:** a reel's first push goes to followers, so two reels at once split the same small audience (lore, but cheap to avoid).
+- **Clean data:** one reel per slot makes each 48-hour number readable.
+- **Bursts:** the zero-view reels came after the 16-upload day.
+
+**Do now:**
+1. **Leave today's schedule alone.** 0023 (09:30 IST) and 0024 (10:45 IST) are already going public, and 0026 at 18:00 IST is fine.
+2. **Check 0018 in YouTube Studio** (restrictions, Shown in feed) before deciding anything about the 8 zero-view reels. **Don't re-upload them:** a duplicate upload looks like reused content (lore, but avoid the risk).
+3. **Pace from tomorrow: 2 a day, at 12:00 and 18:00 IST** (two of the current slots; in `config/pipeline.json`, `youtube_slots_ist: ["12:00","18:00"]`, the owner's or the dashboard's change). Never two public within 3 hours. Batch 5 still has ~11 reels, about 5–6 days at this pace. Going back to 4 a day is fine once the zero-view cause is fixed; the algorithm doesn't punish it.
+4. **Order for the rest of batches 3–5.** Indian sites first, at 18:00 IST (Indian evening). World sites later, at 12:00.
+   - **18:00 slots:** 0025 Hampi, 0027 Ashoka lions, 0029 langar, 0033 Juggernaut, 0034 Ellora, 0030 Ranakpur, 0028 Mahabalipuram.
+   - **12:00 slots:** 0031 Tōdai-ji, 0032 Shwedagon, 0035 Bagan, 0036 Meteora, 0037 Petra.
+5. **Make next (batch 6, when the owner turns research back on):**
+   - mostly Indian temples, 35–50 s;
+   - formats: "Why…?" behind a living tradition, then-vs-now with a real old photo, a hidden detail circled;
+   - question titles;
+   - one test: ~25 s vs ~45 s, judged on views at 48 h ÷ the channel median.
+
+---
+
 ## 0. First: eight of our reels got zero views
 
 **measured** (public watch pages, Dec 10 03:57 UTC):
@@ -194,12 +228,12 @@ Aim for **35–50 s** for story reels: hook, evidence, legend, pivot, payoff, as
 
 ### Posting time and pace
 - **Time of day hardly matters on YouTube** [13, official]. For Instagram, the first hour reaches followers first, so prefer Indian waking hours: 06:00 IST is fine, 00:00 IST is the weakest (lore).
-- Suggested slots if we stay at 4 a day: **07:00, 12:00, 17:00, 21:00 IST**. If we go to 2 a day: **12:30 and 19:30 IST**.
+- Slots: **2 a day at 12:00 and 18:00 IST** (see Strategy at the top). If we go back to 4 a day, use 07:00, 12:00, 15:00 and 18:00 IST rather than 00:00 (Indian waking hours, for Instagram's follower-first push; lore).
 - **Pace.** Every 6 h (4 a day) is allowed and isn't penalised [13]. The evidence points to **fewer, deeper reels**:
   - per-post views peak at 2–4 a week [15];
   - our style reference wins at ~3 a week;
   - hits follow a power law, so one 100K reel beats twenty 1K reels.
-- **Recommendation:** finish batch 5 at the current pace once §0 is understood. Make batch 6 **2 a day, with more research and shots per reel**, and judge it after a week.
+- **Recommendation:** 2 a day from tomorrow (Strategy, at the top), at least 3 h apart. Make batch 6 with more research and shots per reel, and judge it after a week.
 
 ### One experiment per batch
 - **Batch 6: length.** Make half the reels ~25 s and half ~45 s, on similar topics, posted alternately.
@@ -219,12 +253,13 @@ Added to `research/leads-temples.md` under "Growth leads (Dec 10)". Leads only: 
 7. **Instagram caption builder:** keep at most 5 hashtags (posting code; a pipeline chat, not render).
 
 ## 8. Data tools and access
+- The lead chat built `reelmaker/stats.py` and `stats.yml` (`status/stats.json`; % viewed, shares, subscribers per reel). This chat will run them once the owner has re-authorised the token with the `youtube` and `yt-analytics.readonly` scopes (`docs/07-pipeline.md`, YouTube steps 1 and 4), and fold the numbers in here.
 - `research/growth/tools/` holds small scripts that read public Shorts pages (views, likes, age, title) for any channel or search. YouTube blocks yt-dlp from cloud IPs, so durations and full channel histories need a run from the Mac. One more permission was blocked: YouTube's internal "load more" API, so channel lists stop at the first page (~24–48 Shorts).
 - Re-run weekly and compare our reels' 48-h views with the batch median.
 
 ## 9. Decisions for the owner
 1. **The zero-view reels (§0).** Check 0018 in YouTube Studio (restrictions, Shown in feed). Hold new uploads until we know why, or keep posting?
-2. **Pace for batch 6.** Stay at 4 a day, or drop to 2 a day with longer (35–50 s), deeper reels?
+2. **Pace.** Go to 2 a day at 12:00 and 18:00 IST from tomorrow, with longer (35–50 s), deeper reels in batch 6, or stay at 4 a day?
 3. **Direction for batch 6.** Mostly Indian temples, with "Why…?" traditions and then-vs-now photos as the main formats? And may we rename the channel and hide the old unrelated videos?
 
 ---
