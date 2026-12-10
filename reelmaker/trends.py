@@ -209,13 +209,28 @@ def youtube(cfg: dict, now: datetime) -> list[dict]:
     return out
 
 
+IG_ERRORS: list[str] = []
+
+
 def _ig(path: str, **params) -> dict | None:
     import os
     tok, api = os.environ.get("IG_TOKEN"), (os.environ.get("IG_API") or "").rstrip("/")
     if not tok or "graph.facebook.com" not in api:
         return None
-    raw = get(f"{api}/{path}?" + urllib.parse.urlencode({**params, "access_token": tok}), tries=2)
-    return json.loads(raw) if raw else None
+    url = f"{api}/{path}?" + urllib.parse.urlencode({**params, "access_token": tok})
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:   # keep Meta's message (never the token) so the log says why
+        try:
+            msg = json.loads(e.read()).get("error", {}).get("message", "")
+        except ValueError:
+            msg = ""
+        IG_ERRORS.append(f"{path.split('/')[-1][:30]}: HTTP {e.code} {msg[:160]}")
+        return None
+    except (urllib.error.URLError, TimeoutError) as e:
+        IG_ERRORS.append(f"{path[:30]}: {e}")
+        return None
 
 
 def _age_h(ts: str, now: datetime) -> float:
@@ -228,7 +243,8 @@ def instagram(cfg: dict, now: datetime) -> list[dict]:
     ig = cfg.get("instagram") or {}
     uid = os.environ.get("IG_USER_ID")
     if not uid or _ig(uid, fields="id") is None:
-        return [{"source": "instagram", "level": "error", "note": "needs IG_TOKEN, IG_USER_ID and a graph.facebook.com IG_API"}]
+        return [{"source": "instagram", "level": "error",
+                 "note": "; ".join(IG_ERRORS) or "needs IG_TOKEN, IG_USER_ID and a graph.facebook.com IG_API"}]
     out, tag_hits, seen = [], {}, 0
     fields = "caption,like_count,comments_count,timestamp,media_type,permalink"
     for tag in ig.get("hashtags", []):
@@ -263,7 +279,7 @@ def instagram(cfg: dict, now: datetime) -> list[dict]:
                 out.append({"source": "instagram", "via": "@" + user, "topic": topic_of(cap, cfg, label=cap[:60]) or f"ig:@{user} {cap[:50]}",
                             "likes": likes, "x_median": round(likes / med, 1), "hours": round(_age_h(m["timestamp"], now)),
                             "url": m.get("permalink"), "caption": cap[:120], "level": "hot"})
-    out.append({"source": "instagram", "level": "info", "posts_seen": seen})
+    out.append({"source": "instagram", "level": "info", "posts_seen": seen, "errors": IG_ERRORS[:10]})
     patterns = sorted(((t, sorted(v)) for t, v in tag_hits.items() if len(v) >= 3), key=lambda x: -len(x[1]))
     if patterns:
         out.append({"source": "instagram", "level": "pattern", "patterns": [{"hashtag": t, "seen_in": v} for t, v in patterns[:15]]})
@@ -323,8 +339,10 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
     errors = sorted({s["source"] for s in signals if s["level"] == "error"})
     patterns = next((s["patterns"] for s in signals if s["level"] == "pattern"), [])
     ig_seen = next((s["posts_seen"] for s in signals if s["level"] == "info"), None)
+    ig_err = [s.get("note") for s in signals if s["source"] == "instagram" and s["level"] == "error" and s.get("note")]
+    ig_err += next((s.get("errors") or [] for s in signals if s["level"] == "info"), [])
     return {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fire": [t["topic"] for t in topics if t["state"] == "fire"],
-            "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns, "instagram_posts_seen": ig_seen,
+            "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns, "instagram_posts_seen": ig_seen, "instagram_errors": ig_err,
             "source_errors": errors,
             "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend "
                       "chat proposes it to the owner first. Nothing here starts a batch by itself."}
@@ -351,6 +369,8 @@ def summary(r: dict) -> str:
             elif s["source"] == "owner":
                 bits.append(f"owner tip '{s['tip'][:50]}'" + (f" {s['link']}" if s.get("link") else ""))
         lines.append(f"  {t['state']:5} {t['name']}: " + "; ".join(bits))
+    if r.get("instagram_errors"):
+        lines.append("  instagram errors: " + " | ".join(r["instagram_errors"][:5]))
     if r.get("patterns"):
         lines.append("  patterns (IG hashtags spreading across 3+ watched tags): "
                      + ", ".join("#" + p["hashtag"] for p in r["patterns"][:8]))
