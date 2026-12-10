@@ -1,0 +1,74 @@
+# Episode 0041: Hampi's Hazara Rama temple, the Vijayanagara kings' chapel covered in the Ramayana, in the land tradition calls Kishkindha (trend special: Ramayana in stone, 4/4)
+id: "0041"
+slug: hampi-hazara-rama
+status: draft
+special: true   # trend special (docs/16-trends.md)
+upload_title: "The Temple of a Thousand Ramas at Hampi"
+voice: am_michael
+speed: 1.16
+subject_words: [HAMPI, HAZARA, RAMA, RAMAYANA, VIJAYANAGARA, KISHKINDHA, HANUMAN]
+hashtags: ["#Hampi", "#HazaraRama", "#Ramayana", "#Vijayanagara", "#Karnataka", "#Shorts"]
+description: |
+  The Hazara Rama temple at Hampi, Karnataka, was built in the early 15th century by a Vijayanagara king (Devaraya I in Fritz & Michell; Karnataka Tourism says Devaraya II) as the royal family's own temple to Rama. Its walls carry panels of the Ramayana, and the name is popularly read as "a thousand Ramas". The outer walls show a royal festival procession in bands: elephants, horses, soldiers, dancers. Local tradition identifies the rocky country around Hampi with Kishkindha, the monkey kingdom of the Ramayana.
+
+  Part 4 of "The Ramayana in stone". Have you been to Hampi? 👇
+
+photos_wanted:
+  temple: {q: "Hazara Rama temple Hampi", need: "the Hazara Rama temple at Hampi, exterior"}
+  friezes: {q: "Hazara Rama temple Ramayana friezes", need: "rows of carved Ramayana friezes on the Hazara Rama temple wall, close"}
+  procession: {q: "Hazara Rama temple wall reliefs procession elephants", need: "the carved enclosure wall with rows of elephants/horses/dancers"}
+  landscape: {q: "Hampi boulders Tungabhadra landscape", need: "the boulder-strewn Hampi landscape with the Tungabhadra river"}
+  hanuman: {q: "Hampi Hanuman relief", need: "a Hanuman carving at Hampi"}
+
+claims:
+  - {id: c1, status: tradition, text: "The name Hazara Rama is popularly read as 'a thousand Ramas', after the many carvings of Rama on its walls.", sources: ["https://karnatakatourism.org/en/attractions/hazara-rama-temple", "https://vgopalan.myportfolio.com/hazara-ramachandra-temple"]}
+  - {id: c2, status: fact, text: "The temple (Ramachandra temple in inscriptions) is dated to the early 15th century, built by a Vijayanagara king: Wikipedia (Fritz & Michell) attributes it to Devaraya I, Karnataka Tourism to Devaraya II.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
+  - {id: c3, status: fact, text: "It was the royal family's own temple (ceremonial/private temple of the Vijayanagara kings), in the royal centre of Hampi.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
+  - {id: c4, status: fact, text: "Its walls carry panels of the Ramayana; the outer walls show festival processions in parallel bands: elephants, horses, soldiers, dancers and musicians.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
+  - {id: c5, status: tradition, text: "Local tradition identifies the area around Hampi and Anegundi with Kishkindha, the monkey kingdom of the Ramayana (scholars disagree).", sources: ["https://en.wikipedia.org/wiki/Kishkindha", "https://www.deccanherald.com/features/journeying-through-the-lands-of-ramayana-1001425.html"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "This temple's name is often read as, a thousand Ramas. Look at the walls, and you'll see why."
+    claims: [c1]
+    template: photo
+    image: friezes
+    top: {kicker: "HAZARA RAMA", head: "A THOUSAND RAMAS", color: subject}
+    move: push_in
+    hits: [{at: THOUSAND, fx: boom}, {at: WALLS, fx: thud}]
+  - id: where
+    say: "It's in Hampi, the ruined capital of the Vijayanagara kings."
+    claims: [c2]
+    template: map_zoom
+    map: {lat: 15.3385, lon: 76.4612, label: "HAMPI", pins: [[12.9716, 77.5946, "BENGALURU"], [17.3850, 78.4867, "HYDERABAD"]]}
+    top: {kicker: "KARNATAKA", head: "HAMPI", color: subject}
+  - id: chapel
+    say: "Built in the early fourteen hundreds, it was the royal family's own temple."
+    claims: [c2, c3]
+    template: photo
+    image: temple
+    top: {kicker: "EARLY 1400s", head: "THE KINGS' TEMPLE", color: sacred}
+    hits: [{at: ROYAL, fx: thud}]
+  - id: tiers
+    say: "Its walls tell the Ramayana, panel by panel. And outside, bands of elephants, horses and dancers march in a royal festival."
+    claims: [c4]
+    template: photo
+    image: procession
+    top: {kicker: "BAND AFTER BAND", head: "IN STONE", color: emph}
+    hits: [{at: PANEL, fx: tick}, {at: ELEPHANTS, fx: thud}, {at: DANCERS, fx: whoosh}]
+  - id: kishkindha
+    say: "Here's the twist. Local tradition says these boulder hills are Kishkindha, Hanuman's monkey kingdom from the same story."
+    claims: [c5]
+    template: photo
+    image: landscape
+    top: {kicker: "LOCAL TRADITION", head: "KISHKINDHA", color: pivot}
+    move: push_in
+    hits: [{at: TWIST, fx: whoosh}, {at: KISHKINDHA, fx: boom}]
+  - id: question
+    say: "Have you been to Hampi?"
+    claims: [c5]
+    template: end_question
+    image: hanuman
+    top: {kicker: "HAVE YOU BEEN", head: "TO HAMPI?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

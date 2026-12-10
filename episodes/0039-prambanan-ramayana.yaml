@@ -1,0 +1,80 @@
+# Episode 0039: Prambanan (Java, 856 CE) wraps its Shiva temple in the Ramayana, and it is still danced there (trend special: Ramayana in stone, 2/4)
+id: "0039"
+slug: prambanan-ramayana
+status: draft
+special: true   # trend special (docs/16-trends.md)
+upload_title: "A 1,100-Year-Old Temple in Java Tells the Ramayana in Stone"
+voice: am_michael
+speed: 1.16
+subject_words: [PRAMBANAN, JAVA, SHIVA, BRAHMA, RAMAYANA, SITA, INDONESIA]
+hashtags: ["#Prambanan", "#Ramayana", "#Indonesia", "#Java", "#History", "#Shorts"]
+description: |
+  Prambanan, near Yogyakarta in Java, is a 9th-century Hindu temple compound. It is linked to the Shivagrha inscription, which records a Shiva temple inaugurated on 12 November 856. Reliefs of the Ramayana run along the inner balustrade of the Shiva temple and continue on the Brahma temple; they follow the Javanese telling (the Kakawin Ramayana) rather than the Sanskrit text. Since 1961 the Ramayana Ballet has been staged on an open-air stage with the temples as its backdrop (indoors in the rainy season).
+
+  Part 2 of "The Ramayana in stone". Would you watch it here? 👇
+
+photos_wanted:
+  temple: {q: "Prambanan temple", need: "the Prambanan temple towers, wide"}
+  shiva: {q: "Candi Shiva Prambanan", need: "the tall central Shiva temple at Prambanan"}
+  relief: {q: "Prambanan Ramayana relief", need: "a Ramayana bas-relief panel on the Prambanan balustrade"}
+  sita: {q: "Prambanan relief Sita abduction Ravana", need: "the Prambanan relief of Ravana abducting Sita (or another clear Ramayana panel)"}
+  ballet: {q: "Ramayana ballet Prambanan", need: "the Ramayana ballet performed with Prambanan lit up behind"}
+
+claims:
+  - {id: c1, status: fact, text: "Prambanan is linked to the Shivagrha inscription, which records a Shiva temple inaugurated on 12 November 856.", sources: ["https://en.wikipedia.org/wiki/Prambanan", "https://ejournal.brin.go.id/berkalaarkeologi/article/download/4213/3028/12511"]}
+  - {id: c2, status: fact, text: "Prambanan is a 9th-century Hindu temple compound near Yogyakarta, on Java, Indonesia; a UNESCO World Heritage Site.", sources: ["https://en.wikipedia.org/wiki/Prambanan", "https://whc.unesco.org/en/list/642/"]}
+  - {id: c3, status: fact, text: "Ramayana reliefs run along the inner walls of the balustrade of the Shiva temple and continue on the Brahma temple.", sources: ["https://en.wikipedia.org/wiki/Prambanan", "https://www.roots.gov.sg/Collection-Landing/listing/1220775"]}
+  - {id: c4, status: fact, text: "The reliefs follow the Javanese adaptation of the epic, not the Sanskrit text.", sources: ["https://www.roots.gov.sg/Collection-Landing/listing/1220775", "https://en.wikipedia.org/wiki/Kakawin_Ramayana"]}
+  - {id: c5, status: fact, text: "The Ramayana Ballet has been staged at Prambanan since 1961, on an open-air stage with the temples as the backdrop (dry season; indoors in the rainy season).", sources: ["https://injourneydestination.id/en/experience/Ramayana-Ballet/", "https://whatsnewindonesia.com/yogyakarta/magical-ramayana-ballet-prambanan-under-full-moon"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "More than eleven hundred years ago, Java finished a temple for Shiva, and wrapped it in the Ramayana."
+    claims: [c1, c3]
+    template: photo
+    image: shiva
+    top: {kicker: "INAUGURATED 856 CE", head: "WRAPPED IN THE RAMAYANA", color: subject}
+    move: push_in
+    hits: [{at: SHIVA, fx: thud}, {at: RAMAYANA, fx: boom}]
+  - id: where
+    say: "This is Prambanan, near Yogyakarta, on the island of Java, in Indonesia."
+    claims: [c2]
+    template: map_zoom
+    map: {lat: -7.7520, lon: 110.4914, label: "PRAMBANAN", pins: [[-7.7956, 110.3695, "YOGYAKARTA"], [-6.2088, 106.8456, "JAKARTA"]]}
+    top: {kicker: "JAVA · INDONESIA", head: "PRAMBANAN", color: subject}
+  - id: reliefs
+    say: "The story runs panel by panel around the Shiva temple's balustrade."
+    claims: [c3]
+    template: photo
+    image: relief
+    top: {kicker: "PANEL BY PANEL", head: "THE RAMAYANA", color: emph}
+    hits: [{at: PANEL, fx: tick}]
+  - id: continues
+    say: "And when it runs out of wall, it carries on, on the temple next door, the one for Brahma."
+    claims: [c3]
+    template: photo
+    image: temple
+    top: {kicker: "TO BE CONTINUED", head: "NEXT TEMPLE", color: pivot}
+    hits: [{at: CARRIES, fx: whoosh}, {at: BRAHMA, fx: thud}]
+  - id: version
+    say: "It's Java's own telling of the story, not a copy of the Sanskrit text."
+    claims: [c4]
+    template: photo
+    image: sita
+    top: {kicker: "JAVA'S OWN", head: "RAMAYANA", color: sacred}
+  - id: ballet
+    say: "And since nineteen sixty-one, the same story has been danced right in front of it, with the temples lit up behind."
+    claims: [c5]
+    template: photo
+    image: ballet
+    top: {kicker: "SINCE 1961", head: "STILL DANCED", color: subject}
+    move: push_in
+    hits: [{at: SIXTY, fx: whoosh}, {at: DANCED, fx: boom}]
+  - id: question
+    say: "Would you watch the Ramayana here, under the stars?"
+    claims: [c5]
+    template: end_question
+    image: temple
+    top: {kicker: "WOULD YOU WATCH", head: "IT HERE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

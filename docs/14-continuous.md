@@ -39,7 +39,9 @@ Trend specials run beside the regular batches: episodes with `special: true`, bu
 
 | Special batch | Branch | Episodes | Trend (numbers) | Stage |
 |---|---|---|---|---|
-| (none yet) | | | | |
+| Ramayana in stone (owner yes, Dec 10) | `render/trend-ramayana` | 0038 Angkor Wat, 0039 Prambanan, 0040 Thailand/Ramakien, 0041 Hampi Hazara Rama | Ramayana film still en-Wiki top 10 (125,585 views in a day, week 5) | scouting (trend chat 2026-12-10). Dropped 0042 Deogarh: no readable second source. Angkor: who carries Rama (Hanuman or Sugriva) is disputed, so the script doesn't say |
+| Vaikuntha Ekadashi / Srirangam (owner yes) | | | en-Wiki peak 33,233/day last season | next; ready by ~Dec 17 for Dec 20 |
+| Winter-solstice monuments (owner yes) | | | en-Wiki peak 72,271/day on Dec 21, 2025 | next; ready by ~Dec 18 for Dec 21 |
 
 ## How the tick is wired (fixed Dec 10)
 The scheduled task "reelmaker pipeline tick" (`trig_01JXyzphdzn9u46RBhGo9KxP`, hourly at :05) sends "tick" into one standing session, "Reelmaker: pipeline ticks (24/7)" (`session_01JivD544Cp1m92G9icir1rU`), which has the repo attached. Do **not** set it up as "new session on each fire": those sessions start without repo access and fail in 30 s (that is what failed every hour on the night of Dec 9; the old task `trig_01HPh95U3KXK9aPNmyVLzwdn` is disabled). If the standing session is ever archived, create a new one with the repo as its source and point a new task at it.

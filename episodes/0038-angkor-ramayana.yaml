@@ -1,0 +1,81 @@
+# Episode 0038: the Ramayana's final battle is carved on Angkor Wat, the world's largest religious monument (trend special: Ramayana in stone, 1/4)
+id: "0038"
+slug: angkor-ramayana
+status: draft
+special: true   # trend special (docs/16-trends.md): Ramayana film trending; posts at the midpoint slots
+upload_title: "The Ramayana's Final Battle Is Carved on Angkor Wat"
+voice: am_michael
+speed: 1.16
+subject_words: [ANGKOR, RAMAYANA, LANKA, RAMA, RAVANA, HANUMAN, VISHNU, CAMBODIA]
+hashtags: ["#AngkorWat", "#Ramayana", "#Cambodia", "#Hanuman", "#History", "#Shorts"]
+description: |
+  Angkor Wat in Cambodia, the largest religious structure in the world (Guinness World Records), was built between 1113 and about 1150 for the Khmer king Suryavarman II as a temple to Vishnu. The west gallery of its outer bas-reliefs shows the Battle of Lanka from the Ramayana: Rama and his monkey army fight ten-headed Ravana. Today the temple is on Cambodia's national flag.
+
+  Part 1 of "The Ramayana in stone". Where else do you think the Ramayana travelled? 👇
+
+photos_wanted:
+  temple: {q: "Angkor Wat west facade towers", need: "Angkor Wat's five towers from the west, wide"}
+  gallery: {q: "Angkor Wat bas-relief gallery", need: "the long roofed bas-relief gallery of Angkor Wat"}
+  lanka: {q: "Angkor Wat Battle of Lanka relief", need: "the Battle of Lanka bas-relief (monkeys and demons fighting)"}
+  rama: {q: "Angkor Wat Battle of Lanka Rama relief detail", need: "close-up of the Battle of Lanka relief: Rama, monkeys or ten-headed Ravana"}
+  flag: {q: "Flag of Cambodia", need: "the Cambodian flag with Angkor Wat on it (the flag file or a flag flying)"}
+
+claims:
+  - {id: c1, status: fact, text: "Angkor Wat is listed by Guinness World Records as the largest religious structure in the world.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.guinnessworldrecords.com/world-records/largest-religious-structure"]}
+  - {id: c2, status: fact, text: "It was built between 1113 and c. 1150 under the Khmer king Suryavarman II as a Hindu temple dedicated to Vishnu.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.guinnessworldrecords.com/world-records/largest-religious-structure"]}
+  - {id: c3, status: fact, text: "The western gallery of the outer bas-reliefs shows the Battle of Lanka from the Ramayana.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://helloangkor.com/attractions/angkor-wat-the-bas-relief-galleries/"]}
+  - {id: c4, status: fact, text: "In the relief, Rama and his monkey army battle the ten-headed Ravana. (Who carries Rama, Hanuman or Sugriva, is read differently by different guides, so the script doesn't say.)", sources: ["https://www.lonelyplanet.com/points-of-interest/battle-of-lanka/1468979", "https://helloangkor.com/attractions/angkor-wat-the-bas-relief-galleries/"]}
+  - {id: c5, status: fact, text: "The flag of Cambodia shows Angkor Wat in white on its red band.", sources: ["https://en.wikipedia.org/wiki/Flag_of_Cambodia", "https://www.crwflags.com/fotw/flags/kh.html"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "The biggest religious monument on Earth has the Ramayana's final battle carved into its walls."
+    claims: [c1, c3]
+    template: photo
+    image: temple
+    top: {kicker: "THE BIGGEST TEMPLE ON EARTH", head: "THE RAMAYANA", color: subject}
+    move: push_in
+    hits: [{at: BIGGEST, fx: boom}, {at: BATTLE, fx: thud}]
+  - id: where
+    say: "And it isn't in India. It's Angkor Wat, in Cambodia."
+    claims: [c1]
+    template: map_zoom
+    map: {lat: 13.4125, lon: 103.8670, label: "ANGKOR WAT", pins: [[11.5564, 104.9282, "PHNOM PENH"], [13.7563, 100.5018, "BANGKOK"]]}
+    top: {kicker: "NOT IN INDIA", head: "CAMBODIA", color: subject}
+  - id: built
+    say: "A Khmer king built it for the god Vishnu, starting in eleven thirteen."
+    claims: [c2]
+    template: photo
+    image: gallery
+    top: {kicker: "BEGUN 1113 CE", head: "FOR VISHNU", color: sacred}
+    hits: [{at: VISHNU, fx: thud}]
+  - id: battle
+    say: "In the west gallery, the Battle of Lanka. Monkeys and demons, wall to wall."
+    claims: [c3]
+    template: photo
+    image: lanka
+    top: {kicker: "WEST GALLERY", head: "BATTLE OF LANKA", color: emph}
+    move: push_in
+    hits: [{at: LANKA, fx: boom}, {at: WALL, fx: whoosh}]
+  - id: rama
+    say: "Rama leads his monkey army, against ten-headed Ravana."
+    claims: [c4]
+    template: photo
+    image: rama
+    top: {kicker: "THE MONKEY ARMY", head: "RAMA VS RAVANA", color: sacred}
+    hits: [{at: MONKEY, fx: thud}, {at: RAVANA, fx: boom}]
+  - id: flag
+    say: "Today this Vishnu temple is on Cambodia's national flag."
+    claims: [c5]
+    template: photo
+    image: flag
+    top: {kicker: "TODAY", head: "ON THE FLAG", color: pivot}
+    hits: [{at: FLAG, fx: boom}]
+  - id: question
+    say: "Where else do you think the Ramayana travelled?"
+    claims: [c3]
+    template: end_question
+    image: lanka
+    top: {kicker: "WHERE ELSE DID", head: "THE RAMAYANA GO?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
