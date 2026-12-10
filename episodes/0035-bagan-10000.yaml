@@ -1,0 +1,68 @@
+# Episode 0035: Bagan once had over 10,000 temples; about 2,200 survive (dot: scale)
+id: "0035"
+slug: bagan-10000
+status: draft
+upload_title: "This Plain Once Had Over 10,000 Temples"
+voice: am_michael
+speed: 1.16
+subject_words: [BAGAN, MYANMAR, TEMPLES, PAGODAS, PLAIN, BUDDHIST]
+hashtags: ["#Bagan", "#Myanmar", "#BuddhistTemples", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Between the 11th and 13th centuries, the kings and wealthy people of Bagan, capital of the Pagan Empire in today's Myanmar, built more than 10,000 Buddhist temples, pagodas and monasteries. The kingdom collapsed in 1287 amid Mongol invasions. About 2,200 temples and pagodas survive (counts vary slightly by source).
+
+  Which would you climb for sunrise? 👇
+
+photos_wanted:
+  plain: {q: "Bagan temples plain aerial", need: "the Bagan plain dotted with many temples, wide"}
+  balloon: {q: "Bagan hot air balloons temples sunrise", need: "balloons over the Bagan temples at sunrise"}
+  ananda: {q: "Ananda Temple Bagan", need: "the Ananda temple at Bagan"}
+  ruin: {q: "Bagan small ruined pagoda", need: "a small crumbling brick pagoda at Bagan"}
+
+claims:
+  - {id: c1, status: estimate, text: "More than 10,000 Buddhist temples, pagodas and monasteries were built on the Bagan plain between the 11th and 13th centuries.", sources: ["https://en.wikipedia.org/wiki/Bagan", "https://allthatsinteresting.com/bagan"]}
+  - {id: c2, status: estimate, text: "About 2,200 temples and pagodas survive (Wikipedia: over 2,300; Wikivoyage: about 2,200, some large and maintained, others small tumbledown relics).", sources: ["https://en.wikivoyage.org/wiki/Bagan", "https://allthatsinteresting.com/bagan"]}
+  - {id: c3, status: fact, text: "Bagan was the capital of the Pagan Empire from 1044 to 1287; the empire collapsed amid Mongol invasions.", sources: ["https://en.wikipedia.org/wiki/Bagan", "https://allthatsinteresting.com/bagan"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "On this one plain, people built more than ten thousand temples."
+    claims: [c1]
+    template: counter
+    image: plain
+    counter: {to: 10000, unit: "TEMPLES", label: "1000s–1200s CE"}
+    counter_from: TEN
+    counter_to: TEMPLES
+    label_at: TEMPLES
+    top: {kicker: "ONE PLAIN", head: "10,000+ TEMPLES", color: subject}
+    hits: [{at: TEMPLES, fx: thud}]
+  - id: where
+    say: "This is Bagan, in Myanmar. For about two hundred years, kings and rich families kept building, one after another."
+    claims: [c1, c3]
+    template: photo
+    image: ananda
+    top: {kicker: "MYANMAR · 1044–1287", head: "BAGAN", color: sacred}
+    move: push_in
+    hits: [{at: BAGAN, fx: thud}]
+  - id: fall
+    say: "Then the kingdom collapsed, around the time of the Mongol invasions."
+    claims: [c3]
+    template: photo
+    image: ruin
+    top: {kicker: "1287", head: "THE FALL", color: red}
+    hits: [{at: COLLAPSED, fx: boom}]
+  - id: today
+    say: "About two thousand two hundred are still standing. Some big and cared for, some just crumbling brick."
+    claims: [c2]
+    template: photo
+    image: balloon
+    top: {kicker: "STILL STANDING", head: "~2,200", color: emph}
+    move: push_in
+    hits: [{at: STANDING, fx: thud}, {at: CRUMBLING, fx: whoosh}]
+  - id: question
+    say: "If two thousand survived, can you imagine ten thousand?"
+    claims: [c1, c2]
+    template: end_question
+    image: plain
+    top: {kicker: "NOW IMAGINE", head: "10,000", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

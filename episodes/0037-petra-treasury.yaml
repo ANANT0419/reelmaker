@@ -1,0 +1,66 @@
+# Episode 0037: Petra's "Treasury" never held treasure; people shot at its stone urn anyway (dot: myth-flip)
+id: "0037"
+slug: petra-treasury
+status: draft
+upload_title: "People Shot at This Urn Looking for Treasure"
+voice: am_michael
+speed: 1.16
+subject_words: [PETRA, TREASURY, KHAZNEH, JORDAN, URN, NABATAEAN, TOMB]
+hashtags: ["#Petra", "#Jordan", "#AlKhazneh", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Al-Khazneh, "the Treasury", at Petra in Jordan, was carved straight out of the sandstone cliff by the Nabataeans, probably in the 1st century CE (often linked to King Aretas IV). Its name comes from a Bedouin legend that treasure was hidden in the stone urn at the top. People shot at the urn to break it open; the bullet marks are still there. The urn is solid rock. Most scholars think the building was a royal tomb or temple (not certain); in 2024 archaeologists found a tomb with 12 skeletons beneath it. It also appeared in Indiana Jones and the Last Crusade (1989).
+
+  Would you have believed the legend? 👇
+
+photos_wanted:
+  facade: {q: "Al-Khazneh Petra Treasury", need: "the Treasury facade, whole, from the front"}
+  siq: {q: "Petra Siq Treasury view", need: "the first glimpse of the Treasury through the narrow Siq canyon"}
+  urn: {q: "Al-Khazneh urn tholos bullet", need: "the urn/tholos at the top of the Treasury, close (bullet marks if visible)"}
+  scale: {q: "Petra Treasury people camels", need: "people or camels small in front of the Treasury, for scale"}
+
+claims:
+  - {id: c1, status: fact, text: "Al-Khazneh was carved out of the sandstone rock face by the Nabataeans.", sources: ["https://en.wikipedia.org/wiki/Al-Khazneh", "https://www.aljazeera.com/news/2024/10/16/whats-so-spectacular-about-the-new-tomb-discovery-in-jordans-petra"]}
+  - {id: c2, status: estimate, text: "Probably built at the beginning of the 1st century CE under Aretas IV (dates and patron debated); about 40 m high.", sources: ["https://en.wikipedia.org/wiki/Al-Khazneh", "https://www.aljazeera.com/news/2024/10/16/whats-so-spectacular-about-the-new-tomb-discovery-in-jordans-petra"]}
+  - {id: c3, status: tradition, text: "The name 'Treasury' comes from a Bedouin legend that treasure was hidden in the urn on the second level.", sources: ["https://en.wikipedia.org/wiki/Al-Khazneh", "https://www.sacred-destinations.com/jordan/petra-treasury"]}
+  - {id: c4, status: fact, text: "People fired guns at the urn to release the supposed treasure; bullet damage is visible. The urn is solid sandstone.", sources: ["https://en.wikipedia.org/wiki/Al-Khazneh", "https://www.sacred-destinations.com/jordan/petra-treasury"]}
+  - {id: c5, status: contested, text: "Generally thought to be a royal tomb or temple, not certain.", sources: ["https://www.sacred-destinations.com/jordan/petra-treasury", "https://en.wikipedia.org/wiki/Al-Khazneh"]}
+  - {id: c6, status: fact, text: "In 2024 archaeologists found a tomb beneath Al-Khazneh with 12 complete skeletons.", sources: ["https://www.aljazeera.com/news/2024/10/16/whats-so-spectacular-about-the-new-tomb-discovery-in-jordans-petra", "https://en.wikipedia.org/wiki/Al-Khazneh"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "For years, people shot at this stone urn, hoping treasure would fall out."
+    claims: [c3, c4]
+    template: photo
+    image: urn
+    top: {kicker: "PEOPLE SHOT AT IT", head: "FOR TREASURE", color: subject}
+    move: push_in
+    hits: [{at: SHOT, fx: boom}, {at: TREASURE, fx: thud}]
+  - id: what
+    say: "It's the Treasury at Petra, in Jordan. Carved straight out of the cliff, about two thousand years ago."
+    claims: [c1, c2]
+    template: photo
+    image: siq
+    top: {kicker: "PETRA · JORDAN", head: "AL-KHAZNEH", color: sacred}
+    hits: [{at: CARVED, fx: chisel}]
+  - id: legend
+    say: "Local legend said a pharaoh hid his gold in the urn. So people fired at it. The bullet marks are still there."
+    claims: [c3, c4]
+    template: photo
+    image: facade
+    top: {kicker: "THE LEGEND", head: "PHARAOH'S GOLD", color: red}
+    hits: [{at: FIRED, fx: boom}, {at: MARKS, fx: thud}]
+  - id: truth
+    say: "But the urn is solid rock. And the building was probably a tomb. In twenty twenty four, archaeologists found twelve skeletons beneath it."
+    claims: [c4, c5, c6]
+    template: photo
+    image: scale
+    top: {kicker: "THE REAL TREASURE", head: "12 SKELETONS", color: emph}
+    hits: [{at: SOLID, fx: thud}, {at: SKELETONS, fx: thud}]
+  - id: question
+    say: "Would you have believed the legend?"
+    claims: [c3]
+    template: end_question
+    image: facade
+    top: {kicker: "WOULD YOU HAVE", head: "BELIEVED IT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

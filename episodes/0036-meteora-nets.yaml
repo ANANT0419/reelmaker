@@ -1,0 +1,72 @@
+# Episode 0036: Meteora's monks were hauled up cliffs in nets until steps were cut in the 1920s (dot: living link)
+id: "0036"
+slug: meteora-nets
+status: draft
+upload_title: "Monks Reached These Monasteries in a Net on a Rope"
+voice: am_michael
+speed: 1.16
+subject_words: [METEORA, MONASTERY, MONKS, GREECE, ROCK, NET, ROPE]
+hashtags: ["#Meteora", "#Greece", "#Monastery", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  The monasteries of Meteora, in Thessaly, Greece, sit on top of giant sandstone pillars. Twenty-four were founded, mostly from the 14th century on; six still exist. For centuries the only way up was by long ladders or in nets hauled up on ropes; the story goes that the ropes were replaced only "when the Lord let them break". Steps were cut into the rock in the 1920s. UNESCO World Heritage Site since 1988.
+
+  Would you have got in the net? 👇
+
+photos_wanted:
+  rocks: {q: "Meteora monasteries rocks", need: "Meteora: a monastery on top of a sheer rock pillar, wide"}
+  varlaam: {q: "Varlaam monastery Meteora", need: "Varlaam monastery on its cliff"}
+  net: {q: "Meteora monastery net rope hoist", need: "an old photo of the net/rope hoist, or the winch tower at a Meteora monastery"}
+  steps: {q: "Great Meteoron steps", need: "the rock-cut steps up to a Meteora monastery"}
+  sunset: {q: "Meteora sunset monastery", need: "Meteora at sunset, monastery on a pinnacle"}
+
+claims:
+  - {id: c1, status: fact, text: "The monasteries sit atop giant natural rock pillars; 24 were established (mostly from the second half of the 14th century), six survive.", sources: ["https://en.wikipedia.org/wiki/Meteora", "https://www.nationalgeographic.com/travel/article/how-meteora-became-a-greek-pilgrimage-for-monks"]}
+  - {id: c2, status: fact, text: "Access was originally by long ladders or by nets/ropes hauling up goods and people.", sources: ["https://en.wikipedia.org/wiki/Meteora", "https://www.nationalgeographic.com/travel/article/how-meteora-became-a-greek-pilgrimage-for-monks"]}
+  - {id: c3, status: tradition, text: "The ropes were replaced only 'when the Lord let them break' (a story, not a record).", sources: ["https://greekreporter.com/2022/02/14/meteora-greece/", "https://www.nationalgeographic.com/travel/article/how-meteora-became-a-greek-pilgrimage-for-monks"]}
+  - {id: c4, status: fact, text: "Steps were cut into the rock in the 1920s (Awake!, 2001: 1925; NatGeo: over 300 rock-hewn steps to Great Meteoron today).", sources: ["https://en.wikipedia.org/wiki/Meteora", "https://www.jw.org/en/library/magazines/g20010822/Meteora-Towering-Rock-Pillars/"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "To reach these monasteries, monks were pulled up the cliff in a net."
+    claims: [c1, c2]
+    template: photo
+    image: rocks
+    top: {kicker: "THE WAY UP", head: "IN A NET", color: subject}
+    move: push_in
+    hits: [{at: CLIFF, fx: whoosh}, {at: NET, fx: thud}]
+  - id: where
+    say: "This is Meteora, in Greece. Monasteries built on top of giant pillars of rock, from the thirteen hundreds."
+    claims: [c1]
+    template: photo
+    image: varlaam
+    top: {kicker: "GREECE · 1300s", head: "METEORA", color: sacred}
+    hits: [{at: PILLARS, fx: thud}]
+  - id: how
+    say: "The other way up was a long wobbly ladder. Goods, food and people all went up on ropes."
+    claims: [c2]
+    template: photo
+    image: net
+    top: {kicker: "LADDERS", head: "OR ROPES", color: emph}
+    hits: [{at: LADDER, fx: thud}, {at: ROPES, fx: whoosh}]
+  - id: legend
+    say: "And the story goes, they only replaced a rope when the Lord let it break."
+    claims: [c3]
+    template: photo
+    image: sunset
+    top: {kicker: "THE STORY GOES", head: "WHEN THE LORD LET IT BREAK", color: red}
+    hits: [{at: BREAK, fx: boom}]
+  - id: steps
+    say: "Steps were only cut into the rock in the nineteen twenties."
+    claims: [c4]
+    template: photo
+    image: steps
+    top: {kicker: "STEPS ONLY IN THE", head: "1920s", color: emph}
+    hits: [{at: TWENTIES, fx: thud}]
+  - id: question
+    say: "Would you have climbed into the net?"
+    claims: [c2]
+    template: end_question
+    image: rocks
+    top: {kicker: "WOULD YOU HAVE", head: "GOT IN THE NET?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

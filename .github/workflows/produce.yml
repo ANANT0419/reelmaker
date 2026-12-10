@@ -12,7 +12,7 @@ run-name: ${{ inputs.episode && format('post {0}', inputs.episode) || 'scheduled
 on:
   push:
     branches: [main]
-    paths: ["episodes/*.yaml", "episodes/settings/**"]
+    paths: ["episodes/*.yaml", "episodes/settings/**", "config/pipeline.json"]
   schedule:
     - cron: "33 2-16/2 * * *"   # fallback every 2 h (e.g. after a YouTube quota stop)
   workflow_dispatch:
@@ -37,7 +37,7 @@ jobs:
       go: ${{ steps.plan.outputs.go }}
     steps:
       - uses: actions/checkout@v4
-        with: { ref: main, sparse-checkout: "episodes\nreelmaker/posting.py\nreelmaker/__init__.py", sparse-checkout-cone-mode: false }
+        with: { ref: main, sparse-checkout: "episodes\nconfig\nreelmaker/posting.py\nreelmaker/__init__.py", sparse-checkout-cone-mode: false }
       - id: plan
         env:
           HAS_SECRETS: ${{ secrets.YT_REFRESH_TOKEN != '' || secrets.IG_TOKEN != '' }}

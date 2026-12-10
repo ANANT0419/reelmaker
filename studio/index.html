@@ -2,495 +2,1084 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex">
-<title>Reelmaker Studio</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'unsafe-inline'; img-src blob: data:; media-src blob:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'unsafe-inline'; img-src https://i.ytimg.com data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Reelmaker Control Room</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js" integrity="sha384-+pxiN6T7yvpryuJmE1gM9PX7yQit15auDb+ZwwvJOd/4be2Cie5/IuVXgQb/S9du" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <style>
-:root{--bg:#07130f;--card:#0f211a;--line:#1f3a30;--ink:#eef3f0;--dim:#9db3aa;--accent:#3df5a0;--gold:#e9b44c;--red:#ff6b5e;--blue:#7cc4ff;--radius:14px}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-body{padding:0 16px calc(84px + env(safe-area-inset-bottom))}
-header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:8px;padding:14px 0 10px;border-bottom:1px solid var(--line)}
-header h1{font-size:18px;margin:0;flex:1;letter-spacing:.02em}
-header h1 b{color:var(--accent)}
-button,select,input,textarea{font:inherit;color:inherit}
-button{background:var(--line);border:0;border-radius:10px;padding:9px 13px;cursor:pointer}
-button.primary{background:var(--accent);color:#04140d;font-weight:700}
-button.warn{background:var(--gold);color:#1a1200;font-weight:700}
-button.ghost{background:transparent;border:1px solid var(--line)}
-button:disabled{opacity:.5}
-input,select,textarea{width:100%;background:#081a14;border:1px solid var(--line);border-radius:10px;padding:9px 10px}
-textarea{min-height:110px;resize:vertical}
-label{display:block;font-size:12px;color:var(--dim);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.06em}
-nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0b1c16;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:6}
-nav button{flex:1;background:transparent;border-radius:0;padding:14px 4px;color:var(--dim);font-size:13px}
-nav button[aria-selected=true]{color:var(--accent);font-weight:700}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin:14px 0}
-.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.grow{flex:1}
-.title{font-weight:700;font-size:16px}
-.meta{color:var(--dim);font-size:13px}
-.chip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:99px;background:var(--line);color:var(--dim)}
-.chip.due{background:#16402f;color:var(--accent)}
-.chip.scheduled{background:#3a3016;color:var(--gold)}
-.chip.held{background:#2a2a2a;color:#bbb}
-.chip.posting{background:#3a2f12;color:#ffd166}
-.chip.published{background:#1b3346;color:var(--blue)}
-.chip.fact{color:var(--accent)} .chip.tradition{color:var(--gold)} .chip.estimate{color:var(--blue)} .chip.contested{color:var(--red)}
-.thumbs{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
-.thumbs img{height:150px;border-radius:8px;border:1px solid var(--line);background:#000}
-.sheet{width:100%;border-radius:10px;border:1px solid var(--line);margin-top:8px}
-details{margin-top:10px}
-summary{cursor:pointer;color:var(--dim);padding:4px 0}
-.claim{padding:8px 0;border-top:1px solid var(--line);font-size:14px}
-.claim a{color:var(--blue);word-break:break-all;font-size:12px}
-.toggle{display:flex;align-items:center;gap:8px;background:#081a14;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
-.toggle input{width:auto}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.msg{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));background:#173a2d;border:1px solid var(--accent);border-radius:12px;padding:12px;z-index:9;display:none}
-.msg.err{background:#3a1717;border-color:var(--red)}
-.empty{color:var(--dim);text-align:center;padding:30px 0}
-a{color:var(--blue)}
-.hint{font-size:12px;color:var(--dim);margin-top:6px}
-h2{font-size:15px;margin:18px 0 0;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
-header,main{max-width:1280px;margin-left:auto;margin-right:auto}
-.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;align-items:start;margin-top:14px}
-.qgrid .card{margin:0}
-.qhead{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
-.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px;margin-top:8px}
-.frames button{padding:0;background:#000;border:1px solid var(--line);border-radius:8px;overflow:hidden;aspect-ratio:9/16}
-.frames img{width:100%;height:100%;object-fit:cover;display:block}
-.revbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.revbar button{font-size:13px;padding:7px 10px}
-.lightbox{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
-.lightbox img,.lightbox video{max-width:100%;max-height:100%;border-radius:10px}
-.ver{font-size:11px;color:var(--dim)}
+:root{
+  --bg:#0c0e11; --s1:#13161b; --s2:#191d23; --s3:#20252c; --line:#242a32; --line2:#323a44;
+  --ink:#e9ecef; --ink2:#a5adb7; --ink3:#6f7884;
+  --live:#c8f169; --live-dim:rgba(200,241,105,.13); --live-ink:#dff7a9;
+  --warn:#f5b85a; --warn-dim:rgba(245,184,90,.13); --bad:#ff7a6b; --bad-dim:rgba(255,122,107,.13);
+  --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:13px/1.45 var(--sans);-webkit-font-smoothing:antialiased;min-height:100vh;
+  background-image:radial-gradient(1200px 520px at 72% -12%,rgba(200,241,105,.05),transparent 62%)}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--live);outline-offset:2px;border-radius:6px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.wrap{max-width:1440px;margin:0 auto;padding:0 28px 48px}
+[hidden]{display:none!important}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(12,14,17,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;height:60px;padding-bottom:0}
+.brand{font-weight:650;font-size:15px;letter-spacing:-.01em;white-space:nowrap}
+.brand span{color:var(--ink3);font-weight:450}
+.nav{display:flex;gap:2px;margin-left:18px}
+.nav a{color:var(--ink2);padding:6px 10px;border-radius:7px;text-decoration:none;font-size:12.5px;transition:background .2s var(--ease),color .2s}
+.nav a:hover{color:var(--ink);background:var(--s2)}
+.sp{flex:1}
+.fresh{color:var(--ink3);font-size:11.5px;white-space:nowrap}
+.pill{display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line2);border-radius:99px;font-size:12px;color:var(--ink2);white-space:nowrap}
+.iconbtn{background:none;border:1px solid var(--line2);border-radius:8px;width:32px;height:32px;display:grid;place-items:center;color:var(--ink2);transition:background .2s,color .2s}
+.iconbtn:hover{background:var(--s2);color:var(--ink)}
+.iconbtn svg{width:15px;height:15px}
+.iconbtn.spin svg{animation:spin .9s var(--ease) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* live dot */
+.dot{position:relative;width:7px;height:7px;border-radius:50%;background:var(--live);flex:none}
+.dot:after{content:"";position:absolute;inset:-4px;border-radius:50%;background:currentColor;color:var(--live);opacity:.25;animation:breathe 2.6s var(--ease) infinite}
+.dot.warn{background:var(--warn)}.dot.warn:after{color:var(--warn)}
+.dot.bad{background:var(--bad)}.dot.bad:after{color:var(--bad)}
+.dot.idle{background:var(--ink3)}.dot.idle:after{display:none}
+@keyframes breathe{0%,100%{transform:scale(.6);opacity:.3}50%{transform:scale(1.15);opacity:0}}
+
+/* status sentence */
+.say-line{margin-top:22px;font-size:20px;font-weight:500;letter-spacing:-.015em;line-height:1.35;max-width:1100px;color:var(--ink2)}
+.say-line b{font-weight:600;color:var(--ink)}
+.say-line .ok{color:var(--live)}.say-line .warn{color:var(--warn)}.say-line .bad{color:var(--bad)}
+
+/* layout */
+.row{display:grid;gap:14px;margin-top:14px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative;min-width:0}
+.lbl{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+.h{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.meta{color:var(--ink3);font-size:11.5px}
+.enter{animation:enter .5s var(--ease) both}
+@keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.flash{animation:flash .9s var(--ease)}
+@keyframes flash{from{opacity:.35}to{opacity:1}}
+
+/* health */
+.health{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hv{font-size:19px;font-weight:600;margin-top:10px;letter-spacing:-.01em}
+.hs{color:var(--ink2);margin-top:3px;font-size:12px;min-height:34px}
+.hs a{color:var(--ink2)}
+.st{display:inline-flex;align-items:center;gap:7px;font-size:11px;color:var(--live);white-space:nowrap}
+.st.warn{color:var(--warn)}.st.bad{color:var(--bad)}.st.idle{color:var(--ink3)}
+.card.warn{border-color:rgba(245,184,90,.35)}.card.bad{border-color:rgba(255,122,107,.45);background:linear-gradient(var(--bad-dim),transparent 60%),var(--s1)}
+.spark{margin-top:12px;height:24px;display:flex;align-items:flex-end;gap:3px}
+.spark i{flex:1;background:var(--line2);border-radius:2px;min-height:2px;transform-origin:bottom;animation:grow .6s var(--ease) both}
+.spark i.ok{background:var(--live);opacity:.75}.spark i.warn{background:var(--warn)}.spark i.bad{background:var(--bad)}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+
+/* hero */
+.hero{grid-template-columns:360px minmax(0,1fr)}
+.next{display:flex;gap:16px;margin-top:12px}
+.thumb{width:108px;height:192px;border-radius:9px;object-fit:cover;border:1px solid var(--line2);flex:none;background:var(--s2);display:block}
+.tile{display:flex;flex-direction:column;justify-content:space-between;padding:8px;overflow:hidden;color:rgba(255,255,255,.88);font-size:10px;line-height:1.25;font-weight:600;letter-spacing:-.005em}
+.tile .tid{font-family:var(--mono);font-size:9px;opacity:.7;font-weight:500}
+.tile.big{justify-content:center;align-items:center;font:600 15px var(--mono);letter-spacing:.02em}
+.cd{font-size:40px;font-weight:500;letter-spacing:-.03em;margin:6px 0 2px;line-height:1.1}
+.ttl{font-size:14px;font-weight:550;line-height:1.3;margin-top:10px}
+.btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.btn{border:1px solid var(--line2);background:var(--s2);color:var(--ink);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:background .2s,border-color .2s,transform .12s var(--ease)}
+.btn:hover{background:var(--s3)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:none;color:var(--ink2)}
+.btn.pri{background:var(--live);color:#11140c;border-color:var(--live);font-weight:600}
+.btn.pri:hover{background:#d4f785}
+.btn:disabled{opacity:.45;cursor:default;transform:none}
+.empty{color:var(--ink3);font-size:12.5px;padding:18px 0}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:14px}
+.tday{border-left:1px dashed var(--line2);padding:0 10px 0 10px;min-width:0;overflow:hidden}
+.tday>b{display:block;font-size:10.5px;color:var(--ink3);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px;white-space:nowrap}
+.tslots{display:flex;align-items:flex-end;gap:6px;height:118px;border-bottom:1px solid var(--line);padding-bottom:0;position:relative}
+.tslots .gap{flex:1;min-width:6px}
+.slot{display:flex;flex-direction:column;align-items:center;flex:0 1 44px;min-width:16px;text-decoration:none;transition:transform .2s var(--ease)}
+a.slot:hover{transform:translateY(-3px)}
+.slot .im{width:100%;max-width:44px;height:78px;border-radius:7px;object-fit:cover;border:1px solid var(--line2);background:var(--s2)}
+.slot .open{border-style:dashed;background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(255,255,255,.025) 6px 12px)}
+.slot .proj{opacity:.55;border-style:dashed}
+.slot em{white-space:nowrap;font-style:normal;font-family:var(--mono);font-size:10px;color:var(--ink3);margin:6px 0 4px}
+.slot.past{opacity:.4}
+.slot.nx .im{outline:2px solid var(--live);outline-offset:2px}
+.slot.nx em{color:var(--live)}
+.nowm{align-self:stretch;width:1px;background:var(--live);position:relative;flex:none;margin:0 2px}
+.nowm span{position:absolute;top:-2px;left:5px;font:600 9.5px var(--mono);color:var(--live);white-space:nowrap}
+.legend{display:flex;gap:14px;color:var(--ink3);font-size:11.5px;flex-wrap:wrap}
+.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--live)}
+.legend .b:before{background:none;border:1px dashed var(--ink3)}
+.legend .c:before{background:none;border:1px dashed var(--live);opacity:.7}
+.tlfoot{margin-top:10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* queue + controls */
+.mid{grid-template-columns:minmax(0,1fr) 400px;align-items:start}
+.q{width:100%;border-collapse:collapse;margin-top:8px}
+.q td{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.q tr:last-child td{border-bottom:0}
+.q .t{font-family:var(--mono);font-size:11.5px;color:var(--ink2);white-space:nowrap;width:118px}
+.q .i{font-family:var(--mono);font-size:11px;color:var(--ink3);width:44px}
+.q .mini{width:22px;height:39px;border-radius:4px;object-fit:cover;display:block;border:1px solid var(--line)}
+.q .mini.tile{padding:0}
+.q .ti{font-size:12.5px}
+.q .ti a{text-decoration:none}.q .ti a:hover{text-decoration:underline}
+.q .x{text-align:right;white-space:nowrap;width:1%}
+.tag{display:inline-block;font-size:10.5px;padding:2px 8px;border-radius:99px;border:1px solid var(--line2);color:var(--ink2);white-space:nowrap}
+.tag.next{background:var(--live);border-color:var(--live);color:#11140c;font-weight:600}
+.tag.ready{border-color:rgba(200,241,105,.5);color:var(--live)}
+.tag.held{border-color:rgba(245,184,90,.55);color:var(--warn)}
+.tag.public{color:var(--ink3)}
+.sw{position:relative;width:36px;height:20px;border-radius:99px;background:var(--line2);border:0;flex:none;transition:background .25s var(--ease)}
+.sw:after{content:"";position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--ink2);transition:transform .25s var(--ease),background .25s}
+.sw[aria-checked="true"]{background:var(--warn)}
+.sw[aria-checked="true"]:after{transform:translateX(16px);background:#1a1407}
+.sw.go[aria-checked="true"]{background:var(--bad)}
+.sw:disabled{opacity:.5}
+.holdcell{display:inline-flex;align-items:center;gap:8px;color:var(--ink3);font-size:11px}
+
+.ctl h4{font-size:12.5px;font-weight:550;margin:16px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.chipt{font-family:var(--mono);font-size:11.5px;padding:4px 4px 4px 8px;border-radius:6px;background:var(--s2);border:1px solid var(--line2);display:inline-flex;align-items:center;gap:2px}
+.chipt button{background:none;border:0;color:var(--ink3);width:18px;height:18px;border-radius:4px;line-height:1;font-size:13px}
+.chipt button:hover{color:var(--bad);background:var(--bad-dim)}
+.chipt.new{border-color:var(--live)}
+.addslot{display:inline-flex;gap:4px}
+.addslot input{width:92px;background:var(--s2);border:1px dashed var(--line2);border-radius:6px;padding:3px 6px;font:11.5px var(--mono);color-scheme:dark}
+.addslot button{background:none;border:1px dashed var(--line2);color:var(--ink2);border-radius:6px;padding:3px 8px;font-size:11.5px}
+.readout{margin-top:12px;padding:10px 12px;border-radius:8px;background:var(--live-dim);color:var(--live-ink);font-size:12px;line-height:1.5}
+.readout.warn{background:var(--warn-dim);color:#f8d79f}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line2);border-radius:8px;overflow:hidden;background:var(--s2)}
+.step button{background:none;border:0;width:28px;height:28px;color:var(--ink2);font-size:15px}
+.step button:hover{background:var(--s3);color:var(--ink)}
+.step span{min-width:30px;text-align:center;font:500 12.5px var(--mono)}
+.bufrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--ink3);font-size:12px}
+.swrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.savebar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.diff{font-size:11.5px;color:var(--ink3);line-height:1.4}
+.diff.dirty{color:var(--warn)}
+.field{width:100%;background:var(--s2);border:1px solid var(--line2);border-radius:8px;padding:8px 10px;font-size:12.5px;transition:border-color .2s}
+.field:focus{border-color:var(--ink3);outline:none}
+textarea.field{min-height:54px;resize:vertical}
+.reqgrid{display:grid;grid-template-columns:1fr 70px;gap:8px;margin-top:8px}
+.reqs{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.reqs div{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--ink2)}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.seg button{background:none;border:0;padding:5px 10px;font-size:11.5px;color:var(--ink3)}
+.seg button[aria-pressed="true"]{background:var(--s3);color:var(--ink)}
+
+/* production */
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.col{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
+.col .n{font-size:26px;font-weight:550;letter-spacing:-.02em}
+.col .t{color:var(--ink3);font-size:11px;margin-top:1px;min-height:30px}
+.chip{display:block;margin-top:8px;padding:7px 9px;border-radius:7px;background:var(--s1);border:1px solid var(--line);font-size:11.5px;text-decoration:none;min-width:0}
+a.chip:hover{border-color:var(--line2)}
+.chip small{display:block;color:var(--ink3);font-size:10.5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis}
+.chip .bar{height:3px;border-radius:2px;background:var(--line2);margin-top:6px;overflow:hidden}
+.chip .bar i{display:block;height:100%;width:100%;background:var(--live);transform-origin:left;transition:transform .6s var(--ease)}
+.chip .bar.indet i{width:35%;animation:indet 1.6s var(--ease) infinite}
+@keyframes indet{from{transform:translateX(-100%)}to{transform:translateX(290%)}}
+.chip.warn{border-color:rgba(245,184,90,.45)}
+.chip.muted{color:var(--ink3)}
+.branches{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.branches a{font:11px var(--mono);color:var(--ink3);text-decoration:none;padding:3px 7px;border:1px solid var(--line);border-radius:6px}
+.branches a:hover{color:var(--ink2)}
+
+/* library */
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px;margin-top:14px}
+.lib a{color:var(--ink2);text-decoration:none;font-size:11px;line-height:1.3;min-width:0;transition:transform .2s var(--ease)}
+.lib a:hover{transform:translateY(-3px);color:var(--ink)}
+.lib .im{width:100%;aspect-ratio:9/16;height:auto;border-radius:8px;object-fit:cover;border:1px solid var(--line);display:block;margin-bottom:6px;background:var(--s2)}
+.stats{margin-top:3px;color:var(--ink3);font-family:var(--mono);font-size:10px}
+.note{color:var(--ink3);font-size:11.5px;border:1px dashed var(--line2);border-radius:8px;padding:7px 12px}
+
+/* banners, toasts, connect */
+.banner{margin-top:14px;padding:11px 14px;border-radius:10px;font-size:12.5px;display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid}
+.banner.bad{background:var(--bad-dim);border-color:rgba(255,122,107,.4);color:#ffc2ba}
+.banner.warn{background:var(--warn-dim);border-color:rgba(245,184,90,.35);color:#f8d79f}
+.log{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;flex-direction:column;gap:8px;max-width:420px}
+.toast{background:var(--s3);border:1px solid var(--line2);border-radius:10px;padding:10px 14px;font-size:12.5px;box-shadow:0 12px 30px -12px rgba(0,0,0,.6);animation:enter .35s var(--ease) both}
+.toast.ok{border-color:rgba(200,241,105,.4)}.toast.bad{border-color:rgba(255,122,107,.5)}
+.toast a{color:var(--live)}
+.connect{max-width:520px;margin:70px auto 0}
+.connect h1{font-size:24px;font-weight:600;letter-spacing:-.02em}
+.connect p{color:var(--ink2);margin-top:8px;line-height:1.55}
+.connect label{display:block;font-size:12px;color:var(--ink2);margin:16px 0 6px}
+.connect ol{color:var(--ink2);margin:10px 0 0 18px;line-height:1.7;font-size:12.5px}
+.connect code{font-family:var(--mono);font-size:11.5px;background:var(--s2);padding:1px 5px;border-radius:4px}
+dialog{background:var(--s1);color:var(--ink);border:1px solid var(--line2);border-radius:14px;padding:20px;width:min(440px,92vw)}
+dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
+
+/* loading skeleton */
+.skel .hv,.skel .hs,.skel .cd,.skel .ttl{color:transparent!important;background:var(--s2);border-radius:6px;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+.foot{margin-top:18px;color:var(--ink3);font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:1100px){
+  .hero,.mid{grid-template-columns:minmax(0,1fr)}
+  .health{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nav{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px 40px}
+  .health{grid-template-columns:minmax(0,1fr)}
+  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .say-line{font-size:17px}
+  .tl{grid-template-columns:minmax(0,1fr)}
+  .tday+.tday{margin-top:16px}
+  .h{flex-wrap:wrap}
+  .tslots{overflow-x:auto}
+  .fresh .ver,.brand span{display:none}
+  .top .wrap{gap:10px}
+  .pill .txt{display:none}
+  .q .t{width:auto}
+  .q .i,.q td:nth-child(2){display:none}
+  .next .thumb{width:84px;height:150px}
+  .cd{font-size:32px}
+}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><h1>Reelmaker <b>Studio</b> <span class="ver" id="ver"></span></h1><button id="refresh" class="ghost" aria-label="Refresh">↻</button><button id="openSettings" class="ghost" aria-label="Settings">⚙︎</button></header>
 
-<main>
-  <section id="setup" class="card" hidden>
-    <div class="title">Connect to your repo</div>
-    <p class="meta">This page talks straight to GitHub from your browser. Your key is stored only on this device (browser storage) and sent only to api.github.com.</p>
+<header class="top"><div class="wrap">
+  <div class="brand">reelmaker <span>/ control room</span></div>
+  <nav class="nav" id="nav" hidden>
+    <a href="#health">Health</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
+  </nav>
+  <div class="sp"></div>
+  <div class="fresh mono"><span id="fresh">not loaded</span><span class="ver"> · v<span id="ver"></span></span></div>
+  <div class="pill" id="pill" hidden><span class="dot" id="pilldot"></span><span class="txt" id="pilltxt"></span></div>
+  <button class="iconbtn" id="refresh" title="Refresh now" aria-label="Refresh now" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3"/></svg></button>
+  <button class="iconbtn" id="gear" title="Key and repository" aria-label="Key and repository"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+  <!-- connect screen -->
+  <section class="connect" id="connect" hidden>
+    <h1>Connect the control room</h1>
+    <p>This page talks only to GitHub, using a key that stays in this browser. Nothing is sent anywhere else.</p>
     <label for="repo">Repository (owner/name)</label>
-    <input id="repo" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="owner/repo">
-    <label for="token">Fine-grained access key</label>
-    <input id="token" type="password" autocomplete="off" placeholder="github_pat_…">
-    <p class="hint">Create it at github.com → Settings → Developer settings → Fine-grained tokens. Repository access: only this repo. Permissions: Contents read and write, Actions read and write.</p>
-    <div class="row" style="margin-top:12px"><button id="saveSetup" class="primary">Connect</button><button id="forget" class="ghost">Forget key on this device</button></div>
+    <input class="field mono" id="repo" placeholder="owner/reelmaker" autocomplete="off" spellcheck="false">
+    <label for="token">Fine-grained key</label>
+    <input class="field mono" id="token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+    <div class="btns"><button class="btn pri" id="connectbtn">Connect</button></div>
+    <p class="meta" id="connecterr" style="color:var(--bad)"></p>
+    <ol>
+      <li>github.com → Settings → Developer settings → Fine-grained tokens → Generate new token.</li>
+      <li>Only select repositories → the reelmaker repo.</li>
+      <li>Permissions: <code>Contents: Read and write</code> and <code>Actions: Read</code> (<code>Issues: Read</code> is optional).</li>
+    </ol>
   </section>
 
-  <section id="tab-queue"></section>
-  <section id="tab-requests" hidden></section>
-  <section id="tab-history" hidden></section>
-  <section id="tab-activity" hidden></section>
+  <div id="app" hidden>
+    <div id="banners"></div>
+    <p class="say-line" id="say">Checking the pipeline…</p>
+
+    <section class="row health" id="health">
+      <div class="card skel" id="h-tick"><div class="h"><span class="lbl">Pipeline tick</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
+      <div class="card skel" id="h-mac"><div class="h"><span class="lbl">Mac builder</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
+      <div class="card skel" id="h-up"><div class="h"><span class="lbl">Uploads</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
+      <div class="card skel" id="h-dog"><div class="h"><span class="lbl">Watchdog</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
+    </section>
+
+    <section class="row hero">
+      <div class="card skel" id="nextcard"><div class="lbl">Goes public next</div><div class="cd">—</div><div class="ttl">—</div></div>
+      <div class="card" id="tlcard">
+        <div class="h"><span class="lbl" id="tltitle">Next 48 hours</span>
+          <div class="legend"><span>scheduled</span><span class="c">ready, likely slot</span><span class="b">open slot</span></div></div>
+        <div class="tl" id="tl"></div>
+        <div class="tlfoot"><span class="meta" id="tlfoot"></span><span class="meta mono">India time (IST)</span></div>
+      </div>
+    </section>
+
+    <section class="row mid" id="queue">
+      <div class="card">
+        <div class="h"><span class="lbl">Coming up</span><span class="meta">Hold stops a reel before it uploads. Reels already on YouTube are changed in YouTube Studio.</span></div>
+        <table class="q" id="qtable"></table>
+      </div>
+      <div class="card ctl" id="controls">
+        <div class="h"><span class="lbl">Controls</span><span class="meta mono">config/pipeline.json</span></div>
+        <h4>Public times (IST)</h4>
+        <div class="slots" id="slots"></div>
+        <div class="readout" id="readout"></div>
+        <h4>Keep scheduled ahead</h4>
+        <div class="bufrow">at least <span class="step"><button data-k="buffer_min" data-d="-1" aria-label="fewer">−</button><span class="mono" id="bmin">–</span><button data-k="buffer_min" data-d="1" aria-label="more">+</button></span>
+          at most <span class="step"><button data-k="buffer_max" data-d="-1" aria-label="fewer">−</button><span class="mono" id="bmax">–</span><button data-k="buffer_max" data-d="1" aria-label="more">+</button></span> reels</div>
+        <div class="swrow"><div><b style="font-weight:550">Pause new uploads</b><div class="meta">Reels already scheduled still go public</div></div>
+          <button class="sw go" id="pause" role="switch" aria-checked="false" aria-label="Pause new uploads"></button></div>
+        <div class="savebar"><span class="diff" id="diff">No unsaved changes</span>
+          <span class="btns" style="margin:0"><button class="btn ghost" id="undo" disabled>Undo</button><button class="btn pri" id="save" disabled>Save</button></span></div>
+        <h4 style="margin-top:20px">Request reels <span class="seg" id="reqkind"><button aria-pressed="true" data-v="idea">One topic</button><button aria-pressed="false" data-v="niche">A niche</button></span></h4>
+        <div class="reqgrid"><input class="field" id="reqtopic" placeholder="e.g. Why Chola bronzes were cast in one pour"><input class="field mono" id="reqcount" type="number" min="1" max="30" value="5" title="How many" disabled></div>
+        <textarea class="field" id="reqnote" style="margin-top:8px" placeholder="Optional: angle, sources you trust, things to avoid"></textarea>
+        <div class="btns"><button class="btn" id="reqsend">Add request</button></div>
+        <div class="reqs" id="reqs"></div>
+      </div>
+    </section>
+
+    <section class="row" id="production">
+      <div class="card">
+        <div class="h"><span class="lbl">Production · how reels move</span><span class="meta" id="pace"></span></div>
+        <div class="flow" id="flow"></div>
+        <div class="branches" id="branches"></div>
+      </div>
+    </section>
+
+    <section class="row" id="library">
+      <div class="card">
+        <div class="h"><span class="lbl" id="libtitle">Library</span><span class="note">Views and likes will show here after YouTube is re-authorised with full access (today the key can only upload).</span></div>
+        <div class="lib" id="lib"></div>
+        <div class="btns" id="libmore" hidden><button class="btn ghost" id="libmorebtn">Show all</button></div>
+      </div>
+    </section>
+
+    <div class="foot"><span>Reads GitHub every minute while this tab is open. Times are India time.</span><span class="mono">api.github.com only · key stays in this browser</span></div>
+  </div>
 </main>
 
-<nav role="tablist">
-  <button role="tab" data-tab="queue" aria-selected="true">Queue</button>
-  <button role="tab" data-tab="requests" aria-selected="false">Request</button>
-  <button role="tab" data-tab="history" aria-selected="false">History</button>
-  <button role="tab" data-tab="activity" aria-selected="false">Activity</button>
-</nav>
-<div id="msg" class="msg" role="status"></div>
+<dialog id="dlg">
+  <div class="h"><b>Key and repository</b><button class="iconbtn" id="dlgclose" aria-label="Close">✕</button></div>
+  <p class="meta" style="margin-top:10px">Repository: <span class="mono" id="dlgrepo"></span></p>
+  <p class="meta" style="margin-top:4px">Page version: <span class="mono" id="dlgver"></span></p>
+  <div class="btns" style="margin-top:16px"><button class="btn" id="changekey">Change key</button><button class="btn ghost" id="forget" style="color:var(--bad)">Forget key on this device</button></div>
+</dialog>
+
+<div class="log" id="log" aria-live="polite"></div>
 
 <script>
 "use strict";
-// ---------- config ----------
+// ---------------------------------------------------------------- config
+const VERSION = "2026.12.10-2";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
-const VERSION = "2026-12-09b";   // bump on every change, so an old cached copy is easy to spot
-const SLOTS = ["08:03","10:03","12:03","14:03","16:03","18:03","20:03","22:03"];  // must match produce.yml cron (IST)
-const STORE = {repo: "studio.repo", token: "studio.token"};
+const REFRESH_MS = 60_000;
+const TZ = "Asia/Kolkata";
+const IST_OFFSET_MIN = 330;
+const KEYS = {repo: "rm.repo", token: "rm.token"};
+const REQ_HEADER = `# Reel requests from the Studio dashboard. The weekly scripting session reads this file,
+# researches and scripts what's here, then sets each item's status to done (with the episode ids).
+# kind: idea  -> one reel about \`topic\`
+# kind: niche -> \`count\` reels in \`niche\`
+`;
 const store = {
   get(k){ try { return localStorage.getItem(k) || ""; } catch { return ""; } },
   set(k,v){ try { localStorage.setItem(k,v); } catch {} },
   del(k){ try { localStorage.removeItem(k); } catch {} },
 };
-let REPO = store.get(STORE.repo), TOKEN = store.get(STORE.token);
-const blobCache = new Map();
+// The old Studio (same address) kept its key under studio.*; take it over once so nobody has to paste it again.
+if (!store.get(KEYS.token) && store.get("studio.token")) {
+  store.set(KEYS.repo, store.get("studio.repo")); store.set(KEYS.token, store.get("studio.token"));
+  store.del("studio.token"); store.del("studio.repo");
+}
+let REPO = store.get(KEYS.repo), TOKEN = store.get(KEYS.token);
+document.getElementById("ver").textContent = VERSION;
 
-// ---------- tiny helpers ----------
+// ---------------------------------------------------------------- helpers
 const $ = (s, el=document) => el.querySelector(s);
 function h(tag, attrs={}, ...kids){
   const el = document.createElement(tag);
   for (const [k,v] of Object.entries(attrs||{})) {
     if (v == null || v === false) continue;
     if (k === "class") el.className = v;
-    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
     else if (k === "text") el.textContent = v;
+    else if (k === "style") el.style.cssText = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
     else el.setAttribute(k, v === true ? "" : v);
   }
   for (const c of kids.flat()) if (c != null && c !== false) el.append(c instanceof Node ? c : document.createTextNode(String(c)));
   return el;
 }
-const safeLink = (u, text) => /^https:\/\//.test(u||"") ? h("a",{href:u,target:"_blank",rel:"noopener noreferrer"}, text||u) : h("span",{}, text||u||"");
-let msgTimer;
-function toast(text, err=false){
-  const m = $("#msg"); m.textContent = text; m.className = "msg" + (err ? " err" : ""); m.style.display = "block";
-  clearTimeout(msgTimer); msgTimer = setTimeout(()=>{ m.style.display = "none"; }, err ? 7000 : 3500);
+const ext = (href, text, cls) => /^https:\/\//.test(href||"") ? h("a",{href, target:"_blank", rel:"noopener noreferrer", class:cls}, text) : h("span",{class:cls}, text);
+const now = () => Date.now();
+const ts = s => { const t = Date.parse(s); return isNaN(t) ? null : t; };
+const MIN = 60e3, HOUR = 60*MIN, DAY = 24*HOUR;
+function ago(t){
+  if (t == null) return "never";
+  const d = Math.max(0, now() - t);
+  if (d < MIN) return Math.round(d/1000) + " s ago";
+  if (d < HOUR) return Math.round(d/MIN) + " min ago";
+  if (d < DAY) { const hh = Math.floor(d/HOUR), mm = Math.round((d%HOUR)/MIN); return hh + " h" + (mm ? " " + mm + " min" : "") + " ago"; }
+  return Math.round(d/DAY) + " days ago";
 }
-const enc = s => { const b = new TextEncoder().encode(s); let bin = ""; for (const x of b) bin += String.fromCharCode(x); return btoa(bin); };
+function dur(ms){
+  if (ms == null || ms < 0) return "—";
+  if (ms < HOUR) return Math.max(1, Math.round(ms/MIN)) + " min";
+  const hh = Math.floor(ms/HOUR), mm = Math.round((ms%HOUR)/MIN);
+  return hh + " h" + (mm ? " " + mm + " min" : "");
+}
+const fmt = (t, o) => new Intl.DateTimeFormat("en-GB", {timeZone: TZ, ...o}).format(new Date(t));
+const hm = t => fmt(t, {hour:"2-digit", minute:"2-digit", hour12:false});
+const dayname = t => fmt(t, {weekday:"short"});
+const daylabel = t => fmt(t, {weekday:"short", day:"numeric", month:"short"});
+function istDayStart(t){ const d = new Date(t + IST_OFFSET_MIN*MIN); d.setUTCHours(0,0,0,0); return d.getTime() - IST_OFFSET_MIN*MIN; }
+function slotTime(day0, s){ const [a,b] = s.split(":").map(Number); return day0 + (a*60 + b)*MIN; }
+function whenLabel(t){
+  const today = istDayStart(now());
+  const d = istDayStart(t);
+  const pre = d === today ? "Today" : d === today + DAY ? "Tomorrow" : dayname(t);
+  return pre + " " + hm(t);
+}
+const whenMid = t => whenLabel(t).replace(/^(Today|Tomorrow)/, w => w.toLowerCase());
+function countdown(ms){
+  if (ms <= 0) return "now";
+  const s = Math.floor(ms/1000), d = Math.floor(s/86400), hh = Math.floor(s%86400/3600), mm = Math.floor(s%3600/60), ss = s%60;
+  const p = n => String(n).padStart(2,"0");
+  return (d ? d + "d " : "") + p(hh) + ":" + p(mm) + ":" + p(ss);
+}
+const median = a => { if (!a.length) return null; const s = [...a].sort((x,y)=>x-y); return s[Math.floor(s.length/2)]; };
+const b64dec = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g,"")), c => c.charCodeAt(0)));
+const b64enc = s => { let bin = ""; for (const x of new TextEncoder().encode(s)) bin += String.fromCharCode(x); return btoa(bin); };
+function hueOf(s){ let x = 0; for (const c of String(s)) x = (x*31 + c.charCodeAt(0)) % 360; return x; }
 
-// ---------- GitHub API ----------
-async function gh(path, {method="GET", body, accept="application/vnd.github+json", raw=false}={}){
-  const r = await fetch("https://api.github.com" + path, {
-    method, cache: "no-store",
-    headers: {"Authorization": "Bearer " + TOKEN, "Accept": accept, "X-GitHub-Api-Version": "2022-11-28",
-              ...(body ? {"Content-Type": "application/json"} : {})},
-    body: body ? JSON.stringify(body) : undefined,
-  });
-  if (r.status === 404) return null;
-  if (!r.ok) {
-    let detail = ""; try { detail = (await r.json()).message || ""; } catch {}
-    const e = new Error(`GitHub ${r.status}${detail ? ": " + detail : ""}`); e.status = r.status; throw e;
-  }
-  if (r.status === 204) return true;
-  if (raw === "blob") return r.blob();
-  if (raw) return r.text();
-  return r.json();
-}
-const contents = p => `/repos/${REPO}/contents/${p}?ref=${BRANCH}`;
-const listDir = async p => (await gh(contents(p))) || [];
-const readText = p => gh(contents(p), {accept: "application/vnd.github.raw+json", raw: true});
-async function readJSON(p, fallback){ const t = await readText(p); if (t == null) return fallback; try { return JSON.parse(t); } catch { return fallback; } }
-async function imageURL(p){
-  if (blobCache.has(p)) return blobCache.get(p);
-  const b = await gh(contents(p), {accept: "application/vnd.github.raw+json", raw: "blob"});
-  const u = b ? URL.createObjectURL(b) : ""; blobCache.set(p, u); return u;
-}
-async function writeFile(p, text, message){
-  const cur = await gh(contents(p));            // need the current sha to update
-  return gh(`/repos/${REPO}/contents/${p}`, {method: "PUT", body: {message, content: enc(text), branch: BRANCH, ...(cur && cur.sha ? {sha: cur.sha} : {})}});
-}
-const dispatch = (workflow, inputs) => gh(`/repos/${REPO}/actions/workflows/${workflow}/dispatches`, {method: "POST", body: {ref: BRANCH, inputs}});
-
-// ---------- data ----------
-let DATA = null;
-async function loadAll(){
-  const files = (await listDir("episodes")).filter(f => /^\d{4}-[a-z0-9-]+\.yaml$/.test(f.name)).map(f => f.name).sort();
-  const [published, settingsDir, uploadsDir, reviewDir, runs] = await Promise.all([
-    readJSON("episodes/published.json", []), listDir("episodes/settings"), listDir("episodes/uploads"), listDir("review"),
-    gh(`/repos/${REPO}/actions/workflows/produce.yml/runs?per_page=20`).catch(() => null)]);
-  // a post that is running right now ("post episodes/0004-x.yaml"): its card shows "posting", with no Post button
-  const posting = new Set(((runs && runs.workflow_runs) || []).filter(x => x.status !== "completed")
-    .map(x => (String(x.display_title || "").match(/episodes\/(\d{4})-/) || [])[1]).filter(Boolean));
-  const settingsNames = new Set(settingsDir.map(f => f.name)), uploadNames = new Set(uploadsDir.map(f => f.name));
-  const reviewIds = new Set(reviewDir.filter(f => f.type === "dir").map(f => f.name));
-  const eps = await Promise.all(files.map(async name => {
-    let y = {}; try { y = jsyaml.load(await readText("episodes/" + name)) || {}; } catch (e) { y = {_error: String(e.message || e)}; }
-    const id = String(y.id || name.slice(0,4));
-    const s = settingsNames.has(id + ".json") ? await readJSON(`episodes/settings/${id}.json`, {}) : {};
-    const up = uploadNames.has(id + ".json") ? await readJSON(`episodes/uploads/${id}.json`, {}) : {};
-    return {name, slug: name.replace(/\.yaml$/,""), id, y, s, up, hasReview: reviewIds.has(id), posting: posting.has(id),
-            published: published.includes(id) || (Object.keys(up).length > 0 && (Array.isArray(s.platforms) ? s.platforms : ["youtube"]).every(p => p in up))};
-  }));
-  DATA = {eps};
-}
-function settingsOf(ep){
-  const s = ep.s || {};
-  return {approved: s.approved === true, platforms: Array.isArray(s.platforms) ? s.platforms : ["youtube"],
-          privacy: s.privacy || "private", publish_at: s.publish_at || null, title: s.title || "", caption: s.caption || "", hashtags: s.hashtags || null};
-}
-function stateOf(ep){
-  if (ep.published) return "published";
-  if (ep.posting) return "posting";
-  if (ep.y.status !== "ready") return "draft";
-  const s = settingsOf(ep);
-  if (!s.approved || !s.platforms.length) return "held";
-  if (s.publish_at && new Date(s.publish_at) > new Date()) return "scheduled";
-  return "due";
-}
-function seconds(ep){
-  const words = (ep.y.shots||[]).map(s => String(s.say||"")).join(" ").split(/\s+/).filter(Boolean).length;
-  return Math.round(words / 2.9);
-}
-const IST = 5.5*3600e3;
-function fmtIST(iso){
-  if (!iso) return "next slot after approval";
-  const d = new Date(new Date(iso).getTime() + IST);
-  return d.toISOString().slice(0,10) + " " + d.toISOString().slice(11,16) + " IST";
+function toast(content, kind="ok", ms=6000){
+  const t = h("div",{class:"toast " + kind}, content);
+  $("#log").append(t);
+  setTimeout(() => { t.style.transition = "opacity .3s"; t.style.opacity = "0"; setTimeout(() => t.remove(), 320); }, ms);
 }
 
-// ---------- queue ----------
-function renderQueue(){
-  const root = $("#tab-queue"); root.replaceChildren();
-  if (!DATA) return;
-  const list = DATA.eps.filter(e => !e.published).sort((a,b) => a.name.localeCompare(b.name));
-  if (!list.length) { root.append(h("p",{class:"empty"},"No unpublished episodes. Request new reels in the Request tab.")); return; }
-  const posted = DATA.eps.filter(e => e.published).length;
-  const toHistory = h("button",{class:"ghost"}, `${posted} posted → History`);
-  toHistory.addEventListener("click", () => showTab("history"));
-  root.append(h("div",{class:"qhead"}, h("span",{class:"hint grow", style:"margin:0"}, `Posting runs at ${SLOTS.join(", ")} IST. An approved reel goes out at the first slot after its publish time (about 20 minutes to render).`), posted ? toHistory : null));
-  const grid = h("div",{class:"qgrid"});
-  for (const ep of list) grid.append(episodeCard(ep));
-  root.append(grid);
-}
-function episodeCard(ep){
-  const s = settingsOf(ep), st = stateOf(ep);
-  const card = h("article",{class:"card"});
-  if (ep.y._error) { card.append(h("div",{class:"title"},ep.name), h("p",{class:"meta"},"Could not read this file: " + ep.y._error)); return card; }
-  card.append(
-    h("div",{class:"row"}, h("span",{class:"chip " + st}, st), h("span",{class:"meta"}, `#${ep.id} · ~${seconds(ep)} s · ${(ep.y.shots||[]).length} shots`)),
-    h("div",{class:"title", style:"margin-top:6px"}, s.title || ep.y.upload_title || ep.slug),
-    h("div",{class:"meta"}, st === "scheduled" || st === "due" ? "Publish: " + fmtIST(s.publish_at) + " · " + s.platforms.join(" + ") + " · " + s.privacy : ""),
-  );
-  // review sheet
-  const rev = h("div");
-  if (ep.hasReview) {
-    const frames = h("details",{}, h("summary",{},"Review frames"));
-    let loaded = false;
-    frames.addEventListener("toggle", async () => {
-      if (!frames.open || loaded) return; loaded = true;
-      const grid = h("div",{class:"frames"});
-      const bar = h("div",{class:"revbar"});
-      frames.append(bar, grid);
-      const sheetBtn = h("button",{class:"ghost"},"Contact sheet");
-      sheetBtn.addEventListener("click", async () => { const u = await imageURL(`review/${ep.id}/sheet.jpg`).catch(() => ""); u ? lightbox("img", u) : toast("No contact sheet for this episode.", true); });
-      bar.append(sheetBtn, watchButton(ep));
-      try {
-        const files = (await listDir(`review/${ep.id}`)).filter(f => f.type === "file" && /\.jpg$/.test(f.name) && f.name !== "sheet.jpg");
-        if (!files.length) grid.replaceWith(h("p",{class:"hint"},"No per-shot frames in this review."));
-        for (const f of files) {
-          const im = h("img",{alt:f.name.replace(/\.jpg$/,""), loading:"lazy"});
-          const b = h("button",{title:f.name.replace(/\.jpg$/,""), "aria-label":"Enlarge " + f.name}, im);
-          b.addEventListener("click", () => im.src && lightbox("img", im.src));
-          grid.append(b);
-          imageURL(`review/${ep.id}/${f.name}`).then(u => { if (u) im.src = u; });
-        }
-      } catch (e) { grid.replaceWith(h("p",{class:"hint"},"Could not list frames: " + e.message)); }
+// ---------------------------------------------------------------- GitHub API
+class GHError extends Error { constructor(msg, status, kind){ super(msg); this.status = status; this.kind = kind; } }
+async function gh(path, {method="GET", body, accept="application/vnd.github+json"}={}){
+  let r;
+  try {
+    r = await fetch("https://api.github.com" + path, {
+      method, cache: "no-store",
+      headers: {"Authorization": "Bearer " + TOKEN, "Accept": accept, "X-GitHub-Api-Version": "2022-11-28", ...(body ? {"Content-Type":"application/json"} : {})},
+      body: body ? JSON.stringify(body) : undefined,
     });
-    rev.append(frames);
-  } else rev.append(h("p",{class:"hint"},"No review render yet. “Make review” builds one (about 20 minutes)."));
-  card.append(rev);
-  // claims
-  const claims = h("details",{}, h("summary",{}, `Claims and sources (${(ep.y.claims||[]).length})`));
-  for (const c of (ep.y.claims||[])) {
-    claims.append(h("div",{class:"claim"}, h("span",{class:"chip " + (c.status||"")}, c.status||"?"), " ", String(c.text||""),
-      h("div",{}, ...(c.sources||[]).map(u => { const url = String(u).split(" ")[0]; return h("div",{}, safeLink(url, String(u))); }))));
-  }
-  card.append(claims);
-  if (ep.posting) card.append(h("p",{class:"hint"},"Posting now (render + upload, about 30 minutes). It moves to History when done."));
-  else if (ep.y.status === "ready") card.append(editor(ep, s), actions(ep));
-  else card.append(h("p",{class:"hint"},"Draft: the script isn't marked ready yet, so it can't be scheduled or posted."));
-  return card;
-}
-function lightbox(kind, src){
-  const el = kind === "video" ? h("video",{controls:"", playsinline:""}) : h("img",{alt:""});
-  el.src = src;
-  const box = h("div",{class:"lightbox", role:"dialog", "aria-label":"Enlarged view"}, el);
-  const close = () => { box.remove(); document.removeEventListener("keydown", esc); };
-  const esc = e => { if (e.key === "Escape") close(); };
-  box.addEventListener("click", e => { if (e.target === box) close(); });
-  document.addEventListener("keydown", esc);
-  document.body.append(box);
-  if (kind === "video") { el.style.cursor = "auto"; el.play().catch(() => {}); }
-}
-function watchButton(ep){
-  // the review video itself (720p copy on the "previews" branch)
-  const watch = h("button",{class:"ghost"}, "▶ Watch preview");
-  watch.addEventListener("click", async () => {
-    watch.disabled = true; watch.textContent = "Loading video…";
-    try {
-      const b = await gh(`/repos/${REPO}/contents/${ep.id}.mp4?ref=previews`, {accept: "application/vnd.github.raw+json", raw: "blob"});
-      if (!b) { watch.textContent = "No preview video yet"; return; }
-      lightbox("video", URL.createObjectURL(new Blob([b], {type: "video/mp4"})));
-      watch.textContent = "▶ Watch preview";
-    } catch (e) { watch.textContent = "▶ Watch preview"; toast("Could not load video: " + e.message, true); }
-    finally { watch.disabled = false; }
-  });
-  return watch;
-}
-function editor(ep, s){
-  const box = h("details",{}, h("summary",{},"Publishing settings"));
-  const approved = h("input",{type:"checkbox", id:`ap-${ep.id}`}); approved.checked = s.approved;
-  const yt = h("input",{type:"checkbox"}); yt.checked = s.platforms.includes("youtube");
-  const ig = h("input",{type:"checkbox"}); ig.checked = s.platforms.includes("instagram");
-  const privacy = h("select",{}, ...["public","unlisted","private"].map(p => h("option",{value:p}, p)));
-  privacy.value = s.privacy;
-  const date = h("input",{type:"date"});
-  const slot = h("select",{}, h("option",{value:""},"Next slot after approval"), ...SLOTS.map(t => h("option",{value:t}, t + " IST")));
-  if (s.publish_at) {
-    const d = new Date(new Date(s.publish_at).getTime() + IST).toISOString();
-    date.value = d.slice(0,10); const hm = d.slice(11,16); slot.value = SLOTS.includes(hm) ? hm : "";
-  }
-  const title = h("input",{value: s.title || ep.y.upload_title || "", maxlength: "90"});
-  const caption = h("textarea",{}); caption.value = s.caption || String(ep.y.description||"").trim();
-  const tags = h("input",{value: (s.hashtags || ep.y.hashtags || []).join(" ")});
-  const save = h("button",{class:"primary"},"Save");
-  save.addEventListener("click", async () => {
-    const platforms = [yt.checked && "youtube", ig.checked && "instagram"].filter(Boolean);
-    let publish_at = null;
-    if (slot.value) {
-      if (!date.value) { toast("Pick a date for that time slot.", true); return; }
-      publish_at = `${date.value}T${slot.value}:00+05:30`;
+  } catch (e) { throw new GHError("Can't reach GitHub. Is the laptop offline?", 0, "network"); }
+  if (r.status === 404) return null;
+  if (r.status === 204) return true;
+  if (!r.ok) {
+    let msg = ""; try { msg = (await r.json()).message || ""; } catch {}
+    if (r.status === 401) throw new GHError("GitHub refused the key (expired or wrong). Make a new one and connect again.", 401, "auth");
+    if ((r.status === 403 || r.status === 429) && r.headers.get("x-ratelimit-remaining") === "0") {
+      const reset = Number(r.headers.get("x-ratelimit-reset")) * 1000;
+      throw new GHError("GitHub's hourly limit is used up; it resets at " + hm(reset) + ".", r.status, "rate");
     }
-    const out = {approved: approved.checked, platforms, privacy: privacy.value, publish_at};
-    const t = title.value.trim(); if (t && t !== ep.y.upload_title) out.title = t;
-    const c = caption.value.trim(); if (c && c !== String(ep.y.description||"").trim()) out.caption = c;
-    const hs = tags.value.split(/[\s,]+/).filter(Boolean).map(x => x.startsWith("#") ? x : "#" + x);
-    if (hs.join(" ") !== (ep.y.hashtags||[]).join(" ")) out.hashtags = hs;
-    save.disabled = true;
-    try {
-      await writeFile(`episodes/settings/${ep.id}.json`, JSON.stringify(out, null, 1) + "\n", `studio: settings for ${ep.id}`);
-      ep.s = out; toast("Saved."); const old = save.closest("article"); const fresh = episodeCard(ep); old.replaceWith(fresh);
-    } catch (e) { toast("Save failed: " + e.message, true); }
-    finally { save.disabled = false; }
-  });
-  box.append(
-    h("label",{class:"toggle", for:`ap-${ep.id}`}, approved, h("span",{},"Approved for posting")),
-    h("label",{},"Platforms"), h("div",{class:"grid2"}, h("label",{class:"toggle"}, yt, h("span",{},"YouTube")), h("label",{class:"toggle"}, ig, h("span",{},"Instagram"))),
-    h("label",{},"Privacy (YouTube)"), privacy,
-    h("label",{},"Publish (IST)"), h("div",{class:"grid2"}, date, slot),
-    h("label",{},"Title"), title,
-    h("label",{},"Caption"), caption,
-    h("label",{},"Hashtags"), tags,
-    h("p",{class:"hint"},"YouTube uploads stay private until the API project passes Google's audit, whatever you pick here."),
-    h("div",{class:"row", style:"margin-top:12px"}, save),
-  );
-  return box;
+    if (r.status === 403) throw new GHError("The key isn't allowed to do this" + (msg ? " (" + msg + ")" : "") + ".", 403, "perm");
+    throw new GHError("GitHub said " + r.status + (msg ? ": " + msg : ""), r.status, msg.toLowerCase().includes("sha") || r.status === 409 ? "conflict" : "http");
+  }
+  return accept.includes("raw") ? r.text() : r.json();
 }
-function actions(ep){
-  const make = h("button",{}, "Make review");
-  make.addEventListener("click", async () => {
-    make.disabled = true;
-    try { await dispatch("render-check.yml", {episode: ep.slug}); toast("Review render started. Check Activity; sheets appear here in about 20 minutes."); }
-    catch (e) { toast("Could not start: " + e.message, true); } finally { make.disabled = false; }
-  });
-  const post = h("button",{class:"warn"}, "Post now");
-  post.addEventListener("click", async () => {
-    const s = settingsOf(ep);
-    const plats = s.platforms.map(p => p === "youtube" ? "YouTube" : "Instagram");
-    if (!plats.length) { toast("No platform selected: open Publishing settings, tick one and Save.", true); return; }
-    if (!confirm(`Render and post “${s.title || ep.y.upload_title}” now to ${plats.join(" and ")} (${s.privacy})?\n\nThis uses the saved settings.`)) return;
-    post.disabled = true;
-    try { await dispatch("produce.yml", {episode: `episodes/${ep.name}`, upload: "true"}); toast("Posting started. Check Activity."); }
-    catch (e) { toast("Could not start: " + e.message, true); } finally { post.disabled = false; }
-  });
-  return h("div",{class:"row", style:"margin-top:12px"}, make, h("span",{class:"grow"}), post);
+const R = p => `/repos/${REPO}${p}`;
+async function readFile(path){                       // {text, sha} or null
+  const j = await gh(R(`/contents/${path}?ref=${BRANCH}`));
+  if (!j || Array.isArray(j)) return null;
+  return {text: j.content ? b64dec(j.content) : await gh(R(`/git/blobs/${j.sha}`), {accept:"application/vnd.github.raw+json"}), sha: j.sha};
+}
+const listDir = async p => { const j = await gh(R(`/contents/${p}?ref=${BRANCH}`)); return Array.isArray(j) ? j : []; };
+// Blobs are content-addressed, so a cached copy can never be stale.
+async function blob(sha){
+  const k = "rm.blob." + sha, hit = store.get(k);
+  if (hit) return hit;
+  const t = await gh(R(`/git/blobs/${sha}`), {accept: "application/vnd.github.raw+json"});
+  if (t != null && t.length < 60000) store.set(k, t);
+  return t;
+}
+// Change one file safely: re-read it, apply `change` to the fresh text, write with its sha; retry on a conflict.
+async function updateFile(path, change, message){
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    const cur = await readFile(path);
+    const next = change(cur ? cur.text : null);
+    if (next == null || (cur && next === cur.text)) return {unchanged: true};
+    try {
+      const res = await gh(R(`/contents/${path}`), {method:"PUT", body:{message, content: b64enc(next), branch: BRANCH, ...(cur ? {sha: cur.sha} : {})}});
+      return {commit: res.commit, text: next};
+    } catch (e) {
+      if ((e.status === 409 || e.status === 422) && attempt < 3) continue;   // someone else wrote it first: re-read and retry
+      throw e;
+    }
+  }
+}
+function saved(path, res, what){
+  if (res.unchanged) { toast(h("span",{}, what + ": nothing to change.")); return; }
+  const sha = res.commit && res.commit.sha ? res.commit.sha.slice(0,7) : "";
+  toast(h("span",{}, "✓ ", what, h("br"), h("span",{class:"meta mono"}, path + " · "), ext(res.commit && res.commit.html_url, sha, "mono")));
 }
 
-// ---------- requests ----------
-const REQ_HEADER = `# Reel requests from the Studio dashboard. The weekly scripting session reads this file,
-# researches and scripts what's here, then sets each item's status to done (with the episode ids).
-# kind: idea  -> one reel about \`topic\`
-# kind: niche -> \`count\` reels in \`niche\`
-`;
-async function renderRequests(){
-  const root = $("#tab-requests"); root.replaceChildren();
-  const kind = h("select",{}, h("option",{value:"idea"},"One reel about a topic"), h("option",{value:"niche"},"Several reels in a niche"));
-  const topic = h("input",{placeholder:"e.g. Why the Konark wheel is a sundial"});
-  const count = h("input",{type:"number", min:"1", max:"30", value:"5"});
-  const note = h("textarea",{placeholder:"Optional: angle, sources you trust, things to avoid"}); note.style.minHeight = "70px";
-  const countWrap = h("div",{hidden:true}, h("label",{},"How many"), count);
-  const topicLabel = h("label",{},"Topic");
-  kind.addEventListener("change", () => { countWrap.hidden = kind.value !== "niche"; topicLabel.textContent = kind.value === "niche" ? "Niche" : "Topic"; });
-  const send = h("button",{class:"primary"},"Add request");
-  const listBox = h("div");
-  send.addEventListener("click", async () => {
-    const text = topic.value.trim(); if (!text) { toast("Write a topic or niche first.", true); return; }
-    send.disabled = true;
-    try {
-      const cur = jsyaml.load((await readText("topics/requests.yaml")) || "requests: []") || {};
-      const reqs = Array.isArray(cur.requests) ? cur.requests : [];
-      const item = {id: "r" + Date.now().toString(36), kind: kind.value, created: new Date().toISOString().slice(0,16) + "Z", status: "new"};
-      if (kind.value === "idea") item.topic = text; else { item.niche = text; item.count = Math.max(1, Math.min(30, parseInt(count.value,10) || 1)); }
-      if (note.value.trim()) item.note = note.value.trim();
-      reqs.push(item);
-      await writeFile("topics/requests.yaml", REQ_HEADER + jsyaml.dump({requests: reqs}, {lineWidth: 120}), `studio: request ${item.id}`);
-      topic.value = ""; note.value = ""; toast("Request added."); showRequests(listBox, reqs);
-    } catch (e) { toast("Could not save: " + e.message, true); } finally { send.disabled = false; }
-  });
-  root.append(h("div",{class:"card"}, h("div",{class:"title"},"Request new reels"),
-    h("p",{class:"meta"},"The weekly scripting session researches and writes these, then they show up in the Queue for you to approve."),
-    h("label",{},"What"), kind, topicLabel, topic, countWrap, h("label",{},"Notes"), note, h("div",{class:"row", style:"margin-top:12px"}, send)),
-    h("h2",{},"Requests"), listBox);
+// ---------------------------------------------------------------- load
+let D = null, lastLoad = null, loading = false, loadError = null, libAll = false;
+const draft = {cfg: null};            // unsaved control edits
+
+function parseEpisode(text, name){
+  const g = re => { const m = text.match(re); return m ? m[1].trim() : ""; };
+  return {
+    name, id: g(/^id:\s*"?(\d{4})"?/m) || name.slice(0,4),
+    status: g(/^status:\s*([a-z_]+)/m) || "draft",
+    title: g(/^upload_title:\s*"(.*)"\s*$/m) || g(/^upload_title:\s*(.*)$/m) || name.slice(5).replace(/\.yaml$/,"").replace(/-/g," "),
+  };
+}
+function parseLedger(md){
+  const out = [];
+  const sec = md.split(/^## Ledger\s*$/m)[1];
+  if (!sec) return out;
+  for (const line of sec.split("\n")) {
+    if (/^## /.test(line)) break;
+    if (!/^\|/.test(line) || /^\|\s*-/.test(line) || /^\|\s*Batch\s*\|/.test(line)) continue;
+    const c = line.split("|").slice(1,-1).map(s => s.trim());
+    if (c.length < 4) continue;
+    const ids = [...c[2].matchAll(/\d{4}/g)].map(m => m[0]);
+    let range = ids;
+    if (ids.length === 2 && /[–-]/.test(c[2])) { range = []; for (let i = +ids[0]; i <= +ids[1]; i++) range.push(String(i).padStart(4,"0")); }
+    const st = c[3].toLowerCase();
+    const stage = /research/.test(st) ? "research" : /scout/.test(st) ? "scout" : /build/.test(st) ? "build" : /ready|upload|post/.test(st) ? "done" : "other";
+    const m = c[3].match(/(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})Z/);
+    out.push({name: c[0], branch: c[1].replace(/`/g,""), ids: range, stageText: c[3], stage, claimed: m ? ts(m[1] + "T" + m[2] + ":00Z") : null, notes: c[4] || ""});
+  }
+  return out;
+}
+
+async function load(){
+  if (loading) return; loading = true;
+  $("#refresh").classList.add("spin");
   try {
-    const cur = jsyaml.load((await readText("topics/requests.yaml")) || "requests: []") || {};
-    showRequests(listBox, Array.isArray(cur.requests) ? cur.requests : []);
-  } catch (e) { listBox.append(h("p",{class:"empty"},"Could not read requests: " + e.message)); }
-}
-function showRequests(box, reqs){
-  box.replaceChildren();
-  if (!reqs.length) { box.append(h("p",{class:"empty"},"No requests yet.")); return; }
-  for (const r of [...reqs].reverse()) box.append(h("div",{class:"card"},
-    h("div",{class:"row"}, h("span",{class:"chip " + (r.status === "done" ? "published" : "scheduled")}, String(r.status||"new")), h("span",{class:"meta"}, String(r.created||""))),
-    h("div",{class:"title", style:"margin-top:6px"}, r.kind === "niche" ? `${r.count} reels: ${r.niche}` : String(r.topic||"")),
-    r.note ? h("div",{class:"meta"}, String(r.note)) : null,
-    r.episodes ? h("div",{class:"meta"}, "Episodes: " + [].concat(r.episodes).join(", ")) : null));
-}
-
-// ---------- history ----------
-function renderHistory(){
-  const root = $("#tab-history"); root.replaceChildren();
-  if (!DATA) return;
-  const done = DATA.eps.filter(e => e.published || Object.keys(e.up||{}).length).sort((a,b) => b.name.localeCompare(a.name));
-  if (!done.length) { root.append(h("p",{class:"empty"},"Nothing published yet.")); return; }
-  for (const ep of done) {
-    const links = [];
-    for (const [plat, v] of Object.entries(ep.up||{})) {
-      const when = v && v.at ? new Date(v.at*1000 + IST).toISOString().slice(0,16).replace("T"," ") + " IST" : "";
-      links.push(h("div",{}, h("b",{}, plat === "youtube" ? "YouTube " : "Instagram "), v && v.url ? safeLink(v.url, "open") : h("span",{class:"meta"},"posted (id " + String(v && v.id || "?") + ")"), " ", h("span",{class:"meta"}, when)));
-    }
-    root.append(h("div",{class:"card"}, h("div",{class:"row"}, h("span",{class:"chip published"}, ep.published ? "published" : "partly posted"), h("span",{class:"meta"},"#" + ep.id)),
-      h("div",{class:"title", style:"margin-top:6px"}, settingsOf(ep).title || ep.y.upload_title || ep.slug), ...links));
+    const soft = p => p.catch(e => { if (e.kind === "auth" || e.kind === "network" || e.kind === "rate") throw e; return {__err: e}; });
+    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, issues, branches, wdog] = await Promise.all([
+      listDir("episodes"), listDir("episodes/uploads"), listDir("episodes/settings"),
+      soft(readFile("status/tick.json")), soft(readFile("config/pipeline.json")), soft(readFile("episodes/published.json")),
+      soft(readFile("docs/14-continuous.md")), soft(readFile("topics/requests.yaml")),
+      soft(gh(R(`/actions/runs?per_page=80`))),
+      soft(gh(R(`/issues?labels=watchdog&state=all&per_page=5`))),
+      soft(gh(R(`/branches?per_page=100`))),
+      soft(readFile("status/watchdog.json")),
+    ]);
+    const epFiles = epDir.filter(f => /^\d{4}-[a-z0-9-]+\.yaml$/.test(f.name));
+    const [eps, ups, sets] = await Promise.all([
+      Promise.all(epFiles.map(async f => parseEpisode((await blob(f.sha)) || "", f.name))),
+      Promise.all(upDir.filter(f => /^\d{4}\.json$/.test(f.name)).map(async f => { try { return [f.name.slice(0,4), JSON.parse(await blob(f.sha))]; } catch { return [f.name.slice(0,4), {}]; } })),
+      Promise.all(setDir.filter(f => /^\d{4}\.json$/.test(f.name)).map(async f => { try { return [f.name.slice(0,4), JSON.parse(await blob(f.sha))]; } catch { return [f.name.slice(0,4), {}]; } })),
+    ]);
+    const j = (x, fb) => { if (!x || x.__err) return fb; try { return JSON.parse(x.text); } catch { return fb; } };
+    let reqList = [];
+    if (reqs && !reqs.__err && window.jsyaml) { try { reqList = (jsyaml.load(reqs.text) || {}).requests || []; } catch {} }
+    D = {
+      eps: eps.sort((a,b) => a.id.localeCompare(b.id)),
+      uploads: Object.fromEntries(ups), settings: Object.fromEntries(sets),
+      tick: j(tick, null), tickErr: tick && tick.__err,
+      cfg: Object.assign({youtube_slots_ist: [], buffer_min: 10, buffer_max: 15, paused: false}, j(cfg, {})), cfgErr: cfg && cfg.__err, cfgMissing: !cfg,
+      published: new Set(j(pub, [])),
+      ledger: ledger && !ledger.__err ? parseLedger(ledger.text) : [],
+      requests: Array.isArray(reqList) ? reqList : [],
+      runs: runs && !runs.__err ? runs.workflow_runs || [] : null, runsErr: runs && runs.__err,
+      issues: Array.isArray(issues) ? issues.filter(i => !i.pull_request) : null, issuesErr: issues && issues.__err,
+      branches: Array.isArray(branches) ? branches.map(b => b.name) : [],
+      wdog: j(wdog, null),
+    };
+    if (!draft.cfg) draft.cfg = cloneCfg(D.cfg);
+    lastLoad = now(); loadError = null;
+    render();
+    checkVersion();
+  } catch (e) {
+    loadError = e;
+    renderBanners();
+    if (e.kind === "auth") { showConnect(e.message); }
+  } finally {
+    loading = false; $("#refresh").classList.remove("spin");
   }
 }
 
-// ---------- activity ----------
-async function renderActivity(){
-  const root = $("#tab-activity"); root.replaceChildren(h("p",{class:"empty"},"Loading…"));
+let versionChecked = false;
+async function checkVersion(){
+  if (versionChecked) return; versionChecked = true;
   try {
-    const r = await gh(`/repos/${REPO}/actions/runs?per_page=20`);
-    root.replaceChildren();
-    const runs = (r && r.workflow_runs || []).filter(x => /produce|render-check/.test(x.path || x.name || ""));
-    if (!runs.length) { root.append(h("p",{class:"empty"},"No runs yet.")); return; }
-    for (const x of runs) {
-      const st = x.status === "completed" ? (x.conclusion || "done") : x.status;
-      const cls = st === "success" ? "due" : st === "failure" ? "held" : st === "skipped" ? "held" : "scheduled";
-      root.append(h("div",{class:"card"}, h("div",{class:"row"}, h("span",{class:"chip " + cls}, st), h("span",{class:"meta grow"}, new Date(new Date(x.created_at).getTime()+IST).toISOString().slice(0,16).replace("T"," ") + " IST")),
-        h("div",{class:"title", style:"margin-top:6px"}, String(x.display_title || x.name)), h("div",{class:"meta"}, String(x.name)), safeLink(x.html_url, "Open on GitHub")));
-    }
-  } catch (e) { root.replaceChildren(h("p",{class:"empty"},"Could not load runs: " + e.message)); }
+    const f = await readFile("studio/index.html");
+    const m = f && f.text.match(/const VERSION = "([^"]+)"/);
+    if (m && m[1] !== VERSION) { D.newer = m[1]; renderBanners(); }
+  } catch {}
 }
 
-// ---------- shell ----------
-let current = "queue";
-function showTab(t){
-  current = t;
-  for (const b of document.querySelectorAll("nav button")) b.setAttribute("aria-selected", String(b.dataset.tab === t));
-  for (const s of ["queue","requests","history","activity"]) $("#tab-" + s).hidden = s !== t || !TOKEN;
-  if (!TOKEN) return;
-  if (t === "requests") renderRequests();
-  if (t === "activity") renderActivity();
-  if (t === "history") renderHistory();
-  if (t === "queue") renderQueue();
-}
-async function refresh(){
-  if (!TOKEN || !REPO) { $("#setup").hidden = false; showTab(current); return; }
-  $("#tab-queue").replaceChildren(h("p",{class:"empty"},"Loading…"));
-  try { await loadAll(); showTab(current); }
-  catch (e) {
-    $("#tab-queue").replaceChildren(h("p",{class:"empty"}, e.status === 401 ? "The key was refused (expired or wrong). Open ⚙︎ to replace it." : "Could not load: " + e.message));
+// ---------------------------------------------------------------- model
+function model(){
+  const t = now(), cfg = D.cfg;
+  const slots = [...new Set((cfg.youtube_slots_ist||[]).filter(s => /^([01]\d|2[0-3]):[0-5]\d$/.test(s)))].sort();
+  const byId = Object.fromEntries(D.eps.map(e => [e.id, e]));
+  const yt = id => (D.uploads[id] || {}).youtube || null;
+  const held = id => (D.settings[id] || {}).approved === false;
+  const scheduled = [], ready = [], heldList = [], posted = [];
+  for (const e of D.eps) {
+    const y = yt(e.id);
+    if (y) {
+      const pa = ts(y.publish_at);
+      const row = {...e, yt: y, publishAt: pa, uploadedAt: y.at ? y.at*1000 : null};
+      if (pa && pa > t) scheduled.push(row); else posted.push(row);
+    } else if (D.published.has(e.id)) {
+      posted.push({...e, yt: null});
+    } else if (e.status === "ready") {
+      (held(e.id) ? heldList : ready).push(e);
+    }
   }
+  scheduled.sort((a,b) => a.publishAt - b.publishAt);
+  posted.sort((a,b) => ((b.publishAt||b.uploadedAt||0) - (a.publishAt||a.uploadedAt||0)) || b.id.localeCompare(a.id));
+  // likely slots for ready reels: the first free slots after the last scheduled one (same rule as posting.next_slot)
+  const projected = [];
+  if (slots.length && !cfg.paused) {
+    let after = Math.max(t + 20*MIN, ...scheduled.map(s => s.publishAt));
+    let room = Math.max(0, (Number(cfg.buffer_max)||15) - scheduled.length);
+    let day = istDayStart(after);
+    for (const e of ready) {
+      if (room-- <= 0) break;
+      let found = null;
+      for (let d = 0; d < 30 && !found; d++) for (const s of slots) { const st = slotTime(day + d*DAY, s); if (st > after) { found = st; break; } }
+      if (!found) break;
+      projected.push({...e, publishAt: found, projected: true}); after = found;
+    }
+  }
+  const runs = D.runs || [];
+  const wf = name => runs.filter(r => (r.path || "").endsWith("/" + name));
+  return {t, slots, byId, scheduled, ready, heldList, posted, projected, renderRuns: wf("render-check.yml"), produceRuns: wf("produce.yml"), watchdogRuns: wf("watchdog.yml")};
 }
-for (const b of document.querySelectorAll("nav button")) b.addEventListener("click", () => showTab(b.dataset.tab));
-$("#refresh").addEventListener("click", refresh);
-$("#openSettings").addEventListener("click", () => { $("#repo").value = REPO; $("#token").value = ""; $("#setup").hidden = !$("#setup").hidden; });
-$("#saveSetup").addEventListener("click", () => {
-  const repo = $("#repo").value.trim().replace(/^https:\/\/github\.com\//,"").replace(/\/$/,"");
-  if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) { toast("Repository should look like owner/name.", true); return; }
-  const t = $("#token").value.trim() || TOKEN;
-  if (!t) { toast("Paste your access key.", true); return; }
-  REPO = repo; TOKEN = t; store.set(STORE.repo, repo); store.set(STORE.token, t); $("#token").value = "";
-  $("#setup").hidden = true; refresh();
+
+// ---------------------------------------------------------------- render
+let M = null;
+function render(){
+  M = model();
+  $("#app").hidden = false; $("#connect").hidden = true; $("#nav").hidden = false; $("#pill").hidden = false; $("#refresh").hidden = false;
+  document.querySelectorAll(".skel").forEach(x => x.classList.remove("skel"));
+  renderBanners(); renderHealth(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
+  tickClock();
+}
+
+function renderBanners(){
+  const b = $("#banners"); b.replaceChildren();
+  if (loadError) b.append(h("div",{class:"banner bad"}, h("span",{}, loadError.message + (D ? " Showing what was loaded " + ago(lastLoad) + "." : "")), h("button",{class:"btn", onclick: load}, "Try again")));
+  if (D && D.newer) b.append(h("div",{class:"banner warn"}, h("span",{}, `A newer version of this page (${D.newer}) is in the repo. This copy is ${VERSION}. Copy studio/index.html to the reelmaker-studio repo to update it.`)));
+  if (D && D.cfgErr) b.append(h("div",{class:"banner warn"}, h("span",{}, "Couldn't read config/pipeline.json: " + D.cfgErr.message)));
+}
+
+function setCard(id, level, stText, value, sub, bars){
+  const c = $("#" + id);
+  c.className = "card enter" + (level === "bad" ? " bad" : level === "warn" ? " warn" : "");
+  const st = $(".st", c); st.className = "st " + level; st.replaceChildren(h("span",{class:"dot " + level}), stText);
+  $(".hv", c).textContent = value;
+  const hs = $(".hs", c); hs.replaceChildren(...[].concat(sub));
+  const sp = $(".spark", c); sp.replaceChildren(...(bars || []).map(([v, k], i) => h("i",{class:k||"", style:`height:${Math.max(8, Math.round(v*100))}%;animation-delay:${i*25}ms`})));
+}
+
+function health(){
+  const t = M.t, cfg = D.cfg, out = {};
+  // tick heartbeat
+  const at = D.tick ? ts(D.tick.at) : null, age = at ? t - at : null, stale = (Number(cfg.watchdog_stale_hours) || 3) * HOUR;
+  out.tick = !at ? {level:"bad", st:"no heartbeat", v:"Not reporting", sub:"status/tick.json is missing. The hourly Claude tick hasn't written yet."}
+    : age > stale ? {level:"bad", st:"stopped", v:ago(at), sub:"Over " + cfg.watchdog_stale_hours + " h without a tick. " + (D.tick.summary || "")}
+    : age > 1.5*HOUR ? {level:"warn", st:"late", v:ago(at), sub: D.tick.summary || ""}
+    : {level:"ok", st:"alive", v:ago(at), sub: D.tick.summary || ""};
+  out.tick.bars = Array.from({length:12}, (_, i) => {           // runs of the watchdog as an hourly pulse
+    const r = M.watchdogRuns[11 - i]; return r ? [.6, r.conclusion === "success" ? "ok" : r.conclusion === "failure" ? "warn" : ""] : [.12, ""];
+  });
+  // Mac
+  const rr = M.renderRuns, q = rr.filter(r => r.status === "queued" || r.status === "waiting" || r.status === "pending"), ip = rr.filter(r => r.status === "in_progress");
+  const oldestQ = q.length ? Math.min(...q.map(r => ts(r.created_at))) : null;
+  const lastDone = rr.find(r => r.status === "completed");
+  const recent = rr.filter(r => r.status === "completed").slice(0, 12).reverse();
+  const durs = recent.map(r => ts(r.updated_at) - ts(r.run_started_at || r.created_at));
+  const maxd = Math.max(...durs, 1);
+  const macBars = recent.map((r, i) => [durs[i]/maxd, r.conclusion === "success" ? "ok" : r.conclusion === "failure" ? "bad" : ""]);
+  if (D.runs == null) out.mac = {level:"warn", st:"unknown", v:"Can't see runs", sub: (D.runsErr ? D.runsErr.message + " " : "") + "The key needs Actions: Read."};
+  else if (oldestQ && t - oldestQ > HOUR) out.mac = {level:"bad", st:"asleep?", v:q.length + " waiting " + dur(t - oldestQ), sub:"Builds are waiting for the Mac. Wake it, plug it in, or check the runner app."};
+  else if (oldestQ && t - oldestQ > 30*MIN) out.mac = {level:"warn", st:"slow", v:q.length + " waiting", sub:"Oldest has waited " + dur(t - oldestQ) + ". The Mac may be asleep."};
+  else if (ip.length) out.mac = {level:"ok", st:"building", v:"Working on " + ip.length + (q.length ? " (+" + q.length + " queued)" : ""), sub: ip.map(r => r.display_title).join(" · ") + " · started " + ago(ts(r0(ip).run_started_at || r0(ip).created_at))};
+  else if (q.length) out.mac = {level:"ok", st:"starting", v:q.length + " queued", sub:"Waiting " + dur(t - oldestQ) + " so far"};
+  else out.mac = {level:"idle", st:"idle", v:"Idle", sub: lastDone ? "Last build " + ago(ts(lastDone.updated_at)) + ": " + lastDone.display_title : "No builds yet"};
+  out.mac.bars = macBars;
+  // uploads
+  const ups = Object.values(D.uploads).map(u => (u.youtube && u.youtube.at) ? u.youtube.at*1000 : null).filter(Boolean);
+  const day = ups.filter(x => t - x < DAY).length;
+  const failed = M.produceRuns.filter(r => r.conclusion === "failure" && t - ts(r.created_at) < 6*HOUR);
+  const lastUp = Math.max(0, ...ups);
+  const lastUpEp = Object.entries(D.uploads).find(([, u]) => u.youtube && u.youtube.at*1000 === lastUp);
+  const upBars = Array.from({length:12}, (_, i) => { const lo = t - (12-i)*2*HOUR, hi = lo + 2*HOUR; const n = ups.filter(x => x >= lo && x < hi).length;
+    const f = M.produceRuns.some(r => r.conclusion === "failure" && ts(r.created_at) >= lo && ts(r.created_at) < hi); return [n ? Math.min(1, .3 + n*.2) : .1, f ? "bad" : n ? "ok" : ""]; });
+  out.up = failed.length ? {level:"bad", st: failed.length + " failed", v: day + " in 24 h", sub: ["Latest failure ", ago(ts(failed[0].created_at)), ": ", ext(failed[0].html_url, "open the log")]}
+    : {level: day ? "ok" : "idle", st: "0 failed", v: day + " in 24 h", sub: lastUp ? "Last: " + (lastUpEp ? lastUpEp[0] + " " + ((M.byId[lastUpEp[0]]||{}).title || "") : "") + " · " + ago(lastUp) : "No uploads yet"};
+  if (!failed.length && M.scheduled.length + M.ready.length < (Number(cfg.buffer_min)||0)) { out.up.level = "warn"; out.up.st = "queue low"; out.up.sub = [M.scheduled.length + " scheduled + " + M.ready.length + " ready, want " + cfg.buffer_min + "+. ", out.up.sub]; }
+  if (D.cfg.paused) { out.up.level = "warn"; out.up.st = "paused"; }
+  out.up.bars = upBars;
+  // watchdog
+  const lastWd = M.watchdogRuns[0];
+  if (D.issues == null && D.wdog) {          // key without Issues permission: the watchdog's own status file
+    const w = D.wdog, checked = lastWd ? "Checked " + ago(ts(lastWd.created_at)) : "";
+    out.dog = w.ok ? {level:"ok", st:"quiet", v:"No alerts", sub: checked || "Healthy at the last check"}
+      : {level:"bad", st:"alert", v:"Needs attention", sub:[String((w.problems||[])[0] || "See the watchdog issue.").slice(0,160), " ", w.issue ? ext(w.issue, "open issue") : ""]};
+  }
+  else if (D.issues == null) out.dog = lastWd ? {level:"idle", st:"no detail", v:"Ran " + ago(ts(lastWd.created_at)), sub:"Alert details appear after the watchdog's next check."}
+    : {level:"warn", st:"unknown", v:"No watchdog yet", sub:"The hourly watchdog hasn't run."};
+  else {
+    const open = D.issues.find(i => i.state === "open");
+    if (open) out.dog = {level:"bad", st:"alert", v:"Needs attention", sub:[firstLine(open.body), " ", ext(open.html_url, "open issue")]};
+    else { const closed = D.issues.find(i => i.state === "closed");
+      out.dog = {level:"ok", st:"quiet", v:"No alerts", sub:(lastWd ? "Checked " + ago(ts(lastWd.created_at)) : "Not run yet") + (closed ? " · last alert closed " + daylabel(ts(closed.closed_at)) : "")}; }
+  }
+  out.dog.bars = Array.from({length:12}, (_, i) => { const r = M.watchdogRuns[11 - i]; return r ? [.12, r.conclusion === "failure" ? "bad" : ""] : [.12, ""]; });
+  return out;
+}
+const r0 = a => a[0] || {};
+function firstLine(s){ const l = String(s||"").split("\n").map(x => x.replace(/^[-*\s#]+/,"").trim()).filter(x => x && !/^problems:?$/i.test(x)); return (l[0] || "See the issue.").slice(0, 160); }
+
+let H = null;
+function renderHealth(){
+  H = health();
+  setCard("h-tick", H.tick.level, H.tick.st, H.tick.v, H.tick.sub, H.tick.bars);
+  setCard("h-mac", H.mac.level, H.mac.st, H.mac.v, H.mac.sub, H.mac.bars);
+  setCard("h-up", H.up.level, H.up.st, H.up.v, H.up.sub, H.up.bars);
+  setCard("h-dog", H.dog.level, H.dog.st, H.dog.v, H.dog.sub, H.dog.bars);
+  const levels = [H.tick, H.mac, H.up, H.dog].map(x => x.level);
+  const worst = levels.includes("bad") ? "bad" : levels.includes("warn") ? "warn" : "ok";
+  $("#pilldot").className = "dot " + worst;
+  $("#pilltxt").textContent = worst === "bad" ? "Needs attention" : worst === "warn" ? "Running, with a warning" : "Everything is running";
+  // the plain-English line
+  const say = $("#say"); say.replaceChildren();
+  const lead = worst === "bad" ? h("span",{class:"bad"}, "Something needs you. ") : worst === "warn" ? h("span",{class:"warn"}, "Running, one thing to watch. ") : h("span",{class:"ok"}, "Everything is running. ");
+  const parts = [];
+  parts.push(D.tick ? "The tick checked in " + ago(ts(D.tick.at)) : "The tick hasn't reported");
+  parts.push(H.mac.level === "bad" ? "the Mac looks asleep" : H.mac.st === "building" ? "the Mac is building" : "the Mac is idle");
+  const n = M.scheduled.length, last = n ? M.scheduled[n-1].publishAt : null;
+  const sched = n ? h("b",{}, n + (n === 1 ? " reel is" : " reels are") + " scheduled") : h("b",{}, "nothing is scheduled");
+  say.append(lead, parts.join(", ") + ", and ", sched, last ? " through " + whenMid(last) + "." : ".");
+  if (D.cfg.paused) say.append(" ", h("span",{class:"warn"}, "New uploads are paused."));
+}
+
+function thumbEl(ep, cls){
+  const id = ep.yt && ep.yt.id;
+  const tile = () => {
+    const hu = hueOf(ep.id), bg = `background:linear-gradient(160deg,hsl(${hu} 28% 24%),hsl(${(hu+40)%360} 30% 12%))`;
+    return h("div",{class: cls + " tile big", style: bg, title: "No thumbnail yet (private on YouTube, or not uploaded)"}, cls === "mini" ? "" : ep.id);
+  };
+  if (!id || !/^[\w-]{6,20}$/.test(id)) return tile();
+  const img = h("img",{class: cls, src:`https://i.ytimg.com/vi/${id}/oar2.jpg`, alt:"", loading:"lazy", decoding:"async"});
+  img.addEventListener("error", () => { if (!img.dataset.f) { img.dataset.f = 1; img.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`; } else img.replaceWith(tile()); });
+  return img;
+}
+
+function upcoming(){ return [...M.scheduled, ...M.projected]; }
+
+function renderNext(){
+  const c = $("#nextcard"); c.className = "card enter"; c.replaceChildren(h("div",{class:"lbl"}, "Goes public next"));
+  const nx = M.scheduled[0];
+  if (!nx) {
+    const p = M.projected[0];
+    c.append(h("div",{class:"empty"}, "Nothing is scheduled on YouTube right now.",
+      h("br"), p ? "Next ready reel (" + p.id + ") should get " + whenLabel(p.publishAt) + " once it uploads." : D.cfg.paused ? "Uploads are paused in Controls." : "Reels appear here as soon as they are uploaded."));
+    return;
+  }
+  c.append(h("div",{class:"next"}, thumbEl(nx, "thumb"),
+    h("div",{style:"min-width:0"},
+      h("div",{class:"cd mono", id:"cd"}, countdown(nx.publishAt - now())),
+      h("div",{class:"meta mono"}, whenLabel(nx.publishAt).toUpperCase() + " IST"),
+      h("div",{class:"ttl"}, nx.title),
+      h("div",{class:"meta"}, nx.id + " · uploaded " + (nx.uploadedAt ? ago(nx.uploadedAt) : "")),
+      h("div",{class:"btns"}, ext(nx.yt.url, "Open on YouTube", "btn"), ext(`https://studio.youtube.com/video/${nx.yt.id}/edit`, "YouTube Studio", "btn ghost")))));
+}
+
+function renderTimeline(){
+  const tl = $("#tl"); tl.replaceChildren();
+  const slots = M.slots, t = M.t, d0 = istDayStart(t);
+  $("#tltitle").textContent = `Next 48 hours · ${slots.length} slot${slots.length === 1 ? "" : "s"} a day`;
+  const items = upcoming();
+  const nextT = M.scheduled[0] && M.scheduled[0].publishAt;
+  const match = st => items.find(x => Math.abs(x.publishAt - st) < 6*MIN);
+  const pastPublic = st => M.posted.find(x => x.publishAt && Math.abs(x.publishAt - st) < 6*MIN);
+  for (let d = 0; d < 2; d++) {
+    const day0 = d0 + d*DAY;
+    const col = h("div",{class:"tday"}, h("b",{}, (d === 0 ? "Today · " : "") + daylabel(day0)));
+    const row = h("div",{class:"tslots"});
+    let prev = null, nowPlaced = d > 0;
+    // points = the configured slots, plus any reel scheduled at a time that isn't a slot (older uploads)
+    const pts = slots.map(s => slotTime(day0, s));
+    for (const x of [...items, ...M.posted]) if (x.publishAt >= day0 && x.publishAt < day0 + DAY && !pts.some(p => Math.abs(p - x.publishAt) < 6*MIN)) pts.push(x.publishAt);
+    pts.sort((a,b) => a - b);
+    if (!pts.length) row.append(h("span",{class:"empty"}, "No public times set."));
+    for (const st of pts) {
+      const s = hm(st);
+      if (prev != null && st - prev >= 3*HOUR) row.append(h("span",{class:"gap"}));
+      if (!nowPlaced && st > t) { row.append(h("span",{class:"nowm"}, h("span",{}, "NOW " + hm(t)))); nowPlaced = true; }
+      const it = st > t ? match(st) : pastPublic(st);
+      const cls = "slot" + (st <= t ? " past" : "") + (st === nextT || (it && it.publishAt === nextT) ? " nx" : "");
+      let im;
+      if (it) { im = thumbEl(it, "im" + (it.projected ? " proj" : "")); }
+      else im = h("div",{class:"im open"});
+      const el = it && it.yt ? h("a",{class: cls, href: it.yt.url, target:"_blank", rel:"noopener noreferrer", title: it.id + " " + it.title}) : h("div",{class: cls, title: it ? it.id + " " + it.title + (it.projected ? " (ready; likely slot)" : "") : st > t ? "open slot" : ""});
+      el.append(im, h("em",{}, s + (st <= t && it ? " ✓" : "")));
+      row.append(el); prev = st;
+    }
+    if (!nowPlaced && pts.length) row.append(h("span",{class:"nowm"}, h("span",{}, "NOW " + hm(t))));
+    col.append(row); tl.append(col);
+  }
+  const later = items.filter(x => x.publishAt >= d0 + 2*DAY);
+  const days = slots.length ? (M.scheduled.length / slots.length) : 0;
+  $("#tlfoot").textContent = `${M.scheduled.length} scheduled (keep ${D.cfg.buffer_min}–${D.cfg.buffer_max}) · about ${days.toFixed(1)} days ahead` + (later.length ? ` · ${later.length} more after these two days, through ${whenLabel(later[later.length-1].publishAt)}` : "");
+}
+
+function renderQueue(){
+  const tb = $("#qtable"); tb.replaceChildren();
+  const rows = [...M.scheduled.map(x => ({...x, kind:"scheduled"})), ...M.ready.map(x => { const p = M.projected.find(y => y.id === x.id); return {...x, kind:"ready", publishAt: p ? p.publishAt : null}; }),
+                ...M.heldList.map(x => ({...x, kind:"held"}))].slice(0, 15);
+  if (!rows.length) { tb.append(h("tr",{}, h("td",{class:"empty", colspan:6}, "Nothing waiting. Reels appear here when a batch is marked ready."))); return; }
+  rows.forEach((x, i) => {
+    const when = x.kind === "scheduled" ? whenLabel(x.publishAt) : x.kind === "held" ? "held" : x.publishAt ? "~" + whenLabel(x.publishAt) : D.cfg.paused ? "paused" : "next opening";
+    const tag = x.kind === "scheduled" ? (i === 0 ? h("span",{class:"tag next"}, "in " + dur(x.publishAt - now())) : h("span",{class:"tag"}, "on YouTube"))
+      : x.kind === "held" ? h("span",{class:"tag held"}, "held") : h("span",{class:"tag ready"}, "ready to upload");
+    const ctrl = x.kind === "scheduled" ? ext(`https://studio.youtube.com/video/${x.yt.id}/edit`, "Studio ↗", "meta")
+      : holdSwitch(x.id, x.kind === "held");
+    tb.append(h("tr",{class:"enter", style:`animation-delay:${i*20}ms`},
+      h("td",{class:"t"}, when), h("td",{}, thumbEl(x, "mini")), h("td",{class:"i"}, x.id),
+      h("td",{class:"ti"}, x.yt ? ext(x.yt.url, x.title) : x.title), h("td",{class:"x"}, tag), h("td",{class:"x"}, ctrl)));
+  });
+}
+function holdSwitch(id, on){
+  const sw = h("button",{class:"sw", role:"switch", "aria-checked": String(on), "aria-label": "Hold " + id, title: on ? "Held: won't upload. Click to release." : "Click to hold this reel"});
+  sw.addEventListener("click", async () => {
+    const want = sw.getAttribute("aria-checked") !== "true";
+    sw.disabled = true; sw.setAttribute("aria-checked", String(want));
+    try {
+      const res = await updateFile(`episodes/settings/${id}.json`, txt => {
+        let o = {}; try { o = txt ? JSON.parse(txt) : {}; } catch { o = {}; }
+        if (typeof o !== "object" || !o || Array.isArray(o)) o = {};
+        o.approved = !want;
+        return JSON.stringify(o, null, 1) + "\n";
+      }, `dashboard: ${want ? "hold" : "release"} ${id}`);
+      saved(`episodes/settings/${id}.json`, res, want ? `Held ${id}. It won't upload until released` : `Released ${id}. It uploads at the next opening`);
+      D.settings[id] = Object.assign({}, D.settings[id], {approved: !want});
+      render();
+    } catch (e) {
+      sw.setAttribute("aria-checked", String(!want)); toast("Couldn't save: " + e.message, "bad", 9000);
+    } finally { sw.disabled = false; }
+  });
+  return h("span",{class:"holdcell"}, "hold", sw);
+}
+
+// ---------------------------------------------------------------- controls
+function cloneCfg(c){ return {youtube_slots_ist: [...(c.youtube_slots_ist||[])].sort(), buffer_min: Number(c.buffer_min)||0, buffer_max: Number(c.buffer_max)||0, paused: !!c.paused}; }
+function cfgDiff(){
+  const a = cloneCfg(D.cfg), b = draft.cfg, out = [];
+  const add = b.youtube_slots_ist.filter(s => !a.youtube_slots_ist.includes(s)), rem = a.youtube_slots_ist.filter(s => !b.youtube_slots_ist.includes(s));
+  if (add.length) out.push("add " + add.join(", ")); if (rem.length) out.push("remove " + rem.join(", "));
+  if (a.buffer_min !== b.buffer_min || a.buffer_max !== b.buffer_max) out.push(`keep ${a.buffer_min}–${a.buffer_max} → ${b.buffer_min}–${b.buffer_max}`);
+  if (a.paused !== b.paused) out.push(b.paused ? "pause uploads" : "resume uploads");
+  return out;
+}
+function renderControls(){
+  const c = draft.cfg, base = cloneCfg(D.cfg);
+  const box = $("#slots"); box.replaceChildren();
+  for (const s of c.youtube_slots_ist) {
+    box.append(h("span",{class:"chipt" + (base.youtube_slots_ist.includes(s) ? "" : " new")}, s,
+      h("button",{"aria-label":"Remove " + s, title:"Remove " + s, onclick: () => { c.youtube_slots_ist = c.youtube_slots_ist.filter(x => x !== s); renderControls(); }}, "×")));
+  }
+  const inp = h("input",{type:"time", "aria-label":"New public time", step:"60"});
+  const addBtn = h("button",{}, "+ add");
+  const doAdd = () => { const v = (inp.value||"").slice(0,5); if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(v)) { inp.focus(); return; }
+    if (!c.youtube_slots_ist.includes(v)) c.youtube_slots_ist = [...c.youtube_slots_ist, v].sort(); renderControls(); };
+  addBtn.addEventListener("click", doAdd); inp.addEventListener("keydown", e => { if (e.key === "Enter") doAdd(); });
+  box.append(h("span",{class:"addslot"}, inp, addBtn));
+  $("#bmin").textContent = c.buffer_min; $("#bmax").textContent = c.buffer_max;
+  $("#pause").setAttribute("aria-checked", String(c.paused));
+  // what the settings mean
+  const n = c.youtube_slots_ist.length, ro = $("#readout");
+  const problems = [];
+  if (!n) problems.push("Add at least one public time.");
+  if (c.buffer_min > c.buffer_max) problems.push("“At least” is more than “at most”.");
+  if (problems.length) { ro.className = "readout warn"; ro.textContent = problems.join(" "); }
+  else {
+    ro.className = "readout";
+    const spread = n > 1 ? ` The gaps run from ${gapText(c.youtube_slots_ist)}.` : "";
+    const ahead = `Keeping ${c.buffer_min}–${c.buffer_max} scheduled is about ${(c.buffer_min/n).toFixed(1)}–${(c.buffer_max/n).toFixed(1)} days of reels ready to go.`;
+    ro.textContent = c.paused ? `Paused: nothing new uploads. The ${M ? M.scheduled.length : 0} already scheduled still go public, then the channel goes quiet.`
+      : `${n} reel${n === 1 ? "" : "s"} a day, so the pipeline needs to finish about ${n} a day.${spread} ${ahead}`;
+  }
+  const diff = cfgDiff(), dirty = diff.length > 0;
+  $("#diff").className = "diff" + (dirty ? " dirty" : ""); $("#diff").textContent = dirty ? "Unsaved: " + diff.join(" · ") : "No unsaved changes";
+  $("#save").disabled = !dirty || problems.length > 0; $("#undo").disabled = !dirty;
+}
+function gapText(sl){
+  const m = sl.map(s => { const [a,b] = s.split(":").map(Number); return a*60+b; });
+  const g = []; for (let i = 1; i < m.length; i++) g.push(m[i]-m[i-1]);
+  const lo = Math.min(...g), hi = Math.max(...g), f = x => x >= 60 ? Math.floor(x/60) + " h" + (x%60 ? " " + x%60 + " min" : "") : x + " min";
+  return lo === hi ? f(lo) : f(lo) + " to " + f(hi);
+}
+document.querySelectorAll(".step button").forEach(b => b.addEventListener("click", () => {
+  const k = b.dataset.k, c = draft.cfg; c[k] = Math.max(0, Math.min(99, c[k] + Number(b.dataset.d))); renderControls();
+}));
+$("#pause").addEventListener("click", () => { draft.cfg.paused = !draft.cfg.paused; renderControls(); });
+$("#undo").addEventListener("click", () => { draft.cfg = cloneCfg(D.cfg); renderControls(); });
+$("#save").addEventListener("click", async () => {
+  const btn = $("#save"), c = draft.cfg, base = cloneCfg(D.cfg), summary = cfgDiff().join(" · ");
+  btn.disabled = true; btn.textContent = "Saving…";
+  try {
+    const res = await updateFile("config/pipeline.json", txt => {
+      let o = {}; try { o = txt ? JSON.parse(txt) : {}; } catch { throw new GHError("config/pipeline.json in the repo isn't valid JSON; fix it there first.", 0, "http"); }
+      // apply only what changed here, onto the fresh copy, so edits made elsewhere survive
+      if (c.youtube_slots_ist.join() !== base.youtube_slots_ist.join()) o.youtube_slots_ist = c.youtube_slots_ist;
+      if (c.buffer_min !== base.buffer_min) o.buffer_min = c.buffer_min;
+      if (c.buffer_max !== base.buffer_max) o.buffer_max = c.buffer_max;
+      if (c.paused !== base.paused) o.paused = c.paused;
+      return JSON.stringify(o, null, 1) + "\n";
+    }, "dashboard: " + summary);
+    if (res.text) D.cfg = Object.assign({}, D.cfg, JSON.parse(res.text));
+    draft.cfg = cloneCfg(D.cfg);
+    saved("config/pipeline.json", res, "Saved: " + summary);
+    render();
+  } catch (e) { toast("Couldn't save: " + e.message, "bad", 9000); }
+  finally { btn.textContent = "Save"; renderControls(); }
 });
-$("#forget").addEventListener("click", () => { store.del(STORE.token); TOKEN = ""; DATA = null; toast("Key removed from this device."); refresh(); });
-$("#ver").textContent = "v" + VERSION;
-refresh();
+
+// requests
+let reqKind = "idea";
+$("#reqkind").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return; reqKind = b.dataset.v;
+  $("#reqkind").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  $("#reqcount").disabled = reqKind !== "niche";
+  $("#reqtopic").placeholder = reqKind === "niche" ? "e.g. stepwells of Gujarat" : "e.g. Why Chola bronzes were cast in one pour";
+});
+$("#reqsend").addEventListener("click", async () => {
+  const text = $("#reqtopic").value.trim(), btn = $("#reqsend");
+  if (!text) { $("#reqtopic").focus(); return; }
+  if (!window.jsyaml) { toast("The YAML helper didn't load (blocked or offline). Reload the page.", "bad"); return; }
+  btn.disabled = true;
+  try {
+    const item = {id: "r" + Date.now().toString(36), kind: reqKind, created: new Date().toISOString().slice(0,16) + "Z", status: "new"};
+    if (reqKind === "idea") item.topic = text; else { item.niche = text; item.count = Math.max(1, Math.min(30, parseInt($("#reqcount").value,10) || 1)); }
+    const note = $("#reqnote").value.trim(); if (note) item.note = note;
+    let list = [];
+    const res = await updateFile("topics/requests.yaml", txt => {
+      const cur = (txt ? jsyaml.load(txt) : null) || {};
+      list = Array.isArray(cur.requests) ? cur.requests : [];
+      list.push(item);
+      return REQ_HEADER + jsyaml.dump({requests: list}, {lineWidth: 120});
+    }, `dashboard: request ${item.id}`);
+    D.requests = list; $("#reqtopic").value = ""; $("#reqnote").value = "";
+    saved("topics/requests.yaml", res, "Request added: " + text);
+    renderRequests();
+  } catch (e) { toast("Couldn't save: " + e.message, "bad", 9000); }
+  finally { btn.disabled = false; }
+});
+function renderRequests(){
+  const box = $("#reqs"); box.replaceChildren();
+  const list = [...D.requests].reverse().slice(0, 4);
+  for (const r of list) box.append(h("div",{}, h("span",{}, (r.topic || (r.count + " × " + r.niche)) || ""), h("span",{class:"tag" + (r.status === "done" ? "" : " ready")}, r.status === "done" && r.episodes ? "done · " + [].concat(r.episodes).join(", ") : String(r.status||"new"))));
+}
+
+// ---------------------------------------------------------------- production
+function renderProduction(){
+  const t = M.t, flow = $("#flow"); flow.replaceChildren();
+  const runsOn = br => M.renderRuns.filter(r => r.head_branch === br);
+  const done = M.renderRuns.filter(r => r.status === "completed" && r.conclusion === "success" && r.run_started_at);
+  const medRun = median(done.slice(0, 15).map(r => ts(r.updated_at) - ts(r.run_started_at)));
+  const draftsIn = b => b.ids.filter(id => M.byId[id] && M.byId[id].status !== "ready");
+  const stage = s => D.ledger.filter(b => b.stage === s && draftsIn(b).length);
+  const batchChip = b => {
+    const r = runsOn(b.branch)[0];
+    const left = draftsIn(b).length;
+    let sub = b.ids[0] + "–" + b.ids[b.ids.length-1] + (left !== b.ids.length ? ` · ${left} to go` : "") + (b.claimed && t > b.claimed ? " · " + dur(t - b.claimed) + " in this stage" : "");
+    let bar = null, warn = false;
+    if (r && r.status !== "completed") {
+      const started = ts(r.run_started_at || r.created_at);
+      if (r.status === "in_progress") { const p = medRun ? Math.min(.95, (t - started)/medRun) : null;
+        bar = h("span",{class:"bar" + (p == null ? " indet" : "")}, h("i",{style: p == null ? "" : `transform:scaleX(${p.toFixed(3)})`})); sub += " · Mac running " + dur(t - started); }
+      else { warn = t - ts(r.created_at) > 30*MIN; sub += " · waiting for the Mac " + dur(t - ts(r.created_at)); bar = h("span",{class:"bar"}, h("i",{style:"transform:scaleX(0)"})); }
+    } else if (r) sub += " · last run " + (r.conclusion === "success" ? "ok" : r.conclusion) + " " + ago(ts(r.updated_at));
+    return h(r ? "a" : "span",{class:"chip" + (warn ? " warn" : ""), href: r ? r.html_url : null, target: r ? "_blank" : null, rel: r ? "noopener noreferrer" : null, title: b.stageText}, b.name, h("small",{}, sub), bar);
+  };
+  const col = (n, title, kids) => h("div",{class:"col enter"}, h("div",{class:"n"}, String(n)), h("div",{class:"t"}, title), ...kids);
+  const research = stage("research"), scout = stage("scout"), build = stage("build");
+  const cnt = bs => bs.reduce((a,b) => a + draftsIn(b).length, 0);
+  flow.append(
+    col(cnt(research), "Researching", research.length ? research.map(batchChip) : [h("span",{class:"chip muted"}, "A new batch starts when fewer than " + (D.cfg.buffer_max) + " are in the pipe")]),
+    col(cnt(scout), "Picking photos", scout.length ? scout.map(batchChip) : [h("span",{class:"chip muted"}, "None")]),
+    col(cnt(build), "Building on the Mac" + (medRun ? " · runs take ~" + dur(medRun) : ""), build.length ? build.map(batchChip) : [h("span",{class:"chip muted"}, "None")]),
+    col(M.ready.length + M.heldList.length, "Ready to upload", [...M.ready, ...M.heldList].slice(0, 4).map(e => h("span",{class:"chip"}, e.id + " " + e.title, h("small",{}, M.heldList.includes(e) ? "held" : "uploads at the next opening"))).concat(M.ready.length + M.heldList.length ? [] : [h("span",{class:"chip muted"}, "None right now")])),
+    col(M.scheduled.length, "Scheduled on YouTube", [h("span",{class:"chip" + (M.scheduled.length < D.cfg.buffer_min ? " warn" : "")}, M.scheduled.length < D.cfg.buffer_min ? "Below the " + D.cfg.buffer_min + " to keep" : "Buffer healthy",
+      h("small",{}, M.scheduled.length ? "enough until " + whenMid(M.scheduled[M.scheduled.length-1].publishAt) : "the channel goes quiet after the last public reel"))]),
+  );
+  const perDay = M.slots.length;
+  const made = Object.values(D.uploads).filter(u => u.youtube && u.youtube.at && t - u.youtube.at*1000 < 3*DAY).length / 3;
+  $("#pace").textContent = `Needs ~${perDay} a day · uploaded ${made.toFixed(1)} a day over the last 3 days`;
+  const br = $("#branches"); br.replaceChildren(h("span",{class:"meta"}, "Render branches:"));
+  const active = new Set(D.ledger.filter(b => b.stage !== "done").map(b => b.branch));
+  for (const b of D.branches.filter(x => x.startsWith("render/")).sort((a,b) => (active.has(b) - active.has(a)) || a.localeCompare(b)))
+    br.append(ext(`https://github.com/${REPO}/tree/${b}`, b + (active.has(b) ? " ●" : ""), ""));
+}
+
+// ---------------------------------------------------------------- library
+function renderLibrary(){
+  const lib = $("#lib"); lib.replaceChildren();
+  const list = M.posted;
+  $("#libtitle").textContent = `Library · ${list.length} posted`;
+  if (!list.length) { lib.append(h("p",{class:"empty"}, "Nothing posted yet.")); $("#libmore").hidden = true; return; }
+  const show = libAll ? list : list.slice(0, 16);
+  show.forEach((e, i) => {
+    const when = e.publishAt ? "public " + daylabel(e.publishAt) : e.uploadedAt ? "uploaded " + daylabel(e.uploadedAt) : "posted";
+    const kids = [thumbEl(e, "im"), e.title, h("div",{class:"stats"}, e.id + " · " + when), h("div",{class:"stats", title:"Needs YouTube re-authorised with full access"}, "— views · — likes")];
+    lib.append(e.yt ? h("a",{href:e.yt.url, target:"_blank", rel:"noopener noreferrer", class:"enter", style:`animation-delay:${i*15}ms`}, ...kids) : h("a",{class:"enter"}, ...kids));
+  });
+  $("#libmore").hidden = list.length <= 16; $("#libmorebtn").textContent = libAll ? "Show fewer" : `Show all ${list.length}`;
+}
+$("#libmorebtn").addEventListener("click", () => { libAll = !libAll; renderLibrary(); });
+
+// ---------------------------------------------------------------- clock + refresh
+function tickClock(){
+  $("#fresh").textContent = lastLoad ? "updated " + ago(lastLoad) : loading ? "loading…" : "not loaded";
+  const cd = $("#cd");
+  if (cd && M && M.scheduled[0]) {
+    const left = M.scheduled[0].publishAt - now();
+    if (left <= 0 && !loading) { load(); } else cd.textContent = countdown(left);
+  }
+}
+setInterval(tickClock, 1000);
+setInterval(() => { if (TOKEN && REPO && document.visibilityState === "visible") load(); }, REFRESH_MS);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && TOKEN && REPO && (!lastLoad || now() - lastLoad > 30e3)) load(); });
+$("#refresh").addEventListener("click", load);
+
+// ---------------------------------------------------------------- connect / settings
+function showConnect(err){
+  $("#connect").hidden = false; $("#app").hidden = !D; if (!D) { $("#nav").hidden = true; $("#pill").hidden = true; $("#refresh").hidden = true; }
+  $("#repo").value = REPO; $("#token").value = "";
+  $("#connecterr").textContent = err || "";
+  if (D) $("#connect").scrollIntoView();
+}
+$("#connectbtn").addEventListener("click", async () => {
+  const repo = $("#repo").value.trim().replace(/^https:\/\/github\.com\//,"").replace(/\/$/,""), tok = $("#token").value.trim();
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) { $("#connecterr").textContent = "Repository should look like owner/name."; return; }
+  if (!tok) { $("#connecterr").textContent = "Paste the key."; return; }
+  REPO = repo; TOKEN = tok; $("#connecterr").textContent = "Checking…";
+  try {
+    const r = await gh(R(""));
+    if (!r) throw new GHError("Can't see that repository with this key. Check the name and that the key includes it.", 404, "http");
+    store.set(KEYS.repo, REPO); store.set(KEYS.token, TOKEN);
+    $("#connecterr").textContent = ""; $("#connect").hidden = true; $("#app").hidden = false;
+    D = null; draft.cfg = null; await load();
+  } catch (e) { $("#connecterr").textContent = e.message; }
+});
+const dlg = $("#dlg");
+$("#gear").addEventListener("click", () => {
+  if (!TOKEN) { showConnect(); return; }
+  $("#dlgrepo").textContent = REPO; $("#dlgver").textContent = VERSION; dlg.showModal();
+});
+$("#dlgclose").addEventListener("click", () => dlg.close());
+$("#changekey").addEventListener("click", () => { dlg.close(); showConnect(); });
+$("#forget").addEventListener("click", () => {
+  store.del(KEYS.token); TOKEN = ""; D = null; dlg.close();
+  for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k && k.startsWith("rm.blob.")) store.del(k); }
+  $("#app").hidden = true; showConnect("Key removed from this browser.");
+});
+window.addEventListener("beforeunload", e => { if (D && draft.cfg && cfgDiff().length) { e.preventDefault(); e.returnValue = ""; } });
+
+// start
+if (TOKEN && REPO) { $("#app").hidden = false; load(); } else showConnect();
 </script>
 </body>
 </html>

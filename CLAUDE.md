@@ -17,8 +17,8 @@ An automated pipeline for original, well-researched, non-cringe YouTube Shorts a
 ## Instagram skills
 `.claude/skills/ig-*` (MIT, from `Jakeschincariol/instagram-agent-skill`) are for the owner's own upload account: hooks and scripts, captions, a slop check, niche research, plans and audits. They only write drafts; the owner posts. Fill in `templates/instagram/voice.md` once.
 
-## Studio (owner's dashboard; used on a laptop, not a phone)
-`studio/index.html` + `docs/08-studio.md`: approve, schedule and post episodes, and request new reels. It writes `episodes/settings/<id>.json` (never the episode YAML) and `topics/requests.yaml`. `reelmaker/posting.py` decides what is due.
+## Control room (owner's dashboard; laptop first)
+`studio/index.html` + `docs/08-studio.md`: health, schedule, hold, controls (`config/pipeline.json`), requests, production and library for the 24/7 pipeline. It writes only `config/pipeline.json`, `episodes/settings/<id>.json` and `topics/requests.yaml` (never the episode YAML). Hosted as a copy in the public repo `reelmaker-studio`; test with `node studio/test/control-room.js`.
 
 ## Style and study tools
 - `style/stylesheet.yaml`: fonts, colours, layers, rhythm, visual truth code and audio levels. Every template reads it.

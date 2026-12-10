@@ -15,7 +15,7 @@ Render once: the review build keeps its video as release asset `master-<id>` (`r
 
     python -m reelmaker.produce --next --upload
 
-`--next` takes only **due** episodes: `status: ready`, approved in the Studio (`episodes/settings/<id>.json`) and past their publish time. Platforms, privacy and text overrides also come from that file. The owner controls all of this from the phone dashboard: see `docs/08-studio.md`.
+`--next` takes only **due** episodes: `status: ready`, not held (`episodes/settings/<id>.json` `approved: false` holds one) and within the upload buffer. The owner watches and steers this from the control room dashboard: see `docs/08-studio.md`.
 
 ## Step 1: what a script session does (Claude)
 
@@ -58,13 +58,9 @@ Per topic, in one sitting:
 4. developers.google.com/oauthplayground → gear icon → tick "Use your own OAuth credentials" → paste both → Step 1: type `https://www.googleapis.com/auth/youtube` (full scope: uploading *and* scheduling already-uploaded videos; `youtube.upload` alone can only upload) → Authorize APIs → sign in with the channel account → Step 2: **Exchange authorization code for tokens** → copy the **Refresh token**.
 5. Optional but needed for public auto-posting: submit the YouTube API Services audit form (until it passes, API uploads are locked to private).
 
-### Instagram (about 20 minutes)
-1. Instagram app → Settings → Account type → switch to **Professional** (Creator or Business).
-2. Link it to a **Facebook Page** (create an empty Page if needed): Meta Business Suite or Instagram → Settings → Linked accounts.
-3. developers.facebook.com → My Apps → Create app (type Business) → add the **Instagram** product (API setup with Facebook Login). Development mode is fine for your own account.
-4. Tools → Graph API Explorer → choose your app → Get User Access Token with `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management` → Generate.
-5. Same Explorer: run `me/accounts?fields=instagram_business_account` → the number inside `instagram_business_account` is **IG_USER_ID**.
-6. Access Token Debugger → paste the token → **Extend Access Token** → copy the long-lived token (about 60 days) = **IG_TOKEN**. The app's App ID and App Secret (Settings → Basic) let the pipeline renew it.
+### Instagram
+Owner's click-path: `docs/15-instagram-setup.md` (Instagram API with Instagram Login, no Facebook Page; only the secret `IG_TOKEN` is needed, `SECRETS_PAT` optional for auto-renewal).
+Instagram cannot schedule, so `instagram.yml` (every 15 min) posts each reel when its YouTube slot passes (`reelmaker/instagram.py`); `produce.yml` uploads only to YouTube.
 
 ### Photo platforms (optional, about 5 minutes each, all free)
 Wikimedia Commons needs no key; it is still the best source for exact historical spots. These add more, often higher-resolution, photos. Find them with `python -m reelmaker.photos search "<place>" --min-height 1900` and reference them in an episode as `flickr:<id>`, `pexels:<id>` or `unsplash:<id>`.
@@ -75,13 +71,13 @@ Wikimedia Commons needs no key; it is still the best source for exact historical
 
 ### Put them in GitHub (never in chat)
 Repo → Settings → Secrets and variables → Actions → New repository secret:
-`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `IG_USER_ID`, `IG_TOKEN`, `FB_APP_ID`, `FB_APP_SECRET`, and optionally `FLICKR_API_KEY`, `PEXELS_API_KEY`, `UNSPLASH_ACCESS_KEY`.
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `IG_TOKEN` (+ `SECRETS_PAT` to renew it), and optionally `FLICKR_API_KEY`, `PEXELS_API_KEY`, `UNSPLASH_ACCESS_KEY`.
 
 ### Platform rules to know
 
 - **YouTube:** uploads from an *unaudited* API project are locked to **private**. Apply for the free audit (YouTube API Services audit form) before scheduled posting. Until then, flip each video to public in YouTube Studio. The default quota allows 100 uploads a day.
-- **Instagram:** the Graph API allows 100 published posts in 24 h. Long-lived tokens last 60 days; `python -m reelmaker.upload refresh-instagram` extends one, so put the new value back in the secret.
-- **Credits:** CC BY-SA photos need attribution. The upload text carries it (YouTube description; Instagram caption points there).
+- **Instagram:** 50 API posts per 24 h (Meta's docs say 50 or 100; we post at most 8). Tokens last 60 days; `instagram-token.yml` renews monthly if `SECRETS_PAT` is set, and the watchdog warns 10 days before expiry.
+- **Credits:** CC BY-SA photos need attribution. YouTube: full list in the description. Instagram: authors and licences in one line of the caption.
 
 ## Automating step 1 (later)
 
@@ -99,5 +95,5 @@ For 7–15 reels a day, either make the repo public (unlimited Actions minutes) 
 
 - Photo scouting (Dec 9): `python -m reelmaker.scout episodes/<ep>.yaml` ranks candidates (exact place via Wikidata, then Commons, The Met, Library of Congress, Openverse, Unsplash) and writes `review/<id>/photos/suggested.yaml`; check by eye, then copy into `photos:`.
 
-- Posting (owner, Dec 9): a reel posts **as soon as it is `status: ready`** (YouTube private; the owner makes it public by hand). No time slots: each run posts one and starts the next while more are due (YouTube's daily upload quota is the only limit; the 2-hourly cron retries). After a reel is posted, `reelmaker/cleanup.py` deletes its master release and `review/<id>/`; the Mac drops its Desktop copy and work files. The episode YAML, `episodes/uploads/<id>.json` and `<id>-upload.md` stay.
+- Posting (owner, Dec 9): a reel posts **as soon as it is `status: ready`** (YouTube private; the owner makes it public by hand). No time slots: each run posts one and starts the next while more are due (YouTube's daily upload quota is the only limit; the 2-hourly cron retries). After a reel is on every platform in its settings (YouTube, and Instagram at its slot), `reelmaker/cleanup.py` deletes its master release and `review/<id>/`; the Mac drops its Desktop copy and work files. The episode YAML, `episodes/uploads/<id>.json` and `<id>-upload.md` stay.
 - Going public (owner, Dec 9): (updated Dec 10) each upload gets the next free public slot: 4 in the morning and 4 in the evening, 75 min apart, India time (07:00 08:15 09:30 10:45 · 18:00 19:15 20:30 21:45; `SLOTS_IST` in `reelmaker/posting.py`, owner Dec 10). Uploads keep **10–15 reels scheduled ahead**: they pause at 15 and resume as each goes public (`python -m reelmaker.posting buffer`). That is 8 a day, so the ticks must make about 8 reels a day (`YT_SCHEDULE=off` turns scheduling off). Recorded as `publish_at` in `episodes/uploads/<id>.json`. If YouTube drops the time (unaudited API project), the log says so and the owner publishes by hand.

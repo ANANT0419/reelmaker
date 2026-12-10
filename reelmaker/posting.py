@@ -26,7 +26,8 @@ SETTINGS = EPISODES / "settings"
 PUBLISHED = EPISODES / "published.json"
 
 DEFAULTS = {"approved": True,   # status: ready = the owner approved it; the Studio can hold one (approved: false)
-            "platforms": ["youtube"], "privacy": "private", "publish_at": None}
+            "platforms": ["youtube", "instagram"], "privacy": "private", "publish_at": None}
+# Instagram also needs config instagram_since (posting.platforms_for); it posts at the YouTube slot time.
 PLATFORMS = {"youtube", "instagram"}
 PRIVACY = {"private", "unlisted", "public"}
 
@@ -101,11 +102,30 @@ def queue(now: datetime | None = None) -> list[tuple[Path, dict, str]]:
     return rows
 
 
-# YouTube public times (owner, Dec 10): 4 in the morning and 4 in the evening, 75 min apart, India time.
-# Keep 10-15 reels scheduled ahead: uploads stop at BUFFER_MAX and resume as each one goes public.
-SLOTS_IST = ["07:00", "08:15", "09:30", "10:45", "18:00", "19:15", "20:30", "21:45"]
-BUFFER_MAX = 15
-BUFFER_MIN = 10    # below this, the pipeline tick should be making more
+# YouTube public slots, buffer size and pause live in config/pipeline.json (owner/dashboard can change them).
+# Owner, Dec 10: 4 morning + 4 evening, 75 min apart, India time; keep 10-15 reels scheduled ahead.
+CONFIG = ROOT / "config" / "pipeline.json"
+_DEFAULT = {"youtube_slots_ist": ["07:00", "08:15", "09:30", "10:45", "18:00", "19:15", "20:30", "21:45"],
+            "buffer_min": 10, "buffer_max": 15, "paused": False,
+            "instagram_since": None}   # ISO time: reels whose YouTube slot is on/after it also go to Instagram
+
+
+def config() -> dict:
+    c = dict(_DEFAULT)
+    try:
+        c.update(json.loads(CONFIG.read_text()))
+    except (OSError, ValueError) as e:
+        print(f"warning: {CONFIG.name} unreadable ({e}); using defaults", file=sys.stderr)
+    slots = [s for s in c["youtube_slots_ist"] if re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(s))]
+    c["youtube_slots_ist"] = sorted(set(slots)) or _DEFAULT["youtube_slots_ist"]
+    return c
+
+
+_C = config()
+SLOTS_IST = _C["youtube_slots_ist"]
+BUFFER_MAX = int(_C["buffer_max"])
+BUFFER_MIN = int(_C["buffer_min"])    # below this, the pipeline tick should be making more
+PAUSED = bool(_C["paused"])           # true = upload nothing new (already-scheduled reels still go public)
 IST = timezone(timedelta(hours=5, minutes=30))
 UPLOADS = EPISODES / "uploads"
 
@@ -125,6 +145,42 @@ def scheduled_ahead(now: datetime | None = None) -> int:
     return sum(1 for t in scheduled_times() if t > now)
 
 
+def slot_time(log: dict) -> datetime | None:
+    """When a reel goes (or went) public: its YouTube slot, else its YouTube upload time, else when it
+    was queued for Instagram only (episodes/uploads/<id>.json)."""
+    yt = log.get("youtube") or {}
+    if yt.get("publish_at"):
+        return datetime.fromisoformat(yt["publish_at"].replace("Z", "+00:00"))
+    for t in (yt.get("at"), log.get("instagram_at")):
+        if t:
+            return datetime.fromtimestamp(float(t), timezone.utc)
+    return None
+
+
+def upload_log(ep_id: str) -> dict:
+    f = UPLOADS / f"{ep_id}.json"
+    return json.loads(f.read_text()) if f.exists() else {}
+
+
+def platforms_for(ep_id: str, log: dict | None = None) -> list[str]:
+    """The platforms a reel must reach. Instagram counts only for reels whose public time is on or after
+    config instagram_since (unset = Instagram off), so older reels whose masters are gone don't wait forever."""
+    log = upload_log(ep_id) if log is None else log
+    ps = load(ep_id)["platforms"]
+    since = config().get("instagram_since")
+    if "instagram" in ps:
+        t = slot_time(log)
+        try:
+            st = datetime.fromisoformat(str(since).replace("Z", "+00:00")) if since else None
+            st = st.replace(tzinfo=timezone.utc) if st and not st.tzinfo else st
+            ok = st is not None and t is not None and t >= st
+        except ValueError:
+            ok = False
+        if not ok:
+            ps = [p for p in ps if p != "instagram"]
+    return ps
+
+
 def next_slot(now: datetime | None = None) -> datetime:
     """The first free slot after both now (+20 min) and the last scheduled reel, so they go out in order."""
     now = now or datetime.now(timezone.utc)
@@ -142,7 +198,7 @@ def next_slot(now: datetime | None = None) -> datetime:
 def next_due(now: datetime | None = None) -> Path | None:
     """The approved episode whose publish time passed longest ago (unscheduled ones first).
     None while BUFFER_MAX reels are already scheduled on YouTube."""
-    if scheduled_ahead(now) >= BUFFER_MAX:
+    if PAUSED or scheduled_ahead(now) >= BUFFER_MAX:
         return None
     for p, _, state in queue(now):
         if state == "due":
@@ -156,7 +212,8 @@ if __name__ == "__main__":
         p = next_due()
         print(p.relative_to(ROOT) if p else "")
     elif cmd == "buffer":
-        print(f"{scheduled_ahead()} scheduled ahead (keep {BUFFER_MIN}-{BUFFER_MAX}); next slot {next_slot().astimezone(IST):%a %d %b %H:%M} IST")
+        print(f"{scheduled_ahead()} scheduled ahead (keep {BUFFER_MIN}-{BUFFER_MAX}); next slot {next_slot().astimezone(IST):%a %d %b %H:%M} IST"
+              + ("; PAUSED" if PAUSED else ""))
     elif cmd == "list":
         for p, s, state in queue():
             print(f"{state:9} {p.name:32} {','.join(s['platforms']) or '-':18} {s['privacy']:8} {s.get('publish_at') or 'asap'}")

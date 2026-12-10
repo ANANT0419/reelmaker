@@ -1,0 +1,10 @@
+{
+ "_about": "Pipeline settings the owner (or the dashboard) may change. Read by reelmaker/posting.py and the watchdog. Times are India time (IST).",
+ "youtube_slots_ist": ["07:00", "08:15", "09:30", "10:45", "18:00", "19:15", "20:30", "21:45"],
+ "buffer_min": 10,
+ "buffer_max": 15,
+ "paused": false,
+ "watchdog_stale_hours": 3,
+ "instagram_since": "2026-12-10T00:00:00Z",
+ "_about_instagram": "Reels going public on/after instagram_since (UTC) also go to Instagram, at their slot time (reelmaker/instagram.py). null = Instagram off."
+}
