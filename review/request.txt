@@ -1,4 +1,3 @@
 # episodes to build on render/* branches (one per line)
-# trend special: winter solstice: rebuild 0046 (subject_words fix); 0047 re-scout
-0046-newgrange-solstice
+# winter solstice: build 0047 (photos complete)
 0047-stonehenge-midwinter

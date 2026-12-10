@@ -22,6 +22,8 @@ photos_wanted:
   pig: {q: "domestic pig Sus scrofa domesticus", need: "a photo of a domestic pig (a real animal, not art)"}
 
 photos:
+  sunset: "unsplash:eAQ55UFJHJ0"
+  pig: "File:Cochon domestique (Sus scrofa domesticus) (2).jpg"
   stones: "File:Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 02.JPG"
   summer: "File:Stonehenge, sunrise June 21 2019.jpg"
   durrington: "File:Southern Wall of Durrington Walls.jpg"
