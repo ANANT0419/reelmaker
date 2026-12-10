@@ -29,3 +29,6 @@ Pausing: the owner can say "pause" to any chat (it disables the scheduled task),
 | Temples 1 | `render/temples` | 0012–0017 | ready, posting (Dec 9) | owner approved |
 | Temples 2 | `render/temples2` | 0018–0022 | ready, uploading (Dec 9) | weak spots: 0020 `plots` is a 1953 b/w aerial (low-res), 0020 `carpentry` shows the new 2013 shrine, not carpenters; 0022 is short (~20 s) |
 | Temples 3 | `render/temples3` | 0023–0028 | researching (tick 2026-12-10 01:28Z) | |
+
+## How the tick is wired (fixed Dec 10)
+The scheduled task "reelmaker pipeline tick" (`trig_01JXyzphdzn9u46RBhGo9KxP`, hourly at :05) sends "tick" into one standing session, "Reelmaker: pipeline ticks (24/7)" (`session_01JivD544Cp1m92G9icir1rU`), which has the repo attached. Do **not** set it up as "new session on each fire": those sessions start without repo access and fail in 30 s (that is what failed every hour on the night of Dec 9; the old task `trig_01HPh95U3KXK9aPNmyVLzwdn` is disabled). If the standing session is ever archived, create a new one with the repo as its source and point a new task at it.
