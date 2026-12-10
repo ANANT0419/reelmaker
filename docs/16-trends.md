@@ -55,5 +55,5 @@ and then; the code retries, and a failing source is listed in `source_errors`.
 | Date | Topic | Numbers | Owner decision |
 |---|---|---|---|
 | Dec 10 | Winter solstice monuments (Dec 21) | en-Wiki "Winter solstice" peaked 72,271/day on Dec 21, 2025 (32× its base); Stonehenge 10,424, Newgrange 4,489 | yes (Dec 10): ready by ~Dec 18 |
-| Dec 10 | Vaikuntha Ekadashi / Srirangam (Dec 20) | en-Wiki peak 33,233/day on Dec 30, 2025 (186× base); YouTube: Tirumala "record registrations" videos at 10–24k views in days | proposed |
+| Dec 10 | Vaikuntha Ekadashi / Srirangam (Dec 20) | en-Wiki peak 33,233/day on Dec 30, 2025 (186× base); YouTube: Tirumala "record registrations" videos at 10–24k views in days | yes (Dec 10): ready by ~Dec 17 |
 | Dec 10 | Ramayana film (out Nov 5) → the Ramayana in stone across Asia | "Ramayana (2026 film)" still #10 on en-Wiki in week 5 (125,585 views in a day); box office past ₹1,700 crore (Outlook, day 19) | yes (Dec 10): build now, 0038–0041 |
