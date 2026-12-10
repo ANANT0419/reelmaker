@@ -3,7 +3,7 @@
 Read this first in a new session (chats are split by job: `docs/13-chats.md`), then `CLAUDE.md`, `docs/07-pipeline.md`, `docs/09-research-method.md`.
 
 ## Owner
-- Uses the Studio dashboard **on a laptop only** (never a phone).
+- Uses the control room dashboard on a laptop (it also works on a phone).
 - Wants the pipeline running 24/7, every day (`docs/14-continuous.md`). Uploads go public in fixed slots, 4 morning + 4 evening IST, 75 min apart, keeping 10–15 scheduled ahead (owner, Dec 10); the owner reviews after publishing. If YouTube keeps them private (unaudited API project), the upload log says so and the owner publishes by hand.
 - Wants 5–7 Shorts a day eventually, posted when ready, spaced out (no bursts). Quality first.
 - Instagram (Dec 10, Instagram chat): built; every reel uploaded from Dec 10 also posts to Instagram at its YouTube slot (`instagram.yml`, `docs/15-instagram-setup.md`). **Waiting for the owner** to connect the separate account and add secret `IG_TOKEN` (steps in docs/15); then one test post with the owner. Masters are kept until Instagram has posted. Dashboard: `posting.DEFAULTS` platforms now include instagram; settings files that say only youtube skip it.
@@ -18,7 +18,8 @@ Read this first in a new session (chats are split by job: `docs/13-chats.md`), t
 | Continuous mode (Dec 9, owner) | Scheduled task "reelmaker pipeline tick" hourly keeps 10–20 scripts waiting and moves batches to ready: `docs/14-continuous.md`. |
 | Scouting (tick Dec 10, 01:40Z) | Batch 3 `render/temples3`: 0023 Borobudur, 0024 Khajuraho, 0025 Hampi, 0026 Karnak, 0027 Ashoka lions, 0028 Mahabalipuram. Batch 4 `render/temples4`: 0029 Golden Temple langar, 0030 Ranakpur, 0031 Tōdai-ji, 0032 Shwedagon. Note: Britannica, UNESCO and worldhistory.org now refuse automated fetches; second sources come from other outlets (listed per claim). |
 
-- Studio is hosted from the separate public repo `ANANT0419/reelmaker-studio` (a copy of `studio/index.html`). **After changing `studio/index.html`, copy it there too**, or the owner won't see the change.
+- **Control room (Dec 10)**: the new dashboard replaced the Studio (`studio/index.html`, live at anant0419.github.io/reelmaker-studio, `docs/08-studio.md`). The owner's key needs **Issues: Read** added for watchdog alerts. Test: `node studio/test/control-room.js`.
+- The control room is hosted from the separate public repo `ANANT0419/reelmaker-studio` (a copy of `studio/index.html`). **After changing `studio/index.html`, bump `VERSION` and copy it there too**; the page shows a banner when the hosted copy is older.
 - Review builds: push episodes to a `render/<name>` branch with `review/request.txt`; sheets land in `review/<id>/` on that branch and only the episodes that run built are copied to `main` (copying every folder once overwrote fresh sheets with stale ones); a 720p preview video goes to the `previews` branch (one commit, overwritten) for the Studio's **Watch preview** button.
 - Photos: Wikimedia Commons first; Unsplash only as fallback (owner: use sparingly). Flickr needs a paid Pro account, Pexels has paused new keys: both unset.
 - Secrets on the repo: `UNSPLASH_ACCESS_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`; variable `WIKIMEDIA_CONTACT`.

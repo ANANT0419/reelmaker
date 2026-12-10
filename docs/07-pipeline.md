@@ -15,7 +15,7 @@ Render once: the review build keeps its video as release asset `master-<id>` (`r
 
     python -m reelmaker.produce --next --upload
 
-`--next` takes only **due** episodes: `status: ready`, approved in the Studio (`episodes/settings/<id>.json`) and past their publish time. Platforms, privacy and text overrides also come from that file. The owner controls all of this from the phone dashboard: see `docs/08-studio.md`.
+`--next` takes only **due** episodes: `status: ready`, not held (`episodes/settings/<id>.json` `approved: false` holds one) and within the upload buffer. The owner watches and steers this from the control room dashboard: see `docs/08-studio.md`.
 
 ## Step 1: what a script session does (Claude)
 
