@@ -2,7 +2,7 @@
 
 Problems it looks for:
   - the hourly Claude tick has not written status/tick.json for `watchdog_stale_hours` (config/pipeline.json)
-  - render-check runs queued for over an hour (the owner's Mac is off or asleep)
+  - render-check runs queued for over an hour (the owner's Mac is off or asleep; only when builder is mac)
   - produce (upload) runs that failed in the last 6 hours
   - fewer reels scheduled on YouTube than buffer_min, with nothing building (the channel will run dry)
   - Instagram: a reel over 2 h past its slot and still not posted, a failed instagram run, or the
@@ -96,8 +96,10 @@ def main() -> int:
 
     queued = [r for r in runs("render-check.yml", status="queued")
               if NOW - ts(r["created_at"]) > timedelta(hours=1)]
-    if queued:
+    if queued and cfg.get("builder", "mac") == "mac":   # builder github: GitHub's runners, no Mac to wait for
         problems.append(f"{len(queued)} build(s) waiting over an hour for the Mac: it is probably off or asleep.")
+    elif queued:
+        notes.append(f"{len(queued)} build(s) queued over an hour on GitHub's runners (builder: github).")
 
     failed = [r for r in runs("produce.yml", status="failure")
               if NOW - ts(r["created_at"]) < timedelta(hours=6)]

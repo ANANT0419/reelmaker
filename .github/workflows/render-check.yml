@@ -19,12 +19,37 @@ permissions: { contents: write }
 concurrency: { group: "render-${{ github.ref }}-${{ inputs.episode }}", cancel-in-progress: true }
 
 jobs:
+  pick:
+    # Where the build runs: "builder" in config/pipeline.json on MAIN (the owner's switch, set from the dashboard;
+    # render branches carry old copies of that file, so main wins). mac = the owner's Mac (vars.REVIEW_RUNNER,
+    # docs/11-mac-runner.md; unset = GitHub after all), github = GitHub's ubuntu-latest (free: the repo is public).
+    # A branch can override it for itself with a line "# builder: github" (or mac) in review/request.txt, and
+    # "# test" there makes a quiet test build: no master release, no previews branch, nothing copied to main.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      runner: ${{ steps.p.outputs.runner }}
+      builder: ${{ steps.p.outputs.builder }}
+      test: ${{ steps.p.outputs.test }}
+    steps:
+      - id: p
+        env: { GH_TOKEN: "${{ github.token }}", MAC: "${{ vars.REVIEW_RUNNER }}" }
+        run: |
+          raw() { gh api -H "Accept: application/vnd.github.raw" "repos/$GITHUB_REPOSITORY/contents/$1?ref=$2" 2>/dev/null || true; }
+          b=$(raw config/pipeline.json main | python3 -c "import json,sys;print(json.load(sys.stdin).get('builder','mac'))" 2>/dev/null || echo mac)
+          req=$(raw review/request.txt "$GITHUB_SHA")
+          o=$(printf '%s\n' "$req" | sed -nE 's/^# *builder: *(mac|github) *$/\1/p' | tail -1); [ -n "$o" ] && b=$o
+          case "$b" in github) r=ubuntu-latest;; *) b=mac; r=${MAC:-ubuntu-latest};; esac
+          t=false; printf '%s\n' "$req" | grep -qE '^# *test *$' && t=true
+          echo "builder=$b runner=$r test=$t" | tee -a "$GITHUB_STEP_SUMMARY"
+          { echo "builder=$b"; echo "runner=$r"; echo "test=$t"; } >> "$GITHUB_OUTPUT"
+
   build:
-    # REVIEW_RUNNER (repo variable) = reelmaker-mac sends review builds to the owner's Mac (no Actions minutes;
-    # docs/11-mac-runner.md). Unset, or the Mac is off for a while: GitHub's own runner.
-    runs-on: ${{ vars.REVIEW_RUNNER || 'ubuntu-latest' }}
+    needs: pick
+    runs-on: ${{ needs.pick.outputs.runner }}
     timeout-minutes: 120
     env:
+      TEST_BUILD: ${{ needs.pick.outputs.test }}
       DO_NOT_TRACK: "1"
       HYPERFRAMES_TELEMETRY: "0"
       WIKIMEDIA_CONTACT: ${{ vars.WIKIMEDIA_CONTACT }}
@@ -61,7 +86,8 @@ jobs:
       - if: runner.os == 'Linux'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt faster-whisper
-      - if: runner.environment == 'github-hosted'
+      - name: cache voice model, CLIP weights, Chromium and npm (GitHub runner)
+        if: runner.environment == 'github-hosted'
         uses: actions/cache@v4
         with:
           path: |
@@ -69,7 +95,9 @@ jobs:
             ~/.cache/huggingface
             ~/.cache/puppeteer
             ~/.npm
-          key: models-v1
+          # a new HyperFrames version (reelmaker/compose.py) saves a fresh copy; older ones are still restored
+          key: tools-v2-${{ hashFiles('scripts/get-models.sh') }}-${{ hashFiles('reelmaker/compose.py') }}
+          restore-keys: tools-v2-${{ hashFiles('scripts/get-models.sh') }}-
       - run: bash scripts/get-models.sh
       - if: runner.os == 'macOS'
         run: for f in models/*.onnx models/*.bin; do [ -f "$f" ] && ln -f "$f" ~/.reelmaker/models/ || true; done
@@ -100,22 +128,23 @@ jobs:
             echo "${ep:0:4}" >> "$RUNNER_TEMP/built"   # copy-to-main copies only these (not stale sheets on the branch)
             if python -c "import sys,yaml;e=yaml.safe_load(open('episodes/$ep.yaml'));w=e.get('photos_wanted') or {};sys.exit(0 if set(w)-set(e.get('photos') or {}) else 1)"; then
               echo "photos still to pick for $ep: scouting candidates" | tee -a review/build.log
-              if [ "$RUNNER_OS" = macOS ] && ! python -c "import open_clip" 2>/dev/null; then
-                pip install -q open_clip_torch 2>&1 | tail -2 || true   # CLIP ranking (Mac only; ~1 GB once, kept in the venv)
+              if ! python -c "import open_clip" 2>/dev/null; then   # CLIP ranking (Mac: ~1 GB once, kept in the venv;
+                x=""; [ "$RUNNER_OS" = Linux ] && x="--extra-index-url https://download.pytorch.org/whl/cpu"   # GitHub: CPU torch, pip cache)
+                pip install -q $x open_clip_torch 2>&1 | tail -2 || true
               fi
               python -m reelmaker.scout "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || failed="$failed $ep"
               continue
             fi
             if python -m reelmaker.produce "episodes/$ep.yaml" 2>&1 | grep -v "hf-progress" | tee -a review/build.log; then
               python -m reelmaker.review "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || failed="$failed $ep"
-              python -m reelmaker.master put "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || true   # post this exact file later
+              [ "$TEST_BUILD" = true ] || python -m reelmaker.master put "episodes/$ep.yaml" 2>&1 | tee -a review/build.log || true   # post this exact file later
             else
               failed="$failed $ep"; echo "FAILED: $ep" | tee -a review/build.log
             fi
           done
           if [ -n "$failed" ]; then echo "failed:$failed"; exit 1; fi
       - name: preview videos for the Studio (branch "previews", kept to one commit)
-        if: always()
+        if: always() && env.TEST_BUILD != 'true'
         continue-on-error: true
         run: |
           shopt -s nullglob
@@ -174,7 +203,7 @@ jobs:
           [ -d review ] && git add review episodes/*-upload.md || true
           git diff --cached --quiet || (git commit -m "review sheets [skip ci]" && git pull --rebase -X theirs -q && git push)
           # builds on render/* branches: copy the sheets to main too, so the Studio shows them
-          if [[ "$GITHUB_REF_NAME" == render/* ]] && ls -d review/0*/ >/dev/null 2>&1; then
+          if [[ "$GITHUB_REF_NAME" == render/* ]] && [ "$TEST_BUILD" != true ] && ls -d review/0*/ >/dev/null 2>&1; then
             rm -rf "$RUNNER_TEMP/rv" && cp -r review "$RUNNER_TEMP/rv"
             git fetch -q origin main && git checkout -q -B studio-copy origin/main
             for id in $(sort -u "$RUNNER_TEMP/built" 2>/dev/null); do
