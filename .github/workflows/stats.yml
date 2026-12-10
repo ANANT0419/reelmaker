@@ -2,7 +2,7 @@
 # and the growth chat. Needs YT_REFRESH_TOKEN with the youtube + yt-analytics.readonly scopes.
 name: stats
 on:
-  schedule: [{cron: "23 2 * * *"}]   # 07:53 IST
+  schedule: [{cron: "23 2 * * *"}, {cron: "15 6,12,15 * * *"}]   # 07:53 IST, plus 11:45 18:15 21:15 IST (fresh YouTube views before each Instagram slot, docs/15-growth.md §10)
   workflow_dispatch:
 permissions:
   contents: write

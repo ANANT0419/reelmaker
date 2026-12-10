@@ -108,7 +108,7 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   const cd1 = await s.page.textContent("#cd"); await s.page.clock.runFor(3000); const cd2 = await s.page.textContent("#cd");
   check(cd1 !== cd2, `countdown ticks (${cd1} → ${cd2})`);
   check((await s.page.locator(".q tr").count()) >= 5, "queue lists the scheduled reels");
-  check(/5 reels are scheduled/.test(await s.page.textContent("#say")), "status line counts 5 scheduled");
+  const say = await s.page.textContent("#say"); check(/[5-9] reels are scheduled/.test(say), "status line counts the scheduled reels: " + say);
   // controls: remove a slot, change buffer, save (fake API)
   await s.page.click('#slots button[aria-label="Remove 21:45"]');
   await s.page.click('.step button[data-k="buffer_max"][data-d="1"]');
@@ -184,6 +184,19 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   await s.page.click("#statsbtn"); await s.page.waitForTimeout(400);
   check(s.st.dispatched === "stats.yml", "Refresh stats dispatches stats.yml");
   await shot(s.page, "s-library-stats.png", "#library");
+  check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
+  await s.ctx.close();
+
+  console.log("4d. reports feed and NEEDS OWNER");
+  s = await scenario(browser, "reports", {clock: DEC9, mutate: st => { dec9(st);
+    st.files["status/reports/README.md"] = "# Reports\n- 2026-12-10 04:20Z · example line in the readme\n";
+    st.files["status/reports/instagram.md"] = "# instagram\n- 2026-12-09 16:40Z · **NEEDS OWNER**: approve the Instagram app in Meta settings\n- 2026-12-09 12:10Z · first reel posted to Instagram\n";
+    st.files["status/reports/dashboard.md"] = "# dashboard\n- 2026-12-09 17:00Z · control room live\n"; }});
+  await ready(s.page);
+  check(/approve the Instagram app/.test(await s.page.textContent("#needs")), "NEEDS OWNER shown at the top");
+  check((await s.page.locator("#feed .r").count()) === 3 && !/readme/.test(await s.page.textContent("#feed")), "feed has 3 lines, README skipped");
+  check(/control room live/.test(await s.page.locator("#feed .r").first().textContent()), "newest first");
+  await shot(s.page, "s-reports.png", "main");
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 

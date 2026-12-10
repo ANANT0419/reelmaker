@@ -105,6 +105,11 @@ class Specials(unittest.TestCase):
         self.assertEqual(posting.special_at(p), datetime(2026, 12, 10, 10, 30, tzinfo=UTC))
         self.assertEqual(posting.next_special_slot(self.now, posting.special_at(p)), datetime(2026, 12, 10, 10, 30, tzinfo=UTC))
 
+    def test_special_at_with_comment(self):
+        p = posting.EPISODES / "0101-x.yaml"
+        p.write_text('id: "0101"\nstatus: ready\nspecial: true\nspecial_at: "2026-12-17T05:00:00Z"   # 10:30 IST\n')
+        self.assertEqual(posting.special_at(p), datetime(2026, 12, 17, 5, 0, tzinfo=UTC))
+
     def test_explicit_special_at_near_regular_slot_falls_back(self):
         at = ist(2026, 12, 10, 18, 15)   # 15 min after a regular slot
         self.assertEqual(posting.next_special_slot(self.now, at), ist(2026, 12, 10, 15))
@@ -114,7 +119,13 @@ class Specials(unittest.TestCase):
 
     def test_explicit_time_already_taken_falls_back(self):
         self.uploaded("0100", ist(2026, 12, 10, 16), special=True)
-        self.assertEqual(posting.next_special_slot(self.now, ist(2026, 12, 10, 16)), ist(2026, 12, 10, 21))
+        self.assertEqual(posting.next_special_slot(self.now, ist(2026, 12, 10, 16)), ist(2026, 12, 10, 15))
+
+    def test_pinned_special_far_ahead_doesnt_push_others_back(self):
+        self.uploaded("0100", ist(2026, 12, 17, 15), special=True)   # pinned with special_at
+        self.assertEqual(posting.next_special_slot(self.now), ist(2026, 12, 10, 15))
+        self.uploaded("0101", ist(2026, 12, 10, 15), special=True)
+        self.assertEqual(posting.next_special_slot(self.now), ist(2026, 12, 10, 21))
 
     def test_instagram_follows_special_time(self):
         self.uploaded("0100", ist(2026, 12, 10, 15), special=True)

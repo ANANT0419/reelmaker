@@ -1,0 +1,73 @@
+# Episode 0049: Chankillo's 13 towers in Peru are a 2,300-year-old solar calendar, solstice to solstice (trend special: winter solstice, 4/4)
+id: "0049"
+slug: chankillo-towers
+status: draft
+special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
+special_at: "2026-12-20T10:30:00Z"   # 16:00 IST Dec 20 (midpoint slot)
+upload_title: "13 Towers in the Desert That Tell the Date"
+voice: am_michael
+speed: 1.16
+subject_words: [CHANKILLO, THIRTEEN, TOWERS, PERU, SUN, SOLSTICE, CALENDAR]
+hashtags: ["#Chankillo", "#WinterSolstice", "#Peru", "#Archaeology", "#Astronomy", "#Shorts"]
+description: |
+  On a desert ridge at Chankillo, in Peru's Casma valley, thirteen stone towers stand in a row. Travellers noticed them from at least the 1800s, but only in 2007 did Iván Ghezzi and Clive Ruggles show what they are: a solar observatory. Seen from observing points to the east and west, the towers span the sun's rising and setting points across the year, from one solstice to the other. Wooden lintels date them to about 300 BC, roughly 2,300 years ago. Chankillo is often called the earliest known solar observatory in the Americas.
+
+  Could you tell the date by the sun? 👇
+
+photos_wanted:
+  towers: {q: "Chankillo thirteen towers", need: "the thirteen towers of Chankillo in a row on the ridge"}
+  close: {q: "Chankillo tower close", need: "one or two Chankillo towers close up"}
+  fort: {q: "Chankillo fortress", need: "the Chankillo hilltop fort"}
+  desert: {q: "Casma valley desert Peru", need: "the Casma valley desert landscape"}
+
+claims:
+  - {id: c1, status: fact, text: "Chankillo, in Peru's Casma valley, has thirteen stone towers in a row along a ridge.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://en.wikipedia.org/wiki/Chanquillo"]}
+  - {id: c2, status: fact, text: "Travellers noticed the towers since at least the 19th century; their purpose as a solar observatory was shown in 2007 (Ghezzi and Ruggles, Science).", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
+  - {id: c3, status: fact, text: "Seen from the observing points, the towers span the sun's rising and setting positions over the year, from solstice to solstice.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
+  - {id: c4, status: estimate, text: "Wooden lintels in the towers date to about 300 BC, around 2,300 years ago.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
+  - {id: c5, status: fact, text: "It is described as one of the earliest known solar observatories in the Americas.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "In a Peruvian desert, thirteen towers stand in a row. They're a calendar."
+    claims: [c1, c3]
+    template: photo
+    image: towers
+    top: {kicker: "13 TOWERS", head: "A CALENDAR", color: subject}
+    move: push_in
+    hits: [{at: THIRTEEN, fx: thud}, {at: CALENDAR, fx: boom}]
+  - id: where
+    say: "This is Chankillo, in Peru's Casma valley."
+    claims: [c1]
+    template: map_zoom
+    map: {lat: -9.5583, lon: -78.2283, label: "CHANKILLO", pins: [[-12.0464, -77.0428, "LIMA"], [-9.0853, -78.5783, "CHIMBOTE"]]}
+    top: {kicker: "CASMA VALLEY · PERU", head: "CHANKILLO", color: subject}
+  - id: mystery
+    say: "Travellers noticed them for nearly two hundred years. Only in two thousand seven did researchers show what they're for."
+    claims: [c2]
+    template: photo
+    image: fort
+    top: {kicker: "SOLVED IN", head: "2007", color: emph}
+    hits: [{at: HUNDRED, fx: whoosh}, {at: SEVEN, fx: thud}]
+  - id: sun
+    say: "From the right spot, the sun rises behind a different tower as the year goes by. One end is one solstice, the other end, the other."
+    claims: [c3]
+    template: photo
+    image: close
+    top: {kicker: "SOLSTICE TO SOLSTICE", head: "TOWER BY TOWER", color: sacred}
+    hits: [{at: DIFFERENT, fx: tick}, {at: SOLSTICE, fx: boom}]
+  - id: age
+    say: "Wood in the towers dates to around three hundred BC. About twenty-three hundred years ago."
+    claims: [c4, c5]
+    template: photo
+    image: desert
+    top: {kicker: "AROUND 300 BC", head: "2,300 YEARS OLD", color: pivot}
+    hits: [{at: THREE, fx: thud}]
+  - id: question
+    say: "Could you tell the date just by watching the sun?"
+    claims: [c3]
+    template: end_question
+    image: towers
+    top: {kicker: "COULD YOU", head: "READ THE SUN?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

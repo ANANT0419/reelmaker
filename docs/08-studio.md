@@ -15,6 +15,7 @@ Live at `https://anant0419.github.io/reelmaker-studio/` (a copy of `studio/index
 | **Controls** | Public times (IST; count = reels a day), keep-scheduled min/max, pause uploads; says what a change means before saving | `config/pipeline.json` |
 | **Request reels** | One topic, or N in a niche | `topics/requests.yaml` (same format as before) |
 | **Production** | Batches by ledger stage (researching / photos / building), time in stage, live Mac run with progress, ready count, scheduled buffer, render branches | `docs/14-continuous.md` ledger, render-check runs, branches |
+| **Reports** | Newest lines from every chat's `status/reports/<chat>.md`; **NEEDS OWNER** lines from the last 48 h show in an amber strip above Health | `status/reports/` |
 | **Library** | Everything posted, with YouTube links; per reel views, % viewed, shares, subscribers gained (sortable). **Refresh stats** starts `stats.yml`. Without the full YouTube login it says "Stats need the full YouTube login (docs/07, step 4)"; analytics run about 2 days behind | `episodes/published.json`, uploads, `status/stats.json` |
 
 ## What it writes (only these, via the contents API)

@@ -1,10 +1,10 @@
-# Trend radar (reelmaker/trends.py, docs/16-trends.md), every 6 h (~1-2 min, free sources only).
+# Trend radar (reelmaker/trends.py, docs/16-trends.md), every hour (~1 min; YouTube search only every 6 h).
 # Writes status/trends.json (contents API, only when fire/hot change or daily) for the dashboard and the
 # trend chat. A topic that newly reaches "fire" opens one GitHub issue labelled "trend" (notifies the owner).
 # Nothing here researches or posts: the trend chat proposes 4-5 angles and waits for the owner's yes.
 name: trends
 on:
-  schedule: [{cron: "23 0,6,12,18 * * *"}]   # 05:53 11:53 17:53 23:53 IST
+  schedule: [{cron: "23 * * * *"}]   # hourly at :53 IST (owner, Dec 10: trends every 45-60 min)
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,12 +15,17 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main, sparse-checkout: "reelmaker\nresearch/trends.yaml\nstatus", sparse-checkout-cone-mode: false}
+        with: {ref: main, sparse-checkout: "reelmaker\nresearch/trends.yaml\nstatus\ntopics", sparse-checkout-cone-mode: false}
       - run: pip install -q pyyaml yt-dlp
       - env:
           GH_TOKEN: ${{ github.token }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID || vars.IG_USER_ID }}
+          IG_API: ${{ vars.IG_API }}
         run: |
-          python3 -m reelmaker.trends | tee report.txt
+          yt=""; case "$(date -u +%H)" in 00|06|12|18) ;; *) yt="--no-youtube" ;; esac
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && yt=""
+          python3 -m reelmaker.trends $yt | tee report.txt
           python3 -m reelmaker.trends publish "$GITHUB_REPOSITORY" || true
           R="repos/${GITHUB_REPOSITORY}"
           gh api "$R/labels" -f name=trend -f color=fbca04 >/dev/null 2>&1 || true

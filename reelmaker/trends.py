@@ -18,6 +18,14 @@ Trigger ("very high in numbers"), per topic:
            wikitop   a niche article in yesterday's English-Wikipedia top 1000 with >= 50,000 views
            gtrends   Google Trends daily (IN or US) with approx traffic >= 20,000 (extreme: 100,000)
            youtube   a video under 72 h old with >= 5,000 views/hour and views >= 3x its channel's subscribers
+           instagram a post under 72 h old in a watched hashtag's top posts with >= 50,000 likes, or a watched
+                     profile's post with >= 5x that profile's median likes and >= 10,000 likes
+           owner     a trend the owner reported (topics/requests.yaml, kind: trend): fires at once, as a proposal
+  Patterns: a hashtag that shows up in the recent top posts of 3+ different watched hashtags is listed under
+  `patterns` (a format or topic spreading across our niche).
+Instagram (Graph API, IG_TOKEN + IG_USER_ID + IG_API=https://graph.facebook.com/...): hashtag search is capped
+by Meta at 30 unique hashtags per 7 days, so research/trends.yaml keeps the list short and fixed. The API does not
+expose a reel's song/audio, so trending audio comes from the owner's tips.
 """
 import json
 import re
@@ -40,6 +48,8 @@ PLAN_MIN_PEAK, PLAN_DAYS = 20_000, (3, 14)
 WIKI_RATIO, WIKI_MIN, WIKI_X_RATIO, WIKI_X_MIN = 5, 20_000, 10, 100_000
 TOP_MIN = 50_000
 GT_MIN, GT_X = 20_000, 100_000
+IG_TOP_LIKES, IG_PROF_X, IG_PROF_MIN, IG_AGE_H = 50_000, 5, 10_000, 72
+REQUESTS = ROOT / "topics" / "requests.yaml"
 YT_VPH, YT_SUB_X, YT_AGE_H = 5_000, 3, 72
 
 
@@ -199,12 +209,89 @@ def youtube(cfg: dict, now: datetime) -> list[dict]:
     return out
 
 
+def _ig(path: str, **params) -> dict | None:
+    import os
+    tok, api = os.environ.get("IG_TOKEN"), (os.environ.get("IG_API") or "").rstrip("/")
+    if not tok or "graph.facebook.com" not in api:
+        return None
+    raw = get(f"{api}/{path}?" + urllib.parse.urlencode({**params, "access_token": tok}), tries=2)
+    return json.loads(raw) if raw else None
+
+
+def _age_h(ts: str, now: datetime) -> float:
+    return (now - datetime.fromisoformat(ts.replace("+0000", "+00:00"))).total_seconds() / 3600
+
+
+def instagram(cfg: dict, now: datetime) -> list[dict]:
+    """Watched hashtags' top posts and watched profiles' outlier posts (Instagram Graph API)."""
+    import os
+    ig = cfg.get("instagram") or {}
+    uid = os.environ.get("IG_USER_ID")
+    if not uid or _ig(uid, fields="id") is None:
+        return [{"source": "instagram", "level": "error", "note": "needs IG_TOKEN, IG_USER_ID and a graph.facebook.com IG_API"}]
+    out, tag_hits, seen = [], {}, 0
+    fields = "caption,like_count,comments_count,timestamp,media_type,permalink"
+    for tag in ig.get("hashtags", []):
+        h = _ig("ig_hashtag_search", user_id=uid, q=tag)
+        if not h or not h.get("data"):
+            out.append({"source": "instagram", "tag": tag, "level": "error"}); continue
+        top = _ig(f"{h['data'][0]['id']}/top_media", user_id=uid, fields=fields, limit=50) or {}
+        for m in top.get("data", []):
+            seen += 1
+            if not m.get("timestamp") or _age_h(m["timestamp"], now) > IG_AGE_H:
+                continue
+            cap = (m.get("caption") or "").replace("\n", " ")
+            for t in set(re.findall(r"#(\w+)", cap.lower())) - {tag.lower()}:
+                tag_hits.setdefault(t, set()).add(tag)
+            likes = m.get("like_count") or 0
+            if likes >= IG_TOP_LIKES:
+                out.append({"source": "instagram", "via": "#" + tag, "topic": topic_of(cap, cfg, label=cap[:60]) or f"ig:#{tag} {cap[:50]}",
+                            "likes": likes, "comments": m.get("comments_count"), "hours": round(_age_h(m["timestamp"], now)),
+                            "url": m.get("permalink"), "caption": cap[:120], "level": "hot"})
+    for user in ig.get("profiles", []):
+        bd = _ig(uid, fields=f"business_discovery.username({user}){{followers_count,media.limit(25){{{fields}}}}}")
+        media = ((bd or {}).get("business_discovery") or {}).get("media", {}).get("data", [])
+        if not media:
+            out.append({"source": "instagram", "profile": user, "level": "error"}); continue
+        med = statistics.median([m.get("like_count") or 0 for m in media]) or 1
+        for m in media:
+            if not m.get("timestamp") or _age_h(m["timestamp"], now) > IG_AGE_H:
+                continue
+            likes = m.get("like_count") or 0
+            if likes >= IG_PROF_X * med and likes >= IG_PROF_MIN:
+                cap = (m.get("caption") or "").replace("\n", " ")
+                out.append({"source": "instagram", "via": "@" + user, "topic": topic_of(cap, cfg, label=cap[:60]) or f"ig:@{user} {cap[:50]}",
+                            "likes": likes, "x_median": round(likes / med, 1), "hours": round(_age_h(m["timestamp"], now)),
+                            "url": m.get("permalink"), "caption": cap[:120], "level": "hot"})
+    out.append({"source": "instagram", "level": "info", "posts_seen": seen})
+    patterns = sorted(((t, sorted(v)) for t, v in tag_hits.items() if len(v) >= 3), key=lambda x: -len(x[1]))
+    if patterns:
+        out.append({"source": "instagram", "level": "pattern", "patterns": [{"hashtag": t, "seen_in": v} for t, v in patterns[:15]]})
+    return out
+
+
+def owner_tips(cfg: dict) -> list[dict]:
+    """Trends the owner reported from the dashboard: topics/requests.yaml items with kind: trend, not done."""
+    import yaml
+    try:
+        reqs = (yaml.safe_load(REQUESTS.read_text()) or {}).get("requests") or []
+    except (OSError, ValueError):
+        return []
+    out = []
+    for r in reqs:
+        if isinstance(r, dict) and r.get("kind") == "trend" and r.get("status") not in ("done", "declined"):
+            text = str(r.get("topic") or r.get("note") or "")
+            out.append({"source": "owner", "topic": topic_of(text, cfg) or "owner:" + text[:80], "tip": text,
+                        "link": r.get("link"), "note": r.get("note"), "level": "extreme"})
+    return out
+
+
 # ---------- decision ----------
 def decide(signals: list[dict], cfg: dict) -> list[dict]:
     names = {t["id"]: t["name"] for t in cfg["topics"]}
     by: dict[str, list[dict]] = {}
     for s in signals:
-        if s.get("topic") and s["level"] not in ("error", "quiet"):
+        if s.get("topic") and s["level"] not in ("error", "quiet", "pattern", "info"):
             by.setdefault(s["topic"], []).append(s)
     topics = []
     for tp, ss in by.items():
@@ -213,9 +300,12 @@ def decide(signals: list[dict], cfg: dict) -> list[dict]:
         planned = any(s["level"] == "planned" for s in ss)
         state = ("fire" if planned or extreme or len(hot_sources) >= 2 else
                  "hot" if hot_sources else "watch")
-        why = ("planned: festival/date ahead with high demand last year" if planned else
+        owner = any(s["source"] == "owner" for s in ss)
+        why = ("the owner reported it" if owner else
+               "planned: festival/date ahead with high demand last year" if planned else
                "extreme signal" if extreme else f"{len(hot_sources)} hot sources" if hot_sources else "rising or upcoming")
-        topics.append({"topic": tp, "name": names.get(tp, tp.removeprefix("niche:")), "state": state, "why": why,
+        name = names.get(tp, tp.split(":", 1)[1] if tp.split(":", 1)[0] in ("niche", "ig", "owner") else tp)
+        topics.append({"topic": tp, "name": name, "state": state, "why": why,
                        "signals": ss})
     order = {"fire": 0, "hot": 1, "watch": 2}
     return sorted(topics, key=lambda t: (order[t["state"]], t["topic"]))
@@ -225,19 +315,23 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     cfg = load_input()
     today = now.date()
-    signals = calendar(cfg, today) + wiki(cfg, today) + wikitop(cfg, today) + gtrends(cfg)
+    signals = (owner_tips(cfg) + calendar(cfg, today) + wiki(cfg, today) + wikitop(cfg, today) + gtrends(cfg)
+               + instagram(cfg, now))
     if use_youtube:
         signals += youtube(cfg, now)
     topics = decide(signals, cfg)
     errors = sorted({s["source"] for s in signals if s["level"] == "error"})
+    patterns = next((s["patterns"] for s in signals if s["level"] == "pattern"), [])
+    ig_seen = next((s["posts_seen"] for s in signals if s["level"] == "info"), None)
     return {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fire": [t["topic"] for t in topics if t["state"] == "fire"],
-            "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "source_errors": errors,
+            "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns, "instagram_posts_seen": ig_seen,
+            "source_errors": errors,
             "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend "
                       "chat proposes it to the owner first. Nothing here starts a batch by itself."}
 
 
 def summary(r: dict) -> str:
-    lines = [f"trend radar {r['at']}: fire {r['fire'] or '-'}  hot {r['hot'] or '-'}"
+    lines = [f"trend radar {r['at']}: fire {r['fire'] or '-'}  hot {r['hot'] or '-'}  IG posts seen {r.get('instagram_posts_seen')}"
              + (f"  (sources failing: {', '.join(r['source_errors'])})" if r["source_errors"] else "")]
     for t in r["topics"]:
         bits = []
@@ -252,7 +346,14 @@ def summary(r: dict) -> str:
                 bits.append(f"Google {s['geo']} '{s['query']}' {s['traffic']}+")
             elif s["source"] == "youtube":
                 bits.append(f"YT {s['views_per_hour']}/h '{s['title'][:40]}'")
+            elif s["source"] == "instagram":
+                bits.append(f"IG {s['via']} {s['likes']} likes in {s['hours']} h")
+            elif s["source"] == "owner":
+                bits.append(f"owner tip '{s['tip'][:50]}'" + (f" {s['link']}" if s.get("link") else ""))
         lines.append(f"  {t['state']:5} {t['name']}: " + "; ".join(bits))
+    if r.get("patterns"):
+        lines.append("  patterns (IG hashtags spreading across 3+ watched tags): "
+                     + ", ".join("#" + p["hashtag"] for p in r["patterns"][:8]))
     return "\n".join(lines)
 
 

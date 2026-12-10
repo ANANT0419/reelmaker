@@ -205,6 +205,19 @@ a.chip:hover{border-color:var(--line2)}
 .lib a:hover{transform:translateY(-3px);color:var(--ink)}
 .lib .im{width:100%;aspect-ratio:9/16;height:auto;border-radius:8px;object-fit:cover;border:1px solid var(--line);display:block;margin-bottom:6px;background:var(--s2)}
 .stats{margin-top:3px;color:var(--ink3);font-family:var(--mono);font-size:10px}
+.feed{margin-top:8px;display:flex;flex-direction:column}
+.feed .r{display:grid;grid-template-columns:118px 92px minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:12.5px;align-items:baseline}
+.feed .r:last-child{border-bottom:0}
+.feed .r .when{font:11px var(--mono);color:var(--ink3);white-space:nowrap}
+.feed .r .who{font:11px var(--mono);color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.feed .r b{font-weight:600;color:var(--ink)}
+.feed .r.need{background:linear-gradient(90deg,var(--warn-dim),transparent 70%)}
+.needs{margin-top:14px;border:1px solid rgba(245,184,90,.45);background:var(--warn-dim);border-radius:12px;padding:12px 16px}
+.needs .lbl{color:var(--warn)}
+.needs .r{display:flex;gap:10px;margin-top:6px;font-size:13px;color:#f8e2b8;align-items:baseline}
+.needs .r .who{font:11px var(--mono);color:var(--warn);white-space:nowrap}
+.needs .r .when{font:11px var(--mono);color:var(--ink3);white-space:nowrap;margin-left:auto}
+@media (max-width:640px){.feed .r{grid-template-columns:1fr}.needs .r{flex-wrap:wrap}}
 .libbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .stats b{color:var(--ink2);font-weight:500}
 .note{color:var(--ink3);font-size:11.5px;border:1px dashed var(--line2);border-radius:8px;padding:7px 12px}
@@ -262,7 +275,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <header class="top"><div class="wrap">
   <div class="brand">reelmaker <span>/ control room</span></div>
   <nav class="nav" id="nav" hidden>
-    <a href="#health">Health</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
+    <a href="#health">Health</a><a href="#reports">Reports</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
   </nav>
   <div class="sp"></div>
   <div class="fresh mono"><span id="fresh">not loaded</span><span class="ver"> · v<span id="ver"></span></span></div>
@@ -293,11 +306,20 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
     <div id="banners"></div>
     <p class="say-line" id="say">Checking the pipeline…</p>
 
+    <div id="needs"></div>
     <section class="row health" id="health">
       <div class="card skel" id="h-tick"><div class="h"><span class="lbl">Pipeline tick</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-mac"><div class="h"><span class="lbl">Mac builder</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-up"><div class="h"><span class="lbl">Uploads</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-dog"><div class="h"><span class="lbl">Watchdog</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
+    </section>
+
+    <section class="row" id="reports">
+      <div class="card">
+        <div class="h"><span class="lbl">Reports from the chats</span><span class="meta mono">status/reports/</span></div>
+        <div class="feed" id="feed"></div>
+        <div class="btns" id="feedmore" hidden><button class="btn ghost" id="feedmorebtn">Show more</button></div>
+      </div>
     </section>
 
     <section class="row hero">
@@ -370,7 +392,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <script>
 "use strict";
 // ---------------------------------------------------------------- config
-const VERSION = "2026.12.10-4";      // bump on every change; the page warns when the repo has a newer one
+const VERSION = "2026.12.10-5";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
 const REFRESH_MS = 60_000;
 const TZ = "Asia/Kolkata";
@@ -555,7 +577,7 @@ async function load(){
   $("#refresh").classList.add("spin");
   try {
     const soft = p => p.catch(e => { if (e.kind === "auth" || e.kind === "network" || e.kind === "rate") throw e; return {__err: e}; });
-    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, issues, branches, wdog, stats] = await Promise.all([
+    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, issues, branches, wdog, stats, repDir] = await Promise.all([
       listDir("episodes"), listDir("episodes/uploads"), listDir("episodes/settings"),
       soft(readFile("status/tick.json")), soft(readFile("config/pipeline.json")), soft(readFile("episodes/published.json")),
       soft(readFile("docs/14-continuous.md")), soft(readFile("topics/requests.yaml")),
@@ -564,6 +586,7 @@ async function load(){
       soft(gh(R(`/branches?per_page=100`))),
       soft(readFile("status/watchdog.json")),
       soft(readFile("status/stats.json")),
+      listDir("status/reports"),
     ]);
     const epFiles = epDir.filter(f => /^\d{4}-[a-z0-9-]+\.yaml$/.test(f.name));
     const [eps, ups, sets] = await Promise.all([
@@ -571,6 +594,11 @@ async function load(){
       Promise.all(upDir.filter(f => /^\d{4}\.json$/.test(f.name)).map(async f => { try { return [f.name.slice(0,4), JSON.parse(await blob(f.sha))]; } catch { return [f.name.slice(0,4), {}]; } })),
       Promise.all(setDir.filter(f => /^\d{4}\.json$/.test(f.name)).map(async f => { try { return [f.name.slice(0,4), JSON.parse(await blob(f.sha))]; } catch { return [f.name.slice(0,4), {}]; } })),
     ]);
+    const reports = (await Promise.all(repDir.filter(f => /\.md$/.test(f.name) && f.name.toLowerCase() !== "readme.md").map(async f => {
+      const chat = f.name.replace(/\.md$/, ""), text = (await blob(f.sha)) || "";
+      return text.split("\n").map(l => l.match(/^\s*-\s*(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})Z?\s*[·|-]\s*(.+)$/)).filter(Boolean)
+        .map(m => ({chat, t: ts(m[1] + "T" + m[2] + ":00Z"), text: m[3].trim(), need: /NEEDS OWNER/i.test(m[3])}));
+    }))).flat().filter(r => r.t).sort((a,b) => b.t - a.t);
     const j = (x, fb) => { if (!x || x.__err) return fb; try { return JSON.parse(x.text); } catch { return fb; } };
     let reqList = [];
     if (reqs && !reqs.__err && window.jsyaml) { try { reqList = (jsyaml.load(reqs.text) || {}).requests || []; } catch {} }
@@ -587,6 +615,7 @@ async function load(){
       branches: Array.isArray(branches) ? branches.map(b => b.name) : [],
       wdog: j(wdog, null),
       stats: j(stats, null),
+      reports,
     };
     if (!draft.cfg) draft.cfg = cloneCfg(D.cfg);
     lastLoad = now(); loadError = null;
@@ -658,7 +687,7 @@ function render(){
   M = model();
   $("#app").hidden = false; $("#connect").hidden = true; $("#nav").hidden = false; $("#pill").hidden = false; $("#refresh").hidden = false;
   document.querySelectorAll(".skel").forEach(x => x.classList.remove("skel"));
-  renderBanners(); renderHealth(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
+  renderBanners(); renderReports(); renderHealth(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
   tickClock();
 }
 
@@ -1020,6 +1049,24 @@ function renderProduction(){
   for (const b of D.branches.filter(x => x.startsWith("render/")).sort((a,b) => (active.has(b) - active.has(a)) || a.localeCompare(b)))
     br.append(ext(`https://github.com/${REPO}/tree/${b}`, b + (active.has(b) ? " ●" : ""), ""));
 }
+
+// ---------------------------------------------------------------- reports
+let feedAll = false;
+function richText(t){            // **bold** only; everything else stays plain text
+  return String(t).split(/(\*\*[^*]+\*\*)/).map(p => /^\*\*[^*]+\*\*$/.test(p) ? h("b",{}, p.slice(2,-2)) : p);
+}
+function renderReports(){
+  const reps = D.reports || [], feed = $("#feed"); feed.replaceChildren();
+  // owner actions: NEEDS OWNER lines from the last 48 h, at the top of the page
+  const needs = reps.filter(r => r.need && now() - r.t < 2*DAY).slice(0, 5), nb = $("#needs"); nb.replaceChildren();
+  if (needs.length) nb.append(h("div",{class:"needs enter"}, h("div",{class:"lbl"}, "Needs you · from the chats"),
+    ...needs.map(r => h("div",{class:"r"}, h("span",{class:"who"}, r.chat), h("span",{}, ...richText(r.text.replace(/\*\*NEEDS OWNER\*\*:?\s*|NEEDS OWNER:?\s*/i, ""))), h("span",{class:"when"}, ago(r.t))))));
+  if (!reps.length) { feed.append(h("p",{class:"empty"}, "No reports yet. Each chat adds lines to status/reports/<chat>.md.")); $("#feedmore").hidden = true; return; }
+  const show = feedAll ? reps.slice(0, 60) : reps.slice(0, 8);
+  for (const r of show) feed.append(h("div",{class:"r" + (r.need ? " need" : "")}, h("span",{class:"when"}, whenLabel(r.t)), h("span",{class:"who", title:r.chat}, r.chat), h("span",{}, ...richText(r.text))));
+  $("#feedmore").hidden = reps.length <= 8; $("#feedmorebtn").textContent = feedAll ? "Show fewer" : `Show more (${Math.min(reps.length, 60)})`;
+}
+$("#feedmorebtn").addEventListener("click", () => { feedAll = !feedAll; renderReports(); });
 
 // ---------------------------------------------------------------- library
 let libSort = "new";
