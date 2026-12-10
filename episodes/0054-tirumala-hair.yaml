@@ -15,7 +15,6 @@ description: |
 photos_wanted:
   temple: {q: "Tirumala Venkateswara Temple", need: "the Tirumala temple with its gold-covered vimana"}
   hills: {q: "Tirumala hills", need: "the Tirumala hills / town from above"}
-  tonsure: {q: "Tirumala devotees tonsured heads", need: "pilgrims with freshly shaven heads at Tirumala or Tirupati, or the Kalyana Katta tonsure hall (NOT butterflies: Tirumala is also a butterfly genus)"}
   queue: {q: "Tirumala pilgrims queue", need: "crowds of pilgrims at Tirumala"}
 
 photos:
@@ -23,6 +22,7 @@ photos:
   hills: "File:Sapthagiri Hills Tirumala.JPG"
   queue: "unsplash:MSJ0h0iXZ7o"
   gold: "File:Tirumala Anand nilayam 430.jpg"
+  town: "unsplash:oMXvqBgpIqw"
 
 claims:
   - {id: c1, status: fact, text: "Many devotees at Tirumala have their heads tonsured as an offering ('mokku', a vow).", sources: ["https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala", "https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735"]}
@@ -37,7 +37,7 @@ shots:
     say: "In one month, over twelve lakh people gave their hair to this temple."
     claims: [c2]
     template: counter
-    image: tonsure
+    image: gold
     counter: {to: 1243000, unit: "HAIR OFFERINGS", label: "MAY 1–27, 2026"}
     counter_from: IN
     counter_to: HAIR
@@ -63,7 +63,7 @@ shots:
     say: "Then the temple sorts the hair and sells it online. Much of it ends up in wigs abroad. One auction in twenty nineteen raised nearly eight crore rupees."
     claims: [c3, c4]
     template: photo
-    image: gold
+    image: town
     top: {kicker: "SORTED, THEN AUCTIONED", head: "₹7.9 CRORE", color: emph}
     hits: [{at: WIGS, fx: whoosh}, {at: CRORE, fx: thud}]
   - id: year
