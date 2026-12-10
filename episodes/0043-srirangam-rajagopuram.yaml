@@ -49,6 +49,8 @@ shots:
     piece: timeline
     image: base
     timeline: {from: 1450, to: 2026, marks: [[1500, "BASE BEGUN", "c. 1500 · OR c. 1700"], [1987, "FINISHED", "1987"]], span: "CENTURIES UNFINISHED"}
+    timeline_go: UNFINISHED
+    timeline_hit: CENTURIES
     top: {kicker: "THE BASE WAITED", head: "CENTURIES", color: pivot}
     hits: [{at: UNFINISHED, fx: whoosh}, {at: CENTURIES, fx: thud}]
   - id: done

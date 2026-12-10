@@ -1,0 +1,82 @@
+# Episode 0046: Newgrange, older than the pyramids, lets the winter-solstice sunrise into its chamber for 17 minutes (trend special: winter solstice, 1/4)
+id: "0046"
+slug: newgrange-solstice
+status: draft
+special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
+special_at: "2026-12-19T03:30:00Z"   # 09:00 IST Dec 19
+upload_title: "This Tomb Is Older Than the Pyramids, and Lights Up Once a Year"
+voice: am_michael
+speed: 1.16
+subject_words: [NEWGRANGE, SOLSTICE, PYRAMIDS, SUNRISE, 3200, IRELAND, SEVENTEEN]
+hashtags: ["#Newgrange", "#WinterSolstice", "#Ireland", "#Ancient", "#History", "#Shorts"]
+description: |
+  Newgrange, a Neolithic passage tomb in Ireland's Boyne Valley, was built around 3200 BC, which makes it older than Stonehenge and the Great Pyramids of Giza. On the mornings around the winter solstice (18–22 December), the rising sun shines through a "roof-box" above the entrance, a beam travels up to 19 m along the passage and lights the chamber; after about 17 minutes it fades away.
+
+  Would you wait all year for 17 minutes of light? 👇
+
+photos_wanted:
+  mound: {q: "Newgrange", need: "the Newgrange mound with its white quartz front"}
+  entrance: {q: "Newgrange entrance roof box", need: "the Newgrange entrance with the roof-box above it"}
+  passage: {q: "Newgrange passage interior", need: "the inside of the Newgrange passage or chamber"}
+  spiral: {q: "Newgrange triple spiral", need: "the carved spirals (entrance stone or triple spiral)"}
+  pyramids: {q: "Giza pyramids", need: "the Giza pyramids, for the comparison"}
+
+claims:
+  - {id: c1, status: estimate, text: "Newgrange was built around 3200 BC (estimates c. 3200–3100 BC), older than Stonehenge and the Great Pyramids of Giza.", sources: ["https://www.newgrange.com/", "https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-and-knowth/"]}
+  - {id: c2, status: fact, text: "At sunrise on the winter-solstice mornings (18–22 December), sunlight enters through a roof-box above the entrance, travels up to 19 m along the passage and lights the chamber.", sources: ["https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-and-knowth/", "https://en.wikipedia.org/wiki/Newgrange"]}
+  - {id: c3, status: fact, text: "The illumination lasts about 17 minutes.", sources: ["https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-and-knowth/", "https://en.wikipedia.org/wiki/Newgrange"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "This tomb in Ireland is older than the pyramids. And once a year, the sun walks right in."
+    claims: [c1, c2]
+    template: photo
+    image: mound
+    top: {kicker: "OLDER THAN THE PYRAMIDS", head: "NEWGRANGE", color: subject}
+    move: push_in
+    hits: [{at: PYRAMIDS, fx: boom}, {at: SUN, fx: whoosh}]
+  - id: age
+    say: "It was built around thirty-two hundred BC. The Great Pyramid came centuries later."
+    claims: [c1]
+    template: piece
+    piece: timeline
+    image: pyramids
+    timeline: {from: -3400, to: -2400, marks: [[-3200, "NEWGRANGE", "c. 3200 BCE"], [-2560, "GREAT PYRAMID", "c. 2560 BCE · KHUFU"]], span: "CENTURIES OLDER"}
+    timeline_go: HUNDRED
+    timeline_hit: LATER
+    top: {kicker: "BUILT AROUND", head: "3200 BC", color: emph}
+    hits: [{at: HUNDRED, fx: thud}, {at: LATER, fx: whoosh}]
+  - id: box
+    say: "Above the door there's a small opening, a roof-box."
+    claims: [c2]
+    template: photo
+    image: entrance
+    top: {kicker: "ABOVE THE DOOR", head: "THE ROOF-BOX", color: subject}
+    hits: [{at: OPENING, fx: thud}]
+  - id: beam
+    say: "Around the winter solstice, the sunrise shines through it, nineteen metres down the passage, into the chamber."
+    claims: [c2]
+    template: photo
+    image: passage
+    top: {kicker: "WINTER SOLSTICE SUNRISE", head: "19 METRES IN", color: sacred}
+    move: push_in
+    hits: [{at: SOLSTICE, fx: whoosh}, {at: CHAMBER, fx: boom}]
+  - id: minutes
+    say: "Then, after about seventeen minutes, the light is gone. For another year."
+    claims: [c3]
+    template: counter
+    image: spiral
+    counter: {to: 17, unit: "MINUTES", label: "ONCE A YEAR"}
+    counter_from: SEVENTEEN
+    counter_to: MINUTES
+    label_at: YEAR
+    top: {kicker: "THEN IT'S GONE", head: "17 MINUTES", color: pivot}
+    hits: [{at: GONE, fx: thud}]
+  - id: question
+    say: "Would you wait all year for seventeen minutes of light?"
+    claims: [c3]
+    template: end_question
+    image: mound
+    top: {kicker: "WOULD YOU WAIT", head: "ALL YEAR?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
