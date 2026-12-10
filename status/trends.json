@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T04:00:24Z",
+ "at": "2026-12-10T04:44:49Z",
  "fire": [
   "solstice",
   "vaikuntha-ekadashi"
@@ -143,6 +143,9 @@
    ]
   }
  ],
- "source_errors": [],
+ "patterns": [],
+ "source_errors": [
+  "instagram"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }

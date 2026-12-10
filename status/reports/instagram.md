@@ -1,0 +1,3 @@
+# Instagram chat reports
+
+- 2026-12-10 04:45Z · **Instagram is live** on @aporia3.14. First post, tested with the owner: 0023 Borobudur https://www.instagram.com/reel/DgwSvhxOfh7/. `instagram.yml` (every 15 min) posts each reel when its YouTube slot passes, one at a time, 60+ min apart; masters are kept until both platforms have posted (`cleanup.py`). Token: Unified-login system-user token, never expires (secret `IG_TOKEN`; variables `IG_API`, `IG_USER_ID`). Waiting: 0024 (10:45 IST), 0025, 0026, 0034, 0027, 0036. The scheduled 15-min run hasn't fired yet (new workflow); the watchdog flags it if a reel is over 2 h late. Not posted: 0002-0022 (masters gone). Details: docs/15-instagram-setup.md, docs/10-status.md.

@@ -1,0 +1,74 @@
+# Episode 0047: Stonehenge is aimed at the midwinter sunset too, and its builders feasted at midwinter (trend special: winter solstice, 2/4)
+id: "0047"
+slug: stonehenge-midwinter
+status: draft
+special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
+special_at: "2026-12-19T10:30:00Z"   # 16:00 IST Dec 19 (midpoint slot)
+upload_title: "Stonehenge Was Built for Winter Too"
+voice: am_michael
+speed: 1.16
+subject_words: [STONEHENGE, MIDWINTER, SUNSET, PIGS, FEAST, SOLSTICE]
+hashtags: ["#Stonehenge", "#WinterSolstice", "#Ancient", "#Archaeology", "#History", "#Shorts"]
+description: |
+  Everyone knows the midsummer sunrise at Stonehenge, but the monument is also aligned the other way: at midwinter the setting sun lines up with the stone circle and the Avenue. At Durrington Walls nearby, thought to be where Stonehenge's builders lived, tens of thousands of animal bones were found, mostly pigs, and the pigs were overwhelmingly killed at about nine months old: born in spring, so slaughtered at midwinter. English Heritage reads this as evidence of midwinter feasting around the time Stonehenge was being built.
+
+  Summer or winter, which would you go for? 👇
+
+photos_wanted:
+  stones: {q: "Stonehenge", need: "Stonehenge, the stone circle, wide"}
+  sunset: {q: "Stonehenge winter solstice sunset", need: "the sun setting through the Stonehenge stones (winter)"}
+  summer: {q: "Stonehenge summer solstice sunrise", need: "a summer-solstice sunrise crowd at Stonehenge"}
+  durrington: {q: "Durrington Walls", need: "Durrington Walls henge (or its excavation)"}
+  pig: {q: "Neolithic pig bones Durrington", need: "pig bones from Durrington Walls, or a domestic pig"}
+
+claims:
+  - {id: c1, status: fact, text: "Stonehenge is aligned towards the summer-solstice sunrise and the winter-solstice sunset; at midwinter the setting sun lines up with the stone circle and the Avenue.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Stonehenge"]}
+  - {id: c2, status: fact, text: "Durrington Walls, nearby, is thought to be the settlement where Stonehenge's builders lived.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Durrington_Walls"]}
+  - {id: c3, status: fact, text: "The pigs at Durrington Walls were overwhelmingly killed at about nine months old; born in spring, that means slaughter at midwinter.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Durrington_Walls"]}
+  - {id: c4, status: estimate, text: "English Heritage reads the pig remains as evidence of midwinter feasting around the time Stonehenge was built.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "Everyone goes to Stonehenge for the summer sunrise. But it's lined up with the winter sunset too."
+    claims: [c1]
+    template: photo
+    image: summer
+    top: {kicker: "NOT JUST SUMMER", head: "STONEHENGE", color: subject}
+    move: push_in
+    hits: [{at: SUMMER, fx: whoosh}, {at: WINTER, fx: boom}]
+  - id: sunset
+    say: "At midwinter, the setting sun lines up with the stone circle and its avenue."
+    claims: [c1]
+    template: photo
+    image: sunset
+    top: {kicker: "MIDWINTER", head: "SUNSET LINE", color: sacred}
+    hits: [{at: MIDWINTER, fx: thud}]
+  - id: village
+    say: "Nearby, at Durrington Walls, is where the builders are thought to have lived."
+    claims: [c2]
+    template: photo
+    image: durrington
+    top: {kicker: "THE BUILDERS' VILLAGE?", head: "DURRINGTON WALLS", color: emph}
+  - id: pigs
+    say: "Archaeologists found tens of thousands of bones there, mostly pigs, killed at about nine months old."
+    claims: [c3]
+    template: photo
+    image: pig
+    top: {kicker: "MOSTLY PIGS", head: "9 MONTHS OLD", color: subject}
+    hits: [{at: PIGS, fx: thud}, {at: NINE, fx: boom}]
+  - id: math
+    say: "Born in spring, nine months later, that's midwinter. A winter feast."
+    claims: [c3, c4]
+    template: photo
+    image: stones
+    top: {kicker: "SPRING + 9 MONTHS", head: "A MIDWINTER FEAST", color: pivot}
+    move: push_in
+    hits: [{at: MIDWINTER, fx: boom}, {at: FEAST, fx: thud}]
+  - id: question
+    say: "Summer sunrise or winter sunset, which would you go for?"
+    claims: [c1]
+    template: end_question
+    image: sunset
+    top: {kicker: "SUMMER OR WINTER?", head: "PICK ONE", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

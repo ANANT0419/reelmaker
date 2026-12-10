@@ -1,7 +1,14 @@
-"""Instagram Reels at the YouTube slot time (the Instagram API publishes at once; it cannot schedule).
+"""Instagram Reels on Instagram's own slots (the Instagram API publishes at once; it cannot schedule).
 
-Run every 15 min by .github/workflows/instagram.yml. Each run posts at most ONE reel: the oldest whose
-public time (YouTube publishAt, see posting.slot_time) has passed and that is not on Instagram yet. It
+Owner, Dec 10 (docs/15-growth.md §10): YouTube and Instagram are handled separately.
+- Instagram has its own times: config "instagram_slots_ist" (default 12:00 18:30 21:30 IST).
+- YouTube goes first and tests: a reel becomes ready for Instagram "instagram_delay_hours" (default 24)
+  after its YouTube public time. Reels with no YouTube upload are ready at once.
+- At each Instagram slot, of the ready reels, the one with the most YouTube views per hour
+  (status/stats.json) is posted; with no stats, the oldest. Trend specials skip the delay.
+
+Run every 15 min by .github/workflows/instagram.yml. Each run posts at most ONE reel, only while an
+Instagram slot is open (from the slot until 2 h later, and nothing posted since the slot). It
 posts the same reviewed master file YouTube got (reelmaker/master.py), records the media id in
 episodes/uploads/<id>.json, then runs cleanup (which deletes the master once every platform has it).
 
@@ -32,21 +39,99 @@ def episode_path(eid: str) -> Path | None:
     return next(iter(sorted(posting.EPISODES.glob(f"{eid}-*.yaml"))), None)
 
 
+SLOT_OPEN = timedelta(hours=2)   # a slot stays open this long (a late or failed run can still post)
+
+
+def _cfg() -> tuple[list[str], timedelta]:
+    c = posting.config()
+    slots = [s for s in (c.get("instagram_slots_ist") or ["12:00", "18:30", "21:30"])
+             if isinstance(s, str) and len(s) == 5 and s[2] == ":"]
+    return sorted(set(slots)) or ["12:00", "18:30", "21:30"], timedelta(hours=float(c.get("instagram_delay_hours", 24)))
+
+
+def ig_slot_at_or_after(t: datetime) -> datetime:
+    slots, _ = _cfg()
+    day = t.astimezone(posting.IST).date()
+    for d in range(0, 3):
+        for hm in slots:
+            h, m = map(int, hm.split(":"))
+            s = datetime(day.year, day.month, day.day, h, m, tzinfo=posting.IST) + timedelta(days=d)
+            if s >= t:
+                return s.astimezone(timezone.utc)
+    return t
+
+
+def last_ig_slot(now: datetime) -> datetime:
+    slots, _ = _cfg()
+    day = now.astimezone(posting.IST).date()
+    best = None
+    for d in (0, -1):
+        for hm in slots:
+            h, m = map(int, hm.split(":"))
+            s = datetime(day.year, day.month, day.day, h, m, tzinfo=posting.IST) + timedelta(days=d)
+            if s <= now and (best is None or s > best):
+                best = s
+    return best.astimezone(timezone.utc)
+
+
+def ready_time(log: dict) -> datetime | None:
+    """When a reel may go to Instagram: its YouTube public time + the delay (YouTube tests first)."""
+    t = posting.slot_time(log)
+    if t is None:
+        return None
+    yt = log.get("youtube") or {}
+    if yt.get("special"):   # trend specials are date-tied: no YouTube head start, next Instagram slot
+        return t
+    return t + _cfg()[1] if yt.get("id") else t
+
+
 def waiting(now: datetime | None = None) -> list[tuple[str, datetime]]:
-    """(id, public time) of reels that must go to Instagram and haven't, oldest first."""
+    """(id, earliest Instagram slot) of reels that must go to Instagram and haven't, oldest first."""
     rows = []
     for f in posting.UPLOADS.glob("[0-9][0-9][0-9][0-9].json"):
         eid = f.stem
         log = json.loads(f.read_text())
         if "instagram" in log or "instagram" not in posting.platforms_for(eid, log):
             continue
-        rows.append((eid, posting.slot_time(log)))
+        r = ready_time(log)
+        if r is not None:
+            rows.append((eid, ig_slot_at_or_after(r)))
     return sorted(rows, key=lambda r: (r[1], r[0]))
 
 
-def due(now: datetime | None = None) -> list[tuple[str, datetime]]:
+def _last_post() -> float:
+    return max([l["instagram"]["at"] for l in map(json.loads, (f.read_text() for f in posting.UPLOADS.glob("*.json")))
+                if isinstance(l.get("instagram"), dict) and l["instagram"].get("at")] or [0])
+
+
+def slot_open(now: datetime | None = None) -> bool:
     now = now or datetime.now(timezone.utc)
-    return [r for r in waiting() if r[1] <= now]
+    s = last_ig_slot(now)
+    return now - s < SLOT_OPEN and _last_post() < s.timestamp()
+
+
+def due(now: datetime | None = None) -> list[tuple[str, datetime]]:
+    """Reels that may be posted right now (a slot is open), best YouTube performer first."""
+    now = now or datetime.now(timezone.utc)
+    if not slot_open(now):
+        return []
+    # trend specials first (date-tied; they have no YouTube track record yet), then best YouTube performer
+    return sorted([r for r in waiting() if r[1] <= now],
+                  key=lambda r: (not posting.upload_log(r[0]).get("youtube", {}).get("special"), -views_per_hour(r[0]), r[1], r[0]))
+
+
+def views_per_hour(eid: str) -> float:
+    """YouTube views per hour since it went public, from status/stats.json (0 if unknown)."""
+    try:
+        st = json.loads((ROOT / "status" / "stats.json").read_text())
+        at = datetime.fromisoformat(st["at"].replace("Z", "+00:00"))
+        for v in st.get("videos", []):
+            if v.get("episode") == eid and v.get("published") and v.get("viewCount") is not None:
+                pub = datetime.fromisoformat(v["published"].replace("Z", "+00:00"))
+                return float(v["viewCount"]) / max((at - pub).total_seconds() / 3600, 1.0)
+    except Exception:
+        pass
+    return 0.0
 
 
 def token_status() -> None:
@@ -75,8 +160,7 @@ def post(eid: str | None = None) -> int:
     if eid is None:
         if posting.PAUSED:
             print("paused in config/pipeline.json; nothing posted"); return 0
-        last = max([l["instagram"]["at"] for l in map(json.loads, (f.read_text() for f in posting.UPLOADS.glob("*.json")))
-                    if isinstance(l.get("instagram"), dict) and l["instagram"].get("at")] or [0])
+        last = _last_post()
         gap = datetime.now(timezone.utc).timestamp() - last
         if gap < MIN_GAP.total_seconds():   # catching up after a pause: keep posts apart, no bursts
             print(f"Instagram: last post {gap / 60:.0f} min ago; waiting (min gap {MIN_GAP})"); return 0
@@ -88,7 +172,7 @@ def post(eid: str | None = None) -> int:
             print(f"{cand}: due but has no reviewed master; skipped (re-run its review build to make one)")
         else:
             w = waiting()
-            print("Instagram: nothing due" + (f"; next {w[0][0]} at {w[0][1]:%d %b %H:%M} UTC" if w else ""))
+            print("Instagram: nothing due" + (f"; next {w[0][0]} at {w[0][1].astimezone(posting.IST):%d %b %H:%M} IST" if w else ""))
             return 0
     log = posting.upload_log(eid)
     if "instagram" in log:
@@ -126,8 +210,10 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "list"
     if cmd == "list":
         now = datetime.now(timezone.utc)
+        print(f"Instagram slots {_cfg()[0]} IST, YouTube first by {_cfg()[1]}; slot open now: {slot_open(now)}")
         for eid, t in waiting():
-            print(f"{eid}  {'DUE ' if t <= now else 'wait'}  {t.astimezone(posting.IST):%a %d %b %H:%M} IST")
+            print(f"{eid}  {'ready' if t <= now else 'wait '}  from {t.astimezone(posting.IST):%a %d %b %H:%M} IST"
+                  f"  ({views_per_hour(eid):.0f} YT views/h)")
     elif cmd == "post":
         arg = sys.argv[2] if len(sys.argv) > 2 else None
         if arg and not (len(arg) == 4 and arg.isdigit()):
