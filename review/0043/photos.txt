@@ -1,0 +1,4 @@
+base: File:Enterance-Srirangam-Rajagopuram-Trichy-TamilNadu-India.jpg
+skyline: File:Trichy, Sri Ranganathaswamy Temple (6993701071).jpg
+tiers: File:Srirangam Rajagopuram Tiruchirappalli India.jpg
+tower: File:Srirangam-Rajagopuram-1.jpg
