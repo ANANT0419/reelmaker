@@ -94,7 +94,7 @@ def main() -> int:
         return 0
     if not (can_data or can_an):
         print("nothing to fetch with this token; see docs/07-pipeline.md (YouTube setup step 4)")
-        return 1
+        return 0   # not a failure: waiting for the owner to re-authorise
     vids = our_videos()
     ids = list(vids)
     live = data_api(tok, ids) if can_data else {}
