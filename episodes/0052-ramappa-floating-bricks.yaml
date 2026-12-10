@@ -1,7 +1,7 @@
 # Episode 0052: Ramappa's tower is built of lightweight "floating" bricks, on a sandbox foundation (batch 6, hidden detail; length test: long)
 id: "0052"
 slug: ramappa-floating-bricks
-status: draft
+status: ready
 upload_title: "Why Is This Temple Tower Built From 'Floating' Bricks?"
 voice: am_michael
 speed: 1.16
@@ -18,6 +18,13 @@ photos_wanted:
   bracket: {q: "Ramappa Temple bracket figures madanika", need: "the black stone bracket figures (madanikas) on the Ramappa temple pillars"}
   brick: {q: "Ramappa Temple brick tower close", need: "close view of the brickwork of the Ramappa tower"}
   platform: {q: "Ramappa Temple star shaped platform", need: "the raised star-shaped platform / base of the Ramappa temple"}
+
+photos:
+  tower: "File:Vimana.JPG"
+  wide: "File:Ramappa Temple, Palampet - Mandapa entrance and bracket figures (2025).jpg"
+  bracket: "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 67.jpg"
+  brick: "File:Profile of the vimana.JPG"
+  platform: "File:RAMAPPA SCULPTURE 03.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The tower (vimana) is built of lightweight porous bricks, popularly called 'floating bricks' (reportedly able to float on water; densities in popular sources vary).", sources: ["https://en.wikipedia.org/wiki/Ramappa_Temple", "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple"]}

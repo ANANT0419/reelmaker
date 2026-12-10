@@ -1,7 +1,7 @@
 # Episode 0055: Nellaiappar's stone pillars that play notes (batch 6, hidden detail; length test: short)
 id: "0055"
 slug: nellaiappar-musical-pillars
-status: draft
+status: ready
 upload_title: "How Do These Stone Pillars Play Music?"
 voice: am_michael
 speed: 1.16
@@ -16,6 +16,11 @@ photos_wanted:
   pillars: {q: "Nellaiappar temple musical pillars", need: "the musical pillars (clusters of slim stone columns) at Nellaiappar"}
   temple: {q: "Nellaiappar Temple Tirunelveli gopuram", need: "the Nellaiappar temple gopuram, Tirunelveli"}
   corridor: {q: "Nellaiappar temple corridor pillars", need: "a pillared corridor inside Nellaiappar temple"}
+
+photos:
+  pillars: "File:NELLAIAPPAR TEMPLE 02.jpg"
+  temple: "File:Nellaiappar temple tower.jpg"
+  corridor: "File:Nellaiappar Temple12.jpg"
 
 claims:
   - {id: c1, status: fact, text: "The Mani Mandapam has two giant pillars, each carved from a single stone with 48 sub-pillars that produce musical notes when struck.", sources: ["https://en.wikipedia.org/wiki/Nellaiappar_Temple", "https://www.citedrive.com/en/discovery/exploring-the-musical-pillars-of-nellaiyappar-temple-in-tamil-nadu"]}

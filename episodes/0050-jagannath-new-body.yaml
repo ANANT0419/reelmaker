@@ -1,7 +1,7 @@
 # Episode 0050: Puri's Jagannath is re-carved from new neem wood every 12-19 years (batch 6, "Why...?" living tradition; length test: long)
 id: "0050"
 slug: jagannath-new-body
-status: draft
+status: ready
 upload_title: "Why Does Jagannath Get a New Body Every 12-19 Years?"
 voice: am_michael
 speed: 1.16
@@ -18,6 +18,14 @@ photos_wanted:
   carts: {q: "Nabakalebar 2015", need: "the 2015 Nabakalebara: carts carrying the sacred neem logs, or the wood procession"}
   neem: {q: "neem tree Azadirachta indica", need: "a big neem tree, whole"}
   garden: {q: "Koili Baikuntha Puri", need: "the Koili Baikuntha garden inside the Puri temple"}
+
+photos:
+  chariot: "File:Puri Ratha Yatra.jpg"
+  temple: "File:Shri Jagannath Temple,Puri.jpg"
+  carts: "File:Nabakalebar 2015.jpg"
+  carts2: "File:Nabakalebar - 2015.jpg"
+  neem: "File:Neem tree with neem fruits.jpg"
+  garden: "File:Jagannath Temple, Puri 06.jpg"
 
 claims:
   - {id: c1, status: fact, text: "In the Nabakalebara ritual the wooden icons of Jagannath, Balabhadra, Subhadra and Sudarshana at Puri are re-created from new wood.", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://www.business-standard.com/article/news-ians/nabakalebara-ritual-to-make-new-jagannath-idols-begins-115032900538_1.html"]}
@@ -66,7 +74,7 @@ shots:
     say: "Then priests move what's called the Brahma, the god's essence, from the old figures into the new ones."
     claims: [c5]
     template: photo
-    image: carts
+    image: carts2
     top: {kicker: "TRADITION", head: "THE ESSENCE MOVES", color: sacred}
     move: push_in
     hits: [{at: BRAHMA, fx: thud}]
