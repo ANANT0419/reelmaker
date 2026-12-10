@@ -1,0 +1,72 @@
+# Episode 0031: Todai-ji's giant wooden Great Buddha Hall is the scaled-down rebuild (dot: scale, myth-flip)
+id: "0031"
+slug: todaiji-smaller
+status: draft
+upload_title: "This Giant Wooden Hall Is the Smaller Version"
+voice: am_michael
+speed: 1.16
+subject_words: [TODAIJI, TODAI, NARA, JAPAN, BUDDHA, WOODEN, HALL]
+hashtags: ["#Todaiji", "#Nara", "#Japan", "#GreatBuddha", "#DidYouKnow", "#Shorts"]
+description: |
+  The Great Buddha Hall (Daibutsuden) of Todai-ji in Nara, Japan, is one of the largest wooden buildings in the world: 57 m long and about 49 m high. It is the rebuild finished in 1709, after the hall burned in 1180 and 1567, and it is smaller than the original: the old hall was about 88 m long (Japan's tourism board), roughly 30% bigger. Inside sits the Great Buddha, a bronze Vairocana about 15 m tall, first consecrated in 752.
+
+  Would you have rebuilt it full size? 👇
+
+photos_wanted:
+  hall: {q: "Todaiji Daibutsuden Great Buddha Hall", need: "the Great Buddha Hall from the front, whole"}
+  buddha: {q: "Todaiji Great Buddha Daibutsu", need: "the bronze Great Buddha inside, face visible"}
+  deer: {q: "Todaiji deer Nara", need: "Nara deer near Todai-ji"}
+  roof: {q: "Todaiji roof detail", need: "the huge roof / bracketing of the hall, close"}
+  people: {q: "Todaiji Daibutsuden visitors scale", need: "people small in front of the hall, for scale"}
+
+claims:
+  - {id: c1, status: fact, text: "The current Great Buddha Hall was finished in 1709, after earlier halls burned (1180, 1567).", sources: ["https://en.wikipedia.org/wiki/T%C5%8Ddai-ji", "https://www.japan.travel/en/spot/1009/"]}
+  - {id: c2, status: fact, text: "It is about 57 m long (and ~49 m high); the original hall was about 88 m long, i.e. the rebuild is roughly 30% smaller (Wikipedia: 30% smaller, 11 bays cut to 7, for lack of funds).", sources: ["https://www.japan.travel/en/spot/1009/", "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"]}
+  - {id: c3, status: contested, text: "It is among the world's largest wooden buildings (sources differ on whether it is still the largest).", sources: ["https://www.japan.travel/en/spot/1009/", "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"]}
+  - {id: c4, status: fact, text: "The bronze Great Buddha is about 15 m tall (14.98 m); its eye-opening ceremony was in 752.", sources: ["https://www.japan.travel/en/spot/1009/", "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "This is one of the biggest wooden buildings on Earth. And it's the smaller version."
+    claims: [c2, c3]
+    template: photo
+    image: hall
+    top: {kicker: "ONE OF THE BIGGEST WOODEN BUILDINGS", head: "THE SMALL VERSION", color: subject}
+    move: push_in
+    hits: [{at: WOODEN, fx: thud}, {at: SMALLER, fx: thud}]
+  - id: what
+    say: "Todai ji, in Nara, Japan. It holds a bronze Buddha about fifteen metres tall, first dedicated in seven fifty two."
+    claims: [c4]
+    template: photo
+    image: buddha
+    top: {kicker: "NARA · 752 CE", head: "THE GREAT BUDDHA", color: sacred}
+    move: push_in
+    hits: [{at: FIFTEEN, fx: thud}]
+  - id: fire
+    say: "The hall burned down twice. When they rebuilt it in seventeen oh nine, money ran short."
+    claims: [c1, c2]
+    template: photo
+    image: roof
+    top: {kicker: "BURNED 1180 & 1567", head: "REBUILT 1709", color: red}
+    hits: [{at: BURNED, fx: boom}, {at: SHORT, fx: thud}]
+  - id: size
+    say: "So the original was about eighty eight metres long. Today's hall is fifty seven."
+    claims: [c2]
+    template: piece
+    piece: bars
+    image: people
+    bars:
+      max: 88
+      items:
+        - {label: "ORIGINAL HALL", value: 88, show: "~88 M LONG", color: subject, at: EIGHTY}
+        - {label: "TODAY'S HALL (1709)", value: 57, show: "57 M LONG", color: emph, at: FIFTY}
+    top: {kicker: "ABOUT 30% SMALLER", head: "88 M → 57 M", color: emph}
+    hits: [{at: EIGHTY, fx: thud}, {at: FIFTY, fx: thud}]
+  - id: question
+    say: "If this is the cheap version, can you picture the original?"
+    claims: [c2]
+    template: end_question
+    image: deer
+    top: {kicker: "IF THIS IS THE CHEAP VERSION", head: "PICTURE THE ORIGINAL", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

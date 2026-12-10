@@ -1,0 +1,70 @@
+# Episode 0030: Ranakpur's 1,444 carved marble pillars, said to be all different (dot: scale)
+id: "0030"
+slug: ranakpur-pillars
+status: draft
+upload_title: "1,444 Carved Pillars, and They Say No Two Match"
+voice: am_michael
+speed: 1.16
+subject_words: [RANAKPUR, JAIN, TEMPLE, PILLARS, MARBLE, RAJASTHAN]
+hashtags: ["#Ranakpur", "#JainTemple", "#Rajasthan", "#IndianTemples", "#DidYouKnow", "#Shorts"]
+description: |
+  The Ranakpur Jain temple in Rajasthan, dedicated to Adinath (Rishabhanatha), was built in the 15th century by the Jain merchant Dharna Shah under Rana Kumbha of Mewar; a pillar inscription names the architect Deepaka (1439). Its marble halls are held up by 1,444 carved pillars, and tradition says no two are alike. They are arranged so that none blocks the view of the main image. Legend also says the pillars can't be counted the same way twice.
+
+  Would you try to count them? 👇
+
+photos_wanted:
+  forest: {q: "Ranakpur Jain temple interior pillars", need: "a forest of carved marble pillars inside Ranakpur temple"}
+  exterior: {q: "Ranakpur Jain temple exterior", need: "the whole Ranakpur temple from outside, hills behind"}
+  pillar: {q: "Ranakpur temple pillar carving detail", need: "one pillar's carving, close"}
+  ceiling: {q: "Ranakpur temple dome ceiling carving", need: "a carved marble dome/ceiling at Ranakpur"}
+
+claims:
+  - {id: c1, status: fact, text: "The temple has 1,444 carved marble pillars.", sources: ["https://en.wikipedia.org/wiki/Ranakpur_Jain_temple", "https://www.deccanherald.com/lifestyle/travel/carved-wonder-749729.html"]}
+  - {id: c2, status: tradition, text: "Writers and guides say no two pillars are alike (not independently checked: treat as tradition).", sources: ["https://www.deccanherald.com/lifestyle/travel/carved-wonder-749729.html", "https://livehistoryindia.com/story/monuments/ranakpur-an-architectural-masterpiece"]}
+  - {id: c3, status: fact, text: "Built in the 15th century by the Jain merchant Dharna Shah under Rana Kumbha; a pillar inscription records the architect Deepaka in 1439.", sources: ["https://en.wikipedia.org/wiki/Ranakpur_Jain_temple", "https://livehistoryindia.com/story/monuments/ranakpur-an-architectural-masterpiece"]}
+  - {id: c6, status: fact, text: "It has 29 halls.", sources: ["https://en.wikipedia.org/wiki/Ranakpur_Jain_temple", "https://livehistoryindia.com/story/monuments/ranakpur-an-architectural-masterpiece"]}
+  - {id: c4, status: fact, text: "The pillars are placed so that none obstructs the view of the main image.", sources: ["https://www.deccanherald.com/lifestyle/travel/carved-wonder-749729.html", "https://en.wikipedia.org/wiki/Ranakpur_Jain_temple"]}
+  - {id: c5, status: tradition, text: "Legend says the pillars are impossible to count consistently.", sources: ["https://en.wikipedia.org/wiki/Ranakpur_Jain_temple", "https://livehistoryindia.com/story/monuments/ranakpur-an-architectural-masterpiece"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "This temple stands on one thousand four hundred and forty four carved pillars."
+    claims: [c1]
+    template: counter
+    image: forest
+    counter: {to: 1444, unit: "PILLARS", label: "CARVED MARBLE"}
+    counter_from: THOUSAND
+    counter_to: PILLARS
+    label_at: CARVED
+    top: {kicker: "ONE TEMPLE", head: "1,444 PILLARS", color: subject}
+    hits: [{at: PILLARS, fx: thud}]
+  - id: claim
+    say: "And tradition says no two of them are the same."
+    claims: [c2]
+    template: photo
+    image: pillar
+    top: {kicker: "TRADITION SAYS", head: "NO TWO ALIKE", color: red}
+    move: push_in
+    hits: [{at: SAME, fx: thud}]
+  - id: where
+    say: "This is Ranakpur, a Jain temple in Rajasthan. A merchant paid for it in the fourteen hundreds: twenty nine marble halls."
+    claims: [c3, c6]
+    template: photo
+    image: exterior
+    top: {kicker: "RAJASTHAN · 1400s", head: "RANAKPUR", color: sacred}
+    hits: [{at: MERCHANT, fx: thud}]
+  - id: view
+    say: "The pillars are placed so none of them blocks your view of the main shrine."
+    claims: [c4]
+    template: photo
+    image: ceiling
+    top: {kicker: "A FOREST OF STONE", head: "NOTHING IN THE WAY", color: emph}
+    hits: [{at: VIEW, fx: whoosh}]
+  - id: question
+    say: "Legend says nobody counts them the same way twice. Would you try?"
+    claims: [c5]
+    template: end_question
+    image: forest
+    top: {kicker: "COULD YOU", head: "COUNT THEM ALL?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

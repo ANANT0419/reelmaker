@@ -1,0 +1,69 @@
+# Episode 0029: the Golden Temple's free kitchen feeds up to about 100,000 people a day (dot: scale)
+id: "0029"
+slug: golden-temple-langar
+status: draft
+upload_title: "This Kitchen Feeds Up to 100,000 People a Day, Free"
+voice: am_michael
+speed: 1.16
+subject_words: [GOLDEN, TEMPLE, LANGAR, AMRITSAR, SIKH, KITCHEN, FREE]
+hashtags: ["#GoldenTemple", "#Langar", "#Amritsar", "#Sikhism", "#DidYouKnow", "#Shorts"]
+description: |
+  The langar at the Harmandir Sahib (Golden Temple), Amritsar, is a free community kitchen: anyone, of any faith or none, can sit on the floor and eat a vegetarian meal. Estimates of how many it serves range from about 50,000 to 100,000 a day, more on festival days. Al Jazeera reported it makes around 200,000 flatbreads and 1.5 tonnes of lentils a day; much of the work is done by volunteers. The langar tradition goes back to Guru Nanak, the first Sikh Guru.
+
+  Have you eaten at a langar? 👇
+
+photos_wanted:
+  temple: {q: "Golden Temple Amritsar Harmandir Sahib", need: "the Golden Temple on its pool, good light"}
+  hall: {q: "Golden Temple langar hall people eating floor", need: "rows of people sitting on the floor eating in the langar hall"}
+  roti: {q: "Golden Temple langar chapati making volunteers", need: "volunteers making rotis/chapatis"}
+  pots: {q: "Golden Temple langar kitchen cauldron", need: "huge cooking pots/cauldrons in the langar kitchen"}
+
+claims:
+  - {id: c1, status: estimate, text: "The langar serves roughly 50,000-100,000 free meals a day (Al Jazeera: 100,000; Scientific American: 75,000-100,000; Wikipedia: over 100,000).", sources: ["https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily", "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"]}
+  - {id: c2, status: fact, text: "Meals are free, vegetarian and open to all visitors without discrimination.", sources: ["https://en.wikipedia.org/wiki/Golden_Temple", "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"]}
+  - {id: c3, status: estimate, text: "It produces around 200,000 flatbreads and 1.5 tonnes of lentils a day (Al Jazeera, 2013).", sources: ["https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily", "https://en.wikipedia.org/wiki/Langar_(Sikhism)"]}
+  - {id: c4, status: fact, text: "Much of the work is done by volunteers (seva).", sources: ["https://en.wikipedia.org/wiki/Langar_(Sikhism)", "https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily"]}
+  - {id: c5, status: fact, text: "The langar tradition was started by Guru Nanak, the first Sikh Guru.", sources: ["https://en.wikipedia.org/wiki/Langar_(Sikhism)", "https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "This kitchen feeds up to a hundred thousand people a day. And nobody pays."
+    claims: [c1, c2]
+    template: counter
+    image: hall
+    counter: {to: 100000, unit: "MEALS A DAY", label: "ESTIMATES: 50,000–100,000"}
+    counter_from: HUNDRED
+    counter_to: DAY
+    label_at: NOBODY
+    top: {kicker: "FREE, EVERY DAY", head: "UP TO 100,000", color: subject}
+    hits: [{at: DAY, fx: thud}, {at: PAYS, fx: thud}]
+  - id: where
+    say: "It's the langar at the Golden Temple, in Amritsar. Anyone can sit on the floor and eat, whatever their faith."
+    claims: [c2]
+    template: photo
+    image: temple
+    top: {kicker: "AMRITSAR · HARMANDIR SAHIB", head: "THE LANGAR", color: sacred}
+    move: push_in
+    hits: [{at: ANYONE, fx: whoosh}]
+  - id: scale
+    say: "One report counted around two hundred thousand rotis a day, and one and a half tonnes of lentils."
+    claims: [c3]
+    template: photo
+    image: roti
+    top: {kicker: "EVERY DAY, ROUGHLY", head: "200,000 ROTIS", color: emph}
+    hits: [{at: ROTIS, fx: thud}, {at: TONNES, fx: thud}]
+  - id: who
+    say: "Most of the cooking and cleaning is done by volunteers. The idea goes back to Guru Nanak, five hundred years ago."
+    claims: [c4, c5]
+    template: photo
+    image: pots
+    top: {kicker: "RUN BY", head: "VOLUNTEERS", color: sacred}
+    hits: [{at: VOLUNTEERS, fx: thud}]
+  - id: question
+    say: "Have you ever eaten at a langar?"
+    claims: [c2]
+    template: end_question
+    image: temple
+    top: {kicker: "HAVE YOU EVER", head: "EATEN AT A LANGAR?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

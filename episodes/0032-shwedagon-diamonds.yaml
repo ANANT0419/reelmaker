@@ -1,0 +1,68 @@
+# Episode 0032: the top of Shwedagon Pagoda is studded with thousands of diamonds (dot: hidden in plain sight)
+id: "0032"
+slug: shwedagon-diamonds
+status: draft
+upload_title: "The Top of This Pagoda Holds Thousands of Diamonds"
+voice: am_michael
+speed: 1.16
+subject_words: [SHWEDAGON, PAGODA, YANGON, MYANMAR, GOLD, DIAMONDS, STUPA]
+hashtags: ["#Shwedagon", "#Myanmar", "#Yangon", "#BuddhistTemple", "#DidYouKnow", "#Shorts"]
+description: |
+  The Shwedagon Pagoda in Yangon, Myanmar, is the country's most sacred Buddhist stupa. Its brick body is covered with real gold plates. The crown at the very top is reported to hold 5,448 diamonds and 2,317 rubies, plus other gems and more than a thousand golden bells, tipped with a single diamond of about 76 carats (figures as reported; they can't be checked from the ground). Legend says it was founded more than 2,500 years ago to hold hairs of the Buddha, and that in the 15th century King Dhammazedi gave his and his queen's weight in gold to gild it.
+
+  Would you climb up to check? 👇
+
+photos_wanted:
+  stupa: {q: "Shwedagon Pagoda", need: "the golden Shwedagon stupa, whole, good light"}
+  crown: {q: "Shwedagon Pagoda hti crown top", need: "the top / crown (hti) of the stupa, close or telephoto"}
+  night: {q: "Shwedagon Pagoda night", need: "Shwedagon lit up at night"}
+  pilgrims: {q: "Shwedagon Pagoda pilgrims praying", need: "worshippers at Shwedagon"}
+
+claims:
+  - {id: c1, status: fact, text: "The stupa's brick structure is covered with genuine gold plates.", sources: ["https://en.wikipedia.org/wiki/Shwedagon_Pagoda", "https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html"]}
+  - {id: c2, status: estimate, text: "The crown is reported to hold 5,448 diamonds and 2,317 rubies (plus other gems and 1,065 golden bells), tipped with a single ~76-carat diamond; counts as reported, not independently verifiable.", sources: ["https://en.wikipedia.org/wiki/Shwedagon_Pagoda", "https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html"]}
+  - {id: c3, status: tradition, text: "Legend says it was founded more than 2,500 years ago, enshrining hairs of the Buddha.", sources: ["https://en.wikipedia.org/wiki/Shwedagon_Pagoda", "https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html"]}
+  - {id: c4, status: tradition, text: "Monarchs have donated gold to it for centuries (Wikipedia); CGTN reports that King Dhammazedi (15th c.) gave gold equal to his and his queen's weight. Tradition, one source for the weight detail.", sources: ["https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html", "https://en.wikipedia.org/wiki/Shwedagon_Pagoda"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "The very top of this pagoda is said to hold over five thousand diamonds."
+    claims: [c2]
+    template: photo
+    image: crown
+    top: {kicker: "AT THE VERY TOP", head: "5,448 DIAMONDS", color: subject}
+    move: push_in
+    hits: [{at: DIAMONDS, fx: thud}]
+  - id: what
+    say: "This is the Shwedagon, in Yangon, Myanmar. And that gold is real: the whole stupa is covered in gold plates."
+    claims: [c1]
+    template: photo
+    image: stupa
+    top: {kicker: "YANGON · MYANMAR", head: "REAL GOLD", color: sacred}
+    hits: [{at: REAL, fx: thud}, {at: PLATES, fx: tick}]
+  - id: crown
+    say: "Up in the crown, two thousand rubies, a thousand golden bells, and right at the tip, one diamond of about seventy six carats."
+    claims: [c2]
+    template: counter
+    image: night
+    counter: {to: 76, unit: "CARATS", label: "ONE DIAMOND AT THE TIP"}
+    counter_from: SEVENTY
+    counter_to: CARATS
+    label_at: TIP
+    top: {kicker: "AS REPORTED", head: "ONE 76-CARAT DIAMOND", color: emph}
+    hits: [{at: RUBIES, fx: tick}, {at: BELLS, fx: tick}, {at: CARATS, fx: thud}]
+  - id: legend
+    say: "Legend says it holds hairs of the Buddha. And one king is said to have given his own weight in gold, and his queen's, to gild it."
+    claims: [c3, c4]
+    template: photo
+    image: pilgrims
+    top: {kicker: "TRADITION SAYS", head: "HIS WEIGHT IN GOLD", color: red}
+    hits: [{at: WEIGHT, fx: thud}, {at: QUEEN'S, fx: thud}]
+  - id: question
+    say: "Nobody can see them from the ground. Would you climb up to check?"
+    claims: [c2]
+    template: end_question
+    image: stupa
+    top: {kicker: "WOULD YOU", head: "CLIMB UP TO CHECK?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
