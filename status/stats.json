@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T09:31:51Z",
+ "at": "2026-12-10T14:38:10Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -16,7 +16,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1346,
+   "viewCount": 1350,
    "likeCount": 39,
    "commentCount": 0
   },
@@ -29,7 +29,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 320,
+   "viewCount": 321,
    "likeCount": 4,
    "commentCount": 0
   },
@@ -42,8 +42,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1391,
-   "likeCount": 30,
+   "viewCount": 1419,
+   "likeCount": 32,
    "commentCount": 0
   },
   {
@@ -55,7 +55,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 432,
+   "viewCount": 500,
    "likeCount": 14,
    "commentCount": 0
   },
@@ -68,7 +68,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1355,
+   "viewCount": 1401,
    "likeCount": 11,
    "commentCount": 0
   },
@@ -94,7 +94,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 541,
+   "viewCount": 581,
    "likeCount": 7,
    "commentCount": 0
   },
@@ -120,8 +120,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 417,
-   "likeCount": 10,
+   "viewCount": 869,
+   "likeCount": 12,
    "commentCount": 0
   },
   {
@@ -146,8 +146,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 452,
-   "likeCount": 14,
+   "viewCount": 777,
+   "likeCount": 20,
    "commentCount": 0
   },
   {
@@ -159,8 +159,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 758,
-   "likeCount": 14,
+   "viewCount": 833,
+   "likeCount": 16,
    "commentCount": 0
   },
   {
@@ -172,8 +172,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 547,
-   "likeCount": 8,
+   "viewCount": 700,
+   "likeCount": 15,
    "commentCount": 0
   },
   {
@@ -185,7 +185,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1270,
+   "viewCount": 1277,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -263,8 +263,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 786,
-   "likeCount": 16,
+   "viewCount": 1006,
+   "likeCount": 17,
    "commentCount": 0
   },
   {
@@ -276,8 +276,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 346,
-   "likeCount": 9,
+   "viewCount": 487,
+   "likeCount": 13,
    "commentCount": 0
   },
   {
@@ -333,6 +333,19 @@
    "commentCount": 0
   },
   {
+   "episode": "0029",
+   "video": "pTBASzOl0EM",
+   "url": "https://youtube.com/shorts/pTBASzOl0EM",
+   "title": "This Kitchen Feeds Up to 100,000 People a Day, Free #Shorts",
+   "published": "2026-12-10T10:06:56Z",
+   "privacy": "private",
+   "publish_at": "2026-12-15T02:30:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
    "episode": "0030",
    "video": "0-GHGPCbsmc",
    "url": "https://youtube.com/shorts/0-GHGPCbsmc",
@@ -341,6 +354,45 @@
    "privacy": "private",
    "publish_at": "2026-12-13T02:30:00Z",
    "duration": "PT24S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0031",
+   "video": "FdbgU3sI3cQ",
+   "url": "https://youtube.com/shorts/FdbgU3sI3cQ",
+   "title": "This Giant Wooden Hall Is the Smaller Version #Shorts",
+   "published": "2026-12-10T09:32:29Z",
+   "privacy": "private",
+   "publish_at": "2026-12-14T02:30:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0032",
+   "video": "lRMZpUgLl9k",
+   "url": "https://youtube.com/shorts/lRMZpUgLl9k",
+   "title": "The Top of This Pagoda Holds Thousands of Diamonds #Shorts",
+   "published": "2026-12-10T09:35:23Z",
+   "privacy": "private",
+   "publish_at": "2026-12-14T07:30:00Z",
+   "duration": "PT31S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0033",
+   "video": "AoQCiaxqJnA",
+   "url": "https://youtube.com/shorts/AoQCiaxqJnA",
+   "title": "The Word 'Juggernaut' Comes From a Hindu God's Chariot #Shorts",
+   "published": "2026-12-10T09:36:36Z",
+   "privacy": "private",
+   "publish_at": "2026-12-14T13:30:00Z",
+   "duration": "PT30S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
@@ -393,6 +445,71 @@
    "privacy": "private",
    "publish_at": "2026-12-13T13:30:00Z",
    "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0040",
+   "video": "YW8t38dgDG8",
+   "url": "https://youtube.com/shorts/YW8t38dgDG8",
+   "title": "Why Thailand's King Is Called Rama the Tenth #Shorts",
+   "published": "2026-12-10T10:16:07Z",
+   "privacy": "private",
+   "publish_at": "2026-12-10T20:00:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0041",
+   "video": "Iht6HJYafAw",
+   "url": "https://youtube.com/shorts/Iht6HJYafAw",
+   "title": "The Temple of a Thousand Ramas at Hampi #Shorts",
+   "published": "2026-12-10T10:30:16Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT32S",
+   "viewCount": 610,
+   "likeCount": 15,
+   "commentCount": 0
+  },
+  {
+   "episode": "0042",
+   "video": "-34iq2i7eK0",
+   "url": "https://youtube.com/shorts/-34iq2i7eK0",
+   "title": "The World's Largest Hindu Temple Has a Town Inside It #Shorts",
+   "published": "2026-12-10T09:43:36Z",
+   "privacy": "private",
+   "publish_at": "2026-12-17T05:00:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0048",
+   "video": "e9ggjq3ZF-c",
+   "url": "https://youtube.com/shorts/e9ggjq3ZF-c",
+   "title": "Karnak Temple Points at the Winter Sunrise #Shorts",
+   "published": "2026-12-10T10:17:12Z",
+   "privacy": "private",
+   "publish_at": "2026-12-20T05:00:00Z",
+   "duration": "PT31S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0049",
+   "video": "tRidezLvpo4",
+   "url": "https://youtube.com/shorts/tRidezLvpo4",
+   "title": "13 Towers in the Desert That Tell the Date #Shorts",
+   "published": "2026-12-10T10:18:20Z",
+   "privacy": "private",
+   "publish_at": "2026-12-20T10:30:00Z",
+   "duration": "PT30S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
