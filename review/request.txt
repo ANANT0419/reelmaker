@@ -1,5 +1,4 @@
 # episodes to build on render/* branches (one per line)
-# trend special: Vaikuntha Ekadashi (Dec 10): build 0043-0045 (photos complete; Commons has no gate/deity/title-page photos, stand-ins noted)
+# trend special: Vaikuntha Ekadashi: rebuild 0043, 0045 (subject_words numbers quoted)
 0043-srirangam-rajagopuram
-0044-paramapada-vasal
 0045-gita-1785
