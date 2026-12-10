@@ -303,6 +303,126 @@ def owner_tips(cfg: dict) -> list[dict]:
     return out
 
 
+# ---------- Instagram trend roundups (public pages; Meta's API is closed to us) ----------
+# Pages whose robots.txt allows reading (checked Dec 10, 2026; research_notes/.../instagram.md). We keep only
+# trend/song names as text and never open instagram.com. Refreshed at most once a day (cached in trends.json).
+ROUNDUPS = {
+    "virlo": "https://virlo.ai/data/trending-songs-on-instagram",          # daily, top 15 by new Reels in 7 days
+    "later": "https://later.com/blog/instagram-reels-trends/",              # weekly trends (formats)
+    "socialbee": "https://socialbee.com/blog/trending-instagram-songs-this-week/",   # weekly songs
+    "metricool": "https://metricool.com/trending-instagram-songs/",         # weekly top 10 songs
+    "buffer": "https://buffer.com/resources/trending-audio-instagram/",     # monthly songs
+    "socialketchup": "https://socialketchup.in/rss",                        # India: weekly trend roundup (RSS)
+}
+ROUNDUP_MAX_AGE = timedelta(hours=20)
+
+
+def _text(raw: bytes) -> str:
+    import html as _html
+    t = re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", "", raw.decode("utf-8", "replace"))
+    return t, _html.unescape
+
+
+def _heads(raw: bytes) -> list[str]:
+    t, un = _text(raw)
+    return [re.sub(r"\s+", " ", un(re.sub(r"<[^>]+>", "", h))).strip()
+            for h in re.findall(r"(?s)<h[234][^>]*>(.*?)</h[234]>", t)]
+
+
+def parse_roundup(name: str, raw: bytes) -> list[dict]:
+    """Current items of one roundup page: [{name, by?, date?, n?}]. Empty if the layout changed."""
+    if name == "virlo":
+        t, un = _text(raw)
+        txt = re.sub(r"\s+", " ", un(re.sub(r"<[^>]+>", " | ", t)))
+        i = txt.find("Reels (7 days)")
+        rows = re.findall(r"(\d{1,2})\. ([^|]+?) \|[ |]+([^|]+?) \|[ |]+(\d+) \|", txt[i:i + 6000] if i >= 0 else "")
+        return [{"name": n.strip(), "by": a.strip(), "n": int(c)} for _, n, a, c in rows][:15]
+    hs = _heads(raw) if name != "socialketchup" else []
+    if name == "later":
+        out = []
+        for h in hs:
+            m = re.match(r"Trend: (.+?)\s*[—–-]\s*([A-Z][a-z]+ \d{1,2}, \d{4})$", h)
+            if m:
+                out.append({"name": m.group(1).strip(), "date": m.group(2)})
+        newest = out[0]["date"] if out else None
+        return [o for o in out if o["date"] == newest]
+    if name == "socialbee":
+        out, started = [], False
+        for h in hs:
+            if re.search(r"\(\w+ \d{1,2}, \d{4}\)", h):
+                if started:
+                    break
+                started = True
+                continue
+            if started and "Trending Instagram Audio" in h:
+                out.append({"name": h.split(" – Trending")[0].strip()})
+        return out
+    if name == "metricool":
+        return [{"name": m.group(1).strip(), "by": m.group(2).strip()} for h in hs
+                for m in [re.match(r"#\d+\.? (.+?) [–-] (.+)$", h)] if m]
+    if name == "buffer":
+        out, on = [], False
+        for h in hs:
+            if h.startswith("Trending songs on Instagram"):
+                on = True; continue
+            if on and re.match(r"\d+\. ", h):
+                out.append({"name": h.split(". ", 1)[1].strip()})
+            elif on and out:
+                break
+        return out
+    if name == "socialketchup":
+        import html as _html
+        out = []
+        for it in re.findall(r"(?s)<item>(.*?)</item>", raw.decode("utf-8", "replace"))[:30]:
+            ti = _html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", (re.search(r"(?s)<title>(.*?)</title>", it) or [None, ""])[1])).strip()
+            link = (re.search(r"(?s)<link>(.*?)</link>", it) or [None, ""])[1].strip()
+            d = (re.search(r"<pubDate>(.*?)</pubDate>", it) or [None, ""])[1][:16]
+            if re.search(r"\b(trend|trends|trending|viral|audio)\b", ti, re.I):
+                out.append({"name": ti, "date": d, "url": link})
+        return out[:8]
+    return []
+
+
+def _norm(n: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", n.lower().split(" (")[0].split(" by ")[0]).strip()
+
+
+def roundups(cfg: dict, now: datetime) -> tuple[dict, list[dict]]:
+    """Instagram trend roundups: refreshed daily, cached in status/trends.json. Returns (roundups, signals)."""
+    try:
+        prev = json.loads(OUT.read_text()).get("instagram_roundups") or {}
+    except (OSError, ValueError):
+        prev = {}
+    out = {}
+    for name, url in ROUNDUPS.items():
+        old = prev.get(name) or {}
+        fresh = old.get("fetched") and now - datetime.fromisoformat(old["fetched"].replace("Z", "+00:00")) < ROUNDUP_MAX_AGE
+        if fresh and old.get("items"):
+            out[name] = old; continue
+        raw = get(url, tries=2)
+        items = parse_roundup(name, raw) if raw else []
+        if items:
+            out[name] = {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "url": url, "items": items}
+        else:
+            out[name] = {**old, "error": "fetch failed" if not raw else "layout changed: no items parsed", "url": url}
+    # songs/formats named by 2+ sources this week; niche matches become (low-level) topic signals
+    seen: dict[str, set] = {}
+    for name, r in out.items():
+        for it in r.get("items", []):
+            seen.setdefault(_norm(it["name"]), set()).add(name)
+    consensus = sorted(((k, sorted(v)) for k, v in seen.items() if len(v) >= 2 and k), key=lambda x: -len(x[1]))
+    out["_consensus"] = [{"name": k, "sources": v} for k, v in consensus[:20]]
+    sig = []
+    for name, r in out.items():
+        if name.startswith("_"):
+            continue
+        for it in r.get("items", []):
+            tp = topic_of(it["name"], cfg)
+            if tp:
+                sig.append({"source": "roundup", "via": name, "topic": tp, "item": it["name"], "level": "rising"})
+    return out, sig
+
+
 # ---------- decision ----------
 def decide(signals: list[dict], cfg: dict) -> list[dict]:
     names = {t["id"]: t["name"] for t in cfg["topics"]}
@@ -336,6 +456,11 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
                + instagram(cfg, now))
     if use_youtube:
         signals += youtube(cfg, now)
+    try:
+        rups, rsig = roundups(cfg, now)
+    except Exception as e:   # a broken page must never stop the radar
+        rups, rsig = {"_error": str(e)[:200]}, []
+    signals += rsig
     topics = decide(signals, cfg)
     errors = sorted({s["source"] for s in signals if s["level"] == "error"})
     patterns = next((s["patterns"] for s in signals if s["level"] == "pattern"), [])
@@ -344,6 +469,7 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
     ig_err += next((s.get("errors") or [] for s in signals if s["level"] == "info"), [])
     return {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fire": [t["topic"] for t in topics if t["state"] == "fire"],
             "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns, "instagram_posts_seen": ig_seen, "instagram_errors": ig_err,
+            "instagram_roundups": rups,
             "source_errors": errors,
             "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend "
                       "chat proposes it to the owner first. Nothing here starts a batch by itself."}
@@ -367,11 +493,18 @@ def summary(r: dict) -> str:
                 bits.append(f"YT {s['views_per_hour']}/h '{s['title'][:40]}'")
             elif s["source"] == "instagram":
                 bits.append(f"IG {s['via']} {s['likes']} likes in {s['hours']} h")
+            elif s["source"] == "roundup":
+                bits.append(f"IG roundup ({s['via']}) '{s['item'][:40]}'")
             elif s["source"] == "owner":
                 bits.append(f"owner tip '{s['tip'][:50]}'" + (f" {s['link']}" if s.get("link") else ""))
         lines.append(f"  {t['state']:5} {t['name']}: " + "; ".join(bits))
     if r.get("instagram_errors"):
         lines.append("  instagram errors: " + " | ".join(dict.fromkeys(r["instagram_errors"]))[:900])
+    ru = r.get("instagram_roundups") or {}
+    got = {k: len(v.get("items", [])) for k, v in ru.items() if not k.startswith("_")}
+    if got:
+        lines.append("  Instagram roundups: " + ", ".join(f"{k} {n}" for k, n in got.items())
+                     + ("; on 2+ lists: " + ", ".join(c["name"] for c in ru.get("_consensus", [])[:6]) if ru.get("_consensus") else ""))
     if r.get("patterns"):
         lines.append("  patterns (IG hashtags spreading across 3+ watched tags): "
                      + ", ".join("#" + p["hashtag"] for p in r["patterns"][:8]))
