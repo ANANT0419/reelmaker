@@ -24,4 +24,5 @@ Prompt to start a new lead chat: "continue reelmaker as lead: read docs/10-statu
 - **Lead**: this one (session_01JivD5232a2FZqUmyd8fBtv): decisions, fixes, wiring.
 - **Reelmaker: pipeline ticks (24/7)** (session_01JivD544Cp1m92G9icir1rU): hourly research, photos, checks, ready. Fed by the scheduled task.
 - **Reelmaker: Mission Control dashboard** (session_01JivD552c6qHttsbPjSakM7): replaces the old Studio; mockups first.
+- **Reelmaker: Instagram** (session_01JivD56La7cLyn61TxRX5jw): Instagram Reels posting at the slot times; owner does the Meta login.
 New chats: start them in the cloud with the repo selected.
