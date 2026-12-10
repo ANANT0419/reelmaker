@@ -1,10 +1,9 @@
 {
  "_about": "Pipeline settings the owner (or the dashboard) may change. Read by reelmaker/posting.py and the watchdog. Times are India time (IST).",
  "youtube_slots_ist": [
-  "00:00",
-  "06:00",
-  "12:00",
-  "18:00"
+  "08:00",
+  "13:00",
+  "19:00"
  ],
  "buffer_min": 4,
  "buffer_max": 20,
@@ -13,5 +12,5 @@
  "instagram_since": "2026-12-10T00:00:00Z",
  "_about_instagram": "Reels going public on/after instagram_since (UTC) also go to Instagram, at their slot time (reelmaker/instagram.py). null = Instagram off.",
  "research_new_batches": false,
- "_about_research": "false = the hourly tick finishes batches already in the ledger but researches no new ones (owner, Dec 10: 4 a day, 6 h apart; next batch decided after the algorithm study, docs/15-growth.md). buffer_min 4 = the watchdog warns when under a day of reels is left."
+ "_about_research": "false = the hourly tick finishes batches already in the ledger but researches no new ones (owner, Dec 10: 3 a day (owner Dec 10, after docs/15-growth.md); next batch decided after the algorithm study, docs/15-growth.md). buffer_min 4 = the watchdog warns when under a day of reels is left."
 }

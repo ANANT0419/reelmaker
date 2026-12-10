@@ -33,10 +33,10 @@ Sources are numbered [n] and listed at the end. The raw numbers are in `research
 **Do now:**
 1. **Leave today's schedule alone.** 0023 (09:30 IST) and 0024 (10:45 IST) are already going public, and 0026 at 18:00 IST is fine.
 2. **Check 0018 in YouTube Studio** (restrictions, Shown in feed) before deciding anything about the 8 zero-view reels. **Don't re-upload them:** a duplicate upload looks like reused content (lore, but avoid the risk).
-3. **Pace from tomorrow: 2 a day, at 12:00 and 18:00 IST** (two of the current slots; in `config/pipeline.json`, `youtube_slots_ist: ["12:00","18:00"]`, the owner's or the dashboard's change). Never two public within 3 hours. Batch 5 still has ~11 reels, about 5–6 days at this pace. Going back to 4 a day is fine once the zero-view cause is fixed; the algorithm doesn't punish it.
-4. **Order for the rest of batches 3–5.** Indian sites first, at 18:00 IST (Indian evening). World sites later, at 12:00.
-   - **18:00 slots:** 0025 Hampi, 0027 Ashoka lions, 0029 langar, 0033 Juggernaut, 0034 Ellora, 0030 Ranakpur, 0028 Mahabalipuram.
-   - **12:00 slots:** 0031 Tōdai-ji, 0032 Shwedagon, 0035 Bagan, 0036 Meteora, 0037 Petra.
+3. **Pace (owner, Dec 10): 3 a day, at 08:00, 13:00 and 19:00 IST**, set in `config/pipeline.json`. They are at least 5 h apart, all in Indian waking hours, with 19:00 at the evening peak. Batch 5 still has ~11 reels, about 4 days at this pace.
+4. **Order for the rest of batches 3–5.** Indian sites first, in the 19:00 IST slot (Indian evening). World sites in the 08:00 and 13:00 slots.
+   - **19:00 slots:** 0025 Hampi, 0027 Ashoka lions, 0029 langar, 0033 Juggernaut, 0034 Ellora, 0030 Ranakpur, 0028 Mahabalipuram.
+   - **08:00/13:00 slots:** 0031 Tōdai-ji, 0032 Shwedagon, 0035 Bagan, 0036 Meteora, 0037 Petra.
 5. **Make next (batch 6, when the owner turns research back on):**
    - mostly Indian temples, 35–50 s;
    - formats: "Why…?" behind a living tradition, then-vs-now with a real old photo, a hidden detail circled;
@@ -46,6 +46,8 @@ Sources are numbered [n] and listed at the end. The raw numbers are in `research
 ---
 
 ## 0. First: eight of our reels got zero views
+
+**Update, Dec 10 04:21 UTC:** the 8 are still at 0–1 views. The owner sees no restriction notice. 0023 went public at 09:30 IST and got 166 views in 21 min, so new uploads do reach the feed. Next step: the stats workflow, once the token has full scope.
 
 **measured** (public watch pages, Dec 10 03:57 UTC):
 
@@ -228,12 +230,12 @@ Aim for **35–50 s** for story reels: hook, evidence, legend, pivot, payoff, as
 
 ### Posting time and pace
 - **Time of day hardly matters on YouTube** [13, official]. For Instagram, the first hour reaches followers first, so prefer Indian waking hours: 06:00 IST is fine, 00:00 IST is the weakest (lore).
-- Slots: **2 a day at 12:00 and 18:00 IST** (see Strategy at the top). If we go back to 4 a day, use 07:00, 12:00, 15:00 and 18:00 IST rather than 00:00 (Indian waking hours, for Instagram's follower-first push; lore).
+- Slots: **3 a day at 08:00, 13:00 and 19:00 IST** (owner, Dec 10). If we go back to 4 a day, use 07:00, 12:00, 15:00 and 18:00 IST rather than 00:00 (Indian waking hours, for Instagram's follower-first push; lore).
 - **Pace.** Every 6 h (4 a day) is allowed and isn't penalised [13]. The evidence points to **fewer, deeper reels**:
   - per-post views peak at 2–4 a week [15];
   - our style reference wins at ~3 a week;
   - hits follow a power law, so one 100K reel beats twenty 1K reels.
-- **Recommendation:** 2 a day from tomorrow (Strategy, at the top), at least 3 h apart. Make batch 6 with more research and shots per reel, and judge it after a week.
+- **Decided:** 3 a day (owner, Dec 10), at least 5 h apart. Make batch 6 with more research and shots per reel, and judge it after a week.
 
 ### One experiment per batch
 - **Batch 6: length.** Make half the reels ~25 s and half ~45 s, on similar topics, posted alternately.
@@ -259,8 +261,8 @@ Added to `research/leads-temples.md` under "Growth leads (Dec 10)". Leads only: 
 
 ## 9. Decisions for the owner
 1. **The zero-view reels (§0).** Check 0018 in YouTube Studio (restrictions, Shown in feed). Hold new uploads until we know why, or keep posting?
-2. **Pace.** Go to 2 a day at 12:00 and 18:00 IST from tomorrow, with longer (35–50 s), deeper reels in batch 6, or stay at 4 a day?
-3. **Direction for batch 6.** Mostly Indian temples, with "Why…?" traditions and then-vs-now photos as the main formats? And may we rename the channel and hide the old unrelated videos?
+2. ~~Pace~~ **Decided (owner, Dec 10): 3 a day**, at 08:00, 13:00 and 19:00 IST.
+3. **Direction for batch 6.** Still open: mostly Indian temples, with "Why…?" traditions and then-vs-now photos? **Channel (owner, Dec 10):** keep the name, and set the 8 old unrelated videos to Private.
 
 ---
 
