@@ -16,7 +16,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main, sparse-checkout: "episodes\nconfig\nstatus\nreelmaker", sparse-checkout-cone-mode: false}
+        with: {ref: main, sparse-checkout: "episodes\nconfig\nstatus\nreelmaker\n.github/workflows", sparse-checkout-cone-mode: false}
+      - run: python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml   # reelmaker.clock (slot timing)
       - env:
           GH_TOKEN: ${{ github.token }}
           HAS_IG: ${{ secrets.IG_TOKEN != '' }}

@@ -4,7 +4,8 @@ Problems it looks for:
   - the hourly Claude tick has not written status/tick.json for `watchdog_stale_hours` (config/pipeline.json)
   - render-check runs queued for over an hour (the owner's Mac is off or asleep; only when builder is mac)
   - produce (upload) runs that failed in the last 6 hours
-  - no GitHub `schedule` run for cron_stale_hours (default 3): GitHub cron has stopped firing
+  - scheduler (docs/17-scheduler.md): the cron-job.org pinger stopped (no `clock` run for 20 min), a scheduled
+    slot in the last 3 h started late or never (limits in reelmaker/clock.py LATE), GitHub cron silent with no pinger
   - fewer reels scheduled on YouTube than buffer_min, with nothing building (the channel will run dry)
   - Instagram: a reel over 2 h past its slot and still not posted, a failed instagram run, or the
     60-day IG token within 10 days of expiring (status/ig_token.json)
@@ -95,11 +96,21 @@ def main() -> int:
     except (OSError, ValueError, KeyError):
         problems.append("status/tick.json is missing or unreadable: the Claude tick is not reporting.")
 
-    # GitHub cron: trends (hourly) and watchdog (hourly) are scheduled, so a healthy repo has a `schedule`
-    # run every hour. None for cron_stale_hours = GitHub isn't firing them; the tick's reelmaker.clock
-    # dispatches them instead (docs/14-continuous.md), but the owner should know.
+    # Scheduler (docs/17-scheduler.md): clock.yml, started every 5 min by an outside pinger (cron-job.org),
+    # dispatches each scheduled workflow at its cron time; GitHub cron and the Claude tick are backups.
     repo = os.environ.get("GITHUB_REPOSITORY")
     if repo:
+        clock_runs = runs("clock.yml", per_page=1)
+        pinger_ok = False
+        if clock_runs:
+            age = NOW - ts(clock_runs[0]["created_at"])
+            pinger_ok = age <= timedelta(minutes=20)
+            if not pinger_ok:
+                problems.append(f"The exact-time pinger stopped: no 'clock' run for {age.total_seconds() / 60:.0f} min "
+                                "(it should run every 5). Check the job on cron-job.org (disabled after failures? "
+                                "token expired?): docs/17-scheduler.md. Until then slots run up to ~1 h late.")
+        else:
+            notes.append("exact-time pinger not set up yet (docs/17-scheduler.md); slots rely on GitHub cron and the Claude tick")
         out = subprocess.run(["gh", "api", f"repos/{repo}/actions/runs?event=schedule&per_page=1"],
                              capture_output=True, text=True)
         if out.returncode == 0:
@@ -107,10 +118,24 @@ def main() -> int:
             last = ts(sr[0]["created_at"]) if sr else None
             hours = float(cfg.get("cron_stale_hours", 3))
             if last is None or NOW - last > timedelta(hours=hours):
-                problems.append("GitHub's scheduled (cron) runs have stopped: none in "
-                                + (f"{(NOW - last).total_seconds() / 3600:.0f} h" if last else "the run history")
-                                + ". The hourly Claude tick covers them (python -m reelmaker.clock), so slots run "
-                                  "up to an hour late. Fix: docs/14-continuous.md, 'When GitHub cron stops'.")
+                msg = ("GitHub's own cron has not fired in " +
+                       (f"{(NOW - last).total_seconds() / 3600:.0f} h" if last else "the run history"))
+                if pinger_ok:
+                    notes.append(msg + " (fine: the pinger covers it)")
+                else:
+                    problems.append(msg + ". docs/17-scheduler.md.")
+        # Slots of the last 3 h that started late or not at all (on-time limits in reelmaker/clock.py LATE).
+        try:
+            from reelmaker import clock
+            rows = clock.lateness(NOW, hours=3)
+            bad = [r for r in rows if not r["ok"]]
+            for r in bad[:6]:
+                when = "never ran" if r["run"] is None else f"ran {r['late_min']:.0f} min late"
+                problems.append(f"{r['workflow']} slot {r['slot'].astimezone(posting.IST):%H:%M} IST {when}.")
+            if rows:
+                notes.append(f"{len(rows) - len(bad)}/{len(rows)} scheduled slots on time in the last 3 h")
+        except Exception as e:  # never let the timing check break the watchdog
+            notes.append(f"(slot timing check failed: {str(e)[:150]})")
 
     queued = [r for r in runs("render-check.yml", status="queued")
               if NOW - ts(r["created_at"]) > timedelta(hours=1)]

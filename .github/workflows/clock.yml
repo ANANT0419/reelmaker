@@ -1,0 +1,25 @@
+# Exact-time trigger for every scheduled workflow (docs/17-scheduler.md). GitHub's own `schedule:` events
+# barely fire on this repo, so an outside pinger (cron-job.org, every 5 min) starts this workflow through the
+# API; it runs reelmaker.clock, which dispatches any workflow whose cron slot (the `schedule:` lines in each
+# workflow, still the one place times are set) has no run yet. Idempotent: a slot that already ran is left
+# alone, so extra pings, a working GitHub cron or the Claude tick's backstop never cause double posts.
+# No `schedule:` here on purpose: this workflow must not depend on GitHub cron.
+name: clock
+run-name: clock
+on:
+  workflow_dispatch:
+  repository_dispatch: {types: [clock]}
+permissions:
+  actions: write     # dispatch the due workflows (workflow_dispatch from GITHUB_TOKEN does start runs)
+  contents: read
+concurrency: {group: clock, cancel-in-progress: false}
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, sparse-checkout: "reelmaker\n.github/workflows", sparse-checkout-cone-mode: false}
+      - run: python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 -m reelmaker.clock

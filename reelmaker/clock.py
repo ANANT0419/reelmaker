@@ -10,12 +10,17 @@ again the clock simply finds those runs and does nothing. Every one of these wor
 Workflows whose dispatch has an input `scheduled` get scheduled=true, so they behave exactly like a
 cron run (produce: only if something is due; trends: its own YouTube hours).
 
-  python -m reelmaker.clock          dispatch what is due, print what it did
-  python -m reelmaker.clock --dry    only print
+Who runs it (docs/17-scheduler.md): .github/workflows/clock.yml, started every 5 min by an external pinger
+(cron-job.org), so a slot runs within ~5 min; the hourly Claude tick (step 0a) as a backstop.
+
+  python -m reelmaker.clock             dispatch what is due, print what it did
+  python -m reelmaker.clock --dry       only print
+  python -m reelmaker.clock --report    how late each slot of the last 24 h ran (exit 1 if any was too late)
 
 Needs the gh CLI with a token that may dispatch workflows (GH_TOKEN, or the session's gh).
 """
 import json
+import os
 import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
@@ -24,10 +29,13 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "ANANT0419/reelmaker"
+REPO = os.environ.get("GITHUB_REPOSITORY") or "ANANT0419/reelmaker"
 LOOKBACK = timedelta(hours=3)     # older missed slots are not worth running late (the next one comes)
 SLACK = timedelta(minutes=2)      # a cron run is created a little after its time; never before
 SKIP = {"instagram-token.yml"}    # monthly; the watchdog warns about the token long before it expires
+# "On time" per job (docs/17-scheduler.md): a slot whose first run starts later than this is late.
+LATE = {"instagram.yml": timedelta(minutes=10), "produce.yml": timedelta(minutes=30)}
+LATE_DEFAULT = timedelta(minutes=20)  # watchdog, trends, stats
 
 
 def _field(spec: str, lo: int, hi: int) -> set[int]:
@@ -95,7 +103,57 @@ def latest_run(wf: str) -> datetime | None:
     return datetime.fromisoformat(runs[0]["created_at"].replace("Z", "+00:00")) if runs else None
 
 
+def slots(crons: list[str], start: datetime, end: datetime) -> list[datetime]:
+    out, t = [], start.replace(second=0, microsecond=0) + timedelta(minutes=1)
+    while t <= end:
+        if any(matches(c, t) for c in crons):
+            out.append(t)
+        t += timedelta(minutes=1)
+    return out
+
+
+def run_times(wf: str, since: datetime) -> list[datetime]:
+    r = gh(f"repos/{REPO}/actions/workflows/{wf}/runs?per_page=100&created=>={since:%Y-%m-%dT%H:%M:%SZ}")
+    if r.returncode:
+        raise RuntimeError(f"could not read {wf} runs: {r.stderr.strip()[:200]}")
+    return sorted(datetime.fromisoformat(x["created_at"].replace("Z", "+00:00"))
+                  for x in json.loads(r.stdout).get("workflow_runs") or [])
+
+
+def lateness(now: datetime, hours: float = 24) -> list[dict]:
+    """Each cron slot in the last `hours` (old enough to judge): when its first run started, and if on time.
+    A slot is covered by the first run (any event) created from SLACK before it until the next slot."""
+    out = []
+    since = now - timedelta(hours=hours)
+    for wf, crons, _ in workflows():
+        limit = LATE.get(wf, LATE_DEFAULT)
+        ss = [t for t in slots(crons, since, now) if now - t > limit]
+        if not ss:
+            continue
+        rt = run_times(wf, since - SLACK)
+        for i, t in enumerate(ss):
+            nxt = ss[i + 1] if i + 1 < len(ss) else now
+            first = next((x for x in rt if t - SLACK <= x < nxt), None)
+            delay = (first - t) if first else None
+            out.append({"workflow": wf, "slot": t, "run": first,
+                        "late_min": None if delay is None else round(max(delay.total_seconds(), 0) / 60, 1),
+                        "ok": delay is not None and delay <= limit})
+    return out
+
+
+def report(now: datetime, hours: float = 24) -> int:
+    rows = lateness(now, hours)
+    for r in sorted(rows, key=lambda r: (r["slot"], r["workflow"])):
+        late = "MISSED" if r["run"] is None else f"+{r['late_min']:.1f} min"
+        print(f"{r['slot']:%m-%d %H:%M}Z  {r['workflow']:<16} {late:>12}  {'ok' if r['ok'] else 'LATE'}")
+    bad = [r for r in rows if not r["ok"]]
+    print(f"{len(rows) - len(bad)}/{len(rows)} slots on time in the last {hours:g} h")
+    return 1 if bad else 0
+
+
 def main(argv: list[str]) -> int:
+    if "--report" in argv:
+        return report(datetime.now(timezone.utc))
     dry = "--dry" in argv
     now = datetime.now(timezone.utc)
     bad = 0
