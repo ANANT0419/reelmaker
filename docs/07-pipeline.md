@@ -17,6 +17,14 @@ Render once: the review build keeps its video as release asset `master-<id>` (`r
 
 `--next` takes only **due** episodes: `status: ready`, not held (`episodes/settings/<id>.json` `approved: false` holds one) and within the upload buffer. The owner watches and steers this from the control room dashboard: see `docs/08-studio.md`.
 
+## Where builds run: the `builder` switch (Dec 10)
+`config/pipeline.json` `"builder"` on **main** picks where `render-check` (photo scouting + rendering) runs; a tiny `pick` job reads it at the start of each build. Dashboard: "Build on: Mac / GitHub cloud".
+- `mac` (default, on): the owner's Mac (`vars.REVIEW_RUNNER` = `reelmaker-mac`; unset = GitHub after all). Videos land in `~/Desktop/reelmaker`, plus everything below.
+- `github`: GitHub's `ubuntu-latest` (free, the repo is public; no Mac needed). Mac-only steps are skipped. The owner gets the video from the `previews` branch (dashboard **Watch preview**), the run's artifact `review-<n>` (14 days) and the master release `master-<id>` as before. The watchdog stops warning "waiting for the Mac".
+- Tested Dec 10 (`render/cloud-test`, run 48480227285): 0025 and 0028 rendered, plus a scout with CLIP. Per reel ~5.5 min on GitHub vs ~2.8 on the Mac; scout ~6 min (incl. CPU torch install) vs ~4. A 5-reel batch: ~30 min vs ~15. Output matches the Mac master: 1080×1920, 60 fps, same frame count and duration, same loudness (-14.3 / -14.7 LUFS), SSIM 0.98; the only visible difference is a caption fade a frame or two apart. First run downloads Chromium/models; they are cached after (`actions/cache`).
+- Switch: dashboard, or edit `builder` on main. Back: set it to `mac`. Builds already queued keep their runner; push again to move one.
+- Per-branch override for tests: `# builder: github` in `review/request.txt`. `# test` there = quiet build (no master release, no previews, nothing copied to main).
+
 ## Step 1: what a script session does (Claude)
 
 Per topic, in one sitting:
