@@ -117,12 +117,15 @@ def yt_token() -> str:
 SCHEDULE = (os.environ.get("YT_SCHEDULE") or "on") != "off"   # off = upload private with no public time
 
 
-def next_publish_at() -> str | None:
-    """Public time for the next upload: the next free slot in posting.SLOTS_IST (owner, Dec 10: 4 morning,
-    4 evening, 75 min apart). YouTube keeps the video private until then, then makes it public by itself."""
+def next_publish_at(special: bool = False, at=None) -> str | None:
+    """Public time for the next upload: the next free slot in posting.SLOTS_IST (config youtube_slots_ist).
+    A trend special (special=True) gets its own slot instead (posting.next_special_slot: its special_at, or
+    the next midpoint between regular slots) and leaves the regular queue alone. YouTube keeps the video
+    private until then, then makes it public by itself."""
     if not SCHEDULE:
         return None
-    return posting.next_slot().replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
+    t = posting.next_special_slot(at=at) if special else posting.next_slot()
+    return t.replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def yt_upload(video: Path, title: str, desc: str, tags: list[str], privacy: str,
@@ -242,7 +245,7 @@ def yt_schedule(ids: list[str]) -> None:
         st = r["items"][0]["status"]
         if st.get("privacyStatus") != "private" or st.get("publishAt"):
             print(f"{i}: already {st.get('privacyStatus')} {st.get('publishAt') or ''}, left alone"); continue
-        at = next_publish_at()
+        at = next_publish_at(special=bool(yt.get("special")))
         keep = {k: st[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids",
                                    "containsSyntheticMedia") if k in st}
         body = {"id": yt["id"], "status": {**keep, "privacyStatus": "private", "publishAt": at}}
@@ -323,9 +326,12 @@ def main() -> None:
         print("Instagram: skipped (secrets not set)"); a.instagram = False
     if a.youtube and "youtube" not in log:
         tags = posting.load(ep["id"]).get("hashtags") or ep.get("hashtags", [])
+        special = posting.is_special(a.episode)   # trend special: own slot, outside the regular queue
         vid, sched = yt_upload(video, tx["yt_title"], tx["yt_desc"], [h.lstrip("#") for h in tags], a.privacy,
-                               next_publish_at())
+                               next_publish_at(special, posting.special_at(a.episode) if special else None))
         log["youtube"] = {"id": vid, "url": f"https://youtube.com/shorts/{vid}", "at": time.time()}
+        if special:
+            log["youtube"]["special"] = True
         if sched:
             log["youtube"]["publish_at"] = sched
         log_path.write_text(json.dumps(log, indent=1))

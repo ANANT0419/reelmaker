@@ -1,0 +1,48 @@
+"""Trend radar decisions, offline (docs/16-trends.md). Run: python -m unittest discover tests"""
+import unittest
+from datetime import date
+
+from reelmaker import trends
+
+CFG = {"niche_keywords": ["temple", "rama", "archaeolog*"],
+       "topics": [{"id": "solstice", "name": "Solstice", "keywords": ["solstice", "newgrange"]}],
+       "events": [{"id": "solstice", "date": "2026-12-21", "name": "Winter solstice", "peak_last_year": 72271},
+                  {"id": "small", "date": "2026-12-15", "name": "Small day", "peak_last_year": 5000}]}
+
+
+class Radar(unittest.TestCase):
+    def test_keywords_are_whole_words(self):
+        self.assertIsNone(trends.topic_of("Barack Obama", CFG))
+        self.assertEqual(trends.topic_of("Newgrange lights up", CFG), "solstice")
+        self.assertEqual(trends.topic_of("Archaeologists find temples", CFG), "niche:Archaeologists find temples")
+
+    def test_traffic(self):
+        self.assertEqual(trends.traffic("200+"), 200)
+        self.assertEqual(trends.traffic("50K+"), 50_000)
+        self.assertEqual(trends.traffic("2,000+"), 2000)
+
+    def test_calendar_plans_big_dates_3_to_14_days_ahead(self):
+        cal = {s["topic"]: s["level"] for s in trends.calendar(CFG, date(2026, 12, 10))}
+        self.assertEqual(cal, {"solstice": "planned", "small": "watch"})
+        self.assertEqual(trends.calendar(CFG, date(2026, 12, 1))[0]["level"], "watch")   # 20 days out: too early
+
+    def test_one_hot_source_is_not_enough(self):
+        t = trends.decide([{"source": "wiki", "topic": "solstice", "level": "hot"}], CFG)
+        self.assertEqual(t[0]["state"], "hot")
+
+    def test_two_hot_sources_fire(self):
+        t = trends.decide([{"source": "wiki", "topic": "solstice", "level": "hot"},
+                           {"source": "gtrends", "topic": "solstice", "level": "hot"}], CFG)
+        self.assertEqual(t[0]["state"], "fire")
+
+    def test_extreme_fires_alone(self):
+        t = trends.decide([{"source": "gtrends", "topic": "niche:x", "level": "extreme"}], CFG)
+        self.assertEqual(t[0]["state"], "fire")
+
+    def test_errors_and_quiet_are_ignored(self):
+        self.assertEqual(trends.decide([{"source": "wiki", "topic": "solstice", "level": "quiet"},
+                                        {"source": "wiki", "level": "error"}], CFG), [])
+
+
+if __name__ == "__main__":
+    unittest.main()
