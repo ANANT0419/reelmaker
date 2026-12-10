@@ -8,7 +8,7 @@ Read this first in a new session (chats are split by job: `docs/13-chats.md`), t
 - **Instagram** (@aporia3.14): 0023 and 0041 posted. 0041 first failed at 20:07 IST (192 kbps audio + MP4 edit list outside Meta's spec); instagram.py now posts an Instagram-spec copy; reposted (https://www.instagram.com/reel/DgxZyQaKrcB/).
 - **On time** (scheduler chat, docs/17): GitHub cron is not relied on. Layer 1: `clock.yml` self-renewing loop (~30 s after each slot, no token). Layer 2: owner's **cron-job.org** job pinging clock.yml every 5 min (set up by the owner Dec 10 ~15:00Z, verified: runs at 15:01 and 15:05Z). Layer 3: tick `--ensure-loop`. Claude usage limits no longer stop posting.
 - **Alerts**: phone push via the ntfy app, topic in `config/pipeline.json` (`ntfy_topic`): late slots, failed Instagram posts, watchdog problems. Watchdog issue mentions @ANANT0419. **Owner to do**: install ntfy and subscribe to the topic.
-- **Research and builds**: batches 3-5 (0023-0037) all ready. Batch 6 (0050-0055) researched, building on `render/temples6`.
+- **Research and builds**: batches 3-5 (0023-0037) all ready. Batch 6 (0050-0055, length test 3 long vs 3 short) drafted; photo scout running on the Mac (`render/temples6`, since 14:43Z).
 - **Owner to-dos still open**: subscribe in ntfy (1 min); renew the interaction limit by 2027-06-10; cron-job.org token expires in a year. Optional: Meta app review (Instagram trend radar), Reddit API, Google Trends API alpha.
 
 ## Older notes (Dec 9-10; superseded where they disagree with "Now")
