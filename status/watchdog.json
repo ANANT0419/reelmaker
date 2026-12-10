@@ -1,5 +1,7 @@
 {
- "ok": true,
- "problems": [],
+ "ok": false,
+ "problems": [
+  "GitHub's scheduled (cron) runs have stopped: none in 13 h. The hourly Claude tick covers them (python -m reelmaker.clock), so slots run up to an hour late. Fix: docs/14-continuous.md, 'When GitHub cron stops'."
+ ],
  "issue": null
 }
