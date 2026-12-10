@@ -1,7 +1,7 @@
 # Episode 0040: Thailand's king is Rama X, its old capital is named after Ayodhya, and its Ramakien is painted in 178 panels (trend special: Ramayana in stone, 3/4)
 id: "0040"
 slug: thailand-ramakien
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md)
 upload_title: "Why Thailand's King Is Called Rama the Tenth"
 voice: am_michael
@@ -19,12 +19,18 @@ photos_wanted:
   ayutthaya: {q: "Ayutthaya Wat Chaiwatthanaram", need: "the ruins of Ayutthaya (prangs/stupas), wide"}
   hanuman: {q: "Hanuman Ramakien mural Wat Phra Kaew", need: "a Ramakien mural panel showing Hanuman or the monkey army"}
 
+photos:
+  murals: "File:Phra Rabiang gallery telling the mythical story Ramakien (รามเกียรติ์).JPG"
+  palace: "File:The Three Chedis, Wat Phra Kaew.jpg"
+  ayutthaya: "File:2015 Wat Chaiwatthanaram 04.jpg"
+  hanuman: "File:Emerald Buddha Temple - 2017-06-11 (033).jpg"
+
 claims:
   - {id: c1, status: fact, text: "Thailand's king Vajiralongkorn is styled King Rama X; Chakri dynasty kings are known as Rama I to Rama X.", sources: ["https://en.wikipedia.org/wiki/Vajiralongkorn", "https://en.wikipedia.org/wiki/Chakri_dynasty"]}
   - {id: c2, status: fact, text: "The name Ayutthaya, the Siamese capital from 1351 to 1767, derives from Ayodhya, Rama's city in the Ramayana.", sources: ["https://en.wikipedia.org/wiki/Ayutthaya_Kingdom", "https://www.freepressjournal.in/lifestyle/fact-or-fiction-viral-claim-connects-ayodhya-to-thailands-former-capital-ayutthaya"]}
   - {id: c3, status: fact, text: "The Ramakien is Thailand's national epic, derived from the Ramayana; the version known today was compiled under King Rama I, who wrote parts of it.", sources: ["https://en.wikipedia.org/wiki/Ramakien", "https://renown-travel.com/daytripsbangkok/grandpalacemurals.html"]}
   - {id: c4, status: fact, text: "The gallery around Wat Phra Kaew (Temple of the Emerald Buddha) in Bangkok is painted with the whole Ramakien, in 178 panels.", sources: ["https://seaarts.sac.or.th/artwork/337?lang=en", "https://bangkokforvisitors.com/ratanakosin/grand-palace/emerald-buddha-temple/ramakien-gallery/"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat). Weak spot: Ayutthaya shown by Wat Chaiwatthanaram
 
 shots:
   - id: hook
@@ -65,5 +71,5 @@ shots:
     claims: [c3]
     template: end_question
     image: murals
-    top: {kicker: "DID YOU KNOW", head: "THAILAND'S RAMAYANA?", color: sacred}
+    top: {kicker: "DID YOU KNOW", head: "THE RAMAKIEN?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

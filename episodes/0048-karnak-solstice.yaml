@@ -1,7 +1,7 @@
 # Episode 0048: Karnak's main axis points at the winter-solstice sunrise (trend special: winter solstice, 3/4)
 id: "0048"
 slug: karnak-solstice
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
 special_at: "2026-12-20T05:00:00Z"   # 10:30 IST Dec 20 (midpoint slot)
 upload_title: "Karnak Temple Points at the Winter Sunrise"
@@ -20,12 +20,18 @@ photos_wanted:
   sunrise: {q: "Karnak sunrise solstice", need: "the sun rising in line with Karnak's gateway"}
   wide: {q: "Karnak temple complex aerial", need: "the Karnak complex, wide or aerial"}
 
+photos:
+  axis: "File:Karnak R02.jpg"
+  sunrise: "File:Obélisques soleil levant.jpg"
+  wide: "File:Karnak temple complex 12.jpg"
+  hall: "File:Luxor, Egypt, Karnak, Great Hypostyle Hall.jpg"
+
 claims:
   - {id: c1, status: fact, text: "The main axis of Karnak's temple of Amun-Ra is about 27° from east–west, matching sunrise at the winter solstice (and sunset at the summer solstice).", sources: ["https://arxiv.org/pdf/1207.6942", "https://en.wikipedia.org/wiki/Karnak"]}
   - {id: c2, status: fact, text: "Every year around 21 December, crowds gather at Karnak to watch the rising sun align with its main axis.", sources: ["https://jpost.com/archaeology/archaeology-around-the-world/article-834394", "https://en.wikipedia.org/wiki/Karnak"]}
   - {id: c3, status: fact, text: "The complex was begun under Senusret I in the Middle Kingdom (reigned c. 1971–1926 BC).", sources: ["https://arxiv.org/pdf/1207.6942", "https://en.wikipedia.org/wiki/Karnak"]}
   - {id: c4, status: contested, text: "Norman Lockyer read the axis as aimed at the summer-solstice sunset; most recent studies favour the winter-solstice sunrise.", sources: ["https://arxiv.org/pdf/1207.6942", "https://en.wikipedia.org/wiki/Karnak"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat)
 
 shots:
   - id: hook
