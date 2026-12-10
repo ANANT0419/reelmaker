@@ -1,25 +1,28 @@
 # Exact-time trigger for every scheduled workflow (docs/17-scheduler.md). GitHub's own `schedule:` events
-# barely fire on this repo, so an outside pinger (cron-job.org, every 5 min) starts this workflow through the
-# API; it runs reelmaker.clock, which dispatches any workflow whose cron slot (the `schedule:` lines in each
-# workflow, still the one place times are set) has no run yet. Idempotent: a slot that already ran is left
-# alone, so extra pings, a working GitHub cron or the Claude tick's backstop never cause double posts.
+# barely fire on this repo, so this run stays up ~5h45m (`reelmaker.clock --loop`), dispatches each workflow
+# ~30 s after its cron slot (the `schedule:` lines in each workflow stay the one place times are set), then
+# starts the next clock run, which waits in the `clock` concurrency group until this one ends. No outside
+# service or token. If the chain ever breaks, the hourly Claude tick (`--ensure-loop`) restarts it.
+# Idempotent: a slot that already ran is left alone, so overlaps never cause double posts.
 # No `schedule:` here on purpose: this workflow must not depend on GitHub cron.
 name: clock
 run-name: clock
 on:
   workflow_dispatch:
+    inputs:
+      minutes: {description: "how long this clock run stays up before starting the next one", default: "345"}
   repository_dispatch: {types: [clock]}
 permissions:
-  actions: write     # dispatch the due workflows (workflow_dispatch from GITHUB_TOKEN does start runs)
+  actions: write     # dispatch due workflows and the next clock run (workflow_dispatch from GITHUB_TOKEN starts runs)
   contents: read
 concurrency: {group: clock, cancel-in-progress: false}
 jobs:
   tick:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 358   # GitHub's limit is 360; the loop ends at ~345 and hands over
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, sparse-checkout: "reelmaker\n.github/workflows", sparse-checkout-cone-mode: false}
       - run: python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml
-      - env: {GH_TOKEN: "${{ github.token }}"}
-        run: python3 -m reelmaker.clock
+      - env: {GH_TOKEN: "${{ github.token }}", MINUTES: "${{ inputs.minutes || '345' }}"}
+        run: python3 -u -m reelmaker.clock --loop "$MINUTES"

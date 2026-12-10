@@ -4,20 +4,23 @@ Owner, Dec 10: "Our scheduled tasks need to be on time." GitHub's own cron fired
 (produce, Dec 9 21:35Z). Measured over the 24 h to Dec 10 10:30Z: **5 of 65 slots on time**, the rest
 1–3 h late (only when a Claude tick or a push happened to start them) or never.
 
-## Design (three layers, any one is enough)
+## Design (owner, Dec 10: "you do all this"): no outside account, no token
 | Layer | What starts it | Precision | Depends on |
 |---|---|---|---|
-| **1. Pinger → `clock.yml` (primary)** | cron-job.org calls the GitHub API every 5 min; `clock.yml` runs `python -m reelmaker.clock`, which dispatches every workflow whose cron slot has no run yet | slot + 0–5 min (+~30 s runner start) | cron-job.org, a fine-grained token |
-| 2. GitHub cron | the `schedule:` lines in each workflow (unchanged) | "best effort", often dropped here | GitHub |
-| 3. Claude tick | hourly tick, step 0a, runs the same `reelmaker.clock` | up to ~1 h late | Claude scheduled task + session |
-| (optional) 1b. Apps Script pinger | `scripts/pinger.gs`, same call as layer 1 every 5 min | ±1–2 min | the owner's Google account |
+| **1. Clock loop (primary)** | `clock.yml` stays up ~5h45m (`reelmaker.clock --loop 345`), sleeps until the next cron minute of any workflow, dispatches whatever is due ~30 s later, then starts its own successor (it waits in the `clock` concurrency group, so exactly one runs) | slot + ~30 s | GitHub Actions only (free: public repo) |
+| 2. Claude tick | hourly, step 0a: `reelmaker.clock --ensure-loop` restarts the loop if the chain broke, and dispatches missed slots itself | up to ~1 h late | Claude scheduled task + session |
+| 3. GitHub cron | the `schedule:` lines in each workflow (unchanged) | "best effort", has not fired here | GitHub |
+| (optional) outside pinger | cron-job.org or `scripts/pinger.gs` calling `clock.yml` every 5 min ('Optional pinger' below) | ~5 min | owner's account + token |
 
-- **The cron lines stay the one place times are set.** The clock reads `schedule:` from each workflow;
-  change a time there and every layer follows. No time table in cron-job.org.
-- **Idempotent.** The clock only dispatches a slot that has no run (any event) since its time, so extra pings,
-  GitHub cron waking up, or the tick's backstop don't double-post. The jobs themselves are idempotent too
-  (Instagram posts once per slot, produce uploads only what is due, watchdog/trends/stats just refresh).
-- `clock.yml` has **no** `schedule:` line, so it never depends on GitHub cron (and on who last edited a cron line).
+- **The cron lines stay the one place times are set.** The clock reads `schedule:` from each workflow (and
+  re-fetches main every wake-up, so a changed time takes effect within 15 min).
+- **Idempotent.** The clock only dispatches a slot that has no run (any event) since its time, so extra
+  clock runs, GitHub cron waking up, or the tick's backstop don't double-post.
+- `clock.yml` has **no** `schedule:` line, so it never depends on GitHub cron.
+- Cost: one ubuntu runner held all day, free on a public repo (it would burn minutes on a private one).
+  It sleeps between slots, so it is light on GitHub; if GitHub ever objects, switch to the outside pinger.
+- Weak spot: GitHub ends any job at 6 h, so the loop hands over at 5h45m; a GitHub outage at that moment
+  breaks the chain until the next Claude tick (≤1 h). The watchdog flags a stopped loop.
 - YouTube publishing needs none of this: YouTube itself publishes at `publishAt`.
 
 ## "On time" per job (`LATE` in `reelmaker/clock.py`)
@@ -30,13 +33,14 @@ Owner, Dec 10: "Our scheduled tasks need to be on time." GitHub's own cron fired
 | produce (fallback) | :33 every 2 h | 30 min |
 
 The **watchdog** (hourly) lists every slot of the last 3 h that ran later than this or never, and alerts if
-no `clock` run for 20 min (the pinger stopped). `python -m reelmaker.clock --report` prints the last 24 h
+the clock loop is not running. `python -m reelmaker.clock --report` prints the last 24 h
 slot by slot (`+3.2 min ok`, `MISSED LATE`).
 
 ## Options compared (all free)
 | Option | Precision / reliability | Token lives | Owner setup | Failure modes |
 |---|---|---|---|---|
-| **cron-job.org** (chosen) | 1-min granularity, "no guarantee" but punctual in practice; emails on failure; job auto-disabled after 25 failures in a row | in the job's header on cron-job.org | ~5 min, web form | their outage; token expiry → 401s → job disabled (watchdog alerts in 20 min) |
+| **Self-renewing clock loop** (chosen) | ~30 s after the slot | none (GITHUB_TOKEN) | none | chain break at hand-over → tick restarts ≤1 h |
+| cron-job.org (optional extra) | 1-min granularity, "no guarantee" but punctual in practice; emails on failure; job auto-disabled after 25 failures in a row | in the job's header on cron-job.org | ~5 min, web form | their outage; token expiry → 401s → job disabled (watchdog alerts in 20 min) |
 | Cloudflare Workers cron | ~1 min, UTC; 5 triggers/account free; changes take up to 15 min | Worker secret (encrypted) | account + paste a Worker + secret + trigger, ~15 min | same; more moving parts. Good if cron-job.org disappoints |
 | Google Apps Script | `everyMinutes(5)`: ~5 min; fixed-time triggers are ±15 min (too loose) | Script property in the owner's Google account | ~5 min (`scripts/pinger.gs`) | Google quota (fine at 288/day); good second pinger |
 | Upstash QStash | cron + retries + dead-letter; 10 schedules, 1,000 msgs/day free | Upstash schedule header | account + one schedule | fine; another account to keep |
@@ -56,7 +60,7 @@ slot by slot (`+3.2 min ok`, `MISSED LATE`).
   schedules after going public; cheap, still worth doing. `python -m reelmaker.clock --report` then shows if
   `schedule` runs appear (layer 1 makes this a nice-to-have, not a need).
 
-## Owner setup (once, ~10 min)
+## Optional pinger (only if the loop proves flaky; ~10 min, owner's accounts)
 1. **Token.** github.com → Settings → Developer settings → Fine-grained tokens → Generate new token.
    Name `reelmaker-clock`, expiry 1 year, Repository access: *Only select repositories* → `reelmaker`,
    Permissions → Repository → **Actions: Read and write** (nothing else). Generate and copy it. Don't paste it in any chat.
@@ -67,9 +71,8 @@ slot by slot (`+3.2 min ok`, `MISSED LATE`).
    `Authorization: Bearer <the token>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`;
    Request body `{"ref":"main"}`. Notifications: on failure → email. Save.
 4. **Check:** press *Test run*: it should say **204**. Within a minute the Actions tab shows a `clock` run.
-   Tell any reelmaker chat "pinger is on"; the scheduler chat confirms slot timings with `--report`.
+
 5. (Optional, second pinger) script.google.com → New project → paste `scripts/pinger.gs` → Project settings →
    Script property `GH_TOKEN` = the same token → run `setup` once and allow.
 
 Renew the token before it expires (a year): make a new one, paste it into the cron-job.org header (and the script property).
-If the pinger stops, the watchdog issue says so within 20 min; the hourly tick keeps slots going (≤1 h late) meanwhile.

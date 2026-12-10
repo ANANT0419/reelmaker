@@ -10,12 +10,15 @@ again the clock simply finds those runs and does nothing. Every one of these wor
 Workflows whose dispatch has an input `scheduled` get scheduled=true, so they behave exactly like a
 cron run (produce: only if something is due; trends: its own YouTube hours).
 
-Who runs it (docs/17-scheduler.md): .github/workflows/clock.yml, started every 5 min by an external pinger
-(cron-job.org), so a slot runs within ~5 min; the hourly Claude tick (step 0a) as a backstop.
+Who runs it (docs/17-scheduler.md): .github/workflows/clock.yml runs `--loop`: it stays up ~5h45m, dispatches
+each slot ~30 s after its cron time, then starts its own successor. The hourly Claude tick (step 0a) runs
+`--ensure-loop`: it restarts the loop if the chain broke, and dispatches missed slots itself.
 
   python -m reelmaker.clock             dispatch what is due, print what it did
   python -m reelmaker.clock --dry       only print
   python -m reelmaker.clock --report    how late each slot of the last 24 h ran (exit 1 if any was too late)
+  python -m reelmaker.clock --loop 345  (clock.yml) keep dispatching for 345 min, then start the next clock run
+  python -m reelmaker.clock --ensure-loop   (the tick) also restart the clock loop if none is running
 
 Needs the gh CLI with a token that may dispatch workflows (GH_TOKEN, or the session's gh).
 """
@@ -151,12 +154,63 @@ def report(now: datetime, hours: float = 24) -> int:
     return 1 if bad else 0
 
 
+def next_fire(now: datetime) -> datetime:
+    """The next cron minute of any scheduled workflow after now (at most a day ahead)."""
+    crons = [c for _, cs, _ in workflows() for c in cs]
+    t = now.replace(second=0, microsecond=0) + timedelta(minutes=1)
+    for _ in range(24 * 60):
+        if any(matches(c, t) for c in crons):
+            return t
+        t += timedelta(minutes=1)
+    return t
+
+
+def loop_alive() -> bool:
+    """True if a clock.yml run is running or waiting (the self-renewing loop is alive)."""
+    for st in ("in_progress", "queued", "pending", "waiting"):
+        r = gh(f"repos/{REPO}/actions/workflows/clock.yml/runs?status={st}&per_page=1")
+        if r.returncode == 0 and json.loads(r.stdout).get("total_count"):
+            return True
+    return False
+
+
+def start_loop() -> bool:
+    r = gh("-X", "POST", f"repos/{REPO}/actions/workflows/clock.yml/dispatches", "-f", "ref=main")
+    return r.returncode == 0
+
+
+def run_loop(minutes: float) -> int:
+    """Inside clock.yml: stay up `minutes`, dispatching each slot ~30 s after its cron time (and checking at
+    least every 15 min), then start the next clock run, which waits in the 'clock' concurrency group until
+    this one ends. So one clock run is always alive without any outside service."""
+    import time
+    end = datetime.now(timezone.utc) + timedelta(minutes=minutes)
+    while True:
+        # pick up changed cron lines (shallow checkout: fetch the tip and move to it)
+        if subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "main"], capture_output=True).returncode == 0:
+            subprocess.run(["git", "reset", "-q", "--hard", "FETCH_HEAD"], capture_output=True)
+        main([])
+        sys.stdout.flush()
+        now = datetime.now(timezone.utc)
+        if now >= end:
+            break
+        wake = min(next_fire(now) + timedelta(seconds=30), now + timedelta(minutes=15), end)
+        time.sleep(max((wake - now).total_seconds(), 5))
+    ok = start_loop()
+    print("next clock run " + ("dispatched" if ok else "dispatch FAILED (the Claude tick will restart it)"))
+    return 0 if ok else 1
+
+
 def main(argv: list[str]) -> int:
     if "--report" in argv:
         return report(datetime.now(timezone.utc))
+    if "--loop" in argv:
+        return run_loop(float(argv[argv.index("--loop") + 1]))
     dry = "--dry" in argv
     now = datetime.now(timezone.utc)
     bad = 0
+    if "--ensure-loop" in argv and not dry and not loop_alive():
+        print("clock loop: not running -> " + ("restarted" if start_loop() else "restart FAILED"))
     for wf, crons, takes_flag in workflows():
         due = last_fire(crons, now)
         if due is None:
