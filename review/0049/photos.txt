@@ -1,0 +1,4 @@
+close: File:Observatorio Solar - Chankillo 5.jpg
+desert: File:Cerámica Observatorio Solar Chankillo 15.jpg
+fort: File:Fortaleza Chankillo 09.jpg
+towers: File:Las trece torres del observatorio astronómico de Chanquillo.jpg

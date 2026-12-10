@@ -1,0 +1,4 @@
+axis: File:Karnak R02.jpg
+hall: File:Luxor, Egypt, Karnak, Great Hypostyle Hall.jpg
+sunrise: File:Obélisques soleil levant.jpg
+wide: File:Karnak temple complex 12.jpg
