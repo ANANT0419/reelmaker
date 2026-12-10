@@ -1,6 +1,7 @@
 {
  "ok": false,
  "problems": [
+  "The hourly Claude tick has stopped. last Claude tick 4.0 h ago: Batch 6 (0050-0055, Indian temples, length test) researched and scouting on the Mac. 13 reels scheduled ahead. Clock dispatched 5 missed slots at 14:40Z.. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How the tick is wired').",
   "1 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48570131812"
  ],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/4"
