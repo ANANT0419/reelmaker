@@ -1,0 +1,77 @@
+# Episode 0034: Ellora's 34 caves carve three religions side by side into one cliff (dot: connection)
+id: "0034"
+slug: ellora-three-faiths
+status: draft
+upload_title: "Three Religions Carved Side by Side Into One Cliff"
+voice: am_michael
+speed: 1.16
+subject_words: [ELLORA, CAVES, HINDU, BUDDHIST, JAIN, KAILASA, CLIFF]
+hashtags: ["#Ellora", "#ElloraCaves", "#Maharashtra", "#IndianHistory", "#DidYouKnow", "#Shorts"]
+description: |
+  The Ellora Caves near Aurangabad (Chhatrapati Sambhajinagar), Maharashtra, are 34 main caves cut side by side into a basalt cliff over about 2 km: 12 Buddhist, 17 Hindu and 5 Jain. They were made between roughly the 6th and 10th centuries CE (exact dates are debated, and some phases overlapped). Among them is Cave 16, the Kailasa temple, carved top-down from a single rock. A UNESCO World Heritage Site.
+
+  Which cave would you visit first? 👇
+
+photos_wanted:
+  cliff: {q: "Ellora caves cliff panorama", need: "the Ellora cliff with several cave entrances in a row"}
+  buddhist: {q: "Ellora cave 10 Vishvakarma", need: "the Buddhist Cave 10 (Vishvakarma), interior with the Buddha and ribbed ceiling"}
+  hindu: {q: "Kailasa temple Ellora", need: "Kailasa temple (Cave 16), wide"}
+  jain: {q: "Ellora Jain cave Indra Sabha", need: "a Jain cave at Ellora (Cave 32, Indra Sabha)"}
+
+claims:
+  - {id: c1, status: fact, text: "There are 34 main caves at Ellora, cut side by side into a basalt cliff over about 2 km.", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
+  - {id: c2, status: fact, text: "12 Buddhist, 17 Hindu and 5 Jain caves.", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
+  - {id: c3, status: estimate, text: "Made c. 6th-10th century CE (Wikipedia: AD 600-1000); phase dates debated, some work overlapped.", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
+  - {id: c4, status: fact, text: "Cave 16, the Kailasa temple, was carved top-down from a single rock.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", "https://en.wikipedia.org/wiki/Ellora_Caves"]}
+  - {id: c5, status: fact, text: "Buddhist Cave 10 (the 'Carpenter's Cave') has a vaulted ceiling with stone ribs carved to imitate wooden beams, and a large seated Buddha.", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
+  - {id: c6, status: estimate, text: "Work on Buddhist, Hindu and Jain caves overlapped at times rather than in strictly separate phases (chronology debated).", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "Three religions, carved side by side, into one cliff."
+    claims: [c1, c2]
+    template: photo
+    image: cliff
+    top: {kicker: "ONE CLIFF", head: "THREE RELIGIONS", color: subject}
+    move: push_in
+    hits: [{at: THREE, fx: thud}, {at: CLIFF, fx: thud}]
+  - id: what
+    say: "This is Ellora, in India. Thirty four caves cut into the rock, over about two kilometres."
+    claims: [c1, c3]
+    template: counter
+    image: cliff
+    counter: {to: 34, unit: "CAVES", label: "c. 600–1000 CE"}
+    counter_from: THIRTY
+    counter_to: CAVES
+    label_at: ROCK
+    top: {kicker: "MAHARASHTRA", head: "ELLORA", color: sacred}
+    hits: [{at: CAVES, fx: chisel}]
+  - id: buddhist
+    say: "Twelve are Buddhist, with a Buddha sitting under a ceiling carved to look like wooden beams."
+    claims: [c2, c5]
+    template: photo
+    image: buddhist
+    top: {kicker: "12 CAVES", head: "BUDDHIST", color: emph}
+    hits: [{at: TWELVE, fx: thud}]
+  - id: hindu
+    say: "Seventeen are Hindu, including Kailasa, a whole temple carved down from a single rock."
+    claims: [c2, c4]
+    template: photo
+    image: hindu
+    top: {kicker: "17 CAVES", head: "HINDU", color: emph}
+    hits: [{at: SEVENTEEN, fx: thud}, {at: SINGLE, fx: chisel}]
+  - id: jain
+    say: "And five are Jain. Built over centuries, sometimes at the same time."
+    claims: [c2, c3, c6]
+    template: photo
+    image: jain
+    top: {kicker: "5 CAVES", head: "JAIN", color: emph}
+    hits: [{at: FIVE, fx: thud}]
+  - id: question
+    say: "Which one would you walk into first?"
+    claims: [c1]
+    template: end_question
+    image: hindu
+    top: {kicker: "WHICH ONE", head: "WOULD YOU ENTER?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
