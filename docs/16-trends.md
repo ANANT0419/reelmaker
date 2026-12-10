@@ -40,16 +40,25 @@ and then; the code retries, and a failing source is listed in `source_errors`.
 
 ## 3. Posting outside the schedule
 `reelmaker/posting.py` + `reelmaker/upload.py` (tests: `python -m unittest discover tests`):
-- A special goes public in its **own slots**: `special_slots_ist` in `config/pipeline.json`, default the **midpoints between regular slots** (with 00/06/12/18 IST: **03:00 09:00 15:00 21:00 IST**), one per slot, filling the first free one (a special pinned days ahead does not push the others back). Or at its `special_at` time, if that is 20+ min away, free, and not within 45 min of a regular slot.
+- A special goes public in its **own slots**: `special_slots_ist` in `config/pipeline.json`, default the **midpoints between regular slots** (with 08/13/19 IST since Dec 10: **01:30 10:30 16:00 IST**), one per slot, filling the first free one (a special pinned days ahead does not push the others back). Or at its `special_at` time, if that is 20+ min away, free, and not within 45 min of a regular slot.
 - It is recorded as `youtube.special: true` in `episodes/uploads/<id>.json`.
 - The regular queue ignores specials: `next_slot` and `scheduled_ahead` (the buffer, `buffer_max`) count regular reels only. So specials never move, delay or crowd out a regular reel.
 - A due special uploads first, even when the regular buffer is full. `paused: true` and a hold in the dashboard (`approved: false`) stop specials too.
-- `produce.yml` chaining is unchanged (`posting next` returns specials). Instagram posts at the YouTube public time (`posting.slot_time`), so specials reach Instagram at their own slot; its 60-min minimum gap is below the 3-h spacing.
+- `produce.yml` chaining is unchanged (`posting next` returns specials). Instagram (since Dec 10, growth chat) posts on its own slots (`instagram_slots_ist`, 12:00 18:30 21:30 IST) 24 h after YouTube; specials skip that delay and go **first** at the next Instagram slot (`instagram.due`).
+
+## Instagram watch (owner, Dec 10: trends move fastest on Instagram)
+The radar runs **every 2 h** (YouTube search only every 6 h, to save Actions minutes) and reads Instagram through the Graph API with our own account:
+- **Hashtags** (`research/trends.yaml` → `instagram.hashtags`): each one's top posts; a post under 72 h old with 50,000+ likes is hot. Meta allows 30 unique hashtags per 7 days, so the list stays short and fixed.
+- **Profiles** (`instagram.profiles`): business/creator accounts in our niche; a post with 5× that account's median likes (and 10,000+) is hot. Empty for now: add handles the owner or the growth chat names.
+- **Patterns**: a hashtag that appears in the top posts of 3+ watched hashtags at once (a format or topic spreading) is listed under `patterns` in `status/trends.json`.
+- **Songs and dances**: the API does not expose a reel's audio, and reels posted through the API cannot use Instagram's music library. So trending audio comes from the owner's tips, and we adapt a trend's *format or idea* in our own style rather than copying a dance or a song.
+- **Owner tips**: a trend the owner reports (dashboard → `topics/requests.yaml`, `kind: trend`, with `topic`, optional `link` and `note`) fires at once as a proposal; the trend chat checks it and proposes 4–5 angles.
 
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
 - A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.
 - In Schedule/Production, mark reels with `youtube.special` (upload log) or `special: true` (YAML) as **Special**, and leave them out of the regular projection: the "likely slots" model in `studio/index.html` uses every scheduled reel's time; it should use only non-special ones (same rule as `posting.next_slot`).
 - Optional later: `special_slots_ist` in the Controls card.
+- **Report a trend** button: append `{kind: trend, topic, link, note, status: open}` to `topics/requests.yaml` (the owner's own trend sightings: a reel, a song, a profile, a format). Show `patterns` from `status/trends.json` on the Trends card.
 
 ## Candidates log
 | Date | Topic | Numbers | Owner decision |

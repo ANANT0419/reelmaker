@@ -50,9 +50,11 @@ def instagram_checks(problems: list, notes: list) -> None:
             problems.append(f"{len(w)} reel(s) wait for Instagram but the IG_TOKEN secret is not set "
                             "(docs/15-instagram-setup.md).")
         return
-    late = [eid for eid, t in instagram.due() if NOW - t > instagram.LATE]
-    if late:
-        problems.append(f"Instagram is behind: {' '.join(late)} passed their slot over 2 h ago and are not posted. "
+    # One reel per Instagram slot (docs/15-growth.md §10): a backlog is normal; a missed slot is not.
+    s = instagram.last_ig_slot(NOW)
+    ready = [eid for eid, t in instagram.waiting() if t <= s]
+    if NOW - s >= instagram.SLOT_OPEN and instagram._last_post() < s.timestamp() and ready:
+        problems.append(f"Instagram missed its {s.astimezone(posting.IST):%H:%M} IST slot: {' '.join(ready)} ready, nothing posted. "
                         "See the latest 'instagram' run in the Actions tab.")
     failed = [r for r in runs("instagram.yml", status="failure") if NOW - ts(r["created_at"]) < timedelta(hours=6)]
     if failed:

@@ -44,5 +44,34 @@ class Radar(unittest.TestCase):
                                         {"source": "wiki", "level": "error"}], CFG), [])
 
 
+class OwnerTips(unittest.TestCase):
+    def test_owner_tip_fires(self):
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "requests.yaml"
+            f.write_text("requests:\n  - {kind: trend, topic: 'temple reels with a slow zoom', link: 'https://instagram.com/reel/x'}\n"
+                         "  - {kind: trend, topic: old, status: done}\n  - {kind: idea, topic: something}\n")
+            saved, trends.REQUESTS = trends.REQUESTS, f
+            try:
+                tips = trends.owner_tips(CFG)
+            finally:
+                trends.REQUESTS = saved
+        self.assertEqual(len(tips), 1)
+        t = trends.decide(tips, CFG)
+        self.assertEqual((t[0]["state"], t[0]["why"]), ("fire", "the owner reported it"))
+
+    def test_instagram_without_token_is_a_source_error(self):
+        import os
+        from datetime import datetime, timezone
+        saved = os.environ.pop("IG_TOKEN", None)
+        try:
+            out = trends.instagram({"instagram": {"hashtags": ["x"]}}, datetime.now(timezone.utc))
+        finally:
+            if saved is not None:
+                os.environ["IG_TOKEN"] = saved
+        self.assertEqual(out[0]["level"], "error")
+
+
 if __name__ == "__main__":
     unittest.main()

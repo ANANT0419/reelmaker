@@ -35,7 +35,7 @@ Pausing: the owner can say "pause" to any chat (it disables the scheduled task),
 | Temples 5 | `render/temples5` | 0033–0037 | 0034, 0036 **ready** (tick 2026-12-10 04:10Z); rebuilding 0033 (red title on red chariot, temple photo mostly sky), 0035 (counter stuck at 0 until the last word), 0037 ("12 skeletons" over a tourist on a camel) | photos picked (every sheet looked at; 0034's "cliff" candidates were all wrong places, used a Commons Ellora cliff). Watch: 0033 "under the wheels" is labelled a traveller's tale; 0035 counts vary (2,200–2,300) |
 
 ### Special batches (trend chat, `docs/16-trends.md`)
-Trend specials run beside the regular batches: episodes with `special: true`, built on `render/trend-<slug>`, public at the midpoints between regular slots (03:00 09:00 15:00 21:00 IST). They don't count against the buffer and aren't paused by `research_new_batches: false`. Ticks treat a `render/trend-*` batch like any other at *building* (look at every sheet), but **never start one**: only the trend chat does, after the owner's yes.
+Trend specials run beside the regular batches: episodes with `special: true`, built on `render/trend-<slug>`, public at the midpoints between regular slots (with 08/13/19 IST: 01:30 10:30 16:00 IST). They don't count against the buffer and aren't paused by `research_new_batches: false`. Ticks treat a `render/trend-*` batch like any other at *building* (look at every sheet), but **never start one**: only the trend chat does, after the owner's yes.
 
 | Special batch | Branch | Episodes | Trend (numbers) | Stage |
 |---|---|---|---|---|
