@@ -16,8 +16,12 @@ niche_keywords: [temple, mandir, shrine, cave, stepwell, pyramid, tomb, mummy, p
 # profiles: niche creator/business accounts to watch for outlier posts (business_discovery; personal accounts
 # can't be read). Add handles the owner or the growth chat names; an account must be checked before adding.
 instagram:
-  hashtags: [hindutemple, templesofindia, ancienthistory, archaeology, indianhistory, ramayana, mythology]
-  profiles: [natgeo]   # TEMP probe (trend chat, Dec 10): does business_discovery work without app review?
+  # PARKED Dec 10: Meta refuses both calls for our app. Hashtag search needs the 'Instagram Public Content
+  # Access' feature and reading other accounts (business_discovery) needs Advanced Access; both need Meta App
+  # Review + business verification (owner decision, docs/16-trends.md). Restore these lists once approved:
+  # hashtags: [hindutemple, templesofindia, ancienthistory, archaeology, indianhistory, ramayana, mythology]
+  hashtags: []
+  profiles: []
 
 topics:
   - id: solstice
