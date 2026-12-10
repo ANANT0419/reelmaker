@@ -1,6 +1,5 @@
 # episodes to build on render/* branches (one per line)
-# trend special: Vaikuntha Ekadashi (Dec 10): 0042 builds; re-scout 0043 skyline, 0044 gate+deity, 0045 title+london (Jambukeswarar and off-topic Unsplash picks rejected)
-0042-srirangam-seven-walls
+# trend special: Vaikuntha Ekadashi (Dec 10): build 0043-0045 (photos complete; Commons has no gate/deity/title-page photos, stand-ins noted)
 0043-srirangam-rajagopuram
 0044-paramapada-vasal
 0045-gita-1785
