@@ -7,7 +7,7 @@ const ROOT = path.resolve(__dirname, "../.."), FX = path.join(__dirname, "fixtur
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, "studio/test/shots"));
 fs.mkdirSync(OUT, {recursive: true});
 const REPO = "owner/reelmaker";
-const PAGE = "file://" + path.join(ROOT, "studio/index.html");
+const PAGE = process.env.PAGE || "file://" + path.join(ROOT, "studio/index.html");   // PAGE=https://… tests the hosted copy
 
 function repoFiles(){                       // path -> text, for the folders the page reads
   const files = {};
