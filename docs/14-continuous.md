@@ -13,6 +13,7 @@ straight away. **Auto-public (owner decision, Dec 9, confirmed that night):** ea
 
 ## One tick (do as much as fits; never wait more than ~20 min on a run)
 Read `CLAUDE.md`, `docs/10-status.md`, this file's ledger, `docs/07-pipeline.md`, `docs/09-research-method.md`.
+00. **Heartbeat.** Every tick, even an idle one, ends by writing `status/tick.json` (`{"at": "<UTC ISO>", "by": "tick", "summary": "<one line>"}`) and pushing it to `main`. The hourly `watchdog.yml` opens a GitHub issue ("reelmaker needs attention") if it is over 3 h old, a build waits over an hour for the Mac, an upload failed, or the queue is running dry; it closes the issue when healthy.
 0. **Claim before you work.** Ticks run hourly and can overlap. Before starting a batch's step, set its ledger Stage to e.g. `researching (tick 2026-12-09 17:30Z)` and push to `main` at once; skip any batch another tick claimed under 2 h ago. If nothing is due, end in a few lines (keep idle ticks cheap).
 1. **Finished builds → ready.** For each batch in the ledger at *building*: when its latest `render-check` run on the branch is done, fetch the branch and LOOK at each `review/<id>/sheet.jpg`. Wrong photo or broken text: fix the episode and push again. Good: tick the `checks:`, set `status: ready`, merge only `episodes/<id>*` and `review/<id>/` to `main`. It uploads private at the next slot.
 2. **Scouted → build.** For each batch at *scouting*: when the run is done, look at every contact sheet in `review/<id>/photos/` and fill `photos:` (real place = real photo of that place; every `photos_wanted` key needs an entry, or it scouts again). Merge `origin/main` into the branch first, commit, push: the Mac builds.
@@ -33,3 +34,6 @@ Pausing: the owner can say "pause" to any chat (it disables the scheduled task),
 
 ## How the tick is wired (fixed Dec 10)
 The scheduled task "reelmaker pipeline tick" (`trig_01JXyzphdzn9u46RBhGo9KxP`, hourly at :05) sends "tick" into one standing session, "Reelmaker: pipeline ticks (24/7)" (`session_01JivD544Cp1m92G9icir1rU`), which has the repo attached. Do **not** set it up as "new session on each fire": those sessions start without repo access and fail in 30 s (that is what failed every hour on the night of Dec 9; the old task `trig_01HPh95U3KXK9aPNmyVLzwdn` is disabled). If the standing session is ever archived, create a new one with the repo as its source and point a new task at it.
+
+## Settings the owner/dashboard can change
+`config/pipeline.json`: `youtube_slots_ist` (public times, India time; 8 slots = 8 reels a day), `buffer_min`/`buffer_max` (reels kept scheduled ahead), `paused` (true = upload nothing new; already-scheduled reels still go public), `watchdog_stale_hours`. A push to it starts an upload check at once.
