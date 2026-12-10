@@ -1,3 +1,6 @@
-# episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# quiet cloud test (build chat, Dec 10): GitHub runner, no masters/previews/main copy
+# test
+# builder: github
+0025-hampi-rome
+0028-mahabalipuram-tsunami
+9926-cloudtest-scout
