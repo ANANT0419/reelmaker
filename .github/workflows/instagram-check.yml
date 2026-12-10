@@ -1,0 +1,15 @@
+# Does IG_TOKEN work, and on which API host? Prints the account name and token type, never the token.
+name: instagram-check
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pyyaml requests
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
+        run: python -m reelmaker.upload check-instagram

@@ -172,6 +172,25 @@ def ig_user_id() -> str:
     return str(uid)
 
 
+def ig_check() -> None:
+    """Which API host this token works on (prints no secret). A Unified-login system-user token is a
+    Facebook Graph token: it needs IG_API=https://graph.facebook.com/v24.0 and IG_USER_ID."""
+    tok = env("IG_TOKEN")
+    uid = os.environ.get("IG_USER_ID", "")
+    for host in ("https://graph.instagram.com/v24.0", "https://graph.facebook.com/v24.0"):
+        for path, f in (("me", "id,user_id,username,name"), (uid, "id,username,name") if uid else (None, None)):
+            if path is None:
+                continue
+            r = requests.get(f"{host}/{path}", timeout=30, params={"fields": f, "access_token": tok}).json()
+            err = (r.get("error") or {}).get("message", "")
+            print(f"{host}/{'me' if path == 'me' else 'IG_USER_ID'}: " + ("OK " + json.dumps({k: v for k, v in r.items() if k in ('username', 'name', 'user_id', 'id')}) if not err else "error: " + err[:160]))
+    r = requests.get("https://graph.facebook.com/v24.0/debug_token", timeout=30,
+                     params={"input_token": tok, "access_token": tok}).json().get("data", {})
+    if r:
+        print("token type:", r.get("type"), "| expires:", r.get("expires_at") or "never", "| scopes:", ",".join(r.get("scopes", [])),
+              "| granular:", json.dumps([{k: g.get(k) for k in ('scope', 'target_ids')} for g in r.get("granular_scopes", [])]))
+
+
 def ig_refresh() -> None:
     if "graph.instagram.com" in IG_API:     # Instagram Login token
         r = requests.get("https://graph.instagram.com/refresh_access_token", timeout=30,
@@ -301,7 +320,7 @@ def main() -> None:
     if len(sys.argv) > 1 and sys.argv[1] == "refresh-instagram":
         return ig_refresh()
     if len(sys.argv) > 1 and sys.argv[1] == "check-instagram":
-        ig_user_id(); print("Instagram token works"); return None
+        return ig_check()
     if len(sys.argv) > 1 and sys.argv[1] == "schedule":
         return yt_schedule(sys.argv[2:])
     ap = argparse.ArgumentParser()
