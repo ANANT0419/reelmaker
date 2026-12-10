@@ -35,7 +35,7 @@ jobs:
         if: steps.plan.outputs.go == 'true'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
           IG_API: ${{ vars.IG_API }}
           GH_TOKEN: ${{ github.token }}
           EP: ${{ inputs.episode }}

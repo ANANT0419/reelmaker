@@ -59,12 +59,13 @@ def token_status() -> None:
     st = json.loads(TOKEN_STATUS.read_text()) if TOKEN_STATUS.exists() else {}
     if st.get("hash") != h:
         now = datetime.now(timezone.utc)
+        never = "graph.facebook.com" in (os.environ.get("IG_API") or "")   # Unified-login system-user token: never expires
         st = {"hash": h, "since": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-              "expires": (now + timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "expires": None if never else (now + timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ"),
               "_about": "IG_TOKEN age (hash prefix only). Renewed by instagram-token.yml; watchdog warns 10 days before 'expires'."}
         TOKEN_STATUS.parent.mkdir(exist_ok=True)
         TOKEN_STATUS.write_text(json.dumps(st, indent=1) + "\n")
-        print("Instagram token: new token recorded, expires about", st["expires"])
+        print("Instagram token: new token recorded, expires", st["expires"] or "never")
 
 
 def post(eid: str | None = None) -> int:

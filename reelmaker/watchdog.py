@@ -60,6 +60,8 @@ def instagram_checks(problems: list, notes: list) -> None:
                         " ".join(r["html_url"] for r in failed[:3]))
     try:
         st = json.loads(instagram.TOKEN_STATUS.read_text())
+        if not st.get("expires"):
+            raise KeyError("never expires")
         left = ts(st["expires"]) - NOW
         if left < timedelta(days=10):
             problems.append(f"The Instagram token expires in {max(left.days, 0)} days ({st['expires'][:10]}). "
