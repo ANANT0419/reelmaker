@@ -267,6 +267,27 @@ Added to `research/leads-temples.md` under "Growth leads (Dec 10)". Leads only: 
    - **Trend lane (~30%):** reels pegged to what is happening that week: the festival or pilgrimage season (e.g. Sabarimala; a Sabarimala Short got 1M views in 3 weeks in the sample), temple news, a restoration or discovery. Check dates and two sources, as always.
    - Re-check with the stats workflow after a week; drop whatever loses. **Channel (owner, Dec 10):** keep the name, and set the 8 old unrelated videos to Private.
 
+## 10. YouTube and Instagram are separate games (owner, Dec 10)
+
+The owner's point, and the study agrees: the two platforms reward different things, so they should be timed and dressed separately, not posted at the same moment.
+
+| | YouTube Shorts | Instagram Reels |
+|---|---|---|
+| Who sees it first | Non-subscribers in the Shorts feed, tested video by video [12][13] | Followers and non-followers. Followers react first, so early reactions come from your own audience (lore for a small account) |
+| What decides spread | Viewed vs swiped away, then watch time [13] | Watch time, sends per reach, likes per reach; reshares and full watches [19][21] |
+| Does time of day matter | Hardly: "not something that we think about optimizing for" [13] | More: followers have to be awake. Best evidence: midweek mornings, noon and 18:00 local (Buffer, all formats) [26] |
+| Text and caption | Title = the hook question; ≤ 3 hashtags; #Shorts | First caption line = keyword question; ≤ 5 hashtags (we use 3); a "send this to…" line |
+| Frames | Captions clear of the right-side buttons | No "majority text" frames, no borders, no watermarks [19] |
+| Testing | None built in: judge views at 48 h | Trial reels: shown to non-followers first, results in 24 h [20] |
+
+**Recommended Instagram plan** (needs the owner's OK, then the Instagram chat builds it in `reelmaker/instagram.py`; no render change):
+1. **Own Instagram slots, not YouTube's.** Use **12:00, 18:30 and 21:30 IST**: Indian lunch, commute and late-evening scrolling. That is 3 a day, never within an hour of each other.
+2. **YouTube tests, Instagram gets the winners.** Each reel goes to YouTube first. After ~24 h, the next Instagram slot takes the waiting reel with the most YouTube views per hour (on a tie, the oldest first). Weak reels still post, just later. This costs nothing, because Instagram can't tell what YouTube did, and our reels are original on both.
+3. **Trial reels for hook tests**, once a week (one reel, two openings). This needs the app, or API support if Meta offers it; the Instagram chat checks.
+4. **Instagram-only dressing:** keep the 3-hashtag caption; add a send line ("Send this to someone who's been to Hampi"); pick a cover frame for the grid (a render module's job, later).
+
+What stays the same on both: the reel itself (the same master), the research, and the truth labels.
+
 ---
 
 ## Sources
