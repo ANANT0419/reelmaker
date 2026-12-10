@@ -1,7 +1,7 @@
 # Episode 0034: Ellora's 34 caves carve three religions side by side into one cliff (dot: connection)
 id: "0034"
 slug: ellora-three-faiths
-status: draft
+status: ready
 upload_title: "Three Religions Carved Side by Side Into One Cliff"
 voice: am_michael
 speed: 1.16
@@ -18,6 +18,12 @@ photos_wanted:
   hindu: {q: "Kailasa temple Ellora", need: "Kailasa temple (Cave 16), wide"}
   jain: {q: "Ellora Jain cave Indra Sabha", need: "a Jain cave at Ellora (Cave 32, Indra Sabha)"}
 
+photos:
+  cliff: "File:Ellora Cave 16 Kailasa Temple.jpg"
+  buddhist: "File:Ellora Caves, India, The Vishvakarma Buddhist Cave.jpg"
+  hindu: "File:Kailasa Ellora.jpg"
+  jain: "File:Cave no 32 alias The Indra Sabha, Ellora Caves, Maharashtra, India 02.jpg"
+
 claims:
   - {id: c1, status: fact, text: "There are 34 main caves at Ellora, cut side by side into a basalt cliff over about 2 km.", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
   - {id: c2, status: fact, text: "12 Buddhist, 17 Hindu and 5 Jain caves.", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
@@ -25,7 +31,7 @@ claims:
   - {id: c4, status: fact, text: "Cave 16, the Kailasa temple, was carved top-down from a single rock.", sources: ["https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora", "https://en.wikipedia.org/wiki/Ellora_Caves"]}
   - {id: c5, status: fact, text: "Buddhist Cave 10 (the 'Carpenter's Cave') has a vaulted ceiling with stone ribs carved to imitate wooden beams, and a large seated Buddha.", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
   - {id: c6, status: estimate, text: "Work on Buddhist, Hindu and Jain caves overlapped at times rather than in strictly separate phases (chronology debated).", sources: ["https://en.wikipedia.org/wiki/Ellora_Caves", "https://www.dailyartmagazine.com/ellora-caves/"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook

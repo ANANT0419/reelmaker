@@ -1,7 +1,7 @@
 # Episode 0036: Meteora's monks were hauled up cliffs in nets until steps were cut in the 1920s (dot: living link)
 id: "0036"
 slug: meteora-nets
-status: draft
+status: ready
 upload_title: "Monks Reached These Monasteries in a Net on a Rope"
 voice: am_michael
 speed: 1.16
@@ -19,12 +19,19 @@ photos_wanted:
   steps: {q: "Great Meteoron steps", need: "the rock-cut steps up to a Meteora monastery"}
   sunset: {q: "Meteora sunset monastery", need: "Meteora at sunset, monastery on a pinnacle"}
 
+photos:
+  rocks: "File:J26 507 Agia Triado.jpg"
+  varlaam: "File:Great Meteoron Monastery, Monastery of Varlaam, Meteora (50344657703).jpg"
+  net: "File:Close view of Varlaam Monastery in winter, Meteora, Greece, 2009.jpg"
+  steps: "File:Moni Metamorphosis BW 2017-10-07 09-09-08.jpg"
+  sunset: "File:Meteora Sunset.jpg"
+
 claims:
   - {id: c1, status: fact, text: "The monasteries sit atop giant natural rock pillars; 24 were established (mostly from the second half of the 14th century), six survive.", sources: ["https://en.wikipedia.org/wiki/Meteora", "https://www.nationalgeographic.com/travel/article/how-meteora-became-a-greek-pilgrimage-for-monks"]}
   - {id: c2, status: fact, text: "Access was originally by long ladders or by nets/ropes hauling up goods and people.", sources: ["https://en.wikipedia.org/wiki/Meteora", "https://www.nationalgeographic.com/travel/article/how-meteora-became-a-greek-pilgrimage-for-monks"]}
   - {id: c3, status: tradition, text: "The ropes were replaced only 'when the Lord let them break' (a story, not a record).", sources: ["https://greekreporter.com/2022/02/14/meteora-greece/", "https://www.nationalgeographic.com/travel/article/how-meteora-became-a-greek-pilgrimage-for-monks"]}
   - {id: c4, status: fact, text: "Steps were cut into the rock in the 1920s (Awake!, 2001: 1925; NatGeo: over 300 rock-hewn steps to Great Meteoron today).", sources: ["https://en.wikipedia.org/wiki/Meteora", "https://www.jw.org/en/library/magazines/g20010822/Meteora-Towering-Rock-Pillars/"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook

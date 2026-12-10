@@ -1,7 +1,7 @@
 # Episode 0027: India's national emblem is a 2,200-year-old sculpture dug out of the ground in 1905 (dot: living link)
 id: "0027"
 slug: ashoka-lions
-status: draft
+status: ready
 upload_title: "India's National Emblem Is a 2,200-Year-Old Sculpture"
 voice: am_michael
 speed: 1.16
@@ -19,6 +19,13 @@ photos_wanted:
   stupa: {q: "Dhamek Stupa Sarnath", need: "Dhamek Stupa at Sarnath"}
   flag: {q: "Flag of India waving", need: "India's flag with the Ashoka chakra visible"}
 
+photos:
+  capital: "File:2018-10-22 0108 Indien, Varanasi, Sarnath-Museum, Löwenkapitell.jpg"
+  emblem: "File:State Emblem of India at the National War Memorial.jpg"
+  pillar: "File:Ananda Stupa with Ashok lion pillar at vaishali, Bihar 03.jpg"
+  stupa: "File:Monastery around Dhamek stupa, Sarnath.jpg"
+  flag: "File:The waving Indian flag.jpg"
+
 claims:
   - {id: c1, status: fact, text: "The State Emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.", sources: ["https://en.wikipedia.org/wiki/State_Emblem_of_India", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
   - {id: c2, status: estimate, text: "The capital was made c. 250 BCE for a pillar erected by the Mauryan emperor Ashoka at Sarnath.", sources: ["https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
@@ -26,7 +33,7 @@ claims:
   - {id: c4, status: fact, text: "It was excavated at Sarnath by F. O. Oertel in 1904-05 and is in the Sarnath Museum.", sources: ["https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
   - {id: c5, status: fact, text: "Adopted as the State Emblem on 26 January 1950; used on official documents, currency and passports.", sources: ["https://en.wikipedia.org/wiki/State_Emblem_of_India", "https://www.business-standard.com/article/current-affairs/national-emblem-row-history-and-controversy-of-the-four-lions-122071300382_1.html"]}
   - {id: c6, status: fact, text: "The wheel (Dharmachakra) on the abacus was the model for the chakra on India's flag.", sources: ["https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
@@ -42,8 +49,8 @@ shots:
     claims: [c2, c3]
     template: piece
     piece: timeline
-    image: pillar
-    timeline: {from: -300, to: 2050, marks: [[-250, "ASHOKA'S LIONS CARVED", "c. 250 BCE · SARNATH"], [1905, "DUG UP", "1904–05"], [1950, "NATIONAL EMBLEM", "26 JAN 1950"]], span: "~2,200 YEARS"}
+    image: stupa
+    timeline: {from: -300, to: 2050, marks: [[-250, "LIONS CARVED", "c. 250 BCE"], [1950, "NATIONAL EMBLEM", "26 JAN 1950"]], span: "~2,200 YEARS"}
     top: {kicker: "SARNATH · c. 250 BCE", head: "ONE BLOCK", color: sacred}
     timeline_go: AROUND
     timeline_hit: FOUR
@@ -67,5 +74,5 @@ shots:
     claims: [c5]
     template: end_question
     image: capital
-    top: {kicker: "DID YOU KNOW", head: "WHERE THEY CAME FROM?", color: sacred}
+    top: {kicker: "DID YOU KNOW", head: "THEIR STORY?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
