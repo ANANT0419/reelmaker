@@ -1,7 +1,7 @@
 # Episode 0049: Chankillo's 13 towers in Peru are a 2,300-year-old solar calendar, solstice to solstice (trend special: winter solstice, 4/4)
 id: "0049"
 slug: chankillo-towers
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
 special_at: "2026-12-20T10:30:00Z"   # 16:00 IST Dec 20 (midpoint slot)
 upload_title: "13 Towers in the Desert That Tell the Date"
@@ -32,7 +32,7 @@ claims:
   - {id: c3, status: fact, text: "Seen from the observing points, the towers span the sun's rising and setting positions over the year, from solstice to solstice.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
   - {id: c4, status: estimate, text: "Wooden lintels in the towers date to about 300 BC, around 2,300 years ago.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
   - {id: c5, status: fact, text: "It is described as one of the earliest known solar observatories in the Americas.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat). Weak spot: the 13 towers are small in frame (no closer free photo)
 
 shots:
   - id: hook
