@@ -1,0 +1,55 @@
+# Episode 0051: Shani Shingnapur, the village whose houses have no front doors (batch 6, "Why...?" living tradition; length test: short)
+id: "0051"
+slug: village-no-doors
+status: draft
+upload_title: "Why Does This Village Have No Front Doors?"
+voice: am_michael
+speed: 1.16
+subject_words: [SHANI, SHINGNAPUR, DOORS, LOCKS, BANK, MAHARASHTRA]
+hashtags: ["#ShaniShingnapur", "#Maharashtra", "#IndianTemples", "#Shorts"]
+description: |
+  Why does this village have no front doors? In Shani Shingnapur, Maharashtra, houses traditionally have door frames but no doors or locks, because people believe the god Shani protects the village (tradition). In January 2011 UCO Bank opened a branch there without a lock on its front door, a first in India.
+
+  Would you sleep without a front door?
+
+photos_wanted:
+  village: {q: "Shani Shingnapur house no door", need: "a house in Shani Shingnapur with an open doorway / no door"}
+  shrine: {q: "Shani Shingnapur temple", need: "the open-air black stone of Shani at Shani Shingnapur"}
+  bank: {q: "UCO Bank Shani Shingnapur branch", need: "the UCO Bank branch at Shani Shingnapur, or a Shingnapur street"}
+
+claims:
+  - {id: c1, status: tradition, text: "Houses in Shani Shingnapur have door frames but no doors or locks, because people believe the god Shani protects the village.", sources: ["https://en.wikipedia.org/wiki/Shani_Shingnapur", "https://www.deccanherald.com/india/temple-town-doorless-homes-gets-2385506"]}
+  - {id: c3, status: estimate, text: "Population about 3,000 (2011 report).", sources: ["https://www.deccanherald.com/india/temple-town-doorless-homes-gets-2385506", "https://en.wikipedia.org/wiki/Shani_Shingnapur"]}
+  - {id: c2, status: fact, text: "In January 2011 UCO Bank opened a branch there without a lock on its front door.", sources: ["https://www.deccanherald.com/india/temple-town-doorless-homes-gets-2385506", "https://en.wikipedia.org/wiki/Shani_Shingnapur"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "In this village, the houses have no front doors."
+    claims: [c1]
+    template: photo
+    image: village
+    top: {kicker: "NO DOORS", head: "NO LOCKS", color: subject}
+    move: push_in
+    hits: [{at: DOORS, fx: thud}]
+  - id: why
+    say: "Shani Shingnapur, in Maharashtra, a town of about three thousand people. They believe the god Shani guards it, so homes have frames, but no doors."
+    claims: [c1, c3]
+    template: photo
+    image: shrine
+    top: {kicker: "TRADITION SAYS", head: "SHANI GUARDS IT", color: red}
+    hits: [{at: SHANI, fx: thud}]
+  - id: bank
+    say: "In twenty eleven, even a bank opened here with no lock on its front door."
+    claims: [c2]
+    template: photo
+    image: bank
+    top: {kicker: "2011", head: "A BANK WITH NO LOCK", color: emph}
+    hits: [{at: BANK, fx: thud}, {at: LOCK, fx: tick}]
+  - id: question
+    say: "Would you sleep without a front door?"
+    claims: [c1]
+    template: end_question
+    image: village
+    top: {kicker: "WOULD YOU SLEEP", head: "WITHOUT A DOOR?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

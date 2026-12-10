@@ -1,0 +1,77 @@
+# Episode 0054: Tirumala's hair offerings and the auctions that follow (batch 6, "Why...?" living tradition; length test: long)
+id: "0054"
+slug: tirumala-hair
+status: draft
+upload_title: "Why Do Lakhs Shave Their Heads at This Temple?"
+voice: am_michael
+speed: 1.16
+subject_words: [TIRUMALA, TIRUPATI, VENKATESWARA, HAIR, TONSURE, AUCTION, CRORE]
+hashtags: ["#Tirumala", "#Tirupati", "#IndianTemples", "#Shorts"]
+description: |
+  Why do lakhs of people shave their heads at this temple? At the Venkateswara temple, Tirumala (Andhra Pradesh), many devotees have their heads tonsured as a vow ("mokku"), an offering to the god. In May 2026, more than 12.43 lakh devotees offered their hair in 27 days (TTD figures, Deccan Chronicle). The temple trust (TTD) grades the hair and sells it by e-auction, largely to wig makers abroad; one auction in 2019 raised ₹7.94 crore, and TTD projects about ₹176.5 crore from hair in 2025–26.
+
+  Would you give your hair for a vow?
+
+photos_wanted:
+  temple: {q: "Tirumala Venkateswara Temple", need: "the Tirumala temple with its gold-covered vimana"}
+  hills: {q: "Tirumala hills", need: "the Tirumala hills / town from above"}
+  tonsure: {q: "Tirumala tonsure Kalyanakatta", need: "devotees with shaven heads at Tirumala, or the tonsuring hall"}
+  queue: {q: "Tirumala pilgrims queue", need: "crowds of pilgrims at Tirumala"}
+  hair: {q: "human hair bundle wig", need: "bundles of long black human hair (generic, for the auction line)"}
+
+claims:
+  - {id: c1, status: fact, text: "Many devotees at Tirumala have their heads tonsured as an offering ('mokku', a vow).", sources: ["https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala", "https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735"]}
+  - {id: c2, status: estimate, text: "More than 12.43 lakh devotees offered hair between 1 and 27 May 2026 (TTD figures).", sources: ["https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735", "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"]}
+  - {id: c3, status: fact, text: "TTD sells the hair by e-auction; much of it goes abroad, mostly for wigs.", sources: ["https://www.deccanherald.com/india/ttd-nets-rs-794-cr-in-e-auction-of-human-hair-719582.html", "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"]}
+  - {id: c4, status: fact, text: "One e-auction in February 2019 raised ₹7.94 crore for 4,300 kg of hair.", sources: ["https://www.deccanherald.com/india/ttd-nets-rs-794-cr-in-e-auction-of-human-hair-719582.html", "https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735"]}
+  - {id: c5, status: estimate, text: "TTD projects about ₹176.5 crore from hair auctions in 2025-26 (a projection, not an audited total).", sources: ["https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735", "https://www.deccanherald.com/india/ttd-nets-rs-794-cr-in-e-auction-of-human-hair-719582.html"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "In one month, over twelve lakh people gave their hair to this temple."
+    claims: [c2]
+    template: counter
+    image: tonsure
+    counter: {to: 1243000, unit: "HAIR OFFERINGS", label: "MAY 1–27, 2026"}
+    counter_from: IN
+    counter_to: HAIR
+    label_at: TEMPLE
+    top: {kicker: "IN ONE MONTH", head: "12 LAKH+", color: subject}
+    hits: [{at: LAKH, fx: thud}, {at: HAIR, fx: whoosh}]
+  - id: where
+    say: "This is Tirumala, the hill temple of Lord Venkateswara."
+    claims: [c1]
+    template: photo
+    image: temple
+    top: {kicker: "ANDHRA PRADESH", head: "TIRUMALA", color: sacred}
+    move: push_in
+    hits: [{at: VENKATESWARA, fx: thud}]
+  - id: why
+    say: "Why shave? It's a vow. People promise their hair to the god, and give it when a wish comes true."
+    claims: [c1]
+    template: photo
+    image: queue
+    top: {kicker: "WHY?", head: "A VOW", color: emph}
+    hits: [{at: VOW, fx: thud}]
+  - id: auction
+    say: "Then the temple sorts the hair and sells it online. Much of it ends up in wigs abroad. One auction in twenty nineteen raised nearly eight crore rupees."
+    claims: [c3, c4]
+    template: photo
+    image: hair
+    top: {kicker: "SORTED, THEN AUCTIONED", head: "₹7.9 CRORE", color: emph}
+    hits: [{at: WIGS, fx: whoosh}, {at: CRORE, fx: thud}]
+  - id: year
+    say: "This year, the temple expects well over a hundred crore from hair alone."
+    claims: [c5]
+    template: photo
+    image: hills
+    top: {kicker: "PROJECTED, 2025–26", head: "₹176 CRORE", color: sacred}
+    hits: [{at: HUNDRED, fx: thud}]
+  - id: question
+    say: "Would you give your hair for a vow?"
+    claims: [c1]
+    template: end_question
+    image: temple
+    top: {kicker: "WOULD YOU GIVE", head: "YOUR HAIR?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

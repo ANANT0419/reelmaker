@@ -1,0 +1,56 @@
+# Episode 0053: Lepakshi's "hanging pillar" (batch 6, hidden detail; length test: short)
+id: "0053"
+slug: lepakshi-hanging-pillar
+status: draft
+upload_title: "Does This Temple Pillar Really Hang in the Air?"
+voice: am_michael
+speed: 1.16
+subject_words: [LEPAKSHI, PILLAR, HANGING, VEERABHADRA, ANDHRA, CLOTH]
+hashtags: ["#Lepakshi", "#AndhraPradesh", "#IndianTemples", "#Shorts"]
+description: |
+  Does this temple pillar really hang in the air? At the Veerabhadra temple in Lepakshi, Andhra Pradesh (built c. 1530 under the Vijayanagara Empire), one pillar has a gap under it: visitors slide a cloth or paper through. It isn't floating: it is slightly dislodged and touches the floor at one corner. Tradition (reported in the Deccan Herald) says a British engineer tried to investigate it in 1902 and shifted it.
+
+  Mystery, or a pillar that slipped?
+
+photos_wanted:
+  pillar: {q: "Lepakshi hanging pillar", need: "the hanging pillar at Lepakshi, its base visible"}
+  hall: {q: "Lepakshi temple natya mandapa pillars", need: "the carved pillared hall at Lepakshi"}
+  temple: {q: "Veerabhadra Temple Lepakshi", need: "the Veerabhadra temple at Lepakshi, exterior"}
+
+claims:
+  - {id: c1, status: fact, text: "There is a gap under the pillar through which cloth or paper can be passed; it is slightly dislodged and touches the ground on one side.", sources: ["https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi", "https://www.deccanherald.com/archives/built-stones-big-stories-2023506"]}
+  - {id: c2, status: fact, text: "The temple was built c. 1530 (1540 also given) by Virupanna and Viranna under the Vijayanagara king Achyuta Deva Raya.", sources: ["https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi", "https://www.deccanherald.com/archives/built-stones-big-stories-2023506"]}
+  - {id: c4, status: fact, text: "The natya mantapa has 70 carved pillars (Deccan Herald; one source).", sources: ["https://www.deccanherald.com/archives/built-stones-big-stories-2023506"]}
+  - {id: c3, status: tradition, text: "A British engineer is said to have tried to investigate it in 1902 by putting an iron rod under it, shifting it (as told to visitors; no primary record found).", sources: ["https://www.deccanherald.com/archives/built-stones-big-stories-2023506", "https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "One pillar in this temple barely touches the ground."
+    claims: [c1]
+    template: photo
+    image: pillar
+    top: {kicker: "A HANGING", head: "PILLAR?", color: subject}
+    move: push_in
+    hits: [{at: PILLAR, fx: thud}, {at: GROUND, fx: whoosh}]
+  - id: where
+    say: "Lepakshi, in Andhra Pradesh, about fifteen thirty. This hall has seventy carved pillars, and under this one, visitors slide a cloth."
+    claims: [c1, c2, c4]
+    template: photo
+    image: hall
+    top: {kicker: "ANDHRA PRADESH · c. 1530", head: "LEPAKSHI", color: sacred}
+    hits: [{at: CLOTH, fx: whoosh}]
+  - id: truth
+    say: "But it isn't floating. It touches the floor at one corner. The story is, a British engineer tried to move it, and it slipped."
+    claims: [c1, c3]
+    template: photo
+    image: pillar
+    top: {kicker: "THE STORY GOES", head: "IT SLIPPED", color: red}
+    hits: [{at: CORNER, fx: thud}, {at: SLIPPED, fx: boom}]
+  - id: question
+    say: "Mystery, or just a pillar that slipped?"
+    claims: [c1]
+    template: end_question
+    image: temple
+    top: {kicker: "MYSTERY", head: "OR A SLIP?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
