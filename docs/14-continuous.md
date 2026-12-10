@@ -28,3 +28,4 @@ Pausing: the owner can say "pause" to any chat (it disables the scheduled task),
 |---|---|---|---|---|
 | Temples 1 | `render/temples` | 0012–0017 | ready, posting (Dec 9) | owner approved |
 | Temples 2 | `render/temples2` | 0018–0022 | ready, uploading (Dec 9) | weak spots: 0020 `plots` is a 1953 b/w aerial (low-res), 0020 `carpentry` shows the new 2013 shrine, not carpenters; 0022 is short (~20 s) |
+| Temples 3 | `render/temples3` | 0023–0028 | researching (tick 2026-12-10 01:28Z) | |
