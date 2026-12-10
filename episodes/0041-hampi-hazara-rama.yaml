@@ -1,7 +1,7 @@
 # Episode 0041: Hampi's Hazara Rama temple, the Vijayanagara kings' chapel covered in the Ramayana, in the land tradition calls Kishkindha (trend special: Ramayana in stone, 4/4)
 id: "0041"
 slug: hampi-hazara-rama
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md)
 upload_title: "The Temple of a Thousand Ramas at Hampi"
 voice: am_michael
@@ -20,13 +20,20 @@ photos_wanted:
   landscape: {q: "Hampi boulders Tungabhadra landscape", need: "the boulder-strewn Hampi landscape with the Tungabhadra river"}
   hanuman: {q: "Hampi Hanuman relief", need: "a Hanuman carving at Hampi"}
 
+photos:
+  temple: "File:Hazarama temple, Hampi.jpg"
+  friezes: "File:HAZARARAMA TEMPLE-Dr. Murali Mohan Gurram (23).jpg"
+  procession: "File:15th century Hazara Rama temple outer wall with Maha Ramanavami procession, Hampi Hindu monuments Karnataka 2.jpg"
+  landscape: "File:Hampi, India, Rocky landscape of Hampi, Granite rocks of Matanga Hill.jpg"
+  hanuman: "File:Hampi - Uddana Veerabhadra Temple - Hanuman - 2.jpg"
+
 claims:
   - {id: c1, status: tradition, text: "The name Hazara Rama is popularly read as 'a thousand Ramas', after the many carvings of Rama on its walls.", sources: ["https://karnatakatourism.org/en/attractions/hazara-rama-temple", "https://vgopalan.myportfolio.com/hazara-ramachandra-temple"]}
   - {id: c2, status: fact, text: "The temple (Ramachandra temple in inscriptions) is dated to the early 15th century, built by a Vijayanagara king: Wikipedia (Fritz & Michell) attributes it to Devaraya I, Karnataka Tourism to Devaraya II.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
   - {id: c3, status: fact, text: "It was the royal family's own temple (ceremonial/private temple of the Vijayanagara kings), in the royal centre of Hampi.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
   - {id: c4, status: fact, text: "Its walls carry panels of the Ramayana; the outer walls show festival processions in parallel bands: elephants, horses, soldiers, dancers and musicians.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
   - {id: c5, status: tradition, text: "Local tradition identifies the area around Hampi and Anegundi with Kishkindha, the monkey kingdom of the Ramayana (scholars disagree).", sources: ["https://en.wikipedia.org/wiki/Kishkindha", "https://www.deccanherald.com/features/journeying-through-the-lands-of-ramayana-1001425.html"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat)
 
 shots:
   - id: hook
