@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T14:38:10Z",
+ "at": "2026-12-10T15:15:47Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -55,7 +55,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 500,
+   "viewCount": 485,
    "likeCount": 14,
    "commentCount": 0
   },
@@ -68,7 +68,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1401,
+   "viewCount": 1400,
    "likeCount": 11,
    "commentCount": 0
   },
@@ -94,7 +94,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 581,
+   "viewCount": 575,
    "likeCount": 7,
    "commentCount": 0
   },
@@ -120,7 +120,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 869,
+   "viewCount": 1008,
    "likeCount": 12,
    "commentCount": 0
   },
@@ -146,8 +146,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 777,
-   "likeCount": 20,
+   "viewCount": 823,
+   "likeCount": 21,
    "commentCount": 0
   },
   {
@@ -159,8 +159,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 833,
-   "likeCount": 16,
+   "viewCount": 813,
+   "likeCount": 15,
    "commentCount": 0
   },
   {
@@ -185,7 +185,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1277,
+   "viewCount": 1275,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -263,7 +263,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1006,
+   "viewCount": 1005,
    "likeCount": 17,
    "commentCount": 0
   },
@@ -276,8 +276,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 487,
-   "likeCount": 13,
+   "viewCount": 489,
+   "likeCount": 14,
    "commentCount": 0
   },
   {
@@ -450,6 +450,32 @@
    "commentCount": 0
   },
   {
+   "episode": "0038",
+   "video": "h-eq4AubrEs",
+   "url": "https://youtube.com/shorts/h-eq4AubrEs",
+   "title": "The Ramayana's Final Battle Is Carved on Angkor Wat #Shorts",
+   "published": "2026-12-10T14:39:51Z",
+   "privacy": "private",
+   "publish_at": "2026-12-11T05:00:00Z",
+   "duration": "PT29S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0039",
+   "video": "C_ljuguS3uM",
+   "url": "https://youtube.com/shorts/C_ljuguS3uM",
+   "title": "A 1,100-Year-Old Temple in Java Tells the Ramayana in Stone #Shorts",
+   "published": "2026-12-10T14:41:14Z",
+   "privacy": "private",
+   "publish_at": "2026-12-11T10:30:00Z",
+   "duration": "PT35S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
    "episode": "0040",
    "video": "YW8t38dgDG8",
    "url": "https://youtube.com/shorts/YW8t38dgDG8",
@@ -471,8 +497,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 610,
-   "likeCount": 15,
+   "viewCount": 675,
+   "likeCount": 16,
    "commentCount": 0
   },
   {
@@ -483,6 +509,32 @@
    "published": "2026-12-10T09:43:36Z",
    "privacy": "private",
    "publish_at": "2026-12-17T05:00:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0044",
+   "video": "ZP5npIYgFRc",
+   "url": "https://youtube.com/shorts/ZP5npIYgFRc",
+   "title": "The Temple Door That Opens Once a Year #Shorts",
+   "published": "2026-12-10T14:42:27Z",
+   "privacy": "private",
+   "publish_at": "2026-12-18T05:00:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0046",
+   "video": "0M_axTznGtE",
+   "url": "https://youtube.com/shorts/0M_axTznGtE",
+   "title": "This Tomb Is Older Than the Pyramids, and Lights Up Once a Year #Shorts",
+   "published": "2026-12-10T14:43:45Z",
+   "privacy": "private",
+   "publish_at": "2026-12-19T05:00:00Z",
    "duration": "PT27S",
    "viewCount": 0,
    "likeCount": 0,
