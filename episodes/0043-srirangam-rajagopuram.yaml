@@ -18,7 +18,12 @@ photos_wanted:
   tower: {q: "Srirangam Rajagopuram", need: "the Srirangam Rajagopuram, full height, from the street"}
   tiers: {q: "Srirangam Rajagopuram tiers close", need: "close-up of the Rajagopuram's carved tiers"}
   base: {q: "Srirangam Rajagopuram base gateway", need: "the stone base / gateway of the Rajagopuram"}
-  skyline: {q: "Srirangam skyline gopuram river", need: "Srirangam's skyline with the Rajagopuram towering over it"}
+  skyline: {q: "Srirangam Rajagopuram view from Rockfort", need: "Srirangam skyline with the tall Rajagopuram above the town, real Srirangam (not Jambukeswarar), sharp"}
+
+photos:
+  tower: "File:Srirangam-Rajagopuram-1.jpg"
+  tiers: "File:Srirangam Rajagopuram Tiruchirappalli India.jpg"
+  base: "File:Enterance-Srirangam-Rajagopuram-Trichy-TamilNadu-India.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Guinness World Records lists Srirangam's 13-tiered gateway tower as the tallest Hindu temple tower, at least 72 m (236 ft), dated 1987.", sources: ["https://www.guinnessworldrecords.com/world-records/91571-tallest-hindu-temple", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}

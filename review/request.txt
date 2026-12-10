@@ -1,5 +1,5 @@
 # episodes to build on render/* branches (one per line)
-# trend special: Vaikuntha Ekadashi (Dec 10), first pass: scout photos
+# trend special: Vaikuntha Ekadashi (Dec 10): 0042 builds; re-scout 0043 skyline, 0044 gate+deity, 0045 title+london (Jambukeswarar and off-topic Unsplash picks rejected)
 0042-srirangam-seven-walls
 0043-srirangam-rajagopuram
 0044-paramapada-vasal

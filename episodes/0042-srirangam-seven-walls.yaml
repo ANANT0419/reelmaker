@@ -21,6 +21,13 @@ photos_wanted:
   wall: {q: "Srirangam prakaram wall corridor", need: "one of the long enclosure walls or corridors at Srirangam"}
   hall: {q: "Srirangam thousand pillar mandapam", need: "the thousand-pillared hall at Srirangam"}
 
+photos:
+  aerial: "File:Ranganathaswamy Temple, Srirangam (49998238702).jpg"
+  gopurams: "File:Colorful gopurams Ranganathaswamy Temple, Srirangam temples town.jpg"
+  wall: "File:Trichy, Sri Ranganathaswamy Temple (6993701071).jpg"
+  street: "File:Ranganathaswamy Temple, Srirangam ttkcvrvb122k23iph (1).jpg"
+  hall: "File:Sri Ranganathaswamy Temple, dedicated to Vishnu, in Srirangam, near Tiruchirappali (71) (37512125811).jpg"
+
 claims:
   - {id: c1, status: fact, text: "Guinness World Records lists Srirangam as the world's largest Hindu temple: 63.1 ha (156 acres), perimeter 9,934 m (32,592 ft).", sources: ["https://www.guinnessworldrecords.com/world-records/74533-largest-hindu-temple-complex", "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple"]}
   - {id: c2, status: fact, text: "The temple has seven concentric enclosures (prakarams).", sources: ["https://www.guinnessworldrecords.com/world-records/74533-largest-hindu-temple-complex", "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple"]}

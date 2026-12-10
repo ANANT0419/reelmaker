@@ -15,11 +15,16 @@ description: |
   Have you walked through it? 👇
 
 photos_wanted:
-  gate: {q: "Paramapada Vasal Srirangam", need: "the Paramapada Vasal / Sorga Vasal gate at Srirangam"}
+  gate: {q: "Sorgavasal Srirangam Vaikunta Ekadasi", need: "the Paramapada Vasal (Sorga Vasal) gate at Srirangam, or devotees passing through it; must be Srirangam"}
   crowd: {q: "Srirangam Vaikunta Ekadasi devotees", need: "crowds of devotees at Srirangam during Vaikunta Ekadasi"}
-  deity: {q: "Namperumal Srirangam procession", need: "the processional deity Namperumal in procession"}
+  deity: {q: "Namperumal Srirangam", need: "Namperumal, the processional deity of Srirangam, in procession; must be Srirangam"}
   hall: {q: "Srirangam thousand pillar mandapam", need: "the thousand-pillared hall at Srirangam"}
   temple: {q: "Srirangam temple gopuram dawn", need: "Srirangam temple gopurams, early morning light if possible"}
+
+photos:
+  crowd: "File:Sri Ranganatha Swamy Temple, Srirangam - vrtmrtn2k26 (23).jpg"
+  temple: "File:Ranganathaswamy Temple, Srirangam (49997987691).jpg"
+  hall: "File:Sri Ranganathaswamy Temple, dedicated to Vishnu, in Srirangam, near Tiruchirappali (71) (37512125811).jpg"
 
 claims:
   - {id: c1, status: fact, text: "At Srirangam, the northern gate called Paramapada Vasal is opened only once a year, on Vaikuntha Ekadashi.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://hindutone.com/temples/srirangam-ranganatha-temple-grandest-vaikuntha-ekadashi/"]}

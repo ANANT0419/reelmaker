@@ -15,11 +15,16 @@ description: |
   Have you read the Gita? 👇
 
 photos_wanted:
-  title: {q: "Bhagvat-geeta 1785 Wilkins title page", need: "the 1785 title page of Wilkins's Bhagvat-geeta"}
+  title: {q: "Bhagvat-geeta Dialogues of Kreeshna and Arjoon 1785", need: "the 1785 title page or a page of Wilkins's English Gita (printed book)"}
   manuscript: {q: "Bhagavad Gita manuscript Sanskrit", need: "an old Sanskrit manuscript page of the Bhagavad Gita"}
   varanasi: {q: "Varanasi ghats 19th century", need: "Benares/Varanasi ghats, ideally an old print or photo"}
   chariot: {q: "Krishna Arjuna chariot painting", need: "a painting of Krishna and Arjuna on the chariot (public domain)"}
-  london: {q: "London Strand 18th century print", need: "an 18th-century print of London (the Strand)"}
+  london: {q: "Somerset House Strand London engraving 18th century", need: "an 18th-century engraving or painting of London (the Strand or the Thames), public domain"}
+
+photos:
+  manuscript: "File:Bhagavad Gita Gudartha Deepika, Madhusudana Saraswati, 2.56–57, Sanskrit, Devanagari.jpg"
+  varanasi: "File:Edward Lear - Benares - Google Art Project.jpg"
+  chariot: "File:Subhadra, the half sister of Krishna, drives a chariot away from Dwarka with Arjuna and Krishna inside.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Wilkins's Bhagvat-Geeta (London, 1785), published by the East India Company, was the first work translated directly from Sanskrit into English.", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
