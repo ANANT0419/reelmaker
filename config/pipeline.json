@@ -11,6 +11,6 @@
  "watchdog_stale_hours": 3,
  "instagram_since": "2026-12-10T00:00:00Z",
  "_about_instagram": "Reels going public on/after instagram_since (UTC) also go to Instagram, at their slot time (reelmaker/instagram.py). null = Instagram off.",
- "research_new_batches": false,
- "_about_research": "false = the hourly tick finishes batches already in the ledger but researches no new ones (owner, Dec 10: 3 a day (owner Dec 10, after docs/15-growth.md); next batch decided after the algorithm study, docs/15-growth.md). buffer_min 4 = the watchdog warns when under a day of reels is left."
+ "research_new_batches": true,
+ "_about_research": "true = the hourly tick researches new batches when the buffer is low. Owner, Dec 10: on again; Indian temples only for now, per docs/15-growth.md (Strategy + section 5): 'Why…?' living traditions, then-vs-now old photos, hidden details, ~30% trend-pegged; 35–50 s; question titles. 3 a day."
 }
