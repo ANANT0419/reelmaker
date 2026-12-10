@@ -269,6 +269,7 @@ def instagram(cfg: dict, now: datetime) -> list[dict]:
         media = ((bd or {}).get("business_discovery") or {}).get("media", {}).get("data", [])
         if not media:
             out.append({"source": "instagram", "profile": user, "level": "error"}); continue
+        seen += len(media)
         med = statistics.median([m.get("like_count") or 0 for m in media]) or 1
         for m in media:
             if not m.get("timestamp") or _age_h(m["timestamp"], now) > IG_AGE_H:
@@ -370,7 +371,7 @@ def summary(r: dict) -> str:
                 bits.append(f"owner tip '{s['tip'][:50]}'" + (f" {s['link']}" if s.get("link") else ""))
         lines.append(f"  {t['state']:5} {t['name']}: " + "; ".join(bits))
     if r.get("instagram_errors"):
-        lines.append("  instagram errors: " + " | ".join(r["instagram_errors"][:5]))
+        lines.append("  instagram errors: " + " | ".join(dict.fromkeys(r["instagram_errors"]))[:900])
     if r.get("patterns"):
         lines.append("  patterns (IG hashtags spreading across 3+ watched tags): "
                      + ", ".join("#" + p["hashtag"] for p in r["patterns"][:8]))
