@@ -193,9 +193,18 @@ jobs:
         continue-on-error: true
         if: always() && runner.os == 'macOS'
         run: for d in work/*/img; do [ -d "$d" ] && mkdir -p ~/.reelmaker/"$d" && rsync -a "$d"/ ~/.reelmaker/"$d"/ || true; done
-      - uses: actions/upload-artifact@v4
+      # Optional copy of the videos (the master release and previews branch are the real routes). On the Mac a big
+      # batch (3 reels, ~90 MB) uploaded fine but the last call got ECONNRESET (render/temples4, Dec 10), which
+      # failed the run: so one retry, and a failed upload never fails the build.
+      - id: art
+        uses: actions/upload-artifact@v4
         if: always()
+        continue-on-error: true
         with: { name: "review-${{ github.run_number }}", path: "out/*/upload.mp4", retention-days: 14, if-no-files-found: ignore }
+      - if: always() && steps.art.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with: { name: "review-${{ github.run_number }}", path: "out/*/upload.mp4", retention-days: 14, if-no-files-found: ignore, overwrite: true }
       - name: commit review sheets
         if: always()
         run: |
