@@ -4,6 +4,7 @@ Problems it looks for:
   - the hourly Claude tick has not written status/tick.json for `watchdog_stale_hours` (config/pipeline.json)
   - render-check runs queued for over an hour (the owner's Mac is off or asleep; only when builder is mac)
   - produce (upload) runs that failed in the last 6 hours
+  - no GitHub `schedule` run for cron_stale_hours (default 3): GitHub cron has stopped firing
   - fewer reels scheduled on YouTube than buffer_min, with nothing building (the channel will run dry)
   - Instagram: a reel over 2 h past its slot and still not posted, a failed instagram run, or the
     60-day IG token within 10 days of expiring (status/ig_token.json)
@@ -93,6 +94,23 @@ def main() -> int:
             notes.append(line)
     except (OSError, ValueError, KeyError):
         problems.append("status/tick.json is missing or unreadable: the Claude tick is not reporting.")
+
+    # GitHub cron: trends (hourly) and watchdog (hourly) are scheduled, so a healthy repo has a `schedule`
+    # run every hour. None for cron_stale_hours = GitHub isn't firing them; the tick's reelmaker.clock
+    # dispatches them instead (docs/14-continuous.md), but the owner should know.
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if repo:
+        out = subprocess.run(["gh", "api", f"repos/{repo}/actions/runs?event=schedule&per_page=1"],
+                             capture_output=True, text=True)
+        if out.returncode == 0:
+            sr = json.loads(out.stdout).get("workflow_runs") or []
+            last = ts(sr[0]["created_at"]) if sr else None
+            hours = float(cfg.get("cron_stale_hours", 3))
+            if last is None or NOW - last > timedelta(hours=hours):
+                problems.append("GitHub's scheduled (cron) runs have stopped: none in "
+                                + (f"{(NOW - last).total_seconds() / 3600:.0f} h" if last else "the run history")
+                                + ". The hourly Claude tick covers them (python -m reelmaker.clock), so slots run "
+                                  "up to an hour late. Fix: docs/14-continuous.md, 'When GitHub cron stops'.")
 
     queued = [r for r in runs("render-check.yml", status="queued")
               if NOW - ts(r["created_at"]) > timedelta(hours=1)]

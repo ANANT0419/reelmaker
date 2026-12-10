@@ -6,6 +6,8 @@ name: trends
 on:
   schedule: [{cron: "23 * * * *"}]   # hourly at :53 IST (owner, Dec 10: trends every 45-60 min)
   workflow_dispatch:
+    inputs:
+      scheduled: {description: "act like the hourly cron run (set by reelmaker.clock)", type: boolean, default: false}
 permissions:
   contents: write
   issues: write
@@ -24,7 +26,7 @@ jobs:
           IG_API: ${{ vars.IG_API }}
         run: |
           yt=""; case "$(date -u +%H)" in 00|06|12|18) ;; *) yt="--no-youtube" ;; esac
-          [ "${{ github.event_name }}" = "workflow_dispatch" ] && yt=""
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scheduled }}" != "true" ] && yt=""
           python3 -m reelmaker.trends $yt | tee report.txt
           python3 -m reelmaker.trends publish "$GITHUB_REPOSITORY" || true
           R="repos/${GITHUB_REPOSITORY}"

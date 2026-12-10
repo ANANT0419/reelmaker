@@ -1,0 +1,128 @@
+"""Backstop for GitHub cron: the hourly Claude tick runs this so scheduled workflows run even when
+GitHub's `schedule` events don't fire (Dec 10: almost none ever fired on this repo; docs/14-continuous.md).
+
+For every workflow in .github/workflows with `schedule:` crons, it finds the latest cron time in the last
+LOOKBACK hours. If the workflow has no run (any event) created at or after that time, it dispatches it on
+main with `workflow_dispatch`. So a double run can't happen from the clock, and when GitHub cron works
+again the clock simply finds those runs and does nothing. Every one of these workflows is idempotent
+(watchdog, trends, stats, instagram slot check, produce fallback), so an overlap would be harmless anyway.
+
+Workflows whose dispatch has an input `scheduled` get scheduled=true, so they behave exactly like a
+cron run (produce: only if something is due; trends: its own YouTube hours).
+
+  python -m reelmaker.clock          dispatch what is due, print what it did
+  python -m reelmaker.clock --dry    only print
+
+Needs the gh CLI with a token that may dispatch workflows (GH_TOKEN, or the session's gh).
+"""
+import json
+import subprocess
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+REPO = "ANANT0419/reelmaker"
+LOOKBACK = timedelta(hours=3)     # older missed slots are not worth running late (the next one comes)
+SLACK = timedelta(minutes=2)      # a cron run is created a little after its time; never before
+SKIP = {"instagram-token.yml"}    # monthly; the watchdog warns about the token long before it expires
+
+
+def _field(spec: str, lo: int, hi: int) -> set[int]:
+    out: set[int] = set()
+    for part in spec.split(","):
+        rng, _, step = part.partition("/")
+        if rng == "*":
+            a, b = lo, hi
+        elif "-" in rng:
+            a, b = (int(x) for x in rng.split("-"))
+        else:
+            a = b = int(rng)
+            if step:
+                b = hi
+        out.update(range(a, b + 1, int(step or 1)))
+    return out
+
+
+def matches(cron: str, t: datetime) -> bool:
+    """Standard 5-field cron in UTC (GitHub's). Day-of-week 0 or 7 = Sunday."""
+    m, h, dom, mon, dow = cron.split()
+    dows = {d % 7 for d in _field(dow, 0, 7)}
+    day_ok_dom, day_ok_dow = t.day in _field(dom, 1, 31), (t.isoweekday() % 7) in dows
+    if dom != "*" and dow != "*":
+        day_ok = day_ok_dom or day_ok_dow
+    else:
+        day_ok = day_ok_dom and day_ok_dow
+    return t.minute in _field(m, 0, 59) and t.hour in _field(h, 0, 23) and t.month in _field(mon, 1, 12) and day_ok
+
+
+def last_fire(crons: list[str], now: datetime) -> datetime | None:
+    t = now.replace(second=0, microsecond=0)
+    end = now - LOOKBACK
+    while t >= end:
+        if any(matches(c, t) for c in crons):
+            return t
+        t -= timedelta(minutes=1)
+    return None
+
+
+def workflows() -> list[tuple[str, list[str], bool]]:
+    """(file name, crons, dispatch takes a 'scheduled' input)"""
+    out = []
+    for f in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
+        d = yaml.safe_load(f.read_text())
+        on = d.get(True) or d.get("on") or {}
+        if not isinstance(on, dict) or "workflow_dispatch" not in on or f.name in SKIP:
+            continue
+        crons = [c["cron"] for c in on.get("schedule") or []]
+        if crons:
+            inputs = (on.get("workflow_dispatch") or {}).get("inputs") or {}
+            out.append((f.name, crons, "scheduled" in inputs))
+    return out
+
+
+def gh(*args: str) -> subprocess.CompletedProcess:
+    return subprocess.run(["gh", "api", *args], capture_output=True, text=True)
+
+
+def latest_run(wf: str) -> datetime | None:
+    r = gh(f"repos/{REPO}/actions/workflows/{wf}/runs?per_page=1")
+    if r.returncode:
+        raise RuntimeError(f"could not read {wf} runs: {r.stderr.strip()[:200]}")
+    runs = json.loads(r.stdout).get("workflow_runs") or []
+    return datetime.fromisoformat(runs[0]["created_at"].replace("Z", "+00:00")) if runs else None
+
+
+def main(argv: list[str]) -> int:
+    dry = "--dry" in argv
+    now = datetime.now(timezone.utc)
+    bad = 0
+    for wf, crons, takes_flag in workflows():
+        due = last_fire(crons, now)
+        if due is None:
+            print(f"{wf}: no slot in the last {LOOKBACK}")
+            continue
+        try:
+            last = latest_run(wf)
+        except RuntimeError as e:
+            print(e); bad += 1
+            continue
+        if last and last >= due - SLACK:
+            print(f"{wf}: slot {due:%H:%M}Z covered (run {last:%H:%M}Z)")
+            continue
+        args = [f"repos/{REPO}/actions/workflows/{wf}/dispatches", "-f", "ref=main"]
+        if takes_flag:
+            args += ["-f", "inputs[scheduled]=true"]
+        if dry:
+            print(f"{wf}: slot {due:%H:%M}Z missed -> would dispatch")
+            continue
+        r = gh("-X", "POST", *args)
+        print(f"{wf}: slot {due:%H:%M}Z missed -> " + ("dispatched" if r.returncode == 0 else f"dispatch FAILED: {r.stderr.strip()[:200]}"))
+        bad += r.returncode != 0
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

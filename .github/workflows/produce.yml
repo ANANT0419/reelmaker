@@ -24,6 +24,10 @@ on:
         description: "upload after rendering"
         type: boolean
         default: true
+      scheduled:
+        description: "act like the 2-hourly cron run (reelmaker.clock sets it when GitHub cron misses)"
+        type: boolean
+        default: false
 
 concurrency: { group: produce, cancel-in-progress: false }
 permissions: { contents: write, actions: write }
@@ -42,7 +46,7 @@ jobs:
         env:
           HAS_SECRETS: ${{ secrets.YT_REFRESH_TOKEN != '' || secrets.IG_TOKEN != '' }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scheduled }}" != "true" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ "$HAS_SECRETS" != "true" ]; then echo "No upload secrets yet: skipping."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           python3 -m reelmaker.posting list
           due=$(python3 -m reelmaker.posting next)
