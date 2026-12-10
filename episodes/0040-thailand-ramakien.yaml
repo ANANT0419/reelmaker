@@ -71,5 +71,5 @@ shots:
     claims: [c3]
     template: end_question
     image: murals
-    top: {kicker: "DID YOU KNOW", head: "THAILAND'S RAMAYANA?", color: sacred}
+    top: {kicker: "DID YOU KNOW", head: "THE RAMAKIEN?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

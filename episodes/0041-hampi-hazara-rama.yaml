@@ -1,7 +1,7 @@
 # Episode 0041: Hampi's Hazara Rama temple, the Vijayanagara kings' chapel covered in the Ramayana, in the land tradition calls Kishkindha (trend special: Ramayana in stone, 4/4)
 id: "0041"
 slug: hampi-hazara-rama
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md)
 upload_title: "The Temple of a Thousand Ramas at Hampi"
 voice: am_michael
@@ -33,7 +33,7 @@ claims:
   - {id: c3, status: fact, text: "It was the royal family's own temple (ceremonial/private temple of the Vijayanagara kings), in the royal centre of Hampi.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
   - {id: c4, status: fact, text: "Its walls carry panels of the Ramayana; the outer walls show festival processions in parallel bands: elephants, horses, soldiers, dancers and musicians.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://karnatakatourism.org/en/attractions/hazara-rama-temple"]}
   - {id: c5, status: tradition, text: "Local tradition identifies the area around Hampi and Anegundi with Kishkindha, the monkey kingdom of the Ramayana (scholars disagree).", sources: ["https://en.wikipedia.org/wiki/Kishkindha", "https://www.deccanherald.com/features/journeying-through-the-lands-of-ramayana-1001425.html"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat)
 
 shots:
   - id: hook

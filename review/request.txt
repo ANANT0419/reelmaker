@@ -1,6 +1,5 @@
 # episodes to build on render/* branches (one per line)
-# trend special: Ramayana in stone (Dec 10): 0040, 0041 build; 0038 temple + 0039 sita re-scout
+# trend special: Ramayana in stone (Dec 10): build 0038, 0039 (photos complete), rebuild 0040 (end title wrapped); 0041 ready
 0038-angkor-ramayana
 0039-prambanan-ramayana
 0040-thailand-ramakien
-0041-hampi-hazara-rama
