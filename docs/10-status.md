@@ -6,7 +6,7 @@ Read this first in a new session (chats are split by job: `docs/13-chats.md`), t
 - Uses the control room dashboard on a laptop (it also works on a phone).
 - Wants the pipeline running 24/7, every day (`docs/14-continuous.md`). Uploads go public in fixed slots, 4 morning + 4 evening IST, 75 min apart, keeping 10–15 scheduled ahead (owner, Dec 10); the owner reviews after publishing. If YouTube keeps them private (unaudited API project), the upload log says so and the owner publishes by hand.
 - Wants 5–7 Shorts a day eventually, posted when ready, spaced out (no bursts). Quality first.
-- Instagram: later, on a separate account.
+- Instagram (Dec 10, Instagram chat): built; every reel uploaded from Dec 10 also posts to Instagram at its YouTube slot (`instagram.yml`, `docs/15-instagram-setup.md`). **Waiting for the owner** to connect the separate account and add secret `IG_TOKEN` (steps in docs/15); then one test post with the owner. Masters are kept until Instagram has posted. Dashboard: `posting.DEFAULTS` platforms now include instagram; settings files that say only youtube skip it.
 
 ## Where things are
 | | |

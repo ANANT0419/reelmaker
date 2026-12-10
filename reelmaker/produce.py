@@ -140,8 +140,18 @@ if __name__ == "__main__":
         if not s["platforms"]:
             print("no platforms selected for this episode; nothing to upload")
             sys.exit(0)
-        run("reelmaker.upload", str(path), *[f"--{p}" for p in s["platforms"]], "--privacy", a.privacy or s["privacy"])
+        # Instagram has no scheduling: reelmaker/instagram.py posts it when the YouTube slot comes up.
+        # The master stays until then (cleanup waits for every platform).
+        if "youtube" not in s["platforms"]:
+            print("YouTube not selected; Instagram posts at its own time (reelmaker/instagram.py)")
+        else:
+            run("reelmaker.upload", str(path), "--youtube", "--privacy", a.privacy or s["privacy"])
         log = ROOT / "episodes" / "uploads" / f"{ep['id']}.json"
+        if "youtube" not in s["platforms"]:
+            log.parent.mkdir(exist_ok=True)
+            d = json.loads(log.read_text()) if log.exists() else {}
+            d.setdefault("instagram_at", __import__("time").time())   # post to Instagram from now on
+            log.write_text(json.dumps(d, indent=1))
         if not log.exists() or not json.loads(log.read_text()):
             print("nothing was uploaded (no secrets?); the episode stays in the queue")
             sys.exit(0)

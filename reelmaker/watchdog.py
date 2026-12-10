@@ -5,6 +5,8 @@ Problems it looks for:
   - render-check runs queued for over an hour (the owner's Mac is off or asleep)
   - produce (upload) runs that failed in the last 6 hours
   - fewer reels scheduled on YouTube than buffer_min, with nothing building (the channel will run dry)
+  - Instagram: a reel over 2 h past its slot and still not posted, a failed instagram run, or the
+    60-day IG token within 10 days of expiring (status/ig_token.json)
 
 Prints a plain report; exits 1 if there is a problem. Needs GH_TOKEN and GITHUB_REPOSITORY for the run checks.
 """
@@ -36,6 +38,38 @@ def runs(workflow: str, **params) -> list[dict]:
         print(f"(could not read {workflow} runs: {out.stderr.strip()[:200]})")
         return []
     return json.loads(out.stdout).get("workflow_runs", [])
+
+
+def instagram_checks(problems: list, notes: list) -> None:
+    from reelmaker import instagram
+    if not posting.config().get("instagram_since"):
+        return
+    if os.environ.get("HAS_IG") == "false":
+        w = instagram.waiting()
+        if w:
+            problems.append(f"{len(w)} reel(s) wait for Instagram but the IG_TOKEN secret is not set "
+                            "(docs/15-instagram-setup.md).")
+        return
+    late = [eid for eid, t in instagram.due() if NOW - t > instagram.LATE]
+    if late:
+        problems.append(f"Instagram is behind: {' '.join(late)} passed their slot over 2 h ago and are not posted. "
+                        "See the latest 'instagram' run in the Actions tab.")
+    failed = [r for r in runs("instagram.yml", status="failure") if NOW - ts(r["created_at"]) < timedelta(hours=6)]
+    if failed:
+        problems.append(f"{len(failed)} Instagram run(s) failed in the last 6 h: " +
+                        " ".join(r["html_url"] for r in failed[:3]))
+    try:
+        st = json.loads(instagram.TOKEN_STATUS.read_text())
+        left = ts(st["expires"]) - NOW
+        if left < timedelta(days=10):
+            problems.append(f"The Instagram token expires in {max(left.days, 0)} days ({st['expires'][:10]}). "
+                            "Renew it: Actions → instagram-token → Run workflow (needs SECRETS_PAT), or make a new "
+                            "token (docs/15-instagram-setup.md steps 4-5).")
+        else:
+            notes.append(f"Instagram token good for {left.days} more days")
+    except (OSError, ValueError, KeyError):
+        pass
+    notes.append(f"{len(instagram.waiting())} reel(s) waiting for their Instagram slot")
 
 
 def main() -> int:
@@ -74,6 +108,8 @@ def main() -> int:
     building = runs("render-check.yml", status="in_progress") + runs("render-check.yml", status="queued")
     if ahead + ready < cfg["buffer_min"] and not building and not cfg.get("paused"):
         problems.append(f"Only {ahead + ready} reels queued (want {cfg['buffer_min']}+) and nothing is building.")
+
+    instagram_checks(problems, notes)
 
     print("PROBLEMS:" if problems else "All healthy.")
     for p in problems:

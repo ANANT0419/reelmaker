@@ -2,11 +2,13 @@
 
 Secrets come from environment variables (GitHub Actions secrets in automation):
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN      YouTube Data API v3 (OAuth, "TVs and Limited Input" client)
-  IG_USER_ID, IG_TOKEN [, IG_API]                       Instagram Graph API (professional account)
+  IG_TOKEN [, IG_USER_ID, IG_API]                       Instagram API with Instagram Login (docs/15-instagram-setup.md)
 
 Commands:
   python -m reelmaker.upload auth-youtube               one-time device-code login, prints YT_REFRESH_TOKEN
   python -m reelmaker.upload refresh-instagram          extends the 60-day IG token, prints the new one
+                                                        (or writes it to $IG_TOKEN_OUT, as the workflow does)
+  python -m reelmaker.upload check-instagram            does IG_TOKEN still work? (prints the @handle)
   python -m reelmaker.upload schedule ID [ID ...]        already-uploaded private videos: give them the next free slots
   python -m reelmaker.upload EPISODE.yaml [--youtube] [--instagram] [--privacy private|unlisted|public]
 
@@ -27,9 +29,10 @@ from reelmaker import posting
 
 ROOT = Path(__file__).resolve().parent.parent
 YT_SCOPE = "https://www.googleapis.com/auth/youtube"   # device-flow alternative to the OAuth Playground route in docs/07
-# graph.facebook.com (Facebook Login for Business, IG account linked to a Page) documents resumable Reels uploads;
-# graph.instagram.com (Instagram Login) may need it set: IG_API=https://graph.instagram.com/v21.0
-IG_API = os.environ.get("IG_API", "https://graph.facebook.com/v21.0")
+# Instagram API with Instagram Login (owner setup: docs/15-instagram-setup.md; no Facebook Page). v21.0 expires
+# Jan 2027 (Meta changelog), v24.0 runs to Feb 2028. IG_API=https://graph.facebook.com/v24.0 for a Facebook Login token.
+IG_API = (os.environ.get("IG_API") or "https://graph.instagram.com/v24.0").rstrip("/")
+IG_VER = IG_API.rsplit("/", 1)[-1]
 
 
 def env(name: str) -> str:
@@ -57,7 +60,29 @@ def texts(ep: dict) -> dict:
         body = (cap + "\n\n" + " ".join(tags)).strip()
     return {"yt_title": (title + " #Shorts")[:100],
             "yt_desc": (body + "\n\n" + credits)[:4900],
-            "ig_caption": (body + "\n\nPhoto credits and sources: see the YouTube version or ask in the comments.")[:2150]}
+            "ig_caption": ig_caption(body, credits)}
+
+
+def ig_caption(body: str, credits: str) -> str:
+    """Instagram-native caption (ig-caption skill): the text, a short credits line (CC BY-SA needs the
+    authors named), then three hashtags on their own line. No #Shorts, no "see YouTube"."""
+    tags = [t for t in re.findall(r"#\w+", body) if t.lower() not in ("#shorts", "#short", "#youtubeshorts")][:3]
+    text = re.sub(r"(?m)^\s*(#\w+\s*)+$", "", body).strip()
+    text = text.replace("\u2014", ",").replace("\u2013", "-")   # no em dashes (ig-human)
+    by: dict[str, list[str]] = {}
+    for m in re.finditer(r"^- .+? by (.+?), ([^,:]+?): https?://(?:commons\.)?(\w+)", credits, re.M):
+        author, lic, site = m.group(1).strip(), m.group(2).strip(), m.group(3)
+        src = {"wikimedia": "Wikimedia Commons", "unsplash": "Unsplash"}.get(site, site.capitalize())
+        author = re.sub(r"\s*\(.*?\)|[\u2600-\u27ff]", "", author).strip()
+        key = f"{src}, {lic}" if "unsplash" not in lic.lower() else src
+        if author not in by.setdefault(key, []):
+            by[key].append(author)
+    parts = [f"{', '.join(a)} ({k})" for k, a in by.items()]
+    if "Sentinel-2" in credits:
+        parts.append("map: Sentinel-2 cloudless by EOX (Copernicus data, CC BY 4.0)")
+    cred = ("Photos: " + "; ".join(parts) + ". Music: original.") if parts else ""
+    out = "\n\n".join(x for x in (text, cred, " ".join(tags)) if x)
+    return out[:2200]
 
 
 # ---------- YouTube ----------
@@ -131,6 +156,19 @@ def yt_upload(video: Path, title: str, desc: str, tags: list[str], privacy: str,
 
 
 # ---------- Instagram ----------
+def ig_user_id() -> str:
+    """IG_USER_ID if set, else looked up from the token (so the owner only stores IG_TOKEN)."""
+    if os.environ.get("IG_USER_ID"):
+        return os.environ["IG_USER_ID"]
+    r = requests.get(f"{IG_API}/me", timeout=30, params={"fields": "user_id,username", "access_token": env("IG_TOKEN")}).json()
+    r = (r.get("data") or [r])[0] if isinstance(r.get("data"), list) else r
+    uid = r.get("user_id") or r.get("id")
+    if not uid:
+        sys.exit(f"Instagram: could not read the account from the token: {r.get('error', r)}")
+    print(f"Instagram account: @{r.get('username', '?')}")
+    return str(uid)
+
+
 def ig_refresh() -> None:
     if "graph.instagram.com" in IG_API:     # Instagram Login token
         r = requests.get("https://graph.instagram.com/refresh_access_token", timeout=30,
@@ -141,19 +179,26 @@ def ig_refresh() -> None:
             "fb_exchange_token": env("IG_TOKEN")}).json()
     if "access_token" not in r:
         sys.exit(f"refresh failed: {r}")
-    print(f"new IG_TOKEN, valid {r.get('expires_in', 0) // 86400} days (store it as a secret):")
-    print(r["access_token"])
+    days = r.get("expires_in", 0) // 86400
+    out = os.environ.get("IG_TOKEN_OUT")     # workflow: write to a file, never to the log
+    if out:
+        Path(out).write_text(r["access_token"])
+        print(f"new IG_TOKEN written, valid {days} days")
+    else:
+        print(f"new IG_TOKEN, valid {days} days (store it as a secret):")
+        print(r["access_token"])
 
 
 def ig_upload(video: Path, caption: str) -> str:
-    uid, tok = env("IG_USER_ID"), env("IG_TOKEN")
+    tok = env("IG_TOKEN")
+    uid = ig_user_id()
     # 1) container with resumable upload: no public URL needed for the video
     c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data={
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
         "share_to_feed": "true", "access_token": tok}).json()
     if "id" not in c:
         sys.exit(f"Instagram container failed: {c}")
-    cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v21.0/{c['id']}"
+    cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{IG_VER}/{c['id']}"
     # 2) send the bytes
     data = video.read_bytes()
     u = requests.post(uri, data=data, timeout=1800, headers={
@@ -252,6 +297,8 @@ def main() -> None:
         return yt_auth()
     if len(sys.argv) > 1 and sys.argv[1] == "refresh-instagram":
         return ig_refresh()
+    if len(sys.argv) > 1 and sys.argv[1] == "check-instagram":
+        ig_user_id(); print("Instagram token works"); return None
     if len(sys.argv) > 1 and sys.argv[1] == "schedule":
         return yt_schedule(sys.argv[2:])
     ap = argparse.ArgumentParser()
@@ -272,7 +319,7 @@ def main() -> None:
     have = lambda *names: all(os.environ.get(n) for n in names)
     if a.youtube and not have("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
         print("YouTube: skipped (secrets not set)"); a.youtube = False
-    if a.instagram and not have("IG_USER_ID", "IG_TOKEN"):
+    if a.instagram and not have("IG_TOKEN"):
         print("Instagram: skipped (secrets not set)"); a.instagram = False
     if a.youtube and "youtube" not in log:
         tags = posting.load(ep["id"]).get("hashtags") or ep.get("hashtags", [])

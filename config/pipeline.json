@@ -4,5 +4,7 @@
  "buffer_min": 10,
  "buffer_max": 15,
  "paused": false,
- "watchdog_stale_hours": 3
+ "watchdog_stale_hours": 3,
+ "instagram_since": "2026-12-10T00:00:00Z",
+ "_about_instagram": "Reels going public on/after instagram_since (UTC) also go to Instagram, at their slot time (reelmaker/instagram.py). null = Instagram off."
 }

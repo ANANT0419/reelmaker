@@ -1,4 +1,4 @@
-"""After a reel is on YouTube, delete what we no longer need for it (owner, Dec 9: be efficient).
+"""After a reel is on every platform in its settings (YouTube and, if chosen, Instagram), delete what we no longer need for it (owner, Dec 9: be efficient).
 
 Deleted:  the master release (master-<id>, the full video), review/<id>/ (sheets, frames, photo candidates).
 Kept:     the episode YAML (the script and sources, small; lets us rebuild if ever needed),
@@ -21,9 +21,20 @@ def posted() -> list[str]:
     return sorted(json.loads(f.read_text())) if f.exists() else []
 
 
+def waiting_for(eid: str) -> list[str]:
+    """Platforms in the reel's settings that have not posted it yet (episodes/uploads/<id>.json)."""
+    from reelmaker import posting
+    log = posting.upload_log(eid)
+    return [p for p in posting.platforms_for(eid, log) if p not in log]
+
+
 def clean(eid: str) -> None:
     if eid not in posted():
         print(f"cleanup: {eid} is not posted yet; keeping everything")
+        return
+    left = waiting_for(eid)
+    if left:
+        print(f"cleanup: {eid} still waits for {', '.join(left)}; keeping the master")
         return
     r = subprocess.run(["gh", "release", "delete", f"master-{eid}", "--yes", "--cleanup-tag"],
                        cwd=ROOT, capture_output=True, text=True)
