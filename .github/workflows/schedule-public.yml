@@ -1,11 +1,11 @@
-# Give already-uploaded private YouTube videos a public time, 45 min apart (reelmaker/upload.py schedule).
+# Give already-uploaded private YouTube videos the next free public slots (posting.SLOTS_IST) (reelmaker/upload.py schedule).
 # New uploads get one automatically; this is for reels posted before that, or ones YouTube left unscheduled.
 name: schedule-public
 on:
   workflow_dispatch:
     inputs:
       episodes: {description: "episode ids, space separated (e.g. 0012 0013)", required: true}
-      action: {description: "schedule (go public 45 min apart) or unschedule (stay private)", required: false, default: schedule}
+      action: {description: "schedule (next free slots) or unschedule (stay private)", required: false, default: schedule}
 permissions:
   contents: write
 concurrency: {group: produce, cancel-in-progress: false}
