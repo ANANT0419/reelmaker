@@ -30,7 +30,7 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
   const page = await ctx.newPage();
   const errors = [];
   page.on("pageerror", e => errors.push(String(e)));
-  page.on("console", m => { if (m.type() === "error" && !/i\.ytimg\.com|404/.test(m.text())) errors.push(m.text()); });
+  page.on("console", m => { if (m.type() === "error" && !/i\.ytimg\.com|404|403/.test(m.text())) errors.push(m.text()); });
   if (clock) await page.clock.install({time: new Date(clock)});
   await page.addInitScript(([repo, token]) => { if (token) { localStorage.setItem("rm.repo", repo); localStorage.setItem("rm.token", token); } }, [REPO, token]);
   await page.route("https://i.ytimg.com/**", async route => {        // thumbnails: the small local copies, else 404 (like a private video)
@@ -47,6 +47,7 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
     const json = (o, s = 200) => route.fulfill({status: s, body: JSON.stringify(o), contentType: "application/json"});
     if (p === "") return json({full_name: REPO});
     if (p === "/actions/runs") return json({workflow_runs: st.runs});
+    if (p === "/issues" && st.issuesForbidden) return json({message: "Resource not accessible by personal access token"}, 403);
     if (p === "/issues") { const lbl = u.searchParams.get("labels"); return json(st.issues.filter(i => !lbl || (i.labels||[]).some(l => l.name === lbl))); }
     if (p === "/branches") return json(st.branches);
     let m;
@@ -146,6 +147,15 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   check(hr && JSON.parse(hr.text).approved === true, "release writes approved:true");
   check(!s.st.writes.some(x => /^episodes\/\d{4}-.*\.yaml$/.test(x.path)), "never writes episode YAML");
   await shot(s.page, "s-queue-hold.png", "#queue");
+  check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
+  await s.ctx.close();
+
+  console.log("4b. key without Issues permission: alerts come from status/watchdog.json");
+  s = await scenario(browser, "noissues", {clock: DEC9, mutate: st => { dec9(st); st.issuesForbidden = true;
+    st.files["status/watchdog.json"] = JSON.stringify({ok: false, problems: ["1 build(s) waiting over an hour for the Mac: it is probably off or asleep."], issue: "https://github.com/x/issues/7"}); }});
+  await ready(s.page);
+  check(await s.page.locator("#h-dog.bad").count() === 1 && /waiting over an hour/.test(await s.page.textContent("#h-dog")), "watchdog alert shown from the status file");
+  await shot(s.page, "s-watchdog-from-file.png", "#health");
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 

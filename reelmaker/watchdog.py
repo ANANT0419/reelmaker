@@ -119,5 +119,38 @@ def main() -> int:
     return 1 if problems else 0
 
 
+def publish(code: str, issue: str, report: str = "report.txt", dry: bool = False) -> None:
+    """Keep status/watchdog.json ({ok, problems, issue}) on main for the control room dashboard, whose key may
+    not read issues. Written through the contents API only when the state changes, so no hourly commits."""
+    import base64
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    probs = [l[3:].strip() for l in Path(report).read_text().splitlines() if l.startswith(" - ")]
+    new = {"ok": code == "0", "problems": probs, "issue": issue or None}
+    path = f"repos/{repo}/contents/status/watchdog.json"
+    got = subprocess.run(["gh", "api", path + "?ref=main"], capture_output=True, text=True)
+    sha, old = "", None
+    if got.returncode == 0:
+        cur = json.loads(got.stdout)
+        sha = cur.get("sha", "")
+        try:
+            old = json.loads(base64.b64decode(cur["content"]))
+        except (KeyError, ValueError):
+            old = None
+    if old == new:
+        print("status/watchdog.json unchanged")
+        return
+    body = json.dumps(new, indent=1) + "\n"
+    args = ["gh", "api", "-X", "PUT", path, "-f", f"message=watchdog: {'healthy' if new['ok'] else 'needs attention'}",
+            "-f", "content=" + base64.b64encode(body.encode()).decode(), "-f", "branch=main"] + (["-f", f"sha={sha}"] if sha else [])
+    if dry:
+        print("would write:", body)
+        return
+    out = subprocess.run(args, capture_output=True, text=True)
+    print("status/watchdog.json written" if out.returncode == 0 else f"could not write status/watchdog.json: {out.stderr[:200]}")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["publish"]:
+        publish(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "", dry="--dry" in sys.argv)
+        sys.exit(0)
     sys.exit(main())

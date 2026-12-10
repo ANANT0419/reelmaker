@@ -30,7 +30,7 @@ It never writes episode YAML. Every write re-reads the file and sends its sha; i
 - `VERSION` in the page: the page reads `studio/index.html` from the repo once per load and shows a banner if the repo's copy is newer than the hosted one (i.e. someone forgot the copy step).
 
 ## Key (fine-grained token)
-github.com → Settings → Developer settings → Fine-grained tokens → the reelmaker key (or a new one): Only select repositories → `reelmaker`; permissions **Contents: Read and write**, **Actions: Read**, **Issues: Read**. Existing keys from the old Studio are picked up automatically (same address); add **Issues: Read** to them (edit the token, no need to make a new one) so the watchdog card can see alerts. Expiry: when it expires the page says so and shows the connect screen.
+github.com → Settings → Developer settings → Fine-grained tokens → the reelmaker key (or a new one): Only select repositories → `reelmaker`; permissions **Contents: Read and write**, **Actions: Read**. **Issues: Read** is optional: without it the watchdog card reads `status/watchdog.json`, which the hourly watchdog rewrites whenever its verdict changes. Keys saved by the old Studio are picked up automatically (same address). Expiry: when it expires the page says so and shows the connect screen.
 
 ## Safety
 - Strict content policy: scripts only inline + js-yaml 4.1.0 from cdnjs (pinned, integrity hash); network only `api.github.com`; images only `i.ytimg.com` (YouTube thumbnails, no key sent). No referrer.

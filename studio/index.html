@@ -283,7 +283,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
     <ol>
       <li>github.com → Settings → Developer settings → Fine-grained tokens → Generate new token.</li>
       <li>Only select repositories → the reelmaker repo.</li>
-      <li>Permissions: <code>Contents: Read and write</code>, <code>Actions: Read</code>, <code>Issues: Read</code>.</li>
+      <li>Permissions: <code>Contents: Read and write</code> and <code>Actions: Read</code> (<code>Issues: Read</code> is optional).</li>
     </ol>
   </section>
 
@@ -365,7 +365,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <script>
 "use strict";
 // ---------------------------------------------------------------- config
-const VERSION = "2026.12.10-1";      // bump on every change; the page warns when the repo has a newer one
+const VERSION = "2026.12.10-2";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
 const REFRESH_MS = 60_000;
 const TZ = "Asia/Kolkata";
@@ -550,13 +550,14 @@ async function load(){
   $("#refresh").classList.add("spin");
   try {
     const soft = p => p.catch(e => { if (e.kind === "auth" || e.kind === "network" || e.kind === "rate") throw e; return {__err: e}; });
-    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, issues, branches] = await Promise.all([
+    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, issues, branches, wdog] = await Promise.all([
       listDir("episodes"), listDir("episodes/uploads"), listDir("episodes/settings"),
       soft(readFile("status/tick.json")), soft(readFile("config/pipeline.json")), soft(readFile("episodes/published.json")),
       soft(readFile("docs/14-continuous.md")), soft(readFile("topics/requests.yaml")),
       soft(gh(R(`/actions/runs?per_page=80`))),
       soft(gh(R(`/issues?labels=watchdog&state=all&per_page=5`))),
       soft(gh(R(`/branches?per_page=100`))),
+      soft(readFile("status/watchdog.json")),
     ]);
     const epFiles = epDir.filter(f => /^\d{4}-[a-z0-9-]+\.yaml$/.test(f.name));
     const [eps, ups, sets] = await Promise.all([
@@ -578,6 +579,7 @@ async function load(){
       runs: runs && !runs.__err ? runs.workflow_runs || [] : null, runsErr: runs && runs.__err,
       issues: Array.isArray(issues) ? issues.filter(i => !i.pull_request) : null, issuesErr: issues && issues.__err,
       branches: Array.isArray(branches) ? branches.map(b => b.name) : [],
+      wdog: j(wdog, null),
     };
     if (!draft.cfg) draft.cfg = cloneCfg(D.cfg);
     lastLoad = now(); loadError = null;
@@ -709,10 +711,16 @@ function health(){
   if (D.cfg.paused) { out.up.level = "warn"; out.up.st = "paused"; }
   out.up.bars = upBars;
   // watchdog
-  if (D.issues == null) out.dog = {level:"warn", st:"unknown", v:"Can't see issues", sub: "The key needs Issues: Read to show watchdog alerts."};
+  const lastWd = M.watchdogRuns[0];
+  if (D.issues == null && D.wdog) {          // key without Issues permission: the watchdog's own status file
+    const w = D.wdog, checked = lastWd ? "Checked " + ago(ts(lastWd.created_at)) : "";
+    out.dog = w.ok ? {level:"ok", st:"quiet", v:"No alerts", sub: checked || "Healthy at the last check"}
+      : {level:"bad", st:"alert", v:"Needs attention", sub:[String((w.problems||[])[0] || "See the watchdog issue.").slice(0,160), " ", w.issue ? ext(w.issue, "open issue") : ""]};
+  }
+  else if (D.issues == null) out.dog = lastWd ? {level:"idle", st:"no detail", v:"Ran " + ago(ts(lastWd.created_at)), sub:"Alert details appear after the watchdog's next check."}
+    : {level:"warn", st:"unknown", v:"No watchdog yet", sub:"The hourly watchdog hasn't run."};
   else {
     const open = D.issues.find(i => i.state === "open");
-    const lastWd = M.watchdogRuns[0];
     if (open) out.dog = {level:"bad", st:"alert", v:"Needs attention", sub:[firstLine(open.body), " ", ext(open.html_url, "open issue")]};
     else { const closed = D.issues.find(i => i.state === "closed");
       out.dog = {level:"ok", st:"quiet", v:"No alerts", sub:(lastWd ? "Checked " + ago(ts(lastWd.created_at)) : "Not run yet") + (closed ? " · last alert closed " + daylabel(ts(closed.closed_at)) : "")}; }
