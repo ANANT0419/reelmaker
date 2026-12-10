@@ -78,5 +78,5 @@ shots:
     claims: [c1]
     template: end_question
     image: gate
-    top: {kicker: "HAVE YOU", head: "WALKED THROUGH IT?", color: sacred}
+    top: {kicker: "HAVE YOU", head: "BEEN THROUGH IT?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

@@ -1,4 +1,5 @@
 # episodes to build on render/* branches (one per line)
-# trend special: Vaikuntha Ekadashi: rebuild 0043, 0045 (subject_words numbers quoted)
+# Vaikuntha: rebuild 0043, 0045 (subject_words fix), 0044 (end title wrapped)
 0043-srirangam-rajagopuram
+0044-paramapada-vasal
 0045-gita-1785
