@@ -175,6 +175,8 @@ def loop_alive() -> bool:
         for run in json.loads(r.stdout).get("workflow_runs") or []:
             if str(run["id"]) == me:
                 continue
+            if run.get("name") == "clock (hand-over)":   # its loop job starts right after its check job
+                return True
             j = gh(f"repos/{REPO}/actions/runs/{run['id']}/jobs")
             if j.returncode == 0 and any(x["name"] in ("loop", "tick") and x["status"] in ("in_progress", "queued", "waiting", "pending")
                                          for x in json.loads(j.stdout).get("jobs") or []):
