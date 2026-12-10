@@ -16,10 +16,15 @@ description: |
 
 photos_wanted:
   stones: {q: "Stonehenge", need: "Stonehenge, the stone circle, wide"}
-  sunset: {q: "Stonehenge winter solstice sunset", need: "the sun setting through the Stonehenge stones (winter)"}
+  sunset: {q: "Stonehenge sunset silhouette", need: "the sun setting behind or through the Stonehenge stones, large (2000 px or more)"}
   summer: {q: "Stonehenge summer solstice sunrise", need: "a summer-solstice sunrise crowd at Stonehenge"}
   durrington: {q: "Durrington Walls", need: "Durrington Walls henge (or its excavation)"}
-  pig: {q: "Neolithic pig bones Durrington", need: "pig bones from Durrington Walls, or a domestic pig"}
+  pig: {q: "domestic pig Sus scrofa domesticus", need: "a photo of a domestic pig (a real animal, not art)"}
+
+photos:
+  stones: "File:Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 02.JPG"
+  summer: "File:Stonehenge, sunrise June 21 2019.jpg"
+  durrington: "File:Southern Wall of Durrington Walls.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Stonehenge is aligned towards the summer-solstice sunrise and the winter-solstice sunset; at midwinter the setting sun lines up with the stone circle and the Avenue.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Stonehenge"]}

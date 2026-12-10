@@ -21,6 +21,13 @@ photos_wanted:
   spiral: {q: "Newgrange triple spiral", need: "the carved spirals (entrance stone or triple spiral)"}
   pyramids: {q: "Giza pyramids", need: "the Giza pyramids, for the comparison"}
 
+photos:
+  mound: "File:Newgrange 029.jpg"
+  entrance: "File:Entrance to Newgrange passage tomb.jpg"
+  passage: "File:Passage leading towards chamber of Newgrange passage tomb in Ireland.jpg"
+  spiral: "File:Newgrange Triple Spiral.jpg"
+  pyramids: "File:All Gizah Pyramids.jpg"
+
 claims:
   - {id: c1, status: estimate, text: "Newgrange was built around 3200 BC (estimates c. 3200–3100 BC), older than Stonehenge and the Great Pyramids of Giza.", sources: ["https://www.newgrange.com/", "https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-and-knowth/"]}
   - {id: c2, status: fact, text: "At sunrise on the winter-solstice mornings (18–22 December), sunlight enters through a roof-box above the entrance, travels up to 19 m along the passage and lights the chamber.", sources: ["https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-and-knowth/", "https://en.wikipedia.org/wiki/Newgrange"]}

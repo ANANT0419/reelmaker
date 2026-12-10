@@ -20,6 +20,12 @@ photos_wanted:
   fort: {q: "Chankillo fortress", need: "the Chankillo hilltop fort"}
   desert: {q: "Casma valley desert Peru", need: "the Casma valley desert landscape"}
 
+photos:
+  towers: "File:Las trece torres del observatorio astronómico de Chanquillo.jpg"
+  close: "File:Observatorio Solar - Chankillo 5.jpg"
+  fort: "File:Fortaleza Chankillo 09.jpg"
+  desert: "File:Cerámica Observatorio Solar Chankillo 15.jpg"
+
 claims:
   - {id: c1, status: fact, text: "Chankillo, in Peru's Casma valley, has thirteen stone towers in a row along a ridge.", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://en.wikipedia.org/wiki/Chanquillo"]}
   - {id: c2, status: fact, text: "Travellers noticed the towers since at least the 19th century; their purpose as a solar observatory was shown in 2007 (Ghezzi and Ruggles, Science).", sources: ["https://archaeology.org/issues/online/collection/solar-observatory/top-10-discoveries-of-2007/", "https://www.sciencenews.org/?p=30068"]}
