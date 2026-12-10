@@ -19,6 +19,14 @@ photos_wanted:
   neem: {q: "neem tree Azadirachta indica", need: "a big neem tree, whole"}
   garden: {q: "Koili Baikuntha Puri", need: "the Koili Baikuntha garden inside the Puri temple"}
 
+photos:
+  chariot: "File:Puri Ratha Yatra.jpg"
+  temple: "File:Shri Jagannath Temple,Puri.jpg"
+  carts: "File:Nabakalebar 2015.jpg"
+  carts2: "File:Nabakalebar - 2015.jpg"
+  neem: "File:Neem tree with neem fruits.jpg"
+  garden: "File:Jagannath Temple, Puri 06.jpg"
+
 claims:
   - {id: c1, status: fact, text: "In the Nabakalebara ritual the wooden icons of Jagannath, Balabhadra, Subhadra and Sudarshana at Puri are re-created from new wood.", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://www.business-standard.com/article/news-ians/nabakalebara-ritual-to-make-new-jagannath-idols-begins-115032900538_1.html"]}
   - {id: c2, status: fact, text: "It is held in a year with an extra lunar month of Ashadha (adhikamasa), typically every 12 to 19 years.", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://en.wikipedia.org/wiki/Nabakalebara_2015"]}
@@ -66,7 +74,7 @@ shots:
     say: "Then priests move what's called the Brahma, the god's essence, from the old figures into the new ones."
     claims: [c5]
     template: photo
-    image: carts
+    image: carts2
     top: {kicker: "TRADITION", head: "THE ESSENCE MOVES", color: sacred}
     move: push_in
     hits: [{at: BRAHMA, fx: thud}]

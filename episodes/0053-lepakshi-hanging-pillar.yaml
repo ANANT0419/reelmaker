@@ -17,6 +17,12 @@ photos_wanted:
   hall: {q: "Lepakshi temple natya mandapa pillars", need: "the carved pillared hall at Lepakshi"}
   temple: {q: "Veerabhadra Temple Lepakshi", need: "the Veerabhadra temple at Lepakshi, exterior"}
 
+photos:
+  pillar: "File:Hanging Pillar, Veerabhadra Temple, Lepakshi, Andhra Pradesh, India (2006).jpg"
+  pillar2: "File:Hanging Pillar Of Lepakshi.jpg"
+  hall: "File:LEPAKSHI TEMPLE 02.jpg"
+  temple: "File:Veerabhadra Temple premises.jpg"
+
 claims:
   - {id: c1, status: fact, text: "There is a gap under the pillar through which cloth or paper can be passed; it is slightly dislodged and touches the ground on one side.", sources: ["https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi", "https://www.deccanherald.com/archives/built-stones-big-stories-2023506"]}
   - {id: c2, status: fact, text: "The temple was built c. 1530 (1540 also given) by Virupanna and Viranna under the Vijayanagara king Achyuta Deva Raya.", sources: ["https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi", "https://www.deccanherald.com/archives/built-stones-big-stories-2023506"]}
@@ -44,7 +50,7 @@ shots:
     say: "But it isn't floating. It touches the floor at one corner. The story is, a British engineer tried to move it, and it slipped."
     claims: [c1, c3]
     template: photo
-    image: pillar
+    image: pillar2
     top: {kicker: "THE STORY GOES", head: "IT SLIPPED", color: red}
     hits: [{at: CORNER, fx: thud}, {at: SLIPPED, fx: boom}]
   - id: question

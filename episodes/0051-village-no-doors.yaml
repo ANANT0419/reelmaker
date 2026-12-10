@@ -17,6 +17,11 @@ photos_wanted:
   shrine: {q: "Shani Shingnapur temple", need: "the open-air black stone of Shani at Shani Shingnapur"}
   bank: {q: "UCO Bank Shani Shingnapur branch", need: "the UCO Bank branch at Shani Shingnapur, or a Shingnapur street"}
 
+photos:
+  village: "File:Shree Shanidev Temple, Shani Shingnapur.jpg"
+  shrine: "File:Shani temple at Shani Shignapur, Maharashtra (1).jpg"
+  bank: "File:Shani shingnapur.jpg"
+
 claims:
   - {id: c1, status: tradition, text: "Houses in Shani Shingnapur have door frames but no doors or locks, because people believe the god Shani protects the village.", sources: ["https://en.wikipedia.org/wiki/Shani_Shingnapur", "https://www.deccanherald.com/india/temple-town-doorless-homes-gets-2385506"]}
   - {id: c3, status: estimate, text: "Population about 3,000 (2011 report).", sources: ["https://www.deccanherald.com/india/temple-town-doorless-homes-gets-2385506", "https://en.wikipedia.org/wiki/Shani_Shingnapur"]}

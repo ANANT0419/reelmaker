@@ -17,6 +17,11 @@ photos_wanted:
   temple: {q: "Nellaiappar Temple Tirunelveli gopuram", need: "the Nellaiappar temple gopuram, Tirunelveli"}
   corridor: {q: "Nellaiappar temple corridor pillars", need: "a pillared corridor inside Nellaiappar temple"}
 
+photos:
+  pillars: "File:NELLAIAPPAR TEMPLE 02.jpg"
+  temple: "File:Nellaiappar temple tower.jpg"
+  corridor: "File:Nellaiappar Temple12.jpg"
+
 claims:
   - {id: c1, status: fact, text: "The Mani Mandapam has two giant pillars, each carved from a single stone with 48 sub-pillars that produce musical notes when struck.", sources: ["https://en.wikipedia.org/wiki/Nellaiappar_Temple", "https://www.citedrive.com/en/discovery/exploring-the-musical-pillars-of-nellaiyappar-temple-in-tamil-nadu"]}
   - {id: c2, status: fact, text: "A JASA study (doi 10.1121/10.0037277) found tapping one pillar transmits vibrations to nearby sub-pillars.", sources: ["https://www.citedrive.com/en/discovery/exploring-the-musical-pillars-of-nellaiyappar-temple-in-tamil-nadu", "https://physicstoday.aip.org/news/musical-pillars-made-of-solid-granite"]}
