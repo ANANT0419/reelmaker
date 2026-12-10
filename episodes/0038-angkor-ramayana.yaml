@@ -40,7 +40,7 @@ shots:
     say: "The biggest religious monument on Earth has the Ramayana's final battle carved into its walls."
     claims: [c1, c3]
     template: photo
-    image: temple
+    image: lanka
     top: {kicker: "THE BIGGEST TEMPLE ON EARTH", head: "THE RAMAYANA", color: subject}
     move: push_in
     hits: [{at: BIGGEST, fx: boom}, {at: BATTLE, fx: thud}]
@@ -83,6 +83,6 @@ shots:
     say: "Where else do you think the Ramayana travelled?"
     claims: [c3]
     template: end_question
-    image: lanka
+    image: temple
     top: {kicker: "WHERE ELSE DID", head: "THE RAMAYANA GO?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

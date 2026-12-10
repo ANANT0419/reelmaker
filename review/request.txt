@@ -1,3 +1,4 @@
 # episodes to build on render/* branches (one per line)
-# trend special: Ramayana in stone: retry 0039 (network drop during photo fetch)
+# Ramayana in stone: 0039 retry; 0038 hook now the bright Lanka relief (sunrise silhouette too dark), silhouette moves to the question
+0038-angkor-ramayana
 0039-prambanan-ramayana
