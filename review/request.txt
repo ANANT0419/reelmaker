@@ -1,5 +1,3 @@
 # episodes to build on render/* branches (one per line)
-# batch 4 rebuild (Dec 10): 0029 langar photos, 0031/0032 end titles, 0032 counter start
+# batch 4 rebuild (Dec 10): 0029 end title
 0029-golden-temple-langar
-0031-todaiji-smaller
-0032-shwedagon-diamonds

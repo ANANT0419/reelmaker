@@ -71,5 +71,5 @@ shots:
     claims: [c2]
     template: end_question
     image: temple
-    top: {kicker: "HAVE YOU EVER", head: "EATEN AT A LANGAR?", color: sacred}
+    top: {kicker: "HAVE YOU EVER", head: "EATEN AT ONE?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

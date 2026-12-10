@@ -1,7 +1,7 @@
 # Episode 0032: the top of Shwedagon Pagoda is studded with thousands of diamonds (dot: hidden in plain sight)
 id: "0032"
 slug: shwedagon-diamonds
-status: draft
+status: ready
 upload_title: "The Top of This Pagoda Holds Thousands of Diamonds"
 voice: am_michael
 speed: 1.16
@@ -29,7 +29,7 @@ claims:
   - {id: c2, status: estimate, text: "The crown is reported to hold 5,448 diamonds and 2,317 rubies (plus other gems and 1,065 golden bells), tipped with a single ~76-carat diamond; counts as reported, not independently verifiable.", sources: ["https://en.wikipedia.org/wiki/Shwedagon_Pagoda", "https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html"]}
   - {id: c3, status: tradition, text: "Legend says it was founded more than 2,500 years ago, enshrining hairs of the Buddha.", sources: ["https://en.wikipedia.org/wiki/Shwedagon_Pagoda", "https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html"]}
   - {id: c4, status: tradition, text: "Monarchs have donated gold to it for centuries (Wikipedia); CGTN reports that King Dhammazedi (15th c.) gave gold equal to his and his queen's weight. Tradition, one source for the weight detail.", sources: ["https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html", "https://en.wikipedia.org/wiki/Shwedagon_Pagoda"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook

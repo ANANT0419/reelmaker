@@ -1,7 +1,7 @@
 # Episode 0031: Todai-ji's giant wooden Great Buddha Hall is the scaled-down rebuild (dot: scale, myth-flip)
 id: "0031"
 slug: todaiji-smaller
-status: draft
+status: ready
 upload_title: "This Giant Wooden Hall Is the Smaller Version"
 voice: am_michael
 speed: 1.16
@@ -31,7 +31,7 @@ claims:
   - {id: c2, status: fact, text: "It is about 57 m long (and ~49 m high); the original hall was about 88 m long, i.e. the rebuild is roughly 30% smaller (Wikipedia: 30% smaller, 11 bays cut to 7, for lack of funds).", sources: ["https://www.japan.travel/en/spot/1009/", "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"]}
   - {id: c3, status: contested, text: "It is among the world's largest wooden buildings (sources differ on whether it is still the largest).", sources: ["https://www.japan.travel/en/spot/1009/", "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"]}
   - {id: c4, status: fact, text: "The bronze Great Buddha is about 15 m tall (14.98 m); its eye-opening ceremony was in 752.", sources: ["https://www.japan.travel/en/spot/1009/", "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
