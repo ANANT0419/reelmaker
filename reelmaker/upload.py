@@ -28,7 +28,7 @@ import yaml
 from reelmaker import posting
 
 ROOT = Path(__file__).resolve().parent.parent
-YT_SCOPE = "https://www.googleapis.com/auth/youtube"   # device-flow alternative to the OAuth Playground route in docs/07
+YT_SCOPE = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly"   # device-flow alternative to the OAuth Playground route in docs/07
 # Instagram API with Instagram Login (owner setup: docs/15-instagram-setup.md; no Facebook Page). v21.0 expires
 # Jan 2027 (Meta changelog), v24.0 runs to Feb 2028. IG_API=https://graph.facebook.com/v24.0 for a Facebook Login token.
 IG_API = (os.environ.get("IG_API") or "https://graph.instagram.com/v24.0").rstrip("/")

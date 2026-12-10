@@ -1,0 +1,127 @@
+"""Pull YouTube stats for every reel we uploaded into status/stats.json (daily, .github/workflows/stats.yml).
+
+Two sources:
+  - YouTube Data API (videos.list): live views, likes, comments, privacy, scheduled time. Needs the token
+    to have the `youtube` (or `youtube.readonly`) scope; upload-only tokens see nothing.
+  - YouTube Analytics API (reports): views, watch time, average view duration and percentage viewed,
+    shares, subscribers gained, per video. Needs `yt-analytics.readonly` and the "YouTube Analytics API"
+    enabled in the Google Cloud project. Analytics lags about 2 days.
+
+Shorts-only numbers in Studio ("viewed vs swiped away", "shown in feed") are not in the public API.
+
+  python -m reelmaker.stats            write status/stats.json
+  python -m reelmaker.stats --check    say which scopes the token has, write nothing
+"""
+import json
+import sys
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+import requests
+
+from reelmaker.upload import env, yt_token
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "status" / "stats.json"
+METRICS = ["views", "estimatedMinutesWatched", "averageViewDuration", "averageViewPercentage",
+           "likes", "comments", "shares", "subscribersGained", "subscribersLost"]
+
+
+def our_videos() -> dict[str, str]:
+    """video id -> episode id, from episodes/uploads/*.json."""
+    out = {}
+    for f in sorted((ROOT / "episodes" / "uploads").glob("*.json")):
+        vid = (json.loads(f.read_text()).get("youtube") or {}).get("id")
+        if vid:
+            out[vid] = f.stem
+    return out
+
+
+def scopes(tok: str) -> set[str]:
+    r = requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": tok}, timeout=30).json()
+    return set((r.get("scope") or "").split())
+
+
+def data_api(tok: str, ids: list[str]) -> dict[str, dict]:
+    out = {}
+    for i in range(0, len(ids), 50):
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=30,
+                         headers={"Authorization": f"Bearer {tok}"},
+                         params={"part": "snippet,statistics,status,contentDetails", "id": ",".join(ids[i:i + 50])})
+        r.raise_for_status()
+        for it in r.json().get("items", []):
+            st, sn = it.get("statistics", {}), it.get("snippet", {})
+            out[it["id"]] = {
+                "title": sn.get("title"), "published": sn.get("publishedAt"),
+                "privacy": it.get("status", {}).get("privacyStatus"),
+                "publish_at": it.get("status", {}).get("publishAt"),
+                "duration": it.get("contentDetails", {}).get("duration"),
+                **{k: int(st[k]) for k in ("viewCount", "likeCount", "commentCount") if k in st}}
+    return out
+
+
+def analytics_api(tok: str, ids: list[str]) -> dict[str, dict]:
+    out = {}
+    for i in range(0, len(ids), 200):
+        r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", timeout=60,
+                         headers={"Authorization": f"Bearer {tok}"},
+                         params={"ids": "channel==MINE", "startDate": "2026-01-01", "endDate": date.today().isoformat(),
+                                 "metrics": ",".join(METRICS), "dimensions": "video",
+                                 "filters": "video==" + ",".join(ids[i:i + 200]), "maxResults": 200})
+        if r.status_code == 403:
+            raise PermissionError(r.text[:300])
+        r.raise_for_status()
+        j = r.json()
+        cols = [h["name"] for h in j.get("columnHeaders", [])]
+        for row in j.get("rows", []):
+            d = dict(zip(cols, row))
+            out[d.pop("video")] = d
+    return out
+
+
+def main() -> int:
+    env("YT_REFRESH_TOKEN")
+    tok = yt_token()
+    have = scopes(tok)
+    can_data = bool(have & {"https://www.googleapis.com/auth/youtube", "https://www.googleapis.com/auth/youtube.readonly",
+                            "https://www.googleapis.com/auth/youtube.force-ssl"})
+    can_an = "https://www.googleapis.com/auth/yt-analytics.readonly" in have
+    print("token scopes:", " ".join(sorted(s.rsplit("/", 1)[-1] for s in have)) or "?")
+    print("video stats:", "yes" if can_data else "NO (needs the youtube scope)")
+    print("analytics:", "yes" if can_an else "NO (needs yt-analytics.readonly)")
+    if "--check" in sys.argv:
+        return 0
+    if not (can_data or can_an):
+        print("nothing to fetch with this token; see docs/07-pipeline.md (YouTube setup step 4)")
+        return 1
+    vids = our_videos()
+    ids = list(vids)
+    live = data_api(tok, ids) if can_data else {}
+    an, an_err = {}, None
+    if can_an:
+        try:
+            an = analytics_api(tok, ids)
+        except (PermissionError, requests.HTTPError) as e:
+            an_err = str(e)[:300]
+            print("analytics failed:", an_err, "(is the YouTube Analytics API enabled in the Cloud project?)")
+    rows = []
+    for vid, ep in vids.items():
+        rows.append({"episode": ep, "video": vid, "url": f"https://youtube.com/shorts/{vid}",
+                     **live.get(vid, {}), **({"analytics": an[vid]} if vid in an else {})})
+    rows.sort(key=lambda r: r["episode"])
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps({"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                               "has": {"video_stats": can_data, "analytics": can_an and not an_err},
+                               "analytics_error": an_err, "note": "analytics lag about 2 days",
+                               "videos": rows}, indent=1) + "\n")
+    print(f"wrote {OUT.relative_to(ROOT)}: {len(rows)} videos, {len(live)} with live stats, {len(an)} with analytics")
+    for r in rows:
+        a = r.get("analytics", {})
+        print(f"  {r['episode']} {r.get('viewCount', '-'):>7} views  {a.get('averageViewPercentage', '-')}% viewed  "
+              f"{r.get('privacy', '?'):8} {(r.get('title') or '')[:50]}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

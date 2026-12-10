@@ -52,11 +52,12 @@ Per topic, in one sitting:
 ## One-time setup (the owner)
 
 ### YouTube (about 15 minutes, all in the browser)
-1. console.cloud.google.com → new project "reelmaker" → APIs & Services → Library → **YouTube Data API v3** → Enable.
+1. console.cloud.google.com → new project "reelmaker" → APIs & Services → Library → **YouTube Data API v3** → Enable, and **YouTube Analytics API** → Enable (for stats).
 2. OAuth consent screen → External → app name, your email → Scopes: skip → Test users: add the channel's Google account. Then **Publish app** ("In production"). In Testing mode the login expires every 7 days. You'll see an "unverified app" warning when you sign in, which is fine for your own channel.
 3. Credentials → Create credentials → OAuth client ID → **Web application** → Authorised redirect URI: `https://developers.google.com/oauthplayground` → copy the Client ID and Client secret.
-4. developers.google.com/oauthplayground → gear icon → tick "Use your own OAuth credentials" → paste both → Step 1: type `https://www.googleapis.com/auth/youtube` (full scope: uploading *and* scheduling already-uploaded videos; `youtube.upload` alone can only upload) → Authorize APIs → sign in with the channel account → Step 2: **Exchange authorization code for tokens** → copy the **Refresh token**.
-5. Optional but needed for public auto-posting: submit the YouTube API Services audit form (until it passes, API uploads are locked to private).
+4. developers.google.com/oauthplayground → gear icon → tick "Use your own OAuth credentials" → paste both → Step 1: type both, separated by a space: `https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly` (full YouTube access: upload, reschedule, read stats; plus Analytics. `youtube.upload` alone can only upload). Then GitHub → Settings → Secrets → Actions → `YT_REFRESH_TOKEN` → Update. Check with the `stats` workflow (Actions → stats → Run): its log lists the scopes → Authorize APIs → sign in with the channel account → Step 2: **Exchange authorization code for tokens** → copy the **Refresh token**.
+5. Stats: `reelmaker/stats.py` (workflow `stats.yml`, daily 07:53 IST) writes `status/stats.json`: live views/likes per reel, plus watch time, % viewed, shares and subscribers from the Analytics API (about 2 days behind). Studio-only Shorts numbers (viewed vs swiped) are not in the API.
+6. Optional but needed for public auto-posting: submit the YouTube API Services audit form (until it passes, API uploads are locked to private).
 
 ### Instagram
 Owner's click-path: `docs/15-instagram-setup.md` (Instagram API with Instagram Login, no Facebook Page; only the secret `IG_TOKEN` is needed, `SECRETS_PAT` optional for auto-renewal).
