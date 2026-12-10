@@ -75,5 +75,5 @@ shots:
     claims: [c2]
     template: end_question
     image: deer
-    top: {kicker: "IF THIS IS THE CHEAP VERSION", head: "PICTURE THE ORIGINAL", color: sacred}
+    top: {kicker: "IF THIS IS THE CHEAP VERSION", head: "THE ORIGINAL?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

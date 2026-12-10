@@ -20,6 +20,9 @@ photos_wanted:
 
 photos:
   temple: "File:The Golden Temple of Amrithsar 7.jpg"
+  hall: "File:The famous 'langar'- free meals for one and all (38938496121).jpg"
+  roti: "File:Langar , participatory community kitchen , Golden Temple ,Amritsar 02.jpg"
+  pots: "File:Langar , participatory community kitchen , Golden Temple ,Amritsar 01.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The langar serves roughly 50,000-100,000 free meals a day (Al Jazeera: 100,000; Scientific American: 75,000-100,000; Wikipedia: over 100,000).", sources: ["https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily", "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"]}

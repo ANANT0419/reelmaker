@@ -1,7 +1,7 @@
 # Episode 0030: Ranakpur's 1,444 carved marble pillars, said to be all different (dot: scale)
 id: "0030"
 slug: ranakpur-pillars
-status: draft
+status: ready
 upload_title: "1,444 Carved Pillars, and They Say No Two Match"
 voice: am_michael
 speed: 1.16
@@ -31,7 +31,7 @@ claims:
   - {id: c6, status: fact, text: "It has 29 halls.", sources: ["https://en.wikipedia.org/wiki/Ranakpur_Jain_temple", "https://livehistoryindia.com/story/monuments/ranakpur-an-architectural-masterpiece"]}
   - {id: c4, status: fact, text: "The pillars are placed so that none obstructs the view of the main image.", sources: ["https://www.deccanherald.com/lifestyle/travel/carved-wonder-749729.html", "https://en.wikipedia.org/wiki/Ranakpur_Jain_temple"]}
   - {id: c5, status: tradition, text: "Legend says the pillars are impossible to count consistently.", sources: ["https://en.wikipedia.org/wiki/Ranakpur_Jain_temple", "https://livehistoryindia.com/story/monuments/ranakpur-an-architectural-masterpiece"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
