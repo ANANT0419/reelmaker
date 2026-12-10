@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  actions: read
+  actions: write   # restart the clock loop if it stopped
   issues: write
 jobs:
   check:
@@ -23,6 +23,7 @@ jobs:
           HAS_IG: ${{ secrets.IG_TOKEN != '' }}
         run: |
           set +e
+          python3 -c "from reelmaker import clock; clock.loop_alive() or print('clock loop restarted' if clock.start_loop() else 'clock loop restart FAILED')"
           python3 -m reelmaker.watchdog > report.txt; code=$?
           set -e
           cat report.txt
@@ -30,7 +31,7 @@ jobs:
           open=$(gh api "$R/issues?labels=watchdog&state=open" --jq '.[0].number // empty')
           if [ "$code" != 0 ]; then
             gh api "$R/labels" -f name=watchdog -f color=d73a4a >/dev/null 2>&1 || true
-            body="$(cat report.txt)
+            body="@ANANT0419 $(cat report.txt)
 
           _Checked $(date -u +'%Y-%m-%d %H:%M') UTC by the hourly watchdog. This issue closes itself when things are healthy._"
             if [ -n "$open" ]; then gh api -X PATCH "$R/issues/$open" -f body="$body" >/dev/null

@@ -36,6 +36,18 @@ The **watchdog** (hourly) lists every slot of the last 3 h that ran later than t
 the clock loop is not running. `python -m reelmaker.clock --report` prints the last 24 h
 slot by slot (`+3.2 min ok`, `MISSED LATE`).
 
+## Alerts to the owner's phone (lead, Dec 10: the owner missed a slot and nobody told them)
+Free, no account: **ntfy**. Install the ntfy app (Android/iOS), tap +, subscribe to the topic in
+`config/pipeline.json` `ntfy_topic`. Pushed there:
+- **late slot**: the clock loop, once per slot that passes its on-time limit (Instagram 10 min, others 20–30);
+- **failed Instagram post**: instagram.yml, at once;
+- **watchdog problems** appearing or clearing (hourly): includes "clock loop not running", "Claude tick stopped".
+The watchdog issue also mentions @ANANT0419 (GitHub app push / email).
+Limit: if GitHub Actions itself is down, nothing in GitHub can alert. A dead-man check needs an outside
+service (optional: healthchecks.io, free account, pinged by the clock loop; not set up).
+The topic name sits in this public repo, so a stranger could read or spam it; alerts hold nothing secret.
+Change the name if that ever happens.
+
 ## Options compared (all free)
 | Option | Precision / reliability | Token lives | Owner setup | Failure modes |
 |---|---|---|---|---|

@@ -184,14 +184,35 @@ def run_loop(minutes: float) -> int:
     least every 15 min), then start the next clock run, which waits in the 'clock' concurrency group until
     this one ends. So one clock run is always alive without any outside service."""
     import time
+    from reelmaker import notify
     end = datetime.now(timezone.utc) + timedelta(minutes=minutes)
+    alerted: set = set()
     while True:
         # pick up changed cron lines (shallow checkout: fetch the tip and move to it)
+        code = [(ROOT / "reelmaker" / f).read_bytes() for f in ("clock.py", "notify.py")]
         if subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "main"], capture_output=True).returncode == 0:
             subprocess.run(["git", "reset", "-q", "--hard", "FETCH_HEAD"], capture_output=True)
+            if [(ROOT / "reelmaker" / f).read_bytes() for f in ("clock.py", "notify.py")] != code:
+                left = max((end - datetime.now(timezone.utc)).total_seconds() / 60, 0)
+                print(f"clock code changed on main: restarting with it ({left:.0f} min left)")
+                sys.stdout.flush()
+                os.execv(sys.executable, [sys.executable, "-u", "-m", "reelmaker.clock", "--loop", f"{left:.1f}"])
         main([])
-        sys.stdout.flush()
         now = datetime.now(timezone.utc)
+        try:   # phone alert once per slot that is over its on-time limit (seen within ~16 min of that)
+            for r in lateness(now, hours=2):
+                key = (r["workflow"], r["slot"])
+                limit = LATE.get(r["workflow"], LATE_DEFAULT)
+                if r["ok"] or key in alerted or now - r["slot"] > limit + timedelta(minutes=16):
+                    continue
+                alerted.add(key)
+                ist = r["slot"] + timedelta(hours=5, minutes=30)
+                what = "did not start" if r["run"] is None else f"started {r['late_min']:.0f} min late"
+                notify.push(f"reelmaker: {r['workflow'].removesuffix('.yml')} {ist:%H:%M} IST {what}",
+                            "See the Actions tab. docs/17-scheduler.md")
+        except Exception as e:
+            print("lateness check failed:", str(e)[:150])
+        sys.stdout.flush()
         if now >= end:
             break
         wake = min(next_fire(now) + timedelta(seconds=30), now + timedelta(minutes=15), end)

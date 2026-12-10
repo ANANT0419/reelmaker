@@ -49,6 +49,10 @@ jobs:
         run: |
           case "$EP" in ""|[0-9][0-9][0-9][0-9]) ;; *) echo "bad id $EP"; exit 1;; esac
           python -m reelmaker.instagram post $EP
+      - name: phone alert on a failed post (docs/17-scheduler.md 'Alerts')
+        if: failure()
+        run: |
+          python3 -m reelmaker.notify "reelmaker: Instagram post FAILED" "Run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" high
       - name: record
         if: always() && steps.plan.outputs.go == 'true'
         run: |
