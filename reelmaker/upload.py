@@ -186,6 +186,15 @@ def ig_check() -> None:
             r = requests.get(f"{host}/{path}", timeout=30, params={"fields": f, "access_token": tok}).json()
             err = (r.get("error") or {}).get("message", "")
             print(f"{host}/{'me' if path == 'me' else 'IG_USER_ID'}: " + ("OK " + json.dumps({k: v for k, v in r.items() if k in ('username', 'name', 'user_id', 'id')}) if not err else "error: " + err[:160]))
+    if uid and "graph.facebook.com" in IG_API:   # the public profile, for the profile review (ig-profile skill)
+        r = requests.get(f"{IG_API}/{uid}", timeout=30, params={"access_token": tok, "fields":
+                         "username,name,biography,website,followers_count,follows_count,media_count,profile_picture_url"}).json()
+        print("profile:", json.dumps({k: v for k, v in r.items() if k != "id"}, ensure_ascii=False))
+        m = requests.get(f"{IG_API}/{uid}/media", timeout=30, params={"access_token": tok, "limit": 12,
+                         "fields": "media_product_type,timestamp,permalink,like_count,comments_count,caption"}).json()
+        for x in m.get("data", []):
+            print("media:", x.get("timestamp", "")[:10], x.get("media_product_type"), x.get("like_count"), "likes",
+                  x.get("comments_count"), "comments", x.get("permalink"), "|", (x.get("caption") or "")[:70].replace("\n", " "))
     r = requests.get("https://graph.facebook.com/v24.0/debug_token", timeout=30,
                      params={"input_token": tok, "access_token": tok}).json().get("data", {})
     if r:
