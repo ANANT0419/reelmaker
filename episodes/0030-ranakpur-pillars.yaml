@@ -18,6 +18,12 @@ photos_wanted:
   pillar: {q: "Ranakpur temple pillar carving detail", need: "one pillar's carving, close"}
   ceiling: {q: "Ranakpur temple dome ceiling carving", need: "a carved marble dome/ceiling at Ranakpur"}
 
+photos:
+  forest: "File:Jain Temple of Ranakpur 09.jpg"
+  exterior: "File:Jain Temple Ranakpur.jpg"
+  pillar: "File:Chaumukha Mandir - Ranakpur (8043094036).jpg"
+  ceiling: "File:Ranakpur-Adinath-Jaintempel-38-zentrale Kuppel-2018-gje.jpg"
+
 claims:
   - {id: c1, status: fact, text: "The temple has 1,444 carved marble pillars.", sources: ["https://en.wikipedia.org/wiki/Ranakpur_Jain_temple", "https://www.deccanherald.com/lifestyle/travel/carved-wonder-749729.html"]}
   - {id: c2, status: tradition, text: "Writers and guides say no two pillars are alike (not independently checked: treat as tradition).", sources: ["https://www.deccanherald.com/lifestyle/travel/carved-wonder-749729.html", "https://livehistoryindia.com/story/monuments/ranakpur-an-architectural-masterpiece"]}

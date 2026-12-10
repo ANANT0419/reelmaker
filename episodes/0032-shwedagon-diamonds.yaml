@@ -18,6 +18,12 @@ photos_wanted:
   night: {q: "Shwedagon Pagoda night", need: "Shwedagon lit up at night"}
   pilgrims: {q: "Shwedagon Pagoda pilgrims praying", need: "worshippers at Shwedagon"}
 
+photos:
+  stupa: "File:2016 Rangun, Pagoda Szwedagon (085).jpg"
+  crown: "File:Shwedagon Zedi Daw Yangon 5.jpg"
+  night: "File:Shwedagon Pagoda Night 4.jpg"
+  pilgrims: "File:Shwedagon pagoda at night (8870416478).jpg"
+
 claims:
   - {id: c1, status: fact, text: "The stupa's brick structure is covered with genuine gold plates.", sources: ["https://en.wikipedia.org/wiki/Shwedagon_Pagoda", "https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html"]}
   - {id: c2, status: estimate, text: "The crown is reported to hold 5,448 diamonds and 2,317 rubies (plus other gems and 1,065 golden bells), tipped with a single ~76-carat diamond; counts as reported, not independently verifiable.", sources: ["https://en.wikipedia.org/wiki/Shwedagon_Pagoda", "https://news.cgtn.com/news/2020-01-14/Shwedagon-Pagoda-Myanmar-s-national-treasure--NftBOyjWp2/index.html"]}

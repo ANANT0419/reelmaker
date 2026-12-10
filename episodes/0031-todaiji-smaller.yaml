@@ -19,6 +19,13 @@ photos_wanted:
   roof: {q: "Todaiji roof detail", need: "the huge roof / bracketing of the hall, close"}
   people: {q: "Todaiji Daibutsuden visitors scale", need: "people small in front of the hall, for scale"}
 
+photos:
+  hall: "File:20190121 Tōdai-ji Great Buddha Hall-1.jpg"
+  buddha: "File:Todai-ji Great Buddha 東大寺大佛 - panoramio.jpg"
+  deer: "File:Nara deer lounging at Todaiji.jpg"
+  roof: "File:Nara Todai-ji Daibutsuden Exterior Roof 2.jpg"
+  people: "File:The Great Buddha Hall of Tōdai-ji, Nara, November 2016.jpg"
+
 claims:
   - {id: c1, status: fact, text: "The current Great Buddha Hall was finished in 1709, after earlier halls burned (1180, 1567).", sources: ["https://en.wikipedia.org/wiki/T%C5%8Ddai-ji", "https://www.japan.travel/en/spot/1009/"]}
   - {id: c2, status: fact, text: "It is about 57 m long (and ~49 m high); the original hall was about 88 m long, i.e. the rebuild is roughly 30% smaller (Wikipedia: 30% smaller, 11 bays cut to 7, for lack of funds).", sources: ["https://www.japan.travel/en/spot/1009/", "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"]}

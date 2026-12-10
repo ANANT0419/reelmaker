@@ -14,9 +14,12 @@ description: |
 
 photos_wanted:
   temple: {q: "Golden Temple Amritsar Harmandir Sahib", need: "the Golden Temple on its pool, good light"}
-  hall: {q: "Golden Temple langar hall people eating floor", need: "rows of people sitting on the floor eating in the langar hall"}
-  roti: {q: "Golden Temple langar chapati making volunteers", need: "volunteers making rotis/chapatis"}
-  pots: {q: "Golden Temple langar kitchen cauldron", need: "huge cooking pots/cauldrons in the langar kitchen"}
+  hall: {q: "Langar Golden Temple Amritsar", need: "rows of people sitting on the floor eating in the Golden Temple langar hall (Guru Ram Das Langar); must be the Amritsar langar, not another temple"}
+  roti: {q: "Langar Harmandir Sahib kitchen roti", need: "volunteers making rotis in the Golden Temple langar kitchen, Amritsar"}
+  pots: {q: "Langar kitchen Amritsar cooking", need: "huge cooking pots/cauldrons in the Golden Temple langar kitchen, Amritsar (not generic pots)"}
+
+photos:
+  temple: "File:The Golden Temple of Amrithsar 7.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The langar serves roughly 50,000-100,000 free meals a day (Al Jazeera: 100,000; Scientific American: 75,000-100,000; Wikipedia: over 100,000).", sources: ["https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily", "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"]}
