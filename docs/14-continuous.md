@@ -40,7 +40,7 @@ Trend specials run beside the regular batches: episodes with `special: true`, bu
 | Special batch | Branch | Episodes | Trend (numbers) | Stage |
 |---|---|---|---|---|
 | Ramayana in stone (owner yes, Dec 10) | `render/trend-ramayana` | 0038 Angkor Wat, 0039 Prambanan, 0040 Thailand/Ramakien, 0041 Hampi Hazara Rama | Ramayana film still en-Wiki top 10 (125,585 views in a day, week 5) | scouting (trend chat 2026-12-10). Dropped 0042 Deogarh: no readable second source. Angkor: who carries Rama (Hanuman or Sugriva) is disputed, so the script doesn't say |
-| Vaikuntha Ekadashi / Srirangam (owner yes) | | | en-Wiki peak 33,233/day last season | next; ready by ~Dec 17 for Dec 20 |
+| Vaikuntha Ekadashi / Srirangam (owner yes) | `render/trend-vaikuntha` | 0042 Srirangam seven walls, 0043 Rajagopuram 1987, 0044 Paramapada Vasal, 0045 Gita 1785 | en-Wiki peak 33,233/day last season | drafted Dec 10 (trend chat); pinned public times Dec 17–18 (`special_at`), before Dec 20 |
 | Winter-solstice monuments (owner yes) | | | en-Wiki peak 72,271/day on Dec 21, 2025 | next; ready by ~Dec 18 for Dec 21 |
 
 ## How the tick is wired (fixed Dec 10)

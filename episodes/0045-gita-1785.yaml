@@ -1,0 +1,74 @@
+# Episode 0045: the Bhagavad Gita (1785) was the first work translated directly from Sanskrit into English (trend special: Gita Jayanti / Vaikuntha Ekadashi, 4/4)
+id: "0045"
+slug: gita-1785
+status: draft
+special: true   # trend special (docs/16-trends.md): Gita Jayanti, Dec 20
+special_at: "2026-12-18T15:30:00Z"   # 21:00 IST Dec 18
+upload_title: "The First Book Ever Translated From Sanskrit Into English"
+voice: am_michael
+speed: 1.16
+subject_words: [GITA, 1785, SANSKRIT, ENGLISH, WILKINS, KASINATHA, LONDON]
+hashtags: ["#BhagavadGita", "#GitaJayanti", "#Sanskrit", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  The Bhagvat-Geeta, or Dialogues of Kreeshna and Arjoon, published in London in 1785 by the East India Company, was the first work translated directly from Sanskrit into English (Richard H. Davis, International Journal of Hindu Studies, 2015). The translator, Charles Wilkins, worked in Benares with the support of Governor-General Warren Hastings and the help of the pandit Kasinatha Bhattacharya, whom he did not credit. Within two years it had been translated into French and Russian. Gita Jayanti, the day celebrating the Gita, falls this month.
+
+  Have you read the Gita? 👇
+
+photos_wanted:
+  title: {q: "Bhagvat-geeta 1785 Wilkins title page", need: "the 1785 title page of Wilkins's Bhagvat-geeta"}
+  manuscript: {q: "Bhagavad Gita manuscript Sanskrit", need: "an old Sanskrit manuscript page of the Bhagavad Gita"}
+  varanasi: {q: "Varanasi ghats 19th century", need: "Benares/Varanasi ghats, ideally an old print or photo"}
+  chariot: {q: "Krishna Arjuna chariot painting", need: "a painting of Krishna and Arjuna on the chariot (public domain)"}
+  london: {q: "London Strand 18th century print", need: "an 18th-century print of London (the Strand)"}
+
+claims:
+  - {id: c1, status: fact, text: "Wilkins's Bhagvat-Geeta (London, 1785), published by the East India Company, was the first work translated directly from Sanskrit into English.", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
+  - {id: c2, status: fact, text: "Charles Wilkins learned Sanskrit in Benares and worked with the support of Governor-General Warren Hastings.", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
+  - {id: c3, status: fact, text: "Wilkins was helped by the Benares pandit Kasinatha Bhattacharya, whom he did not credit (per historian Richard H. Davis).", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
+  - {id: c4, status: fact, text: "Within two years Wilkins's translation had been translated into French and Russian (a French version appeared in 1787).", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Bhagavad_Gita"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "The first book ever translated straight from Sanskrit into English was the Bhagavad Gita."
+    claims: [c1]
+    template: photo
+    image: title
+    top: {kicker: "SANSKRIT → ENGLISH", head: "THE FIRST BOOK", color: subject}
+    move: push_in
+    hits: [{at: FIRST, fx: boom}, {at: GITA, fx: thud}]
+  - id: when
+    say: "London, seventeen eighty-five."
+    claims: [c1]
+    template: photo
+    image: london
+    top: {kicker: "LONDON", head: "1785", color: emph}
+    hits: [{at: EIGHTY, fx: thud}]
+  - id: who
+    say: "An Englishman named Charles Wilkins learned Sanskrit in Benares to do it."
+    claims: [c2]
+    template: photo
+    image: varanasi
+    top: {kicker: "LEARNED IN BENARES", head: "CHARLES WILKINS", color: subject}
+    hits: [{at: BENARES, fx: whoosh}]
+  - id: credit
+    say: "But he had help: a pandit, Kasinatha Bhattacharya. Historians note his name wasn't on the book."
+    claims: [c3]
+    template: photo
+    image: manuscript
+    top: {kicker: "THE UNCREDITED HELPER", head: "KASINATHA", color: pivot}
+    hits: [{at: HELP, fx: thud}, {at: WASN'T, fx: boom}]
+  - id: spread
+    say: "Within two years, it was being read in French and Russian too."
+    claims: [c4]
+    template: photo
+    image: chariot
+    top: {kicker: "WITHIN TWO YEARS", head: "FRENCH · RUSSIAN", color: sacred}
+    hits: [{at: FRENCH, fx: whoosh}, {at: RUSSIAN, fx: whoosh}]
+  - id: question
+    say: "Have you read the Gita, in any language?"
+    claims: [c1]
+    template: end_question
+    image: chariot
+    top: {kicker: "HAVE YOU READ", head: "THE GITA?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

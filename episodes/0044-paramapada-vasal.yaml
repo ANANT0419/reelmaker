@@ -1,0 +1,75 @@
+# Episode 0044: Srirangam's Paramapada Vasal, the gate to Vaikuntha, opens once a year, on Vaikuntha Ekadashi (trend special: Vaikuntha Ekadashi, 3/4)
+id: "0044"
+slug: paramapada-vasal
+status: draft
+special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
+special_at: "2026-12-18T09:30:00Z"   # 15:00 IST Dec 18
+upload_title: "The Temple Door That Opens Once a Year"
+voice: am_michael
+speed: 1.16
+subject_words: [PARAMAPADA, VASAL, SRIRANGAM, VAIKUNTHA, EKADASHI, GATE, ONCE]
+hashtags: ["#VaikunthaEkadashi", "#Srirangam", "#ParamapadaVasal", "#Vishnu", "#Temple", "#Shorts"]
+description: |
+  At the Sri Ranganathaswamy Temple in Srirangam, a northern gate called the Paramapada Vasal ("gate to the supreme abode"), also known as the Svarga Vasal, is opened only once a year, at daybreak on Vaikuntha Ekadashi. The processional deity, Namperumal, is carried through it to the thousand-pillared hall, and devotees follow: tradition holds that whoever passes through it reaches Vaikuntha, Vishnu's heaven. The festival around it lasts 20 days, in two halves of ten (pagal pathu and ira pathu).
+
+  Have you walked through it? 👇
+
+photos_wanted:
+  gate: {q: "Paramapada Vasal Srirangam", need: "the Paramapada Vasal / Sorga Vasal gate at Srirangam"}
+  crowd: {q: "Srirangam Vaikunta Ekadasi devotees", need: "crowds of devotees at Srirangam during Vaikunta Ekadasi"}
+  deity: {q: "Namperumal Srirangam procession", need: "the processional deity Namperumal in procession"}
+  hall: {q: "Srirangam thousand pillar mandapam", need: "the thousand-pillared hall at Srirangam"}
+  temple: {q: "Srirangam temple gopuram dawn", need: "Srirangam temple gopurams, early morning light if possible"}
+
+claims:
+  - {id: c1, status: fact, text: "At Srirangam, the northern gate called Paramapada Vasal is opened only once a year, on Vaikuntha Ekadashi.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://hindutone.com/temples/srirangam-ranganatha-temple-grandest-vaikuntha-ekadashi/"]}
+  - {id: c2, status: fact, text: "At daybreak the processional deity Namperumal is brought through it to the thousand-pillared hall.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}
+  - {id: c3, status: tradition, text: "It is believed that whoever passes through the Paramapada Vasal attains Vaikuntha; it is also called the Svarga Vasal.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://hindutone.com/temples/srirangam-ranganatha-temple-grandest-vaikuntha-ekadashi/"]}
+  - {id: c4, status: fact, text: "The festival lasts 20 days in two halves of ten: pagal pathu and ira pathu.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://newsable.asianetnews.com/india/vaikunta-ekadasi-festival-begins-at-srirangam-with-grand-fervour-articleshow-n3c5grg"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "In one of India's biggest temples, there's a door that opens only once a year."
+    claims: [c1]
+    template: photo
+    image: gate
+    top: {kicker: "OPENS ONLY", head: "ONCE A YEAR", color: subject}
+    move: push_in
+    hits: [{at: DOOR, fx: thud}, {at: ONCE, fx: boom}]
+  - id: name
+    say: "At Srirangam, it's called the Paramapada Vasal. The gate to paradise."
+    claims: [c1, c3]
+    template: photo
+    image: temple
+    top: {kicker: "SRIRANGAM", head: "PARAMAPADA VASAL", color: sacred}
+    hits: [{at: PARADISE, fx: whoosh}]
+  - id: dawn
+    say: "On Vaikuntha Ekadashi, at daybreak, the deity is carried through it."
+    claims: [c2]
+    template: photo
+    image: deity
+    top: {kicker: "AT DAYBREAK", head: "VAIKUNTHA EKADASHI", color: emph}
+    hits: [{at: DAYBREAK, fx: thud}]
+  - id: belief
+    say: "And thousands follow. The belief is, whoever walks through reaches Vaikuntha, Vishnu's heaven."
+    claims: [c3]
+    template: photo
+    image: crowd
+    top: {kicker: "THE BELIEF", head: "VAIKUNTHA", color: sacred}
+    move: push_in
+    hits: [{at: THOUSANDS, fx: whoosh}, {at: HEAVEN, fx: boom}]
+  - id: festival
+    say: "It's the high point of a twenty-day festival, ten days by morning, ten by night."
+    claims: [c4]
+    template: photo
+    image: hall
+    top: {kicker: "20 DAYS", head: "10 DAY · 10 NIGHT", color: pivot}
+    hits: [{at: TWENTY, fx: thud}]
+  - id: question
+    say: "Have you ever walked through it?"
+    claims: [c1]
+    template: end_question
+    image: gate
+    top: {kicker: "HAVE YOU", head: "WALKED THROUGH IT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

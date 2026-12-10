@@ -1,0 +1,84 @@
+# Episode 0042: Srirangam, the world's largest Hindu temple, is seven walls deep, with a town inside (trend special: Vaikuntha Ekadashi, 1/4)
+id: "0042"
+slug: srirangam-seven-walls
+status: draft
+special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
+special_at: "2026-12-17T09:30:00Z"   # 15:00 IST Dec 17, before the festival
+upload_title: "The World's Largest Hindu Temple Has a Town Inside It"
+voice: am_michael
+speed: 1.16
+subject_words: [SRIRANGAM, SEVEN, WALLS, TEMPLE, TOWN, VISHNU, RANGANATHA]
+hashtags: ["#Srirangam", "#VaikunthaEkadashi", "#Temple", "#TamilNadu", "#History", "#Shorts"]
+description: |
+  The Sri Ranganathaswamy Temple at Srirangam, Tamil Nadu, is listed by Guinness World Records as the world's largest Hindu temple: 63.1 hectares (156 acres), with seven concentric enclosures and a perimeter of 9,934 m (32,592 ft), over six miles. It is often called the largest functioning Hindu temple. Its outer enclosures hold lanes of houses and shops: a temple town. Its biggest festival of the year, Vaikuntha Ekadashi, falls this month.
+
+  Would you get lost in here? 👇
+
+photos_wanted:
+  aerial: {q: "Srirangam temple aerial gopurams", need: "Srirangam temple from above or a high viewpoint, many gopurams"}
+  gopurams: {q: "Srirangam Ranganathaswamy temple gopurams", need: "several Srirangam gopurams lined up"}
+  street: {q: "Srirangam street gopuram houses", need: "a street with houses/shops inside Srirangam's walls, a gopuram behind"}
+  wall: {q: "Srirangam prakaram wall corridor", need: "one of the long enclosure walls or corridors at Srirangam"}
+  hall: {q: "Srirangam thousand pillar mandapam", need: "the thousand-pillared hall at Srirangam"}
+
+claims:
+  - {id: c1, status: fact, text: "Guinness World Records lists Srirangam as the world's largest Hindu temple: 63.1 ha (156 acres), perimeter 9,934 m (32,592 ft).", sources: ["https://www.guinnessworldrecords.com/world-records/74533-largest-hindu-temple-complex", "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple"]}
+  - {id: c2, status: fact, text: "The temple has seven concentric enclosures (prakarams).", sources: ["https://www.guinnessworldrecords.com/world-records/74533-largest-hindu-temple-complex", "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple"]}
+  - {id: c3, status: fact, text: "Its outer enclosures hold houses, shops and businesses: a living town inside the temple walls.", sources: ["https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam", "https://www.frommers.com/destinations/tiruchirappalli/attractions/srirangam-and-sri-ranganathaswamy-temple/"]}
+  - {id: c4, status: contested, text: "It is often called the largest functioning Hindu temple in the world (Angkor Wat is larger but no longer a working Hindu temple).", sources: ["https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "The biggest Hindu temple in the world isn't one building. It's seven walls, one inside the other."
+    claims: [c1, c2]
+    template: photo
+    image: aerial
+    top: {kicker: "THE WORLD'S BIGGEST HINDU TEMPLE", head: "SEVEN WALLS", color: subject}
+    move: push_in
+    hits: [{at: BIGGEST, fx: boom}, {at: SEVEN, fx: thud}]
+  - id: where
+    say: "This is Srirangam, on an island in the Kaveri river, in Tamil Nadu."
+    claims: [c1]
+    template: map_zoom
+    map: {lat: 10.8627, lon: 78.6895, label: "SRIRANGAM", pins: [[13.0827, 80.2707, "CHENNAI"], [9.9252, 78.1198, "MADURAI"]]}
+    top: {kicker: "TAMIL NADU", head: "SRIRANGAM", color: subject}
+  - id: size
+    say: "Guinness puts it at a hundred and fifty-six acres."
+    claims: [c1]
+    template: counter
+    image: gopurams
+    counter: {to: 156, unit: "ACRES", label: "GUINNESS WORLD RECORDS"}
+    counter_from: HUNDRED
+    counter_to: ACRES
+    label_at: ACRES
+    top: {kicker: "ONE TEMPLE", head: "156 ACRES", color: subject}
+    hits: [{at: ACRES, fx: thud}]
+  - id: perimeter
+    say: "Walk around the outside, and that's over six miles."
+    claims: [c1]
+    template: photo
+    image: wall
+    top: {kicker: "THE OUTER WALL", head: "6+ MILES AROUND", color: emph}
+    hits: [{at: SIX, fx: whoosh}]
+  - id: town
+    say: "And between the outer walls, there's a whole town. Houses, shops, streets."
+    claims: [c3]
+    template: photo
+    image: street
+    top: {kicker: "INSIDE THE WALLS", head: "A WHOLE TOWN", color: pivot}
+    move: push_in
+    hits: [{at: TOWN, fx: boom}, {at: SHOPS, fx: tick}, {at: STREETS, fx: tick}]
+  - id: working
+    say: "It's often called the largest temple on Earth that's still in daily worship."
+    claims: [c4]
+    template: photo
+    image: hall
+    top: {kicker: "STILL IN WORSHIP", head: "EVERY DAY", color: sacred}
+  - id: question
+    say: "Would you get lost in here?"
+    claims: [c1]
+    template: end_question
+    image: aerial
+    top: {kicker: "WOULD YOU", head: "GET LOST IN HERE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
