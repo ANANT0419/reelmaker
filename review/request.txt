@@ -1,3 +1,8 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# temple batch 6 (Dec 10): scout photos
+0050-jagannath-new-body
+0051-village-no-doors
+0052-ramappa-floating-bricks
+0053-lepakshi-hanging-pillar
+0054-tirumala-hair
+0055-nellaiappar-musical-pillars
