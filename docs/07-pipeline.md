@@ -58,13 +58,8 @@ Per topic, in one sitting:
 4. developers.google.com/oauthplayground → gear icon → tick "Use your own OAuth credentials" → paste both → Step 1: type `https://www.googleapis.com/auth/youtube` (full scope: uploading *and* scheduling already-uploaded videos; `youtube.upload` alone can only upload) → Authorize APIs → sign in with the channel account → Step 2: **Exchange authorization code for tokens** → copy the **Refresh token**.
 5. Optional but needed for public auto-posting: submit the YouTube API Services audit form (until it passes, API uploads are locked to private).
 
-### Instagram (about 20 minutes)
-1. Instagram app → Settings → Account type → switch to **Professional** (Creator or Business).
-2. Link it to a **Facebook Page** (create an empty Page if needed): Meta Business Suite or Instagram → Settings → Linked accounts.
-3. developers.facebook.com → My Apps → Create app (type Business) → add the **Instagram** product (API setup with Facebook Login). Development mode is fine for your own account.
-4. Tools → Graph API Explorer → choose your app → Get User Access Token with `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management` → Generate.
-5. Same Explorer: run `me/accounts?fields=instagram_business_account` → the number inside `instagram_business_account` is **IG_USER_ID**.
-6. Access Token Debugger → paste the token → **Extend Access Token** → copy the long-lived token (about 60 days) = **IG_TOKEN**. The app's App ID and App Secret (Settings → Basic) let the pipeline renew it.
+### Instagram
+Owner's click-path: `docs/15-instagram-setup.md` (Instagram API with Instagram Login, no Facebook Page; only the secret `IG_TOKEN` is needed).
 
 ### Photo platforms (optional, about 5 minutes each, all free)
 Wikimedia Commons needs no key; it is still the best source for exact historical spots. These add more, often higher-resolution, photos. Find them with `python -m reelmaker.photos search "<place>" --min-height 1900` and reference them in an episode as `flickr:<id>`, `pexels:<id>` or `unsplash:<id>`.
