@@ -1,7 +1,7 @@
 # Episode 0044: Srirangam's Paramapada Vasal, the gate to Vaikuntha, opens once a year, on Vaikuntha Ekadashi (trend special: Vaikuntha Ekadashi, 3/4)
 id: "0044"
 slug: paramapada-vasal
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
 special_at: "2026-12-18T05:00:00Z"   # 10:30 IST Dec 18 (midpoint slot)
 upload_title: "The Temple Door That Opens Once a Year"
@@ -15,18 +15,25 @@ description: |
   Have you walked through it? 👇
 
 photos_wanted:
-  gate: {q: "Paramapada Vasal Srirangam", need: "the Paramapada Vasal / Sorga Vasal gate at Srirangam"}
+  gate: {q: "Sorgavasal Srirangam Vaikunta Ekadasi", need: "the Paramapada Vasal (Sorga Vasal) gate at Srirangam, or devotees passing through it; must be Srirangam"}
   crowd: {q: "Srirangam Vaikunta Ekadasi devotees", need: "crowds of devotees at Srirangam during Vaikunta Ekadasi"}
-  deity: {q: "Namperumal Srirangam procession", need: "the processional deity Namperumal in procession"}
+  deity: {q: "Namperumal Srirangam", need: "Namperumal, the processional deity of Srirangam, in procession; must be Srirangam"}
   hall: {q: "Srirangam thousand pillar mandapam", need: "the thousand-pillared hall at Srirangam"}
   temple: {q: "Srirangam temple gopuram dawn", need: "Srirangam temple gopurams, early morning light if possible"}
+
+photos:
+  gate: "File:Ranganathaswamy Temple, Srirangam (49997987621).jpg"
+  deity: "File:Ranganathaswamy Temple, Srirangam (49998238702).jpg"
+  crowd: "File:Sri Ranganatha Swamy Temple, Srirangam - vrtmrtn2k26 (23).jpg"
+  temple: "File:Ranganathaswamy Temple, Srirangam (49997987691).jpg"
+  hall: "File:Sri Ranganathaswamy Temple, dedicated to Vishnu, in Srirangam, near Tiruchirappali (71) (37512125811).jpg"
 
 claims:
   - {id: c1, status: fact, text: "At Srirangam, the northern gate called Paramapada Vasal is opened only once a year, on Vaikuntha Ekadashi.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://hindutone.com/temples/srirangam-ranganatha-temple-grandest-vaikuntha-ekadashi/"]}
   - {id: c2, status: fact, text: "At daybreak the processional deity Namperumal is brought through it to the thousand-pillared hall.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}
   - {id: c3, status: tradition, text: "It is believed that whoever passes through the Paramapada Vasal attains Vaikuntha; it is also called the Svarga Vasal.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://hindutone.com/temples/srirangam-ranganatha-temple-grandest-vaikuntha-ekadashi/"]}
   - {id: c4, status: fact, text: "The festival lasts 20 days in two halves of ten: pagal pathu and ira pathu.", sources: ["https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi", "https://newsable.asianetnews.com/india/vaikunta-ekadasi-festival-begins-at-srirangam-with-grand-fervour-articleshow-n3c5grg"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat). Weak spot: no free photo of the Paramapada Vasal itself or of Namperumal; the gate and deity shots show Srirangam gopurams
 
 shots:
   - id: hook
@@ -71,5 +78,5 @@ shots:
     claims: [c1]
     template: end_question
     image: gate
-    top: {kicker: "HAVE YOU", head: "WALKED THROUGH IT?", color: sacred}
+    top: {kicker: "HAVE YOU", head: "BEEN THROUGH IT?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
