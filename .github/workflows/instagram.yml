@@ -1,4 +1,4 @@
-# Instagram Reels at the YouTube slot time (reelmaker/instagram.py). The Instagram API publishes at once and
+# Instagram Reels on Instagram's own slots, YouTube first (reelmaker/instagram.py; docs/15-growth.md §10). The Instagram API publishes at once and
 # cannot schedule, so this checks every 15 min: is a reel's public time past and it isn't on Instagram yet?
 # Then it posts that one (at most one per run, never two within 60 min), records it, and runs cleanup
 # (the master is deleted only once every platform has the reel).
