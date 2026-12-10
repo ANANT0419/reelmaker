@@ -3,7 +3,7 @@ id: "0049"
 slug: chankillo-towers
 status: draft
 special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
-special_at: "2026-12-20T03:30:00Z"   # 09:00 IST Dec 20
+special_at: "2026-12-20T10:30:00Z"   # 16:00 IST Dec 20 (midpoint slot)
 upload_title: "13 Towers in the Desert That Tell the Date"
 voice: am_michael
 speed: 1.16

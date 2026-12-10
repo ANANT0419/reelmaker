@@ -3,7 +3,7 @@ id: "0048"
 slug: karnak-solstice
 status: draft
 special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
-special_at: "2026-12-19T15:30:00Z"   # 21:00 IST Dec 19
+special_at: "2026-12-20T05:00:00Z"   # 10:30 IST Dec 20 (midpoint slot)
 upload_title: "Karnak Temple Points at the Winter Sunrise"
 voice: am_michael
 speed: 1.16

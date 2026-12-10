@@ -40,7 +40,7 @@ and then; the code retries, and a failing source is listed in `source_errors`.
 
 ## 3. Posting outside the schedule
 `reelmaker/posting.py` + `reelmaker/upload.py` (tests: `python -m unittest discover tests`):
-- A special goes public in its **own slots**: `special_slots_ist` in `config/pipeline.json`, default the **midpoints between regular slots** (with 00/06/12/18 IST: **03:00 09:00 15:00 21:00 IST**), one per slot, filling the first free one (a special pinned days ahead does not push the others back). Or at its `special_at` time, if that is 20+ min away, free, and not within 45 min of a regular slot.
+- A special goes public in its **own slots**: `special_slots_ist` in `config/pipeline.json`, default the **midpoints between regular slots** (with 08/13/19 IST since Dec 10: **01:30 10:30 16:00 IST**), one per slot, filling the first free one (a special pinned days ahead does not push the others back). Or at its `special_at` time, if that is 20+ min away, free, and not within 45 min of a regular slot.
 - It is recorded as `youtube.special: true` in `episodes/uploads/<id>.json`.
 - The regular queue ignores specials: `next_slot` and `scheduled_ahead` (the buffer, `buffer_max`) count regular reels only. So specials never move, delay or crowd out a regular reel.
 - A due special uploads first, even when the regular buffer is full. `paused: true` and a hold in the dashboard (`approved: false`) stop specials too.

@@ -85,7 +85,7 @@ def is_special(path: Path) -> bool:
 
 def special_at(path: Path) -> datetime | None:
     """Optional explicit public time for a special (`special_at: "2026-12-20T03:30:00Z"`); naive = UTC."""
-    m = re.search(r"^special_at:\s*[\"']?([0-9T:\-+.Z ]+?)[\"']?\s*$", path.read_text(), re.M)
+    m = re.search(r"^special_at:\s*[\"']?([0-9T:\-+.Z ]+?)[\"']?\s*(?:#.*)?$", path.read_text(), re.M)
     if not m:
         return None
     try:

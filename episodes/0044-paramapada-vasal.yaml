@@ -3,7 +3,7 @@ id: "0044"
 slug: paramapada-vasal
 status: draft
 special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
-special_at: "2026-12-18T09:30:00Z"   # 15:00 IST Dec 18
+special_at: "2026-12-18T05:00:00Z"   # 10:30 IST Dec 18 (midpoint slot)
 upload_title: "The Temple Door That Opens Once a Year"
 voice: am_michael
 speed: 1.16

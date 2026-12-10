@@ -3,7 +3,7 @@ id: "0047"
 slug: stonehenge-midwinter
 status: draft
 special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
-special_at: "2026-12-19T09:30:00Z"   # 15:00 IST Dec 19
+special_at: "2026-12-19T10:30:00Z"   # 16:00 IST Dec 19 (midpoint slot)
 upload_title: "Stonehenge Was Built for Winter Too"
 voice: am_michael
 speed: 1.16
