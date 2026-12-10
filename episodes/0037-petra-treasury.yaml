@@ -1,7 +1,7 @@
 # Episode 0037: Petra's "Treasury" never held treasure; people shot at its stone urn anyway (dot: myth-flip)
 id: "0037"
 slug: petra-treasury
-status: draft
+status: ready
 upload_title: "People Shot at This Urn Looking for Treasure"
 voice: am_michael
 speed: 1.16
@@ -16,7 +16,15 @@ photos_wanted:
   facade: {q: "Al-Khazneh Petra Treasury", need: "the Treasury facade, whole, from the front"}
   siq: {q: "Petra Siq Treasury view", need: "the first glimpse of the Treasury through the narrow Siq canyon"}
   urn: {q: "Al-Khazneh urn tholos bullet", need: "the urn/tholos at the top of the Treasury, close (bullet marks if visible)"}
+  front: {q: "Al-Khazneh Petra", need: "the Treasury front, whole, people small at its base"}
   scale: {q: "Petra Treasury people camels", need: "people or camels small in front of the Treasury, for scale"}
+
+photos:
+  facade: "File:The Treasury (Al Khazneh) at Petra (2).jpg"
+  urn: "File:The Treasury, Petra, Jordan6.jpg"
+  siq: "File:Trying to get the \"Indiana Jones\" shot of the Treasury at the end of the Siq. 2.jpg"
+  scale: "File:Jordan, Petra. The Treasury of the Pharaoh. People and camel.jpg"
+  front: "File:Al-Khazneh, Petra, Jordan.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Al-Khazneh was carved out of the sandstone rock face by the Nabataeans.", sources: ["https://en.wikipedia.org/wiki/Al-Khazneh", "https://www.aljazeera.com/news/2024/10/16/whats-so-spectacular-about-the-new-tomb-discovery-in-jordans-petra"]}
@@ -25,7 +33,7 @@ claims:
   - {id: c4, status: fact, text: "People fired guns at the urn to release the supposed treasure; bullet damage is visible. The urn is solid sandstone.", sources: ["https://en.wikipedia.org/wiki/Al-Khazneh", "https://www.sacred-destinations.com/jordan/petra-treasury"]}
   - {id: c5, status: contested, text: "Generally thought to be a royal tomb or temple, not certain.", sources: ["https://www.sacred-destinations.com/jordan/petra-treasury", "https://en.wikipedia.org/wiki/Al-Khazneh"]}
   - {id: c6, status: fact, text: "In 2024 archaeologists found a tomb beneath Al-Khazneh with 12 complete skeletons.", sources: ["https://www.aljazeera.com/news/2024/10/16/whats-so-spectacular-about-the-new-tomb-discovery-in-jordans-petra", "https://en.wikipedia.org/wiki/Al-Khazneh"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
@@ -54,7 +62,7 @@ shots:
     say: "But the urn is solid rock. And the building was probably a tomb. In twenty twenty four, archaeologists found twelve skeletons beneath it."
     claims: [c4, c5, c6]
     template: photo
-    image: scale
+    image: front
     top: {kicker: "THE REAL TREASURE", head: "12 SKELETONS", color: emph}
     hits: [{at: SOLID, fx: thud}, {at: SKELETONS, fx: thud}]
   - id: question

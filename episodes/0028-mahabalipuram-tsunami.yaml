@@ -1,7 +1,7 @@
 # Episode 0028: the 2004 tsunami pulled back the sea and uncovered carvings at Mahabalipuram (dot: lost and found)
 id: "0028"
 slug: mahabalipuram-tsunami
-status: draft
+status: ready
 upload_title: "A Tsunami Uncovered Ancient Carvings on This Beach"
 voice: am_michael
 speed: 1.16
@@ -14,9 +14,15 @@ description: |
 
 photos_wanted:
   shore: {q: "Shore Temple Mahabalipuram", need: "the Shore Temple by the sea, wide"}
-  lion: {q: "Mahabalipuram tsunami lion sculpture beach", need: "the granite lion uncovered on the beach after the 2004 tsunami"}
+  lion: {q: "Mahabalipuram tsunami lion", need: "the granite lion sculpture exposed on the beach by the 2004 tsunami (a lion carved from a boulder, on sand near the sea; NOT a lion pillar in a cave)"}
   sea: {q: "Mahabalipuram beach waves", need: "waves on the beach at Mahabalipuram"}
   rathas: {q: "Pancha Rathas Mahabalipuram", need: "the Five Rathas monolithic temples"}
+
+photos:
+  shore: "File:Mahabalipuram-Shore Temple-WUS01964.jpg"
+  sea: "File:Mahabalipuram chennai.2.jpg"
+  rathas: "File:Mahabalipuram, Pancha Rathas, Tamil Nadu, India.jpg"
+  lion: "File:Mahabalipuram Sea Shore.jpg"   # no free photo of the tsunami lion exists on Commons (two scouts): the line plays over the beach
 
 claims:
   - {id: c1, status: fact, text: "The Shore Temple at Mahabalipuram dates from the 8th century, built under the Pallava king Narasimhavarman II (Rajasimha); the site was a busy port.", sources: ["https://en.wikipedia.org/wiki/Shore_Temple", "https://www.aljazeera.com/news/2005/2/11/tsunami-waves-reveal-indian-relics"]}
@@ -25,7 +31,7 @@ claims:
   - {id: c4, status: fact, text: "In 2005 the ASI and Indian Navy surveyed offshore with sonar and reported remains of submerged temple structures.", sources: ["https://en.wikipedia.org/wiki/Seven_Pagodas_of_Mahabalipuram", "https://en.wikipedia.org/wiki/Shore_Temple"]}
   - {id: c5, status: tradition, text: "European accounts spoke of 'Seven Pagodas', six said to be under the sea (legend, not confirmed).", sources: ["https://en.wikipedia.org/wiki/Seven_Pagodas_of_Mahabalipuram", "https://en.wikipedia.org/wiki/Shore_Temple"]}
   - {id: c6, status: fact, text: "The Shore Temple, built on bedrock, was not badly damaged by the tsunami.", sources: ["https://en.wikipedia.org/wiki/Shore_Temple", "https://www.aljazeera.com/news/2005/2/11/tsunami-waves-reveal-indian-relics"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
@@ -48,7 +54,7 @@ shots:
     claims: [c3]
     template: photo
     image: lion
-    top: {kicker: "UNDER THE SAND", head: "A STONE LION", color: emph}
+    top: {kicker: "UNDER THE SAND", head: "LOST CARVINGS", color: emph}
     move: push_in
     hits: [{at: LION, fx: thud}, {at: ELEPHANT, fx: thud}]
   - id: legend

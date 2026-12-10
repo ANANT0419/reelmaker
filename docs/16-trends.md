@@ -5,8 +5,7 @@ schedule: the regular schedule keeps running, but we make 4-5 special Shorts on 
 version, and post them."
 
 ## 1. Trend radar
-`reelmaker/trends.py`, run by `.github/workflows/trends.yml` every 6 h (05:53 11:53 17:53 23:53 IST, about
-1 min on GitHub). Inputs: `research/trends.yaml` (topics, keywords, festival calendar). Output:
+`reelmaker/trends.py`, run by `.github/workflows/trends.yml` every hour (about 1 min on GitHub; YouTube search every 6 h). Inputs: `research/trends.yaml` (topics, keywords, festival calendar). Output:
 `status/trends.json` (written only when the fired/hot list changes, or daily). Free sources, no logins:
 
 | Source | What we read | Cost |
@@ -47,7 +46,7 @@ and then; the code retries, and a failing source is listed in `source_errors`.
 - `produce.yml` chaining is unchanged (`posting next` returns specials). Instagram (since Dec 10, growth chat) posts on its own slots (`instagram_slots_ist`, 12:00 18:30 21:30 IST) 24 h after YouTube; specials skip that delay and go **first** at the next Instagram slot (`instagram.due`).
 
 ## Instagram watch (owner, Dec 10: trends move fastest on Instagram)
-The radar runs **every 2 h** (YouTube search only every 6 h, to save Actions minutes) and reads Instagram through the Graph API with our own account:
+The radar runs **every hour** (YouTube search only every 6 h, to save Actions minutes) and reads Instagram through the Graph API with our own account:
 - **Hashtags** (`research/trends.yaml` → `instagram.hashtags`): each one's top posts; a post under 72 h old with 50,000+ likes is hot. Meta allows 30 unique hashtags per 7 days, so the list stays short and fixed.
 - **Profiles** (`instagram.profiles`): business/creator accounts in our niche; a post with 5× that account's median likes (and 10,000+) is hot. Empty for now: add handles the owner or the growth chat names.
 - **Patterns**: a hashtag that appears in the top posts of 3+ watched hashtags at once (a format or topic spreading) is listed under `patterns` in `status/trends.json`.

@@ -1,10 +1,10 @@
-# Trend radar (reelmaker/trends.py, docs/16-trends.md), every 2 h (~1 min; YouTube only every 6 h to save minutes).
+# Trend radar (reelmaker/trends.py, docs/16-trends.md), every hour (~1 min; YouTube search only every 6 h).
 # Writes status/trends.json (contents API, only when fire/hot change or daily) for the dashboard and the
 # trend chat. A topic that newly reaches "fire" opens one GitHub issue labelled "trend" (notifies the owner).
 # Nothing here researches or posts: the trend chat proposes 4-5 angles and waits for the owner's yes.
 name: trends
 on:
-  schedule: [{cron: "23 */2 * * *"}]   # every 2 h at :53 IST (Instagram trends move fast; owner, Dec 10)
+  schedule: [{cron: "23 * * * *"}]   # hourly at :53 IST (owner, Dec 10: trends every 45-60 min)
   workflow_dispatch:
 permissions:
   contents: write
