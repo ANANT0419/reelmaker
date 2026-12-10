@@ -1,7 +1,7 @@
 # Episode 0042: Srirangam, the world's largest Hindu temple, is seven walls deep, with a town inside (trend special: Vaikuntha Ekadashi, 1/4)
 id: "0042"
 slug: srirangam-seven-walls
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
 special_at: "2026-12-17T05:00:00Z"   # 10:30 IST Dec 17 (midpoint slot)
 upload_title: "The World's Largest Hindu Temple Has a Town Inside It"
@@ -21,12 +21,19 @@ photos_wanted:
   wall: {q: "Srirangam prakaram wall corridor", need: "one of the long enclosure walls or corridors at Srirangam"}
   hall: {q: "Srirangam thousand pillar mandapam", need: "the thousand-pillared hall at Srirangam"}
 
+photos:
+  aerial: "File:Ranganathaswamy Temple, Srirangam (49998238702).jpg"
+  gopurams: "File:Colorful gopurams Ranganathaswamy Temple, Srirangam temples town.jpg"
+  wall: "File:Trichy, Sri Ranganathaswamy Temple (6993701071).jpg"
+  street: "File:Ranganathaswamy Temple, Srirangam ttkcvrvb122k23iph (1).jpg"
+  hall: "File:Sri Ranganathaswamy Temple, dedicated to Vishnu, in Srirangam, near Tiruchirappali (71) (37512125811).jpg"
+
 claims:
   - {id: c1, status: fact, text: "Guinness World Records lists Srirangam as the world's largest Hindu temple: 63.1 ha (156 acres), perimeter 9,934 m (32,592 ft).", sources: ["https://www.guinnessworldrecords.com/world-records/74533-largest-hindu-temple-complex", "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple"]}
   - {id: c2, status: fact, text: "The temple has seven concentric enclosures (prakarams).", sources: ["https://www.guinnessworldrecords.com/world-records/74533-largest-hindu-temple-complex", "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple"]}
   - {id: c3, status: fact, text: "Its outer enclosures hold houses, shops and businesses: a living town inside the temple walls.", sources: ["https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam", "https://www.frommers.com/destinations/tiruchirappalli/attractions/srirangam-and-sri-ranganathaswamy-temple/"]}
   - {id: c4, status: contested, text: "It is often called the largest functioning Hindu temple in the world (Angkor Wat is larger but no longer a working Hindu temple).", sources: ["https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat)
 
 shots:
   - id: hook
