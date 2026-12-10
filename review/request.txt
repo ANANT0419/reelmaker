@@ -1,3 +1,6 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# temple batch 4 (Dec 10): scout photos
+0029-golden-temple-langar
+0030-ranakpur-pillars
+0031-todaiji-smaller
+0032-shwedagon-diamonds
