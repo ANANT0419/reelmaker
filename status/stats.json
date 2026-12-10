@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T04:38:39Z",
+ "at": "2026-12-10T09:31:51Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -16,8 +16,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1335,
-   "likeCount": 38,
+   "viewCount": 1346,
+   "likeCount": 39,
    "commentCount": 0
   },
   {
@@ -42,7 +42,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1365,
+   "viewCount": 1391,
    "likeCount": 30,
    "commentCount": 0
   },
@@ -55,8 +55,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 350,
-   "likeCount": 12,
+   "viewCount": 432,
+   "likeCount": 14,
    "commentCount": 0
   },
   {
@@ -68,8 +68,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1293,
-   "likeCount": 12,
+   "viewCount": 1355,
+   "likeCount": 11,
    "commentCount": 0
   },
   {
@@ -94,7 +94,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 488,
+   "viewCount": 541,
    "likeCount": 7,
    "commentCount": 0
   },
@@ -116,12 +116,12 @@
    "video": "eytstDddVtY",
    "url": "https://youtube.com/shorts/eytstDddVtY",
    "title": "He Found These Caves and Signed a 1,000-Year-Old Painting #Shorts",
-   "published": "2026-12-09T16:24:57Z",
-   "privacy": "private",
-   "publish_at": "2026-12-10T07:30:00Z",
+   "published": "2026-12-10T07:30:18Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 417,
+   "likeCount": 10,
    "commentCount": 0
   },
   {
@@ -131,7 +131,7 @@
    "title": "The World's Biggest Hindu Temple Isn't in India #Shorts",
    "published": "2026-12-09T16:19:35Z",
    "privacy": "private",
-   "publish_at": null,
+   "publish_at": "2026-12-12T07:30:00Z",
    "duration": "PT26S",
    "viewCount": 0,
    "likeCount": 0,
@@ -146,8 +146,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 20,
-   "likeCount": 1,
+   "viewCount": 452,
+   "likeCount": 14,
    "commentCount": 0
   },
   {
@@ -159,8 +159,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 213,
-   "likeCount": 5,
+   "viewCount": 758,
+   "likeCount": 14,
    "commentCount": 0
   },
   {
@@ -172,8 +172,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 245,
-   "likeCount": 3,
+   "viewCount": 547,
+   "likeCount": 8,
    "commentCount": 0
   },
   {
@@ -185,7 +185,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1233,
+   "viewCount": 1270,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -250,7 +250,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT20S",
-   "viewCount": 1,
+   "viewCount": 2,
    "likeCount": 1,
    "commentCount": 0
   },
@@ -263,8 +263,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 235,
-   "likeCount": 4,
+   "viewCount": 786,
+   "likeCount": 16,
    "commentCount": 0
   },
   {
@@ -272,12 +272,12 @@
    "video": "EorR5DaeZl4",
    "url": "https://youtube.com/shorts/EorR5DaeZl4",
    "title": "85 Temples Were Built Here. Only About 22 Survived #Shorts",
-   "published": "2026-12-10T03:08:16Z",
-   "privacy": "private",
-   "publish_at": "2026-12-10T05:15:00Z",
+   "published": "2026-12-10T05:15:24Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 346,
+   "likeCount": 9,
    "commentCount": 0
   },
   {
@@ -320,6 +320,32 @@
    "commentCount": 0
   },
   {
+   "episode": "0028",
+   "video": "yJOfN8AEPLY",
+   "url": "https://youtube.com/shorts/yJOfN8AEPLY",
+   "title": "A Tsunami Uncovered Ancient Carvings on This Beach #Shorts",
+   "published": "2026-12-10T05:08:04Z",
+   "privacy": "private",
+   "publish_at": "2026-12-12T13:30:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0030",
+   "video": "0-GHGPCbsmc",
+   "url": "https://youtube.com/shorts/0-GHGPCbsmc",
+   "title": "1,444 Carved Pillars, and They Say No Two Match #Shorts",
+   "published": "2026-12-10T05:09:15Z",
+   "privacy": "private",
+   "publish_at": "2026-12-13T02:30:00Z",
+   "duration": "PT24S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
    "episode": "0034",
    "video": "VoQY0Ol6McI",
    "url": "https://youtube.com/shorts/VoQY0Ol6McI",
@@ -333,6 +359,19 @@
    "commentCount": 0
   },
   {
+   "episode": "0035",
+   "video": "4rrV7xLDLuU",
+   "url": "https://youtube.com/shorts/4rrV7xLDLuU",
+   "title": "This Plain Once Had Over 10,000 Temples #Shorts",
+   "published": "2026-12-10T05:10:21Z",
+   "privacy": "private",
+   "publish_at": "2026-12-13T07:30:00Z",
+   "duration": "PT25S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
    "episode": "0036",
    "video": "NLvKJjl55FA",
    "url": "https://youtube.com/shorts/NLvKJjl55FA",
@@ -341,6 +380,19 @@
    "privacy": "private",
    "publish_at": "2026-12-12T02:30:00Z",
    "duration": "PT25S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0037",
+   "video": "PxG2rsTA1qI",
+   "url": "https://youtube.com/shorts/PxG2rsTA1qI",
+   "title": "People Shot at This Urn Looking for Treasure #Shorts",
+   "published": "2026-12-10T05:11:28Z",
+   "privacy": "private",
+   "publish_at": "2026-12-13T13:30:00Z",
+   "duration": "PT27S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
