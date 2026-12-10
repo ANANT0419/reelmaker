@@ -12,6 +12,13 @@ niche_keywords: [temple, mandir, shrine, cave, stepwell, pyramid, tomb, mummy, p
   buddhis*, jain, gurdwara, sikh, church, cathedral, mosque, monastery, pilgrim, kumbh, mela, unesco,
   heritage, fort, palace, ruins, solstice, equinox, eclipse, sanskrit, vedic, harappa, indus, gita]
 
+# Instagram (Graph API): Meta allows 30 unique hashtags per 7 days, so keep this list short and stable.
+# profiles: niche creator/business accounts to watch for outlier posts (business_discovery; personal accounts
+# can't be read). Add handles the owner or the growth chat names; an account must be checked before adding.
+instagram:
+  hashtags: [hindutemple, templesofindia, ancienthistory, archaeology, indianhistory, ramayana, mythology]
+  profiles: []
+
 topics:
   - id: solstice
     name: Winter solstice and sun-aligned monuments
