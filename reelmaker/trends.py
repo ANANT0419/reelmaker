@@ -229,7 +229,7 @@ def instagram(cfg: dict, now: datetime) -> list[dict]:
     uid = os.environ.get("IG_USER_ID")
     if not uid or _ig(uid, fields="id") is None:
         return [{"source": "instagram", "level": "error", "note": "needs IG_TOKEN, IG_USER_ID and a graph.facebook.com IG_API"}]
-    out, tag_hits = [], {}
+    out, tag_hits, seen = [], {}, 0
     fields = "caption,like_count,comments_count,timestamp,media_type,permalink"
     for tag in ig.get("hashtags", []):
         h = _ig("ig_hashtag_search", user_id=uid, q=tag)
@@ -237,6 +237,7 @@ def instagram(cfg: dict, now: datetime) -> list[dict]:
             out.append({"source": "instagram", "tag": tag, "level": "error"}); continue
         top = _ig(f"{h['data'][0]['id']}/top_media", user_id=uid, fields=fields, limit=50) or {}
         for m in top.get("data", []):
+            seen += 1
             if not m.get("timestamp") or _age_h(m["timestamp"], now) > IG_AGE_H:
                 continue
             cap = (m.get("caption") or "").replace("\n", " ")
@@ -262,6 +263,7 @@ def instagram(cfg: dict, now: datetime) -> list[dict]:
                 out.append({"source": "instagram", "via": "@" + user, "topic": topic_of(cap, cfg, label=cap[:60]) or f"ig:@{user} {cap[:50]}",
                             "likes": likes, "x_median": round(likes / med, 1), "hours": round(_age_h(m["timestamp"], now)),
                             "url": m.get("permalink"), "caption": cap[:120], "level": "hot"})
+    out.append({"source": "instagram", "level": "info", "posts_seen": seen})
     patterns = sorted(((t, sorted(v)) for t, v in tag_hits.items() if len(v) >= 3), key=lambda x: -len(x[1]))
     if patterns:
         out.append({"source": "instagram", "level": "pattern", "patterns": [{"hashtag": t, "seen_in": v} for t, v in patterns[:15]]})
@@ -289,7 +291,7 @@ def decide(signals: list[dict], cfg: dict) -> list[dict]:
     names = {t["id"]: t["name"] for t in cfg["topics"]}
     by: dict[str, list[dict]] = {}
     for s in signals:
-        if s.get("topic") and s["level"] not in ("error", "quiet", "pattern"):
+        if s.get("topic") and s["level"] not in ("error", "quiet", "pattern", "info"):
             by.setdefault(s["topic"], []).append(s)
     topics = []
     for tp, ss in by.items():
@@ -320,15 +322,16 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
     topics = decide(signals, cfg)
     errors = sorted({s["source"] for s in signals if s["level"] == "error"})
     patterns = next((s["patterns"] for s in signals if s["level"] == "pattern"), [])
+    ig_seen = next((s["posts_seen"] for s in signals if s["level"] == "info"), None)
     return {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fire": [t["topic"] for t in topics if t["state"] == "fire"],
-            "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns,
+            "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns, "instagram_posts_seen": ig_seen,
             "source_errors": errors,
             "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend "
                       "chat proposes it to the owner first. Nothing here starts a batch by itself."}
 
 
 def summary(r: dict) -> str:
-    lines = [f"trend radar {r['at']}: fire {r['fire'] or '-'}  hot {r['hot'] or '-'}"
+    lines = [f"trend radar {r['at']}: fire {r['fire'] or '-'}  hot {r['hot'] or '-'}  IG posts seen {r.get('instagram_posts_seen')}"
              + (f"  (sources failing: {', '.join(r['source_errors'])})" if r["source_errors"] else "")]
     for t in r["topics"]:
         bits = []
