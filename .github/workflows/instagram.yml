@@ -1,11 +1,16 @@
 # Instagram Reels on Instagram's own slots, YouTube first (reelmaker/instagram.py; docs/15-growth.md §10). The Instagram API publishes at once and
-# cannot schedule, so this checks every 15 min: is a reel's public time past and it isn't on Instagram yet?
+# cannot schedule, so this checks shortly after each Instagram slot (owner, Dec 10: not every 15 min):
+# twice per slot, 7 and 67 min after it (the slot stays open 2 h). The times follow config
+# instagram_slots_ist (12:00 18:30 21:30 IST = 06:30 13:00 16:00 UTC): if those change, change the cron too.
 # Then it posts that one (at most one per run, never two within 60 min), records it, and runs cleanup
 # (the master is deleted only once every platform has the reel).
 name: instagram
 run-name: ${{ inputs.episode && format('instagram {0}', inputs.episode) || 'instagram slot check' }}
 on:
-  schedule: [{cron: "7,22,37,52 * * * *"}]
+  schedule:
+    - cron: "37 6,7 * * *"     # 12:07 and 13:07 IST (slot 12:00)
+    - cron: "7 13,14 * * *"    # 18:37 and 19:37 IST (slot 18:30)
+    - cron: "7 16,17 * * *"    # 21:37 and 22:37 IST (slot 21:30)
   workflow_dispatch:
     inputs:
       episode: {description: "post this episode id now (test); blank = next due", required: false}
