@@ -7,7 +7,7 @@ Secrets come from environment variables (GitHub Actions secrets in automation):
 Commands:
   python -m reelmaker.upload auth-youtube               one-time device-code login, prints YT_REFRESH_TOKEN
   python -m reelmaker.upload refresh-instagram          extends the 60-day IG token, prints the new one
-  python -m reelmaker.upload schedule ID [ID ...]        already-uploaded private videos: go public 45 min apart
+  python -m reelmaker.upload schedule ID [ID ...]        already-uploaded private videos: give them the next free slots
   python -m reelmaker.upload EPISODE.yaml [--youtube] [--instagram] [--privacy private|unlisted|public]
 
 Each successful upload is recorded in episodes/uploads/<id>.json so a rerun never double-posts.
@@ -89,22 +89,15 @@ def yt_token() -> str:
     return t["access_token"]
 
 
-GAP_MIN = int(os.environ.get("YT_PUBLISH_GAP_MIN") or 45)   # owner, Dec 9 (confirmed that night): go public 45 min apart; 0 = don't schedule
+SCHEDULE = (os.environ.get("YT_SCHEDULE") or "on") != "off"   # off = upload private with no public time
 
 
 def next_publish_at() -> str | None:
-    """Scheduled public time for the next upload: 45 min after the latest one already scheduled, or 45 min
-    from now. YouTube keeps the video private until then, then makes it public by itself."""
-    if GAP_MIN <= 0:
+    """Public time for the next upload: the next free slot in posting.SLOTS_IST (owner, Dec 10: 4 morning,
+    4 evening, 75 min apart). YouTube keeps the video private until then, then makes it public by itself."""
+    if not SCHEDULE:
         return None
-    from datetime import datetime, timedelta, timezone
-    now = datetime.now(timezone.utc)
-    last = now
-    for f in (ROOT / "episodes" / "uploads").glob("*.json"):
-        at = (json.loads(f.read_text()).get("youtube") or {}).get("publish_at")
-        if at:
-            last = max(last, datetime.fromisoformat(at.replace("Z", "+00:00")))
-    return (last + timedelta(minutes=GAP_MIN)).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return posting.next_slot().replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def yt_upload(video: Path, title: str, desc: str, tags: list[str], privacy: str,
@@ -186,7 +179,7 @@ def ig_upload(video: Path, caption: str) -> str:
 
 # ---------- main ----------
 def yt_schedule(ids: list[str]) -> None:
-    """Give already-uploaded private videos a public time, 45 min apart, after anything already scheduled.
+    """Give already-uploaded private videos the next free public slots (posting.SLOTS_IST), in order.
     Skips videos that are already public or already scheduled. Records publish_at in episodes/uploads/<id>.json."""
     tok = yt_token()
     hdr = {"Authorization": f"Bearer {tok}"}

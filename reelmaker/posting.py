@@ -17,7 +17,7 @@ The Studio dashboard writes one file per episode, episodes/settings/<id>.json. T
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -101,8 +101,49 @@ def queue(now: datetime | None = None) -> list[tuple[Path, dict, str]]:
     return rows
 
 
+# YouTube public times (owner, Dec 10): 4 in the morning and 4 in the evening, 75 min apart, India time.
+# Keep 10-15 reels scheduled ahead: uploads stop at BUFFER_MAX and resume as each one goes public.
+SLOTS_IST = ["07:00", "08:15", "09:30", "10:45", "18:00", "19:15", "20:30", "21:45"]
+BUFFER_MAX = 15
+BUFFER_MIN = 10    # below this, the pipeline tick should be making more
+IST = timezone(timedelta(hours=5, minutes=30))
+UPLOADS = EPISODES / "uploads"
+
+
+def scheduled_times() -> list[datetime]:
+    out = []
+    for f in UPLOADS.glob("*.json"):
+        at = (json.loads(f.read_text()).get("youtube") or {}).get("publish_at")
+        if at:
+            out.append(datetime.fromisoformat(at.replace("Z", "+00:00")))
+    return out
+
+
+def scheduled_ahead(now: datetime | None = None) -> int:
+    """How many uploaded reels are still waiting for their public time."""
+    now = now or datetime.now(timezone.utc)
+    return sum(1 for t in scheduled_times() if t > now)
+
+
+def next_slot(now: datetime | None = None) -> datetime:
+    """The first free slot after both now (+20 min) and the last scheduled reel, so they go out in order."""
+    now = now or datetime.now(timezone.utc)
+    after = max([now + timedelta(minutes=20)] + scheduled_times())
+    day = after.astimezone(IST).date()
+    for d in range(30):
+        for hm in SLOTS_IST:
+            h, m = map(int, hm.split(":"))
+            t = datetime(day.year, day.month, day.day, h, m, tzinfo=IST) + timedelta(days=d)
+            if t > after:
+                return t.astimezone(timezone.utc)
+    raise RuntimeError("no slot in 30 days")
+
+
 def next_due(now: datetime | None = None) -> Path | None:
-    """The approved episode whose publish time passed longest ago (unscheduled ones first)."""
+    """The approved episode whose publish time passed longest ago (unscheduled ones first).
+    None while BUFFER_MAX reels are already scheduled on YouTube."""
+    if scheduled_ahead(now) >= BUFFER_MAX:
+        return None
     for p, _, state in queue(now):
         if state == "due":
             return p
@@ -114,6 +155,8 @@ if __name__ == "__main__":
     if cmd == "next":
         p = next_due()
         print(p.relative_to(ROOT) if p else "")
+    elif cmd == "buffer":
+        print(f"{scheduled_ahead()} scheduled ahead (keep {BUFFER_MIN}-{BUFFER_MAX}); next slot {next_slot().astimezone(IST):%a %d %b %H:%M} IST")
     elif cmd == "list":
         for p, s, state in queue():
             print(f"{state:9} {p.name:32} {','.join(s['platforms']) or '-':18} {s['privacy']:8} {s.get('publish_at') or 'asap'}")
