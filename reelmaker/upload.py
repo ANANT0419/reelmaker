@@ -72,6 +72,8 @@ def ig_caption(body: str, credits: str) -> str:
     by: dict[str, list[str]] = {}
     for m in re.finditer(r"^- .+? by (.+?), ([^,:]+?): https?://(?:commons\.)?(\w+)", credits, re.M):
         author, lic, site = m.group(1).strip(), m.group(2).strip(), m.group(3)
+        if re.search(r"public domain|^pd|cc0", lic, re.I):   # no attribution needed
+            continue
         src = {"wikimedia": "Wikimedia Commons", "unsplash": "Unsplash"}.get(site, site.capitalize())
         author = re.sub(r"\s*\(.*?\)|[\u2600-\u27ff]", "", author).strip()
         key = f"{src}, {lic}" if "unsplash" not in lic.lower() else src

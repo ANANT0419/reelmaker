@@ -10,7 +10,7 @@ straight away. **Auto-public (owner decision, Dec 9, confirmed that night):** ea
 | **Pipeline tick** | A scheduled Claude session (fresh each time, every hour; owner, Dec 9: don't wait 4 h) runs the steps below. Scheduled task "reelmaker pipeline tick". | Claude cloud |
 | **Builds** | Push to a `render/<batch>` branch: scouts photos, then builds reels; videos go to `~/Desktop/reelmaker`. | Owner's Mac (self-hosted runner) |
 | **Upload** | `produce.yml` (lead chat, Dec 9): a push that makes an episode `status: ready` starts a run; it uploads **private** and chains to the next due one. 16 uploads went through on Dec 9, so quota is not the limit at 8 a day; a quota stop retries at the 2-hourly fallback. The Studio can hold one (`approved: false`). Each upload is also given a public slot (`publishAt`, see above; `YT_SCHEDULE=off` turns it off; unaudited API projects may keep it private anyway), so a `ready` reel may go public without the owner watching it: keep the checks strict. | GitHub Actions |
-| **Instagram** | `instagram.yml` every 15 min posts each reel to Instagram when its YouTube public slot passes (Dec 10; `docs/15-instagram-setup.md`). The master is kept until then. Waiting for the owner's `IG_TOKEN`. | GitHub Actions |
+| **Instagram** | `instagram.yml` every 15 min posts each reel to Instagram when its YouTube public slot passes (Dec 10; `docs/15-instagram-setup.md`). The master is kept until then. Live on @aporia3.14 since Dec 10 (first post 0023). | GitHub Actions |
 
 ## One tick (do as much as fits; never wait more than ~20 min on a run)
 Read `CLAUDE.md`, `docs/10-status.md`, this file's ledger, `docs/07-pipeline.md`, `docs/09-research-method.md`.

@@ -1,5 +1,7 @@
 # Instagram setup (owner, about 15 minutes)
 
+**Done Dec 10, 2026:** account @aporia3.14, Meta app `reelmaker`, business portfolio `Reelmaker`. What actually worked (Meta changed the screens): app use case *Manage messaging & content on Instagram* → **API setup with Unified login** → create a business portfolio → step 1 *Create new configuration* (system-user token, never expires) → add the account as Instagram Tester → step 2 *Generate token* (log in with Instagram). That token is a Facebook Graph token: variables `IG_API=https://graph.facebook.com/v24.0` and `IG_USER_ID=17841424768559116` are set. The steps below are the original plan, kept for reference.
+
 Checked against Meta's developer docs on 10 Dec 2026. We use **"Instagram API with Instagram Login"**:
 no Facebook Page needed. Meta changes these screens often; if a button has a different name, pick the closest one
 and tell Claude what you saw.
