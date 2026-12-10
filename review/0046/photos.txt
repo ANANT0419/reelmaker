@@ -1,0 +1,5 @@
+entrance: File:Entrance to Newgrange passage tomb.jpg
+mound: File:Newgrange 029.jpg
+passage: File:Passage leading towards chamber of Newgrange passage tomb in Ireland.jpg
+pyramids: File:All Gizah Pyramids.jpg
+spiral: File:Newgrange Triple Spiral.jpg
