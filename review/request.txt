@@ -1,3 +1,6 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# trend special: Ramayana in stone (Dec 10), first pass: scout photos
+0038-angkor-ramayana
+0039-prambanan-ramayana
+0040-thailand-ramakien
+0041-hampi-hazara-rama
