@@ -10,7 +10,7 @@ Owner, Dec 10: "Our scheduled tasks need to be on time." GitHub's own cron fired
 | **1. Clock loop (primary)** | `clock.yml` stays up ~5h45m (`reelmaker.clock --loop 345`), sleeps until the next cron minute of any workflow, dispatches whatever is due ~30 s later, then starts its own successor (it waits in the `clock` concurrency group, so exactly one runs) | slot + ~30 s | GitHub Actions only (free: public repo) |
 | 2. Claude tick | hourly, step 0a: `reelmaker.clock --ensure-loop` restarts the loop if the chain broke, and dispatches missed slots itself | up to ~1 h late | Claude scheduled task + session |
 | 3. GitHub cron | the `schedule:` lines in each workflow (unchanged) | "best effort", has not fired here | GitHub |
-| (optional) outside pinger | cron-job.org or `scripts/pinger.gs` calling `clock.yml` every 5 min ('Optional pinger' below) | ~5 min | owner's account + token |
+| **cron-job.org pinger (set up by the owner, Dec 10)** | starts `clock.yml` every 5 min: its quick `check` job dispatches anything due and starts a new loop only if none runs (so it restarts a broken chain within 5 min; it never cancels the loop) | ~5 min | owner's account + token |
 
 - **The cron lines stay the one place times are set.** The clock reads `schedule:` from each workflow (and
   re-fetches main every wake-up, so a changed time takes effect within 15 min).
@@ -35,6 +35,18 @@ Owner, Dec 10: "Our scheduled tasks need to be on time." GitHub's own cron fired
 The **watchdog** (hourly) lists every slot of the last 3 h that ran later than this or never, and alerts if
 the clock loop is not running. `python -m reelmaker.clock --report` prints the last 24 h
 slot by slot (`+3.2 min ok`, `MISSED LATE`).
+
+## Alerts to the owner's phone (lead, Dec 10: the owner missed a slot and nobody told them)
+Free, no account: **ntfy**. Install the ntfy app (Android/iOS), tap +, subscribe to the topic in
+`config/pipeline.json` `ntfy_topic`. Pushed there:
+- **late slot**: the clock loop, once per slot that passes its on-time limit (Instagram 10 min, others 20–30);
+- **failed Instagram post**: instagram.yml, at once;
+- **watchdog problems** appearing or clearing (hourly): includes "clock loop not running", "Claude tick stopped".
+The watchdog issue also mentions @ANANT0419 (GitHub app push / email).
+Limit: if GitHub Actions itself is down, nothing in GitHub can alert. A dead-man check needs an outside
+service (optional: healthchecks.io, free account, pinged by the clock loop; not set up).
+The topic name sits in this public repo, so a stranger could read or spam it; alerts hold nothing secret.
+Change the name if that ever happens.
 
 ## Options compared (all free)
 | Option | Precision / reliability | Token lives | Owner setup | Failure modes |

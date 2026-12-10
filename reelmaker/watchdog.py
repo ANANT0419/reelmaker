@@ -187,6 +187,12 @@ def publish(code: str, issue: str, report: str = "report.txt", dry: bool = False
     if dry:
         print("would write:", body)
         return
+    from reelmaker import notify   # phone push when the problem list changes (docs/17-scheduler.md 'Alerts')
+    if new["ok"]:
+        notify.push("reelmaker: healthy again", "The watchdog found no problems.", "low", "white_check_mark")
+    else:
+        notify.push(f"reelmaker needs attention ({len(probs)})", "\n".join("- " + x for x in probs)
+                    + (f"\n{issue}" if issue else ""))
     out = subprocess.run(args, capture_output=True, text=True)
     print("status/watchdog.json written" if out.returncode == 0 else f"could not write status/watchdog.json: {out.stderr[:200]}")
 

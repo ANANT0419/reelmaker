@@ -20,5 +20,7 @@
  ],
  "instagram_delay_hours": 24,
  "builder": "mac",
- "_about_builder": "Where review builds (render-check: photo scouting and rendering) run. mac = the owner's Mac (self-hosted runner, vars.REVIEW_RUNNER). github = GitHub's own cloud runner (free; the repo is public; no Mac needed, videos reach the owner via the previews branch and the run's artifact). Read from main by each build. docs/07-pipeline.md 'Where builds run'."
+ "_about_builder": "Where review builds (render-check: photo scouting and rendering) run. mac = the owner's Mac (self-hosted runner, vars.REVIEW_RUNNER). github = GitHub's own cloud runner (free; the repo is public; no Mac needed, videos reach the owner via the previews branch and the run's artifact). Read from main by each build. docs/07-pipeline.md 'Where builds run'.",
+ "ntfy_topic": "reelmaker-aea68c433066",
+ "_about_ntfy": "Phone alerts (docs/17-scheduler.md 'Alerts'): install the ntfy app and subscribe to this topic. Late slots, failed Instagram posts and watchdog problems are pushed here. Change the name (and resubscribe) if strangers ever spam it."
 }

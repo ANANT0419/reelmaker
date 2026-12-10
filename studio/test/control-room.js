@@ -50,6 +50,7 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
     if (p === "/actions/runs") return json({workflow_runs: (u.searchParams.get("page") || "1") === "1" ? st.runs : []});
     if (p === "/actions/workflows/render-check.yml/runs") return json({workflow_runs: st.runs.filter(r => (r.path || "").endsWith("render-check.yml"))});
     if ((m0 = p.match(/^\/actions\/runs\/(\d+)\/jobs$/))) { const r = st.runs.find(x => String(x.id) === m0[1]); return json({jobs: r && r.job_started_at ? [{started_at: r.job_started_at}] : []}); }
+    if (p === "/actions/workflows/clock.yml/runs") return json({workflow_runs: st.clockRuns || []});
     if (p === "/commits") return json(st.tickCommits || []);
     if (p === "/issues" && st.issuesForbidden) return json({message: "Resource not accessible by personal access token"}, 403);
     if (p === "/issues") { const lbl = u.searchParams.get("labels"); return json(st.issues.filter(i => !lbl || (i.labels||[]).some(l => l.name === lbl))); }
@@ -221,6 +222,27 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   await shot(s.page, "s-topbar-mac.png", "header");
   await s.page.click('#userange button[data-v="week"]');
   await shot(s.page, "s-mac-and-usage.png", "#mac");
+  check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
+  await s.ctx.close();
+
+  console.log("4f. on time, Instagram slots, ntfy, builder");
+  s = await scenario(browser, "ontime", {clock: DEC9, mutate: st => { dec9(st);
+    const c = JSON.parse(st.files["config/pipeline.json"]); Object.assign(c, {instagram_since: "2026-12-09T00:00:00Z", instagram_slots_ist: ["12:00", "18:30", "21:30"], instagram_delay_hours: 24, builder: "mac", ntfy_topic: "reelmaker-test123"});
+    st.files["config/pipeline.json"] = JSON.stringify(c, null, 1);
+    st.clockRuns = [
+      {id: 31, status: "pending", created_at: "2026-12-09T17:17:00Z", updated_at: "2026-12-09T17:17:00Z", triggering_actor: {login: "owner"}},
+      {id: 30, status: "in_progress", created_at: "2026-12-09T15:00:00Z", run_started_at: "2026-12-09T15:00:10Z", updated_at: "2026-12-09T15:00:10Z", triggering_actor: {login: "github-actions[bot]"}}]; }});
+  await ready(s.page);
+  const ot = await s.page.textContent("#ontime");
+  check(/Clock loop running/.test(ot) && /last ping 3 min ago/.test(ot) && /Hourly tick/.test(ot) && /reelmaker-test123/.test(ot), "three layers and ntfy topic shown");
+  check(/12:00/.test(await s.page.textContent("#igslots")), "Instagram slots shown");
+  await s.page.click('#builder button[data-v="github"]');
+  check(/build on GitHub/.test(await s.page.textContent("#diff")), "builder switch shows as unsaved change");
+  await s.page.click("#save"); await s.page.waitForTimeout(500);
+  const wb = s.st.writes.filter(x => x.path === "config/pipeline.json").pop();
+  check(wb && JSON.parse(wb.text).builder === "github" && JSON.parse(wb.text).ntfy_topic === "reelmaker-test123", "builder saved, other keys kept");
+  check(/Safe to close now/.test(await s.page.textContent("#macpill")), "Mac safe when building on GitHub");
+  await shot(s.page, "s-ontime.png", "#ontime"); await shot(s.page, "s-controls-full.png", "#controls");
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 
