@@ -153,6 +153,22 @@ def token_status() -> None:
         print("Instagram token: new token recorded, expires", st["expires"] or "never")
 
 
+def ig_copy(video: Path) -> Path:
+    """An Instagram-spec copy (Meta's Reel specs: AAC at most 128 kbps / 48 kHz, no edit lists, moov first).
+    The picture is copied as is; only the audio is re-encoded. 0041 failed with ProcessingFailedError
+    on the master itself (192 kbps audio, edit list)."""
+    import shutil, subprocess
+    if not shutil.which("ffmpeg"):
+        print("ffmpeg not found; uploading the master as is")
+        return video
+    out = video.with_name("instagram.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-map", "0:v:0", "-map", "0:a:0",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+                    "-use_editlist", "0", "-movflags", "+faststart", str(out)], check=True)
+    print(f"Instagram copy: {out.stat().st_size // 1_000_000} MB (audio 128k, no edit list)")
+    return out
+
+
 def post(eid: str | None = None) -> int:
     from reelmaker import master, upload, cleanup
     import yaml
@@ -185,7 +201,7 @@ def post(eid: str | None = None) -> int:
         print(f"{eid}: no reviewed master to post (deleted, or the episode changed since). Re-run its "
               "review build (render/* branch) to make one; skipping.")
         return 1
-    video = master._paths(path)[1]
+    video = ig_copy(master._paths(path)[1])
     caption = upload.texts(ep)["ig_caption"]
     print(f"posting {eid} to Instagram ({video.stat().st_size // 1_000_000} MB)\n--- caption ---\n{caption}\n---", flush=True)
     mid = upload.ig_upload(video, caption)

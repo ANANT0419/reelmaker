@@ -35,7 +35,9 @@ jobs:
           n=$(python3 -c "from reelmaker import instagram as i; print(len(i.due()))")
           echo "due: $n"; [ "$n" -gt 0 ] && echo "go=true" >> "$GITHUB_OUTPUT" || echo "go=false" >> "$GITHUB_OUTPUT"
       - if: steps.plan.outputs.go == 'true'
-        run: pip install -q pyyaml requests
+        run: |
+          pip install -q pyyaml requests
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)   # Instagram-spec copy (instagram.ig_copy)
       - name: post
         if: steps.plan.outputs.go == 'true'
         env:
