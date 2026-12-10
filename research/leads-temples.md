@@ -35,3 +35,17 @@ two independent sources before it is scripted (`docs/09-research-method.md`). Sc
 - "Carved, not built": Kailasa, Lalibela, Petra, Abu Simbel.
 - "Lost and found": Ajanta (1819), Sanchi (1818), Borobudur (1814), Rani ki Vav (1940s), Angkor (1860s in the West).
 - "Still in worship after 1,000 years": Brihadeeswarar, Angkor, Ise, Hagia Sophia (history of changing faiths).
+
+## Growth leads (Dec 10, from `docs/15-growth.md`)
+Shaped by what beats channel medians in the niche: a "Why…?" about a living tradition, a then-vs-now with a real old photo, or a hidden detail, each answered with a fact/tradition label. Leads only: two sources each before scripting.
+- **Why Konark's assembly hall was filled with sand in 1903** (British engineers sealed it to stop collapse; the ASI began removing the sand in the 2020s). Then-vs-now: 1890s Commons photos vs today. *Hot this week on another channel: find our own angle or wait.*
+- **Jagannath's Nabakalebara**: the wooden idols are replaced every 12–19 years (in years with an extra lunar month); the last time was 2015. Why wood? Tradition vs documented practice.
+- **Shani Shingnapur, the village without front doors**: tradition; a bank branch opened there without locks (2011, widely reported). Check what is true now.
+- **Lepakshi's hanging pillar**: measure what is known (the gap, the "British engineer moved it" story = tradition).
+- **Musical pillars** (Vittala at Hampi, Nellaiappar, Meenakshi): what the studies actually measured.
+- **Ramappa's "floating bricks"**: a 2010s study of their density; UNESCO 2021. Fact vs claim.
+- **Then vs now, old photographs** (Commons/Getty CC0, 1850s–1900s): Brihadeeswarar (Tripe, 1858), Madurai Meenakshi gopurams, Khajuraho before clearing, Mahabalipuram Shore Temple in sand, Somnath before rebuilding (1869 photo vs today), Hampi Virupaksha (not the stone chariot: taken).
+- **Tirupati's hair offering**: why devotees shave, and where the hair goes (auctions; TTD figures). Numbers as estimates.
+- **Why Nandi faces the shrine / why temple bells / why coconuts are broken**: everyday "why"s, answered with text sources, labelled tradition.
+- **Thirupparankundram and other temple-tradition court cases**: only with a fresh news peg and neutral sourcing.
+- **Somnath: destroyed and rebuilt (1026 → 1951)**: a "still standing" story; handle the history neutrally, cite historians.
