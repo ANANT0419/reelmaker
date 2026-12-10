@@ -15,7 +15,7 @@ Live at `https://anant0419.github.io/reelmaker-studio/` (a copy of `studio/index
 | **Controls** | Public times (IST; count = reels a day), keep-scheduled min/max, pause uploads; says what a change means before saving | `config/pipeline.json` |
 | **Request reels** | One topic, or N in a niche | `topics/requests.yaml` (same format as before) |
 | **Production** | Batches by ledger stage (researching / photos / building), time in stage, live Mac run with progress, ready count, scheduled buffer, render branches | `docs/14-continuous.md` ledger, render-check runs, branches |
-| **Library** | Everything posted, newest first, with YouTube links. Views/likes slot is empty until YouTube is re-authorised with the full `youtube` scope | `episodes/published.json`, uploads |
+| **Library** | Everything posted, with YouTube links; per reel views, % viewed, shares, subscribers gained (sortable). **Refresh stats** starts `stats.yml`. Without the full YouTube login it says "Stats need the full YouTube login (docs/07, step 4)"; analytics run about 2 days behind | `episodes/published.json`, uploads, `status/stats.json` |
 
 ## What it writes (only these, via the contents API)
 - `config/pipeline.json`: only the fields changed on the page, applied to a fresh read, so edits made elsewhere survive. A push here starts an upload check.
@@ -30,7 +30,7 @@ It never writes episode YAML. Every write re-reads the file and sends its sha; i
 - `VERSION` in the page: the page reads `studio/index.html` from the repo once per load and shows a banner if the repo's copy is newer than the hosted one (i.e. someone forgot the copy step).
 
 ## Key (fine-grained token)
-github.com → Settings → Developer settings → Fine-grained tokens → the reelmaker key (or a new one): Only select repositories → `reelmaker`; permissions **Contents: Read and write**, **Actions: Read**. **Issues: Read** is optional: without it the watchdog card reads `status/watchdog.json`, which the hourly watchdog rewrites whenever its verdict changes. Keys saved by the old Studio are picked up automatically (same address). Expiry: when it expires the page says so and shows the connect screen.
+github.com → Settings → Developer settings → Fine-grained tokens → the reelmaker key (or a new one): Only select repositories → `reelmaker`; permissions **Contents: Read and write**, **Actions: Read and write** (write only for Refresh stats). **Issues: Read** is optional: without it the watchdog card reads `status/watchdog.json`, which the hourly watchdog rewrites whenever its verdict changes. Keys saved by the old Studio are picked up automatically (same address). Expiry: when it expires the page says so and shows the connect screen.
 
 ## Safety
 - Strict content policy: scripts only inline + js-yaml 4.1.0 from cdnjs (pinned, integrity hash); network only `api.github.com`; images only `i.ytimg.com` (YouTube thumbnails, no key sent). No referrer.

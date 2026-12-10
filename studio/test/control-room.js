@@ -44,12 +44,14 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
     const req = route.request(), u = new URL(req.url()), p = u.pathname.replace("/repos/" + REPO, "");
     if (delay) await new Promise(r => setTimeout(r, delay));
     if (status) return route.fulfill({status, body: JSON.stringify({message: "Bad credentials"}), contentType: "application/json"});
+    let m0;
     const json = (o, s = 200) => route.fulfill({status: s, body: JSON.stringify(o), contentType: "application/json"});
     if (p === "") return json({full_name: REPO});
     if (p === "/actions/runs") return json({workflow_runs: st.runs});
     if (p === "/issues" && st.issuesForbidden) return json({message: "Resource not accessible by personal access token"}, 403);
     if (p === "/issues") { const lbl = u.searchParams.get("labels"); return json(st.issues.filter(i => !lbl || (i.labels||[]).some(l => l.name === lbl))); }
     if (p === "/branches") return json(st.branches);
+    if ((m0 = p.match(/^\/actions\/workflows\/([\w.-]+)\/dispatches$/)) && req.method() === "POST") { st.dispatched = m0[1]; return route.fulfill({status: 204, body: ""}); }
     let m;
     if ((m = p.match(/^\/git\/blobs\/(\w+)$/))) return blobs[m[1]] != null ? route.fulfill({status: 200, body: blobs[m[1]]}) : json({message: "Not Found"}, 404);
     if ((m = p.match(/^\/contents\/(.+)$/))) {
@@ -81,7 +83,15 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
 (async () => {
   const browser = await chromium.launch();
   const DEC9 = "2026-12-09T17:20:00Z";          // real data at a moment when 0018-0022 were scheduled
-  const dec9 = st => { st.files["status/tick.json"] = JSON.stringify({at: "2026-12-09T17:02:00Z", by: "tick", summary: "batch 2 checked and ready; 0018-0022 uploading"}); };
+  // Pin the repo as it was on Dec 9 evening, so the checks don't drift as the pipeline moves on.
+  const dec9 = st => {
+    st.files["status/tick.json"] = JSON.stringify({at: "2026-12-09T17:02:00Z", by: "tick", summary: "batch 2 checked and ready; 0018-0022 uploading"});
+    st.files["config/pipeline.json"] = JSON.stringify({_about: "pinned for the test", youtube_slots_ist: ["07:00", "08:15", "09:30", "10:45", "18:00", "19:15", "20:30", "21:45"], buffer_min: 10, buffer_max: 15, paused: false, watchdog_stale_hours: 3}, null, 1);
+    delete st.files["status/watchdog.json"];
+    for (const k of Object.keys(st.files)) if (/^episodes\/uploads\/\d{4}\.json$/.test(k) && JSON.parse(st.files[k]).youtube.at * 1000 > Date.parse(DEC9)) delete st.files[k];
+    st.files["episodes/published.json"] = JSON.stringify(JSON.parse(st.files["episodes/published.json"]).filter(id => +id < 23));
+    for (const k of Object.keys(st.files)) if (/^episodes\/\d{4}-.*\.yaml$/.test(k) && +k.slice(9, 13) >= 23) st.files[k] = st.files[k].replace(/^status: ready/m, "status: draft");
+  };
 
   console.log("1. now, real data");
   let s = await scenario(browser, "now");
@@ -156,6 +166,24 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   await ready(s.page);
   check(await s.page.locator("#h-dog.bad").count() === 1 && /waiting over an hour/.test(await s.page.textContent("#h-dog")), "watchdog alert shown from the status file");
   await shot(s.page, "s-watchdog-from-file.png", "#health");
+  check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
+  await s.ctx.close();
+
+  console.log("4c. library stats");
+  s = await scenario(browser, "stats", {clock: DEC9, mutate: st => { dec9(st);
+    const vids = Object.keys(st.files).filter(k => /^episodes\/uploads\/\d{4}\.json$/.test(k)).map((k, i) => {
+      const id = k.slice(17, 21), y = JSON.parse(st.files[k]).youtube;
+      return {episode: id, video: y.id, url: y.url, viewCount: String(1200 * (i + 1) + 37), likeCount: String(40 + i),
+              analytics: {views: 1000 * (i + 1), averageViewPercentage: 55 + (i * 7) % 40, shares: 3 * i, subscribersGained: i % 5, subscribersLost: i % 2}}; });
+    st.files["status/stats.json"] = JSON.stringify({at: "2026-12-09T02:23:00Z", has: {video_stats: true, analytics: true}, analytics_error: null, videos: vids}); }});
+  await ready(s.page);
+  check(/views/.test(await s.page.textContent("#lib")) && !(await s.page.locator("#libsort").isHidden()), "library shows stats and sort");
+  await s.page.click('#libsort button[data-v="views"]');
+  const firstViews = await s.page.locator("#lib a .stats b").first().textContent();
+  check(/k$/.test(firstViews), "sorted by views, top shows " + firstViews);
+  await s.page.click("#statsbtn"); await s.page.waitForTimeout(400);
+  check(s.st.dispatched === "stats.yml", "Refresh stats dispatches stats.yml");
+  await shot(s.page, "s-library-stats.png", "#library");
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 
