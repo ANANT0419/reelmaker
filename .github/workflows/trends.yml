@@ -18,12 +18,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, sparse-checkout: "reelmaker\nresearch/trends.yaml\nstatus\ntopics", sparse-checkout-cone-mode: false}
-      - run: pip install -q pyyaml yt-dlp
+      - run: pip install -q pyyaml
       - env:
           GH_TOKEN: ${{ github.token }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID || vars.IG_USER_ID }}
           IG_API: ${{ vars.IG_API }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           yt=""; case "$(date -u +%H)" in 00|06|12|18) ;; *) yt="--no-youtube" ;; esac
           [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scheduled }}" != "true" ] && yt=""

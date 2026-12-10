@@ -2,8 +2,8 @@
 one is "very high in numbers", i.e. worth a batch of 4-5 special Shorts outside the regular schedule.
 
 Free sources only, no logins: the calendar in research/trends.yaml, Wikimedia pageviews (per-article and
-the daily top list), Google Trends' public daily RSS (India, US), and YouTube search metadata via yt-dlp
-(optional). Writes status/trends.json. It never starts a batch: a firing topic is a proposal for the owner.
+the daily top lists, incl. India), Google Trends' public RSS (India, US), news and heritage RSS feeds, public
+Instagram trend roundups, and the YouTube Data API with the channel's own login (never page scraping). Writes status/trends.json. It never starts a batch: a firing topic is a proposal for the owner.
 
   python -m reelmaker.trends                 run every source, write status/trends.json, print a summary
   python -m reelmaker.trends --no-youtube    skip YouTube (fastest)
@@ -17,7 +17,9 @@ Trigger ("very high in numbers"), per topic:
            wiki      yesterday >= 5x the article's 30-day median and >= 20,000 views (extreme: 10x, 100,000)
            wikitop   a niche article in yesterday's English-Wikipedia top 1000 with >= 50,000 views
            gtrends   Google Trends daily (IN or US) with approx traffic >= 20,000 (extreme: 100,000)
-           youtube   a video under 72 h old with >= 5,000 views/hour and views >= 3x its channel's subscribers
+           youtube   a Short under 72 h old with >= 5,000 views/hour (Data API search + stats)
+           news      3+ niche stories in 24 h from 2+ feeds (RSS)
+           wikitop_in a niche article in India's Wikipedia top list with >= 10,000 views
            instagram a post under 72 h old in a watched hashtag's top posts with >= 50,000 likes, or a watched
                      profile's post with >= 5x that profile's median likes and >= 10,000 likes
            owner     a trend the owner reported (topics/requests.yaml, kind: trend): fires at once, as a proposal
@@ -79,8 +81,16 @@ def has(text: str, kw: str) -> bool:
     return re.search(pat, text.lower()) is not None
 
 
+def excluded(text: str, cfg: dict) -> bool:
+    """Politics, communal angles, crime and tragedies are never proposed (owner rules)."""
+    return any(has(text, k) for k in cfg.get("exclude_keywords", []))
+
+
 def topic_of(text: str, cfg: dict, label: str | None = None) -> str | None:
-    """The topic whose keyword appears in text, else 'niche:<label>' if a niche keyword does, else None."""
+    """The topic whose keyword appears in text, else 'niche:<label>' if a niche keyword does, else None.
+    None for anything on the exclude list."""
+    if excluded(text, cfg):
+        return None
     for t in cfg["topics"]:
         if any(has(text, k) for k in t["keywords"]):
             return t["id"]
@@ -121,6 +131,31 @@ def wiki(cfg: dict, today: date) -> list[dict]:
                      "hot" if r >= WIKI_RATIO and y >= WIKI_MIN else "rising" if r >= 2 else "quiet")
             out.append({"source": "wiki", "topic": t["id"], "article": a, "yesterday": y, "median30": round(med),
                         "ratio": round(r, 1), "level": level})
+    return out
+
+
+TOP_IN_MIN = 10_000   # top-per-country/IN gives rounded views; India-only numbers are smaller
+
+
+def wikitop_in(cfg: dict, today: date) -> list[dict]:
+    """What India is reading on Wikipedia (all languages; yesterday or the day before)."""
+    for back in (1, 2):
+        d = today - timedelta(days=back)
+        raw = get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/IN/all-access/{d:%Y/%m/%d}", tries=2)
+        if raw:
+            break
+    else:
+        return [{"source": "wikitop_in", "level": "error"}]
+    out = []
+    for a in json.loads(raw)["items"][0]["articles"]:
+        title = a["article"].replace("_", " ")
+        views = a.get("views_ceil") or a.get("views") or 0
+        if ":" in title or views < TOP_IN_MIN:
+            continue
+        tp = topic_of(title, cfg)
+        if tp:
+            out.append({"source": "wikitop_in", "topic": tp, "article": a["article"], "project": a.get("project"),
+                        "rank": a.get("rank"), "views": views, "day": d.isoformat(), "level": "hot"})
     return out
 
 
@@ -170,42 +205,65 @@ def gtrends(cfg: dict) -> list[dict]:
     return out
 
 
-def youtube(cfg: dict, now: datetime) -> list[dict]:
-    """One search per topic that has a `youtube` query (uploaded this week), then full metadata for the 4
-    most-viewed results. Needs yt-dlp; skipped quietly without it."""
+def _yt_token() -> str | None:
+    """OAuth access token from the channel's refresh token (repo secrets YT_CLIENT_ID/SECRET/REFRESH_TOKEN)."""
+    import os
+    ids = [os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")]
+    if not all(ids):
+        return None
+    data = urllib.parse.urlencode({"client_id": ids[0], "client_secret": ids[1], "refresh_token": ids[2],
+                                   "grant_type": "refresh_token"}).encode()
     try:
-        import yt_dlp  # noqa: F401
-    except ImportError:
-        return [{"source": "youtube", "level": "error", "note": "yt-dlp not installed"}]
+        with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=data), timeout=30) as r:
+            return json.loads(r.read()).get("access_token")
+    except (urllib.error.URLError, ValueError):
+        return None
+
+
+def _yt(path: str, tok: str, **params) -> dict | None:
+    url = "https://www.googleapis.com/youtube/v3/" + path + "?" + urllib.parse.urlencode(params)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": f"Bearer {tok}"}), timeout=30) as r:
+            return json.loads(r.read())
+    except (urllib.error.URLError, ValueError):
+        return None
+
+
+YT_SEARCHES_PER_RUN = 4   # search.list has its own 100-calls/day bucket (June 2026): 4 an hour = 96
+
+
+def youtube(cfg: dict, now: datetime) -> list[dict]:
+    """YouTube Data API (not page scraping, which YouTube's terms forbid): for up to 4 topic queries a run,
+    the most-viewed Shorts of the last 48 h (search.list, 1 call each), then their stats (videos.list, 1 unit)
+    to get views per hour. Uses the channel's own OAuth login; stats are not stored beyond the run's output."""
+    tok = _yt_token()
+    if not tok:
+        return [{"source": "youtube", "level": "error", "note": "needs YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"}]
+    queries = [t for t in cfg["topics"] if t.get("youtube")]
+    if not queries:
+        return []
+    k = now.hour % max(1, len(queries))             # rotate topics across hours to stay in quota
+    queries = (queries[k:] + queries[:k])[:YT_SEARCHES_PER_RUN]
+    after = (now - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
     out = []
-    for t in cfg["topics"]:
-        q = t.get("youtube")
-        if not q:
-            continue
-        url = "https://www.youtube.com/results?search_query=" + urllib.parse.quote_plus(q) + "&sp=EgIIAw%253D%253D"  # this week
-        r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J", "--playlist-end", "20", url],
-                           capture_output=True, text=True, timeout=120)
-        try:
-            entries = [e for e in json.loads(r.stdout)["entries"] if e.get("view_count")]
-        except (ValueError, KeyError, TypeError):
+    for t in queries:
+        r = _yt("search", tok, part="id", q=t["youtube"], type="video", order="viewCount", publishedAfter=after,
+                videoDuration="short", maxResults=15, relevanceLanguage="en")
+        if r is None:
             out.append({"source": "youtube", "topic": t["id"], "level": "error"}); continue
-        for e in sorted(entries, key=lambda e: -e["view_count"])[:4]:
-            d = subprocess.run([sys.executable, "-m", "yt_dlp", "-j", "--skip-download", "--no-warnings",
-                                f"https://www.youtube.com/watch?v={e['id']}"], capture_output=True, text=True, timeout=120)
-            try:
-                v = json.loads(d.stdout)
-            except ValueError:
-                continue
-            ts = v.get("timestamp")
-            if not ts:
-                continue
-            age = max(1.0, (now.timestamp() - ts) / 3600)
-            views, subs = v.get("view_count") or 0, v.get("channel_follower_count") or 0
+        ids = [i["id"]["videoId"] for i in r.get("items", []) if i.get("id", {}).get("videoId")]
+        if not ids:
+            continue
+        v = _yt("videos", tok, part="snippet,statistics,contentDetails", id=",".join(ids)) or {}
+        for it in v.get("items", []):
+            pub = datetime.fromisoformat(it["snippet"]["publishedAt"].replace("Z", "+00:00"))
+            age = max(1.0, (now - pub).total_seconds() / 3600)
+            views = int(it.get("statistics", {}).get("viewCount", 0))
             vph = views / age
-            hot = age <= YT_AGE_H and vph >= YT_VPH and (not subs or views >= YT_SUB_X * subs)
-            out.append({"source": "youtube", "topic": t["id"], "title": v.get("title", "")[:100], "url": v.get("webpage_url"),
-                        "channel": v.get("channel"), "subs": subs, "views": views, "hours": round(age), "views_per_hour": round(vph),
-                        "short": (v.get("duration") or 999) <= 180, "level": "hot" if hot else "quiet"})
+            out.append({"source": "youtube", "topic": t["id"], "title": it["snippet"]["title"][:100],
+                        "url": f"https://youtube.com/shorts/{it['id']}", "channel": it["snippet"].get("channelTitle"),
+                        "views": views, "hours": round(age), "views_per_hour": round(vph),
+                        "level": "hot" if age <= YT_AGE_H and vph >= YT_VPH else "quiet"})
     return out
 
 
@@ -303,6 +361,56 @@ def owner_tips(cfg: dict) -> list[dict]:
     return out
 
 
+# ---------- news and heritage feeds (RSS; checked live Dec 10, 2026) ----------
+NEWS_FEEDS = {
+    "archaeology.org": "https://archaeology.org/feed/",
+    "livescience": "https://www.livescience.com/feeds/tag/archaeology",
+    "sciencedaily": "https://www.sciencedaily.com/rss/fossils_ruins/archaeology.xml",
+    "unesco-whc": "https://whc.unesco.org/en/news/rss/",
+    "thehindu-culture": "https://www.thehindu.com/society/history-and-culture/feeder/default.rss",
+    "thehindu-national": "https://www.thehindu.com/news/national/feeder/default.rss",
+    "indianexpress-culture": "https://indianexpress.com/section/lifestyle/art-and-culture/feed/",
+    "toi": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+    "pib": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=3",   # reg=3 keeps it English
+}
+NEWS_HOURS = 24
+
+
+def news(cfg: dict, now: datetime) -> list[dict]:
+    """Niche stories from the last 24 h. A topic covered by 3+ stories from 2+ feeds is hot."""
+    from email.utils import parsedate_to_datetime
+    import html as _html
+    out = []
+    for name, url in NEWS_FEEDS.items():
+        raw = get(url, tries=2)
+        if not raw:
+            out.append({"source": "news", "feed": name, "level": "error"}); continue
+        for it in re.findall(r"(?s)<item[ >](.*?)</item>", raw.decode("utf-8", "replace"))[:60]:
+            ti = _html.unescape(re.sub(r"<!\[CDATA\[|\]\]>|<[^>]+>", "", (re.search(r"(?s)<title>(.*?)</title>", it) or [None, ""])[1])).strip()
+            d = (re.search(r"(?s)<pubDate>(.*?)</pubDate>", it) or [None, ""])[1].strip()
+            try:
+                t = parsedate_to_datetime(d)
+                t = t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+            except (TypeError, ValueError):
+                continue
+            if now - t > timedelta(hours=NEWS_HOURS):
+                continue
+            tp = topic_of(ti, cfg, label=ti)
+            if tp:
+                link = (re.search(r"(?s)<link>(.*?)</link>", it) or [None, ""])[1].strip()
+                out.append({"source": "news", "feed": name, "topic": tp, "title": ti[:140], "url": link,
+                            "hours": round((now - t).total_seconds() / 3600), "level": "rising"})
+    by: dict[str, list] = {}
+    for s_ in out:
+        if s_.get("topic"):
+            by.setdefault(s_["topic"], []).append(s_)
+    for tp, ss in by.items():
+        if len(ss) >= 3 and len({x["feed"] for x in ss}) >= 2:
+            for x in ss:
+                x["level"] = "hot"
+    return out
+
+
 # ---------- Instagram trend roundups (public pages; Meta's API is closed to us) ----------
 # Pages whose robots.txt allows reading (checked Dec 10, 2026; research_notes/.../instagram.md). We keep only
 # trend/song names as text and never open instagram.com. Refreshed at most once a day (cached in trends.json).
@@ -312,7 +420,7 @@ ROUNDUPS = {
     "socialbee": "https://socialbee.com/blog/trending-instagram-songs-this-week/",   # weekly songs
     "metricool": "https://metricool.com/trending-instagram-songs/",         # weekly top 10 songs
     "buffer": "https://buffer.com/resources/trending-audio-instagram/",     # monthly songs
-    "socialketchup": "https://socialketchup.in/rss",                        # India: weekly trend roundup (RSS)
+    "socialketchup": "https://www.socialketchup.in/rss",                        # India: weekly trend roundup (RSS)
 }
 ROUNDUP_MAX_AGE = timedelta(hours=20)
 
@@ -452,8 +560,8 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     cfg = load_input()
     today = now.date()
-    signals = (owner_tips(cfg) + calendar(cfg, today) + wiki(cfg, today) + wikitop(cfg, today) + gtrends(cfg)
-               + instagram(cfg, now))
+    signals = (owner_tips(cfg) + calendar(cfg, today) + wiki(cfg, today) + wikitop(cfg, today)
+               + wikitop_in(cfg, today) + gtrends(cfg) + instagram(cfg, now) + news(cfg, now))
     if use_youtube:
         signals += youtube(cfg, now)
     try:
@@ -493,6 +601,10 @@ def summary(r: dict) -> str:
                 bits.append(f"YT {s['views_per_hour']}/h '{s['title'][:40]}'")
             elif s["source"] == "instagram":
                 bits.append(f"IG {s['via']} {s['likes']} likes in {s['hours']} h")
+            elif s["source"] == "wikitop_in":
+                bits.append(f"India wiki #{s['rank']} {s['article']} {s['views']}")
+            elif s["source"] == "news":
+                bits.append(f"news ({s['feed']}) '{s['title'][:50]}'")
             elif s["source"] == "roundup":
                 bits.append(f"IG roundup ({s['via']}) '{s['item'][:40]}'")
             elif s["source"] == "owner":

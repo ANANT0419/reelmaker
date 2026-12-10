@@ -23,6 +23,13 @@ instagram:
   hashtags: []
   profiles: []
 
+# Never proposed (owner rules: no politics, no communal angles, no exploiting tragedies or deaths). A title with any of
+# these words is dropped before it can count as a signal. Whole words; a trailing * is a prefix.
+exclude_keywords: [mla, mp, bjp, congress, aap, minister, election*, poll, party, booked, arrest*, police, court,
+  verdict, riot*, communal, clash*, violence, attack*, kill*, dead, death*, died, murder*, stampede, tragedy, accident,
+  blast, terror*, protest*, non-hindus, non-muslims, conversion, love jihad, hate, abus*, insult*, desecrat*, vandal*,
+  controvers*, row, boycott, ban]
+
 topics:
   - id: solstice
     name: Winter solstice and sun-aligned monuments
