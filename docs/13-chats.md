@@ -32,3 +32,10 @@ The lead chat does not do module work. When the owner brings a task there, the l
 - **Reelmaker: growth & algorithm study** (session_01JivD56ZLpZkTsunwhvnjb2): how Shorts/Reels ranking works, niche numbers, next-batch advice in docs/15-growth.md.
 - **Reelmaker: trend watch & specials** (session_01JivD54o13EAAsKtiUDkfaD): trend radar; 4-5 special Shorts on a big trend, posted between regular slots after the owner's yes.
 New chats: start them in the cloud with the repo selected.
+
+## Reporting back to the lead chat (every branch chat)
+Branch chats report results to the lead chat (session_01JivD5232a2FZqUmyd8fBtv) with send_message. A new cloud chat is blocked from that at first ("elevated_session_untrusted_device"). Found by the dashboard chat, Dec 10:
+1. Early on, try `send_message` to the lead, e.g. "started: <job>".
+2. If refused, call `confirm_repository_trust` with the `content_digest` the refusal names. The owner gets a card in the Claude app and taps allow. There may be two cards in a row: "trust what's attached" (repository_trust_required; its digest can come from `list_computer_folders`), then "reach my other sessions". Retry the send after each.
+3. Never call `request_computer_folder` in a branch chat: a session that asks for a computer can no longer reach other sessions. Attaching a new repo clears the approval, so ask again after that.
+Put a line pointing here in every new chat's start prompt.
