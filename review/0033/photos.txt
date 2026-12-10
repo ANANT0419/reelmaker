@@ -2,4 +2,5 @@ chariot: File:Annual chariot festival 'Jagannath Yatra', Puri Odisha.jpg
 crowd: File:Puri Ratha Yatra.jpg
 lorry: File:DAF XF 105.460 - Pflanzenlogistik (2022).jpg
 temple: File:Shri Jagannath Temple,Puri.jpg
+templenight: File:Lord Jagannath temple at night.jpg
 wheel: File:Ratha Yatra in puri 01.jpg
