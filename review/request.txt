@@ -1,5 +1,3 @@
 # episodes to build on render/* branches (one per line)
-# trend special: Ramayana in stone (Dec 10): build 0038, 0039 (photos complete), rebuild 0040 (end title wrapped); 0041 ready
-0038-angkor-ramayana
+# trend special: Ramayana in stone: retry 0039 (network drop during photo fetch)
 0039-prambanan-ramayana
-0040-thailand-ramakien
