@@ -6,74 +6,946 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   px = list(g.getdata())
 (flickr: skipped, no FLICKR_API_KEY)
 (pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Golden+Temple+Amritsar+Harmandir+Sahib&fo=json&c=20)
+(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Langar+Golden+Temple+Amritsar&fo=json&c=20)
 (flickr: skipped, no FLICKR_API_KEY)
 (pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Golden+Temple+langar+hall+people+eating+floor&fo=json&c=20)
+(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Langar+Harmandir+Sahib+kitchen+roti&fo=json&c=20)
 (flickr: skipped, no FLICKR_API_KEY)
 (pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Golden+Temple+langar+chapati+making+volunteers&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Golden+Temple+langar+kitchen+cauldron&fo=json&c=20)
+(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Langar+kitchen+Amritsar+cooking&fo=json&c=20)
 candidates: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0029/photos
-photos still to pick for 0030-ranakpur-pillars: scouting candidates
-/Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Ranakpur+Jain+temple+interior+pillars&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Ranakpur+Jain+temple+exterior&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Ranakpur+temple+pillar+carving+detail&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Ranakpur+temple+dome+ceiling+carving&fo=json&c=20)
-candidates: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0030/photos
-photos still to pick for 0031-todaiji-smaller: scouting candidates
-/Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Todaiji+Daibutsuden+Great+Buddha+Hall&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Todaiji+Great+Buddha+Daibutsu&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Todaiji+deer+Nara&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Todaiji+roof+detail&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Todaiji+Daibutsuden+visitors+scale&fo=json&c=20)
-candidates: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0031/photos
-photos still to pick for 0032-shwedagon-diamonds: scouting candidates
-/Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Shwedagon+Pagoda&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Shwedagon+Pagoda+hti+crown+top&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Shwedagon+Pagoda+night&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Shwedagon+Pagoda+pilgrims+praying&fo=json&c=20)
-candidates: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0032/photos
+episode: 0030-ranakpur-pillars.yaml
+→ reelmaker.narrate episodes/0030-ranakpur-pillars.yaml
+[2026-12-10 09:38:56.701] [ctranslate2] [thread 23052497] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+     hook:  0.12– 4.67s  13 words
+    claim:  4.67– 7.10s  10 words
+    where:  7.10–14.57s  21 words
+     view: 14.57–18.49s  15 words
+ question: 18.49–23.85s  12 words
+total 23.9s, 71 words, 2.98 words/s
+→ reelmaker.score episodes/0030-ranakpur-pillars.yaml
+mix: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/work/0030/mix.wav
+→ reelmaker.compose episodes/0030-ranakpur-pillars.yaml --render
+
+◆  Rendering hf → /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0030-ranakpur-pillars/video_silent.mp4
+   60fps · high · 4 workers
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 67 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: cache
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+[INFO] streaming-encode gate {"renderJobId":"33d9a40f-7028-44a1-b2b4-d8904dbd7172","enabled":false,"reason":"multi_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":4,"durationSeconds":23.85,"maxDurationSeconds":240}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (0/4 ready)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (1/4 ready)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 1/1431 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 3/1431 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 4/1431 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 7/1431 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 19/1431 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 32/1431 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 50/1431 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 65/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 81/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 95/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 105/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 117/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 130/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 140/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 151/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 165/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 175/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 187/1431 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 201/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 215/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 227/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 241/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 251/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 263/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 274/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 285/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 300/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 312/1431 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 323/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 337/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 348/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 360/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 373/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 380/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 388/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 396/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 404/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 413/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 423/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 433/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 443/1431 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 458/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 474/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 486/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 499/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 510/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 523/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 535/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 548/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 560/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 572/1431 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 584/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 595/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 608/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 620/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 632/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 644/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 656/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 668/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 680/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 696/1431 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 705/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 719/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 732/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 745/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 760/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 775/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 788/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 802/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 815/1431 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 829/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 845/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 860/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 875/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 885/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 893/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 904/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 920/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 932/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 941/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 952/1431 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 964/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 976/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 984/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 992/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1001/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1011/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1020/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1025/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1037/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1049/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1063/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1074/1431 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1087/1431 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1098/1431 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1110/1431 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1121/1431 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1129/1431 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1141/1431 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1155/1431 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1168/1431 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1181/1431 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1194/1431 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1209/1431 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1221/1431 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1233/1431 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1246/1431 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1259/1431 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1273/1431 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1289/1431 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1304/1431 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1317/1431 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1333/1431 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1348/1431 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1361/1431 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1376/1431 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1389/1431 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1401/1431 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1413/1431 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1423/1431 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1431/1431 (4 workers)
+  ██████████████████░░░░░░░  75%  Encoding video
+  ████████████████████░░░░░  80%  Encoding frame 498/1431
+  ████████████████████░░░░░  80%  Encoding frame 512/1431
+  ████████████████████░░░░░  80%  Encoding frame 524/1431
+  ████████████████████░░░░░  81%  Encoding frame 535/1431
+  ████████████████████░░░░░  81%  Encoding frame 546/1431
+  ████████████████████░░░░░  81%  Encoding frame 557/1431
+  ████████████████████░░░░░  81%  Encoding frame 569/1431
+  ████████████████████░░░░░  81%  Encoding frame 579/1431
+  ████████████████████░░░░░  81%  Encoding frame 590/1431
+  ████████████████████░░░░░  81%  Encoding frame 601/1431
+  ████████████████████░░░░░  81%  Encoding frame 612/1431
+  ████████████████████░░░░░  82%  Encoding frame 623/1431
+  ████████████████████░░░░░  82%  Encoding frame 633/1431
+  ████████████████████░░░░░  82%  Encoding frame 643/1431
+  ████████████████████░░░░░  82%  Encoding frame 654/1431
+  ████████████████████░░░░░  82%  Encoding frame 664/1431
+  ████████████████████░░░░░  82%  Encoding frame 673/1431
+  ████████████████████░░░░░  82%  Encoding frame 684/1431
+  ████████████████████░░░░░  82%  Encoding frame 695/1431
+  ████████████████████░░░░░  82%  Encoding frame 707/1431
+  ████████████████████░░░░░  83%  Encoding frame 719/1431
+  ████████████████████░░░░░  83%  Encoding frame 732/1431
+  ████████████████████░░░░░  83%  Encoding frame 742/1431
+  ████████████████████░░░░░  83%  Encoding frame 754/1431
+  ████████████████████░░░░░  83%  Encoding frame 765/1431
+  ████████████████████░░░░░  83%  Encoding frame 777/1431
+  ████████████████████░░░░░  83%  Encoding frame 791/1431
+  ████████████████████░░░░░  83%  Encoding frame 803/1431
+  █████████████████████░░░░  84%  Encoding frame 815/1431
+  █████████████████████░░░░  84%  Encoding frame 827/1431
+  █████████████████████░░░░  84%  Encoding frame 839/1431
+  █████████████████████░░░░  84%  Encoding frame 850/1431
+  █████████████████████░░░░  84%  Encoding frame 862/1431
+  █████████████████████░░░░  84%  Encoding frame 874/1431
+  █████████████████████░░░░  84%  Encoding frame 884/1431
+  █████████████████████░░░░  84%  Encoding frame 894/1431
+  █████████████████████░░░░  84%  Encoding frame 905/1431
+  █████████████████████░░░░  85%  Encoding frame 916/1431
+  █████████████████████░░░░  85%  Encoding frame 924/1431
+  █████████████████████░░░░  85%  Encoding frame 934/1431
+  █████████████████████░░░░  85%  Encoding frame 943/1431
+  █████████████████████░░░░  85%  Encoding frame 952/1431
+  █████████████████████░░░░  85%  Encoding frame 962/1431
+  █████████████████████░░░░  85%  Encoding frame 971/1431
+  █████████████████████░░░░  85%  Encoding frame 982/1431
+  █████████████████████░░░░  85%  Encoding frame 990/1431
+  █████████████████████░░░░  85%  Encoding frame 999/1431
+  █████████████████████░░░░  86%  Encoding frame 1009/1431
+  █████████████████████░░░░  86%  Encoding frame 1019/1431
+  █████████████████████░░░░  86%  Encoding frame 1028/1431
+  █████████████████████░░░░  86%  Encoding frame 1039/1431
+  █████████████████████░░░░  86%  Encoding frame 1048/1431
+  █████████████████████░░░░  86%  Encoding frame 1056/1431
+  █████████████████████░░░░  86%  Encoding frame 1068/1431
+  █████████████████████░░░░  86%  Encoding frame 1079/1431
+  █████████████████████░░░░  86%  Encoding frame 1089/1431
+  █████████████████████░░░░  87%  Encoding frame 1099/1431
+  █████████████████████░░░░  87%  Encoding frame 1110/1431
+  █████████████████████░░░░  87%  Encoding frame 1120/1431
+  █████████████████████░░░░  87%  Encoding frame 1130/1431
+  █████████████████████░░░░  87%  Encoding frame 1141/1431
+  █████████████████████░░░░  87%  Encoding frame 1152/1431
+  █████████████████████░░░░  87%  Encoding frame 1160/1431
+  █████████████████████░░░░  87%  Encoding frame 1171/1431
+  █████████████████████░░░░  87%  Encoding frame 1181/1431
+  █████████████████████░░░░  87%  Encoding frame 1190/1431
+  ██████████████████████░░░  88%  Encoding frame 1200/1431
+  ██████████████████████░░░  88%  Encoding frame 1210/1431
+  ██████████████████████░░░  88%  Encoding frame 1221/1431
+  ██████████████████████░░░  88%  Encoding frame 1230/1431
+  ██████████████████████░░░  88%  Encoding frame 1238/1431
+  ██████████████████████░░░  88%  Encoding frame 1250/1431
+  ██████████████████████░░░  88%  Encoding frame 1260/1431
+  ██████████████████████░░░  88%  Encoding frame 1271/1431
+  ██████████████████████░░░  88%  Encoding frame 1281/1431
+  ██████████████████████░░░  89%  Encoding frame 1290/1431
+  ██████████████████████░░░  89%  Encoding frame 1298/1431
+  ██████████████████████░░░  89%  Encoding frame 1308/1431
+  ██████████████████████░░░  89%  Encoding frame 1313/1431
+  ██████████████████████░░░  89%  Encoding frame 1317/1431
+  ██████████████████████░░░  89%  Encoding frame 1325/1431
+  ██████████████████████░░░  89%  Encoding frame 1334/1431
+  ██████████████████████░░░  89%  Encoding frame 1344/1431
+  ██████████████████████░░░  89%  Encoding frame 1351/1431
+  ██████████████████████░░░  89%  Encoding frame 1362/1431
+  ██████████████████████░░░  89%  Encoding frame 1373/1431
+  ██████████████████████░░░  89%  Encoding frame 1383/1431
+  ██████████████████████░░░  90%  Encoding frame 1393/1431
+  ██████████████████████░░░  90%  Encoding frame 1403/1431
+  ██████████████████████░░░  90%  Encoding frame 1415/1431
+  ██████████████████████░░░  90%  Encoding frame 1425/1431
+  ██████████████████████░░░  90%  Encoding frame 1431/1431
+  ██████████████████████░░░  90%  Assembling final video
+  ████████████████████████░  99%  Assembling final video
+  █████████████████████████  100%  Render complete
+
+◇  /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0030-ranakpur-pillars/video_silent.mp4
+   60.9 MB · 23.9s video · rendered in 1m 0.5s
+   screenshot capture · hardware gpu · compile 0.2s · extract 0.0s · audio 0.0s · probe 0.0s · setup 0.6s · capture 34.1s · encode 24.7s · assemble 0.3s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[5,8,7]}}
+composition: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/work/0030/hf/index.html
+final: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0030-ranakpur-pillars/final.mp4
+video: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0030-ranakpur-pillars/upload.mp4
+ceiling · File:Ranakpur-Adinath-Jaintempel-38-zentrale Kuppel-2018-gje.jpg · CC BY-SA 4.0
+exterior · File:Jain Temple Ranakpur.jpg · CC BY-SA 3.0
+forest · File:Jain Temple of Ranakpur 09.jpg · CC BY-SA 3.0
+pillar · File:Chaumukha Mandir - Ranakpur (8043094036).jpg · CC BY-SA 2.0
+review: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0030
+master: kept upload.mp4 as master-0030 (ep-fffc63bd4038ade9)
+episode: 0031-todaiji-smaller.yaml
+  photo hall: Balon Greyjoy · CC0
+  photo buddha: lienyuan lee · CC BY 3.0
+  photo deer: Photos of Japan · CC0
+  photo roof: Zairon · CC BY 4.0
+  photo people: Martin Falbisoner · CC BY-SA 4.0
+→ reelmaker.narrate episodes/0031-todaiji-smaller.yaml
+[2026-12-10 09:42:04.317] [ctranslate2] [thread 23056728] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+     hook:  0.12– 4.22s  15 words
+     what:  4.22–11.64s  20 words
+     fire: 11.64–16.59s  16 words
+     size: 16.59–21.27s  14 words
+ question: 21.27–25.78s  11 words
+total 25.8s, 76 words, 2.95 words/s
+→ reelmaker.score episodes/0031-todaiji-smaller.yaml
+mix: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/work/0031/mix.wav
+→ reelmaker.compose episodes/0031-todaiji-smaller.yaml --render
+
+◆  Rendering hf → /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0031-todaiji-smaller/video_silent.mp4
+   60fps · high · 4 workers
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 73 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: cache
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+[INFO] streaming-encode gate {"renderJobId":"14020bdb-bf98-44a1-9cf5-e11eb820abe9","enabled":false,"reason":"multi_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":4,"durationSeconds":25.776,"maxDurationSeconds":240}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (0/4 ready)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (1/4 ready)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 1/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 3/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 5/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 6/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 8/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 17/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 29/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 41/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 55/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 69/1547 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 83/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 96/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 104/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 113/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 123/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 136/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 148/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 161/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 173/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 185/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 197/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 209/1547 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 221/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 233/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 246/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 258/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 270/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 278/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 290/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 297/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 301/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 304/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 311/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 321/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 333/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 345/1547 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 357/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 371/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 383/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 395/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 408/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 420/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 436/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 451/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 465/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 479/1547 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 494/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 507/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 520/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 531/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 543/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 555/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 567/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 581/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 595/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 610/1547 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 623/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 639/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 652/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 668/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 682/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 696/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 705/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 715/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 727/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 740/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 752/1547 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 764/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 774/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 783/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 792/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 797/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 804/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 814/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 824/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 837/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 849/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 864/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 877/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 889/1547 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 904/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 917/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 928/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 940/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 952/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 964/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 976/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 988/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 1001/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1017/1547 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1037/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1055/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1066/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1079/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1095/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1105/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1119/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1131/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1147/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1163/1547 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1179/1547 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1195/1547 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1208/1547 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1222/1547 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1236/1547 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1251/1547 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1265/1547 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1276/1547 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1288/1547 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1300/1547 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1312/1547 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1325/1547 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1337/1547 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1349/1547 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1361/1547 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1373/1547 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1385/1547 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1397/1547 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1409/1547 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1421/1547 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1435/1547 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1445/1547 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1457/1547 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1469/1547 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1482/1547 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1496/1547 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1508/1547 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1519/1547 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1531/1547 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1541/1547 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1547/1547 (4 workers)
+  ██████████████████░░░░░░░  75%  Encoding video
+  ████████████████████░░░░░  80%  Encoding frame 483/1547
+  ████████████████████░░░░░  80%  Encoding frame 496/1547
+  ████████████████████░░░░░  80%  Encoding frame 506/1547
+  ████████████████████░░░░░  80%  Encoding frame 516/1547
+  ████████████████████░░░░░  80%  Encoding frame 526/1547
+  ████████████████████░░░░░  80%  Encoding frame 535/1547
+  ████████████████████░░░░░  80%  Encoding frame 545/1547
+  ████████████████████░░░░░  80%  Encoding frame 556/1547
+  ████████████████████░░░░░  80%  Encoding frame 566/1547
+  ████████████████████░░░░░  81%  Encoding frame 577/1547
+  ████████████████████░░░░░  81%  Encoding frame 588/1547
+  ████████████████████░░░░░  81%  Encoding frame 599/1547
+  ████████████████████░░░░░  81%  Encoding frame 610/1547
+  ████████████████████░░░░░  81%  Encoding frame 620/1547
+  ████████████████████░░░░░  81%  Encoding frame 629/1547
+  ████████████████████░░░░░  81%  Encoding frame 640/1547
+  ████████████████████░░░░░  81%  Encoding frame 651/1547
+  ████████████████████░░░░░  81%  Encoding frame 661/1547
+  ████████████████████░░░░░  82%  Encoding frame 673/1547
+  ████████████████████░░░░░  82%  Encoding frame 685/1547
+  ████████████████████░░░░░  82%  Encoding frame 694/1547
+  ████████████████████░░░░░  82%  Encoding frame 705/1547
+  ████████████████████░░░░░  82%  Encoding frame 716/1547
+  ████████████████████░░░░░  82%  Encoding frame 727/1547
+  ████████████████████░░░░░  82%  Encoding frame 737/1547
+  ████████████████████░░░░░  82%  Encoding frame 748/1547
+  ████████████████████░░░░░  82%  Encoding frame 755/1547
+  ████████████████████░░░░░  82%  Encoding frame 763/1547
+  ████████████████████░░░░░  82%  Encoding frame 772/1547
+  ████████████████████░░░░░  83%  Encoding frame 780/1547
+  ████████████████████░░░░░  83%  Encoding frame 789/1547
+  ████████████████████░░░░░  83%  Encoding frame 798/1547
+  ████████████████████░░░░░  83%  Encoding frame 806/1547
+  ████████████████████░░░░░  83%  Encoding frame 815/1547
+  ████████████████████░░░░░  83%  Encoding frame 825/1547
+  ████████████████████░░░░░  83%  Encoding frame 834/1547
+  ████████████████████░░░░░  83%  Encoding frame 843/1547
+  ████████████████████░░░░░  83%  Encoding frame 853/1547
+  ████████████████████░░░░░  83%  Encoding frame 861/1547
+  ████████████████████░░░░░  83%  Encoding frame 870/1547
+  █████████████████████░░░░  84%  Encoding frame 880/1547
+  █████████████████████░░░░  84%  Encoding frame 889/1547
+  █████████████████████░░░░  84%  Encoding frame 899/1547
+  █████████████████████░░░░  84%  Encoding frame 906/1547
+  █████████████████████░░░░  84%  Encoding frame 914/1547
+  █████████████████████░░░░  84%  Encoding frame 922/1547
+  █████████████████████░░░░  84%  Encoding frame 928/1547
+  █████████████████████░░░░  84%  Encoding frame 933/1547
+  █████████████████████░░░░  84%  Encoding frame 934/1547
+  █████████████████████░░░░  84%  Encoding frame 937/1547
+  █████████████████████░░░░  84%  Encoding frame 943/1547
+  █████████████████████░░░░  84%  Encoding frame 951/1547
+  █████████████████████░░░░  84%  Encoding frame 960/1547
+  █████████████████████░░░░  84%  Encoding frame 968/1547
+  █████████████████████░░░░  84%  Encoding frame 977/1547
+  █████████████████████░░░░  85%  Encoding frame 985/1547
+  █████████████████████░░░░  85%  Encoding frame 994/1547
+  █████████████████████░░░░  85%  Encoding frame 1008/1547
+  █████████████████████░░░░  85%  Encoding frame 1016/1547
+  █████████████████████░░░░  85%  Encoding frame 1025/1547
+  █████████████████████░░░░  85%  Encoding frame 1033/1547
+  █████████████████████░░░░  85%  Encoding frame 1036/1547
+  █████████████████████░░░░  85%  Encoding frame 1041/1547
+  █████████████████████░░░░  85%  Encoding frame 1050/1547
+  █████████████████████░░░░  85%  Encoding frame 1058/1547
+  █████████████████████░░░░  85%  Encoding frame 1074/1547
+  █████████████████████░░░░  86%  Encoding frame 1092/1547
+  █████████████████████░░░░  86%  Encoding frame 1110/1547
+  █████████████████████░░░░  86%  Encoding frame 1131/1547
+  █████████████████████░░░░  86%  Encoding frame 1146/1547
+  █████████████████████░░░░  86%  Encoding frame 1163/1547
+  █████████████████████░░░░  86%  Encoding frame 1179/1547
+  █████████████████████░░░░  87%  Encoding frame 1204/1547
+  █████████████████████░░░░  87%  Encoding frame 1224/1547
+  █████████████████████░░░░  87%  Encoding frame 1241/1547
+  █████████████████████░░░░  87%  Encoding frame 1261/1547
+  █████████████████████░░░░  87%  Encoding frame 1279/1547
+  ██████████████████████░░░  88%  Encoding frame 1290/1547
+  ██████████████████████░░░  88%  Encoding frame 1302/1547
+  ██████████████████████░░░  88%  Encoding frame 1312/1547
+  ██████████████████████░░░  88%  Encoding frame 1318/1547
+  ██████████████████████░░░  88%  Encoding frame 1326/1547
+  ██████████████████████░░░  88%  Encoding frame 1333/1547
+  ██████████████████████░░░  88%  Encoding frame 1339/1547
+  ██████████████████████░░░  88%  Encoding frame 1347/1547
+  ██████████████████████░░░  88%  Encoding frame 1354/1547
+  ██████████████████████░░░  88%  Encoding frame 1362/1547
+  ██████████████████████░░░  88%  Encoding frame 1370/1547
+  ██████████████████████░░░  88%  Encoding frame 1378/1547
+  ██████████████████████░░░  88%  Encoding frame 1387/1547
+  ██████████████████████░░░  89%  Encoding frame 1398/1547
+  ██████████████████████░░░  89%  Encoding frame 1407/1547
+  ██████████████████████░░░  89%  Encoding frame 1416/1547
+  ██████████████████████░░░  89%  Encoding frame 1423/1547
+  ██████████████████████░░░  89%  Encoding frame 1429/1547
+  ██████████████████████░░░  89%  Encoding frame 1435/1547
+  ██████████████████████░░░  89%  Encoding frame 1442/1547
+  ██████████████████████░░░  89%  Encoding frame 1448/1547
+  ██████████████████████░░░  89%  Encoding frame 1458/1547
+  ██████████████████████░░░  89%  Encoding frame 1466/1547
+  ██████████████████████░░░  89%  Encoding frame 1474/1547
+  ██████████████████████░░░  89%  Encoding frame 1478/1547
+  ██████████████████████░░░  89%  Encoding frame 1484/1547
+  ██████████████████████░░░  89%  Encoding frame 1494/1547
+  ██████████████████████░░░  90%  Encoding frame 1502/1547
+  ██████████████████████░░░  90%  Encoding frame 1511/1547
+  ██████████████████████░░░  90%  Encoding frame 1520/1547
+  ██████████████████████░░░  90%  Encoding frame 1529/1547
+  ██████████████████████░░░  90%  Encoding frame 1537/1547
+  ██████████████████████░░░  90%  Encoding frame 1544/1547
+  ██████████████████████░░░  90%  Encoding frame 1547/1547
+  ██████████████████████░░░  90%  Assembling final video
+  ████████████████████████░  99%  Assembling final video
+  █████████████████████████  100%  Render complete
+
+◇  /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0031-todaiji-smaller/video_silent.mp4
+   55.9 MB · 25.8s video · rendered in 1m 8.1s
+   screenshot capture · hardware gpu · compile 0.2s · extract 0.0s · audio 0.0s · probe 0.0s · setup 0.5s · capture 36.2s · encode 30.4s · assemble 0.2s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[5,8,7]}}
+composition: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/work/0031/hf/index.html
+final: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0031-todaiji-smaller/final.mp4
+video: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0031-todaiji-smaller/upload.mp4
+buddha · File:Todai-ji Great Buddha 東大寺大佛 - panoramio.jpg · CC BY 3.0
+deer · File:Nara deer lounging at Todaiji.jpg · CC0
+hall · File:20190121 Tōdai-ji Great Buddha Hall-1.jpg · CC0
+people · File:The Great Buddha Hall of Tōdai-ji, Nara, November 2016.jpg · CC BY-SA 4.0
+roof · File:Nara Todai-ji Daibutsuden Exterior Roof 2.jpg · CC BY 4.0
+review: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0031
+master: kept upload.mp4 as master-0031 (ep-6b48cccdd76c2454)
+episode: 0032-shwedagon-diamonds.yaml
+  photo stupa: Marcin Konsek · CC BY-SA 4.0
+  photo crown: kallerna · CC BY-SA 4.0
+  photo night: Philip Nalangan · CC BY 4.0
+  photo pilgrims: madras91 · CC BY 2.0
+→ reelmaker.narrate episodes/0032-shwedagon-diamonds.yaml
+[2026-12-10 09:45:00.889] [ctranslate2] [thread 23061098] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+     hook:  0.12– 4.55s  14 words
+     what:  4.55–11.67s  20 words
+    crown: 11.67–19.38s  23 words
+   legend: 19.38–26.33s  27 words
+ question: 26.33–30.97s  13 words
+total 31.0s, 97 words, 3.13 words/s
+→ reelmaker.score episodes/0032-shwedagon-diamonds.yaml
+mix: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/work/0032/mix.wav
+→ reelmaker.compose episodes/0032-shwedagon-diamonds.yaml --render
+
+◆  Rendering hf → /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0032-shwedagon-diamonds/video_silent.mp4
+   60fps · high · 4 workers
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 94 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: cache
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+[INFO] streaming-encode gate {"renderJobId":"4e1b41cb-f22d-4c57-817f-5bb2d6064169","enabled":false,"reason":"multi_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":4,"durationSeconds":30.968,"maxDurationSeconds":240}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (0/4 ready)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (1/4 ready)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 1/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 5/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 7/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 13/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 29/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 42/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 56/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 67/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 75/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 83/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 93/1859 (4 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 103/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 115/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 127/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 139/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 149/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 158/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 170/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 179/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 190/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 196/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 199/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 203/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 208/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 216/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 229/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 243/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 254/1859 (4 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 264/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 276/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 289/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 300/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 312/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 323/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 332/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 343/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 353/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 367/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 376/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 380/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 385/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 393/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 401/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 413/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 425/1859 (4 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 433/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 445/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 457/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 465/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 477/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 489/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 496/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 505/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 509/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 515/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 527/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 539/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 551/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 563/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 570/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 578/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 587/1859 (4 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 598/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 610/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 619/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 626/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 634/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 646/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 655/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 666/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 678/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 690/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 702/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 710/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 724/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 736/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 748/1859 (4 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 760/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 772/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 784/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 796/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 808/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 820/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 832/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 845/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 857/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 869/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 880/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 893/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 906/1859 (4 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 917/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 930/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 939/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 950/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 962/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 974/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 986/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 998/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 1010/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 1023/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 1026/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 1034/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 1038/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 1045/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 1057/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 1064/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 1075/1859 (4 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 1085/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 1097/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 1109/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 1121/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 1132/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 1141/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 1153/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 1161/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 1172/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 1182/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 1193/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 1204/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 1215/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1228/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1240/1859 (4 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1251/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1261/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1271/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1282/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1293/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1299/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1302/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1308/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1314/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1323/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1333/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1341/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1353/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1365/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1377/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1389/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1401/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1413/1859 (4 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1425/1859 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1439/1859 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1449/1859 (4 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1463/1859 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1473/1859 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1485/1859 (4 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 1497/1859 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1509/1859 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1521/1859 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1533/1859 (4 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1545/1859 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1557/1859 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1571/1859 (4 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1582/1859 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1593/1859 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1606/1859 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1617/1859 (4 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 1629/1859 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1641/1859 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1652/1859 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1661/1859 (4 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1669/1859 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1677/1859 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1686/1859 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1695/1859 (4 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 1707/1859 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1720/1859 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1729/1859 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1740/1859 (4 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 1749/1859 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1761/1859 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1769/1859 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1781/1859 (4 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 1793/1859 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1805/1859 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1817/1859 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1828/1859 (4 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 1836/1859 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1848/1859 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1857/1859 (4 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 1859/1859 (4 workers)
+  ██████████████████░░░░░░░  75%  Encoding video
+  ████████████████████░░░░░  80%  Encoding frame 590/1859
+  ████████████████████░░░░░  80%  Encoding frame 598/1859
+  ████████████████████░░░░░  80%  Encoding frame 606/1859
+  ████████████████████░░░░░  80%  Encoding frame 615/1859
+  ████████████████████░░░░░  80%  Encoding frame 624/1859
+  ████████████████████░░░░░  80%  Encoding frame 634/1859
+  ████████████████████░░░░░  80%  Encoding frame 644/1859
+  ████████████████████░░░░░  80%  Encoding frame 653/1859
+  ████████████████████░░░░░  80%  Encoding frame 661/1859
+  ████████████████████░░░░░  80%  Encoding frame 671/1859
+  ████████████████████░░░░░  80%  Encoding frame 680/1859
+  ████████████████████░░░░░  81%  Encoding frame 690/1859
+  ████████████████████░░░░░  81%  Encoding frame 699/1859
+  ████████████████████░░░░░  81%  Encoding frame 710/1859
+  ████████████████████░░░░░  81%  Encoding frame 721/1859
+  ████████████████████░░░░░  81%  Encoding frame 731/1859
+  ████████████████████░░░░░  81%  Encoding frame 742/1859
+  ████████████████████░░░░░  81%  Encoding frame 750/1859
+  ████████████████████░░░░░  81%  Encoding frame 758/1859
+  ████████████████████░░░░░  81%  Encoding frame 770/1859
+  ████████████████████░░░░░  81%  Encoding frame 780/1859
+  ████████████████████░░░░░  81%  Encoding frame 791/1859
+  ████████████████████░░░░░  81%  Encoding frame 801/1859
+  ████████████████████░░░░░  82%  Encoding frame 812/1859
+  ████████████████████░░░░░  82%  Encoding frame 824/1859
+  ████████████████████░░░░░  82%  Encoding frame 835/1859
+  ████████████████████░░░░░  82%  Encoding frame 845/1859
+  ████████████████████░░░░░  82%  Encoding frame 847/1859
+  ████████████████████░░░░░  82%  Encoding frame 858/1859
+  ████████████████████░░░░░  82%  Encoding frame 869/1859
+  ████████████████████░░░░░  82%  Encoding frame 880/1859
+  ████████████████████░░░░░  82%  Encoding frame 892/1859
+  ████████████████████░░░░░  82%  Encoding frame 901/1859
+  ████████████████████░░░░░  82%  Encoding frame 912/1859
+  ████████████████████░░░░░  82%  Encoding frame 923/1859
+  ████████████████████░░░░░  83%  Encoding frame 934/1859
+  ████████████████████░░░░░  83%  Encoding frame 945/1859
+  ████████████████████░░░░░  83%  Encoding frame 958/1859
+  ████████████████████░░░░░  83%  Encoding frame 968/1859
+  ████████████████████░░░░░  83%  Encoding frame 980/1859
+  ████████████████████░░░░░  83%  Encoding frame 991/1859
+  ████████████████████░░░░░  83%  Encoding frame 1003/1859
+  ████████████████████░░░░░  83%  Encoding frame 1015/1859
+  ████████████████████░░░░░  83%  Encoding frame 1026/1859
+  ████████████████████░░░░░  83%  Encoding frame 1038/1859
+  ████████████████████░░░░░  83%  Encoding frame 1049/1859
+  █████████████████████░░░░  84%  Encoding frame 1059/1859
+  █████████████████████░░░░  84%  Encoding frame 1070/1859
+  █████████████████████░░░░  84%  Encoding frame 1082/1859
+  █████████████████████░░░░  84%  Encoding frame 1093/1859
+  █████████████████████░░░░  84%  Encoding frame 1104/1859
+  █████████████████████░░░░  84%  Encoding frame 1116/1859
+  █████████████████████░░░░  84%  Encoding frame 1125/1859
+  █████████████████████░░░░  84%  Encoding frame 1135/1859
+  █████████████████████░░░░  84%  Encoding frame 1144/1859
+  █████████████████████░░░░  84%  Encoding frame 1156/1859
+  █████████████████████░░░░  84%  Encoding frame 1167/1859
+  █████████████████████░░░░  84%  Encoding frame 1176/1859
+  █████████████████████░░░░  85%  Encoding frame 1185/1859
+  █████████████████████░░░░  85%  Encoding frame 1194/1859
+  █████████████████████░░░░  85%  Encoding frame 1204/1859
+  █████████████████████░░░░  85%  Encoding frame 1212/1859
+  █████████████████████░░░░  85%  Encoding frame 1221/1859
+  █████████████████████░░░░  85%  Encoding frame 1230/1859
+  █████████████████████░░░░  85%  Encoding frame 1238/1859
+  █████████████████████░░░░  85%  Encoding frame 1245/1859
+  █████████████████████░░░░  85%  Encoding frame 1253/1859
+  █████████████████████░░░░  85%  Encoding frame 1262/1859
+  █████████████████████░░░░  85%  Encoding frame 1270/1859
+  █████████████████████░░░░  85%  Encoding frame 1276/1859
+  █████████████████████░░░░  85%  Encoding frame 1283/1859
+  █████████████████████░░░░  85%  Encoding frame 1291/1859
+  █████████████████████░░░░  85%  Encoding frame 1300/1859
+  █████████████████████░░░░  86%  Encoding frame 1309/1859
+  █████████████████████░░░░  86%  Encoding frame 1318/1859
+  █████████████████████░░░░  86%  Encoding frame 1326/1859
+  █████████████████████░░░░  86%  Encoding frame 1335/1859
+  █████████████████████░░░░  86%  Encoding frame 1343/1859
+  █████████████████████░░░░  86%  Encoding frame 1352/1859
+  █████████████████████░░░░  86%  Encoding frame 1359/1859
+  █████████████████████░░░░  86%  Encoding frame 1369/1859
+  █████████████████████░░░░  86%  Encoding frame 1377/1859
+  █████████████████████░░░░  86%  Encoding frame 1385/1859
+  █████████████████████░░░░  86%  Encoding frame 1394/1859
+  █████████████████████░░░░  86%  Encoding frame 1402/1859
+  █████████████████████░░░░  86%  Encoding frame 1411/1859
+  █████████████████████░░░░  86%  Encoding frame 1418/1859
+  █████████████████████░░░░  87%  Encoding frame 1428/1859
+  █████████████████████░░░░  87%  Encoding frame 1434/1859
+  █████████████████████░░░░  87%  Encoding frame 1439/1859
+  █████████████████████░░░░  87%  Encoding frame 1447/1859
+  █████████████████████░░░░  87%  Encoding frame 1453/1859
+  █████████████████████░░░░  87%  Encoding frame 1461/1859
+  █████████████████████░░░░  87%  Encoding frame 1469/1859
+  █████████████████████░░░░  87%  Encoding frame 1476/1859
+  █████████████████████░░░░  87%  Encoding frame 1484/1859
+  █████████████████████░░░░  87%  Encoding frame 1492/1859
+  █████████████████████░░░░  87%  Encoding frame 1501/1859
+  █████████████████████░░░░  87%  Encoding frame 1509/1859
+  █████████████████████░░░░  87%  Encoding frame 1518/1859
+  █████████████████████░░░░  87%  Encoding frame 1522/1859
+  █████████████████████░░░░  87%  Encoding frame 1529/1859
+  █████████████████████░░░░  87%  Encoding frame 1538/1859
+  █████████████████████░░░░  87%  Encoding frame 1546/1859
+  ██████████████████████░░░  88%  Encoding frame 1554/1859
+  ██████████████████████░░░  88%  Encoding frame 1562/1859
+  ██████████████████████░░░  88%  Encoding frame 1571/1859
+  ██████████████████████░░░  88%  Encoding frame 1580/1859
+  ██████████████████████░░░  88%  Encoding frame 1591/1859
+  ██████████████████████░░░  88%  Encoding frame 1598/1859
+  ██████████████████████░░░  88%  Encoding frame 1606/1859
+  ██████████████████████░░░  88%  Encoding frame 1616/1859
+  ██████████████████████░░░  88%  Encoding frame 1625/1859
+  ██████████████████████░░░  88%  Encoding frame 1633/1859
+  ██████████████████████░░░  88%  Encoding frame 1642/1859
+  ██████████████████████░░░  88%  Encoding frame 1651/1859
+  ██████████████████████░░░  88%  Encoding frame 1661/1859
+  ██████████████████████░░░  88%  Encoding frame 1671/1859
+  ██████████████████████░░░  89%  Encoding frame 1679/1859
+  ██████████████████████░░░  89%  Encoding frame 1689/1859
+  ██████████████████████░░░  89%  Encoding frame 1698/1859
+  ██████████████████████░░░  89%  Encoding frame 1708/1859
+  ██████████████████████░░░  89%  Encoding frame 1717/1859
+  ██████████████████████░░░  89%  Encoding frame 1727/1859
+  ██████████████████████░░░  89%  Encoding frame 1737/1859
+  ██████████████████████░░░  89%  Encoding frame 1747/1859
+  ██████████████████████░░░  89%  Encoding frame 1756/1859
+  ██████████████████████░░░  89%  Encoding frame 1765/1859
+  ██████████████████████░░░  89%  Encoding frame 1773/1859
+  ██████████████████████░░░  89%  Encoding frame 1783/1859
+  ██████████████████████░░░  89%  Encoding frame 1793/1859
+  ██████████████████████░░░  90%  Encoding frame 1804/1859
+  ██████████████████████░░░  90%  Encoding frame 1813/1859
+  ██████████████████████░░░  90%  Encoding frame 1822/1859
+  ██████████████████████░░░  90%  Encoding frame 1833/1859
+  ██████████████████████░░░  90%  Encoding frame 1840/1859
+  ██████████████████████░░░  90%  Encoding frame 1849/1859
+  ██████████████████████░░░  90%  Encoding frame 1857/1859
+  ██████████████████████░░░  90%  Encoding frame 1859/1859
+  ██████████████████████░░░  90%  Assembling final video
+  ████████████████████████░  99%  Assembling final video
+  █████████████████████████  100%  Render complete
+
+◇  /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0032-shwedagon-diamonds/video_silent.mp4
+   87.0 MB · 31.0s video · rendered in 1m 30.3s
+   screenshot capture · hardware gpu · compile 0.2s · extract 0.0s · audio 0.0s · probe 0.0s · setup 0.4s · capture 51.3s · encode 37.3s · assemble 0.4s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[5,8,7]}}
+composition: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/work/0032/hf/index.html
+final: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0032-shwedagon-diamonds/final.mp4
+video: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/out/0032-shwedagon-diamonds/upload.mp4
+crown · File:Shwedagon Zedi Daw Yangon 5.jpg · CC BY-SA 4.0
+night · File:Shwedagon Pagoda Night 4.jpg · CC BY 4.0
+pilgrims · File:Shwedagon pagoda at night (8870416478).jpg · CC BY 2.0
+stupa · File:2016 Rangun, Pagoda Szwedagon (085).jpg · CC BY-SA 4.0
+review: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0032
+master: kept upload.mp4 as master-0032 (ep-11b8436fb045e793)
