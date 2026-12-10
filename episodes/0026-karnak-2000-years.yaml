@@ -1,0 +1,72 @@
+# Episode 0026: Karnak was built and extended for nearly 2,000 years (dot: still running / scale of time)
+id: "0026"
+slug: karnak-2000-years
+status: draft
+upload_title: "This Temple Took Nearly 2,000 Years to Build"
+voice: am_michael
+speed: 1.16
+subject_words: [KARNAK, EGYPT, LUXOR, PHARAOHS, AMUN, TEMPLE, COLUMNS]
+hashtags: ["#Karnak", "#AncientEgypt", "#Luxor", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Karnak, at Luxor in Egypt, was never "finished". Building began under Senusret I (reigned c. 1971-1926 BCE) and pharaoh after pharaoh added to it, into Ptolemaic times (305-30 BCE): close to 2,000 years. Its Great Hypostyle Hall, mostly the work of Seti I and Ramesses II, holds 134 columns; the 12 central ones are about 20 m tall.
+
+  What would you add to it? 👇
+
+photos_wanted:
+  hall: {q: "Karnak Great Hypostyle Hall columns", need: "the giant columns of the Hypostyle Hall, looking up or down the rows"}
+  wide: {q: "Karnak temple complex aerial", need: "Karnak complex, wide (pylons, avenue or aerial)"}
+  chapel: {q: "White Chapel Senusret I Karnak", need: "the White Chapel of Senusret I at Karnak"}
+  sphinx: {q: "Karnak avenue of ram-headed sphinxes", need: "the avenue of ram-headed sphinxes at Karnak"}
+  person: {q: "Karnak column tourist scale", need: "a person dwarfed by a Karnak column"}
+
+claims:
+  - {id: c1, status: estimate, text: "Construction began under Senusret I (r. c. 1971-1926 BCE) and continued into the Ptolemaic period (305-30 BCE): close to 2,000 years.", sources: ["https://en.wikipedia.org/wiki/Karnak", "https://www.historyhit.com/karnak-temple-the-secrets-of-an-ancient-egyptian-sanctuary/"]}
+  - {id: c2, status: fact, text: "Successive pharaohs added to it, sometimes demolishing predecessors' work (e.g. Senusret I's White Chapel); Wikipedia says about thirty contributed.", sources: ["https://en.wikipedia.org/wiki/Karnak", "https://www.historyhit.com/karnak-temple-the-secrets-of-an-ancient-egyptian-sanctuary/"]}
+  - {id: c3, status: fact, text: "The Great Hypostyle Hall has 134 columns; the 12 central ones are about 20 m tall.", sources: ["https://www.memphis.edu/hypostyle/about-architecture/", "https://en.wikipedia.org/wiki/Karnak"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "This temple took almost two thousand years to build."
+    claims: [c1]
+    template: photo
+    image: hall
+    top: {kicker: "BUILT FOR", head: "~2,000 YEARS", color: subject}
+    move: push_in
+    hits: [{at: THOUSAND, fx: thud}]
+  - id: race
+    say: "Karnak, in Egypt. The first pharaoh started it around nineteen seventy B C. Builders were still adding to it under the Ptolemies."
+    claims: [c1]
+    template: piece
+    piece: timeline
+    image: wide
+    timeline: {from: -2100, to: 100, marks: [[-1971, "SENUSRET I STARTS", "c. 1971 BCE"], [-1290, "GREAT HYPOSTYLE HALL", "c. 1290 BCE · SETI I"], [-30, "PTOLEMIES END", "30 BCE"]], span: "~1,940 YEARS"}
+    top: {kicker: "KARNAK · LUXOR", head: "NEVER FINISHED", color: sacred}
+    timeline_go: FIRST
+    timeline_hit: PTOLEMIES
+    hits: [{at: PTOLEMIES, fx: thud}]
+  - id: kings
+    say: "Pharaoh after pharaoh added a hall, a gate, a shrine. Some tore down the last king's work to do it."
+    claims: [c2]
+    template: photo
+    image: sphinx
+    top: {kicker: "PHARAOH AFTER PHARAOH", head: "ADDED MORE", color: emph}
+    hits: [{at: TORE, fx: boom}]
+  - id: hall
+    say: "One hall alone has a hundred and thirty four columns. The tallest are about twenty metres."
+    claims: [c3]
+    template: counter
+    image: person
+    counter: {to: 134, unit: "COLUMNS", label: "TALLEST ~20 M"}
+    counter_from: HUNDRED
+    counter_to: COLUMNS
+    label_at: TALLEST
+    top: {kicker: "ONE HALL", head: "134 COLUMNS", color: sacred}
+    hits: [{at: COLUMNS, fx: thud}]
+  - id: question
+    say: "If you could add one room to Karnak, what would it be?"
+    claims: [c1]
+    template: end_question
+    image: hall
+    top: {kicker: "ADD ONE ROOM", head: "WHAT WOULD IT BE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

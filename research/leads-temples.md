@@ -2,7 +2,7 @@
 
 The owner sees temple and "connecting the dots" reels doing best. These are **leads**, not facts: each needs
 two independent sources before it is scripted (`docs/09-research-method.md`). Scripted so far: 0012 Ajanta,
-0013 Angkor/Notre-Dame, 0014 Sanchi/Colosseum, 0015 Brihadeeswarar/Hastings, 0016 Nalanda/Oxford, 0017 Abu Simbel; batch 2 (Dec 9): 0018 Göbekli Tepe, 0019 Hagia Sophia, 0020 Ise, 0021 Lalibela, 0022 Konark.
+0013 Angkor/Notre-Dame, 0014 Sanchi/Colosseum, 0015 Brihadeeswarar/Hastings, 0016 Nalanda/Oxford, 0017 Abu Simbel; batch 2 (Dec 9): 0018 Göbekli Tepe, 0019 Hagia Sophia, 0020 Ise, 0021 Lalibela, 0022 Konark; batch 3 (Dec 10, drafts): 0023 Borobudur, 0024 Khajuraho, 0025 Hampi, 0026 Karnak, 0027 Ashoka lions, 0028 Mahabalipuram.
 
 ## India
 - **Borobudur link:** Kailasa (c. 760) and Borobudur (c. 800) were carved/built within a lifetime of each other.

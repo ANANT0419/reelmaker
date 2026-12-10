@@ -1,0 +1,67 @@
+# Episode 0028: the 2004 tsunami pulled back the sea and uncovered carvings at Mahabalipuram (dot: lost and found)
+id: "0028"
+slug: mahabalipuram-tsunami
+status: draft
+upload_title: "A Tsunami Uncovered Ancient Carvings on This Beach"
+voice: am_michael
+speed: 1.16
+subject_words: [MAHABALIPURAM, TSUNAMI, SHORE, TEMPLE, LION, PALLAVA, SEA]
+hashtags: ["#Mahabalipuram", "#ShoreTemple", "#TamilNadu", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Mahabalipuram (Mamallapuram), Tamil Nadu, was a Pallava port; its Shore Temple was built in the 8th century under Narasimhavarman II (Rajasimha). Before the 26 December 2004 tsunami struck, the sea there drew back, reportedly about 500 m. The waves shifted huge amounts of sand and uncovered granite carvings, including a large stone lion and a half-finished elephant. In 2005 the Archaeological Survey of India and the Indian Navy surveyed offshore and reported remains of submerged structures. European travellers' tales spoke of "Seven Pagodas" here, six now under the sea: that part is legend. The Shore Temple itself, on bedrock, survived.
+
+  Would you dive to look for the rest? 👇
+
+photos_wanted:
+  shore: {q: "Shore Temple Mahabalipuram", need: "the Shore Temple by the sea, wide"}
+  lion: {q: "Mahabalipuram tsunami lion sculpture beach", need: "the granite lion uncovered on the beach after the 2004 tsunami"}
+  sea: {q: "Mahabalipuram beach waves", need: "waves on the beach at Mahabalipuram"}
+  rathas: {q: "Pancha Rathas Mahabalipuram", need: "the Five Rathas monolithic temples"}
+
+claims:
+  - {id: c1, status: fact, text: "The Shore Temple at Mahabalipuram dates from the 8th century, built under the Pallava king Narasimhavarman II (Rajasimha); the site was a busy port.", sources: ["https://en.wikipedia.org/wiki/Shore_Temple", "https://www.aljazeera.com/news/2005/2/11/tsunami-waves-reveal-indian-relics"]}
+  - {id: c2, status: estimate, text: "Just before the 2004 tsunami struck, the sea off the coast pulled back, reportedly about 500 m.", sources: ["https://en.wikipedia.org/wiki/Seven_Pagodas_of_Mahabalipuram", "https://www.aljazeera.com/news/2005/2/11/tsunami-waves-reveal-indian-relics"]}
+  - {id: c3, status: fact, text: "The tsunami shifted sand and uncovered granite sculptures, including a large stone lion and a half-completed elephant.", sources: ["https://www.aljazeera.com/news/2005/2/11/tsunami-waves-reveal-indian-relics", "https://www.downtoearth.org.in/environment/tsunami-uncovers-ancient-sculptures-in-mahabalipuram-in-tamil-nadu-8006"]}
+  - {id: c4, status: fact, text: "In 2005 the ASI and Indian Navy surveyed offshore with sonar and reported remains of submerged temple structures.", sources: ["https://en.wikipedia.org/wiki/Seven_Pagodas_of_Mahabalipuram", "https://en.wikipedia.org/wiki/Shore_Temple"]}
+  - {id: c5, status: tradition, text: "European accounts spoke of 'Seven Pagodas', six said to be under the sea (legend, not confirmed).", sources: ["https://en.wikipedia.org/wiki/Seven_Pagodas_of_Mahabalipuram", "https://en.wikipedia.org/wiki/Shore_Temple"]}
+  - {id: c6, status: fact, text: "The Shore Temple, built on bedrock, was not badly damaged by the tsunami.", sources: ["https://en.wikipedia.org/wiki/Shore_Temple", "https://www.aljazeera.com/news/2005/2/11/tsunami-waves-reveal-indian-relics"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "In two thousand four, the sea pulled back from this beach. And ancient carvings came out of the sand."
+    claims: [c2, c3]
+    template: photo
+    image: sea
+    top: {kicker: "DECEMBER 2004", head: "THE SEA PULLED BACK", color: subject}
+    move: push_in
+    hits: [{at: BACK, fx: whoosh}, {at: SAND, fx: thud}]
+  - id: where
+    say: "This is Mahabalipuram, in South India. Twelve hundred years ago, a busy port."
+    claims: [c1]
+    template: photo
+    image: shore
+    top: {kicker: "TAMIL NADU · 700s CE", head: "MAHABALIPURAM", color: sacred}
+    hits: [{at: PORT, fx: thud}]
+  - id: lion
+    say: "The tsunami stripped away tons of sand. Underneath, a granite lion, and a half finished elephant."
+    claims: [c3]
+    template: photo
+    image: lion
+    top: {kicker: "UNDER THE SAND", head: "A STONE LION", color: emph}
+    move: push_in
+    hits: [{at: LION, fx: thud}, {at: ELEPHANT, fx: thud}]
+  - id: legend
+    say: "Old travellers spoke of seven temples here, six under the sea. That's legend. But divers did map ruined walls offshore."
+    claims: [c4, c5]
+    template: photo
+    image: rathas
+    top: {kicker: "LEGEND SAYS", head: "SEVEN PAGODAS", color: red}
+    hits: [{at: SIX, fx: thud}, {at: OFFSHORE, fx: whoosh}]
+  - id: question
+    say: "Would you dive down to look for the rest?"
+    claims: [c4]
+    template: end_question
+    image: shore
+    top: {kicker: "WOULD YOU DIVE", head: "FOR THE REST?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

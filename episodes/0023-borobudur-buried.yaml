@@ -1,0 +1,67 @@
+# Episode 0023: the world's largest Buddhist temple lay hidden under ash and jungle until 1814 (dot: lost and found)
+id: "0023"
+slug: borobudur-buried
+status: draft
+upload_title: "The World's Largest Buddhist Temple Was Lost Under a Jungle"
+voice: am_michael
+speed: 1.16
+subject_words: [BOROBUDUR, JAVA, INDONESIA, BUDDHIST, TEMPLE, JUNGLE, ASH]
+hashtags: ["#Borobudur", "#Indonesia", "#BuddhistTemple", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Borobudur, in Central Java, Indonesia, is the largest Buddhist temple in the world. It was built in the 8th-9th centuries under the Sailendra dynasty, with more than 500 Buddha statues. Later it was abandoned (when and why is still debated) and lay for centuries under volcanic ash and jungle. In 1814 Thomas Stamford Raffles, then British governor of Java, heard about it and sent the engineer Hermann Cornelius to clear it; the whole complex was uncovered by 1835. Today it is a UNESCO World Heritage Site and a place of pilgrimage again.
+
+  How do you lose a temple this big? 👇
+
+photos_wanted:
+  aerial: {q: "Borobudur aerial view", need: "Borobudur seen from above or from a distance: the whole stepped monument"}
+  stupas: {q: "Borobudur stupas Buddha statue", need: "the bell-shaped perforated stupas on the top terraces, a Buddha visible if possible"}
+  old: {q: "Borobudur 19th century photograph", need: "an old (1800s) photo or drawing of Borobudur half-cleared or overgrown"}
+  merapi: {q: "Borobudur Merapi volcano", need: "Borobudur with a volcano (Merapi) in the background"}
+  pilgrims: {q: "Borobudur Vesak monks", need: "monks or pilgrims at Borobudur (e.g. Vesak)"}
+
+claims:
+  - {id: c1, status: fact, text: "Borobudur is the largest Buddhist temple/monument in the world.", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
+  - {id: c2, status: estimate, text: "Built in the 8th-9th centuries under the Sailendra dynasty (c. 780-825 by most accounts).", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
+  - {id: c3, status: fact, text: "It originally had 504 Buddha statues (National Geographic: more than 500).", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
+  - {id: c4, status: contested, text: "It was abandoned (date and reason debated) and lay hidden for centuries under volcanic ash and jungle.", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
+  - {id: c5, status: fact, text: "In 1814 Raffles, British governor of Java, learned of it and sent Hermann Cornelius to clear it; fully unearthed by 1835.", sources: ["https://en.wikipedia.org/wiki/Borobudur", "https://www.nationalgeographic.com/travel/world-heritage/article/borobudur-temple"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "The biggest Buddhist temple on Earth was lost. Under a jungle."
+    claims: [c1, c4]
+    template: photo
+    image: aerial
+    top: {kicker: "THE WORLD'S LARGEST BUDDHIST TEMPLE", head: "LOST", color: subject}
+    move: push_in
+    hits: [{at: LOST, fx: thud}, {at: JUNGLE, fx: whoosh}]
+  - id: what
+    say: "This is Borobudur, in Java. Built about twelve hundred years ago, with more than five hundred Buddha statues."
+    claims: [c2, c3]
+    template: photo
+    image: stupas
+    top: {kicker: "JAVA · c. 800 CE", head: "BOROBUDUR", color: sacred}
+    hits: [{at: FIVE, fx: thud}]
+  - id: buried
+    say: "Then it was abandoned. Volcanoes buried it in ash, and the jungle grew right over it."
+    claims: [c4]
+    template: photo
+    image: merapi
+    top: {kicker: "FOR CENTURIES", head: "ASH AND JUNGLE", color: red}
+    hits: [{at: ASH, fx: boom}, {at: JUNGLE, fx: whoosh}]
+  - id: found
+    say: "In eighteen fourteen, a British governor heard a rumour and sent a team to dig. It took twenty years to uncover it all."
+    claims: [c5]
+    template: photo
+    image: old
+    top: {kicker: "1814 → 1835", head: "DUG OUT", color: emph}
+    move: push_in
+    hits: [{at: FOURTEEN, fx: thud}, {at: DIG, fx: chisel}]
+  - id: question
+    say: "Today pilgrims fill it again. How do you lose a temple this big?"
+    claims: [c1]
+    template: end_question
+    image: pilgrims
+    top: {kicker: "HOW DO YOU LOSE", head: "A TEMPLE THIS BIG?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

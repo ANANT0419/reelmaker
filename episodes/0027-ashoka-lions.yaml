@@ -1,0 +1,71 @@
+# Episode 0027: India's national emblem is a 2,200-year-old sculpture dug out of the ground in 1905 (dot: living link)
+id: "0027"
+slug: ashoka-lions
+status: draft
+upload_title: "India's National Emblem Is a 2,200-Year-Old Sculpture"
+voice: am_michael
+speed: 1.16
+subject_words: [ASHOKA, SARNATH, LIONS, EMBLEM, INDIA, PILLAR]
+hashtags: ["#Ashoka", "#Sarnath", "#NationalEmblem", "#IndianHistory", "#DidYouKnow", "#Shorts"]
+description: |
+  The State Emblem of India is taken from the Lion Capital of Ashoka: four lions back to back, carved from a single block of polished sandstone around 250 BCE for a pillar the Mauryan emperor Ashoka set up at Sarnath, where the Buddha is said to have given his first sermon. It was excavated by F. O. Oertel in 1904-05 and is kept in the Sarnath Museum. India adopted it as the State Emblem on 26 January 1950, the day it became a republic; it appears on official documents, currency and passports. The wheel on its base is the model for the chakra on India's flag.
+
+  Did you know where it came from? 👇
+
+photos_wanted:
+  capital: {q: "Lion Capital of Ashoka Sarnath Museum", need: "the original Sarnath lion capital (museum photo), sharp"}
+  emblem: {q: "State Emblem of India", need: "the State Emblem of India (drawing or official version)"}
+  pillar: {q: "Ashoka pillar Sarnath broken", need: "the broken Ashoka pillar shaft at Sarnath, or another Ashokan pillar standing (e.g. Vaishali)"}
+  stupa: {q: "Dhamek Stupa Sarnath", need: "Dhamek Stupa at Sarnath"}
+  flag: {q: "Flag of India waving", need: "India's flag with the Ashoka chakra visible"}
+
+claims:
+  - {id: c1, status: fact, text: "The State Emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.", sources: ["https://en.wikipedia.org/wiki/State_Emblem_of_India", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
+  - {id: c2, status: estimate, text: "The capital was made c. 250 BCE for a pillar erected by the Mauryan emperor Ashoka at Sarnath.", sources: ["https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
+  - {id: c3, status: fact, text: "It was carved from a single block of polished sandstone.", sources: ["https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka", "https://en.wikipedia.org/wiki/Pillars_of_Ashoka"]}
+  - {id: c4, status: fact, text: "It was excavated at Sarnath by F. O. Oertel in 1904-05 and is in the Sarnath Museum.", sources: ["https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
+  - {id: c5, status: fact, text: "Adopted as the State Emblem on 26 January 1950; used on official documents, currency and passports.", sources: ["https://en.wikipedia.org/wiki/State_Emblem_of_India", "https://www.business-standard.com/article/current-affairs/national-emblem-row-history-and-controversy-of-the-four-lions-122071300382_1.html"]}
+  - {id: c6, status: fact, text: "The wheel (Dharmachakra) on the abacus was the model for the chakra on India's flag.", sources: ["https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka", "https://openthemagazine.com/feature/national-emblem-lions-of-peace"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "India's national emblem is a real sculpture. And it's over two thousand years old."
+    claims: [c1, c2]
+    template: photo
+    image: capital
+    top: {kicker: "INDIA'S NATIONAL EMBLEM", head: "2,000+ YEARS OLD", color: subject}
+    move: push_in
+    hits: [{at: REAL, fx: thud}, {at: THOUSAND, fx: thud}]
+  - id: who
+    say: "Emperor Ashoka put it on top of a stone pillar at Sarnath, around two fifty B C. Four lions, from one block of polished stone."
+    claims: [c2, c3]
+    template: piece
+    piece: timeline
+    image: pillar
+    timeline: {from: -300, to: 2050, marks: [[-250, "ASHOKA'S LIONS CARVED", "c. 250 BCE · SARNATH"], [1905, "DUG UP", "1904–05"], [1950, "NATIONAL EMBLEM", "26 JAN 1950"]], span: "~2,200 YEARS"}
+    top: {kicker: "SARNATH · c. 250 BCE", head: "ONE BLOCK", color: sacred}
+    timeline_go: AROUND
+    timeline_hit: FOUR
+    hits: [{at: FOUR, fx: chisel}]
+  - id: found
+    say: "It was dug out of the ground in nineteen oh five. Forty five years later, it became the emblem of a new republic."
+    claims: [c4, c5]
+    template: photo
+    image: emblem
+    top: {kicker: "DUG UP 1905 · EMBLEM 1950", head: "BACK IN USE", color: emph}
+    hits: [{at: DUG, fx: chisel}, {at: REPUBLIC, fx: thud}]
+  - id: flag
+    say: "And the wheel under the lions? That's the one on India's flag."
+    claims: [c6]
+    template: photo
+    image: flag
+    top: {kicker: "THE WHEEL UNDER THE LIONS", head: "ON THE FLAG", color: sacred}
+    hits: [{at: FLAG, fx: whoosh}]
+  - id: question
+    say: "Did you know where your passport's lions came from?"
+    claims: [c5]
+    template: end_question
+    image: capital
+    top: {kicker: "DID YOU KNOW", head: "WHERE THEY CAME FROM?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

@@ -1,0 +1,71 @@
+# Episode 0025: a visitor in 1520 called Vijayanagara "as large as Rome"; 45 years later it was sacked and never rebuilt (dot: lost city)
+id: "0025"
+slug: hampi-rome
+status: draft
+upload_title: "This City Was 'As Large As Rome'. Then It Vanished"
+voice: am_michael
+speed: 1.16
+subject_words: [HAMPI, VIJAYANAGARA, ROME, KARNATAKA, CITY, VIRUPAKSHA]
+hashtags: ["#Hampi", "#Vijayanagara", "#Karnataka", "#History", "#DidYouKnow", "#Shorts"]
+description: |
+  Around 1520 the Portuguese traveller Domingo Paes visited Vijayanagara, capital of the Vijayanagara Empire (today's Hampi, Karnataka). He wrote: "What I saw from thence seemed to me as large as Rome, and very beautiful to the sight." Some historians estimate it was among the largest cities in the world around 1500 (estimates vary). In 1565, after the Battle of Talikota, the city was looted and burnt for months and then abandoned. The Virupaksha temple is still in worship. Hampi is a UNESCO World Heritage Site.
+
+  Which lost city would you visit first? 👇
+
+photos_wanted:
+  ruins: {q: "Hampi ruins boulders landscape", need: "Hampi ruins among boulders, wide landscape"}
+  virupaksha: {q: "Virupaksha Temple Hampi gopuram", need: "the Virupaksha temple tower at Hampi"}
+  chariot: {q: "Stone chariot Vittala temple Hampi", need: "the stone chariot at the Vittala temple"}
+  bazaar: {q: "Hampi bazaar ruins", need: "the long colonnaded ruined bazaar street at Hampi"}
+  rome: {q: "Rome panorama historic centre", need: "a panorama of Rome's old centre (for comparison)"}
+
+claims:
+  - {id: c1, status: fact, text: "Domingo Paes, visiting c. 1520, wrote that the city 'seemed to me as large as Rome, and very beautiful to the sight'.", sources: ["https://www.gutenberg.org/ebooks/3310", "https://en.wikipedia.org/wiki/Hampi"]}
+  - {id: c2, status: fact, text: "Vijayanagara (Hampi) was the capital of the Vijayanagara Empire from 1336 to 1565.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://www.gutenberg.org/ebooks/3310"]}
+  - {id: c6, status: fact, text: "It drew traders from Persia and Portugal (Paes himself was Portuguese).", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://www.gutenberg.org/ebooks/3310"]}
+  - {id: c3, status: estimate, text: "Some historians estimate it was the world's second-largest city around 1500 (population estimates vary widely).", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://en.wikipedia.org/wiki/Vijayanagara"]}
+  - {id: c4, status: fact, text: "After the Battle of Talikota (1565) the city was pillaged and burnt for about six months, then abandoned.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://www.gutenberg.org/ebooks/3310"]}
+  - {id: c5, status: tradition, text: "The Virupaksha temple continued as a place of worship after 1565 and is still in use.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "In fifteen twenty, a visitor said this city looked as large as Rome."
+    claims: [c1]
+    template: photo
+    image: ruins
+    top: {kicker: "1520 · A VISITOR WROTE", head: "\"AS LARGE AS ROME\"", color: subject}
+    move: push_in
+    hits: [{at: ROME, fx: thud}]
+  - id: what
+    say: "This is Hampi, in India. Back then it was Vijayanagara, the capital of a huge empire, with traders from Persia and Portugal."
+    claims: [c2, c3, c6]
+    template: photo
+    image: bazaar
+    top: {kicker: "KARNATAKA · 1336–1565", head: "VIJAYANAGARA", color: sacred}
+    hits: [{at: HUGE, fx: thud}]
+  - id: fall
+    say: "Forty five years later, an army broke in. The city was looted and burned for months, then left empty."
+    claims: [c4]
+    template: piece
+    piece: timeline
+    image: chariot
+    timeline: {from: 1500, to: 1580, marks: [[1520, "\"AS LARGE AS ROME\"", "c. 1520 · DOMINGO PAES"], [1565, "SACKED, ABANDONED", "1565 · TALIKOTA"]], span: "45 YEARS"}
+    top: {kicker: "THE FALL", head: "45 YEARS LATER", color: red}
+    timeline_go: FORTY
+    timeline_hit: LOOTED
+    hits: [{at: LOOTED, fx: boom}]
+  - id: still
+    say: "But one temple never stopped. People still come to pray at Virupaksha."
+    claims: [c5]
+    template: photo
+    image: virupaksha
+    top: {kicker: "STILL IN WORSHIP", head: "VIRUPAKSHA", color: sacred}
+    hits: [{at: STILL, fx: whoosh}]
+  - id: question
+    say: "Which lost city would you visit first?"
+    claims: [c1]
+    template: end_question
+    image: ruins
+    top: {kicker: "WHICH LOST CITY", head: "WOULD YOU VISIT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
