@@ -1,49 +1,42 @@
-# Studio: the dashboard (owner uses it on a laptop)
+# Control room: the owner's dashboard (laptop first, works on a phone)
 
-`studio/index.html` is a single web page that drives the pipeline from a browser, with no terminal. It talks straight to the GitHub API from your browser, using a key that lives only on your device.
+`studio/index.html` is one static page that shows the 24/7 pipeline at a glance and holds its few controls. It replaced the old approve-each-reel Studio on Dec 10, 2026 (the owner picked design "A · Night Shift" from `studio/mockups/`). It talks only to `api.github.com`, using the owner's key, which stays in that browser.
 
-## What it does
-| Tab | What you can do |
-|---|---|
-| **Queue** | Every episode: title, estimated length, state (draft / held / scheduled / due), the review contact sheet and one frame per shot, and the claims with their sources. **Publishing settings:** approve, YouTube and/or Instagram, privacy, publish date and slot (IST), and title, caption and hashtags. **Make review** renders a review (about 20 min). **Post now** renders and posts immediately. |
-| **Request** | Ask for one reel on a topic, or N reels in a niche. Saved to `topics/requests.yaml` for the weekly scripting session. |
-| **History** | What was posted, with links. |
-| **Activity** | The latest render and post runs, with their status and a link to the GitHub log. |
+Live at `https://anant0419.github.io/reelmaker-studio/` (a copy of `studio/index.html` in the public repo `ANANT0419/reelmaker-studio`, next to `privacy.html`, which the Google consent screen links to).
 
-## How it maps to the pipeline
-- Settings are saved to `episodes/settings/<id>.json`. The episode YAML, which the writing session owns, is never rewritten by the page.
-- **Posting slots:** `produce.yml` runs at 08:03, 10:03, … 22:03 IST. A cheap check (no installs) asks `python -m reelmaker.posting next` whether anything is due. **Due** means:
-  - `status: ready`
-  - approved
-  - at least one platform ticked
-  - publish time passed (or none set)
-  - not already published
+## What it shows
+| Section | What | From |
+|---|---|---|
+| Status line + pill | One sentence: is everything running, what's scheduled through when | all below |
+| **Health** | Pipeline tick (heartbeat age and summary), Mac builder (building / idle / builds waiting; waiting > 1 h = asleep), uploads (last 24 h, failures in 6 h, queue low), watchdog (open "watchdog" issue) | `status/tick.json`, Actions runs, issues |
+| **Goes public next** | Countdown, thumbnail, links to YouTube and YouTube Studio | `episodes/uploads/*.json` `publish_at` |
+| **Next 48 hours** | Every public slot with the reel in it; ready reels in their likely slot (same rule as `posting.next_slot`); open slots dashed | `config/pipeline.json`, uploads |
+| **Coming up** | Next 15: scheduled, ready, held. **Hold** switch on reels not yet uploaded | uploads, episode `status`, `episodes/settings/<id>.json` |
+| **Controls** | Public times (IST; count = reels a day), keep-scheduled min/max, pause uploads; says what a change means before saving | `config/pipeline.json` |
+| **Request reels** | One topic, or N in a niche | `topics/requests.yaml` (same format as before) |
+| **Production** | Batches by ledger stage (researching / photos / building), time in stage, live Mac run with progress, ready count, scheduled buffer, render branches | `docs/14-continuous.md` ledger, render-check runs, branches |
+| **Library** | Everything posted, newest first, with YouTube links. Views/likes slot is empty until YouTube is re-authorised with the full `youtube` scope | `episodes/published.json`, uploads |
 
-  Only then does it render and post. Expect the post about 20 minutes after the slot.
-- **Nothing posts without approval.** A ready episode with no settings file is *held*.
-- **Make review** runs `render-check.yml` for that one episode on `main`. Its contact sheets are committed to `review/<id>/`.
-- **Post now** runs `produce.yml` with that episode and upload on, using the saved platforms and privacy. It ignores the approval and the publish time; the confirm dialog shows what will happen.
-- Title, caption and hashtag edits override the generated upload text at upload time (`reelmaker/upload.py`).
+## What it writes (only these, via the contents API)
+- `config/pipeline.json`: only the fields changed on the page, applied to a fresh read, so edits made elsewhere survive. A push here starts an upload check.
+- `episodes/settings/<id>.json`: `approved: false` = hold, `true` = release; other keys kept (format in `reelmaker/posting.py`).
+- `topics/requests.yaml`: appends a request.
 
-## One-time setup (about 10 minutes)
-1. **Host the page (free).** GitHub Pages on a private repo needs a paid plan, so the page lives in its own small *public* repo. It contains no secrets and no repo names; you type those into the page.
-   - On github.com, create a new **public** repo, e.g. `reelmaker-studio`, and add `index.html` (a copy of `studio/index.html`).
-   - Repo → Settings → Pages → Source: *Deploy from a branch*, `main`, `/ (root)`.
-   - The page appears at `https://<your-username>.github.io/reelmaker-studio/`.
-2. **Make a key.** github.com → Settings → Developer settings → **Fine-grained tokens** → Generate:
-   - Repository access: **Only select repositories** → this repo
-   - Permissions: **Contents: Read and write**, **Actions: Read and write** (Metadata read-only is added automatically)
-   - Expiration: 90 days. When it expires, the page says so; make a new one.
-3. Open the page → ⚙︎ → enter `owner/repo` and paste the key → Connect.
+It never writes episode YAML. Every write re-reads the file and sends its sha; if someone else wrote in between (409/422) it re-reads and retries (3 tries), then shows the commit it made.
+
+## Freshness
+- Reads GitHub every 60 s while the tab is visible, and on return to the tab; "updated N s ago" in the header. Requests use `cache: no-store`.
+- File contents are cached in the browser by git blob sha only (content-addressed, so never stale).
+- `VERSION` in the page: the page reads `studio/index.html` from the repo once per load and shows a banner if the repo's copy is newer than the hosted one (i.e. someone forgot the copy step).
+
+## Key (fine-grained token)
+github.com → Settings → Developer settings → Fine-grained tokens → the reelmaker key (or a new one): Only select repositories → `reelmaker`; permissions **Contents: Read and write**, **Actions: Read**, **Issues: Read**. Existing keys from the old Studio are picked up automatically (same address); add **Issues: Read** to them (edit the token, no need to make a new one) so the watchdog card can see alerts. Expiry: when it expires the page says so and shows the connect screen.
 
 ## Safety
-- The key is kept in this browser's storage only, and the page only ever sends it to `api.github.com`. A content policy in the page blocks every other host. The one library it loads (js-yaml, from cdnjs) is pinned with an integrity hash, so a tampered copy won't run.
-- The key can only touch this one repo: it can change files and start workflows, nothing else. If your laptop is lost, revoke it on GitHub (Settings → Developer settings → Fine-grained tokens).
+- Strict content policy: scripts only inline + js-yaml 4.1.0 from cdnjs (pinned, integrity hash); network only `api.github.com`; images only `i.ytimg.com` (YouTube thumbnails, no key sent). No referrer.
+- The key never leaves the browser except to `api.github.com`. "Forget key on this device" (⚙︎) removes it and the cached files.
 - Never paste the key into chat or commit it.
-- "Forget key on this device" (⚙︎) removes it from the browser.
 
-## Cost (GitHub Actions free minutes, private repo: 2,000/month)
-- Slot checks: 8 a day, about 1 billed minute each ≈ 240 min/month.
-- Each render or post: about 15–25 min.
-
-That leaves room for about 70–90 reels a month. Making the repo public would make Actions minutes unlimited.
+## Updating the page (the copy step)
+1. Change `studio/index.html`, bump `VERSION`, run `node studio/test/control-room.js` (Playwright, fake GitHub API built from the repo's real files and `studio/test/fixtures/`; screenshots of every section and state to `studio/test/shots/`, ignored by git).
+2. Merge to `main`, then copy the file to `ANANT0419/reelmaker-studio` as `index.html` (`gh api -X PUT repos/ANANT0419/reelmaker-studio/contents/index.html` with the old sha, or a commit in a clone). GitHub Pages updates within a few minutes.

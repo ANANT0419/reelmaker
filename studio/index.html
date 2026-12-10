@@ -381,6 +381,11 @@ const store = {
   set(k,v){ try { localStorage.setItem(k,v); } catch {} },
   del(k){ try { localStorage.removeItem(k); } catch {} },
 };
+// The old Studio (same address) kept its key under studio.*; take it over once so nobody has to paste it again.
+if (!store.get(KEYS.token) && store.get("studio.token")) {
+  store.set(KEYS.repo, store.get("studio.repo")); store.set(KEYS.token, store.get("studio.token"));
+  store.del("studio.token"); store.del("studio.repo");
+}
 let REPO = store.get(KEYS.repo), TOKEN = store.get(KEYS.token);
 document.getElementById("ver").textContent = VERSION;
 
