@@ -1,3 +1,6 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# trend special: winter solstice (Dec 10), first pass: scout photos
+0046-newgrange-solstice
+0047-stonehenge-midwinter
+0048-karnak-solstice
+0049-chankillo-towers
