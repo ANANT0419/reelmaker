@@ -253,14 +253,14 @@ def near_regular(t: datetime, gap: timedelta = timedelta(minutes=45)) -> bool:
 
 def next_special_slot(now: datetime | None = None, at: datetime | None = None) -> datetime:
     """Public time for a trend special: its explicit `at` if that is still 20+ min away and not taken by
-    another reel (regular or special), else the first special slot after now (+20 min) and the last
-    scheduled special, so specials go out in order, one per slot. Regular reels are not looked at
-    beyond that: special slots never coincide with regular ones."""
+    another reel (regular or special), else the first free special slot after now (+20 min): one per
+    slot, filling gaps, so a special pinned days ahead (special_at) doesn't push the others back.
+    Special slots never coincide with regular ones."""
     now = now or datetime.now(timezone.utc)
     taken = set(scheduled_times(special=None))
     if at and at > now + timedelta(minutes=20) and at not in taken and not near_regular(at):
         return at
-    after = max([now + timedelta(minutes=20)] + scheduled_times(special=True))
+    after = now + timedelta(minutes=20)
     day = after.astimezone(IST).date()
     for d in range(30):
         for hm in SPECIAL_SLOTS_IST:

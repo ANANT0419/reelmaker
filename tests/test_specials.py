@@ -114,7 +114,13 @@ class Specials(unittest.TestCase):
 
     def test_explicit_time_already_taken_falls_back(self):
         self.uploaded("0100", ist(2026, 12, 10, 16), special=True)
-        self.assertEqual(posting.next_special_slot(self.now, ist(2026, 12, 10, 16)), ist(2026, 12, 10, 21))
+        self.assertEqual(posting.next_special_slot(self.now, ist(2026, 12, 10, 16)), ist(2026, 12, 10, 15))
+
+    def test_pinned_special_far_ahead_doesnt_push_others_back(self):
+        self.uploaded("0100", ist(2026, 12, 17, 15), special=True)   # pinned with special_at
+        self.assertEqual(posting.next_special_slot(self.now), ist(2026, 12, 10, 15))
+        self.uploaded("0101", ist(2026, 12, 10, 15), special=True)
+        self.assertEqual(posting.next_special_slot(self.now), ist(2026, 12, 10, 21))
 
     def test_instagram_follows_special_time(self):
         self.uploaded("0100", ist(2026, 12, 10, 15), special=True)

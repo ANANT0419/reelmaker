@@ -1,0 +1,67 @@
+# Episode 0043: Srirangam's 72 m Rajagopuram stood unfinished for centuries and was completed only in 1987 (trend special: Vaikuntha Ekadashi, 2/4)
+id: "0043"
+slug: srirangam-rajagopuram
+status: draft
+special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
+special_at: "2026-12-17T15:30:00Z"   # 21:00 IST Dec 17
+upload_title: "This Temple Tower Waited Centuries to Be Finished. It Was Done in 1987"
+voice: am_michael
+speed: 1.16
+subject_words: [RAJAGOPURAM, SRIRANGAM, 1987, TOWER, GUINNESS, THIRTEEN]
+hashtags: ["#Srirangam", "#Rajagopuram", "#Temple", "#TamilNadu", "#History", "#Shorts"]
+description: |
+  The Rajagopuram, the main gateway tower of the Sri Ranganathaswamy Temple at Srirangam, is listed by Guinness World Records as the tallest Hindu temple tower: 13 tiers and at least 72 m (236 ft). Its base was laid centuries ago (around 1500 CE by one account, around 1700 by another) and then stood unfinished until the Ahobila Mutt completed the tower in 1987.
+
+  What would you have built on top? 👇
+
+photos_wanted:
+  tower: {q: "Srirangam Rajagopuram", need: "the Srirangam Rajagopuram, full height, from the street"}
+  tiers: {q: "Srirangam Rajagopuram tiers close", need: "close-up of the Rajagopuram's carved tiers"}
+  base: {q: "Srirangam Rajagopuram base gateway", need: "the stone base / gateway of the Rajagopuram"}
+  skyline: {q: "Srirangam skyline gopuram river", need: "Srirangam's skyline with the Rajagopuram towering over it"}
+
+claims:
+  - {id: c1, status: fact, text: "Guinness World Records lists Srirangam's 13-tiered gateway tower as the tallest Hindu temple tower, at least 72 m (236 ft), dated 1987.", sources: ["https://www.guinnessworldrecords.com/world-records/91571-tallest-hindu-temple", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}
+  - {id: c2, status: fact, text: "Its base stood unfinished for centuries before the tower was completed in 1987 (start dates given: c. 1500 CE, or c. 1700).", sources: ["https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam", "https://organiser.org/2026/07/04/360410/bharat/top-10-tallest-gopurams-in-india-exploring-the-magnificent-mandir-towers-of-dravidian-architecture/amp/"]}
+  - {id: c3, status: fact, text: "The tower was completed in 1987 by the Ahobila Mutt, a Sri Vaishnava monastery.", sources: ["https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam", "https://organiser.org/2026/07/04/360410/bharat/top-10-tallest-gopurams-in-india-exploring-the-magnificent-mandir-towers-of-dravidian-architecture/amp/"]}
+checks: []   # researched 2026-12-10 (trend chat)
+
+shots:
+  - id: hook
+    say: "The tallest Hindu temple tower in the world was finished in nineteen eighty-seven."
+    claims: [c1]
+    template: photo
+    image: tower
+    top: {kicker: "FINISHED IN", head: "1987", color: subject}
+    move: push_in
+    hits: [{at: TALLEST, fx: boom}, {at: SEVEN, fx: thud}]
+  - id: what
+    say: "It's the Rajagopuram at Srirangam. Thirteen tiers, at least seventy-two metres."
+    claims: [c1]
+    template: photo
+    image: tiers
+    top: {kicker: "13 TIERS", head: "72+ METRES", color: emph}
+    hits: [{at: THIRTEEN, fx: thud}, {at: METRES, fx: boom}]
+  - id: wait
+    say: "But its stone base had been sitting there, unfinished, for centuries."
+    claims: [c2]
+    template: piece
+    piece: timeline
+    image: base
+    timeline: {from: 1450, to: 2026, marks: [[1500, "BASE BEGUN", "c. 1500 · OR c. 1700"], [1987, "FINISHED", "1987"]], span: "CENTURIES UNFINISHED"}
+    top: {kicker: "THE BASE WAITED", head: "CENTURIES", color: pivot}
+    hits: [{at: UNFINISHED, fx: whoosh}, {at: CENTURIES, fx: thud}]
+  - id: done
+    say: "Then a monastery, the Ahobila Mutt, took it on, and finished it."
+    claims: [c3]
+    template: photo
+    image: skyline
+    top: {kicker: "AHOBILA MUTT", head: "FINISHED IT", color: sacred}
+    hits: [{at: FINISHED, fx: boom}]
+  - id: question
+    say: "What's the longest anything has waited to be finished near you?"
+    claims: [c2]
+    template: end_question
+    image: tower
+    top: {kicker: "WHAT'S WAITED", head: "LONGEST NEAR YOU?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
