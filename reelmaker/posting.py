@@ -26,7 +26,8 @@ SETTINGS = EPISODES / "settings"
 PUBLISHED = EPISODES / "published.json"
 
 DEFAULTS = {"approved": True,   # status: ready = the owner approved it; the Studio can hold one (approved: false)
-            "platforms": ["youtube"], "privacy": "private", "publish_at": None}
+            "platforms": ["youtube", "instagram"], "privacy": "private", "publish_at": None}
+# Instagram also needs config instagram_since (posting.platforms_for); it posts at the YouTube slot time.
 PLATFORMS = {"youtube", "instagram"}
 PRIVACY = {"private", "unlisted", "public"}
 
@@ -105,7 +106,8 @@ def queue(now: datetime | None = None) -> list[tuple[Path, dict, str]]:
 # Owner, Dec 10: 4 morning + 4 evening, 75 min apart, India time; keep 10-15 reels scheduled ahead.
 CONFIG = ROOT / "config" / "pipeline.json"
 _DEFAULT = {"youtube_slots_ist": ["07:00", "08:15", "09:30", "10:45", "18:00", "19:15", "20:30", "21:45"],
-            "buffer_min": 10, "buffer_max": 15, "paused": False}
+            "buffer_min": 10, "buffer_max": 15, "paused": False,
+            "instagram_since": None}   # ISO time: reels whose YouTube slot is on/after it also go to Instagram
 
 
 def config() -> dict:
@@ -141,6 +143,42 @@ def scheduled_ahead(now: datetime | None = None) -> int:
     """How many uploaded reels are still waiting for their public time."""
     now = now or datetime.now(timezone.utc)
     return sum(1 for t in scheduled_times() if t > now)
+
+
+def slot_time(log: dict) -> datetime | None:
+    """When a reel goes (or went) public: its YouTube slot, else its YouTube upload time, else when it
+    was queued for Instagram only (episodes/uploads/<id>.json)."""
+    yt = log.get("youtube") or {}
+    if yt.get("publish_at"):
+        return datetime.fromisoformat(yt["publish_at"].replace("Z", "+00:00"))
+    for t in (yt.get("at"), log.get("instagram_at")):
+        if t:
+            return datetime.fromtimestamp(float(t), timezone.utc)
+    return None
+
+
+def upload_log(ep_id: str) -> dict:
+    f = UPLOADS / f"{ep_id}.json"
+    return json.loads(f.read_text()) if f.exists() else {}
+
+
+def platforms_for(ep_id: str, log: dict | None = None) -> list[str]:
+    """The platforms a reel must reach. Instagram counts only for reels whose public time is on or after
+    config instagram_since (unset = Instagram off), so older reels whose masters are gone don't wait forever."""
+    log = upload_log(ep_id) if log is None else log
+    ps = load(ep_id)["platforms"]
+    since = config().get("instagram_since")
+    if "instagram" in ps:
+        t = slot_time(log)
+        try:
+            st = datetime.fromisoformat(str(since).replace("Z", "+00:00")) if since else None
+            st = st.replace(tzinfo=timezone.utc) if st and not st.tzinfo else st
+            ok = st is not None and t is not None and t >= st
+        except ValueError:
+            ok = False
+        if not ok:
+            ps = [p for p in ps if p != "instagram"]
+    return ps
 
 
 def next_slot(now: datetime | None = None) -> datetime:

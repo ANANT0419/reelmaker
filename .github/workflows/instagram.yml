@@ -1,0 +1,59 @@
+# Instagram Reels at the YouTube slot time (reelmaker/instagram.py). The Instagram API publishes at once and
+# cannot schedule, so this checks every 15 min: is a reel's public time past and it isn't on Instagram yet?
+# Then it posts that one (at most one per run, never two within 60 min), records it, and runs cleanup
+# (the master is deleted only once every platform has the reel).
+name: instagram
+run-name: ${{ inputs.episode && format('instagram {0}', inputs.episode) || 'instagram slot check' }}
+on:
+  schedule: [{cron: "7,22,37,52 * * * *"}]
+  workflow_dispatch:
+    inputs:
+      episode: {description: "post this episode id now (test); blank = next due", required: false}
+concurrency: {group: instagram, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: anything due?
+        id: plan
+        env:
+          HAS_TOKEN: ${{ secrets.IG_TOKEN != '' }}
+          EP: ${{ inputs.episode }}
+        run: |
+          if [ "$HAS_TOKEN" != "true" ]; then echo "IG_TOKEN not set yet (docs/15-instagram-setup.md): skipping."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 -m reelmaker.instagram list
+          if [ -n "$EP" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          n=$(python3 -c "from reelmaker import instagram as i; print(len(i.due()))")
+          echo "due: $n"; [ "$n" -gt 0 ] && echo "go=true" >> "$GITHUB_OUTPUT" || echo "go=false" >> "$GITHUB_OUTPUT"
+      - if: steps.plan.outputs.go == 'true'
+        run: pip install -q pyyaml requests
+      - name: post
+        if: steps.plan.outputs.go == 'true'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_API: ${{ vars.IG_API }}
+          GH_TOKEN: ${{ github.token }}
+          EP: ${{ inputs.episode }}
+        run: |
+          case "$EP" in ""|[0-9][0-9][0-9][0-9]) ;; *) echo "bad id $EP"; exit 1;; esac
+          python -m reelmaker.instagram post $EP
+      - name: record
+        if: always() && steps.plan.outputs.go == 'true'
+        run: |
+          git config user.name reelmaker-bot; git config user.email noreply@example.com
+          mkdir -p "$RUNNER_TEMP/rec"; cp -r episodes/uploads status "$RUNNER_TEMP/rec/" 2>/dev/null || true
+          for try in 1 2 3 4; do
+            git add -A episodes/uploads status/ig_token.json review 2>/dev/null || true
+            git diff --cached --quiet && exit 0
+            git commit -qm "instagram: $(date -u +%F\ %H:%M) ${EP}"
+            git push -q && exit 0
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp -r "$RUNNER_TEMP/rec/uploads" episodes/; cp -r "$RUNNER_TEMP/rec/status" . 2>/dev/null || true
+            sleep $((try * 5))
+          done
+          exit 1
