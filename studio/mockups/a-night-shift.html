@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Mockup A · Night Shift</title>
+<style>
+:root{
+  --bg:#0c0e11; --s1:#13161b; --s2:#191d23; --line:#242a32; --line2:#2f363f;
+  --ink:#e9ecef; --ink2:#a3abb5; --ink3:#6b7480;
+  --live:#c8f169; --live-dim:rgba(200,241,105,.14);
+  --warn:#f5b85a; --bad:#ff7a6b; --cool:#8fb3ff;
+  --mono:"JetBrains Mono",ui-monospace,monospace; --sans:"Inter",-apple-system,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:13px/1.45 var(--sans);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(1200px 500px at 70% -10%,rgba(200,241,105,.05),transparent 60%)}
+.mono{font-family:var(--mono);font-feature-settings:"zero"}
+.wrap{max-width:1440px;margin:0 auto;padding:0 28px 40px}
+/* top bar */
+.top{display:flex;align-items:center;gap:18px;height:60px;border-bottom:1px solid var(--line)}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px}
+.brand span{color:var(--ink3);font-weight:450}
+.nav{display:flex;gap:4px;margin-left:24px}
+.nav a{color:var(--ink2);padding:6px 11px;border-radius:7px;text-decoration:none;font-size:12.5px}
+.nav a.on{color:var(--ink);background:var(--s2)}
+.sp{flex:1}
+.pill{display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line2);border-radius:99px;font-size:12px;color:var(--ink2)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--live);box-shadow:0 0 0 4px var(--live-dim)}
+.fresh{color:var(--ink3);font-size:11.5px}
+/* grid */
+.row{display:grid;gap:14px;margin-top:14px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative}
+.lbl{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);font-weight:550}
+.h{display:flex;align-items:center;justify-content:space-between}
+/* health */
+.health{grid-template-columns:repeat(4,1fr)}
+.hv{font-size:19px;font-weight:600;margin-top:10px;letter-spacing:-.01em}
+.hs{color:var(--ink2);margin-top:3px;font-size:12px}
+.spark{margin-top:12px;height:26px;display:flex;align-items:flex-end;gap:3px}
+.spark i{flex:1;background:var(--line2);border-radius:2px}
+.spark i.ok{background:var(--live);opacity:.75}
+.spark i.w{background:var(--warn)}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--live)}
+.st.w{color:var(--warn)}
+/* hero */
+.hero{grid-template-columns:360px 1fr}
+.next{display:flex;gap:16px}
+.next img{width:108px;height:192px;border-radius:9px;object-fit:cover;border:1px solid var(--line2)}
+.cd{font-size:40px;font-weight:500;letter-spacing:-.03em;margin:8px 0 2px}
+.cd small{font-size:14px;color:var(--ink3);margin-left:2px}
+.ttl{font-size:14px;font-weight:550;line-height:1.3;margin-top:10px}
+.meta{color:var(--ink3);font-size:11.5px;margin-top:6px}
+.btns{display:flex;gap:8px;margin-top:14px}
+.btn{border:1px solid var(--line2);background:var(--s2);color:var(--ink);padding:7px 12px;border-radius:8px;font:500 12px var(--sans)}
+.btn.ghost{background:none;color:var(--ink2)}
+/* timeline */
+.tl{position:relative;height:200px;margin-top:14px}
+.day{position:absolute;top:0;bottom:22px;border-left:1px dashed var(--line2)}
+.day b{position:absolute;top:-2px;left:8px;white-space:nowrap;font-size:10.5px;color:var(--ink3);font-weight:500;letter-spacing:.06em}
+.slot{position:absolute;bottom:22px;width:40px;margin-left:-20px;display:flex;flex-direction:column;align-items:center}
+.slot img,.slot .ph{width:40px;height:72px;border-radius:7px;object-fit:cover;border:1px solid var(--line2)}
+.slot .ph{border-style:dashed;background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(255,255,255,.025) 6px 12px)}
+.slot em{font-style:normal;font-family:var(--mono);font-size:10px;color:var(--ink3);margin-top:6px}
+.slot.n img{outline:2px solid var(--live);outline-offset:2px}
+.axis{position:absolute;left:0;right:0;bottom:0;height:22px;border-top:1px solid var(--line)}
+.now{position:absolute;top:46px;bottom:0;width:1px;background:var(--live)}
+.now:before{content:"NOW 07:41";position:absolute;top:-14px;left:4px;font:600 9.5px var(--mono);color:var(--live)}
+.legend{display:flex;gap:16px;color:var(--ink3);font-size:11.5px}
+.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--ink3)}
+.legend .a:before{background:var(--live)}.legend .b:before{background:none;border:1px dashed var(--ink3)}
+/* lower */
+.lower{grid-template-columns:1fr 400px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:14px}
+.col{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:12px}
+.col .n{font-size:26px;font-weight:550;letter-spacing:-.02em}
+.col .t{color:var(--ink3);font-size:11px;margin-top:1px}
+.chip{display:block;margin-top:9px;padding:7px 9px;border-radius:7px;background:var(--s1);border:1px solid var(--line);font-size:11.5px}
+.chip small{display:block;color:var(--ink3);font-size:10.5px;margin-top:2px}
+.bar{height:3px;border-radius:2px;background:var(--line2);margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--live)}
+.arrow{color:var(--ink3)}
+/* controls */
+.ctl h4{font-size:12.5px;font-weight:550;margin:16px 0 8px}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.slots span{font-family:var(--mono);font-size:11.5px;padding:5px 8px;border-radius:6px;background:var(--s2);border:1px solid var(--line2)}
+.slots span.add{color:var(--ink3);border-style:dashed}
+.say{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--live-dim);color:#dff7a9;font-size:12px}
+.range{position:relative;height:28px;margin-top:4px}
+.range .tr{position:absolute;top:13px;left:0;right:0;height:2px;background:var(--line2)}
+.range .fl{position:absolute;top:13px;left:33%;right:40%;height:2px;background:var(--live)}
+.range .k{position:absolute;top:6px;width:16px;height:16px;border-radius:50%;background:var(--ink);border:3px solid var(--bg)}
+.sw{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.tog{width:38px;height:22px;border-radius:99px;background:var(--line2);position:relative}
+.tog:after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--ink2)}
+.req{display:flex;gap:8px;margin-top:8px}
+.req input{flex:1;background:var(--s2);border:1px solid var(--line2);border-radius:8px;padding:8px 10px;color:var(--ink);font:12.5px var(--sans)}
+.save{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.btn.pri{background:var(--live);color:#11140c;border-color:var(--live);font-weight:600}
+/* library */
+.lib{display:grid;grid-template-columns:repeat(10,1fr);gap:10px;margin-top:14px}
+.lib a{color:var(--ink2);text-decoration:none;font-size:11px;line-height:1.3}
+.lib img,.lib .ph{width:100%;aspect-ratio:9/16;border-radius:8px;object-fit:cover;border:1px solid var(--line);display:block;margin-bottom:6px}
+.lib .ph{background:var(--s2)}
+.stats{margin-top:3px;color:var(--ink3);font-family:var(--mono);font-size:10px}
+.note{color:var(--ink3);font-size:11.5px;border:1px dashed var(--line2);border-radius:8px;padding:8px 12px}
+.foot{margin-top:18px;color:var(--ink3);font-size:11px;display:flex;justify-content:space-between}
+</style></head><body><div class="wrap">
+
+<div class="top">
+  <div class="brand">reelmaker <span>/ control room</span></div>
+  <nav class="nav"><a class="on">Overview</a><a>Queue</a><a>Production</a><a>Library</a><a>Settings</a></nav>
+  <div class="sp"></div>
+  <div class="fresh mono">updated 12 s ago · v2026.12.10</div>
+  <div class="pill"><span class="dot"></span>Everything is running</div>
+</div>
+
+<div class="row health">
+  <div class="card"><div class="h"><span class="lbl">Pipeline tick</span><span class="st">● alive</span></div>
+    <div class="hv">38 min ago</div><div class="hs">Scouting photos for Temples 3 and 4</div>
+    <div class="spark"><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="w" style="height:30%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i><i class="ok" style="height:60%"></i></div></div>
+  <div class="card"><div class="h"><span class="lbl">Mac builder</span><span class="st">● awake</span></div>
+    <div class="hv">Building 2 reels</div><div class="hs">Temples 3 · started 6 min ago · ~3 min each</div>
+    <div class="spark"><i class="ok" style="height:40%"></i><i class="ok" style="height:80%"></i><i class="ok" style="height:50%"></i><i style="height:15%"></i><i style="height:15%"></i><i class="ok" style="height:70%"></i><i class="ok" style="height:90%"></i><i class="ok" style="height:60%"></i><i style="height:15%"></i><i class="ok" style="height:50%"></i><i class="ok" style="height:75%"></i><i class="ok" style="height:85%"></i></div></div>
+  <div class="card"><div class="h"><span class="lbl">Uploads</span><span class="st">● 0 failed</span></div>
+    <div class="hv">5 today</div><div class="hs">Last: 0022 Konark chariot · 1 h ago</div>
+    <div class="spark"><i class="ok" style="height:30%"></i><i class="ok" style="height:30%"></i><i style="height:10%"></i><i class="ok" style="height:30%"></i><i class="ok" style="height:30%"></i><i class="ok" style="height:30%"></i><i style="height:10%"></i><i class="ok" style="height:30%"></i><i class="ok" style="height:30%"></i><i style="height:10%"></i><i class="ok" style="height:30%"></i><i class="ok" style="height:30%"></i></div></div>
+  <div class="card"><div class="h"><span class="lbl">Watchdog</span><span class="st">● quiet</span></div>
+    <div class="hv">No alerts</div><div class="hs">Checked 14 min ago · last issue closed Dec 9</div>
+    <div class="spark"><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i><i style="height:10%"></i></div></div>
+</div>
+
+<div class="row hero">
+  <div class="card">
+    <div class="lbl">Goes public next</div>
+    <div class="next" style="margin-top:12px">
+      <img src="thumbs/0019.jpg" alt="">
+      <div>
+        <div class="cd mono">00:34:12</div>
+        <div class="meta mono">TODAY 08:15 IST</div>
+        <div class="ttl">The Biggest Cathedral on Earth for 1,000 Years</div>
+        <div class="meta">0019 · Hagia Sophia · 38 s</div>
+        <div class="btns"><button class="btn">Watch on YouTube</button><button class="btn ghost">Hold</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="h"><span class="lbl">Next 48 hours · 8 slots a day</span>
+      <div class="legend"><span class="a">scheduled</span><span class="b">open slot</span><span>11 scheduled · keep 10–15</span></div></div>
+    <div class="tl">
+      <div class="day" style="left:0"><b>TODAY · THU 10</b></div>
+      <div class="day" style="left:50%"><b>FRI 11</b></div>
+      <div class="now" style="left:7.3%"></div>
+      <div class="slot" style="left:5%;opacity:.45"><img src="thumbs/0018.jpg"><em>07:00 ✓</em></div>
+      <div class="slot n" style="left:9.5%"><img src="thumbs/0019.jpg"><em>08:15</em></div>
+      <div class="slot" style="left:14%"><img src="thumbs/0020.jpg"><em>09:30</em></div>
+      <div class="slot" style="left:18.5%"><img src="thumbs/0021.jpg"><em>10:45</em></div>
+      <div class="slot" style="left:28%"><img src="thumbs/0022.jpg"><em>18:00</em></div>
+      <div class="slot" style="left:32.5%"><img src="thumbs/0002.jpg"><em>19:15</em></div>
+      <div class="slot" style="left:37%"><img src="thumbs/0003.jpg"><em>20:30</em></div>
+      <div class="slot" style="left:41.5%"><img src="thumbs/0004.jpg"><em>21:45</em></div>
+      <div class="slot" style="left:55%"><img src="thumbs/0005.jpg"><em>07:00</em></div>
+      <div class="slot" style="left:59.5%"><img src="thumbs/0008.jpg"><em>08:15</em></div>
+      <div class="slot" style="left:64%"><img src="thumbs/0009.jpg"><em>09:30</em></div>
+      <div class="slot" style="left:68.5%"><div class="ph"></div><em>10:45</em></div>
+      <div class="slot" style="left:78%"><div class="ph"></div><em>18:00</em></div>
+      <div class="slot" style="left:82.5%"><div class="ph"></div><em>19:15</em></div>
+      <div class="slot" style="left:87%"><div class="ph"></div><em>20:30</em></div>
+      <div class="slot" style="left:91.5%"><div class="ph"></div><em>21:45</em></div>
+      <div class="axis"></div>
+    </div>
+  </div>
+</div>
+
+<div class="row lower">
+  <div class="card">
+    <div class="h"><span class="lbl">Production · how reels move</span><span class="meta">Needs ~8 built a day · on pace: 7.4/day</span></div>
+    <div class="flow">
+      <div class="col"><div class="n">0</div><div class="t">Researching · ~1 h</div>
+        <span class="chip" style="color:var(--ink3)">Next batch starts when the buffer drops under 15</span></div>
+      <div class="col"><div class="n">10</div><div class="t">Picking photos · ~40 min</div>
+        <span class="chip">Temples 3<small>0023–0028 · claimed 01:35Z</small><span class="bar"><i style="width:60%"></i></span></span>
+        <span class="chip">Temples 4<small>0029–0032 · claimed 01:40Z</small><span class="bar"><i style="width:30%"></i></span></span></div>
+      <div class="col"><div class="n">2</div><div class="t">Building on Mac · ~3 min each</div>
+        <span class="chip">0023 Borobudur<small>render-check · 2 min in</small><span class="bar"><i style="width:70%"></i></span></span>
+        <span class="chip">0024 Khajuraho<small>queued behind 0023</small></span></div>
+      <div class="col"><div class="n">1</div><div class="t">Ready to upload</div>
+        <span class="chip">0017 Abu Simbel<small>uploads at next opening</small></span></div>
+      <div class="col"><div class="n">11</div><div class="t">Scheduled on YouTube</div>
+        <span class="chip">Buffer healthy<small>enough until Fri 09:30</small></span></div>
+    </div>
+  </div>
+  <div class="card ctl">
+    <div class="h"><span class="lbl">Controls</span><span class="meta mono">config/pipeline.json</span></div>
+    <h4>Public times (IST)</h4>
+    <div class="slots"><span>07:00</span><span>08:15</span><span>09:30</span><span>10:45</span><span>18:00</span><span>19:15</span><span>20:30</span><span>21:45</span><span class="add">+ add</span></div>
+    <div class="say">8 reels a day. The ticks need to finish about 8 reels a day to keep up.</div>
+    <h4>Keep scheduled ahead: <span class="mono">10 – 15</span> reels</h4>
+    <div class="range"><div class="tr"></div><div class="fl"></div><div class="k" style="left:calc(33% - 8px)"></div><div class="k" style="left:calc(60% - 8px)"></div></div>
+    <div class="sw"><div><b style="font-weight:550">Pause new uploads</b><div class="meta">Scheduled reels still go public</div></div><div class="tog"></div></div>
+    <h4>Request a reel</h4>
+    <div class="req"><input value="Why Chola bronzes were cast in one pour"><button class="btn">Add</button></div>
+    <div class="save"><span class="meta">No unsaved changes</span><button class="btn pri">Save</button></div>
+  </div>
+</div>
+
+<div class="row"><div class="card">
+  <div class="h"><span class="lbl">Library · 21 posted</span><span class="note">Views and likes appear here once YouTube is re-authorised with full access</span></div>
+  <div class="lib">
+    <a><img src="thumbs/0022.jpg">This Temple Is a Giant Stone Chariot<div class="stats">— views · — likes</div></a>
+    <a><img src="thumbs/0021.jpg">These Churches Were Carved Down Into Solid Rock<div class="stats">— views · — likes</div></a>
+    <a><img src="thumbs/0020.jpg">Japan Tears Down Its Holiest Shrine Every 20 Years<div class="stats">— views · — likes</div></a>
+    <a><img src="thumbs/0017.jpg">They Cut This Temple Into Blocks and Moved It<div class="stats">— views · — likes</div></a>
+    <a><div class="ph"></div>Finished 56 Years Before the Battle of Hastings<div class="stats">private</div></a>
+    <a><img src="thumbs/0011.jpg">Samurai Were Still Fighting After the Telephone<div class="stats">— views · — likes</div></a>
+    <a><img src="thumbs/0010.jpg">Dodos Were Still Alive When the Taj Mahal Was Finished<div class="stats">— views · — likes</div></a>
+    <a><img src="thumbs/0009.jpg">France Used the Guillotine the Year Star Wars Came Out<div class="stats">— views · — likes</div></a>
+    <a><img src="thumbs/0008.jpg">This Hotel Has Been Open Since 705 AD<div class="stats">— views · — likes</div></a>
+    <a><img src="thumbs/0005.jpg">Mammoths Were Still Alive When the Pyramid Was Built<div class="stats">— views · — likes</div></a>
+  </div>
+</div></div>
+<div class="foot"><span>Mockup A · "Night Shift" · real titles and thumbnails, illustrative numbers</span><span class="mono">api.github.com only · token stays in this browser</span></div>
+</div></body></html>
