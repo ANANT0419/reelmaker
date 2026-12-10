@@ -262,7 +262,10 @@ Added to `research/leads-temples.md` under "Growth leads (Dec 10)". Leads only: 
 ## 9. Decisions for the owner
 1. **The zero-view reels (§0).** Check 0018 in YouTube Studio (restrictions, Shown in feed). Hold new uploads until we know why, or keep posting?
 2. ~~Pace~~ **Decided (owner, Dec 10): 3 a day**, at 08:00, 13:00 and 19:00 IST.
-3. **Direction for batch 6.** Still open: mostly Indian temples, with "Why…?" traditions and then-vs-now photos? **Channel (owner, Dec 10):** keep the name, and set the 8 old unrelated videos to Private.
+3. **Direction for batch 6. Decided (owner, Dec 10): "whatever is trending and will do well"**, which the data says is Indian sacred places.
+   - **Main lane (~70%):** "Why…?" behind a living tradition, then-vs-now old photos, hidden details.
+   - **Trend lane (~30%):** reels pegged to what is happening that week: the festival or pilgrimage season (e.g. Sabarimala; a Sabarimala Short got 1M views in 3 weeks in the sample), temple news, a restoration or discovery. Check dates and two sources, as always.
+   - Re-check with the stats workflow after a week; drop whatever loses. **Channel (owner, Dec 10):** keep the name, and set the 8 old unrelated videos to Private.
 
 ---
 
