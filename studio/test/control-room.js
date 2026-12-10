@@ -49,6 +49,7 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
     if (p === "") return json({full_name: REPO});
     if (p === "/actions/runs") return json({workflow_runs: (u.searchParams.get("page") || "1") === "1" ? st.runs : []});
     if (p === "/actions/workflows/render-check.yml/runs") return json({workflow_runs: st.runs.filter(r => (r.path || "").endsWith("render-check.yml"))});
+    if ((m0 = p.match(/^\/actions\/runs\/(\d+)\/jobs$/))) { const r = st.runs.find(x => String(x.id) === m0[1]); return json({jobs: r && r.job_started_at ? [{started_at: r.job_started_at}] : []}); }
     if (p === "/commits") return json(st.tickCommits || []);
     if (p === "/issues" && st.issuesForbidden) return json({message: "Resource not accessible by personal access token"}, 403);
     if (p === "/issues") { const lbl = u.searchParams.get("labels"); return json(st.issues.filter(i => !lbl || (i.labels||[]).some(l => l.name === lbl))); }
@@ -110,6 +111,7 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   const cd1 = await s.page.textContent("#cd"); await s.page.clock.runFor(3000); const cd2 = await s.page.textContent("#cd");
   check(cd1 !== cd2, `countdown ticks (${cd1} → ${cd2})`);
   check((await s.page.locator(".q tr").count()) >= 5, "queue lists the scheduled reels");
+  check(/Safe to close now/.test(await s.page.textContent("#macpill")), "top bar says safe when nothing builds");
   const say = await s.page.textContent("#say"); check(/[5-9] reels are scheduled/.test(say), "status line counts the scheduled reels: " + say);
   // controls: remove a slot, change buffer, save (fake API)
   await s.page.click('#slots button[aria-label="Remove 21:45"]');
@@ -206,13 +208,17 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   console.log("4e. Mac verdict and usage");
   s = await scenario(browser, "mac", {clock: DEC9, mutate: st => { dec9(st);
     st.runs.unshift({id: 9, name: "batch 3", path: ".github/workflows/render-check.yml", display_title: "batch 3: build 0023-0028", status: "queued", conclusion: null, head_branch: "render/temples3", created_at: "2026-12-09T17:15:00Z", updated_at: "2026-12-09T17:15:00Z", html_url: "https://github.com/x"});
-    st.runs.unshift({id: 8, name: "batch 2", path: ".github/workflows/render-check.yml", display_title: "batch 2: build 0031", status: "in_progress", conclusion: null, head_branch: "render/temples4", created_at: "2026-12-09T17:10:00Z", run_started_at: "2026-12-09T17:11:00Z", updated_at: "2026-12-09T17:11:00Z", html_url: "https://github.com/x"});
+    st.runs.unshift({id: 8, name: "batch 2", path: ".github/workflows/render-check.yml", display_title: "batch 2: build 0031", status: "in_progress", conclusion: null, head_branch: "render/temples4", created_at: "2026-12-09T17:10:00Z", run_started_at: "2026-12-09T17:11:00Z", job_started_at: "2026-12-09T17:12:00Z", updated_at: "2026-12-09T17:11:00Z", html_url: "https://github.com/x"});
     st.tickCommits = [{commit: {committer: {date: "2026-12-09T16:05:00Z"}}}, {commit: {committer: {date: "2026-12-09T15:05:00Z"}}}]; }});
   await ready(s.page); await s.page.waitForTimeout(600);
   const v = await s.page.textContent("#maccard");
   check(/Wait ~/.test(v) && /After the queued one too/.test(v) && /loses it/.test(v), "Mac card says wait, with both ETAs");
   const use = await s.page.textContent("#usecard");
   check(/Your Mac/.test(use) && /GitHub servers/.test(use) && /2 ticks/.test(use), "usage shows Mac, GitHub, ticks");
+  const pillT = await s.page.textContent("#macpill");
+  check(/^Safe to close at \d\d:\d\d \(in \d+ min\)/.test(pillT), "top bar: " + pillT);
+  check(/batch 2: build 0031/.test(await s.page.getAttribute("#macpill", "title")), "pill names the build on hover");
+  await shot(s.page, "s-topbar-mac.png", "header");
   await s.page.click('#userange button[data-v="week"]');
   await shot(s.page, "s-mac-and-usage.png", "#mac");
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
