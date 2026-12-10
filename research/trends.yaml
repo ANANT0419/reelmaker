@@ -17,7 +17,7 @@ niche_keywords: [temple, mandir, shrine, cave, stepwell, pyramid, tomb, mummy, p
 # can't be read). Add handles the owner or the growth chat names; an account must be checked before adding.
 instagram:
   hashtags: [hindutemple, templesofindia, ancienthistory, archaeology, indianhistory, ramayana, mythology]
-  profiles: []
+  profiles: [natgeo]   # TEMP probe (trend chat, Dec 10): does business_discovery work without app review?
 
 topics:
   - id: solstice
