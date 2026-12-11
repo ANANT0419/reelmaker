@@ -93,6 +93,17 @@ def countries(tok: str, vid: str | None = None, top: int = 5) -> list[list]:
     return r.json().get("rows", [])
 
 
+def sources(tok: str, vid: str) -> dict:
+    """{traffic source: views} for one video (SHORTS = the Shorts feed). The API has no Shorts-feed
+    impressions ("Shown in feed" is Studio-only), so SHORTS views are the closest measure of feed testing."""
+    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", timeout=60,
+                     headers={"Authorization": f"Bearer {tok}"},
+                     params={"ids": "channel==MINE", "startDate": "2026-01-01", "endDate": date.today().isoformat(),
+                             "metrics": "views", "dimensions": "insightTrafficSourceType", "filters": "video==" + vid})
+    r.raise_for_status()
+    return {row[0]: row[1] for row in r.json().get("rows", [])}
+
+
 def main() -> int:
     env("YT_REFRESH_TOKEN")
     tok = yt_token()
@@ -127,8 +138,18 @@ def main() -> int:
                     by_country[vid] = countries(tok, vid)
         except requests.HTTPError as e:
             print("country split failed:", str(e)[:200])
+    by_source = {}
+    if can_an and not an_err:
+        try:
+            for vid in ids:
+                if live.get(vid, {}).get("privacy") == "public":
+                    by_source[vid] = sources(tok, vid)
+        except requests.HTTPError as e:
+            print("traffic sources failed:", str(e)[:200])
     rows = []
     for vid, ep in vids.items():
+        if vid in by_source:
+            live.setdefault(vid, {})["sources"] = by_source[vid]
         if vid in by_country and vid in an:
             an[vid]["countries"] = by_country[vid]
         rows.append({"episode": ep, "video": vid, "url": f"https://youtube.com/shorts/{vid}",
