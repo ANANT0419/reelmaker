@@ -77,20 +77,18 @@ The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status
 | `mod.scout` | wf.render-check | episodes/*.yaml photos_wanted | review/&lt;id&gt;/photos/ | mod.sources, mod.photos | wf.render-check | photo candidates | build |
 | `mod.sources` | imported |  |  | mod.commons, svc.wikimedia, svc.openverse, svc.unsplash | mod.photos, mod.scout | scouting beyond Commons | build |
 | `mod.photos` | imported |  | photo cache | mod.commons, mod.sources, svc.wikimedia, svc.unsplash | mod.cover, mod.produce, mod.scout, wf.covers-set | every build | build |
-| `mod.commons` | imported |  |  | svc.wikimedia | mod.build, mod.photos, mod.sources | photos | build |
+| `mod.commons` | imported |  |  | svc.wikimedia | mod.photos, mod.sources | photos | build |
 | `mod.review` | wf.render-check | out/ | review/&lt;id&gt;/sheet.jpg |  | wf.render-check | contact sheets the tick checks | build |
 | `mod.compose` | mod.produce | style/stylesheet.yaml, reelmaker/templates | out/&lt;id&gt;/upload.mp4 | mod.pieces, mod.scenes, mod.edit | mod.produce | rendering (render code: editing chat only) | editing |
 | `mod.pieces` | imported |  |  |  | mod.compose | set-pieces | editing |
 | `mod.scenes` | imported |  |  |  | mod.compose | animated scenes | editing |
 | `mod.edit` | imported |  |  |  | mod.compose, mod.score | cuts and mix | editing |
 | `mod.narrate` | imported | models/ | voice + word times | mod.voice | mod.produce | voice | lead |
-| `mod.voice` | imported | models/ (Kokoro) |  |  | mod.build, mod.narrate | voice | lead |
+| `mod.voice` | imported | models/ (Kokoro) |  |  | mod.narrate | voice | lead |
 | `mod.score` | imported |  | music + sfx | mod.edit | mod.produce | music | lead |
 | `mod.maptiles` | imported | EOX tiles |  |  | mod.produce | map shots | lead |
 | `mod.dots` | CLI (ticks, research) | research/anchors.yaml | stdout |  |  | research leads | ticks |
 | `mod.audit` | wf.audit | config/system-map.yaml, Actions runs, branches, releases, status/* | status/audit.json | mod.clock, mod.posting, mod.cleanup, mod.notify | wf.audit | the audit | auditor |
-| `mod.build` | nothing (v0 CLI, README only) | episodes/*.yaml | out/ | mod.render, mod.voice, mod.commons |  | nothing | lead |
-| `mod.render` | only mod.build (v0 ffmpeg Ken Burns) |  |  |  | mod.build | nothing | lead |
 
 ## Files, branches, releases, secrets
 | Part | Trigger | Reads | Writes | Needs | Affects | If it fails | Owner |

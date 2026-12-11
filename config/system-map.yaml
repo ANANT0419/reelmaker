@@ -59,8 +59,6 @@ nodes:
   - {id: mod.maptiles, label: maptiles.py, kind: module, ref: reelmaker/maptiles.py, trigger: imported, reads: [EOX tiles], breaks: map shots, owner: lead}
   - {id: mod.dots, label: dots.py, kind: module, ref: reelmaker/dots.py, trigger: 'CLI (ticks, research)', reads: [research/anchors.yaml], writes: [stdout], breaks: research leads, owner: ticks}
   - {id: mod.audit, label: audit.py, kind: module, ref: reelmaker/audit.py, trigger: wf.audit, reads: [config/system-map.yaml, Actions runs, branches, releases, status/*], writes: [status/audit.json], breaks: the audit, owner: auditor}
-  - {id: mod.build, label: build.py, kind: module, ref: reelmaker/build.py, trigger: 'nothing (v0 CLI, README only)', reads: [episodes/*.yaml], writes: [out/], breaks: nothing, owner: lead}
-  - {id: mod.render, label: render.py, kind: module, ref: reelmaker/render.py, trigger: only mod.build (v0 ffmpeg Ken Burns), breaks: nothing, owner: lead}
   - {id: data.config, label: config, kind: file, trigger: owner via dashboard, writes: [config/pipeline.json], breaks: 'slots, buffer, pause, Instagram on/off, builder, ntfy topic', owner: dashboard}
   - {id: data.episodes, label: episodes, kind: files, trigger: 'ticks, batch/trend chats', writes: [episodes/*.yaml, episodes/settings/, episodes/uploads/, episodes/published.json], breaks: what gets built and posted, owner: ticks}
   - {id: status.tick, label: status/tick, kind: file, trigger: every Claude tick, writes: [status/tick.json], breaks: watchdog says the tick stopped, owner: ticks}
@@ -197,9 +195,6 @@ edges:
   - {from: mod.posting, to: mod.audit}
   - {from: mod.cleanup, to: mod.audit}
   - {from: mod.notify, to: mod.audit}
-  - {from: mod.render, to: mod.build}
-  - {from: mod.voice, to: mod.build}
-  - {from: mod.commons, to: mod.build}
   - {from: claude.ticks, to: status.tick}
   - {from: wf.watchdog, to: status.watchdog}
   - {from: wf.stats, to: status.stats}

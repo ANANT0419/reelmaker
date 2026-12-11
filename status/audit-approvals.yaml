@@ -108,6 +108,12 @@
 - id: module:build
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  chat_ok: true
+  done: 2026-12-11T18:45Z
+  result: removed by the auditor chat (lead OK 18:40Z)
 - id: module:render
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  chat_ok: true
+  done: 2026-12-11T18:45Z
+  result: removed by the auditor chat (lead OK 18:40Z)
