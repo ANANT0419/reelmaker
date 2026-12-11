@@ -93,6 +93,8 @@ scenes in 28 s). For every new episode:
    recommended). Sentence captions and the music pulse are on by default.
 7. The build prints `note: shot X has N sentences on one picture` when a photo shot breaks the rule.
 
+**Approved example (owner, Dec 11: "yeah, it looks good")**: `templates/episodes/visual-per-sentence-example.yaml` (0047 Stonehenge: 7 photos incl. 2 tagged stand-ins, 4 scenes, split screen). Copy its shot patterns.
+
 ### `visuals:` syntax
 ```yaml
   - id: pigs
