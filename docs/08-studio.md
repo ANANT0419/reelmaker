@@ -4,6 +4,9 @@
 
 Live at `https://anant0419.github.io/reelmaker-studio/` (a copy of `studio/index.html` in the public repo `ANANT0419/reelmaker-studio`, next to `privacy.html`, which the Google consent screen links to).
 
+## Layout (owner, Dec 11: minimal, details on demand)
+The page opens on what matters now: the status line, a short "needs you" list (red health problems, then **NEEDS OWNER** lines; max 4, each opens its section), and Next on YouTube / Next on Instagram. Everything below is in quiet, collapsible sections (Health, Mac, Schedule, Production, Library, Reports). Each shows a one-line summary and a coloured dot when closed, opens smoothly, and the page remembers which ones you opened. Motion is calm fades and slides only, and is off with reduced motion.
+
 ## What it shows
 | Section | What | From |
 |---|---|---|
