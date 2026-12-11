@@ -1,10 +1,9 @@
 {
- "at": "2026-12-11T12:23:41Z",
+ "at": "2026-12-11T13:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha"
  ],
  "topics": [
@@ -31,38 +30,6 @@
      "rank": 2,
      "views": 80200,
      "day": "2026-12-10",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 6,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి ఒక్క రోజే కదా? తిరుమలలో వైకుంఠ ద్వారం 10 రోజులు ఎందుకు? #shorts",
-     "url": "https://youtube.com/shorts/Lr9NR8gRg2Y",
-     "channel": "YeduCheppalu",
-     "views": 372454,
-     "hours": 23,
-     "views_per_hour": 16271,
      "level": "hot"
     }
    ]
@@ -379,7 +346,7 @@
      "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -396,7 +363,7 @@
      "topic": "niche:Early Pallava-era Vishnu bas-relief found near Villupuram",
      "title": "Early Pallava-era Vishnu bas-relief found near Villupuram",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/early-pallava-era-vishnu-bas-relief-found-near-villupuram/article71802870.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -553,6 +520,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 6,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
