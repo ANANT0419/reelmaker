@@ -1,0 +1,8 @@
+video: 0047.mp4
+duration_s: 28.4
+cuts: 6  shots: 7
+cuts_per_10s: 2.11
+shot_len_s: mean 4.06  median 4.30  min 0.10  max 6.30
+mean_motion: 3.91  (frame diff, 0-255 grey, 10 fps)
+still_share: 47%  (0.1 s steps with diff < 1.0)
+cut_times: 0.1 5.5 9.8 13.8 20.1 24.1
