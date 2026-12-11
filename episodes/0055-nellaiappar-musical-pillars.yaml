@@ -3,7 +3,7 @@ id: "0055"
 slug: nellaiappar-musical-pillars
 status: ready
 upload_title: "How Do These Stone Pillars Play Music?"
-cover: {text: "Stone pillars that *sing*?", image: pillars, kicker: "NELLAIAPPAR", color: subject}   # thumbnails chat sample (docs/18)
+cover: {text: "Stone pillars that *sing*?", image: corridor, kicker: "NELLAIAPPAR", color: subject}   # thumbnails chat sample (docs/18)
 voice: am_michael
 speed: 1.16
 subject_words: [NELLAIAPPAR, TIRUNELVELI, PILLARS, MUSICAL, STONE, NOTES]

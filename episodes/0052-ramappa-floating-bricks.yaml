@@ -3,7 +3,7 @@ id: "0052"
 slug: ramappa-floating-bricks
 status: ready
 upload_title: "Why Is This Temple Tower Built From 'Floating' Bricks?"
-cover: {text: "Bricks that *float*?", image: tower, kicker: "RAMAPPA · 1213 CE", color: subject}   # thumbnails chat sample (docs/18)
+cover: {text: "Bricks that *float*?", image: wide, kicker: "RAMAPPA · 1213 CE", color: subject}   # thumbnails chat sample (docs/18)
 voice: am_michael
 speed: 1.16
 subject_words: [RAMAPPA, TELANGANA, KAKATIYA, BRICKS, FLOAT, SANDBOX, UNESCO]
