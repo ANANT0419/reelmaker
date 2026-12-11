@@ -6,7 +6,7 @@
 # status/audit.json "nodes". Secrets are listed by name only.
 
 
-chats: {lead: session_01JivD5232a2FZqUmyd8fBtv, ticks: session_01JivD544Cp1m92G9icir1rU, dashboard: session_01JivD552c6qHttsbPjSakM7, instagram: session_01JivD56La7cLyn61TxRX5jw, growth: session_01JivD56ZLpZkTsunwhvnjb2,
+chats: {lead: session_01JivD521T4iUPFR8dJW49Zw, research: session_01JivD56MrG6GMb3vTWgwFwh, ticks: session_01JivD544Cp1m92G9icir1rU, dashboard: session_01JivD552c6qHttsbPjSakM7, instagram: session_01JivD56La7cLyn61TxRX5jw, growth: session_01JivD56ZLpZkTsunwhvnjb2,
   trends: session_01JivD54o13EAAsKtiUDkfaD, build: session_01JivD52bF48ZD3rpHFp8vTr, scheduler: session_01JivD56631Ck8hwcmwVc6h8, thumbnails: session_01JivD553frCEzutubfUwwBn, editing: session_01JivD55ceiegPUhV6DVoiaN,
   breakout: session_01JivD54iuzLX6yuCWTkPiF8, auditor: (this chat; reports in status/reports/auditor.md)}
 
@@ -77,9 +77,9 @@ nodes:
   - {id: gh.secrets, label: secrets, kind: secrets, trigger: owner, writes: [YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, IG_TOKEN, SECRETS_PAT, UNSPLASH_ACCESS_KEY, OPENVERSE_CLIENT_ID, OPENVERSE_CLIENT_SECRET, FLICKR_API_KEY, PEXELS_API_KEY, FB_APP_ID, FB_APP_SECRET, 'vars: IG_API, IG_USER_ID, WIKIMEDIA_CONTACT, REVIEW_RUNNER'], breaks: 'uploads (YT_*), Instagram (IG_*), Mac builds (REVIEW_RUNNER)', owner: lead}
   - {id: dash.control-room, label: Control room, kind: page, trigger: owner opens anant0419.github.io/reelmaker-studio, reads: [status/*, episodes/, config/pipeline.json, Actions runs], writes: [config/pipeline.json, episodes/settings/<id>.json, topics/requests.yaml, status/audit-approvals.yaml], breaks: owner steers blind, owner: dashboard}
   - {id: mac.runner, label: Mac runner, kind: machine, trigger: 'self-hosted runner anants-macbook-air, label reelmaker-mac', writes: [~/Desktop/reelmaker], breaks: 'builds when builder=mac (offline daily 08:25-08:50 IST)', owner: build}
-  - {id: claude.ticks, label: ticks, kind: claude, trigger: 'scheduled task ''reelmaker pipeline tick'' trig_01JXyzphdzn9u46RBhGo9KxP (hourly :05)', reads: [docs/14-continuous.md], writes: [status/tick.json, episodes/, render/*], breaks: no new batches; clock loop backstop, owner: ticks}
-  - {id: claude.trend-watch, label: trend watch, kind: claude, trigger: 'scheduled task ''Trend watch check-in'' trig_016MATm4cpDYyVnRUHzKsGYK (07:17 13:17 19:17 01:17 IST)', reads: [status/trends.json], writes: [status/reports/trends.md], breaks: trends not raised to the owner, owner: trends}
-  - {id: claude.editing-checkin, label: editing checkin, kind: claude, trigger: 'scheduled task trig_01By2QPM1gHvz9zDg2SboNCi (every 3 h :21; delete itself after batch 7 builds)', reads: [docs/14-continuous.md], writes: [render/<batch7>], breaks: batch 7 stays held, owner: editing}
+  - {id: claude.ticks, label: ticks, kind: claude, trigger: 'scheduled task ''reelmaker pipeline tick'' trig_01JXyzphdzn9u46RBhGo9KxP (every 3 h at :05, Sonnet)', reads: [docs/14-continuous.md], writes: [status/tick.json, episodes/, render/*], breaks: no new batches; clock loop backstop, owner: ticks}
+  - {id: claude.trend-watch, label: trend watch, kind: claude, trigger: 'scheduled task ''Trend watch check-in'' trig_016MATm4cpDYyVnRUHzKsGYK (07:47 and 19:47 IST)', reads: [status/trends.json], writes: [status/reports/trends.md], breaks: trends not raised to the owner, owner: trends}
+  - {id: claude.research, label: Research & scripts, kind: claude, trigger: 'chat (Opus, high effort); briefs from the lead, trend chat and ticks', reads: [docs/09-research-method.md, research/, topics/requests.yaml], writes: ['episodes/*.yaml', 'render/<batch> branches'], breaks: no new scripts; the buffer drains, owner: research}
   - {id: claude.xmas-reminder, label: xmas reminder, kind: claude, trigger: 'one-shot trig_01XzQNxtv4HNxH38Uw58jvL1 at 2026-12-17 04:30Z', breaks: Christmas batch question, owner: trends}
   - {id: svc.github, label: Github, kind: service, trigger: '-', breaks: everything automatic, owner: lead}
   - {id: svc.youtube, label: Youtube, kind: service, trigger: 'YouTube Data API v3 + Analytics (YT_REFRESH_TOKEN, full youtube scope)', breaks: 'uploads, schedules, stats, covers, trends(YT)', owner: growth}
@@ -215,5 +215,7 @@ edges:
   - {from: status.audit, to: dash.control-room}
   - {from: svc.github, to: claude.ticks}
   - {from: status.trends, to: claude.trend-watch}
+  - {from: claude.research, to: data.episodes}
+  - {from: claude.trend-watch, to: claude.research}
   - {from: gh.secrets, to: svc.youtube}
   - {from: gh.secrets, to: svc.instagram}

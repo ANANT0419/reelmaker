@@ -8,7 +8,7 @@
  "buffer_min": 4,
  "buffer_max": 20,
  "paused": false,
- "watchdog_stale_hours": 3,
+ "watchdog_stale_hours": 4,
  "instagram_since": "2026-12-10T00:00:00Z",
  "_about_instagram": "Reels going public on YouTube on/after instagram_since (UTC) also go to Instagram (reelmaker/instagram.py), on Instagram's own slots instagram_slots_ist (IST), at least instagram_delay_hours after YouTube; each slot posts the ready reel with the most YouTube views per hour (owner, Dec 10; docs/15-growth.md §10). null instagram_since = Instagram off. instagram.yml runs only 7 and 67 min after each slot (cron, UTC): change it too if instagram_slots_ist changes.",
  "research_new_batches": true,

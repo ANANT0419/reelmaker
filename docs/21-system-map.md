@@ -28,7 +28,8 @@ The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status
 ## Chats (owners)
 | Key | Session |
 |---|---|
-| lead | session_01JivD5232a2FZqUmyd8fBtv |
+| lead | session_01JivD521T4iUPFR8dJW49Zw |
+| research | session_01JivD56MrG6GMb3vTWgwFwh |
 | ticks | session_01JivD544Cp1m92G9icir1rU |
 | dashboard | session_01JivD552c6qHttsbPjSakM7 |
 | instagram | session_01JivD56La7cLyn61TxRX5jw |
@@ -114,9 +115,9 @@ The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status
 |---|---|---|---|---|---|---|---|
 | `dash.control-room` | owner opens anant0419.github.io/reelmaker-studio | status/*, episodes/, config/pipeline.json, Actions runs | config/pipeline.json, episodes/settings/&lt;id&gt;.json, topics/requests.yaml, status/cleanup-approved.json | svc.github, status.watchdog, status.stats, status.audit |  | owner steers blind | dashboard |
 | `mac.runner` | self-hosted runner anants-macbook-air, label reelmaker-mac |  | ~/Desktop/reelmaker |  | wf.render-check | builds when builder=mac (offline daily 08:25-08:50 IST) | build |
-| `claude.ticks` | scheduled task 'reelmaker pipeline tick' trig_01JXyzphdzn9u46RBhGo9KxP (hourly :05) | docs/14-continuous.md | status/tick.json, episodes/, render/* | svc.github | status.tick | no new batches; clock loop backstop | ticks |
-| `claude.trend-watch` | scheduled task 'Trend watch check-in' trig_016MATm4cpDYyVnRUHzKsGYK (07:17 13:17 19:17 01:17 IST) | status/trends.json | status/reports/trends.md | status.trends |  | trends not raised to the owner | trends |
-| `claude.editing-checkin` | scheduled task trig_01By2QPM1gHvz9zDg2SboNCi (every 3 h :21; delete itself after batch 7 builds) | docs/14-continuous.md | render/<batch7> |  |  | batch 7 stays held | editing |
+| `claude.ticks` | scheduled task 'reelmaker pipeline tick' trig_01JXyzphdzn9u46RBhGo9KxP (every 3 h at :05, Sonnet) | docs/14-continuous.md | status/tick.json, episodes/, render/* | svc.github | status.tick | no new batches; clock loop backstop | ticks |
+| `claude.trend-watch` | scheduled task 'Trend watch check-in' trig_016MATm4cpDYyVnRUHzKsGYK (07:47 and 19:47 IST) | status/trends.json | status/reports/trends.md | status.trends |  | trends not raised to the owner | trends |
+| `claude.research` | chat (Opus, high effort); briefs from the lead, trend chat and ticks | docs/09-research-method.md, research/, topics/requests.yaml | episodes/*.yaml, render/&lt;batch&gt; branches | claude.trend-watch | data.episodes | no new scripts; the buffer drains | research |
 | `claude.xmas-reminder` | one-shot trig_01XzQNxtv4HNxH38Uw58jvL1 at 2026-12-17 04:30Z |  |  |  |  | Christmas batch question | trends |
 
 ## Outside services
