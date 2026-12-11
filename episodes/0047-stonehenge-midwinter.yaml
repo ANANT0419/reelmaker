@@ -1,7 +1,7 @@
 # Episode 0047: Stonehenge is aimed at the midwinter sunset too, and its builders feasted at midwinter (trend special: winter solstice, 2/4)
 id: "0047"
 slug: stonehenge-midwinter
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
 special_at: "2026-12-19T10:30:00Z"   # 16:00 IST Dec 19 (midpoint slot)
 upload_title: "Stonehenge Was Built for Winter Too"
@@ -33,7 +33,7 @@ claims:
   - {id: c2, status: fact, text: "Durrington Walls, nearby, is thought to be the settlement where Stonehenge's builders lived.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Durrington_Walls"]}
   - {id: c3, status: fact, text: "The pigs at Durrington Walls were overwhelmingly killed at about nine months old; born in spring, that means slaughter at midwinter.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Durrington_Walls"]}
   - {id: c4, status: estimate, text: "English Heritage reads the pig remains as evidence of midwinter feasting around the time Stonehenge was built.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-11: claims sourced; every frame of the Mac build sheet checked by Claude (trend chat). Weak spots: the pig photo is a modern farm pig with a red ear mark; the Durrington Walls frames are plain grass (the site is a grassy bank)
 
 shots:
   - id: hook

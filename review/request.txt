@@ -1,3 +1,2 @@
 # episodes to build on render/* branches (one per line)
-# winter solstice: build 0047 (photos complete)
-0047-stonehenge-midwinter
+# solstice: all four (0046-0049) checked and ready
