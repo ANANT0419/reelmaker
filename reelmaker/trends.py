@@ -43,6 +43,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 INPUT = ROOT / "research" / "trends.yaml"
+CALENDAR = ROOT / "research" / "calendar.yaml"
 OUT = ROOT / "status" / "trends.json"
 UA = "reelmaker-trends/1.0 (https://github.com/anant0419/reelmaker; trend radar, a few requests a day)"
 
@@ -53,12 +54,17 @@ GT_MIN, GT_X = 20_000, 100_000
 IG_TOP_LIKES, IG_PROF_X, IG_PROF_MIN, IG_AGE_H = 50_000, 5, 10_000, 72
 REQUESTS = ROOT / "topics" / "requests.yaml"
 YT_VPH, YT_SUB_X, YT_AGE_H = 5_000, 3, 72
+# World mode (owner, Dec 11: "trend can be for anything ... all over the world"): a big spike outside our niche
+# becomes `world:<name>`. Stricter bars than niche topics, and a spike (not an evergreen page) is required.
+WORLD_TOP_MIN, WORLD_TOP_IN_MIN, WORLD_GT_MIN, WORLD_SPIKE, WORLD_CHECKS = 150_000, 40_000, 100_000, 5, 6
+CAL_PLAN_DAYS = (4, 8)   # calendar.yaml: start about a week before post_on (owner, Dec 11: keep ideas in store, stay current)
+CAL_DECIDED = {"done", "deferred", "no", "yes"}
 
 
-def get(url: str, tries: int = 4) -> bytes | None:
+def get(url: str, tries: int = 4, ua: str | None = None) -> bytes | None:
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua or UA}), timeout=30) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -100,8 +106,30 @@ def topic_of(text: str, cfg: dict, label: str | None = None) -> str | None:
 
 
 # ---------- sources ----------
+def load_calendar() -> list[dict]:
+    import yaml
+    try:
+        return yaml.safe_load(CALENDAR.read_text()).get("entries") or []
+    except (OSError, AttributeError):
+        return []
+
+
+def _d(v) -> date:
+    return v if isinstance(v, date) else date.fromisoformat(str(v))
+
+
 def calendar(cfg: dict, today: date) -> list[dict]:
     out = []
+    for e in cfg.get("calendar", []):
+        post = _d(e.get("post_on") or e["date"])
+        left = (post - today).days
+        if not 0 <= left <= 45:
+            continue
+        due = CAL_PLAN_DAYS[0] <= left <= CAL_PLAN_DAYS[1] and (e.get("peak_last_year") or 0) >= PLAN_MIN_PEAK
+        level = "planned" if due and e.get("status", "idea") not in CAL_DECIDED else "watch"
+        out.append({"source": "calendar", "topic": e["id"], "name": e["name"], "date": _d(e["date"]).isoformat(),
+                    "post_on": post.isoformat(), "days_left": left, "peak_last_year": e.get("peak_last_year"),
+                    "kind": e.get("kind"), "angle": e.get("angle", ""), "status": e.get("status", "idea"), "level": level})
     for e in cfg.get("events", []):
         d = e["date"] if isinstance(e["date"], date) else date.fromisoformat(str(e["date"]))
         left = (d - today).days
@@ -134,6 +162,47 @@ def wiki(cfg: dict, today: date) -> list[dict]:
     return out
 
 
+def spike(article: str, today: date, project: str = "en.wikipedia") -> tuple[int, float] | None:
+    """(yesterday's views, ratio to the 30-day median) for one article, or None."""
+    end, start = today - timedelta(days=1), today - timedelta(days=31)
+    raw = get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{project}/all-access/user/"
+              f"{urllib.parse.quote(article, safe='')}/daily/{start:%Y%m%d}/{end:%Y%m%d}", tries=2)
+    time.sleep(0.5)
+    if not raw:
+        return None
+    v = [i["views"] for i in json.loads(raw)["items"]]
+    if len(v) < 3:
+        return (v[-1] if v else 0), 99.0   # a brand-new page is a spike by definition
+    return v[-1], v[-1] / (statistics.median(v[:-1]) or 1)
+
+
+def describe(article: str, project: str = "en.wikipedia") -> str:
+    """Wikipedia's one-line description ("American singer-songwriter"), or ''."""
+    raw = get(f"https://{project.replace('.wikipedia', '')}.wikipedia.org/api/rest_v1/page/summary/"
+              f"{urllib.parse.quote(article, safe='')}", tries=2)
+    try:
+        return json.loads(raw).get("description", "") if raw else ""
+    except ValueError:
+        return ""
+
+
+def world_signals(source: str, cands: list[dict], today: date, cfg: dict | None = None) -> list[dict]:
+    """Big non-niche pages that are spiking (checked one by one, at most WORLD_CHECKS). Pages whose description
+    is political, military or criminal are dropped (owner rules)."""
+    out = []
+    bad = (cfg or {}).get("world_exclude_descriptions", [])
+    for a in cands[:WORLD_CHECKS]:
+        sp = spike(a["article"], today, a.get("project") or "en.wikipedia")
+        if sp and sp[1] >= WORLD_SPIKE:
+            desc = describe(a["article"], a.get("project") or "en.wikipedia")
+            if any(has(desc, k) for k in bad):
+                continue
+            out.append({"description": desc, "source": source, "topic": "world:" + a["article"].replace("_", " ")[:80], "article": a["article"],
+                        "project": a.get("project"), "rank": a.get("rank"), "views": a["views"], "ratio": round(sp[1], 1),
+                        "level": "hot", "world": True})
+    return out
+
+
 TOP_IN_MIN = 10_000   # top-per-country/IN gives rounded views; India-only numbers are smaller
 
 
@@ -146,17 +215,19 @@ def wikitop_in(cfg: dict, today: date) -> list[dict]:
             break
     else:
         return [{"source": "wikitop_in", "level": "error"}]
-    out = []
+    out, world = [], []
     for a in json.loads(raw)["items"][0]["articles"]:
         title = a["article"].replace("_", " ")
         views = a.get("views_ceil") or a.get("views") or 0
-        if ":" in title or views < TOP_IN_MIN:
+        if ":" in title or views < TOP_IN_MIN or title in WORLD_SKIP:
             continue
         tp = topic_of(title, cfg)
         if tp:
             out.append({"source": "wikitop_in", "topic": tp, "article": a["article"], "project": a.get("project"),
                         "rank": a.get("rank"), "views": views, "day": d.isoformat(), "level": "hot"})
-    return out
+        elif views >= WORLD_TOP_IN_MIN and not excluded(title, cfg):
+            world.append({"article": a["article"], "project": a.get("project"), "rank": a.get("rank"), "views": views})
+    return out + world_signals("wikitop_in", world, today, cfg)
 
 
 def wikitop(cfg: dict, today: date) -> list[dict]:
@@ -167,16 +238,18 @@ def wikitop(cfg: dict, today: date) -> list[dict]:
             break
     else:
         return [{"source": "wikitop", "level": "error"}]
-    out = []
+    out, world = [], []
     for a in json.loads(raw)["items"][0]["articles"]:
         title = a["article"].replace("_", " ")
-        if ":" in title or a["views"] < TOP_MIN:
+        if ":" in title or a["views"] < TOP_MIN or title in WORLD_SKIP:
             continue
         tp = topic_of(title, cfg)
         if tp:
             out.append({"source": "wikitop", "topic": tp, "article": a["article"], "rank": a["rank"],
                         "views": a["views"], "day": d.isoformat(), "level": "hot"})
-    return out
+        elif a["views"] >= WORLD_TOP_MIN and not excluded(title, cfg):
+            world.append({"article": a["article"], "rank": a["rank"], "views": a["views"]})
+    return out + world_signals("wikitop", world, today, cfg)
 
 
 def traffic(s: str) -> int:
@@ -197,12 +270,47 @@ def gtrends(cfg: dict) -> list[dict]:
             title = re.search(r"<title>(.*?)</title>", it, re.S).group(1)
             news = re.findall(r"<ht:news_item_title>(.*?)</ht:news_item_title>", it, re.S)
             tr = traffic((re.search(r"<ht:approx_traffic>(.*?)</ht:approx_traffic>", it) or [None, ""])[1])
-            tp = topic_of(" ".join([title] + news), cfg, label=title)
+            text = " ".join([title] + news)
+            tp = topic_of(text, cfg, label=title)
             if tp:
                 lvl = "extreme" if tr >= GT_X else "hot" if tr >= GT_MIN else "rising"
                 out.append({"source": "gtrends", "geo": geo, "topic": tp, "query": title, "traffic": tr,
                             "news": news[:1], "level": lvl})
+            elif excluded(text, cfg):   # kept (as `quiet`) so a wiki spike on the same name is dropped too
+                out.append({"source": "gtrends", "geo": geo, "query": title, "level": "quiet", "excluded": True})
+            elif tr >= WORLD_GT_MIN:
+                out.append({"source": "gtrends", "geo": geo, "topic": "world:" + title[:80], "query": title, "traffic": tr,
+                            "news": news[:1], "level": "hot", "world": True})
     return out
+
+
+WORLD_SKIP = {"Main Page", "Cleopatra", "YouTube", "Google", "ChatGPT", "Facebook", "Instagram", "WhatsApp", "Deaths in 2026",
+              "Deaths in 2027", "XXX", "XXXTentacion", "Bible", "Wikipedia", "India", "United States", "Donald Trump"}
+
+
+def _words(t: str) -> set[str]:
+    return set(re.findall(r"[a-z0-9]+", t.lower().replace("_", " "))) - {"the", "of", "a", "and", "film", "season", "series"}
+
+
+def merge_world(signals: list[dict]) -> list[dict]:
+    """One name across sources: a Google query and a Wikipedia page on the same subject share a topic.
+    A wiki spike whose name matches an excluded Google story (a death, a crime) is dropped."""
+    bad = [_words(s["query"]) for s in signals if s.get("excluded")]
+    wiki = [s for s in signals if s.get("world") and s["source"] != "gtrends"]
+    keep = []
+    for s in signals:
+        if s.get("world") and s["source"] != "gtrends" and any(b and b <= _words(s["article"]) or
+                                                               _words(s["article"]) and _words(s["article"]) <= b for b in bad):
+            continue
+        if s.get("world") and s["source"] == "gtrends":
+            q = _words(s["query"])
+            for w in wiki:
+                aw = _words(w["article"])
+                if q and aw and (q <= aw or aw <= q):
+                    s["topic"] = w["topic"]
+                    break
+        keep.append(s)
+    return keep
 
 
 def _yt_token() -> str | None:
@@ -374,17 +482,18 @@ NEWS_FEEDS = {
     "pib": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=3",   # reg=3 keeps it English
 }
 NEWS_HOURS = 24
+NEWS_UA = "Mozilla/5.0 (compatible; reelmaker-trends/1.0)"   # PIB answers 403 to a user agent holding a URL (Dec 11)
 
 
 def news(cfg: dict, now: datetime) -> list[dict]:
     """Niche stories from the last 24 h. A topic covered by 3+ stories from 2+ feeds is hot."""
     from email.utils import parsedate_to_datetime
     import html as _html
-    out = []
+    out, failed = [], []
     for name, url in NEWS_FEEDS.items():
-        raw = get(url, tries=2)
+        raw = get(url, tries=2, ua=NEWS_UA)
         if not raw:
-            out.append({"source": "news", "feed": name, "level": "error"}); continue
+            failed.append(name); continue
         for it in re.findall(r"(?s)<item[ >](.*?)</item>", raw.decode("utf-8", "replace"))[:60]:
             ti = _html.unescape(re.sub(r"<!\[CDATA\[|\]\]>|<[^>]+>", "", (re.search(r"(?s)<title>(.*?)</title>", it) or [None, ""])[1])).strip()
             d = (re.search(r"(?s)<pubDate>(.*?)</pubDate>", it) or [None, ""])[1].strip()
@@ -408,6 +517,9 @@ def news(cfg: dict, now: datetime) -> list[dict]:
         if len(ss) >= 3 and len({x["feed"] for x in ss}) >= 2:
             for x in ss:
                 x["level"] = "hot"
+    if failed:   # one dead feed is a note; the source only counts as failing when most feeds are down
+        out.append({"source": "news", "feeds_failed": failed, "note": "feeds failing: " + ", ".join(failed),
+                    "level": "error" if len(failed) * 2 > len(NEWS_FEEDS) else "note"})
     return out
 
 
@@ -533,7 +645,7 @@ def roundups(cfg: dict, now: datetime) -> tuple[dict, list[dict]]:
 
 # ---------- decision ----------
 def decide(signals: list[dict], cfg: dict) -> list[dict]:
-    names = {t["id"]: t["name"] for t in cfg["topics"]}
+    names = {t["id"]: t["name"] for t in cfg["topics"]} | {e["id"]: e["name"] for e in cfg.get("calendar", [])}
     by: dict[str, list[dict]] = {}
     for s in signals:
         if s.get("topic") and s["level"] not in ("error", "quiet", "pattern", "info"):
@@ -549,7 +661,7 @@ def decide(signals: list[dict], cfg: dict) -> list[dict]:
         why = ("the owner reported it" if owner else
                "planned: festival/date ahead with high demand last year" if planned else
                "extreme signal" if extreme else f"{len(hot_sources)} hot sources" if hot_sources else "rising or upcoming")
-        name = names.get(tp, tp.split(":", 1)[1] if tp.split(":", 1)[0] in ("niche", "ig", "owner") else tp)
+        name = names.get(tp, tp.split(":", 1)[1] if tp.split(":", 1)[0] in ("niche", "ig", "owner", "world") else tp)
         topics.append({"topic": tp, "name": name, "state": state, "why": why,
                        "signals": ss})
     order = {"fire": 0, "hot": 1, "watch": 2}
@@ -559,6 +671,7 @@ def decide(signals: list[dict], cfg: dict) -> list[dict]:
 def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     cfg = load_input()
+    cfg["calendar"] = load_calendar()
     today = now.date()
     signals = (owner_tips(cfg) + calendar(cfg, today) + wiki(cfg, today) + wikitop(cfg, today)
                + wikitop_in(cfg, today) + gtrends(cfg) + instagram(cfg, now) + news(cfg, now))
@@ -569,6 +682,7 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
     except Exception as e:   # a broken page must never stop the radar
         rups, rsig = {"_error": str(e)[:200]}, []
     signals += rsig
+    signals = merge_world(signals)
     topics = decide(signals, cfg)
     errors = sorted({s["source"] for s in signals if s["level"] == "error"})
     patterns = next((s["patterns"] for s in signals if s["level"] == "pattern"), [])
@@ -579,6 +693,7 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
             "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns, "instagram_posts_seen": ig_seen, "instagram_errors": ig_err,
             "instagram_roundups": rups,
             "source_errors": errors,
+            "source_notes": [s["note"] for s in signals if s["level"] == "note"],
             "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend "
                       "chat proposes it to the owner first. Nothing here starts a batch by itself."}
 
@@ -646,7 +761,30 @@ def publish(repo: str) -> None:
     print("trends.json written")
 
 
+def calendar_peaks() -> None:
+    """Fill peak_last_year in calendar.yaml: max daily en-Wiki views within +-20 days of the date a year earlier."""
+    text = CALENDAR.read_text()
+    for e in load_calendar():
+        if not e.get("wiki") or e.get("peak_last_year"):
+            continue
+        d = _d(e["date"]) - timedelta(days=365)
+        raw = get("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/"
+                  f"{urllib.parse.quote(e['wiki'], safe='')}/daily/{d - timedelta(days=20):%Y%m%d}/{d + timedelta(days=20):%Y%m%d}", tries=3)
+        time.sleep(1)
+        if not raw:
+            print("  no data:", e["id"]); continue
+        peak = max(i["views"] for i in json.loads(raw)["items"])
+        w = e["wiki"]
+        pat = re.compile(r"(\{id: %s,.*?wiki: (?:\"%s\"|%s),)" % (re.escape(e["id"]), re.escape(w), re.escape(w)), re.S)
+        text, n = pat.subn(lambda m: m.group(1) + f" peak_last_year: {peak},", text, count=1)
+        print(f"  {e['id']}: {peak:,}" + ("" if n else "  (not written: pattern)"))
+    CALENDAR.write_text(text)
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--calendar-peaks"]:
+        calendar_peaks()
+        sys.exit(0)
     if sys.argv[1:2] == ["publish"]:
         publish(sys.argv[2])
         sys.exit(0)

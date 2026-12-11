@@ -260,3 +260,120 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .inv { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 12; }
 .inv .earth2 { fill: #2e241b; }
 .inv .tpl { fill: #d9b783; stroke: #6b5338; stroke-width: 4; filter: drop-shadow(0 0 24px rgba(255,210,63,.45)); }
+
+/* edit plan v2 (reelmaker/edit.py): callouts, magnifier inset, loop end */
+.callout, .inset { position: absolute; inset: 0; z-index: 18; pointer-events: none; }
+.callout .cring, .inset .cring { position: absolute; width: 170px; height: 170px; border-radius: 50%;
+  border: 6px solid #fff; box-shadow: 0 0 0 3px rgba(0,0,0,.35), 0 0 24px rgba(0,0,0,.5); opacity: 0; }
+.callout .cring.r2 { border-color: var(--emph); box-shadow: none; }
+.callout svg { position: absolute; inset: 0; overflow: visible; }
+.callout .carr { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1; stroke-dashoffset: 1; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+.clabel { position: absolute; font-family: "Montserrat"; font-weight: 800; font-style: italic; font-size: 54px;
+  color: #fff; text-shadow: 0 3px 0 #000, 0 0 16px rgba(0,0,0,.7); white-space: nowrap; opacity: 0; }
+.inset .lens { position: absolute; border-radius: 50%; border: 8px solid #fff; background-repeat: no-repeat;
+  box-shadow: 0 18px 50px rgba(0,0,0,.6), 0 0 0 3px rgba(0,0,0,.4); opacity: 0;
+  filter: contrast(1.08) saturate(1.12); }
+.loopend { position: absolute; inset: 0; overflow: hidden; z-index: 40; opacity: 0; }
+
+/* v2 sentence captions (docs/19 #7): one sentence, small, static */
+.cap.sent { top: 1380px; left: 90px; right: 90px; font: 700 60px/1.22 "Montserrat"; text-transform: none;
+  -webkit-text-stroke: 0; text-shadow: 0 3px 0 rgba(0,0,0,.85), 0 0 18px rgba(0,0,0,.75), 0 6px 22px rgba(0,0,0,.6); }
+.cap.sent .subj { color: var(--subject); }
+
+/* ---------- scenes (reelmaker/scenes.py): a visual for every sentence ---------- */
+.vis { position: absolute; inset: 0; overflow: hidden; z-index: 5; }
+.scn-bg { position: absolute; inset: 0; }
+.scn-bg.night { background: radial-gradient(120% 80% at 50% 42%, #14324a 0%, #0a1a2b 45%, #04080f 100%); }
+.scn-bg.land { background: radial-gradient(110% 70% at 45% 45%, #3c4f2c 0%, #26361d 45%, #111a0e 100%); }
+.scn-grid { position: absolute; inset: 0; opacity: .16;
+  background-image: linear-gradient(rgba(143,227,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(143,227,255,.5) 1px, transparent 1px);
+  background-size: 54px 54px; }
+.scn-vig { position: absolute; inset: 0; background: radial-gradient(90% 70% at 50% 45%, transparent 55%, rgba(0,0,0,.75) 100%); }
+.scn-stars b { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #dff3ff; box-shadow: 0 0 6px #bfe6ff; }
+.scn-plan, .scn-map { position: absolute; inset: 0; transform-origin: 540px 860px; }
+.scn-plan svg, .scn-map svg, .yr svg { position: absolute; inset: 0; overflow: visible; }
+.dr { fill: none; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; }
+.scn-plan .bank { stroke: #9fc9a3; stroke-width: 10; opacity: .8; }
+.scn-plan .ditch { stroke: #9fc9a3; stroke-width: 3; opacity: .45; stroke-dasharray: 1; }
+.scn-plan .aub { fill: #e8f4ff; opacity: .8; }
+.scn-plan .sar { fill: #d9cdb6; stroke: #2a241c; stroke-width: 2; }
+.scn-plan .lint { stroke: #d9cdb6; stroke-width: 6; opacity: .7; }
+.scn-plan .tri { fill: #f1e3c4; stroke: #2a241c; stroke-width: 2.5; filter: drop-shadow(0 0 8px rgba(255,220,150,.5)); }
+.scn-plan .heel { fill: #f1e3c4; stroke: #2a241c; stroke-width: 2.5; }
+.scn-plan .ave { stroke: #9fc9a3; stroke-width: 6; opacity: .7; }
+.scn-plan .axis { stroke: #FFD86B; stroke-width: 7; filter: drop-shadow(0 0 10px #FFB000) drop-shadow(0 0 26px #FF9000); }
+.scn-plan .axis.sw { stroke: #FF8A5C; filter: drop-shadow(0 0 10px #FF5A2A) drop-shadow(0 0 26px #FF3A1A); }
+.scn-plan .sun { filter: drop-shadow(0 0 24px rgba(255,190,60,.9)); }
+.scn-lab { position: absolute; font: 400 74px/0.95 "Bebas Neue"; letter-spacing: .02em; z-index: 6;
+  text-shadow: 0 4px 0 rgba(0,0,0,.6), 0 0 30px currentColor; opacity: 0; width: 360px; }
+.scn-lab small { display: block; font: 700 24px/1.4 "Montserrat"; letter-spacing: .14em; color: #fff; opacity: .85; text-shadow: 0 2px 6px #000; }
+.scn-compass { position: absolute; width: 90px; height: 90px; border: 3px solid rgba(255,255,255,.55); border-radius: 50%; z-index: 6; }
+.scn-compass i { position: absolute; left: 41px; top: 8px; width: 8px; height: 74px; border-radius: 4px;
+  background: linear-gradient(#ff5a4a 50%, #fff 50%); }
+.scn-compass span { position: absolute; left: 0; right: 0; top: -40px; text-align: center; font: 800 26px "Montserrat"; color: #fff; }
+.scn-note { position: absolute; left: 80px; font: 600 22px "JetBrains Mono"; letter-spacing: .2em; color: rgba(255,255,255,.55); z-index: 6; }
+.scn-map .cont { fill: none; stroke: rgba(210,230,170,.10); stroke-width: 2; }
+.scn-map .river { stroke: #3f8fd8; stroke-width: 22; opacity: .55; filter: blur(3px); }
+.scn-map .river.core { stroke: #7cc4ff; stroke-width: 8; opacity: 1; filter: none; }
+.scn-map .avenue { stroke: #e9dcb8; stroke-width: 9; stroke-dasharray: 1; filter: drop-shadow(0 0 6px rgba(255,240,200,.6)); }
+.scn-map .henge { fill: rgba(255,210,63,.12); stroke: #FFD23F; stroke-width: 6; }
+.scn-map .henge.sh { fill: rgba(143,227,255,.18); stroke: #8FE3FF; }
+.scn-map .dist { stroke: #fff; stroke-width: 4; stroke-dasharray: 1; opacity: .9; }
+.scn-pin { position: absolute; width: 0; height: 0; z-index: 7; }
+.scn-pin i { position: absolute; left: -14px; top: -14px; width: 28px; height: 28px; border-radius: 50%; background: var(--c); border: 4px solid #fff; }
+.scn-pin span { position: absolute; left: -200px; width: 400px; top: -92px; text-align: center; font: 700 44px "Cinzel"; color: var(--c);
+  text-shadow: 0 3px 0 #000, 0 0 18px rgba(0,0,0,.9); white-space: nowrap; }
+.scn-small { position: absolute; font: 700 24px "Montserrat"; letter-spacing: .16em; color: rgba(255,255,255,.8); text-shadow: 0 2px 6px #000; white-space: nowrap; }
+.scn-km { position: absolute; font: 400 64px "Bebas Neue"; color: #fff; text-shadow: 0 3px 0 #000, 0 0 20px rgba(0,0,0,.8); white-space: nowrap; }
+.scn-scale { position: absolute; z-index: 6; }
+.scn-scale i { display: block; height: 10px; border: 3px solid #fff; border-top: 0; }
+.scn-scale span { font: 600 22px "JetBrains Mono"; color: #fff; }
+.scn-dim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.55) 40%, rgba(0,0,0,.65)); }
+.scn-bones { position: absolute; inset: 0; }
+.scn-bones svg { position: absolute; width: 80px; height: 42px; overflow: visible; filter: drop-shadow(0 4px 4px rgba(0,0,0,.7)); }
+.scn-bones g { stroke: #5c4a33; stroke-width: 2; }
+.scn-count { position: absolute; left: 0; right: 0; top: 400px; text-align: center; z-index: 7; }
+.scn-count b { font: 400 190px/1 "Bebas Neue"; color: #FFD23F; text-shadow: 0 6px 0 #000, 0 0 40px rgba(255,190,40,.6); }
+.scn-count em { font: 400 150px/1 "Bebas Neue"; font-style: normal; color: #FFD23F; display: inline-block; text-shadow: 0 6px 0 #000; }
+.scn-count span { display: block; font: 800 40px "Montserrat"; letter-spacing: .2em; color: #fff; text-shadow: 0 3px 0 #000; }
+.scn-pill { position: absolute; left: 50%; top: 1130px; margin-left: -230px; width: 460px; text-align: center; z-index: 8; opacity: 0;
+  font: 400 86px/1.1 "Bebas Neue"; color: #fff; background: #E8327A; border: 6px solid #fff; border-radius: 18px; box-shadow: 0 12px 30px rgba(0,0,0,.6); }
+.yr { position: absolute; inset: 0; transform-origin: 540px 840px; }
+.yr .yr-base { fill: none; stroke: rgba(255,255,255,.14); stroke-width: 26; }
+.yr .yr-season { fill: none; stroke-width: 10; stroke-linecap: round; }
+.yr .yr-tick { stroke: rgba(255,255,255,.55); stroke-width: 4; }
+.yr .yr-prog { stroke: #FFD23F; stroke-width: 26; filter: drop-shadow(0 0 14px rgba(255,200,60,.8)); }
+.yr-m { position: absolute; width: 80px; text-align: center; font: 800 30px "Montserrat"; color: rgba(255,255,255,.85); text-shadow: 0 2px 6px #000; }
+.yr-dot { position: absolute; border-radius: 50%; }
+.yr-dot.born { width: 32px; height: 32px; background: #6EE7A8; border: 5px solid #fff; box-shadow: 0 0 20px #6EE7A8; }
+.yr-dot.end { width: 44px; height: 44px; background: #BFE6FF; border: 6px solid #fff; box-shadow: 0 0 34px #9FD8FF, 0 0 70px #6fbfff; }
+.yr-tag { position: absolute; font: 400 64px/0.95 "Bebas Neue"; color: #6EE7A8; text-shadow: 0 4px 0 #000, 0 0 20px rgba(110,231,168,.6); opacity: 0; width: 280px; }
+.yr-tag.cold { color: #BFE6FF; text-align: right; text-shadow: 0 4px 0 #000, 0 0 26px rgba(159,216,255,.9); }
+.yr-tag small { display: block; font: 700 22px "Montserrat"; letter-spacing: .16em; color: #fff; }
+.yr-rider { position: absolute; inset: 0; opacity: 0; }
+.yr-pig { position: absolute; width: 92px; height: 66px; overflow: visible; filter: drop-shadow(0 4px 8px rgba(0,0,0,.8)); }
+.yr-pig path { fill: #FFB3C4; stroke: #2a1a1d; stroke-width: 4; stroke-linejoin: round; }
+.yr-centre { position: absolute; left: 340px; top: 700px; width: 400px; text-align: center; z-index: 6; opacity: 0; }
+.yr-centre b { display: block; font: 400 220px/0.9 "Bebas Neue"; color: #FFD23F; text-shadow: 0 6px 0 #000, 0 0 40px rgba(255,190,40,.5); }
+.yr-centre span { font: 800 34px "Montserrat"; letter-spacing: .3em; color: #fff; }
+.yr-snow i { position: absolute; top: 300px; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 10px #cfeaff; opacity: 0; }
+.fire-glow { position: absolute; inset: 0; z-index: 4; mix-blend-mode: soft-light;
+  background: radial-gradient(80% 50% at 50% 95%, rgba(255,140,40,.95), rgba(255,90,20,.55) 45%, rgba(120,30,0,.25) 75%, transparent),
+              linear-gradient(180deg, rgba(40,10,0,.0), rgba(255,120,30,.35)); }
+.fire-embers { position: absolute; inset: 0; z-index: 4; }
+.fire-embers i { position: absolute; border-radius: 50%; background: #ffcf6b; box-shadow: 0 0 10px #ff8a1f, 0 0 20px #ff5a00; opacity: 0; }
+.illus { position: absolute; left: 60px; top: 1290px; z-index: 19; font: 700 22px "Montserrat"; letter-spacing: .14em; color: #fff;
+  background: rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.5); padding: 8px 16px; border-radius: 8px; }
+.split { position: absolute; inset: 0; }
+.split .half { position: absolute; left: 0; right: 0; height: 960px; overflow: hidden; }
+.split .half.b { top: 960px; }
+.split .half .bg { inset: -40px; }
+.split .slab { position: absolute; left: 60px; font: 400 92px/1 "Bebas Neue"; color: #fff; text-shadow: 0 5px 0 #000, 0 0 30px rgba(0,0,0,.8); z-index: 3; }
+.split .seam { position: absolute; left: 0; right: 0; top: 954px; height: 12px; background: linear-gradient(90deg, #FFC94A, #fff, #FF6A3D); box-shadow: 0 0 30px #FFB000; z-index: 4; }
+.split .or { position: absolute; left: 470px; top: 890px; width: 140px; height: 140px; border-radius: 50%; background: #111; border: 6px solid #fff;
+  font: 400 76px/128px "Bebas Neue"; text-align: center; color: #FFD23F; z-index: 5; box-shadow: 0 10px 30px rgba(0,0,0,.7); }
+.scn-pin.r span { left: -400px; width: 440px; text-align: right; top: -92px; }
+.yr-centre { top: 665px; }
+.scn-bg.desert { background: radial-gradient(110% 70% at 45% 45%, #6b5434 0%, #45351f 45%, #1c140b 100%); }
+.scn-pin.l span { left: -30px; width: 600px; text-align: left; top: -92px; }

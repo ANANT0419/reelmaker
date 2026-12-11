@@ -11,6 +11,7 @@ An automated pipeline for original, well-researched, non-cringe YouTube Shorts a
 ## Current direction
 - Research and scripting: Claude. Every narrated line maps to a claim labelled fact, tradition, estimate or contested, with a source.
 - Visuals: motion graphics from code as reusable templates, built with **HyperFrames** (`heygen-com/hyperframes`, Apache-2.0, CPU render; chosen over Remotion by the owner, Dec 2026). Disable its telemetry. See `docs/06-what-we-adopt.md`. Real photos for real places, AI renders only for what can't be photographed, flat illustration for legends.
+- **A visual for every sentence** (owner, Dec 11): real photo first, else a stand-in tagged ILLUSTRATIVE, else an animated scene. No zoom tricks. Rule and syntax: `docs/19-editing.md`.
 - Voice: free TTS. Kokoro works (via `kokoro-onnx`, since Python 3.13 breaks the torch package). The owner wants a **relaxed, amused** narrator, so test CosyVoice2 and Orpheus.
 - Free and offline preferred; no GPU in cloud sessions.
 

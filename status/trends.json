@@ -1,29 +1,107 @@
 {
- "at": "2026-12-11T00:23:40Z",
+ "at": "2026-12-11T04:23:43Z",
  "fire": [
-  "christmas-history",
-  "niche:Ramayana (2026 film)",
-  "solstice",
-  "vaikuntha-ekadashi"
+  "niche:Ramayana (2026 film)"
  ],
- "hot": [],
+ "hot": [
+  "world:Don McLean",
+  "world:Eamonn Holmes",
+  "world:Eetha"
+ ],
  "topics": [
+  {
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 14,
+     "views": 103101,
+     "day": "2026-12-10",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 2,
+     "views": 80200,
+     "day": "2026-12-10",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "world:Don McLean",
+   "name": "Don McLean",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "American musician (1945–2026)",
+     "source": "wikitop",
+     "topic": "world:Don McLean",
+     "article": "Don_McLean",
+     "project": null,
+     "rank": 6,
+     "views": 192046,
+     "ratio": 189.6,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Eamonn Holmes",
+   "name": "Eamonn Holmes",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Northern Irish television presenter (1959–2026)",
+     "source": "wikitop",
+     "topic": "world:Eamonn Holmes",
+     "article": "Eamonn_Holmes",
+     "project": null,
+     "rank": 4,
+     "views": 490657,
+     "ratio": 1165.5,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Eetha",
+   "name": "Eetha",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 Indian film by Laxman Utekar",
+     "source": "wikitop_in",
+     "topic": "world:Eetha",
+     "article": "Eetha",
+     "project": "en.wikipedia",
+     "rank": 3,
+     "views": 71400,
+     "ratio": 10.7,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
   {
    "topic": "christmas-history",
    "name": "Christmas history",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
+   "state": "watch",
+   "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "days_left": 14,
-     "peak_last_year": 94674,
-     "level": "planned",
-     "note": "outside our core niche; only a history angle"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -83,113 +161,6 @@
    ]
   },
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 10,
-     "views": 110644,
-     "day": "2026-12-09",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 3,
-     "views": 86300,
-     "day": "2026-12-09",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "solstice",
-   "name": "Winter solstice and sun-aligned monuments",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "solstice",
-     "name": "Winter solstice (20:50 UTC)",
-     "date": "2026-12-21",
-     "days_left": 10,
-     "peak_last_year": 72271,
-     "level": "planned",
-     "note": "Newgrange peaked 4,489/day and Stonehenge 10,424/day on Dec 21, 2025."
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 2788,
-     "median30": 1324,
-     "ratio": 2.1,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi and Gita Jayanti",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi + Gita Jayanti",
-     "date": "2026-12-20",
-     "days_left": 9,
-     "peak_last_year": 33233,
-     "level": "planned",
-     "note": "Drik Panchang via LatestLY; some calendars give Dec 19 (Smarta). Tirumala Vaikunta Dwaram open 10 days."
-    }
-   ]
-  },
-  {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "archaeology-news",
-     "title": "Narcotics Control Bureau busts international online drug trafficking network in Bengaluru; call centre unearthed",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/narcotics-control-bureau-busts-international-online-drug-trafficking-network-in-bengaluru-call-centre-unearthed/article71800995.ece]]>",
-     "hours": -1,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan, Nataraja of Chidambaram",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "arudra",
-     "name": "Arudra Darshan (Chidambaram)",
-     "date": "2026-12-24",
-     "days_left": 13,
-     "peak_last_year": 5291,
-     "level": "watch",
-     "note": "Prokerala and Drik Panchang; the Jan 3 date seen online was the 2025-26 season."
-    }
-   ]
-  },
-  {
    "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
    "name": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
    "state": "watch",
@@ -201,34 +172,32 @@
      "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
      "title": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort complex",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/asi-undertakes-restoration-of-sculpture-yard-parapet-wall-at-vellore-fort-complex/article71800063.ece]]>",
-     "hours": 0,
+     "hours": 4,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
-   "name": "Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+   "topic": "solstice",
+   "name": "Winter solstice and sun-aligned monuments",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
-     "title": "Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/kalaburagi-to-host-three-day-national-level-farmers-conference-and-krishi-mela/article71800185.ece]]>",
-     "hours": -1,
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Winter_solstice",
+     "yesterday": 2923,
+     "median30": 1334,
+     "ratio": 2.2,
      "level": "rising"
     }
    ]
   }
  ],
  "patterns": [],
- "instagram_posts_seen": null,
- "instagram_errors": [
-  "17841424768559116: HTTP 400 API access blocked."
- ],
+ "instagram_posts_seen": 0,
+ "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
    "fetched": "2026-12-10T09:39:47Z",
@@ -484,9 +453,9 @@
    }
   ]
  },
- "source_errors": [
-  "instagram",
-  "news"
+ "source_errors": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
  ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }

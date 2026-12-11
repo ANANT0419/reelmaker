@@ -222,13 +222,32 @@ def ig_refresh() -> None:
         print(r["access_token"])
 
 
-def ig_upload(video: Path, caption: str) -> str:
+BLOCKED = ("Meta has blocked this app's API access (code 200, subcode 5258005). Seen Dec 11: the Meta developer "
+           "account was waiting on Meta's 'confirm your account' check (developers.facebook.com/r/user/error/). "
+           "The owner finishes that confirmation in the browser; posting resumes by itself after that.")
+
+
+def ig_blocked(r: dict) -> bool:
+    return (r.get("error") or {}).get("error_subcode") == 5258005
+
+
+def ig_upload(video: Path, caption: str, cover_url: str | None = None) -> str:
     tok = env("IG_TOKEN")
+    pre = requests.get(f"{IG_API}/{ig_user_id() if os.environ.get('IG_USER_ID') else 'me'}", timeout=30,
+                       params={"fields": "id", "access_token": tok}).json()
+    if ig_blocked(pre):
+        sys.exit(BLOCKED)
     uid = ig_user_id()
     # 1) container with resumable upload: no public URL needed for the video
-    c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": caption,
-        "share_to_feed": "true", "access_token": tok}).json()
+    form = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+            "share_to_feed": "true", "access_token": tok}
+    if cover_url:   # our designed cover (reelmaker/cover.py, docs/18); without it Instagram uses the first frame
+        form["cover_url"] = cover_url
+    c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
+    if "id" not in c and cover_url:   # never lose a post over the cover: retry with Instagram's own
+        print(f"Instagram: container with cover_url failed ({c.get('error', c)}); retrying without it")
+        form.pop("cover_url")
+        c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
     if "id" not in c:
         sys.exit(f"Instagram container failed: {c}")
     cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{IG_VER}/{c['id']}"

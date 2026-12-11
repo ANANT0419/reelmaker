@@ -28,7 +28,15 @@ instagram:
 exclude_keywords: [mla, mp, bjp, congress, aap, minister, election*, poll, party, booked, arrest*, police, court,
   verdict, riot*, communal, clash*, violence, attack*, kill*, dead, death*, died, murder*, stampede, tragedy, accident,
   blast, terror*, protest*, non-hindus, non-muslims, conversion, love jihad, hate, abus*, insult*, desecrat*, vandal*,
-  controvers*, row, boycott, ban]
+  controvers*, row, boycott, ban, drug*, narcotic*, trafficking, smuggl*, krishi,
+  dies, died, obituary, funeral, passes away, passed away, crash*, earthquake, flood*, cyclone, hurricane, typhoon,
+  wildfire, invasion, airstrike*, missile*, shooting, shot dead, injur*, scam*, fraud, lawsuit, divorce*, rape*,
+  assault*, suicide, hostage*, missing, layoff*]
+
+# World mode: a spiking Wikipedia page outside the niche is dropped when its one-line description has one of these.
+world_exclude_descriptions: [politician, political*, statesman, president, prime minister, minister, diplomat, military,
+  army, general, admiral, soldier, militant, activist, criminal, murderer, terrorist, judge, lawyer, journalist, war,
+  conflict, election*, massacre, disaster, attack*, shooting, crash, pornographic, adult film]
 
 topics:
   - id: solstice
@@ -59,15 +67,4 @@ topics:
     wiki: [Göbekli_Tepe, Hagia_Sophia, Angkor_Wat, "Kailasa_temple,_Ellora"]
     youtube: archaeologists discover ancient temple
 
-events:
-  - {id: vaikuntha-ekadashi, date: 2026-12-20, name: "Vaikuntha Ekadashi + Gita Jayanti", peak_last_year: 33233,
-     note: "Drik Panchang via LatestLY; some calendars give Dec 19 (Smarta). Tirumala Vaikunta Dwaram open 10 days."}
-  - {id: solstice, date: 2026-12-21, name: "Winter solstice (20:50 UTC)", peak_last_year: 72271,
-     note: "Newgrange peaked 4,489/day and Stonehenge 10,424/day on Dec 21, 2025."}
-  - {id: arudra, date: 2026-12-24, name: "Arudra Darshan (Chidambaram)", peak_last_year: 5291,
-     note: "Prokerala and Drik Panchang; the Jan 3 date seen online was the 2025-26 season."}
-  - {id: christmas-history, date: 2026-12-25, name: "Christmas", peak_last_year: 94674, note: "outside our core niche; only a history angle"}
-  - {id: sankranti, date: 2027-01-15, name: "Makar Sankranti + Thai Pongal", peak_last_year: 110609,
-     note: "Drik Panchang: Jan 15 in India (Sankranti moment 21:14 IST Jan 14); Jan 14 abroad."}
-  - {id: guru-gobind-singh, date: 2027-01-15, name: "Guru Gobind Singh Prakash Purab", peak_last_year: 14171,
-     note: "lunar date per Astrosage; Nanakshahi calendar Jan 5"}
+events: []   # moved to research/calendar.yaml (Dec 11): one forward calendar, 4-8 weeks ahead

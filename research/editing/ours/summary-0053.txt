@@ -1,0 +1,8 @@
+video: 0053.mp4
+duration_s: 20.7
+cuts: 4  shots: 5
+cuts_per_10s: 1.94
+shot_len_s: mean 4.13  median 3.27  min 0.10  max 7.50
+mean_motion: 3.65  (frame diff, 0-255 grey, 10 fps)
+still_share: 50%  (0.1 s steps with diff < 1.0)
+cut_times: 0.1 3.1 10.6 17.4

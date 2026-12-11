@@ -59,6 +59,25 @@ The radar runs **every hour** (YouTube search only every 6 h, to save Actions mi
 - **Songs and dances**: the API does not expose a reel's audio, and reels posted through the API cannot use Instagram's music library. So trending audio comes from the owner's tips, and we adapt a trend's *format or idea* in our own style rather than copying a dance or a song.
 - **Owner tips**: a trend the owner reports (dashboard → `topics/requests.yaml`, `kind: trend`, with `topic`, optional `link` and `note`) fires at once as a proposal; the trend chat checks it and proposes 4–5 angles.
 
+## World mode and the forward calendar (owner, Dec 11)
+Owner: "trend can be for anything ... all over the world, there are various trends or things that if we upload a day
+prior or on that day would be a hit." So the radar is no longer temple-only:
+
+- **World mode.** A page or search outside our niche becomes `world:<name>` when it is big *and* spiking: en-Wikipedia
+  top list >= 150,000 views/day, India's top list >= 40,000, or a Google Trends query >= 100,000, and (for Wikipedia)
+  >= 5x the page's 30-day median. A Google query and a Wikipedia page on the same name merge into one topic, so a
+  world topic fires with 2 sources. The exclusion list still applies, plus `world_exclude_descriptions` (Wikipedia's
+  one-line description: politicians, military, crime, disasters...), and a page is dropped when Google's story on the
+  same name is excluded (a death, a crime). The trend chat still judges every world topic for a "connecting the dots"
+  angle before proposing it; celebrity news without a history angle is skipped.
+- **Forward calendar** `research/calendar.yaml`, 4-8 weeks ahead: festivals of every major faith and culture,
+  astronomy, anniversaries and big events. Each entry has `post_on` (the day before or the day itself), an angle, a
+  status, and last year's demand (`python -m reelmaker.trends --calendar-peaks` fills `peak_last_year`). An entry fires
+  4-8 days before `post_on` when last year's peak was >= 20,000/day, unless it is already decided
+  (`yes`/`done`/`deferred`/`no`). The trend chat extends it every week. Owner (Dec 11): **keep ideas in store; start each special about a week before
+  its date** (research, Mac build, check, schedule), not weeks ahead, so newer trends can still change the plan.
+- The old `events:` list in `research/trends.yaml` moved into the calendar.
+
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
 - A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.
 - In Schedule/Production, mark reels with `youtube.special` (upload log) or `special: true` (YAML) as **Special**, and leave them out of the regular projection: the "likely slots" model in `studio/index.html` uses every scheduled reel's time; it should use only non-special ones (same rule as `posting.next_slot`).
@@ -71,3 +90,7 @@ The radar runs **every hour** (YouTube search only every 6 h, to save Actions mi
 | Dec 10 | Winter solstice monuments (Dec 21) | en-Wiki "Winter solstice" peaked 72,271/day on Dec 21, 2025 (32× its base); Stonehenge 10,424, Newgrange 4,489 | yes (Dec 10): ready by ~Dec 18 |
 | Dec 10 | Vaikuntha Ekadashi / Srirangam (Dec 20) | en-Wiki peak 33,233/day on Dec 30, 2025 (186× base); YouTube: Tirumala "record registrations" videos at 10–24k views in days | yes (Dec 10): ready by ~Dec 17 |
 | Dec 10 | Ramayana film (out Nov 5) → the Ramayana in stone across Asia | "Ramayana (2026 film)" still #10 on en-Wiki in week 5 (125,585 views in a day); box office past ₹1,700 crore (Outlook, day 19) | yes (Dec 10): build now, 0038–0041 |
+| Dec 11 | Christmas history (Dec 25) | planned: en-Wiki "Christmas" peaked 94,674/day last year; fires 14 days out. Outside the core niche; only a history angle (e.g. India's oldest churches) | later (Dec 11): ask again by Dec 18 (last day to build for Dec 23–24) |
+| Dec 11 | Longest night: Yalda (Iran) + Dongzhi (China), Dec 21 | en-Wiki peaks last year: Yalda Night 28,159/day, Dongzhi 20,819 | stored: start ~Dec 13 (owner: work starts a week before) |
+| Dec 11 | New Year: why Jan 1? | en-Wiki "New Year's Day" 225,008/day | stored: start ~Dec 23 |
+| Dec 11 | Sankranti week: Lohri, Sankranti/Pongal/Bihu, Vivekananda (Jan 12-15) | Makar Sankranti 110,609/day, Lohri 51,335, Vivekananda 49,962 | stored: start ~Jan 5 |

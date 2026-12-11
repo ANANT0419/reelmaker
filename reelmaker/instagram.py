@@ -204,7 +204,11 @@ def post(eid: str | None = None) -> int:
     video = ig_copy(master._paths(path)[1])
     caption = upload.texts(ep)["ig_caption"]
     print(f"posting {eid} to Instagram ({video.stat().st_size // 1_000_000} MB)\n--- caption ---\n{caption}\n---", flush=True)
-    mid = upload.ig_upload(video, caption)
+    # our designed cover (reelmaker/cover.py, docs/18), published by covers-set.yml; plain path check, no Pillow needed
+    cov = (f"https://raw.githubusercontent.com/ANANT0419/reelmaker/main/status/covers/{eid}.jpg"
+           if (posting.ROOT / "status" / "covers" / f"{eid}.jpg").exists() else None)
+    print(f"cover: {cov or 'none (Instagram picks the first frame)'}")
+    mid = upload.ig_upload(video, caption, cover_url=cov)
     log = posting.upload_log(eid)
     log["instagram"] = {"id": mid, "at": datetime.now(timezone.utc).timestamp()}
     try:
