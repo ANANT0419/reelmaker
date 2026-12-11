@@ -50,6 +50,7 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
     if (p === "/actions/runs") return json({workflow_runs: (u.searchParams.get("page") || "1") === "1" ? st.runs : []});
     if (p === "/actions/workflows/render-check.yml/runs") return json({workflow_runs: st.runs.filter(r => (r.path || "").endsWith("render-check.yml"))});
     if ((m0 = p.match(/^\/actions\/runs\/(\d+)\/jobs$/))) { const r = st.runs.find(x => String(x.id) === m0[1]); return json({jobs: r && r.job_started_at ? [{started_at: r.job_started_at}] : []}); }
+    if (p === "/actions/workflows/instagram.yml/runs") return json({workflow_runs: st.igRuns || []});
     if (p === "/actions/workflows/clock.yml/runs") return json({workflow_runs: st.clockRuns || []});
     if (p === "/commits") return json(st.tickCommits || []);
     if (p === "/issues" && st.issuesForbidden) return json({message: "Resource not accessible by personal access token"}, 403);
@@ -265,6 +266,13 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   check(/12:00 0038/.test(await s.page.textContent("#tl")), "schedule shows the Instagram lane");
   const c1 = await s.page.textContent("#igcd"); await s.page.clock.runFor(2000); check(c1 !== await s.page.textContent("#igcd"), "Instagram countdown ticks");
   await shot(s.page, "s-instagram.png", ".hero"); await shot(s.page, "s-schedule.png", "#tlcard");
+  check(await s.page.locator("#igcard.bad").count() === 0, "Instagram card calm when runs are fine");
+  await s.ctx.close();
+  s = await scenario(browser, "igfail", {clock: "2026-12-11T05:00:00Z", mutate: st => {
+    st.igRuns = [{id: 5, status: "completed", conclusion: "failure", created_at: "2026-12-11T04:40:00Z", html_url: "https://github.com/x/runs/5"}]; }});
+  await ready(s.page);
+  check(await s.page.locator("#igcard.bad").count() === 1 && /posting run failed/.test(await s.page.textContent("#igcard")), "Instagram card red when the last post run failed");
+  await shot(s.page, "s-instagram-failed.png", "#igcard");
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 

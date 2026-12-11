@@ -126,7 +126,7 @@ body.settled .enter{animation:none}
 .cd{font-size:40px;font-weight:500;letter-spacing:-.03em;margin:6px 0 2px;line-height:1.1}
 .ttl{font-size:14px;font-weight:550;line-height:1.3;margin-top:10px}
 .btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.btn{border:1px solid var(--line2);background:var(--s2);color:var(--ink);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:background .2s,border-color .2s,transform .12s var(--ease)}
+.btn{white-space:nowrap;border:1px solid var(--line2);background:var(--s2);color:var(--ink);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:background .2s,border-color .2s,transform .12s var(--ease)}
 .btn:hover{background:var(--s3)}
 .btn:active{transform:scale(.97)}
 .btn.ghost{background:none;color:var(--ink2)}
@@ -481,7 +481,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <script>
 "use strict";
 // ---------------------------------------------------------------- config
-const VERSION = "2026.12.11-1";      // bump on every change; the page warns when the repo has a newer one
+const VERSION = "2026.12.11-2";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
 const REFRESH_MS = 60_000;
 const TZ = "Asia/Kolkata";
@@ -666,13 +666,14 @@ async function load(){
   $("#refresh").classList.add("spin");
   try {
     const soft = p => p.catch(e => { if (e.kind === "auth" || e.kind === "network" || e.kind === "rate") throw e; return {__err: e}; });
-    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, rcRuns, clockRuns, issues, branches, wdog, stats, repDir] = await Promise.all([
+    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, rcRuns, clockRuns, igRuns, issues, branches, wdog, stats, repDir] = await Promise.all([
       listDir("episodes"), listDir("episodes/uploads"), listDir("episodes/settings"),
       soft(readFile("status/tick.json")), soft(readFile("config/pipeline.json")), soft(readFile("episodes/published.json")),
       soft(readFile("docs/14-continuous.md")), soft(readFile("topics/requests.yaml")),
       soft(gh(R(`/actions/runs?per_page=80`))),
       soft(gh(R(`/actions/workflows/render-check.yml/runs?per_page=60`))),
       soft(gh(R(`/actions/workflows/clock.yml/runs?per_page=30`))),
+      soft(gh(R(`/actions/workflows/instagram.yml/runs?per_page=10`))),
       soft(gh(R(`/issues?labels=watchdog&state=all&per_page=5`))),
       soft(gh(R(`/branches?per_page=100`))),
       soft(readFile("status/watchdog.json")),
@@ -704,6 +705,7 @@ async function load(){
       runs: runs && !runs.__err ? runs.workflow_runs || [] : null, runsErr: runs && runs.__err,
       rcRuns: rcRuns && !rcRuns.__err ? rcRuns.workflow_runs || null : null,
       clockRuns: clockRuns && !clockRuns.__err ? clockRuns.workflow_runs || [] : null,
+      igRuns: igRuns && !igRuns.__err ? igRuns.workflow_runs || [] : null,
       issues: Array.isArray(issues) ? issues.filter(i => !i.pull_request) : null, issuesErr: issues && issues.__err,
       branches: Array.isArray(branches) ? branches.map(b => b.name) : [],
       wdog: j(wdog, null),
@@ -977,6 +979,7 @@ function igModel(){
   const lastPost = posted[0] ? posted[0].at : 0;
   // simulate the next slots: is the latest slot still open (within 2 h, nothing posted since)?
   const lastSlot = (() => { let best = null; const d0 = istDayStart(t); for (const d of [0, -1]) for (const s of slots) { const v = slotTime(d0 + d*DAY, s); if (v <= t && (best == null || v > best)) best = v; } return best; })();
+  const missedSlot = lastSlot != null && t - lastSlot >= 2*HOUR && lastPost < lastSlot && waiting.some(w => slotAtOrAfter(w.ready) <= lastSlot) ? lastSlot : null;
   let cursor = lastSlot != null && t - lastSlot < 2*HOUR && lastPost < lastSlot ? lastSlot : slotAtOrAfter(t + 1000);
   const pool = waiting.map(w => ({...w, slot: slotAtOrAfter(w.ready)}));
   const plan = [];
@@ -986,12 +989,23 @@ function igModel(){
     if (cand[0]) pool.splice(pool.indexOf(cand[0]), 1);
     cursor = slotAtOrAfter(cursor + MIN);
   }
-  return {slots, delay, plan, posted, waiting: waiting.length};
+  return {slots, delay, plan, posted, waiting: waiting.length, missed: missedSlot};
 }
 function renderIG(){
   const c = $("#igcard"); c.className = "card" + (document.body.classList.contains("settled") ? "" : " enter");
   const G = M.ig = igModel(); c.replaceChildren(h("div",{class:"h"}, h("span",{class:"lbl platform ig"}, h("i"), "Next on Instagram"), h("span",{class:"meta"}, G.off ? "" : `${G.slots.join(" · ")} IST`)));
   if (G.off) { c.append(h("div",{class:"empty"}, "Instagram is off (config instagram_since).")); return; }
+  // red state, same checks as the watchdog: the newest finished instagram run failed (in the last 6 h),
+  // or a slot closed 2 h ago with a ready reel and nothing posted
+  const fin = (D.igRuns || []).filter(r => r.status === "completed");
+  const lastRun = fin[0], failed = lastRun && lastRun.conclusion === "failure" && now() - ts(lastRun.created_at) < 6*HOUR ? lastRun : null;
+  const missed = G.plan.length && G.missed;
+  if (failed || missed) {
+    c.classList.add("bad");
+    c.append(h("div",{class:"banner bad", style:"margin-top:10px"}, h("span",{}, failed ? "The last Instagram posting run failed " + ago(ts(failed.created_at)) + ". " : "",
+      missed ? `The ${hm(G.missed)} slot passed without a post. ` : "", "Phone alert and watchdog say the same."),
+      failed ? ext(failed.html_url, "Open the log", "btn") : null));
+  }
   const nx = G.plan.find(p => p.pick);
   if (!nx) { c.append(h("div",{class:"empty"}, "No reel is waiting for Instagram yet. Reels qualify " + Math.round(G.delay/HOUR) + " h after they go public on YouTube.")); }
   else {
