@@ -1,3 +1,8 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# batch 7 (research chat): scouting first; a hold line goes here once photos are picked (editing review, docs/14)
+0056-kedarnath-winter
+0057-sabarimala-41-days
+0058-tn-emblem-gopuram
+0059-mahabodhi-1880
+0060-karni-mata-rats
+0061-bicycle-carving
