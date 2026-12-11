@@ -169,6 +169,21 @@ def ig_copy(video: Path) -> Path:
     return out
 
 
+def ig_safe_copy(video: Path) -> Path:
+    """Last resort when Meta refuses a file: re-encode the picture too, to a plain spec (H.264 High 4.2, 60 fps,
+    closed 2 s GOPs, CRF 20 capped at 12 Mbps, AAC 128k 48 kHz, moov first, no edit list)."""
+    import subprocess
+    out = video.with_name("instagram-safe.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-map", "0:v:0", "-map", "0:a:0",
+                    "-c:v", "libx264", "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p", "-r", "60",
+                    "-preset", "medium", "-crf", "20", "-maxrate", "12M", "-bufsize", "24M",
+                    "-g", "120", "-keyint_min", "120", "-sc_threshold", "0", "-flags", "+cgop",
+                    "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+                    "-use_editlist", "0", "-movflags", "+faststart", str(out)], check=True)
+    print(f"Instagram safe re-encode: {out.stat().st_size // 1_000_000} MB", flush=True)
+    return out
+
+
 def post(eid: str | None = None) -> int:
     from reelmaker import master, upload, cleanup
     import yaml
@@ -208,7 +223,7 @@ def post(eid: str | None = None) -> int:
     cov = (f"https://raw.githubusercontent.com/ANANT0419/reelmaker/main/status/covers/{eid}.jpg"
            if (posting.ROOT / "status" / "covers" / f"{eid}.jpg").exists() else None)
     print(f"cover: {cov or 'none (Instagram picks the first frame)'}")
-    mid = upload.ig_upload(video, caption, cover_url=cov)
+    mid = upload.ig_upload(video, caption, cover_url=cov, reencode=ig_safe_copy)
     log = posting.upload_log(eid)
     log["instagram"] = {"id": mid, "at": datetime.now(timezone.utc).timestamp()}
     try:

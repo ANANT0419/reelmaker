@@ -231,47 +231,63 @@ def ig_blocked(r: dict) -> bool:
     return (r.get("error") or {}).get("error_subcode") == 5258005
 
 
-def ig_upload(video: Path, caption: str, cover_url: str | None = None) -> str:
+def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=None) -> str:
+    """Post a Reel. Tries, in order, until one works (each on a fresh container), and says which in the log:
+    1) the video with our cover (cover_url), 2) the same video without the cover, 3) a conservative re-encode
+    (reencode(video) -> Path, from instagram.py) with the cover, 4) the re-encode without it. Meta's rupload answers some files with a
+    bare non-retriable "ProcessingFailedError" (0041 on Dec 10, 0039 on Dec 11), so a failure must not end the slot."""
     tok = env("IG_TOKEN")
     pre = requests.get(f"{IG_API}/{ig_user_id() if os.environ.get('IG_USER_ID') else 'me'}", timeout=30,
                        params={"fields": "id", "access_token": tok}).json()
     if ig_blocked(pre):
         sys.exit(BLOCKED)
     uid = ig_user_id()
-    # 1) container with resumable upload: no public URL needed for the video
+    tries = [("with cover", video, cover_url)] if cover_url else []
+    tries.append(("no cover", video, None))
+    if reencode:   # if "no cover" also failed, the cover was not the problem: keep it on the re-encode
+        tries += [("re-encoded, with cover", None, cover_url)] if cover_url else []
+        tries.append(("re-encoded, no cover", None, None))
+    errors, safe = [], None
+    for label, vid, cov in tries:
+        if vid is None:
+            safe = safe or reencode(video)
+            vid = safe
+        err, cid = _ig_try(uid, tok, vid, caption, cov)
+        if err:
+            print(f"Instagram attempt ({label}) failed: {err}", flush=True)
+            errors.append(f"{label}: {err}")
+            continue
+        p = requests.post(f"{IG_API}/{uid}/media_publish", timeout=60, data={"creation_id": cid, "access_token": tok}).json()
+        if "id" not in p:
+            sys.exit(f"Instagram publish failed: {p}")
+        print(f"Instagram: posted ({label})")
+        return p["id"]
+    sys.exit("Instagram: every attempt failed: " + " | ".join(errors))
+
+
+def _ig_try(uid: str, tok: str, video: Path, caption: str, cover_url: str | None) -> tuple[str | None, str | None]:
+    """One container + byte upload + processing. Returns (error, container id)."""
     form = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
             "share_to_feed": "true", "access_token": tok}
     if cover_url:   # our designed cover (reelmaker/cover.py, docs/18); without it Instagram uses the first frame
         form["cover_url"] = cover_url
     c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
-    if "id" not in c and cover_url:   # never lose a post over the cover: retry with Instagram's own
-        print(f"Instagram: container with cover_url failed ({c.get('error', c)}); retrying without it")
-        form.pop("cover_url")
-        c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
     if "id" not in c:
-        sys.exit(f"Instagram container failed: {c}")
+        return f"container: {c.get('error', c)}", None
     cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{IG_VER}/{c['id']}"
-    # 2) send the bytes
     data = video.read_bytes()
     u = requests.post(uri, data=data, timeout=1800, headers={
         "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
     if u.status_code >= 300:
-        sys.exit(f"Instagram byte upload failed: {u.status_code} {u.text[:300]}")
-    # 3) wait for processing
+        return f"byte upload {u.status_code} {u.text[:200]}", None
     for _ in range(90):
-        s = requests.get(f"{IG_API}/{cid}", timeout=30, params={"fields": "status_code,status", "access_token": tok}).json()
-        if s.get("status_code") == "FINISHED":
-            break
-        if s.get("status_code") in ("ERROR", "EXPIRED"):
-            sys.exit(f"Instagram processing failed: {s}")
+        st = requests.get(f"{IG_API}/{cid}", timeout=30, params={"fields": "status_code,status", "access_token": tok}).json()
+        if st.get("status_code") == "FINISHED":
+            return None, cid
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            return f"processing: {st}", None
         time.sleep(10)
-    else:
-        sys.exit("Instagram processing timed out")
-    # 4) publish
-    p = requests.post(f"{IG_API}/{uid}/media_publish", timeout=60, data={"creation_id": cid, "access_token": tok}).json()
-    if "id" not in p:
-        sys.exit(f"Instagram publish failed: {p}")
-    return p["id"]
+    return "processing timed out", None
 
 
 # ---------- main ----------
