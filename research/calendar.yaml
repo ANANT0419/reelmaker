@@ -9,7 +9,7 @@
 #   id, name, date (the day itself), post_on (day before or same day), kind (festival | astronomy | anniversary |
 #   event), region, wiki (en-Wikipedia article for demand), peak_last_year (max daily en-Wiki views within +-20 days
 #   of the date one year earlier, filled by `python -m reelmaker.trends --calendar-peaks`), angle (our
-#   "connecting the dots" idea), status (idea | stored | yes | done | deferred | no), date_note (sources / doubts).
+#   "connecting the dots" idea), question (the question viewers already have: the title; docs/20 A2), status (idea | stored | yes | done | deferred | no), date_note (sources / doubts).
 # Rules: no tragedies, no religious mockery, no communal or political angles. Festivals of other faiths get the
 # same respect as ours: history and places, not rituals judged.
 
@@ -31,7 +31,7 @@ entries:
   - {id: earthrise, name: "Apollo 8 'Earthrise' photo (Dec 24, 1968)", date: 2026-12-24, post_on: 2026-12-24, kind: anniversary, region: world,
      wiki: Earthrise, peak_last_year: 1407, angle: "the photo taken by accident on the fourth orbit", status: idea}
   - {id: arudra, name: "Arudra Darshan (Chidambaram)", date: 2026-12-24, post_on: 2026-12-23, kind: festival, region: India,
-     wiki: Thiruvathirai, peak_last_year: 5291, angle: "Nataraja at Chidambaram and the CERN statue", status: idea, date_note: "peak from the Dec 10 study (Arudra Darshan page views)"}
+     wiki: Thiruvathirai, peak_last_year: 5291, question: "Why is there a Nataraja statue at CERN?", angle: "Nataraja at Chidambaram and the CERN statue", status: idea, date_note: "peak from the Dec 10 study (Arudra Darshan page views)"}
   - {id: christmas-history, name: "Christmas", date: 2026-12-25, post_on: 2026-12-24, kind: festival, region: world,
      wiki: Christmas, peak_last_year: 94674, angle: "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      status: deferred, date_note: "owner: plan it but do not build yet (Dec 11)"}
@@ -46,29 +46,32 @@ entries:
   - {id: iphone-20, name: "iPhone unveiled 20 years ago (Jan 9, 2007)", date: 2027-01-09, post_on: 2027-01-09, kind: anniversary, region: world,
      wiki: IPhone_(1st_generation), peak_last_year: 7258, angle: "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism", status: idea}
   - {id: vivekananda, name: "Swami Vivekananda's birthday (National Youth Day)", date: 2027-01-12, post_on: 2027-01-12, kind: anniversary, region: India,
-     wiki: Swami_Vivekananda, peak_last_year: 49962, angle: "Chicago 1893 and the rock memorial at Kanyakumari", status: stored}
+     wiki: Swami_Vivekananda, peak_last_year: 49962, question: "What did Vivekananda actually say in Chicago that got a standing ovation?", angle: "Chicago 1893 and the rock memorial at Kanyakumari", status: stored}
   - {id: lohri, name: "Lohri", date: 2027-01-14, post_on: 2027-01-13, kind: festival, region: India,
-     wiki: Lohri, peak_last_year: 51335, angle: "Dulla Bhatti folk story; bonfire festivals of the same week worldwide", date_note: "Drik Panchang: evening Jan 14 (some lists say Jan 13)", status: stored}
+     wiki: Lohri, peak_last_year: 51335, question: "Who was Dulla Bhatti, the man every Lohri song is about?", angle: "Dulla Bhatti folk story; bonfire festivals of the same week worldwide", date_note: "Drik Panchang: evening Jan 14 (some lists say Jan 13)", status: stored}
   - {id: sankranti, name: "Makar Sankranti + Thai Pongal + Magh Bihu", date: 2027-01-15, post_on: 2027-01-14, kind: festival, region: India,
-     wiki: Makar_Sankranti, peak_last_year: 110609, angle: "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
+     wiki: Makar_Sankranti, peak_last_year: 110609, question: "Why is Sankranti on Jan 14-15 when the solstice is Dec 21?", angle: "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      date_note: "Drik Panchang Jan 15; Bihu Jan 15 (officeholidays)", status: stored}
   - {id: guru-gobind-singh, name: "Guru Gobind Singh Prakash Purab", date: 2027-01-15, post_on: 2027-01-15, kind: festival, region: India,
-     wiki: Guru_Gobind_Singh, peak_last_year: 14171, angle: "Takht Sri Patna Sahib, his birthplace", date_note: "lunar date per Astrosage; Nanakshahi calendar Jan 5", status: idea}
+     wiki: Guru_Gobind_Singh, peak_last_year: 14171, question: "Why is Guru Gobind Singh's birthday on a different date every year?", angle: "Takht Sri Patna Sahib, his birthplace", date_note: "lunar date per Astrosage; Nanakshahi calendar Jan 5", status: idea}
   - {id: wikipedia-26, name: "Wikipedia launched (Jan 15, 2001)", date: 2027-01-15, post_on: 2027-01-15, kind: anniversary, region: world,
      wiki: Wikipedia, peak_last_year: 44367, angle: "the Library of Alexandria and Nalanda as the first 'wikis'", status: idea}
   - {id: thaipusam, name: "Thaipusam (Batu Caves, Palani)", date: 2027-01-22, post_on: 2027-01-21, kind: festival, region: Malaysia/Singapore/India,
-     wiki: Thaipusam, peak_last_year: 32708, angle: "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
+     wiki: Thaipusam, peak_last_year: 32708, question: "Why is a Tamil festival bigger in Malaysia than in Tamil Nadu?", angle: "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      date_note: "Jan 22 (prokerala, publicholidays.com.my); strict nakshatra reading gives Jan 23", status: idea}
   - {id: burns-night, name: "Burns Night (Scotland)", date: 2027-01-25, post_on: 2027-01-25, kind: festival, region: UK,
      wiki: Burns_supper, peak_last_year: 30323, angle: "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)", status: idea}
   - {id: republic-day, name: "Republic Day (India)", date: 2027-01-26, post_on: 2027-01-25, kind: anniversary, region: India,
-     wiki: Republic_Day_(India), peak_last_year: 315731, angle: "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)", status: idea}
+     wiki: Republic_Day_(India), peak_last_year: 315731, question: "Who painted the pictures inside India's Constitution?", angle: "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)", status: idea}
   - {id: lunar-new-year, name: "Lunar New Year (Year of the Fire Goat)", date: 2027-02-06, post_on: 2027-02-05, kind: festival, region: world,
-     wiki: Chinese_New_Year, peak_last_year: 148558, angle: "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links", date_note: "Feb 6 (HKO calendar, chinatravel)", status: idea}
+     wiki: Chinese_New_Year, peak_last_year: 148558, question: "Why is 2027 the Year of the Goat (and not the Sheep)?", angle: "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links", date_note: "Feb 6 (HKO calendar, chinatravel)", status: idea}
   - {id: eclipse-feb-2027, name: "Annular 'ring of fire' solar eclipse (South America, W Africa)", date: 2027-02-06, post_on: 2027-02-05, kind: astronomy, region: world,
-     wiki: Solar_eclipse, peak_last_year: 5849, angle: "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring", date_note: "NASA GSFC path", status: idea}
+     wiki: Solar_eclipse, peak_last_year: 5849, question: "What did Rahu and Ketu have to do with eclipses?", angle: "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring", date_note: "NASA GSFC path", status: idea}
   - {id: vasant-panchami, name: "Vasant Panchami / Saraswati Puja", date: 2027-02-11, post_on: 2027-02-10, kind: festival, region: India,
-     wiki: Vasant_Panchami, peak_last_year: 96547, angle: "the Saraswati river: myth, satellite paleochannels and Harappan sites", date_note: "Feb 11 (Drik Panchang)", status: idea}
+     wiki: Vasant_Panchami, peak_last_year: 96547, question: "Did the Saraswati river really exist?", angle: "the Saraswati river: myth, satellite paleochannels and Harappan sites", date_note: "Feb 11 (Drik Panchang)", status: idea}
+
+# Live pegs (news, films, viral moments): not dated, so they are not entries. Publish within 24-48 h of the peg
+# (docs/20 §6 #5); a film or news peg fades after about 3 weeks. Logged in docs/16 candidates log.
 
 # Long range (big enough to plan months ahead)
 long_range:

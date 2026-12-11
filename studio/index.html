@@ -336,6 +336,31 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
   .next .thumb{width:84px;height:150px}
   .cd{font-size:32px}
 }
+
+/* drawers: calm by default, details on demand */
+.drawers{margin-top:26px;border-bottom:1px solid var(--line)}
+.drawer{border-top:1px solid var(--line)}
+.dh{display:flex;width:100%;align-items:center;gap:14px;padding:17px 6px;background:none;border:0;text-align:left;color:var(--ink);border-radius:10px;transition:background .3s var(--ease)}
+.dh:hover{background:rgba(255,255,255,.02)}
+.dt{font-size:14px;font-weight:550;min-width:120px;letter-spacing:-.005em}
+.ds{flex:1;min-width:0;color:var(--ink3);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .3s}
+.ds.warn{color:var(--warn)}.ds.bad{color:var(--bad)}
+.chev{width:8px;height:8px;border-right:1.5px solid var(--ink3);border-bottom:1.5px solid var(--ink3);transform:rotate(45deg) translate(-2px,-2px);transition:transform .45s var(--ease);flex:none;margin-right:6px}
+.drawer.open .chev{transform:rotate(225deg) translate(-2px,-2px)}
+.db{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.drawer.open .db{grid-template-rows:1fr}
+.dbi{overflow:hidden;min-height:0}
+.dpad{padding:0 0 22px;opacity:0;transform:translateY(-6px);transition:opacity .35s ease,transform .5s var(--ease)}
+.drawer.open .dpad{opacity:1;transform:none;transition-delay:.06s}
+.dpad>.row:first-child{margin-top:0}
+.attn{margin-top:18px;display:flex;flex-direction:column;gap:2px}
+.attn button{display:flex;gap:12px;align-items:center;background:none;border:0;text-align:left;padding:8px 10px;border-radius:9px;font-size:13px;color:var(--ink2);transition:background .3s var(--ease)}
+.attn button:hover{background:rgba(255,255,255,.03)}
+.attn .who{font:11px var(--mono);color:var(--ink3);min-width:84px}
+.attn .tx{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.attn .go{color:var(--ink3);font-size:11px}
+.hero{margin-top:22px;align-items:start}
+.say-line{margin-top:30px}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -343,7 +368,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 
 <header class="top"><div class="wrap">
   <div class="brand">reelmaker <span>/ control room</span></div>
-  <nav class="nav" id="nav" hidden>
+  <nav class="nav" id="nav" hidden style="display:none!important">
     <a href="#health">Health</a><a href="#ontime">On time</a><a href="#mac">Mac</a><a href="#reports">Reports</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
   </nav>
   <div class="sp"></div>
@@ -376,38 +401,40 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
   <div id="app" hidden>
     <div id="banners"></div>
     <p class="say-line" id="say">Checking the pipeline…</p>
-
     <div id="needs"></div>
+    <section class="row hero">
+      <div class="card skel" id="nextcard"><div class="lbl">Goes public next</div><div class="cd">—</div><div class="ttl">—</div></div>
+      <div class="card skel" id="igcard"><div class="lbl">Next on Instagram</div><div class="cd">—</div><div class="ttl">—</div></div>
+    </section>
+    <div class="drawers">
+    <div class="drawer" data-key="health" id="dr-health">
+      <button class="dh" aria-expanded="false"><span class="dot idle" id="dot-health"></span><span class="dt">Health</span><span class="ds" id="sum-health"></span><span class="chev" aria-hidden="true"></span></button>
+      <div class="db"><div class="dbi"><div class="dpad">
     <section class="row health" id="health">
       <div class="card skel" id="h-tick"><div class="h"><span class="lbl">Pipeline tick</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-mac"><div class="h"><span class="lbl">Mac builder</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-up"><div class="h"><span class="lbl">Uploads</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
       <div class="card skel" id="h-dog"><div class="h"><span class="lbl">Watchdog</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
-    </section>
-
-    <section class="row" id="ontime">
+    </section>    <section class="row" id="ontime">
       <div class="card"><div class="h"><span class="lbl">On time · three layers keep the slots firing</span><span class="meta" id="ntfyhint"></span></div>
         <div class="layers" id="layers"></div></div>
     </section>
-
+      </div></div></div>
+    </div>
+    <div class="drawer" data-key="mac" id="dr-mac">
+      <button class="dh" aria-expanded="false"><span class="dot idle" id="dot-mac"></span><span class="dt">Mac</span><span class="ds" id="sum-mac"></span><span class="chev" aria-hidden="true"></span></button>
+      <div class="db"><div class="dbi"><div class="dpad">
     <section class="row macrow" id="mac">
       <div class="card" id="maccard"><div class="h"><span class="lbl">Can I close my Mac?</span><span class="meta" id="macstats"></span></div><div id="macbody"></div></div>
       <div class="card" id="usecard"><div class="h"><span class="lbl">Where the work runs</span>
         <span class="seg" id="userange"><button aria-pressed="true" data-v="day">Today</button><button aria-pressed="false" data-v="week">7 days</button></span></div><div id="usebody"><p class="empty">Adding up run times…</p></div></div>
     </section>
+      </div></div></div>
+    </div>
+    <div class="drawer" data-key="schedule" id="dr-schedule">
+      <button class="dh" aria-expanded="false"><span class="dot idle" id="dot-schedule"></span><span class="dt">Schedule</span><span class="ds" id="sum-schedule"></span><span class="chev" aria-hidden="true"></span></button>
+      <div class="db"><div class="dbi"><div class="dpad">
 
-    <section class="row" id="reports">
-      <div class="card">
-        <div class="h"><span class="lbl">Reports from the chats</span><span class="meta mono">status/reports/</span></div>
-        <div class="feed" id="feed"></div>
-        <div class="btns" id="feedmore" hidden><button class="btn ghost" id="feedmorebtn">Show more</button></div>
-      </div>
-    </section>
-
-    <section class="row hero">
-      <div class="card skel" id="nextcard"><div class="lbl">Goes public next</div><div class="cd">—</div><div class="ttl">—</div></div>
-      <div class="card skel" id="igcard"><div class="lbl">Next on Instagram</div><div class="cd">—</div><div class="ttl">—</div></div>
-    </section>
     <section class="row">
       <div class="card" id="tlcard">
         <div class="h"><span class="lbl" id="tltitle">Next 48 hours</span>
@@ -415,9 +442,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
         <div class="tl" id="tl"></div>
         <div class="tlfoot"><span class="meta" id="tlfoot"></span><span class="meta mono">India time (IST)</span></div>
       </div>
-    </section>
-
-    <section class="row mid" id="queue">
+    </section>    <section class="row mid" id="queue">
       <div class="card">
         <div class="h"><span class="lbl">Coming up</span><span class="meta">Hold stops a reel before it uploads. Reels already on YouTube are changed in YouTube Studio.</span></div>
         <table class="q" id="qtable"></table>
@@ -445,7 +470,11 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
         <div class="reqs" id="reqs"></div>
       </div>
     </section>
-
+      </div></div></div>
+    </div>
+    <div class="drawer" data-key="production" id="dr-production">
+      <button class="dh" aria-expanded="false"><span class="dot idle" id="dot-production"></span><span class="dt">Production</span><span class="ds" id="sum-production"></span><span class="chev" aria-hidden="true"></span></button>
+      <div class="db"><div class="dbi"><div class="dpad">
     <section class="row" id="production">
       <div class="card">
         <div class="h"><span class="lbl">Production · how reels move</span><span class="meta" id="pace"></span></div>
@@ -453,7 +482,11 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
         <div class="branches" id="branches"></div>
       </div>
     </section>
-
+      </div></div></div>
+    </div>
+    <div class="drawer" data-key="library" id="dr-library">
+      <button class="dh" aria-expanded="false"><span class="dot idle" id="dot-library"></span><span class="dt">Library</span><span class="ds" id="sum-library"></span><span class="chev" aria-hidden="true"></span></button>
+      <div class="db"><div class="dbi"><div class="dpad">
     <section class="row" id="library">
       <div class="card">
         <div class="h"><span class="lbl" id="libtitle">Library</span>
@@ -464,7 +497,21 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
         <div class="btns" id="libmore" hidden><button class="btn ghost" id="libmorebtn">Show all</button></div>
       </div>
     </section>
-
+      </div></div></div>
+    </div>
+    <div class="drawer" data-key="reports" id="dr-reports">
+      <button class="dh" aria-expanded="false"><span class="dot idle" id="dot-reports"></span><span class="dt">Reports</span><span class="ds" id="sum-reports"></span><span class="chev" aria-hidden="true"></span></button>
+      <div class="db"><div class="dbi"><div class="dpad">
+    <section class="row" id="reports">
+      <div class="card">
+        <div class="h"><span class="lbl">Reports from the chats</span><span class="meta mono">status/reports/</span></div>
+        <div class="feed" id="feed"></div>
+        <div class="btns" id="feedmore" hidden><button class="btn ghost" id="feedmorebtn">Show more</button></div>
+      </div>
+    </section>
+      </div></div></div>
+    </div>
+    </div>
     <div class="foot"><span>Reads GitHub every minute while this tab is open. Times are India time.</span><span class="mono">api.github.com only · key stays in this browser</span></div>
   </div>
 </main>
@@ -481,7 +528,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <script>
 "use strict";
 // ---------------------------------------------------------------- config
-const VERSION = "2026.12.11-2";      // bump on every change; the page warns when the repo has a newer one
+const VERSION = "2026.12.11-3";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
 const REFRESH_MS = 60_000;
 const TZ = "Asia/Kolkata";
@@ -784,7 +831,7 @@ function render(){
   document.querySelectorAll(".skel").forEach(x => x.classList.remove("skel"));
   renderBanners(); renderReports(); renderHealth(); renderIG(); renderOnTime(); renderMac(); renderMacPill(); renderUsage(); loadUsage(); loadJobStarts(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
   tickClock();
-  countUps();
+  renderSummaries(); renderAttention();
   requestAnimationFrame(() => setTimeout(() => document.body.classList.add("settled"), 700));
 }
 // Numbers count up to their new value; text that changed since the last refresh flashes once.
@@ -1019,7 +1066,7 @@ function renderIG(){
         h("div",{class:"btns"}, nx.pick.yt ? ext(nx.pick.yt.url, "Watch on YouTube", "btn ghost") : null))));
     if (G.plan[0] && !G.plan[0].pick) c.append(h("div",{class:"meta", style:"margin-top:8px"}, `The ${hm(G.plan[0].at)} slot has nothing ready yet, so this one waits for ${hm(nx.at)}.`));
   }
-  const rest = G.plan.filter(p => p.pick && p !== nx).slice(0, 3);
+  const rest = G.plan.filter(p => p.pick && p !== nx).slice(0, 2);
   const list = h("div",{class:"inline-list"});
   for (const p of rest) { const e = M.byId[p.pick.id] || {title: p.pick.id};
     list.append(h("div",{}, h("span",{class:"w"}, whenLabel(p.at)), h("span",{class:"i"}, p.pick.id), h("span",{class:"n", title: e.title}, e.title), h("span",{class:"v"}, p.pick.vph ? Math.round(p.pick.vph) + "/h" : ""))); }
@@ -1027,7 +1074,7 @@ function renderIG(){
   if (last) { const e = M.byId[last.id] || {title: last.id};
     list.append(h("div",{}, h("span",{class:"w"}, "posted " + ago(last.at)), h("span",{class:"i"}, last.id), h("span",{class:"n", title: e.title}, e.title), ext(last.url, "open ↗", "v"))); }
   if (rest.length || last) c.append(list);
-  c.append(h("div",{class:"meta", style:"margin-top:8px"}, "Forecast: reels qualify " + Math.round(G.delay/HOUR) + " h after YouTube; the best YouTube performer at each slot goes first, so the order can change as views come in."));
+  c.title = "Forecast: reels qualify " + Math.round(G.delay/HOUR) + " h after YouTube; at each slot the best YouTube performer goes first, so the order can change as views come in.";
 }
 
 function renderTimeline(){
@@ -1410,7 +1457,7 @@ function renderMacPill(){
   }
   lastSafe = E.safe;
 }
-$("#macpill").addEventListener("click", () => $("#mac").scrollIntoView({behavior: "smooth"}));
+$("#macpill").addEventListener("click", () => openDrawer("mac", true));
 $("#notifybtn").addEventListener("click", async () => {
   if (notifyArmed) { notifyArmed = false; renderMacPill(); return; }
   try { const p = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
@@ -1472,8 +1519,75 @@ $("#userange").addEventListener("click", e => {
   $("#userange").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === bt))); renderUsage();
 });
 
+// ---------------------------------------------------------------- drawers: what matters now, details on demand
+const OPEN_KEY = "rm.open";
+let openSet = new Set((() => { try { return JSON.parse(store.get(OPEN_KEY) || "[]"); } catch { return []; } })());
+function openDrawer(key, scroll){
+  const d = $("#dr-" + key); if (!d) return;
+  d.classList.add("open"); $(".dh", d).setAttribute("aria-expanded", "true"); openSet.add(key); store.set(OPEN_KEY, JSON.stringify([...openSet]));
+  if (scroll) setTimeout(() => d.scrollIntoView({behavior: REDUCED ? "auto" : "smooth", block: "start"}), 60);
+}
+function closeDrawer(key){
+  const d = $("#dr-" + key); if (!d) return;
+  d.classList.remove("open"); $(".dh", d).setAttribute("aria-expanded", "false"); openSet.delete(key); store.set(OPEN_KEY, JSON.stringify([...openSet]));
+}
+document.querySelectorAll(".drawer").forEach(d => {
+  const key = d.dataset.key;
+  if (openSet.has(key)) { d.classList.add("open"); $(".dh", d).setAttribute("aria-expanded", "true"); }
+  $(".dh", d).addEventListener("click", () => d.classList.contains("open") ? closeDrawer(key) : openDrawer(key));
+});
+function setSum(key, level, text){
+  const el = $("#sum-" + key), dot = $("#dot-" + key); if (!el) return;
+  el.className = "ds" + (level === "bad" ? " bad" : level === "warn" ? " warn" : ""); el.textContent = text; el.title = text;
+  dot.className = "dot " + (level || "idle");
+}
+const worst = ls => ls.includes("bad") ? "bad" : ls.includes("warn") ? "warn" : ls.includes("ok") ? "ok" : "idle";
+function renderSummaries(){
+  if (!H) return;
+  // Health + on time
+  const hl = [H.tick, H.mac, H.up, H.dog];
+  const ot = $("#layers") ? [...document.querySelectorAll("#layers .layer")].map(x => x.classList.contains("bad") ? "bad" : x.classList.contains("warn") ? "warn" : "ok") : [];
+  const lv = worst([...hl.map(x => x.level), ...ot]);
+  const bad = [["Tick", H.tick], ["Mac", H.mac], ["Uploads", H.up], ["Watchdog", H.dog]].filter(([, x]) => x.level === "bad" || x.level === "warn");
+  setSum("health", lv, bad.length ? bad.map(([n, x]) => n + ": " + x.st).join(" · ") : `All good · tick ${String(H.tick.v)} · ${H.up.v.toLowerCase()} uploaded${ot.length ? " · on-time layers healthy" : ""}`);
+  // Mac
+  const E = macEstimate();
+  setSum("mac", E && !E.safe ? "warn" : "ok", !E ? "Can't see the builds" : E.safe ? (E.cloud ? "Builds run on GitHub; the Mac isn't needed" : "Safe to close" + (E.queued ? ` · ${E.queued} waiting` : "")) :
+    `Building ${E.names[0].slice(0, 40)} · safe at ${E.end ? hm(E.end) : "—"}`);
+  // Schedule
+  const n = M.scheduled.length, last = n ? M.scheduled[n-1].publishAt : null;
+  setSum("schedule", n < (Number(D.cfg.buffer_min) || 0) ? "warn" : "ok",
+    (n ? `${n} on YouTube through ${whenMid(last)}` : "Nothing scheduled") + ` · ${M.slots.length} a day` + (M.ready.length ? ` · ${M.ready.length} ready` : "") + (M.heldList.length ? ` · ${M.heldList.length} held` : "") + (D.cfg.paused ? " · uploads paused" : ""));
+  // Production
+  const fl = [...document.querySelectorAll("#flow .col")].map(c => [$(".t", c).textContent.split(" ·")[0], $(".n", c).textContent]);
+  setSum("production", "idle", fl.filter(([, v]) => v !== "0").map(([k, v]) => `${k.replace("Building on the Mac", "Building").replace("Scheduled on YouTube", "Scheduled")} ${v}`).join(" · ") || "Nothing in the pipeline");
+  // Library
+  const st = D.stats, views = st && st.has && st.has.video_stats && Array.isArray(st.videos) ? st.videos.reduce((a, v) => a + (Number(v.viewCount) || 0), 0) : null;
+  setSum("library", "idle", `${M.posted.length} posted` + (views != null ? ` · ${fmtN(views)} views` : "") + (M.ig && M.ig.posted && M.ig.posted.length ? ` · ${M.ig.posted.length} on Instagram` : ""));
+  // Reports
+  const r0_ = (D.reports || [])[0];
+  setSum("reports", "idle", r0_ ? `${r0_.chat}, ${ago(r0_.t)}: ${r0_.text.replace(/\*\*/g, "")}` : "No reports yet");
+}
+// The short list of things that need you now; each line opens the right section.
+function renderAttention(){
+  const nb = $("#needs"), items = [];
+  const add = (who, level, text, key, title) => items.push({who, level, text, key, title});
+  if (H) for (const [n, x, k] of [["tick", H.tick, "health"], ["mac", H.mac, "health"], ["uploads", H.up, "health"], ["watchdog", H.dog, "health"]])
+    if (x.level === "bad") add(n, "bad", x.v + (typeof x.sub === "string" ? " · " + x.sub : ""), k);
+  document.querySelectorAll("#layers .layer.bad").forEach(l => add("on time", "bad", $(".t", l).textContent.trim() + " · " + $(".s", l).textContent.trim(), "health"));
+  const igc = $("#igcard"); if (igc && igc.classList.contains("bad")) add("instagram", "bad", ($(".banner", igc) || {}).textContent || "Instagram problem", null);
+  for (const r of NEEDS) add(r.chat, "warn", r.text.replace(/\*\*NEEDS OWNER\*\*:?\s*|NEEDS OWNER:?\s*/i, "").replace(/\*\*/g, ""), "reports", r.text.replace(/\*\*/g, ""));
+  nb.replaceChildren();
+  if (!items.length) return;
+  const more = items.length - 4;
+  nb.append(h("div",{class:"attn"}, ...items.slice(0, 4).map(it => {
+    const b = h("button",{title: it.title || it.text}, h("span",{class:"dot " + it.level}), h("span",{class:"who"}, it.who), h("span",{class:"tx"}, it.text), it.key ? h("span",{class:"go"}, "details →") : null);
+    b.addEventListener("click", () => it.key ? openDrawer(it.key, true) : igc && igc.scrollIntoView({behavior: "smooth", block: "center"}));
+    return b; }), more > 0 ? (() => { const b = h("button",{}, h("span",{class:"dot idle"}), h("span",{class:"who"}, ""), h("span",{class:"tx"}, `${more} more in Reports`), h("span",{class:"go"}, "details →")); b.addEventListener("click", () => openDrawer("reports", true)); return b; })() : null));
+}
+
 // ---------------------------------------------------------------- reports
-let feedAll = false;
+let feedAll = false, NEEDS = [];
 function richText(t){            // **bold** only; everything else stays plain text
   return String(t).split(/(\*\*[^*]+\*\*)/).map(p => /^\*\*[^*]+\*\*$/.test(p) ? h("b",{}, p.slice(2,-2)) : p);
 }
@@ -1481,10 +1595,7 @@ function renderReports(){
   const reps = D.reports || [], feed = $("#feed"); feed.replaceChildren();
   // owner actions: NEEDS OWNER lines from the last 48 h, at the top of the page
   // newest NEEDS OWNER line per chat from the last 48 h (a later line from the same chat supersedes it)
-  const seen = new Set(), needs = reps.filter(r => r.need && now() - r.t < 2*DAY && !seen.has(r.chat) && seen.add(r.chat)).slice(0, 4), nb = $("#needs"); nb.replaceChildren();
-  if (needs.length) nb.append(h("div",{class:"needs enter"}, h("div",{class:"lbl"}, "Needs you · from the chats"),
-    ...needs.map(r => h("div",{class:"r"}, h("span",{class:"who"}, r.chat), h("span",{class:"tx", title: r.text.replace(/\*\*/g, "")}, ...richText(r.text.replace(/\*\*NEEDS OWNER\*\*:?\s*|NEEDS OWNER:?\s*/i, ""))), h("span",{class:"when"}, ago(r.t)))),
-    h("div",{class:"meta", style:"margin-top:6px"}, "Hover a line for the full text; the Reports card below has everything.")));
+  const seen = new Set(); NEEDS = reps.filter(r => r.need && now() - r.t < 2*DAY && !seen.has(r.chat) && seen.add(r.chat)).slice(0, 4);
   if (!reps.length) { feed.append(h("p",{class:"empty"}, "No reports yet. Each chat adds lines to status/reports/<chat>.md.")); $("#feedmore").hidden = true; return; }
   const show = feedAll ? reps.slice(0, 60) : reps.slice(0, 8);
   for (const r of show) feed.append(h("div",{class:"r" + (r.need ? " need" : "")}, h("span",{class:"when"}, whenLabel(r.t)), h("span",{class:"who", title:r.chat}, r.chat), h("span",{class:"txt", title:r.text.replace(/\*\*/g,"")}, ...richText(r.text))));

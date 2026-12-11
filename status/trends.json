@@ -1,11 +1,9 @@
 {
- "at": "2026-12-11T04:23:43Z",
+ "at": "2026-12-11T11:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Don McLean",
-  "world:Eamonn Holmes",
   "world:Eetha"
  ],
  "topics": [
@@ -37,46 +35,6 @@
    ]
   },
   {
-   "topic": "world:Don McLean",
-   "name": "Don McLean",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "American musician (1945–2026)",
-     "source": "wikitop",
-     "topic": "world:Don McLean",
-     "article": "Don_McLean",
-     "project": null,
-     "rank": 6,
-     "views": 192046,
-     "ratio": 189.6,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Eamonn Holmes",
-   "name": "Eamonn Holmes",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Northern Irish television presenter (1959–2026)",
-     "source": "wikitop",
-     "topic": "world:Eamonn Holmes",
-     "article": "Eamonn_Holmes",
-     "project": null,
-     "rank": 4,
-     "views": 490657,
-     "ratio": 1165.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
    "topic": "world:Eetha",
    "name": "Eetha",
    "state": "hot",
@@ -97,30 +55,99 @@
    ]
   },
   {
-   "topic": "christmas-history",
-   "name": "Christmas history",
+   "topic": "amundsen-115",
+   "name": "Amundsen reaches the South Pole (115 years)",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
+    {
+     "source": "calendar",
+     "topic": "amundsen-115",
+     "name": "Amundsen reaches the South Pole (115 years)",
+     "date": "2026-12-14",
+     "post_on": "2026-12-14",
+     "days_left": 3,
+     "peak_last_year": 2027,
+     "kind": "anniversary",
+     "angle": "how he won with dogs and Inuit skills while Scott's ponies failed (no tragedy focus)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "arudra",
+     "name": "Arudra Darshan (Chidambaram)",
+     "date": "2026-12-24",
+     "post_on": "2026-12-23",
+     "days_left": 12,
+     "peak_last_year": 5291,
+     "kind": "festival",
+     "angle": "Nataraja at Chidambaram and the CERN statue",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 45,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 13,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "deferred",
+     "level": "watch"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You (Magical Christmas Mix)",
+     "level": "rising"
+    },
     {
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
      "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Rockin' Around The Christmas Tree",
      "level": "rising"
     },
     {
@@ -161,28 +188,310 @@
    ]
   },
   {
-   "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
-   "name": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
+   "topic": "dongzhi",
+   "name": "Dongzhi (Chinese winter solstice festival)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "dongzhi",
+     "name": "Dongzhi (Chinese winter solstice festival)",
+     "date": "2026-12-22",
+     "post_on": "2026-12-21",
+     "days_left": 10,
+     "peak_last_year": 20819,
+     "kind": "festival",
+     "angle": "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)",
+     "status": "stored",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "earthrise",
+   "name": "Apollo 8 'Earthrise' photo (Dec 24, 1968)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "earthrise",
+     "name": "Apollo 8 'Earthrise' photo (Dec 24, 1968)",
+     "date": "2026-12-24",
+     "post_on": "2026-12-24",
+     "days_left": 13,
+     "peak_last_year": 1407,
+     "kind": "anniversary",
+     "angle": "the photo taken by accident on the fourth orbit",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "geminids",
+   "name": "Geminid meteor shower peak",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "geminids",
+     "name": "Geminid meteor shower peak",
+     "date": "2026-12-14",
+     "post_on": "2026-12-13",
+     "days_left": 2,
+     "peak_last_year": 8810,
+     "kind": "astronomy",
+     "angle": "the only big shower that comes from an asteroid (3200 Phaethon), not a comet",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "guru-gobind-singh",
+   "name": "Guru Gobind Singh Prakash Purab",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "guru-gobind-singh",
+     "name": "Guru Gobind Singh Prakash Purab",
+     "date": "2027-01-15",
+     "post_on": "2027-01-15",
+     "days_left": 35,
+     "peak_last_year": 14171,
+     "kind": "festival",
+     "angle": "Takht Sri Patna Sahib, his birthplace",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "iphone-20",
+   "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "iphone-20",
+     "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
+     "date": "2027-01-09",
+     "post_on": "2027-01-09",
+     "days_left": 29,
+     "peak_last_year": 7258,
+     "kind": "anniversary",
+     "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "lohri",
+   "name": "Lohri",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "lohri",
+     "name": "Lohri",
+     "date": "2027-01-14",
+     "post_on": "2027-01-13",
+     "days_left": 33,
+     "peak_last_year": 51335,
+     "kind": "festival",
+     "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
+     "status": "stored",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "new-year",
+   "name": "New Year's Day",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "new-year",
+     "name": "New Year's Day",
+     "date": "2027-01-01",
+     "post_on": "2026-12-31",
+     "days_left": 20,
+     "peak_last_year": 225008,
+     "kind": "festival",
+     "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
+     "status": "stored",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
+   "name": "'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "livescience",
+     "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
+     "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
+     "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
+     "hours": 1,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Early Pallava-era Vishnu bas-relief found near Villupuram",
+   "name": "Early Pallava-era Vishnu bas-relief found near Villupuram",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
-     "title": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort complex",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/asi-undertakes-restoration-of-sculpture-yard-parapet-wall-at-vellore-fort-complex/article71800063.ece]]>",
-     "hours": 4,
+     "topic": "niche:Early Pallava-era Vishnu bas-relief found near Villupuram",
+     "title": "Early Pallava-era Vishnu bas-relief found near Villupuram",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/early-pallava-era-vishnu-bas-relief-found-near-villupuram/article71802870.ece]]>",
+     "hours": -5,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "solstice",
-   "name": "Winter solstice and sun-aligned monuments",
+   "topic": "orthodox-christmas",
+   "name": "Orthodox Christmas / Ethiopian Genna",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
+    {
+     "source": "calendar",
+     "topic": "orthodox-christmas",
+     "name": "Orthodox Christmas / Ethiopian Genna",
+     "date": "2027-01-07",
+     "post_on": "2027-01-06",
+     "days_left": 26,
+     "peak_last_year": 856,
+     "kind": "festival",
+     "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "perihelion",
+   "name": "Earth at perihelion (closest to the Sun)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "perihelion",
+     "name": "Earth at perihelion (closest to the Sun)",
+     "date": "2027-01-03",
+     "post_on": "2027-01-03",
+     "days_left": 23,
+     "peak_last_year": 154,
+     "kind": "astronomy",
+     "angle": "Earth is closest to the Sun in the middle of northern winter",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "quadrantids",
+   "name": "Quadrantid meteor shower peak",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "quadrantids",
+     "name": "Quadrantid meteor shower peak",
+     "date": "2027-01-03",
+     "post_on": "2027-01-03",
+     "days_left": 23,
+     "peak_last_year": 1453,
+     "kind": "astronomy",
+     "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "republic-day",
+   "name": "Republic Day (India)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "republic-day",
+     "name": "Republic Day (India)",
+     "date": "2027-01-26",
+     "post_on": "2027-01-25",
+     "days_left": 45,
+     "peak_last_year": 315731,
+     "kind": "anniversary",
+     "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "sankranti",
+   "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "sankranti",
+     "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
+     "date": "2027-01-15",
+     "post_on": "2027-01-14",
+     "days_left": 34,
+     "peak_last_year": 110609,
+     "kind": "festival",
+     "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
+     "status": "stored",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "solstice",
+   "name": "Winter solstice",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "solstice",
+     "name": "Winter solstice",
+     "date": "2026-12-21",
+     "post_on": "2026-12-19",
+     "days_left": 8,
+     "peak_last_year": 72271,
+     "kind": "astronomy",
+     "angle": "sun-aligned monuments batch 0046-0049",
+     "status": "done",
+     "level": "watch"
+    },
     {
      "source": "wiki",
      "topic": "solstice",
@@ -193,6 +502,132 @@
      "level": "rising"
     }
    ]
+  },
+  {
+   "topic": "thaipusam",
+   "name": "Thaipusam (Batu Caves, Palani)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "thaipusam",
+     "name": "Thaipusam (Batu Caves, Palani)",
+     "date": "2027-01-22",
+     "post_on": "2027-01-21",
+     "days_left": 41,
+     "peak_last_year": 32708,
+     "kind": "festival",
+     "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 6,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vivekananda",
+   "name": "Swami Vivekananda's birthday (National Youth Day)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vivekananda",
+     "name": "Swami Vivekananda's birthday (National Youth Day)",
+     "date": "2027-01-12",
+     "post_on": "2027-01-12",
+     "days_left": 32,
+     "peak_last_year": 49962,
+     "kind": "anniversary",
+     "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
+     "status": "stored",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "wikipedia-26",
+   "name": "Wikipedia launched (Jan 15, 2001)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "wikipedia-26",
+     "name": "Wikipedia launched (Jan 15, 2001)",
+     "date": "2027-01-15",
+     "post_on": "2027-01-15",
+     "days_left": 35,
+     "peak_last_year": 44367,
+     "kind": "anniversary",
+     "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "wright-flight",
+   "name": "Wright brothers' first flight (Dec 17, 1903)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "wright-flight",
+     "name": "Wright brothers' first flight (Dec 17, 1903)",
+     "date": "2026-12-17",
+     "post_on": "2026-12-17",
+     "days_left": 6,
+     "peak_last_year": 7469,
+     "kind": "anniversary",
+     "angle": "12 seconds, shorter than a Boeing 747's wingspan; or older flying myths (Pushpaka vimana, labelled legend)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "yalda",
+   "name": "Yalda Night (Iran)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "yalda",
+     "name": "Yalda Night (Iran)",
+     "date": "2026-12-21",
+     "post_on": "2026-12-21",
+     "days_left": 10,
+     "peak_last_year": 28159,
+     "kind": "festival",
+     "angle": "Persian longest-night poetry night; ties to our solstice batch",
+     "status": "stored",
+     "level": "watch"
+    }
+   ]
   }
  ],
  "patterns": [],
@@ -200,58 +635,53 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-10T09:39:47Z",
+   "fetched": "2026-12-11T11:23:45Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
+    {
+     "name": "December Magic",
+     "by": "Peaceful Reveries",
+     "n": 231
+    },
     {
      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
      "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
      "n": 48
     },
     {
-     "name": "December Magic",
-     "by": "Peaceful Reveries",
-     "n": 37
-    },
-    {
-     "name": "Dilruba Dilnasheen",
-     "by": "Rito Riba, Siddhant kaushal",
-     "n": 36
-    },
-    {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
-     "n": 34
-    },
-    {
-     "name": "Body Language",
-     "by": "Just4U",
-     "n": 31
-    },
-    {
-     "name": "Christmas Vibes",
-     "by": "AndrisMusic",
-     "n": 30
-    },
-    {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
-     "n": 29
-    },
-    {
      "name": "Love is Blind (feat. Jung Kook of BTS)",
      "by": "CODE KUNST, Jung Kook",
-     "n": 29
-    },
-    {
-     "name": "Twinkling Lights (Reimagined)",
-     "by": "Auni",
-     "n": 29
+     "n": 35
     },
     {
      "name": "Boom Clap",
      "by": "Charli xcx",
+     "n": 32
+    },
+    {
+     "name": "Dilruba Dilnasheen",
+     "by": "Rito Riba, Siddhant kaushal",
+     "n": 29
+    },
+    {
+     "name": "Snowman",
+     "by": "Sia",
      "n": 28
+    },
+    {
+     "name": "BbY WOW",
+     "by": "KAROL G, Judeline, rusowsky",
+     "n": 26
+    },
+    {
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
+     "n": 25
+    },
+    {
+     "name": "Aeroplane (From \"Think Indie\")",
+     "by": "Paal Dabba",
+     "n": 25
     },
     {
      "name": "Saxophone Getting Louder",
@@ -259,29 +689,34 @@
      "n": 25
     },
     {
+     "name": "Twinkling Lights (Reimagined)",
+     "by": "Auni",
+     "n": 24
+    },
+    {
+     "name": "All I Want For Christmas Is You (Magical Christmas Mix)",
+     "by": "Mariah Carey",
+     "n": 24
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 23
+    },
+    {
      "name": "I Know What You Want x Madison Calley",
      "by": "madisoncalley",
-     "n": 25
-    },
-    {
-     "name": "BbY WOW",
-     "by": "KAROL G, Judeline, rusowsky",
-     "n": 25
-    },
-    {
-     "name": "Rockin' Around The Christmas Tree",
-     "by": "Brenda Lee",
-     "n": 24
+     "n": 23
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 24
+     "n": 23
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-10T09:39:47Z",
+   "fetched": "2026-12-11T11:23:45Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -299,19 +734,19 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-10T09:39:47Z",
+   "fetched": "2026-12-11T11:23:45Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
-     "name": "Huss huss huss"
+     "name": "The House from Home Alone"
     },
     {
-     "name": "My Moon My Man by Feist (FINNEAS cover)"
+     "name": "Santa Baby by Gwen Stefani"
     }
    ]
   },
   "metricool": {
-   "fetched": "2026-12-10T09:39:47Z",
+   "fetched": "2026-12-11T11:23:45Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -357,7 +792,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-10T09:39:47Z",
+   "fetched": "2026-12-11T11:23:45Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -402,41 +837,22 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-10T09:39:47Z",
+   "fetched": "2026-12-11T11:23:45Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
+    {
+     "name": "#BingeRewind: The streaming trends that defined 2026",
+     "date": "Fri, 11 Dec 2026",
+     "url": "https://www.socialketchup.in/binge/streaming-entertainment-12880823"
+    },
     {
      "name": "Looking back at everything 2026 brought your way? Try these recap trends",
      "date": "Mon, 07 Dec 2026",
      "url": "https://www.socialketchup.in/creators/trends-to-try-for-2026-recap-12872569"
-    },
-    {
-     "name": "From Audio Twins to viral audios and transitions, these conversations took over social media this week",
-     "date": "Fri, 04 Dec 2026",
-     "url": "https://www.socialketchup.in/whats-trending/trend-roundup-041226-12865610"
-    },
-    {
-     "name": "#CreatorRewind: Viral conversations of 2026 that had the internet glued to their phones",
-     "date": "Thu, 03 Dec 2026",
-     "url": "https://www.socialketchup.in/creators/creator-rewind/viral-conversations-of-2026-12860368"
     }
    ]
   },
   "_consensus": [
-   {
-    "name": "last christmas",
-    "sources": [
-     "metricool",
-     "virlo"
-    ]
-   },
-   {
-    "name": "christmas vibes",
-    "sources": [
-     "metricool",
-     "virlo"
-    ]
-   },
    {
     "name": "all i want for christmas is you",
     "sources": [
@@ -445,10 +861,10 @@
     ]
    },
    {
-    "name": "my moon my man",
+    "name": "last christmas",
     "sources": [
      "metricool",
-     "socialbee"
+     "virlo"
     ]
    }
   ]

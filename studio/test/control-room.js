@@ -81,7 +81,8 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
   return res;
 }
 const shot = async (page, file, sel) => { await page.waitForTimeout(700); if (sel) await page.locator(sel).first().screenshot({path: path.join(OUT, file)}); else await page.screenshot({path: path.join(OUT, file)}); console.log("  shot", file); };
-const ready = page => page.waitForSelector("#h-tick:not(.skel)", {timeout: 15000});
+const openAll = async page => { await page.evaluate(() => document.querySelectorAll(".drawer").forEach(d => d.classList.add("open"))); await page.waitForTimeout(650); };
+const ready = async (page, open = true) => { await page.waitForSelector("#h-tick:not(.skel)", {timeout: 15000}); if (open) await openAll(page); };
 let failures = 0;
 const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if (!ok) failures++; };
 
@@ -100,7 +101,10 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
 
   console.log("1. now, real data");
   let s = await scenario(browser, "now");
-  await ready(s.page); await shot(s.page, "01-now-overview.png"); await s.page.screenshot({path: path.join(OUT, "01-now-full.png"), fullPage: true});
+  await ready(s.page, false); await shot(s.page, "00-now-calm.png"); await s.page.screenshot({path: path.join(OUT, "00-now-calm-full.png"), fullPage: true});
+  await s.page.click("#dr-mac .dh"); await s.page.waitForTimeout(700); await shot(s.page, "00-drawer-open.png");
+  check(await s.page.locator("#dr-mac.open").count() === 1, "a section opens on click");
+  await openAll(s.page); await shot(s.page, "01-now-overview.png"); await s.page.screenshot({path: path.join(OUT, "01-now-full.png"), fullPage: true});
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 

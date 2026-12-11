@@ -132,3 +132,14 @@ def test_calendar_file_is_valid():
         d, p = trends._d(e["date"]), trends._d(e.get("post_on") or e["date"])
         assert 0 <= (d - p).days <= 3, e["id"]   # post the day before or the day itself (a few days for weekends)
         assert e.get("status", "idea") in {"idea", "stored", "yes", "done", "deferred", "no"}
+
+
+def test_recent_death_in_description_is_dropped():
+    from datetime import date
+    from reelmaker import trends
+    d = date(2026, 12, 11)
+    assert trends.recently_died("American musician (1945–2026)", d)
+    assert trends.recently_died("Northern Irish television presenter (1959-2025)", d)
+    assert not trends.recently_died("Roman emperor (63 BC–14 AD)", d)
+    assert not trends.recently_died("English naturalist (1809–1882)", d)
+    assert not trends.recently_died("2026 Indian film by Laxman Utekar", d)

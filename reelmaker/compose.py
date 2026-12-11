@@ -113,6 +113,89 @@ def word_time(shot: dict, target: str, default: float) -> float:
     return default
 
 
+def then_now_html(vid, vs, dur, at, v, imgs):
+    """Then vs now, "spot what changed" (breakout study, owner OK Dec 11): the real old photo, aged;
+    a divider wipes to today's photo; rings land on what changed; it wipes back, so it loops.
+    Keys: then_now: [old, new], labels: ["1890s", "TODAY"], swap_at: WORD, back_at: WORD,
+    marks: [{x, y, label, at}] (screen fractions, 0-1). Line the two photos up in the scout."""
+    old, new = v["then_now"]
+    lo, ln = (v.get("labels") or ["THEN", "NOW"])[:2]
+    t_swap = at(v["swap_at"], vs + dur * 0.3) - 0.1 if v.get("swap_at") else vs + min(2.0, dur * 0.3)
+    t_back = at(v["back_at"], vs + dur - 0.9) - 0.1 if v.get("back_at") else vs + dur - 0.9
+    marks = v.get("marks", [])
+    mark_t = [at(m["at"], t_swap + 1.1 + 0.6 * k) - 0.1 if m.get("at") else t_swap + 1.1 + 0.6 * k for k, m in enumerate(marks)]
+    if mark_t:                                           # the rings get >= 1.4 s before the wipe back
+        t_back = max(t_back, max(mark_t) + 1.4)
+    do_back = t_swap + 1.2 < t_back < vs + dur - 0.3
+    L = [f'<div class="tn" id="{vid}tn">'
+         f'<div class="tn-img old"><div class="bg" id="{vid}to" style="background-image:url({imgs[old]})"></div><i class="tn-grain"></i><i class="tn-vig"></i></div>'
+         f'<div class="tn-win" id="{vid}tw"><div class="tn-img new" id="{vid}ti"><div class="bg" id="{vid}tb" style="background-image:url({imgs[new]})"></div></div></div>'
+         f'<div class="tn-bar" id="{vid}bar"><i></i></div>'
+         f'<div class="tn-lab old" id="{vid}lo">THEN<b>{html.escape(str(lo))}</b></div>'
+         f'<div class="tn-lab new" id="{vid}ln">NOW<b>{html.escape(str(ln))}</b></div>'
+         + "".join(f'<div class="tn-mark" id="{vid}m{k}" style="left:{m["x"] * 1080 - 90:.0f}px;top:{m["y"] * 1920 - 90:.0f}px">'
+                   f'<i></i><span>{html.escape(m.get("label", ""))}</span></div>' for k, m in enumerate(marks))
+         + '</div>']
+    J = [f'tl.fromTo("#{vid}to",{{scale:1.04}},{{scale:1.1,duration:{dur:.3f},ease:"none"}},{vs:.3f});',
+         f'tl.fromTo("#{vid}tb",{{scale:1.04}},{{scale:1.1,duration:{dur:.3f},ease:"none"}},{vs:.3f});',
+         f'tl.fromTo("#{vid}lo",{{opacity:0,x:-30}},{{opacity:1,x:0,duration:0.4,ease:"power3.out"}},{vs + 0.2:.3f});',
+         f'tl.fromTo("#{vid}tn .tn-grain",{{x:0,y:0}},{{keyframes:{{x:[0,-20,14,-8,18,0],y:[0,12,-16,8,-6,0]}},duration:0.6,repeat:{int(dur / 0.6) + 1},ease:"steps(1)"}},{vs:.3f});',
+         # wipe in: window slides from the right, the image inside counter-slides so it stays put
+         f'tl.fromTo("#{vid}tw",{{xPercent:100}},{{xPercent:0,duration:0.9,ease:"power3.inOut"}},{t_swap:.3f});',
+         f'tl.fromTo("#{vid}ti",{{xPercent:-100}},{{xPercent:0,duration:0.9,ease:"power3.inOut"}},{t_swap:.3f});',
+         f'tl.fromTo("#{vid}bar",{{xPercent:100,opacity:1}},{{xPercent:0,duration:0.9,ease:"power3.inOut"}},{t_swap:.3f});',
+         f'tl.to("#{vid}bar",{{opacity:0,duration:0.2}},{t_swap + 0.9:.3f});',
+         f'tl.to("#{vid}lo",{{opacity:0,duration:0.25}},{t_swap + 0.2:.3f});',
+         f'tl.fromTo("#{vid}ln",{{opacity:0,x:30}},{{opacity:1,x:0,duration:0.4,ease:"power3.out"}},{t_swap + 0.7:.3f});']
+    for k, m in enumerate(marks):
+        tm = mark_t[k]
+        J += [f'tl.fromTo("#{vid}m{k} i",{{opacity:0,scale:2.2}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"}},{tm:.3f});',
+              f'tl.fromTo("#{vid}m{k} span",{{opacity:0,y:12}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{tm + 0.2:.3f});',
+              f'tl.to("#{vid}m{k} i",{{keyframes:{{scale:[1,1.12,1]}},duration:0.6,repeat:1,ease:"sine.inOut"}},{tm + 0.5:.3f});',
+              (f'tl.to("#{vid}m{k}",{{opacity:0,duration:0.2}},{t_back - 0.1:.3f});' if do_back else "")]
+    if do_back:                    # wipe back to the old photo: the loop
+        J += [f'tl.to("#{vid}tw",{{xPercent:100,duration:0.8,ease:"power3.inOut"}},{t_back:.3f});',
+              f'tl.to("#{vid}ti",{{xPercent:-100,duration:0.8,ease:"power3.inOut"}},{t_back:.3f});',
+              f'tl.fromTo("#{vid}bar",{{xPercent:0,opacity:1}},{{xPercent:100,duration:0.8,ease:"power3.inOut",immediateRender:false}},{t_back:.3f});',
+              f'tl.to("#{vid}ln",{{opacity:0,duration:0.2}},{t_back:.3f});',
+              f'tl.to("#{vid}lo",{{opacity:1,duration:0.3}},{t_back + 0.5:.3f});']
+    return L, J
+
+
+STAMPS = {"fact": ("FACT", "#3DDC84"), "tradition": ("TRADITION", "#E9B44C"), "contested": ("CONTESTED?", "#E8322B"),
+          "legend": ("LEGEND", "#B98CFF"), "estimate": ("≈ ESTIMATE", "#6FC3FF")}
+
+
+def truth_stamp(sid, s0, d, at, st):
+    """A rubber stamp for the claim's status (breakout study #9, owner OK Dec 11): it slams in on a word.
+    st: "tradition" or {kind, at, text?, x?, y?}."""
+    st = {"kind": st} if isinstance(st, str) else st
+    if st.get("kind") == "off":
+        return [], []
+    text, col = STAMPS[st.get("kind", "fact")]
+    text = st.get("text", text)
+    x, y = st.get("x", 0.66), st.get("y", 0.64)
+    t = at(st["at"], s0 + 0.6) - 0.05 if st.get("at") else s0 + min(0.8, d * 0.3)
+    L = [f'<div class="tstamp" id="{sid}" style="left:{x * 1080 - 230:.0f}px;top:{y * 1920 - 70:.0f}px;--c:{col}">'
+         f'<span>{html.escape(text)}</span></div>']
+    J = [f'tl.fromTo("#{sid}",{{opacity:0,scale:2.6,rotation:-2}},{{opacity:1,scale:1,rotation:-9,duration:0.22,ease:"power4.in"}},{t:.3f});',
+         f'tl.to("#{sid}",{{keyframes:{{x:[0,6,-4,2,0],y:[0,-3,3,0,0]}},duration:0.35,ease:"power2.out"}},{t + 0.22:.3f});']
+    return L, J
+
+
+def auto_stamp(ep, sh):
+    """Default (`stamps: auto`): a stamp on shots whose claims include a non-fact status
+    (the weakest wins: contested > tradition > estimate)."""
+    if ep.get("stamps", "auto") != "auto" or sh.get("stamp") is not None:   # default auto (owner OK Dec 11); `stamps: off`
+        return sh.get("stamp") or None
+    status = {c["id"]: c["status"] for c in ep.get("claims", [])}
+    have = {status.get(c) for c in sh.get("claims", [])}
+    for k in ("contested", "tradition", "estimate"):
+        if k in have:
+            return k
+    return None
+
+
 def visuals_html(sid, i, sh, s0, s1, at, imgs):
     """A visual for every sentence (owner, Dec 11; docs/19-editing.md). `visuals:` is a list of
     {at: WORD (omit for the shot start), image: key | split: [top, bottom] | piece: scene name,
@@ -151,6 +234,12 @@ def visuals_html(sid, i, sh, s0, s1, at, imgs):
             inner += L; js += J
         if v.get("grade") == "firelight":
             L, J = SCENES["firelight"](vid + "f", vs, dur, at, v)
+            inner += L; js += J
+        if v.get("then_now"):
+            L, J = then_now_html(vid, vs, dur, at, v, imgs)
+            inner += L; js += J
+        if v.get("stamp"):
+            L, J = truth_stamp(vid + "st", vs, dur, at, v["stamp"])
             inner += L; js += J
         if v.get("tag"):
             inner.append(f'<div class="illus" id="{vid}tg">{html.escape(v["tag"])}</div>')
@@ -330,7 +419,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
     names = {s["image"] for s in ep["shots"] if s.get("image")}
     for s_ in ep["shots"]:
         for v in s_.get("visuals", []):
-            names |= ({v["image"]} if v.get("image") else set()) | set(v.get("split", []))
+            names |= ({v["image"]} if v.get("image") else set()) | set(v.get("split", [])) | set(v.get("then_now", []))
     imgs = prep_images(work, hf, names, draft, imeta)
     v2 = edit.enabled(ep)
     eplan = edit.plan(ep, tl) if v2 else None
@@ -550,6 +639,10 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             layers += L; js += J
         if sh.get("tag"):
             layers.append(f'<div class="illus">{html.escape(sh["tag"])}</div>')
+        stp = auto_stamp(ep, sh)
+        if stp:
+            L, J = truth_stamp(f"{sid}tst", s0, d, at, stp)
+            layers += L; js += J
 
         # jump-zoom on every other caption page: a "cut" feel without new footage
         if not v2 and sh.get("image") and tpl in ("photo", "evidence", "end_question", "carve_reveal", "place_title"):

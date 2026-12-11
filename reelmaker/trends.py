@@ -186,6 +186,12 @@ def describe(article: str, project: str = "en.wikipedia") -> str:
         return ""
 
 
+def recently_died(desc: str, today: date) -> bool:
+    """'American musician (1945–2026)': a life span ending this year or last means a death is the news."""
+    m = re.search(r"\(\s*(?:c\.\s*)?\d{3,4}\s*[–-]\s*(\d{4})\s*\)", desc)
+    return bool(m) and int(m.group(1)) >= today.year - 1
+
+
 def world_signals(source: str, cands: list[dict], today: date, cfg: dict | None = None) -> list[dict]:
     """Big non-niche pages that are spiking (checked one by one, at most WORLD_CHECKS). Pages whose description
     is political, military or criminal are dropped (owner rules)."""
@@ -195,7 +201,7 @@ def world_signals(source: str, cands: list[dict], today: date, cfg: dict | None 
         sp = spike(a["article"], today, a.get("project") or "en.wikipedia")
         if sp and sp[1] >= WORLD_SPIKE:
             desc = describe(a["article"], a.get("project") or "en.wikipedia")
-            if any(has(desc, k) for k in bad):
+            if any(has(desc, k) for k in bad) or recently_died(desc, today):
                 continue
             out.append({"description": desc, "source": source, "topic": "world:" + a["article"].replace("_", " ")[:80], "article": a["article"],
                         "project": a.get("project"), "rank": a.get("rank"), "views": a["views"], "ratio": round(sp[1], 1),
@@ -337,7 +343,7 @@ def _yt(path: str, tok: str, **params) -> dict | None:
         return None
 
 
-YT_SEARCHES_PER_RUN = 4   # search.list has its own 100-calls/day bucket (June 2026): 4 an hour = 96
+YT_SEARCHES_PER_RUN = 3   # search.list has its own 100-calls/day bucket (June 2026): 3 an hour = 72, leaving ~25 for crowding checks
 
 
 def youtube(cfg: dict, now: datetime) -> list[dict]:
@@ -761,6 +767,28 @@ def publish(repo: str) -> None:
     print("trends.json written")
 
 
+def crowding(query: str, days: int = 30) -> dict:
+    """How crowded a topic is on YouTube Shorts: Shorts published in the last `days` days for the query, and the
+    views of the top ones (breakout checklist A4, docs/20). Costs 1 search + 1 videos call (search bucket: 100/day)."""
+    tok = _yt_token()
+    if not tok:
+        return {"error": "needs YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"}
+    after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    r = _yt("search", tok, part="id", q=query, type="video", videoDuration="short", publishedAfter=after,
+            order="viewCount", maxResults=25, relevanceLanguage="en")
+    if not r:
+        return {"error": "search failed"}
+    ids = [i["id"]["videoId"] for i in r.get("items", [])]
+    v = _yt("videos", tok, part="statistics,snippet", id=",".join(ids)) if ids else {"items": []}
+    rows = sorted(({"title": i["snippet"]["title"][:80], "channel": i["snippet"]["channelTitle"],
+                    "views": int(i["statistics"].get("viewCount", 0))} for i in (v or {}).get("items", [])),
+                  key=lambda x: -x["views"])
+    total = r.get("pageInfo", {}).get("totalResults", 0)
+    big = sum(1 for x in rows if x["views"] >= 100_000)
+    verdict = "crowded" if big >= 5 else "busy" if big >= 2 or len(rows) >= 20 else "open"
+    return {"query": query, "days": days, "results_estimate": total, "top": rows[:5], "over_100k": big, "verdict": verdict}
+
+
 def calendar_peaks() -> None:
     """Fill peak_last_year in calendar.yaml: max daily en-Wiki views within +-20 days of the date a year earlier."""
     text = CALENDAR.read_text()
@@ -782,6 +810,9 @@ def calendar_peaks() -> None:
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--crowding"]:
+        print(json.dumps(crowding(" ".join(sys.argv[2:])), indent=1, ensure_ascii=False))
+        sys.exit(0)
     if sys.argv[1:2] == ["--calendar-peaks"]:
         calendar_peaks()
         sys.exit(0)

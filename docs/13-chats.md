@@ -37,6 +37,9 @@ The lead chat does not do module work. When the owner brings a task there, the l
 - **Reelmaker: editing & motion** (session_01JivD55ceiegPUhV6DVoiaN): editing level (study of @LENSGRAPHER Shorts), camera moves, transitions, more visuals per photo (docs/19-editing.md, mailbox editing.md).
 - **Reelmaker: breakout study** (session_01JivD54iuzLX6yuCWTkPiF8): why Shorts channels explode; scored checklist for every aspect of a Short (docs/20-breakout.md, mailbox breakout.md).
 - **Reelmaker: system auditor** (session_01JivD54s8M3L2S4ytGzx36z): dependency map (docs/21-system-map.md, config/system-map.yaml), daily audit (status/audit.json): consistency, watchdog-of-watchdog, expiries, recurring failures, cleanup proposals (deleted only after owner approval). Main 'System health' section of the dashboard. Mailbox auditor.md.
+- **Reelmaker: research & scripts** (session_01JivD56MrG6GMb3vTWgwFwh, Opus, high effort): all research, scripts, cover lines, per-sentence visuals and photo scouting for batches and trend specials; the tick and the trend chat hand work to it (owner, Dec 11). Mailbox research.md.
+
+Model balance (owner, Dec 11, Pro plan): Opus for research, studies and the lead; Sonnet (set by the owner) for the tick (every 3 h), scheduler, dashboard and build runner; trend check-ins 2 a day; finished studies stop their check-ins; recurring checks run as GitHub workflows, not Claude.
 New chats: start them in the cloud with the repo selected.
 
 ## Reporting back to the lead chat (every branch chat)

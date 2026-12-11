@@ -78,6 +78,15 @@ prior or on that day would be a hit." So the radar is no longer temple-only:
   its date** (research, Mac build, check, schedule), not weeks ahead, so newer trends can still change the plan.
 - The old `events:` list in `research/trends.yaml` moved into the calendar.
 
+- **Pegs and questions (breakout study, docs/20 §6 #5, A2, A4).** A peg (a film, a festival, temple news like the
+  Konark drilling) supplies the question viewers already have, the strongest common factor in the 16 breakouts.
+  Live pegs: publish within 24-48 h; a film or news peg fades after about 3 weeks (UGPOCKET's Ramayana run: 8.6M,
+  7.9M, then 0.8M). Calendar entries carry a `question` (the title). Before proposing any topic, run a **crowding
+  check**: `python -m reelmaker.trends --crowding "<search>"` (needs the YouTube secrets, so on GitHub: run the
+  `trends` workflow with the `crowding` input). It lists last-30-day Shorts on the search with their views and says
+  open / busy / crowded; for a busy or crowded topic, pick an angle nobody took.
+- World mode also drops pages whose description shows a life span ending this year or last (a death is the news).
+
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
 - A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.
 - In Schedule/Production, mark reels with `youtube.special` (upload log) or `special: true` (YAML) as **Special**, and leave them out of the regular projection: the "likely slots" model in `studio/index.html` uses every scheduled reel's time; it should use only non-special ones (same rule as `posting.next_slot`).
