@@ -95,3 +95,40 @@ def test_drug_bust_is_not_archaeology():
     cfg = trends.load_input()
     assert trends.topic_of("NCB busts drug trafficking network; call centre unearthed", cfg) is None
     assert trends.topic_of("Kalaburagi to host Krishi Mela", cfg) is None
+
+
+def test_calendar_fires_5_to_21_days_before_post_on_unless_decided():
+    from datetime import date
+    from reelmaker import trends
+    cfg = {"calendar": [
+        {"id": "a", "name": "A", "date": "2027-01-15", "post_on": "2027-01-14", "peak_last_year": 50000},
+        {"id": "b", "name": "B", "date": "2027-01-15", "post_on": "2027-01-14", "peak_last_year": 50000, "status": "done"},
+        {"id": "c", "name": "C", "date": "2027-01-15", "post_on": "2027-01-14", "peak_last_year": 900},
+    ]}
+    lv = {s["topic"]: s["level"] for s in trends.calendar(cfg, date(2027, 1, 1))}
+    assert lv == {"a": "planned", "b": "watch", "c": "watch"}
+    assert trends.calendar(cfg, date(2027, 1, 12))[0]["level"] == "watch"   # 2 days left: too late to build
+
+
+def test_world_google_and_wiki_merge_and_deaths_drop():
+    from reelmaker import trends
+    sig = [
+        {"source": "wikitop", "topic": "world:Comet Atlas", "article": "Comet_Atlas", "level": "hot", "world": True},
+        {"source": "gtrends", "topic": "world:comet atlas", "query": "comet atlas", "level": "hot", "world": True},
+        {"source": "wikitop", "topic": "world:Jane Doe", "article": "Jane_Doe", "level": "hot", "world": True},
+        {"source": "gtrends", "query": "jane doe", "level": "quiet", "excluded": True},
+    ]
+    out = trends.merge_world(sig)
+    assert {s["topic"] for s in out if s.get("topic")} == {"world:Comet Atlas"}
+    t = trends.decide(out, {"topics": []})
+    assert t[0]["topic"] == "world:Comet Atlas" and t[0]["state"] == "fire" and t[0]["name"] == "Comet Atlas"
+
+
+def test_calendar_file_is_valid():
+    from reelmaker import trends
+    es = trends.load_calendar()
+    assert len(es) >= 10
+    for e in es:
+        d, p = trends._d(e["date"]), trends._d(e.get("post_on") or e["date"])
+        assert 0 <= (d - p).days <= 3, e["id"]   # post the day before or the day itself (a few days for weekends)
+        assert e.get("status", "idea") in {"idea", "proposed", "yes", "done", "deferred", "no"}
