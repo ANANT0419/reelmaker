@@ -1,8 +1,654 @@
 {
- "at": "2026-12-11T07:44:22Z",
+ "at": "2026-12-11T07:50:29Z",
+ "state": "warn",
+ "summary": "Everything runs; 8 warnings and 24 cleanup proposals to look at.",
  "score": 68,
- "state": "watch",
- "summary": "0 problems, 8 warnings, 24 cleanup proposals",
+ "nodes": {
+  "wf.clock": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48739685137"
+  },
+  "wf.produce": {
+   "health": "warn",
+   "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48729257754"
+  },
+  "wf.render-check": {
+   "health": "warn",
+   "note": "render-check.yml failed 20 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/thumbs-cove",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48730999048"
+  },
+  "wf.instagram": {
+   "health": "warn",
+   "note": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48737868768"
+  },
+  "wf.instagram-token": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "wf.instagram-check": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48702148998"
+  },
+  "wf.watchdog": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48738281172"
+  },
+  "wf.trends": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48735944153"
+  },
+  "wf.stats": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48726892926"
+  },
+  "wf.covers-set": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48730294165"
+  },
+  "wf.schedule-public": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48473609749"
+  },
+  "wf.masters": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48348783470"
+  },
+  "wf.audit": {
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48739623115"
+  },
+  "mod.produce": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.posting": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.upload": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.instagram": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.master": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.cleanup": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.clock": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.watchdog": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.notify": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.trends": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.stats": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.cover": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.scout": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.sources": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.photos": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.commons": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.review": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.compose": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.pieces": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.scenes": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.edit": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.narrate": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.voice": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.score": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.maptiles": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.dots": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.audit": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.build": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mod.render": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "data.config": {
+   "health": "warn",
+   "note": "docs/14-continuous.md:54 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 13:00 19:00.",
+   "url": null
+  },
+  "data.episodes": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.tick": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.watchdog": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.stats": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.trends": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.covers": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.ig_token": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.audit": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "status.reports": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "gh.masters": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "gh.render-branches": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "gh.previews": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "gh.secrets": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "dash.control-room": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "mac.runner": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "claude.ticks": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "claude.trend-watch": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "claude.editing-checkin": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "claude.xmas-reminder": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.github": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.youtube": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.instagram": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.cronjob": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.ntfy": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.wikimedia": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.unsplash": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  },
+  "svc.openverse": {
+   "health": "ok",
+   "note": "",
+   "url": null
+  }
+ },
+ "expiries": [
+  {
+   "what": "Repo interaction limit 'collaborators only' (protects the Mac runner)",
+   "expires": "2027-06-10",
+   "days_left": 181,
+   "renew": "Settings \u2192 Moderation options \u2192 Interaction limits",
+   "url": "https://github.com/ANANT0419/reelmaker/settings/interaction_limits",
+   "node": "mac.runner"
+  },
+  {
+   "what": "cron-job.org GitHub token (fine-grained PAT, Actions r/w)",
+   "expires": "2027-12-10",
+   "days_left": 364,
+   "renew": "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header",
+   "url": "https://console.cron-job.org/jobs",
+   "node": "svc.cronjob"
+  },
+  {
+   "what": "IG_TOKEN (system-user token)",
+   "expires": null,
+   "days_left": null,
+   "renew": "docs/15-instagram-setup.md steps 4-5",
+   "url": null,
+   "node": "svc.instagram"
+  },
+  {
+   "what": "YT_REFRESH_TOKEN (Google OAuth app 'In production': no fixed expiry; dies if unused 6 months or the password changes)",
+   "expires": null,
+   "days_left": null,
+   "renew": "docs/07-pipeline.md 'YouTube' step 4",
+   "url": null,
+   "node": "svc.youtube"
+  }
+ ],
+ "cleanup": [
+  {
+   "id": "branch:claude/auditor",
+   "what": "delete branch claude/auditor",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/batch7-gate",
+   "what": "delete branch claude/batch7-gate",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/cloud-builder",
+   "what": "delete branch claude/cloud-builder",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "build",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/control-room",
+   "what": "delete branch claude/control-room",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "dashboard",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/growth-study",
+   "what": "delete branch claude/growth-study",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "growth",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/instagram",
+   "what": "delete branch claude/instagram",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "instagram",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/scenes-generic",
+   "what": "delete branch claude/scenes-generic",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "editing",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/studio-dashboard",
+   "what": "delete branch claude/studio-dashboard",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "dashboard",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/studio-fixes",
+   "what": "delete branch claude/studio-fixes",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "dashboard",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/trends",
+   "what": "delete branch claude/trends",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "trends",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/tutorial-study",
+   "what": "delete branch claude/tutorial-study",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/batch1",
+   "what": "delete branch render/batch1",
+   "why": "all its reels (0003 0004) are posted; 11 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/batch2",
+   "what": "delete branch render/batch2",
+   "why": "all its reels (0005 0008) are posted; 3 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/batch5",
+   "what": "delete branch render/batch5",
+   "why": "all its reels (0011) are posted; 4 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/ig-test",
+   "what": "delete branch render/ig-test",
+   "why": "all its reels (0003 0004) are posted; 1 commits not on main are review sheets/build history; needs the instagram chat's OK",
+   "risk": "low",
+   "owner": "instagram",
+   "needs_ok": "instagram",
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/temples",
+   "what": "delete branch render/temples",
+   "why": "all its reels (0012 0013 0014 0015 0016 0017) are posted; 4 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/temples2",
+   "what": "delete branch render/temples2",
+   "why": "all its reels (0018 0019 0020 0021 0022) are posted; 10 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/temples3",
+   "what": "delete branch render/temples3",
+   "why": "all its reels (0028) are posted; 11 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/temples5",
+   "what": "delete branch render/temples5",
+   "why": "all its reels (0033) are posted; 11 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "review:0013",
+   "what": "delete review review/0013/",
+   "why": "reel is on every platform; sheets no longer needed",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
+   "size_mb": 0.5,
+   "approved": false
+  },
+  {
+   "id": "review:0041",
+   "what": "delete review review/0041/",
+   "why": "reel is on every platform; sheets no longer needed",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
+   "size_mb": 1.9,
+   "approved": false
+  },
+  {
+   "id": "previews:posted",
+   "what": "delete 19 preview videos",
+   "why": "19 preview videos of reels already on every platform; needs the dashboard chat's OK",
+   "risk": "med",
+   "owner": "dashboard",
+   "needs_ok": "dashboard",
+   "size_mb": 53.3,
+   "approved": false
+  },
+  {
+   "id": "module:build",
+   "what": "delete code reelmaker/build.py",
+   "why": "nothing runs it; needs the lead chat's OK",
+   "risk": "high",
+   "owner": "lead",
+   "needs_ok": "lead",
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "module:render",
+   "what": "delete code reelmaker/render.py",
+   "why": "nothing runs it (only build, itself unused); needs the lead chat's OK",
+   "risk": "high",
+   "owner": "lead",
+   "needs_ok": "lead",
+   "size_mb": null,
+   "approved": false
+  }
+ ],
+ "failures": [
+  {
+   "what": "produce.yml",
+   "count": 4,
+   "window": "7d",
+   "last": "2026-12-09T16:24:10Z",
+   "note": "branches: main",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48348558266"
+  },
+  {
+   "what": "render-check.yml",
+   "count": 20,
+   "window": "7d",
+   "last": "2026-12-11T06:26:32Z",
+   "note": "branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/thumbs-covers, render/trend-ramayana",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48728319806"
+  }
+ ],
  "findings": [
   {
    "id": "cons.doc-ig15.07-pipeline.md:72",
@@ -82,358 +728,23 @@
    "node": null
   }
  ],
- "nodes": {
-  "wf.clock": "ok",
-  "wf.produce": "warn",
-  "wf.render-check": "warn",
-  "wf.instagram": "warn",
-  "wf.instagram-token": "ok",
-  "wf.instagram-check": "ok",
-  "wf.watchdog": "ok",
-  "wf.trends": "ok",
-  "wf.stats": "ok",
-  "wf.covers-set": "ok",
-  "wf.schedule-public": "ok",
-  "wf.masters": "ok",
-  "wf.audit": "ok",
-  "mod.produce": "ok",
-  "mod.posting": "ok",
-  "mod.upload": "ok",
-  "mod.instagram": "ok",
-  "mod.master": "ok",
-  "mod.cleanup": "ok",
-  "mod.clock": "ok",
-  "mod.watchdog": "ok",
-  "mod.notify": "ok",
-  "mod.trends": "ok",
-  "mod.stats": "ok",
-  "mod.cover": "ok",
-  "mod.scout": "ok",
-  "mod.sources": "ok",
-  "mod.photos": "ok",
-  "mod.commons": "ok",
-  "mod.review": "ok",
-  "mod.compose": "ok",
-  "mod.pieces": "ok",
-  "mod.scenes": "ok",
-  "mod.edit": "ok",
-  "mod.narrate": "ok",
-  "mod.voice": "ok",
-  "mod.score": "ok",
-  "mod.maptiles": "ok",
-  "mod.dots": "ok",
-  "mod.audit": "ok",
-  "mod.build": "ok",
-  "mod.render": "ok",
-  "data.config": "warn",
-  "data.episodes": "ok",
-  "status.tick": "ok",
-  "status.watchdog": "ok",
-  "status.stats": "ok",
-  "status.trends": "ok",
-  "status.covers": "ok",
-  "status.ig_token": "ok",
-  "status.audit": "ok",
-  "status.reports": "ok",
-  "gh.masters": "ok",
-  "gh.render-branches": "ok",
-  "gh.previews": "ok",
-  "gh.secrets": "ok",
-  "dash.control-room": "ok",
-  "mac.runner": "ok",
-  "claude.ticks": "ok",
-  "claude.trend-watch": "ok",
-  "claude.editing-checkin": "ok",
-  "claude.xmas-reminder": "ok",
-  "svc.github": "ok",
-  "svc.youtube": "ok",
-  "svc.instagram": "ok",
-  "svc.cronjob": "ok",
-  "svc.ntfy": "ok",
-  "svc.wikimedia": "ok",
-  "svc.unsplash": "ok",
-  "svc.openverse": "ok"
- },
- "expiries": [
-  {
-   "id": "interaction-limit",
-   "what": "Repo interaction limit 'collaborators only' (protects the Mac runner)",
-   "renew": "Settings \u2192 Moderation options \u2192 Interaction limits",
-   "node": "mac.runner",
-   "date": "2027-06-10",
-   "days_left": 181,
-   "approx": false
-  },
-  {
-   "id": "cronjob-token",
-   "what": "cron-job.org GitHub token (fine-grained PAT, Actions r/w)",
-   "renew": "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header",
-   "node": "svc.cronjob",
-   "date": "2027-12-10",
-   "days_left": 364,
-   "approx": true
-  },
-  {
-   "id": "ig-token",
-   "what": "IG_TOKEN (system-user token)",
-   "renew": "docs/15-instagram-setup.md steps 4-5",
-   "node": "svc.instagram",
-   "date": null,
-   "days_left": null,
-   "note": "no fixed expiry"
-  },
-  {
-   "id": "yt-refresh-token",
-   "what": "YT_REFRESH_TOKEN (Google OAuth app 'In production': no fixed expiry; dies if unused 6 months or the password changes)",
-   "renew": "docs/07-pipeline.md 'YouTube' step 4",
-   "node": "svc.youtube",
-   "date": null,
-   "days_left": null,
-   "note": "no fixed expiry"
-  }
- ],
- "recurring": [
-  {
-   "workflow": "produce.yml",
-   "failures": 4,
-   "branches": [
-    "main"
-   ],
-   "last": "2026-12-09T16:24:10Z",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48348558266"
-  },
-  {
-   "workflow": "render-check.yml",
-   "failures": 20,
-   "branches": [
-    "render/batch1",
-    "render/editing-v2",
-    "render/mac-test",
-    "render/temples4",
-    "render/thumbs-covers",
-    "render/trend-ramayana",
-    "render/trend-solstice",
-    "render/trend-vaikuntha"
-   ],
-   "last": "2026-12-11T06:26:32Z",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48728319806"
-  }
- ],
- "proposals": [
-  {
-   "id": "branch:claude/auditor",
-   "kind": "branch",
-   "target": "claude/auditor",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "lead",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/batch7-gate",
-   "kind": "branch",
-   "target": "claude/batch7-gate",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/cloud-builder",
-   "kind": "branch",
-   "target": "claude/cloud-builder",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "build",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/control-room",
-   "kind": "branch",
-   "target": "claude/control-room",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "dashboard",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/growth-study",
-   "kind": "branch",
-   "target": "claude/growth-study",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "growth",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/instagram",
-   "kind": "branch",
-   "target": "claude/instagram",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "instagram",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/scenes-generic",
-   "kind": "branch",
-   "target": "claude/scenes-generic",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "editing",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/studio-dashboard",
-   "kind": "branch",
-   "target": "claude/studio-dashboard",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "dashboard",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/studio-fixes",
-   "kind": "branch",
-   "target": "claude/studio-fixes",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "dashboard",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/trends",
-   "kind": "branch",
-   "target": "claude/trends",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "trends",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:claude/tutorial-study",
-   "kind": "branch",
-   "target": "claude/tutorial-study",
-   "reason": "fully merged into main (no commits of its own)",
-   "owner": "lead",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:render/batch1",
-   "kind": "branch",
-   "target": "render/batch1",
-   "reason": "all its reels (0003 0004) are posted; 11 commits not on main are review sheets/build history",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:render/batch2",
-   "kind": "branch",
-   "target": "render/batch2",
-   "reason": "all its reels (0005 0008) are posted; 3 commits not on main are review sheets/build history",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:render/batch5",
-   "kind": "branch",
-   "target": "render/batch5",
-   "reason": "all its reels (0011) are posted; 4 commits not on main are review sheets/build history",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:render/ig-test",
-   "kind": "branch",
-   "target": "render/ig-test",
-   "reason": "all its reels (0003 0004) are posted; 1 commits not on main are review sheets/build history",
-   "owner": "instagram",
-   "needs_ok": "instagram"
-  },
-  {
-   "id": "branch:render/temples",
-   "kind": "branch",
-   "target": "render/temples",
-   "reason": "all its reels (0012 0013 0014 0015 0016 0017) are posted; 4 commits not on main are review sheets/build history",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:render/temples2",
-   "kind": "branch",
-   "target": "render/temples2",
-   "reason": "all its reels (0018 0019 0020 0021 0022) are posted; 10 commits not on main are review sheets/build history",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:render/temples3",
-   "kind": "branch",
-   "target": "render/temples3",
-   "reason": "all its reels (0028) are posted; 11 commits not on main are review sheets/build history",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "branch:render/temples5",
-   "kind": "branch",
-   "target": "render/temples5",
-   "reason": "all its reels (0033) are posted; 11 commits not on main are review sheets/build history",
-   "owner": "ticks",
-   "needs_ok": null
-  },
-  {
-   "id": "review:0013",
-   "kind": "review",
-   "target": "review/0013/",
-   "reason": "reel is on every platform; sheets no longer needed",
-   "owner": "lead",
-   "needs_ok": null,
-   "size_mb": 0.5
-  },
-  {
-   "id": "review:0041",
-   "kind": "review",
-   "target": "review/0041/",
-   "reason": "reel is on every platform; sheets no longer needed",
-   "owner": "lead",
-   "needs_ok": null,
-   "size_mb": 1.9
-  },
-  {
-   "id": "previews:posted",
-   "kind": "previews",
-   "target": "0005.mp4 0008.mp4 0009.mp4 0010.mp4 0011.mp4 0012.mp4 0013.mp4 0014.mp4 0015.mp4 0016.mp4 0017.mp4 0018.mp4 0019.mp4 0020.mp4 0021.mp4 0022.mp4 0023.mp4 0040.mp4 0041.mp4",
-   "reason": "19 preview videos of reels already on every platform",
-   "owner": "dashboard",
-   "needs_ok": "dashboard",
-   "size_mb": 53.3
-  },
-  {
-   "id": "module:build",
-   "kind": "code",
-   "target": "reelmaker/build.py",
-   "reason": "nothing runs it",
-   "owner": "lead",
-   "needs_ok": "lead"
-  },
-  {
-   "id": "module:render",
-   "kind": "code",
-   "target": "reelmaker/render.py",
-   "reason": "nothing runs it (only build, itself unused)",
-   "owner": "lead",
-   "needs_ok": "lead"
-  }
- ],
- "approved_pending": [],
  "cost": {
   "window_h": 24,
-  "runs": 353,
-  "github_min": 901,
+  "runs": 356,
+  "github_min": 903,
   "mac_min": 174,
   "by_workflow_min": {
-   "clock.yml": 781,
+   "clock.yml": 782,
    "produce.yml": 38,
    "render-check.yml": 31,
    "trends.yml": 17,
    "instagram.yml": 10,
    "watchdog.yml": 10,
    "covers-set.yml": 7,
+   "audit.yml": 2,
    "stats.yml": 2,
    "covers.yml": 2,
    "instagram-check.yml": 1,
-   "audit.yml": 1,
    "probe-thumbs.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
