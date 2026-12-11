@@ -65,13 +65,12 @@ cover: {text: "Bricks that *float*?", image: wide, kicker: "RAMAPPA · 1213 CE",
 
 **Built (new file, nothing else touched):** `reelmaker/cover.py`. `python -m reelmaker.cover episodes/0052-*.yaml --sheet` writes `out/covers/0052.jpg` plus a review sheet (9:16, IG grid 3:4, IG feed 1:1, Shorts UI overlay, shelf size). Samples for 0002, 0004, 0041, 0050-0055 are on branch **`render/thumbs-covers`** in `review/covers/` (rendered by `covers.yml` on GitHub: Wikimedia rate-limits cloud sessions).
 
-## 7. Proposed changes (need the owner's OK; not made)
+## 7. Changes (owner said yes to all three, Dec 11)
 
-1. **First frame = the cover** (`compose.py`, owner's OK needed): render the hook shot fully visible at frame 0 (photo at full opacity, headline already on screen), then animate. This helps the Shorts feed (the frame shown while loading, and the frame a swiper judges), the Instagram default cover, and any surface that falls back to frame 0. It is the biggest single lever, and it costs nothing.
-2. **Set the YouTube thumbnail** with `thumbnails.set` once processing has succeeded: a step in the posting job (`upload.py` / `produce.yml`) that renders `cover.py` and uploads it. A 403 (unverified channel or daily limit) is logged, not fatal. Uses the existing `youtube` scope.
-3. **Instagram `cover_url`** (Instagram chat): pass the cover's public URL (e.g. raw.githubusercontent.com of the cover committed to `main`, or the master's release asset). Without it, set `thumb_offset` to a good frame.
-4. **Research step:** write `cover:` (text + image) with the script; the batch chat checks it against the claims and the review sheet.
-5. **Back-fill:** set covers on the ~22 public Shorts (by hand in Studio or by a one-off API run), starting with 0017 and 0021, which have none.
+1. **First frame = poster** (`compose.py`): on the opening shot, the photo and the kicker + headline are on screen at frame 0 and only settle (scale, transforms only). No white "boom" flash on frame 0. Every other shot is unchanged. Review builds now save `review/<id>/frame0.jpg` (`review.py`) so the first frame is checked like the rest. Masters already rendered keep their old opening; new renders get it.
+2. **YouTube thumbnail** (`python -m reelmaker.cover set-youtube`, workflow `covers-set.yml`, every 2 h + on demand): for every uploaded Short without a cover whose processing has `succeeded`, renders the cover, calls `thumbnails.set`, and records it in `status/covers.json`. A 403 (channel not phone-verified, or the daily thumbnail limit) is recorded and retried next run. The first runs back-fill all past uploads.
+3. **Instagram cover** (`instagram.py` → `upload.ig_upload(..., cover_url=)`): sends `https://raw.githubusercontent.com/ANANT0419/reelmaker/main/status/covers/<id>.jpg` when that file exists (`covers-set.yml` commits it). If Meta rejects the container with the cover, it retries once without it, so a post is never lost over a cover.
+4. **Research step:** write `cover:` (text + image) with the script. Without it, the default is the upload title (6 words or fewer) or the hook's kicker + headline. The lint flags lines over 7 words.
 
 ## Sources
 - YouTube Help: Check thumbnail impressions and watch time, https://support.google.com/youtube/answer/9314486

@@ -1,0 +1,37 @@
+# Custom covers (docs/18-thumbnails.md, owner OK Dec 11): every uploaded Short gets reelmaker/cover.py's cover as its
+# YouTube thumbnail once YouTube has processed it. The cover is also committed to status/covers/<id>.jpg, where
+# Instagram's cover_url reads it (public repo, raw URL). A 403 (channel not phone-verified, or the daily thumbnail
+# limit) is recorded in status/covers.json and retried on the next run.
+name: covers-set
+on:
+  schedule: [{cron: "41 */2 * * *"}]
+  workflow_dispatch:
+    inputs:
+      ids: {description: "episode ids (blank = every upload without a cover)", required: false}
+permissions: { contents: write }
+concurrency: { group: covers-set }
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: pip install -q requests pyyaml pillow
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          WIKIMEDIA_CONTACT: ${{ vars.WIKIMEDIA_CONTACT }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          case "$IDS" in *[!0-9\ ]*) echo "bad ids"; exit 1;; esac
+          python -m reelmaker.cover set-youtube $IDS || echo "::warning::some covers were not set (see log)"
+      - name: save
+        run: |
+          git config user.name "reelmaker-bot"; git config user.email "reelmaker-bot@users.noreply.github.com"
+          git add status/covers.json status/covers
+          git diff --cached --quiet && exit 0
+          git commit -qm "covers: $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for n in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

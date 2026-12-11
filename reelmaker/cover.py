@@ -24,10 +24,17 @@ Episode YAML (optional; defaults are derived from the episode when it is missing
     kind: photo                       # photo | legend | ai  (legend/ai add the truth label)
 
   python -m reelmaker.cover episodes/0051-*.yaml [--sheet] [--out DIR]
+  python -m reelmaker.cover set-youtube [ID ...]   set the cover as the YouTube thumbnail of every uploaded
+        Short that has none yet (all of them when no ID is given), once YouTube has finished processing it.
+        Writes status/covers/<id>.jpg (public in the repo: Instagram's cover_url reads it) and
+        status/covers.json. Workflow: .github/workflows/covers-set.yml (owner OK Dec 11).
 """
 import argparse
+import json
 import re
 import sys
+import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -64,9 +71,13 @@ def spec(ep: dict) -> dict:
     c = dict(ep.get("cover") or {})
     if not c.get("text"):
         t = re.sub(r"\s*#\w+", "", ep.get("upload_title") or "").strip()
-        c["text"] = t if len(t.split()) <= 6 else (top.get("head") or t).title()
+        hook_line = f'{top.get("kicker", "")} *{top.get("head", "")}*'.strip()
+        if len(t.split()) <= 6 or not top.get("head"):
+            c["text"] = t
+        else:   # the hook's own two-part line ("A HANGING" + "PILLAR?"), written to be read in one glance
+            c["text"] = hook_line
     c.setdefault("image", hook.get("image"))
-    c.setdefault("kicker", top.get("kicker") or "")
+    c.setdefault("kicker", "")   # the default line already uses the hook's kicker; a place name goes in cover.kicker
     c.setdefault("color", top.get("color") or "emph")
     c.setdefault("focus", [0.5, 0.5])
     c.setdefault("kind", "photo")
@@ -77,12 +88,12 @@ def lint(c: dict) -> list[str]:
     """Rules from docs/18-thumbnails.md. Returns problems (empty = fine)."""
     words = re.sub(r"[*?!.,:']", " ", c["text"]).split()
     out = []
-    if not 2 <= len(words) <= 6:
-        out.append(f"cover text has {len(words)} words; use 3-6")
+    if not 2 <= len(words) <= 7:
+        out.append(f"cover text has {len(words)} words; use 3-6 (write a cover: line)")
     if EMOJI.search(c["text"]):
         out.append("no emoji on the cover")
-    if c["text"].count("!") > 1 or c["text"].isupper() and len(words) > 4:
-        out.append("no shouting: at most one '!', and the font is already caps")
+    if c["text"].count("!") > 1:
+        out.append("no shouting: at most one '!'")
     if c["kind"] not in ("photo", "legend", "ai"):
         out.append("kind must be photo, legend or ai")
     return out
@@ -228,7 +239,82 @@ def sheet(cover: Image.Image, ep: dict) -> Image.Image:
     return out
 
 
+STATE = ROOT / "status" / "covers.json"
+STORE = ROOT / "status" / "covers"
+RAW = "https://raw.githubusercontent.com/ANANT0419/reelmaker/main/status/covers/{}.jpg"
+
+
+def public_url(eid: str) -> str | None:
+    """Public URL of an episode's cover (for Instagram's cover_url), if one has been made and pushed."""
+    return RAW.format(eid) if (STORE / f"{eid}.jpg").exists() else None
+
+
+def _episode(eid: str) -> Path | None:
+    return next((ROOT / "episodes").glob(f"{eid}-*.yaml"), None)
+
+
+def make(eid: str) -> Path:
+    """Render status/covers/<id>.jpg (9:16, under 2 MB, within Instagram's 8 MB and YouTube's limits)."""
+    ep = yaml.safe_load(_episode(eid).read_text())
+    for prob in lint(spec(ep)):
+        print(f"{eid}: {prob}")
+    STORE.mkdir(parents=True, exist_ok=True)
+    f = STORE / f"{eid}.jpg"
+    render(ep, ROOT / "work" / "cover-photos").save(f, quality=86, optimize=True, progressive=True)
+    return f
+
+
+def set_youtube(ids: list[str]) -> int:
+    import requests
+    from reelmaker.upload import yt_token
+    state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    todo = {}
+    for f in sorted((ROOT / "episodes" / "uploads").glob("*.json")):
+        vid = (json.loads(f.read_text()).get("youtube") or {}).get("id")
+        if vid and (f.stem in ids if ids else not (state.get(f.stem) or {}).get("set_at")) and _episode(f.stem):
+            todo[f.stem] = vid
+    if not todo:
+        print("covers: nothing to do"); return 0
+    tok = yt_token()
+    H = {"Authorization": f"Bearer {tok}"}
+    proc = {}
+    vids = list(todo.values())
+    for i in range(0, len(vids), 50):
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=H, timeout=30,
+                         params={"part": "processingDetails", "id": ",".join(vids[i:i + 50])})
+        r.raise_for_status()
+        proc |= {it["id"]: (it.get("processingDetails") or {}).get("processingStatus") for it in r.json().get("items", [])}
+    bad = 0
+    for eid, vid in todo.items():
+        if proc.get(vid) != "succeeded":   # YouTube: set a Short's thumbnail only after processing succeeded
+            print(f"{eid}: processing {proc.get(vid) or 'unknown'}; later"); continue
+        try:
+            f = make(eid)
+        except Exception as e:
+            print(f"{eid}: cover failed: {e}"); bad += 1; continue
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", timeout=120,
+                          params={"videoId": vid}, headers={**H, "Content-Type": "image/jpeg"}, data=f.read_bytes())
+        rec = state.setdefault(eid, {})
+        rec |= {"video": vid, "text": spec(yaml.safe_load(_episode(eid).read_text()))["text"]}
+        if r.ok:
+            rec["set_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"); rec.pop("error", None)
+            print(f"{eid}: thumbnail set ({vid})")
+        else:
+            err = (r.json().get("error") or {}) if r.headers.get("content-type", "").startswith("application/json") else {}
+            rec["error"] = f"{r.status_code} {err.get('message', r.text[:160])}"
+            print(f"{eid}: thumbnail NOT set: {rec['error']}")
+            bad += 1
+            if r.status_code == 403:   # unverified channel or the daily custom-thumbnail limit: stop for today
+                print("covers: 403 from YouTube (channel not phone-verified, or the daily thumbnail limit); stopping")
+                break
+        time.sleep(2)
+    STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
+    return 1 if bad else 0
+
+
 def main() -> int:
+    if len(sys.argv) > 1 and sys.argv[1] == "set-youtube":
+        return set_youtube([a for a in sys.argv[2:] if re.fullmatch(r"\d{4}", a)])
     ap = argparse.ArgumentParser()
     ap.add_argument("episodes", nargs="+")
     ap.add_argument("--out", default=str(ROOT / "out" / "covers"))

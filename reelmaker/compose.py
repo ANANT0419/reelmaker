@@ -137,11 +137,15 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.16}},{{scale:1.04,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             else:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.04}},{{scale:1.04+{0.016 * d:.3f},duration:{d:.3f},ease:"none"}},{s0:.3f});')
-            if tpl not in ("evidence", "piece"):
+            if i == 0 and tpl not in ("evidence", "piece"):
+                # frame 0 is the reel's poster (Shorts feed while loading, Instagram's default cover): the photo is
+                # already fully on screen; it only settles (transform only). docs/18-thumbnails.md, owner OK Dec 11
+                js.append(f'tl.fromTo("#{sid}bw",{{scale:1.04}},{{scale:1,duration:0.6,ease:"power3.out"}},{s0:.3f});')
+            elif tpl not in ("evidence", "piece"):
                 js.append(f'tl.fromTo("#{sid}bw",{{opacity:0,scale:1.06}},{{opacity:1,scale:1,duration:0.42,ease:"power3.out"}},{s0:.3f});')
             else:
                 js.append(f'tl.fromTo("#{sid}bg",{{opacity:0.35}},{{opacity:1,duration:0.22,ease:"power2.out"}},{s0:.3f});')
-            if "boom" in sh.get("sfx", []):
+            if "boom" in sh.get("sfx", []) and i > 0:   # no white flash on the poster frame
                 layers.append(f'<div class="flash" id="{sid}fl"></div>')
                 js.append(f'tl.fromTo("#{sid}fl",{{opacity:0.55}},{{opacity:0,duration:0.45,ease:"power2.out"}},{s0:.3f});')
             layers.append('<div class="grade"></div>')
@@ -311,9 +315,14 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             col = PALETTE.get(tp.get("color", "emph"), PALETTE["emph"])
             layers.append(f'<div class="top" id="{sid}top"><div class="kick">{html.escape(tp["kicker"])}</div>'
                           f'<div class="head" style="--c:{col}">{html.escape(tp["head"])}</div></div>')
-            js.append(f'tl.fromTo("#{sid}top .kick",{{opacity:0,y:-14}},{{opacity:1,y:0,duration:0.35,ease:"power3.out"}},{s0 + 0.05:.3f});')
-            head_at = s0 + min(0.85, max(0.5, d * 0.18))
-            js.append(f'tl.fromTo("#{sid}top .head",{{opacity:0,scale:0.6}},{{opacity:1,scale:1,duration:0.5,ease:"back.out(2)"}},{head_at:.3f});')
+            if i == 0:
+                # poster frame: kicker and headline readable at frame 0, then a small pop and the glow (transforms only)
+                head_at = s0 + 0.15
+                js.append(f'tl.fromTo("#{sid}top .head",{{scale:0.94}},{{scale:1,duration:0.5,ease:"back.out(2)"}},{head_at:.3f});')
+            else:
+                js.append(f'tl.fromTo("#{sid}top .kick",{{opacity:0,y:-14}},{{opacity:1,y:0,duration:0.35,ease:"power3.out"}},{s0 + 0.05:.3f});')
+                head_at = s0 + min(0.85, max(0.5, d * 0.18))
+                js.append(f'tl.fromTo("#{sid}top .head",{{opacity:0,scale:0.6}},{{opacity:1,scale:1,duration:0.5,ease:"back.out(2)"}},{head_at:.3f});')
             js.append(f'tl.fromTo("#{sid}top",{{y:0}},{{y:-10,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             js.append(f'tl.fromTo("#{sid}top .head",{{"--glow":0}},{{"--glow":1,duration:0.35,yoyo:true,repeat:1,ease:"sine.inOut"}},{head_at + 0.45:.3f});')
 

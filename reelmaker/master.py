@@ -29,7 +29,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 # episode fields that never reach the picture or sound: editing them keeps the master
 TEXT_ONLY = {"status", "checks", "claims", "upload_title", "description", "hashtags", "photos_wanted",
-             "special", "special_at"}   # posting time only (trend specials, docs/16-trends.md)
+             "special", "special_at",   # posting time only (trend specials, docs/16-trends.md)
+             "cover"}   # the thumbnail (reelmaker/cover.py), not in the video
 
 
 def fingerprint(ep_path: Path) -> str:
