@@ -80,6 +80,19 @@ def analytics_api(tok: str, ids: list[str]) -> dict[str, dict]:
     return out
 
 
+def countries(tok: str, vid: str | None = None, top: int = 5) -> list[list]:
+    """[[country, views], ...] top countries by views, for one video or (vid=None) the whole channel.
+    Owner, Dec 11: about half the audience is US, so see which topics the US half watches."""
+    p = {"ids": "channel==MINE", "startDate": "2026-01-01", "endDate": date.today().isoformat(),
+         "metrics": "views", "dimensions": "country", "sort": "-views", "maxResults": top}
+    if vid:
+        p["filters"] = "video==" + vid
+    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", timeout=60,
+                     headers={"Authorization": f"Bearer {tok}"}, params=p)
+    r.raise_for_status()
+    return r.json().get("rows", [])
+
+
 def main() -> int:
     env("YT_REFRESH_TOKEN")
     tok = yt_token()
@@ -105,8 +118,19 @@ def main() -> int:
         except (PermissionError, requests.HTTPError) as e:
             an_err = str(e)[:300]
             print("analytics failed:", an_err, "(is the YouTube Analytics API enabled in the Cloud project?)")
+    by_country, chan_countries = {}, []
+    if can_an and not an_err:
+        try:
+            chan_countries = countries(tok, top=10)
+            for vid in ids:
+                if (live.get(vid, {}).get("viewCount") or 0) >= 20:
+                    by_country[vid] = countries(tok, vid)
+        except requests.HTTPError as e:
+            print("country split failed:", str(e)[:200])
     rows = []
     for vid, ep in vids.items():
+        if vid in by_country and vid in an:
+            an[vid]["countries"] = by_country[vid]
         rows.append({"episode": ep, "video": vid, "url": f"https://youtube.com/shorts/{vid}",
                      **live.get(vid, {}), **({"analytics": an[vid]} if vid in an else {})})
     rows.sort(key=lambda r: r["episode"])
@@ -114,6 +138,7 @@ def main() -> int:
     OUT.write_text(json.dumps({"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "has": {"video_stats": can_data, "analytics": can_an and not an_err},
                                "analytics_error": an_err, "note": "analytics lag about 2 days",
+                               "countries": chan_countries,
                                "videos": rows}, indent=1) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(rows)} videos, {len(live)} with live stats, {len(an)} with analytics")
     for r in rows:
