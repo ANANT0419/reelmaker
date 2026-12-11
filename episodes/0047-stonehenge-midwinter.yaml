@@ -1,7 +1,7 @@
 # Episode 0047: Stonehenge is aimed at the midwinter sunset too, and its builders feasted at midwinter (trend special: winter solstice, 2/4)
 id: "0047"
 slug: stonehenge-midwinter
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): winter solstice, Dec 21
 special_at: "2026-12-19T10:30:00Z"   # 16:00 IST Dec 19 (midpoint slot)
 upload_title: "Stonehenge Was Built for Winter Too"
@@ -16,17 +16,24 @@ description: |
 
 photos_wanted:
   stones: {q: "Stonehenge", need: "Stonehenge, the stone circle, wide"}
-  sunset: {q: "Stonehenge winter solstice sunset", need: "the sun setting through the Stonehenge stones (winter)"}
+  sunset: {q: "Stonehenge sunset silhouette", need: "the sun setting behind or through the Stonehenge stones, large (2000 px or more)"}
   summer: {q: "Stonehenge summer solstice sunrise", need: "a summer-solstice sunrise crowd at Stonehenge"}
   durrington: {q: "Durrington Walls", need: "Durrington Walls henge (or its excavation)"}
-  pig: {q: "Neolithic pig bones Durrington", need: "pig bones from Durrington Walls, or a domestic pig"}
+  pig: {q: "domestic pig Sus scrofa domesticus", need: "a photo of a domestic pig (a real animal, not art)"}
+
+photos:
+  sunset: "unsplash:eAQ55UFJHJ0"
+  pig: "File:Cochon domestique (Sus scrofa domesticus) (2).jpg"
+  stones: "File:Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 02.JPG"
+  summer: "File:Stonehenge, sunrise June 21 2019.jpg"
+  durrington: "File:Southern Wall of Durrington Walls.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Stonehenge is aligned towards the summer-solstice sunrise and the winter-solstice sunset; at midwinter the setting sun lines up with the stone circle and the Avenue.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Stonehenge"]}
   - {id: c2, status: fact, text: "Durrington Walls, nearby, is thought to be the settlement where Stonehenge's builders lived.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Durrington_Walls"]}
   - {id: c3, status: fact, text: "The pigs at Durrington Walls were overwhelmingly killed at about nine months old; born in spring, that means slaughter at midwinter.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Durrington_Walls"]}
   - {id: c4, status: estimate, text: "English Heritage reads the pig remains as evidence of midwinter feasting around the time Stonehenge was built.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-11: claims sourced; every frame of the Mac build sheet checked by Claude (trend chat). Weak spots: the pig photo is a modern farm pig with a red ear mark; the Durrington Walls frames are plain grass (the site is a grassy bank)
 
 shots:
   - id: hook
