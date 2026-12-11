@@ -1,0 +1,109 @@
+# Episode 0060: Why the Karni Mata temple at Deshnoke protects ~20,000 rats; re-hook: the few white ones (batch 7, "Why...?" living tradition, high arousal)
+id: "0060"
+slug: karni-mata-rats
+status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+upload_title: "Why Does This Temple Protect 20,000 Rats?"
+voice: am_michael
+speed: 1.16
+subject_words: [RATS, KARNI, MATA, DESHNOKE, BIKANER, YAMA, SILVER, WHITE]
+hashtags: ["#KarniMata", "#Rajasthan", "#IndianTemples", "#Shorts"]
+cover: {text: "A temple of *20,000* rats?", image: rats, kicker: "DESHNOKE · RAJASTHAN", color: subject}
+description: |
+  Why does this temple protect 20,000 rats? The Karni Mata temple at Deshnoke, about 30 km south of Bikaner in Rajasthan, is home to an estimated 20,000-25,000 black rats (Rattus rattus), called kaba. In the legend, when a boy of Karni Mata's family drowned, she asked Yama, the god of death, to return him; Yama refused, so she promised that her clan, the Charans, would be reborn as rats in her temple, and then as humans again (tradition).
+  Food nibbled by the rats is eaten as a blessing; temple rules say a rat killed by accident must be replaced with one of silver or gold. The temple's present form, with its marble front and silver doors, was completed under Maharaja Ganga Singh of Bikaner in the early 20th century.
+  A handful of the rats are white (a recessive trait); devotees believe they are Karni Mata and her sons, and spotting one is lucky.
+
+  Would you go in? Send this to the friend who screams at mice.
+
+photos_wanted:
+  rats: {q: "Karni Mata temple rats", need: "many rats at the Karni Mata temple, Deshnoke, crowding round a bowl of milk or food, close, sharp"}
+  facade: {q: "Karni Mata temple Deshnoke", need: "the marble front of the Karni Mata temple at Deshnoke"}
+  doors: {q: "Karni Mata temple silver doors", need: "the silver doors / silver panels of the Karni Mata temple"}
+  goddess: {q: "Karni Mata", need: "Karni Mata herself: a temple image, painting or idol of the goddess (real artwork, not AI)"}
+  close: {q: "Karni Mata temple rat close up", need: "one or two rats close up at the Karni Mata temple, eyes and whiskers sharp"}
+  white: {q: "White rat at the temple of Karni Mata", need: "the white rat at the Karni Mata temple (File:White rat at the temple of Karni Mata.jpg)"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: estimate, text: "The temple is home to an estimated 20,000-25,000 black rats (Rattus rattus), called kaba.", sources: ["https://www.discoverwildlife.com/people/karni-mata-temple-rats", "https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://www.mapsofindia.com/my-india/travel/karni-mata-temple-deshnoke-temple-of-rats"]}
+  - {id: c2, status: fact, text: "The Karni Mata temple is at Deshnoke, about 30 km south of Bikaner, Rajasthan; its present form (marble facade, silver doors) was completed under Maharaja Ganga Singh in the early 20th century.", sources: ["https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://en.wikipedia.org/wiki/Deshnoke"]}
+  - {id: c3, status: tradition, text: "Legend: when Lakshman, of Karni Mata's family, drowned, she asked Yama to return him; Yama refused, and she chose that her Charan lineage would be reborn as rats (kaba) in her temple, and then as Charans again.", sources: ["https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://www.discoverwildlife.com/people/karni-mata-temple-rats"]}
+  - {id: c4, status: tradition, text: "Eating food the rats have nibbled is considered a high honour; temple rules say a rat killed by accident must be replaced with one made of solid silver or gold.", sources: ["https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://thrillingtravel.in/karni-mata-rat-temple-in-rajasthan.html"]}
+  - {id: c5, status: fact, text: "A handful of the rats are white (a recessive genetic trait).", sources: ["https://www.discoverwildlife.com/people/karni-mata-temple-rats", "https://en.wikipedia.org/wiki/Karni_Mata_Temple"]}
+  - {id: c6, status: tradition, text: "Devotees believe the white rats are Karni Mata and her sons (Wikipedia: 'four nephews'); seeing one is considered a special blessing.", sources: ["https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://www.discoverwildlife.com/people/karni-mata-temple-rats"]}
+checks: []   # researched 2026-12-11 (research chat). c4's silver-rat rule: Wikipedia + a travel blog only (Discover Wildlife doesn't mention it): labelled tradition. Not said: health claims (the temple says no plague found; no independent study). count_field needs a `rat` icon (not in scenes.ICONS yet): editing chat, please add one or swap the visual.
+
+shots:
+  - id: hook
+    say: "This temple in Rajasthan is home to about twenty thousand rats. And nobody is allowed to hurt them."
+    claims: [c1, c4]
+    template: photo
+    image: rats
+    top: {kicker: "ONE TEMPLE", head: "20,000 RATS", color: subject}
+    hits: [{at: RATS, fx: thud}, {at: HURT, fx: boom}]
+    visuals:
+      - {image: rats}
+      - {at: NOBODY, image: rats, piece: count_field, icon: rat, count: 20000, label: "RATS (ESTIMATE)"}
+  - id: where
+    say: "It's the Karni Mata temple at Deshnoke, near Bikaner."
+    claims: [c2]
+    template: photo
+    image: facade
+    top: {kicker: "DESHNOKE · BIKANER", head: "KARNI MATA", color: sacred}
+    visuals:
+      - {image: facade}
+  - id: legend
+    say: "The legend: when a boy from Karni Mata's family drowned, she asked Yama, the god of death, to give him back."
+    claims: [c3]
+    template: photo
+    image: goddess
+    top: {kicker: "THE LEGEND", head: "KARNI MATA", color: sacred}
+    stamp: {kind: legend, at: LEGEND}
+    visuals:
+      - {image: goddess}
+  - id: reborn
+    say: "Yama refused. So she promised her family would be reborn here, as rats, and then as people again."
+    claims: [c3]
+    template: photo
+    image: close
+    top: {kicker: "REBORN AS", head: "RATS", color: pivot}
+    hits: [{at: RATS, fx: thud}]
+    visuals:
+      - {image: close}
+  - id: rules
+    say: "Food a rat has nibbled is a blessing to eat. Step on one by accident, and you replace it with a rat of silver or gold."
+    claims: [c4]
+    template: photo
+    image: rats
+    top: {kicker: "TEMPLE RULES", head: "NIBBLED = BLESSED", color: emph}
+    visuals:
+      - {image: rats}
+      - {at: STEP, image: doors, tag: "THE TEMPLE'S SILVER DOORS", top: {kicker: "STEP ON ONE?", head: "PAY IN SILVER", color: pivot}}
+  - id: rehook
+    say: "But the rat everyone is hoping to see is white."
+    claims: [c5]
+    template: photo
+    image: white
+    top: {kicker: "THE ONE TO SPOT", head: "WHITE", color: subject}
+    hits: [{at: WHITE, fx: boom}]
+    visuals:
+      - {image: white}
+  - id: luck
+    say: "Among thousands of black rats there are only a handful, believed to be Karni Mata and her sons. Spot one, and you're lucky."
+    claims: [c5, c6]
+    template: photo
+    image: white
+    top: {kicker: "ONLY A HANDFUL", head: "GOOD LUCK", color: sacred}
+    visuals:
+      - {image: rats, piece: count_field, icon: rat, count: 20000, highlight_at: HANDFUL, highlight_label: "WHITE: A HANDFUL", highlight_color: "#FFFFFF", share: 0.002}
+      - {at: SPOT, image: white}
+  - id: question
+    say: "Would you go in? Send this to the friend who screams at mice."
+    claims: [c1]
+    template: end_question
+    image: rats
+    top: {kicker: "WOULD YOU GO IN?", head: "HONESTLY", color: subject}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: rats}

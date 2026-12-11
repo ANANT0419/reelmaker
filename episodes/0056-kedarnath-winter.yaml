@@ -1,0 +1,109 @@
+# Episode 0056: Kedarnath is shut and snowed in every winter; its god is carried down to Ukhimath. Re-hook: Badrinath's six-month lamp (batch 7, "Why/where" living tradition, seasonal peg: the shrines are closed right now)
+id: "0056"
+slug: kedarnath-winter
+status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+upload_title: "Where Does Kedarnath's God Go Every Winter?"
+voice: am_michael
+speed: 1.16
+subject_words: [KEDARNATH, WINTER, SNOW, DOLI, UKHIMATH, BADRINATH, LAMP, GHEE]
+hashtags: ["#Kedarnath", "#Badrinath", "#IndianTemples", "#Shorts"]
+cover: {text: "Where's the god in *winter*?", image: snow, kicker: "KEDARNATH · WINTER", color: sacred}
+description: |
+  Where does Kedarnath's god go every winter? The Himalayan temple opens only from about April/May to October/November. On closing day (Bhai Dooj; 11 Nov in 2026) the five-faced festival idol (Panchmukhi utsav doli) is carried down the mountain in a palanquin, with night halts at Rampur and Guptkashi, to the Omkareshwar temple at Ukhimath, where Kedarnath is worshipped for the next six months.
+  Up the valley at Badrinath, priests light a ghee lamp (the Akhanda Jyoti) on closing day, meant to last six months. When the doors open in spring, priests and devotees say they find it still burning (tradition).
+
+  Which would you visit first, Kedarnath or Badrinath? Send this to whoever's planning the Char Dham.
+
+photos_wanted:
+  snow: {q: "Kedarnath temple snow", need: "Kedarnath temple covered in or surrounded by deep snow (winter), the temple large in frame"}
+  temple: {q: "Kedarnath Temple", need: "Kedarnath temple front, open season, the stone facade and the mountains behind, high resolution"}
+  doli: {q: "Kedarnath doli procession", need: "the Kedarnath palanquin (doli) carried by people in procession; if none, ILLUSTRATIVE: any Uttarakhand deity doli procession"}
+  omkar: {q: "Omkareshwar Temple Ukhimath", need: "the Omkareshwar temple at Ukhimath (Kedarnath's winter seat)"}
+  badri: {q: "Badrinath Temple snow", need: "Badrinath temple with its colourful facade, ideally with snow on the peaks"}
+  lamp: {q: "ghee lamp diya brass", need: "ILLUSTRATIVE: a single lit brass ghee lamp (diya) in a dark temple setting, close, high resolution"}
+  reopen: {q: "Badrinath Temple devotees", need: "crowds of devotees at Badrinath temple (the doors open again in spring)"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Kedarnath is open to pilgrims only from about April/May (Akshaya Tritiya) to October/November; it closes for winter on Bhai Dooj (23 Oct 2025; 11 Nov 2026).", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://www.newsonair.gov.in/shri-kedarnath-and-shri-yamunotri-temples-close-for-winter-on-bhaiya-dooj", "https://telanganatoday.com/portals-of-shri-kedarnath-dham-close-for-winter-utsav-doli-departs-for-ukhimath"]}
+  - {id: c2, status: fact, text: "After the doors close, the Panchmukhi (five-faced) utsav doli of Kedarnath is carried out in procession and leaves for its winter seat.", sources: ["https://www.lokmattimes.com/national/kedarnath-dham-closes-for-winter-lord-shivas-doli-departs-for-ukhimath-a525", "https://www.newsonair.gov.in/char-dham-shrines-kedarnath-and-yamunotri-closed-for-winter-on-bhai-dooj"]}
+  - {id: c3, status: fact, text: "The doli halts overnight at Rampur and Guptkashi and reaches the Omkareshwar temple at Ukhimath, where Kedarnath is worshipped for the next six months.", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://telanganatoday.com/portals-of-shri-kedarnath-dham-close-for-winter-utsav-doli-departs-for-ukhimath", "https://www.lokmattimes.com/national/kedarnath-dham-closes-for-winter-lord-shivas-doli-departs-for-ukhimath-a525"]}
+  - {id: c4, status: fact, text: "Badrinath also closes for winter (Oct-Nov); on closing day priests light a ghee lamp (Akhanda Jyoti) before the idol, filled to last six months.", sources: ["https://en.wikipedia.org/wiki/Badrinath_Temple", "https://www.newsonair.gov.in/uttarakhand-badrinath-dham-closes-for-winter"]}
+  - {id: c5, status: tradition, text: "Priests and devotees say the lamp is found still burning when the doors reopen about six months later (devotional claim, not independently verified).", sources: ["https://www.oneindia.com/2010/05/20/badrinathshrine-reopens-after-sixmonths.html", "https://madhwasakha.com/video-gallery/badrinath-akhanda-jyoti-2018/12"]}
+  - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Kedarnath Temple 30.7352 N, 79.0669 E; Ukhimath 30.5183 N, 79.0953 E.", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://en.wikipedia.org/wiki/Ukhimath"]}
+checks: []   # researched 2026-12-11 (research chat). Weak: c5 rests on priests' and devotees' word (labelled tradition, stamped). Coordinates in g1 only.
+
+shots:
+  - id: hook
+    say: "Right now, Kedarnath temple is shut, and buried in snow. So where did its god go?"
+    claims: [c1]
+    template: photo
+    image: snow
+    top: {kicker: "KEDARNATH · RIGHT NOW", head: "SHUT FOR WINTER", color: sacred}
+    hits: [{at: SNOW, fx: thud}]
+    visuals:
+      - {image: snow}
+      - {at: WHERE, image: temple, top: {kicker: "OPEN ONLY APR–NOV", head: "WHERE'S THE GOD?", color: pivot}}
+  - id: doli
+    say: "On closing day, priests carry his five-faced festival idol out, in a palanquin called a doli."
+    claims: [c1, c2]
+    template: photo
+    image: doli
+    top: {kicker: "CLOSING DAY", head: "THE DOLI", color: subject}
+    visuals:
+      - {image: doli}
+  - id: route
+    say: "It's walked down the mountain, with night stops at Rampur and Guptkashi, until it reaches Ukhimath."
+    claims: [c3, g1]
+    template: photo
+    image: omkar
+    top: {kicker: "DOWN THE MOUNTAIN", head: "TO UKHIMATH", color: emph}
+    visuals:
+      - {piece: site_map, style: night, place_at: UKHIMATH,
+         pins: [{name: "KEDARNATH", lat: 30.7352, lon: 79.0669, ring: 46}, {name: "UKHIMATH", lat: 30.5183, lon: 79.0953, ring: 34}]}
+  - id: winter
+    say: "For the next six months, Kedarnath is worshipped here, at the Omkareshwar temple."
+    claims: [c1, c3]
+    template: photo
+    image: omkar
+    top: {kicker: "WINTER SEAT", head: "OMKARESHWAR, UKHIMATH", color: sacred}
+    visuals:
+      - {image: omkar}
+      - {at: SIX, piece: year_ring, from_month: 10.35, to_month: 4.3, from_label: "DOORS SHUT", from_sub: "BHAI DOOJ", to_label: "DOORS OPEN", to_sub: "APR–MAY", unit: MONTHS, count: 6, icon: lamp}
+  - id: rehook
+    say: "But up the valley, at Badrinath, they do something stranger."
+    claims: [c4]
+    template: photo
+    image: badri
+    top: {kicker: "MEANWHILE AT", head: "BADRINATH", color: pivot}
+    hits: [{at: STRANGER, fx: whoosh}]
+    visuals:
+      - {image: badri}
+  - id: lamp
+    say: "Before the doors close, priests light a ghee lamp, filled to burn for six months."
+    claims: [c4]
+    template: photo
+    image: lamp
+    top: {kicker: "AKHANDA JYOTI", head: "ONE LAMP", color: sacred}
+    visuals:
+      - {image: lamp, grade: firelight, tag: "ILLUSTRATIVE · A GHEE LAMP, NOT BADRINATH'S"}
+  - id: payoff
+    say: "And when they open again in spring, devotees say it's still burning. A miracle, or a very good lamp? You decide."
+    claims: [c5]
+    template: photo
+    image: reopen
+    top: {kicker: "SIX MONTHS LATER", head: "STILL BURNING?", color: subject}
+    hits: [{at: BURNING, fx: boom}]
+    visuals:
+      - {image: reopen}
+      - {at: MIRACLE, image: lamp, grade: firelight, tag: "ILLUSTRATIVE · A GHEE LAMP, NOT BADRINATH'S", top: {kicker: "MIRACLE OR", head: "A GOOD LAMP?", color: pivot}}
+  - id: question
+    say: "Which would you visit first, Kedarnath or Badrinath? Send this to whoever's planning the Char Dham."
+    claims: [c1, c4]
+    template: end_question
+    image: snow
+    top: {kicker: "KEDARNATH OR BADRINATH?", head: "PICK ONE", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {split: [temple, badri], labels: ["KEDARNATH", "BADRINATH"]}

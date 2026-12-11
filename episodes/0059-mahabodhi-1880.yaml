@@ -1,0 +1,114 @@
+# Episode 0059: The Mahabodhi temple c. 1880 vs today (then vs now); re-hook: the Bodhi tree itself was replanted in 1881, and where its cutting came from is argued (batch 7, then-vs-now with a real old photo)
+id: "0059"
+slug: mahabodhi-1880
+status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+upload_title: "What Did the Buddha's Temple Look Like in 1880?"
+voice: am_michael
+speed: 1.16
+subject_words: [MAHABODHI, BODH, GAYA, BUDDHA, 1880, BEGLAR, CUNNINGHAM, TREE, 1876, 1881]
+hashtags: ["#BodhGaya", "#Mahabodhi", "#Buddha", "#Shorts"]
+cover: {text: "The Buddha's temple in *1880*", image: then, kicker: "BODH GAYA", color: sacred}
+description: |
+  What did the Buddha's temple look like in 1880? The Mahabodhi temple at Bodh Gaya, Bihar, stands where the Buddha is said to have attained enlightenment. By the 19th century it was dilapidated; photographs taken before the repairs show the ruinous brick tower. From 1880 the British colonial government restored it under Alexander Cunningham and J. D. Beglar (V&A prints of 1883 show the tower in scaffolding). Today its central tower rises about 55 m.
+  The tree changed too. Cunningham found the old Bodhi tree "very much decayed" in 1862; what remained fell in a storm in 1876; the present tree was planted in 1881. Sources disagree on where it came from: a cutting of Sri Lanka's Jaya Sri Maha Bodhi (itself grown from the original), or a young shoot of the old Bodh Gaya tree (contested).
+
+  Is it still the same tree? Tell me what you think.
+
+photos_wanted:
+  then: {q: "Bodh gaya before restoration", need: "OLD PHOTO: the Mahabodhi temple before its 1880s restoration (File:Bodh gaya before restoration.jpg or a Beglar/British Library print), the whole tower"}
+  now: {q: "Mahabodhi Temple Bodh Gaya", need: "the Mahabodhi temple today, whole tower, from the SAME angle as the old photo (east front) if possible, high resolution"}
+  scaffold: {q: "Mahabodhi temple 1883 scaffolding", need: "OLD PHOTO: the Mahabodhi tower covered in scaffolding during the 1880s restoration (Beglar, V&A / British Library); else File:Bodh Gaya 1899.jpg"}
+  tree: {q: "Bodhi tree Mahabodhi temple", need: "the Bodhi tree at Bodh Gaya today, with the temple wall or railings, prayer flags"}
+  oldtree: {q: "Bodhi tree Buddhagaya 19th century photograph", need: "OLD PHOTO of the Bodhi tree at Bodh Gaya in the 19th century; if none, ILLUSTRATIVE: an old, decayed pipal (Ficus religiosa) tree"}
+  srimaha: {q: "Jaya Sri Maha Bodhi Anuradhapura", need: "the Jaya Sri Maha Bodhi tree at Anuradhapura, Sri Lanka"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: tradition, text: "The Mahabodhi temple at Bodh Gaya stands at the place where the Buddha is said to have attained enlightenment.", sources: ["https://en.wikipedia.org/wiki/Mahabodhi_Temple", "https://www.britannica.com/topic/Mahabodhi-Temple"]}
+  - {id: c2, status: fact, text: "Photographs of the temple 'before restoration' (J. D. Beglar and others, 1870s-1880) show it before the 1880s repairs.", sources: ["https://searcharchives.bl.uk/catalog/041-003133680", "https://en.wikipedia.org/wiki/Mahabodhi_Temple"]}
+  - {id: c3, status: fact, text: "From 1880 the British colonial government restored the temple under Alexander Cunningham and J. D. Beglar (appointment authorised in 1880); prints of 1883 show the tower in scaffolding.", sources: ["https://en.wikipedia.org/wiki/Mahabodhi_Temple", "https://searcharchives.bl.uk/catalog/041-003133680", "https://collections.vam.ac.uk/item/O175908/mahabodhi-temple-at-bodh-gaya-photograph-joseph-beglar"]}
+  - {id: c4, status: fact, text: "The temple's central tower rises about 55 m; it was heavily renovated in the 19th century.", sources: ["https://en.wikipedia.org/wiki/Mahabodhi_Temple", "https://asi.nic.in/pages/WorldHeritageMahabodhi"]}
+  - {id: c5, status: fact, text: "Cunningham found the Bodhi tree 'very much decayed' in 1862; what remained was destroyed in a storm in 1876.", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_5"]}
+  - {id: c6, status: fact, text: "The present Bodhi tree at Bodh Gaya was planted in 1881 (credited to Cunningham).", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_5"]}
+  - {id: c7, status: contested, text: "Its origin is disputed: Wikipedia says a cutting of Sri Lanka's Jaya Sri Maha Bodhi (grown from a sapling of the original, 288 BCE per the Mahavamsa); Cunningham wrote that a young scion of the parent tree was ready to take its place.", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_4"]}
+checks: []   # researched 2026-12-11 (research chat). The Springer chapters were seen as search summaries only (read before ready). Old photos: public domain (19th c.); check the Commons tags.
+
+shots:
+  - id: hook
+    say: "This is the temple where the Buddha is said to have found enlightenment. Around eighteen eighty."
+    claims: [c1, c2]
+    template: photo
+    image: then
+    top: {kicker: "BODH GAYA · c. 1880", head: "THE BUDDHA'S TEMPLE", color: sacred}
+    hits: [{at: EIGHTEEN, fx: thud}]
+    visuals:
+      - {image: then}
+  - id: ruin
+    say: "By then, the old brick tower was crumbling."
+    claims: [c2]
+    template: photo
+    image: then
+    top: {kicker: "BEFORE RESTORATION", head: "CRUMBLING", color: emph}
+    visuals:
+      - {image: then}
+  - id: rebuild
+    say: "From eighteen eighty, British archaeologists Alexander Cunningham and Joseph Beglar rebuilt it, in scaffolding up to the top."
+    claims: [c3]
+    template: photo
+    image: scaffold
+    top: {kicker: "FROM 1880", head: "REBUILT", color: subject}
+    visuals:
+      - {image: scaffold}
+  - id: now
+    say: "Today, its fifty-five-metre tower looks like this."
+    claims: [c4]
+    template: photo
+    image: now
+    top: {kicker: "TODAY", head: "55 METRES", color: subject}
+    hits: [{at: TODAY, fx: whoosh}]
+    visuals:
+      - {then_now: [then, now], labels: ["c. 1880", "TODAY"], swap_at: TODAY}
+  - id: rehook
+    say: "But the biggest change here isn't the stone. It's the tree."
+    claims: [c5]
+    template: photo
+    image: tree
+    top: {kicker: "THE REAL CHANGE", head: "THE TREE", color: pivot}
+    hits: [{at: TREE, fx: boom}]
+    visuals:
+      - {image: now}
+      - {at: TREE, image: tree}
+  - id: storm
+    say: "The old Bodhi tree was already rotting when a storm brought it down, in eighteen seventy-six."
+    claims: [c5]
+    template: photo
+    image: oldtree
+    top: {kicker: "STORM", head: "1876", color: emph}
+    visuals:
+      - {image: oldtree}
+  - id: planted
+    say: "The tree pilgrims touch today was planted in eighteen eighty-one."
+    claims: [c6]
+    template: photo
+    image: tree
+    top: {kicker: "PLANTED", head: "1881", color: subject}
+    visuals:
+      - {image: tree}
+  - id: where
+    say: "Some say from a cutting of Sri Lanka's sacred tree, itself grown from the original. Others say from a shoot of the old one."
+    claims: [c7]
+    template: photo
+    image: srimaha
+    top: {kicker: "GROWN FROM WHAT?", head: "TWO STORIES", color: pivot}
+    visuals:
+      - {split: [srimaha, tree], labels: ["SRI LANKA'S TREE", "THE OLD SHOOT"]}
+  - id: question
+    say: "So, is it still the same tree? Tell me what you think."
+    claims: [c7]
+    template: end_question
+    image: then
+    top: {kicker: "SAME TREE?", head: "YOU DECIDE", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {then_now: [then, now], labels: ["c. 1880", "TODAY"], swap_at: SAME, back_at: THINK}

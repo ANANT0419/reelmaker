@@ -1,0 +1,113 @@
+# Episode 0057: Why millions of Sabarimala pilgrims dress in black for 41 days; twist: many stop at a mosque for Vavar on the way; 1906 vs now (batch 7, "Why...?" living tradition, peg: Mandala season, Nov 17 - Dec 27 2026)
+id: "0057"
+slug: sabarimala-41-days
+status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+upload_title: "Why Do Millions of Pilgrims Wear Black for 41 Days?"
+voice: am_michael
+speed: 1.16
+subject_words: [SABARIMALA, BLACK, IRUMUDI, STEPS, ERUMELY, VAVAR, MOSQUE, AYYAPPA]
+hashtags: ["#Sabarimala", "#Ayyappa", "#Kerala", "#Shorts"]
+cover: {text: "Black for *41 days*. Why?", image: pilgrims, kicker: "SABARIMALA · KERALA", color: sacred}
+description: |
+  Why do millions of pilgrims wear black for 41 days? They are keeping the vratham for Sabarimala, the Ayyappan hill temple in Kerala's forests. The vow begins with a bead necklace (mala, often rudraksha or tulasi); then a vegetarian diet, no alcohol, celibacy, no anger, no haircuts, and plain black or blue clothes. Each pilgrim carries an irumudi, a two-part cloth bundle of offerings, on the head; by custom no one without it may climb the 18 sacred steps (Pathinettampadi).
+  Many pilgrims also stop at the Vavar mosque in Erumely: in the legend, Vavar was Ayyappan's Muslim companion (tradition).
+  In 1906 the Travancore State Manual recorded over 10,000 pilgrims in the Mandala season; the board reported about 51 lakh in 2025-26 (estimate; counts differ).
+
+  Has someone in your family done the 41 days? Send this to someone going this year.
+
+photos_wanted:
+  pilgrims: {q: "Sabarimala pilgrims black dress", need: "Ayyappa pilgrims dressed in black, many of them, faces and clothes clear"}
+  temple: {q: "Sabarimala Sannidhanam", need: "the Sabarimala temple (sannidhanam) on its hill, with the forest"}
+  mala: {q: "rudraksha mala beads", need: "ILLUSTRATIVE: a rudraksha bead necklace (mala), close, high resolution"}
+  irumudi: {q: "Irumudi kettu Sabarimala", need: "a pilgrim carrying the irumudi bundle on the head, or the irumudi itself"}
+  steps: {q: "Pathinettampadi 18 steps Sabarimala", need: "the 18 sacred steps (Pathinettampadi) leading to the Sabarimala shrine"}
+  vavar: {q: "Vavar mosque Erumely", need: "the Vavar mosque (Nainar Juma Masjid) at Erumely, ideally with pilgrims"}
+  crowd: {q: "Sabarimala crowd pilgrims queue", need: "a huge crowd or queue of pilgrims at Sabarimala or Pamba"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "During the 41-day vratham before the Sabarimala pilgrimage, devotees wear plain black or blue clothes.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://en.wikipedia.org/wiki/Ayyappan"]}
+  - {id: c2, status: fact, text: "Sabarimala (Sree Dharma Sastha / Ayyappan temple) is a hill temple in the forests of Pathanamthitta, Kerala, open mainly in the Mandala season (from 17 Nov in 2026).", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://www.onmanorama.com/news/kerala/2026/11/17/heavy-rush-at-sabarimala-as-mandala-pilgrimage-season-begins.html"]}
+  - {id: c3, status: tradition, text: "The vow begins with wearing a mala (rudraksha or tulasi beads); pilgrims keep a vegetarian diet, celibacy, no alcohol, no profanity, control anger and let hair and nails grow.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://www.prokerala.com/festivals/sabarimala-mandala-kalam.html"]}
+  - {id: c4, status: estimate, text: "Millions of pilgrims each season: the Travancore Devaswom Board put 2025-26 at about 51 lakh (a later court figure says 78.68 lakh; counts differ).", sources: ["https://english.deshabhimani.com/deshabhimani-english-/kerala-news/sabarimala-records-429-crore-revenue-51-lakh-pilgrims-03521", "https://www.dailyexcelsior.com/?p=2139076", "https://www.verdictum.in/court-updates/high-courts/kerala-high-court/suo-motu-v-state-of-kerala-wpc-no-8529-of-2026-caps-daily-devotees-at-75000-sabarimala-pilgrimage-1611632"]}
+  - {id: c5, status: fact, text: "Pilgrims carry the irumudi (irumudikkettu), a two-compartment cloth bag of offerings, on their heads.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://en.wikipedia.org/wiki/Ayyappan"]}
+  - {id: c6, status: tradition, text: "By custom, no pilgrim without an irumudi may climb the 18 sacred steps (Pathinettampadi), covered in panchaloha since 1985.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://en.wikipedia.org/wiki/Pathinettampadi"]}
+  - {id: c7, status: tradition, text: "Many pilgrims visit the Vavar mosque at Erumely, opposite an Ayyappan temple; in legend Vavar was Ayyappan's Muslim companion. A Vavar shrine also stands next to the Sabarimala temple.", sources: ["https://en.wikipedia.org/wiki/Vavar", "https://en.wikipedia.org/wiki/Sabarimala_Temple"]}
+  - {id: c8, status: fact, text: "The Travancore State Manual (V. Nagam Aiya, 1906) records over 10,000 pilgrims at Sabarimala during the Mandala Pooja season.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://printing.kerala.gov.in/wp-content/uploads/2018/07/Travancore-State-Manual-1906.pdf"]}
+  - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Sabarimala Temple 9.4346 N, 77.0814 E; Erumely 9.4711 N, 76.7650 E.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://en.wikipedia.org/wiki/Erumely"]}
+checks: []   # researched 2026-12-11 (research chat). Faith-sensitive: no mention of the temple-entry court case. c8's second link is the 1906 manual PDF (Kerala govt press), not yet opened: check the page before ready. c4: counts differ, said as "about".
+
+shots:
+  - id: hook
+    say: "Right now, millions of pilgrims in south India are dressed only in black. For forty-one days."
+    claims: [c1, c4]
+    template: photo
+    image: pilgrims
+    top: {kicker: "FOR 41 DAYS", head: "ONLY BLACK", color: sacred}
+    hits: [{at: BLACK, fx: thud}, {at: DAYS, fx: boom}]
+    visuals:
+      - {image: pilgrims}
+  - id: where
+    say: "They're bound for Sabarimala, a hill temple deep in Kerala's forests."
+    claims: [c2]
+    template: photo
+    image: temple
+    top: {kicker: "KERALA", head: "SABARIMALA", color: subject}
+    visuals:
+      - {image: temple}
+  - id: vow
+    say: "The vow starts with a bead necklace. Then no meat, no alcohol, no anger, and no haircuts."
+    claims: [c3]
+    template: photo
+    image: mala
+    top: {kicker: "THE VOW", head: "41 DAYS OF NO", color: emph}
+    visuals:
+      - {image: mala, tag: "ILLUSTRATIVE · A RUDRAKSHA MALA"}
+      - {at: MEAT, piece: year_ring, from_month: 10.53, to_month: 11.87, from_label: "MALA ON", from_sub: "NOV 17", to_label: "MANDALA ENDS", to_sub: "LATE DEC", unit: DAYS, count: 41, icon: dot}
+  - id: irumudi
+    say: "Each one carries an irumudi, a two-part bundle of offerings, on the head."
+    claims: [c5]
+    template: photo
+    image: irumudi
+    top: {kicker: "ON THE HEAD", head: "THE IRUMUDI", color: sacred}
+    visuals:
+      - {image: irumudi}
+  - id: steps
+    say: "Without one, you can't climb the eighteen sacred steps to the shrine."
+    claims: [c6]
+    template: photo
+    image: steps
+    top: {kicker: "NO IRUMUDI, NO CLIMB", head: "18 STEPS", color: subject}
+    hits: [{at: EIGHTEEN, fx: thud}]
+    visuals:
+      - {image: steps}
+  - id: rehook
+    say: "But here's the stop people don't expect. Many pray first at a mosque in Erumely, for Vavar, Ayyappa's Muslim friend in the legend."
+    claims: [c7, g1]
+    template: photo
+    image: vavar
+    top: {kicker: "ON THE WAY", head: "A MOSQUE", color: pivot}
+    hits: [{at: MOSQUE, fx: boom}]
+    visuals:
+      - {piece: site_map, style: land, place_at: ERUMELY,
+         pins: [{name: "SABARIMALA", lat: 9.4346, lon: 77.0814, ring: 40}, {name: "ERUMELY", lat: 9.4711, lon: 76.7650, ring: 30}]}
+      - {at: MOSQUE, image: vavar, top: {kicker: "ERUMELY", head: "VAVAR'S MOSQUE", color: pivot}}
+  - id: numbers
+    say: "In nineteen-oh-six, about ten thousand pilgrims came in a season. Last season, around fifty-one lakh."
+    claims: [c8, c4]
+    template: photo
+    image: crowd
+    top: {kicker: "1906 → 2025", head: "THE CROWD", color: emph}
+    visuals:
+      - {image: crowd, piece: count_field, icon: person, count: 10000, plus: "+", label: "PILGRIMS, 1906"}
+      - {at: LAST, image: crowd, piece: count_field, icon: person, count: 5100000, label: "PILGRIMS, 2025–26 (ABOUT)"}
+  - id: question
+    say: "Has someone in your family done the forty-one days? Tell me how it went. And send this to someone going this year."
+    claims: [c1]
+    template: end_question
+    image: pilgrims
+    top: {kicker: "YOUR FAMILY?", head: "41 DAYS", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: pilgrims}

@@ -1,0 +1,108 @@
+# Episode 0061: The "2,000-year-old bicycle" carved on the Panchavarnaswamy temple, Woraiyur (Tiruchirappalli): most likely added in a 1920s renovation; second beat: Salamanca's astronaut, added in 1992 (batch 7, hidden detail + myth-flip on a question people argue about)
+id: "0061"
+slug: bicycle-carving
+status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+upload_title: "Is This a 2,000-Year-Old Bicycle on a Temple?"
+voice: am_michael
+speed: 1.16
+subject_words: [BICYCLE, CARVING, TEMPLE, WORAIYUR, TRICHY, 1817, 1920S, ASTRONAUT, SALAMANCA, 1992]
+hashtags: ["#IndianTemples", "#TamilNadu", "#FactCheck", "#Shorts"]
+cover: {text: "A *bicycle* on an old temple?", image: carving, kicker: "TIRUCHIRAPPALLI", color: subject}
+description: |
+  Is this a 2,000-year-old bicycle carved on a temple? A small relief of a man on a bicycle on the Panchavarnaswamy temple at Woraiyur, Tiruchirappalli, went viral as "proof" that ancient India had bicycles. The temple is old (praised in the 7th-century Tevaram hymns), but the first two-wheeled running machine, Karl Drais's draisine, was built in Germany in 1817, and pedals came decades later. Fact-checkers (Alt News, The Quint) report that local historian Dr Kalaikovan links the carving to a renovation of the temple in the 1920s, when a bicycle was still a novelty in town (estimate).
+  Spain has the same puzzle: an astronaut on the 16th-century New Cathedral of Salamanca, added during its 1992 restoration as a symbol of the 20th century.
+
+  Seen something modern hiding on an old temple near you? Tell me where.
+
+photos_wanted:
+  carving: {q: "Panchavarnaswamy temple bicycle carving", need: "the relief of a man on a bicycle on the Panchavarnaswamy temple, Woraiyur (Tiruchirappalli), close and sharp. If Commons has none, say so: the reel depends on it"}
+  temple: {q: "Panchavarnaswamy Temple Woraiyur", need: "the Panchavarnaswamy temple at Woraiyur, Tiruchirappalli: gopuram or entrance"}
+  draisine: {q: "Draisine Laufmaschine 1817 museum", need: "a real draisine / Laufmaschine (Drais running machine, no pedals) in a museum, side view"}
+  oldbike: {q: "1920s bicycle India photograph", need: "ILLUSTRATIVE: an old photo of a bicycle or cyclist from the 1910s-1920s (India if possible)"}
+  astronaut: {q: "Salamanca cathedral astronaut", need: "the astronaut carving on the Puerta de Ramos of the New Cathedral, Salamanca, close"}
+  cathedral: {q: "New Cathedral of Salamanca facade", need: "the New Cathedral of Salamanca, Puerta de Ramos (north side) or the facade, wide"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "A relief of a man on a bicycle is carved on the Panchavarnaswamy temple at Woraiyur, Tiruchirappalli, Tamil Nadu.", sources: ["https://www.altnews.in/invention-of-bicycle-credited-to-ancient-india-based-on-misleading-photos", "https://www.thequint.com/news/webqoof/fake-news-bicycle-carving-in-south-indian-temple"]}
+  - {id: c2, status: fact, text: "Viral posts claimed it is about 2,000 years old, proving ancient Indians had bicycles; fact-checkers rated the claim false.", sources: ["https://www.altnews.in/invention-of-bicycle-credited-to-ancient-india-based-on-misleading-photos", "https://www.thequint.com/news/webqoof/fake-news-bicycle-carving-in-south-indian-temple"]}
+  - {id: c3, status: fact, text: "The temple's deity is praised in the 7th-century Tamil Saiva canon, the Tevaram (the temple itself is Chola-era).", sources: ["https://en.wikipedia.org/wiki/Panchavarnaswamy_Temple", "https://www.altnews.in/invention-of-bicycle-credited-to-ancient-india-based-on-misleading-photos"]}
+  - {id: c4, status: fact, text: "The first two-wheeled running machine (draisine / dandy horse) was built by Karl Drais in Germany in 1817; pedal bicycles followed in the 1860s.", sources: ["https://en.wikipedia.org/wiki/Dandy_horse", "https://www.britannica.com/technology/bicycle"]}
+  - {id: c5, status: estimate, text: "Local historian Dr Kalaikovan links the carving to a renovation of the temple in the 1920s, when a bicycle was still a novelty in the town.", sources: ["https://www.altnews.in/invention-of-bicycle-credited-to-ancient-india-based-on-misleading-photos", "https://www.thequint.com/news/webqoof/fake-news-bicycle-carving-in-south-indian-temple"]}
+  - {id: c6, status: fact, text: "The astronaut carved on the 16th-century New Cathedral of Salamanca was added during the 1992 restoration of its Puerta de Ramos.", sources: ["https://leadstories.com/hoax-alert/2020/11/fact-check-the-astronaut-stone-carving-on-the-cathedral-of-salamanca-is-not-a-mystery.html", "https://www.irishtimes.com/life-and-style/travel/europe/how-did-an-astronaut-come-to-be-carved-into-the-portico-of-salamanca-s-cathedral-1.1643365", "https://www.altnews.in/invention-of-bicycle-credited-to-ancient-india-based-on-misleading-photos"]}
+  - {id: c7, status: fact, text: "The restorers chose the astronaut as a symbol of the 20th century.", sources: ["https://leadstories.com/hoax-alert/2020/11/fact-check-the-astronaut-stone-carving-on-the-cathedral-of-salamanca-is-not-a-mystery.html", "https://www.irishtimes.com/life-and-style/travel/europe/how-did-an-astronaut-come-to-be-carved-into-the-portico-of-salamanca-s-cathedral-1.1643365"]}
+checks: []   # researched 2026-12-11 (research chat). Alt News and The Quint read in full; Lead Stories / Irish Times / Britannica seen as search summaries (read before ready). Neutral tone: no politicians named. RISK: if Commons has no free photo of the carving, drop the reel (a stand-in can't carry the hook).
+
+shots:
+  - id: hook
+    say: "Look closely at this temple wall in Tamil Nadu. That's a man, riding a bicycle."
+    claims: [c1]
+    template: photo
+    image: carving
+    top: {kicker: "ON A TAMIL TEMPLE", head: "A BICYCLE?", color: subject}
+    hits: [{at: BICYCLE, fx: boom}]
+    visuals:
+      - {image: carving}
+  - id: claim
+    say: "Viral posts call it two thousand years old. Proof, they say, that ancient India had bikes."
+    claims: [c2]
+    template: photo
+    image: carving
+    top: {kicker: "THE VIRAL CLAIM", head: "2,000 YEARS OLD?", color: pivot}
+    stamp: {kind: contested, at: PROOF}
+    visuals:
+      - {image: carving}
+  - id: temple
+    say: "The temple really is old: Panchavarnaswamy, in Trichy, praised in seventh-century hymns."
+    claims: [c3]
+    template: photo
+    image: temple
+    top: {kicker: "WORAIYUR · TRICHY", head: "PANCHAVARNASWAMY", color: sacred}
+    visuals:
+      - {image: temple}
+  - id: bikes
+    say: "But the first bicycle, with no pedals, was built in Germany in eighteen seventeen. Pedals came decades later."
+    claims: [c4]
+    template: photo
+    image: draisine
+    top: {kicker: "GERMANY · 1817", head: "THE FIRST BIKE", color: emph}
+    visuals:
+      - {image: draisine}
+  - id: rehook
+    say: "So who carved it? A local historian links it to a renovation in the nineteen-twenties, when a bicycle was still a novelty in town."
+    claims: [c5]
+    template: photo
+    image: oldbike
+    top: {kicker: "MOST LIKELY", head: "THE 1920s", color: subject}
+    hits: [{at: TWENTIES, fx: boom}]
+    visuals:
+      - {image: carving, top: {kicker: "SO WHO", head: "CARVED IT?", color: pivot}}
+      - {at: RENOVATION, image: oldbike, tag: "ILLUSTRATIVE · AN EARLY 20TH-CENTURY BICYCLE"}
+  - id: spain
+    say: "Spain has the same puzzle: an astronaut, on a sixteenth-century cathedral in Salamanca."
+    claims: [c6]
+    template: photo
+    image: astronaut
+    top: {kicker: "SALAMANCA, SPAIN", head: "AN ASTRONAUT?", color: pivot}
+    visuals:
+      - {image: cathedral}
+      - {at: ASTRONAUT, image: astronaut}
+  - id: answer
+    say: "It was added in a restoration in nineteen ninety-two, as a symbol of the twentieth century."
+    claims: [c6, c7]
+    template: photo
+    image: astronaut
+    top: {kicker: "ADDED IN", head: "1992", color: subject}
+    hits: [{at: RESTORATION, fx: thud}]
+    visuals:
+      - {image: astronaut}
+  - id: question
+    say: "Have you spotted something modern hiding on an old temple near you? Tell me where."
+    claims: [c1, c6]
+    template: end_question
+    image: carving
+    top: {kicker: "NEAR YOU?", head: "SPOT ONE", color: subject}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {split: [carving, astronaut], labels: ["TRICHY · 1920s?", "SALAMANCA · 1992"]}
