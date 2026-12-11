@@ -1,18 +1,18 @@
 {
- "at": "2026-12-11T07:50:29Z",
+ "at": "2026-12-11T11:21:13Z",
  "state": "warn",
- "summary": "Everything runs; 8 warnings and 24 cleanup proposals to look at.",
- "score": 68,
+ "summary": "Everything runs; 9 warnings and 5 cleanup proposals to look at.",
+ "score": 64,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48739685137"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48772187413"
   },
   "wf.produce": {
    "health": "warn",
    "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48729257754"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48764789750"
   },
   "wf.render-check": {
    "health": "warn",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48737868768"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48741018283"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -35,24 +35,24 @@
    "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48702148998"
   },
   "wf.watchdog": {
-   "health": "ok",
-   "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48738281172"
+   "health": "warn",
+   "note": "Watchdog: The hourly Claude tick has stopped. last Claude tick 3.6 h ago: idle: 18 scheduled ahead (cap 20), no new batch; watchdog healthy.",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48765900712"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48735944153"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48770210566"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48726892926"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48771176571"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48730294165"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48766056037"
   },
   "wf.schedule-public": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48739623115"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48772242821"
   },
   "mod.produce": {
    "health": "ok",
@@ -216,7 +216,7 @@
   },
   "data.config": {
    "health": "warn",
-   "note": "docs/14-continuous.md:54 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 13:00 19:00.",
+   "note": "docs/14-continuous.md:55 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 13:00 19:00.",
    "url": null
   },
   "data.episodes": {
@@ -391,141 +391,11 @@
  ],
  "cleanup": [
   {
-   "id": "branch:claude/auditor",
-   "what": "delete branch claude/auditor",
+   "id": "branch:claude/thennow-stamps",
+   "what": "delete branch claude/thennow-stamps",
    "why": "fully merged into main (no commits of its own)",
    "risk": "low",
    "owner": "lead",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/batch7-gate",
-   "what": "delete branch claude/batch7-gate",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "ticks",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/cloud-builder",
-   "what": "delete branch claude/cloud-builder",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "build",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/control-room",
-   "what": "delete branch claude/control-room",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "dashboard",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/growth-study",
-   "what": "delete branch claude/growth-study",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "growth",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/instagram",
-   "what": "delete branch claude/instagram",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "instagram",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/scenes-generic",
-   "what": "delete branch claude/scenes-generic",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "editing",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/studio-dashboard",
-   "what": "delete branch claude/studio-dashboard",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "dashboard",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/studio-fixes",
-   "what": "delete branch claude/studio-fixes",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "dashboard",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/trends",
-   "what": "delete branch claude/trends",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "trends",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:claude/tutorial-study",
-   "what": "delete branch claude/tutorial-study",
-   "why": "fully merged into main (no commits of its own)",
-   "risk": "low",
-   "owner": "lead",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:render/batch1",
-   "what": "delete branch render/batch1",
-   "why": "all its reels (0003 0004) are posted; 11 commits not on main are review sheets/build history",
-   "risk": "low",
-   "owner": "ticks",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:render/batch2",
-   "what": "delete branch render/batch2",
-   "why": "all its reels (0005 0008) are posted; 3 commits not on main are review sheets/build history",
-   "risk": "low",
-   "owner": "ticks",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:render/batch5",
-   "what": "delete branch render/batch5",
-   "why": "all its reels (0011) are posted; 4 commits not on main are review sheets/build history",
-   "risk": "low",
-   "owner": "ticks",
    "needs_ok": null,
    "size_mb": null,
    "approved": false
@@ -538,67 +408,7 @@
    "owner": "instagram",
    "needs_ok": "instagram",
    "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:render/temples",
-   "what": "delete branch render/temples",
-   "why": "all its reels (0012 0013 0014 0015 0016 0017) are posted; 4 commits not on main are review sheets/build history",
-   "risk": "low",
-   "owner": "ticks",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:render/temples2",
-   "what": "delete branch render/temples2",
-   "why": "all its reels (0018 0019 0020 0021 0022) are posted; 10 commits not on main are review sheets/build history",
-   "risk": "low",
-   "owner": "ticks",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:render/temples3",
-   "what": "delete branch render/temples3",
-   "why": "all its reels (0028) are posted; 11 commits not on main are review sheets/build history",
-   "risk": "low",
-   "owner": "ticks",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "branch:render/temples5",
-   "what": "delete branch render/temples5",
-   "why": "all its reels (0033) are posted; 11 commits not on main are review sheets/build history",
-   "risk": "low",
-   "owner": "ticks",
-   "needs_ok": null,
-   "size_mb": null,
-   "approved": false
-  },
-  {
-   "id": "review:0013",
-   "what": "delete review review/0013/",
-   "why": "reel is on every platform; sheets no longer needed",
-   "risk": "low",
-   "owner": "lead",
-   "needs_ok": null,
-   "size_mb": 0.5,
-   "approved": false
-  },
-  {
-   "id": "review:0041",
-   "what": "delete review review/0041/",
-   "why": "reel is on every platform; sheets no longer needed",
-   "risk": "low",
-   "owner": "lead",
-   "needs_ok": null,
-   "size_mb": 1.9,
-   "approved": false
+   "approved": true
   },
   {
    "id": "previews:posted",
@@ -608,7 +418,7 @@
    "owner": "dashboard",
    "needs_ok": "dashboard",
    "size_mb": 53.3,
-   "approved": false
+   "approved": true
   },
   {
    "id": "module:build",
@@ -618,7 +428,7 @@
    "owner": "lead",
    "needs_ok": "lead",
    "size_mb": null,
-   "approved": false
+   "approved": true
   },
   {
    "id": "module:render",
@@ -628,7 +438,7 @@
    "owner": "lead",
    "needs_ok": "lead",
    "size_mb": null,
-   "approved": false
+   "approved": true
   }
  ],
  "failures": [
@@ -679,10 +489,10 @@
    "node": "wf.instagram"
   },
   {
-   "id": "cons.doc-yt.14-continuous.md:54",
+   "id": "cons.doc-yt.14-continuous.md:55",
    "area": "docs",
    "level": "warn",
-   "text": "docs/14-continuous.md:54 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 13:00 19:00.",
+   "text": "docs/14-continuous.md:55 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 13:00 19:00.",
    "node": "data.config"
   },
   {
@@ -691,6 +501,13 @@
    "level": "warn",
    "text": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
    "node": "wf.instagram"
+  },
+  {
+   "id": "meta.wd-problem.0",
+   "area": "meta",
+   "level": "warn",
+   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 3.6 h ago: idle: 18 scheduled ahead (cap 20), no new batch; watchdog healthy. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/1",
+   "node": "wf.watchdog"
   },
   {
    "id": "rec.produce.yml",
@@ -730,25 +547,25 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 356,
-  "github_min": 903,
-  "mac_min": 174,
+  "runs": 377,
+  "github_min": 1245,
+  "mac_min": 100,
   "by_workflow_min": {
-   "clock.yml": 782,
-   "produce.yml": 38,
+   "clock.yml": 1136,
    "render-check.yml": 31,
-   "trends.yml": 17,
-   "instagram.yml": 10,
+   "produce.yml": 25,
+   "trends.yml": 16,
    "watchdog.yml": 10,
+   "instagram.yml": 10,
    "covers-set.yml": 7,
-   "audit.yml": 2,
+   "audit.yml": 3,
    "stats.yml": 2,
    "covers.yml": 2,
-   "instagram-check.yml": 1,
-   "probe-thumbs.yml": 1
+   "probe-thumbs.yml": 1,
+   "instagram-check.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
-  "youtube_uploads_24h": 22,
+  "youtube_uploads_24h": 13,
   "instagram_posts_24h": 2,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
@@ -759,7 +576,7 @@
  "size_history": [
   [
    "2026-12-11",
-   292838
+   295932
   ]
  ]
 }

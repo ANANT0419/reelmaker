@@ -2,66 +2,106 @@
 - id: branch:claude/auditor
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/batch7-gate
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/cloud-builder
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/control-room
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/growth-study
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/instagram
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/scenes-generic
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/studio-dashboard
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/studio-fixes
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/trends
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:claude/tutorial-study
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:render/batch1
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:render/batch2
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:render/batch5
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:render/ig-test
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
 - id: branch:render/temples
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:render/temples2
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:render/temples3
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: branch:render/temples5
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: deleted
 - id: review:0013
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: removed
 - id: review:0041
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
+  done: 2026-12-11T11:21Z
+  result: removed
 - id: previews:posted
   approved_at: 2026-12-11T11:20Z
   by: owner in chat ('yes to all')
