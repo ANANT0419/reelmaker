@@ -41,6 +41,14 @@ button{cursor:pointer}
 .sp{flex:1}
 .fresh{color:var(--ink3);font-size:11.5px;white-space:nowrap}
 .pill{display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line2);border-radius:99px;font-size:12px;color:var(--ink2);white-space:nowrap}
+.macpill{display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:550;white-space:nowrap;border:1px solid;background:none;font-variant-numeric:tabular-nums;transition:background .2s,border-color .2s}
+.macpill.ok{color:var(--live);border-color:rgba(200,241,105,.4);background:var(--live-dim)}
+.macpill.wait{color:var(--warn);border-color:rgba(245,184,90,.45);background:var(--warn-dim)}
+.macpill .short{display:none}
+.notify{padding:5px 10px;font-size:11.5px;white-space:nowrap}
+.feed .r .txt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:1600px){.fresh .ver{display:none}.nav a{padding:6px 7px}.top .wrap{gap:12px}}
+@media (max-width:1300px){.pill .txt{display:none}}
 .iconbtn{background:none;border:1px solid var(--line2);border-radius:8px;width:32px;height:32px;display:grid;place-items:center;color:var(--ink2);transition:background .2s,color .2s}
 .iconbtn:hover{background:var(--s2);color:var(--ink)}
 .iconbtn svg{width:15px;height:15px}
@@ -177,7 +185,7 @@ textarea.field{min-height:54px;resize:vertical}
 .reqgrid{display:grid;grid-template-columns:1fr 70px;gap:8px;margin-top:8px}
 .reqs{margin-top:10px;display:flex;flex-direction:column;gap:6px}
 .reqs div{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--ink2)}
-.seg{display:inline-flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.seg{flex:none;display:inline-flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
 .seg button{background:none;border:0;padding:5px 10px;font-size:11.5px;color:var(--ink3)}
 .seg button[aria-pressed="true"]{background:var(--s3);color:var(--ink)}
 
@@ -218,6 +226,39 @@ a.chip:hover{border-color:var(--line2)}
 .needs .r .who{font:11px var(--mono);color:var(--warn);white-space:nowrap}
 .needs .r .when{font:11px var(--mono);color:var(--ink3);white-space:nowrap;margin-left:auto}
 @media (max-width:640px){.feed .r{grid-template-columns:1fr}.needs .r{flex-wrap:wrap}}
+.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.layer{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.layer .t{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:550}
+.layer .s{color:var(--ink3);font-size:11.5px;margin-top:3px}
+.layer.bad{border-color:rgba(255,122,107,.45)}.layer.warn{border-color:rgba(245,184,90,.4)}
+.ntfy{display:inline-flex;gap:6px;align-items:center}
+.ntfy code{font:11px var(--mono);background:var(--s2);padding:2px 6px;border-radius:5px;color:var(--ink2)}
+@media (max-width:900px){.layers{grid-template-columns:minmax(0,1fr)}}
+.macrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.verdict{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-top:10px;display:flex;align-items:center;gap:10px}
+.verdict.ok{color:var(--live)}.verdict.wait{color:var(--warn)}
+.why{color:var(--ink2);margin-top:4px;font-size:12.5px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.opt{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.opt b{display:block;font:600 18px var(--mono);margin-top:2px}
+.opt span{color:var(--ink3);font-size:11px}
+.use{margin-top:12px;display:flex;flex-direction:column;gap:12px}
+.use .u{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:12px;align-items:center;font-size:12.5px}
+.use .u small{display:block;color:var(--ink3);font-size:10.5px;margin-top:1px}
+.use .bar{height:6px;border-radius:3px;background:var(--line2);overflow:hidden}
+.use .bar i{display:block;height:100%;width:100%;background:var(--live);transform-origin:left;transition:transform .6s var(--ease)}
+.use .bar.gh i{background:#8fb3ff}.use .bar.cl i{background:#d7a6ff}
+.use .v{text-align:right;font:12px var(--mono);color:var(--ink2)}
+@media (max-width:1100px){.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.layer{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.layer .t{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:550}
+.layer .s{color:var(--ink3);font-size:11.5px;margin-top:3px}
+.layer.bad{border-color:rgba(255,122,107,.45)}.layer.warn{border-color:rgba(245,184,90,.4)}
+.ntfy{display:inline-flex;gap:6px;align-items:center}
+.ntfy code{font:11px var(--mono);background:var(--s2);padding:2px 6px;border-radius:5px;color:var(--ink2)}
+@media (max-width:900px){.layers{grid-template-columns:minmax(0,1fr)}}
+.macrow{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.use .u{grid-template-columns:1fr 90px}.use .u .bar{grid-column:1/-1;order:3}.opts{grid-template-columns:1fr}}
 .libbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .stats b{color:var(--ink2);font-weight:500}
 .note{color:var(--ink3);font-size:11.5px;border:1px dashed var(--line2);border-radius:8px;padding:7px 12px}
@@ -262,6 +303,8 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
   .fresh .ver,.brand span{display:none}
   .top .wrap{gap:10px}
   .pill .txt{display:none}
+  .macpill .txt{display:none}.macpill .short{display:inline}.macpill{padding:5px 9px}
+  .notify,#refresh{display:none!important}
   .q .t{width:auto}
   .q .i,.q td:nth-child(2){display:none}
   .next .thumb{width:84px;height:150px}
@@ -275,10 +318,12 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <header class="top"><div class="wrap">
   <div class="brand">reelmaker <span>/ control room</span></div>
   <nav class="nav" id="nav" hidden>
-    <a href="#health">Health</a><a href="#reports">Reports</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
+    <a href="#health">Health</a><a href="#ontime">On time</a><a href="#mac">Mac</a><a href="#reports">Reports</a><a href="#queue">Queue</a><a href="#controls">Controls</a><a href="#production">Production</a><a href="#library">Library</a>
   </nav>
   <div class="sp"></div>
   <div class="fresh mono"><span id="fresh">not loaded</span><span class="ver"> · v<span id="ver"></span></span></div>
+  <button class="macpill" id="macpill" hidden><span class="txt" id="macpilltxt"></span><span class="short" id="macpillshort"></span></button>
+  <button class="btn ghost notify" id="notifybtn" hidden aria-pressed="false">Tell me</button>
   <div class="pill" id="pill" hidden><span class="dot" id="pilldot"></span><span class="txt" id="pilltxt"></span></div>
   <button class="iconbtn" id="refresh" title="Refresh now" aria-label="Refresh now" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3"/></svg></button>
   <button class="iconbtn" id="gear" title="Key and repository" aria-label="Key and repository"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4"/></svg></button>
@@ -314,6 +359,17 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
       <div class="card skel" id="h-dog"><div class="h"><span class="lbl">Watchdog</span><span class="st"></span></div><div class="hv">—</div><div class="hs">—</div><div class="spark"></div></div>
     </section>
 
+    <section class="row" id="ontime">
+      <div class="card"><div class="h"><span class="lbl">On time · three layers keep the slots firing</span><span class="meta" id="ntfyhint"></span></div>
+        <div class="layers" id="layers"></div></div>
+    </section>
+
+    <section class="row macrow" id="mac">
+      <div class="card" id="maccard"><div class="h"><span class="lbl">Can I close my Mac?</span><span class="meta" id="macstats"></span></div><div id="macbody"></div></div>
+      <div class="card" id="usecard"><div class="h"><span class="lbl">Where the work runs</span>
+        <span class="seg" id="userange"><button aria-pressed="true" data-v="day">Today</button><button aria-pressed="false" data-v="week">7 days</button></span></div><div id="usebody"><p class="empty">Adding up run times…</p></div></div>
+    </section>
+
     <section class="row" id="reports">
       <div class="card">
         <div class="h"><span class="lbl">Reports from the chats</span><span class="meta mono">status/reports/</span></div>
@@ -339,12 +395,16 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
       </div>
       <div class="card ctl" id="controls">
         <div class="h"><span class="lbl">Controls</span><span class="meta mono">config/pipeline.json</span></div>
-        <h4>Public times (IST)</h4>
+        <h4>YouTube public times (IST)</h4>
         <div class="slots" id="slots"></div>
         <div class="readout" id="readout"></div>
         <h4>Keep scheduled ahead</h4>
         <div class="bufrow">at least <span class="step"><button data-k="buffer_min" data-d="-1" aria-label="fewer">−</button><span class="mono" id="bmin">–</span><button data-k="buffer_min" data-d="1" aria-label="more">+</button></span>
           at most <span class="step"><button data-k="buffer_max" data-d="-1" aria-label="fewer">−</button><span class="mono" id="bmax">–</span><button data-k="buffer_max" data-d="1" aria-label="more">+</button></span> reels</div>
+        <h4>Instagram times (IST) <span class="meta" id="igdelay"></span></h4>
+        <div class="slots" id="igslots"></div>
+        <div class="swrow"><div><b style="font-weight:550">Build reels on</b><div class="meta" id="buildnote"></div></div>
+          <span class="seg" id="builder"><button aria-pressed="true" data-v="mac">Mac</button><button aria-pressed="false" data-v="github">GitHub</button></span></div>
         <div class="swrow"><div><b style="font-weight:550">Pause new uploads</b><div class="meta">Reels already scheduled still go public</div></div>
           <button class="sw go" id="pause" role="switch" aria-checked="false" aria-label="Pause new uploads"></button></div>
         <div class="savebar"><span class="diff" id="diff">No unsaved changes</span>
@@ -392,7 +452,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <script>
 "use strict";
 // ---------------------------------------------------------------- config
-const VERSION = "2026.12.10-5";      // bump on every change; the page warns when the repo has a newer one
+const VERSION = "2026.12.10-8";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
 const REFRESH_MS = 60_000;
 const TZ = "Asia/Kolkata";
@@ -577,11 +637,13 @@ async function load(){
   $("#refresh").classList.add("spin");
   try {
     const soft = p => p.catch(e => { if (e.kind === "auth" || e.kind === "network" || e.kind === "rate") throw e; return {__err: e}; });
-    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, issues, branches, wdog, stats, repDir] = await Promise.all([
+    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, rcRuns, clockRuns, issues, branches, wdog, stats, repDir] = await Promise.all([
       listDir("episodes"), listDir("episodes/uploads"), listDir("episodes/settings"),
       soft(readFile("status/tick.json")), soft(readFile("config/pipeline.json")), soft(readFile("episodes/published.json")),
       soft(readFile("docs/14-continuous.md")), soft(readFile("topics/requests.yaml")),
       soft(gh(R(`/actions/runs?per_page=80`))),
+      soft(gh(R(`/actions/workflows/render-check.yml/runs?per_page=60`))),
+      soft(gh(R(`/actions/workflows/clock.yml/runs?per_page=30`))),
       soft(gh(R(`/issues?labels=watchdog&state=all&per_page=5`))),
       soft(gh(R(`/branches?per_page=100`))),
       soft(readFile("status/watchdog.json")),
@@ -611,6 +673,8 @@ async function load(){
       ledger: ledger && !ledger.__err ? parseLedger(ledger.text) : [],
       requests: Array.isArray(reqList) ? reqList : [],
       runs: runs && !runs.__err ? runs.workflow_runs || [] : null, runsErr: runs && runs.__err,
+      rcRuns: rcRuns && !rcRuns.__err ? rcRuns.workflow_runs || null : null,
+      clockRuns: clockRuns && !clockRuns.__err ? clockRuns.workflow_runs || [] : null,
       issues: Array.isArray(issues) ? issues.filter(i => !i.pull_request) : null, issuesErr: issues && issues.__err,
       branches: Array.isArray(branches) ? branches.map(b => b.name) : [],
       wdog: j(wdog, null),
@@ -678,7 +742,7 @@ function model(){
   }
   const runs = D.runs || [];
   const wf = name => runs.filter(r => (r.path || "").endsWith("/" + name));
-  return {t, slots, byId, scheduled, ready, heldList, posted, projected, renderRuns: wf("render-check.yml"), produceRuns: wf("produce.yml"), watchdogRuns: wf("watchdog.yml")};
+  return {t, slots, byId, scheduled, ready, heldList, posted, projected, renderRuns: D.rcRuns || wf("render-check.yml"), produceRuns: wf("produce.yml"), watchdogRuns: wf("watchdog.yml")};
 }
 
 // ---------------------------------------------------------------- render
@@ -687,7 +751,7 @@ function render(){
   M = model();
   $("#app").hidden = false; $("#connect").hidden = true; $("#nav").hidden = false; $("#pill").hidden = false; $("#refresh").hidden = false;
   document.querySelectorAll(".skel").forEach(x => x.classList.remove("skel"));
-  renderBanners(); renderReports(); renderHealth(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
+  renderBanners(); renderReports(); renderHealth(); renderOnTime(); renderMac(); renderMacPill(); renderUsage(); loadUsage(); loadJobStarts(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
   tickClock();
 }
 
@@ -900,13 +964,14 @@ function holdSwitch(id, on){
 }
 
 // ---------------------------------------------------------------- controls
-function cloneCfg(c){ return {youtube_slots_ist: [...(c.youtube_slots_ist||[])].sort(), buffer_min: Number(c.buffer_min)||0, buffer_max: Number(c.buffer_max)||0, paused: !!c.paused}; }
+function cloneCfg(c){ return {youtube_slots_ist: [...(c.youtube_slots_ist||[])].sort(), buffer_min: Number(c.buffer_min)||0, buffer_max: Number(c.buffer_max)||0, paused: !!c.paused, builder: c.builder === "github" ? "github" : "mac"}; }
 function cfgDiff(){
   const a = cloneCfg(D.cfg), b = draft.cfg, out = [];
   const add = b.youtube_slots_ist.filter(s => !a.youtube_slots_ist.includes(s)), rem = a.youtube_slots_ist.filter(s => !b.youtube_slots_ist.includes(s));
   if (add.length) out.push("add " + add.join(", ")); if (rem.length) out.push("remove " + rem.join(", "));
   if (a.buffer_min !== b.buffer_min || a.buffer_max !== b.buffer_max) out.push(`keep ${a.buffer_min}–${a.buffer_max} → ${b.buffer_min}–${b.buffer_max}`);
   if (a.paused !== b.paused) out.push(b.paused ? "pause uploads" : "resume uploads");
+  if (a.builder !== b.builder) out.push("build on " + (b.builder === "github" ? "GitHub" : "the Mac"));
   return out;
 }
 function renderControls(){
@@ -924,6 +989,12 @@ function renderControls(){
   box.append(h("span",{class:"addslot"}, inp, addBtn));
   $("#bmin").textContent = c.buffer_min; $("#bmax").textContent = c.buffer_max;
   $("#pause").setAttribute("aria-checked", String(c.paused));
+  const ig = (D.cfg.instagram_slots_ist || []).filter(x => /^\d\d:\d\d$/.test(x)).sort(), igOn = D.cfg.instagram_since != null;
+  $("#igslots").replaceChildren(...(ig.length && igOn ? ig.map(x => h("span",{class:"chipt", style:"padding-right:8px"}, x)) : [h("span",{class:"meta"}, igOn ? "No Instagram times set." : "Instagram is off.")]),
+    ...(ig.length && igOn ? [h("span",{class:"meta", style:"align-self:center"}, "change these in the repo (the Instagram workflow's timer must match)")] : []));
+  $("#igdelay").textContent = igOn && D.cfg.instagram_delay_hours ? `at least ${D.cfg.instagram_delay_hours} h after YouTube` : "";
+  $("#builder").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === c.builder)));
+  $("#buildnote").textContent = c.builder === "github" ? "GitHub's free cloud builds them; the Mac can stay closed. Videos arrive on the previews branch." : "Your Mac builds them (fastest). It needs to be awake.";
   // what the settings mean
   const n = c.youtube_slots_ist.length, ro = $("#readout");
   const problems = [];
@@ -963,6 +1034,7 @@ $("#save").addEventListener("click", async () => {
       if (c.buffer_min !== base.buffer_min) o.buffer_min = c.buffer_min;
       if (c.buffer_max !== base.buffer_max) o.buffer_max = c.buffer_max;
       if (c.paused !== base.paused) o.paused = c.paused;
+      if (c.builder !== base.builder) o.builder = c.builder;
       return JSON.stringify(o, null, 1) + "\n";
     }, "dashboard: " + summary);
     if (res.text) D.cfg = Object.assign({}, D.cfg, JSON.parse(res.text));
@@ -1050,6 +1122,196 @@ function renderProduction(){
     br.append(ext(`https://github.com/${REPO}/tree/${b}`, b + (active.has(b) ? " ●" : ""), ""));
 }
 
+// ---------------------------------------------------------------- on time (docs/17-scheduler.md)
+// Layer 1: clock.yml loop (a run in progress). Layer 2: cron-job.org pings = clock runs started by the owner's
+// token (the loop's own successors are started by github-actions[bot]). Layer 3: the hourly Claude tick.
+function renderOnTime(){
+  const t = now(), box = $("#layers"), cr = D.clockRuns;
+  const layer = (level, title, sub) => h("div",{class:"layer " + level}, h("div",{class:"t"}, h("span",{class:"dot " + level}), title), h("div",{class:"s"}, sub));
+  const out = [];
+  if (cr == null) out.push(layer("warn", "Clock loop: can't see", "The key needs Actions: Read."), layer("warn", "cron-job.org: can't see", ""));
+  else {
+    const run = cr.find(r => r.status === "in_progress");
+    if (run) { const st = ts(run.run_started_at || run.created_at), end = st + 345*MIN;
+      out.push(layer("ok", "Clock loop running", `started ${ago(st)}; hands over to the next run around ${hm(end)}`)); }
+    else { const last = cr.find(r => r.status === "completed");
+      out.push(layer(cr.some(r => ["queued","pending","waiting"].includes(r.status)) ? "warn" : "bad", "Clock loop not running",
+        (last ? `last run ended ${ago(ts(last.updated_at))}. ` : "") + "cron-job.org or the next tick restarts it")); }
+    const pings = cr.filter(r => { const a = (r.triggering_actor || r.actor || {}).login || ""; return a && !/\[bot\]$/.test(a); });
+    const lp = pings[0] && ts(pings[0].created_at);
+    out.push(!lp ? layer("warn", "cron-job.org: no ping seen", "no clock run started from outside in the last runs")
+      : layer(t - lp < 12*MIN ? "ok" : t - lp < 30*MIN ? "warn" : "bad", "cron-job.org pinging", `last ping ${ago(lp)} (every 5 min)`));
+  }
+  const at = D.tick ? ts(D.tick.at) : null;
+  out.push(!at ? layer("bad", "Tick: no heartbeat", "status/tick.json is missing")
+    : layer(t - at < 90*MIN ? "ok" : t - at < 3*HOUR ? "warn" : "bad", "Hourly tick", `last ${ago(at)}; restarts the loop if it broke`));
+  box.replaceChildren(...out);
+  const topic = D.cfg.ntfy_topic, hint = $("#ntfyhint"); hint.replaceChildren();
+  if (topic && /^[\w-]{1,64}$/.test(topic)) {
+    const copy = h("button",{class:"btn ghost", style:"padding:3px 8px;font-size:11px"}, "Copy");
+    copy.addEventListener("click", async () => { try { await navigator.clipboard.writeText(topic); copy.textContent = "Copied"; } catch { copy.textContent = "Select it"; } setTimeout(() => copy.textContent = "Copy", 2000); });
+    hint.append(h("span",{class:"ntfy"}, "Phone alerts: in the ntfy app, subscribe to ", h("code",{}, topic), copy, ext("https://ntfy.sh/" + topic, "open ↗", "")));
+  }
+}
+$("#builder").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; draft.cfg.builder = b.dataset.v; renderControls(); });
+
+// ---------------------------------------------------------------- can I close my Mac?
+// Only render-check runs on the Mac. Closing it mid-run loses that run (it restarts later); queued runs just wait.
+function quant(a, q){ if (!a.length) return null; const s = [...a].sort((x,y)=>x-y); return s[Math.min(s.length-1, Math.floor(q*(s.length-1)))]; }
+// Episodes a run covers, from its title ("batch 3: build 0023-0028", "0031 0033"): used to scale the estimate.
+function epCount(title){
+  const t = String(title || ""); let n = 0;
+  const used = new Set();
+  for (const m of t.matchAll(/(\d{4})\s*[–-]\s*(\d{4})/g)) { const a = +m[1], b = +m[2]; if (b >= a && b - a < 40) { n += b - a + 1; used.add(m[1]); used.add(m[2]); } }
+  for (const m of t.matchAll(/\b\d{4}\b/g)) if (!used.has(m[0]) && !/^20\d\d$/.test(m[0])) n++;
+  return n || null;
+}
+const jobStart = {};             // run id -> the Mac job's started_at (a run can sit queued before the job starts)
+async function loadJobStarts(){
+  const ip = (M ? M.renderRuns : []).filter(r => r.status === "in_progress" && !(r.id in jobStart));
+  for (const r of ip) {
+    try { const j = await gh(R(`/actions/runs/${r.id}/jobs?per_page=10`)); const js = ((j && j.jobs) || []).map(x => ts(x.started_at)).filter(Boolean);
+      jobStart[r.id] = js.length ? Math.min(...js) : null; } catch { jobStart[r.id] = null; }
+  }
+  if (ip.length && M) { renderMac(); tickClock(); }
+}
+// When can the Mac be closed without losing work? Same estimate for the top bar and the card.
+function macEstimate(){
+  if (!M || (D.runs == null && !D.rcRuns)) return null;
+  const t = now(), rr = M.renderRuns;
+  const done = rr.filter(r => r.status === "completed" && r.conclusion === "success" && r.run_started_at).slice(0, 30)
+    .map(r => ({d: ts(r.updated_at) - ts(r.run_started_at), n: epCount(r.display_title)})).filter(x => x.d > 0);
+  const runD = done.map(x => x.d), perReel = done.filter(x => x.n).map(x => x.d / x.n);
+  const st = {med: quant(runD, .5), p80: quant(runD, .8), mx: runD.length ? Math.max(...runD) : null, n: runD.length};
+  const ip = rr.filter(r => r.status === "in_progress");
+  const q = rr.filter(r => ["queued","waiting","pending","requested"].includes(r.status));
+  if (D.cfg.builder === "github" && !ip.some(r => /mac|self-hosted/i.test(JSON.stringify(r.labels || "")))) return {safe: true, queued: q.length, st, cloud: true};
+  if (!ip.length) return {safe: true, queued: q.length, st};
+  const r = ip[0], started = jobStart[r.id] || ts(r.run_started_at || r.created_at), el = t - started;
+  const n = epCount(r.display_title);
+  const steps = n >= 2 && perReel.length >= 5 ? [.5, .8, 1].map(k => n * (k === 1 ? Math.max(...perReel) : quant(perReel, k)))
+    : st.med == null ? [] : [st.med, st.p80, st.mx];
+  let expect = steps.find(x => x > el);
+  if (expect == null) expect = steps.length ? el + 5*MIN : null;
+  const end = expect == null ? null : started + Math.max(expect, el + MIN);
+  const names = [].concat(...ip.map(x => String(x.display_title || "a build")));
+  return {safe: false, run: r, started, el, expect, end, queued: q.length, names, n, st};
+}
+function renderMac(){
+  const t = now(), body = $("#macbody"); body.replaceChildren();
+  const E = macEstimate();
+  const istMin = (() => { const d = new Date(t + IST_OFFSET_MIN*MIN); return d.getUTCHours()*60 + d.getUTCMinutes(); })();
+  const offline = istMin >= 8*60+25 && istMin < 8*60+50;
+  const note = h("div",{class:"meta", style:"margin-top:12px"}, offline ? "It's the daily 08:25–08:50 offline window now; that's expected." : "The Mac is offline 08:25–08:50 IST every day; that's expected.");
+  if (!E) { $("#macstats").textContent = ""; body.append(h("div",{class:"why", style:"margin-top:10px"}, "Can't see the build runs (the key needs Actions: Read)."), note); return; }
+  const st = E.st;
+  $("#macstats").textContent = st.n ? `builds take ~${dur(st.med)} (most under ${dur(st.p80)}, longest ${dur(st.mx)}; last ${st.n})` : "";
+  if (E.safe) {
+    body.append(h("div",{class:"verdict ok"}, h("span",{class:"dot"}), "Yes, close it now."),
+      h("div",{class:"why"}, E.cloud ? "Builds run on GitHub now (Controls → Build reels on), so the Mac isn't needed." : E.queued ? `Nothing is building. ${E.queued} build${E.queued === 1 ? "" : "s"} will wait and lose nothing; they start when the Mac is back.` : "Nothing is building or waiting."), note);
+    return;
+  }
+  const left = E.end == null ? null : Math.max(0, E.end - t);
+  const all = left == null ? null : left + E.queued * (st.med || 0);
+  body.append(
+    h("div",{class:"verdict wait"}, h("span",{class:"dot warn"}), left == null ? "Wait for the current build." : left <= 3*MIN ? "Almost: wait ~" + dur(left) + "." : "Wait ~" + dur(left) + "."),
+    h("div",{class:"why"}, `“${E.names[0].slice(0, 60)}” is ${dur(E.el)} into a ~${dur(E.expect)} build${E.n ? " (" + E.n + " reel" + (E.n === 1 ? "" : "s") + ")" : ""}. Closing now loses it, and it starts again from scratch later.` +
+      (E.queued ? " The next queued build starts right after; closing then loses at most a minute of it." : "")),
+    h("div",{class:"opts"},
+      h("div",{class:"opt"}, h("span",{}, "After the current one"), h("b",{}, left == null ? "—" : "~" + hm(t + left)), h("span",{}, left == null ? "" : "in about " + dur(left))),
+      h("div",{class:"opt"}, h("span",{}, E.queued ? (E.queued === 1 ? "After the queued one too" : `After all ${E.queued} queued too`) : "Nothing queued behind it"), h("b",{}, E.queued && all != null ? "~" + hm(t + all) : "—"), h("span",{}, E.queued && all != null ? "in about " + dur(all) : "closing after the current one is enough"))),
+    note);
+}
+// top bar: always-visible "safe to close" pill, live countdown, optional browser notification
+let notifyArmed = false, lastSafe = null;
+function renderMacPill(){
+  const pill = $("#macpill"), E = macEstimate();
+  if (!E) { pill.hidden = true; return; }
+  pill.hidden = false;
+  const tip = "Only reel builds run on the Mac. Closing it mid-build loses that build (it restarts later); builds waiting in line just wait. Click for details.";
+  if (E.safe) {
+    pill.className = "macpill ok"; $("#macpilltxt").textContent = "✓ Safe to close now"; $("#macpillshort").textContent = "✓ Safe";
+    pill.title = (E.queued ? E.queued + " build" + (E.queued === 1 ? "" : "s") + " waiting; they lose nothing. " : "Nothing is building. ") + tip;
+    $("#notifybtn").hidden = true;
+  } else {
+    const left = E.end == null ? null : Math.max(0, E.end - now());
+    pill.className = "macpill wait";
+    $("#macpilltxt").textContent = left == null ? "Mac is building: wait" : left < MIN ? "Safe to close any moment" : `Safe to close at ${hm(E.end)} (in ${dur(left)})`;
+    $("#macpillshort").textContent = left == null ? "Building" : "Safe " + hm(E.end);
+    pill.title = "Building now: " + E.names.join(", ") + ". " + (E.queued ? "The next queued build starts right after; closing then loses at most a minute. " : "") + tip;
+    const nb = $("#notifybtn"); nb.hidden = !("Notification" in window);
+    nb.textContent = notifyArmed ? "🔔 On" : "Tell me"; nb.setAttribute("aria-pressed", String(notifyArmed));
+  }
+  if (lastSafe === false && E.safe && notifyArmed) {
+    notifyArmed = false;
+    try { new Notification("Safe to close your Mac", {body: "The build finished." + (E.queued ? " Waiting builds will just wait." : ""), tag: "rm-mac"}); } catch {}
+    toast(h("span",{}, "✓ The build finished: safe to close your Mac."), "ok", 15000);
+    renderMacPill();
+  }
+  lastSafe = E.safe;
+}
+$("#macpill").addEventListener("click", () => $("#mac").scrollIntoView({behavior: "smooth"}));
+$("#notifybtn").addEventListener("click", async () => {
+  if (notifyArmed) { notifyArmed = false; renderMacPill(); return; }
+  try { const p = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
+    if (p !== "granted") { toast("The browser blocked notifications. I'll still show it here when it's safe.", "bad"); }
+  } catch {}
+  notifyArmed = true; renderMacPill();
+  toast(h("span",{}, "I'll tell you when the build ends (keep this tab open)."));
+});
+
+// ---------------------------------------------------------------- where the work runs
+let U = null, useRange = "day", usageAt = 0, usageBusy = false;
+const CLOUD_GH = {"produce.yml":"upload", "instagram.yml":"instagram", "watchdog.yml":"watchdog", "stats.yml":"stats", "trends.yml":"trends", "masters.yml":"masters", "schedule-public.yml":"schedule-public"};
+async function loadUsage(force){
+  if (usageBusy || (!force && now() - usageAt < 10*MIN && U)) return;
+  usageBusy = true;
+  try {
+    const since = istDayStart(now()) - 6*DAY, sinceISO = new Date(since).toISOString();
+    const runs = [];
+    for (let page = 1; page <= 6; page++) {
+      const j = await gh(R(`/actions/runs?per_page=100&page=${page}&created=>=${sinceISO.slice(0,10)}`));
+      const w = (j && j.workflow_runs) || []; runs.push(...w); if (w.length < 100) break;
+    }
+    let ticks = null;
+    try {
+      const c = [];
+      for (let page = 1; page <= 3; page++) { const j = await gh(R(`/commits?path=status/tick.json&since=${sinceISO}&per_page=100&page=${page}`)); const w = Array.isArray(j) ? j : []; c.push(...w); if (w.length < 100) break; }
+      ticks = c.map(x => ts(x.commit && (x.commit.committer || x.commit.author || {}).date)).filter(Boolean);
+    } catch (e) { if (e.kind === "auth" || e.kind === "network") throw e; }
+    U = {runs, ticks}; usageAt = now();
+    renderUsage();
+  } catch (e) { if (!U) $("#usebody").replaceChildren(h("p",{class:"empty"}, "Couldn't add up run times: " + e.message)); }
+  finally { usageBusy = false; }
+}
+function renderUsage(){
+  if (!U) return;
+  const from = useRange === "day" ? istDayStart(now()) : istDayStart(now()) - 6*DAY;
+  const b = {mac: 0, gh: 0, macN: 0, ghN: 0, wf: {}};
+  for (const r of U.runs) {
+    const st = ts(r.run_started_at || r.created_at); if (!st || st < from) continue;
+    const end = r.status === "completed" ? ts(r.updated_at) : now(); const d = Math.max(0, end - st);
+    const w = (r.path || "").split("/").pop();
+    if (w === "render-check.yml") { b.mac += d; b.macN++; }
+    else { b.gh += d; b.ghN++; const k = CLOUD_GH[w] || w.replace(/\.yml$/, ""); b.wf[k] = (b.wf[k] || 0) + d; }
+  }
+  const ticks = U.ticks ? U.ticks.filter(x => x >= from).length : null;
+  const total = b.mac + b.gh || 1;
+  const top = Object.entries(b.wf).sort((x,y) => y[1]-x[1]).slice(0, 3).map(([k,v]) => k + " " + dur(v)).join(" · ");
+  const row = (name, sub, cls, ms, extra) => h("div",{class:"u"}, h("div",{}, name, h("small",{}, sub)),
+    h("div",{class:"bar " + cls}, h("i",{style:`transform:scaleX(${ms == null ? 0 : (ms/total).toFixed(3)})`})),
+    h("div",{class:"v"}, extra));
+  $("#usebody").replaceChildren(h("div",{class:"use"},
+    row("Your Mac", `building reels · ${b.macN} run${b.macN === 1 ? "" : "s"}`, "", b.mac, dur(b.mac) + " · " + Math.round(100*b.mac/total) + "%"),
+    row("GitHub servers", (top || "uploads, checks, stats") + ` · ${b.ghN} runs`, "gh", b.gh, dur(b.gh) + " · " + Math.round(100*b.gh/total) + "%"),
+    row("Claude cloud", "research, photo picks, checks (hourly ticks + chats)", "cl", null, ticks == null ? "—" : ticks + " tick" + (ticks === 1 ? "" : "s"))),
+    h("div",{class:"meta", style:"margin-top:10px"}, "Run time from start to finish, " + (useRange === "day" ? "today (IST)" : "the last 7 days") + ". Claude's time isn't recorded anywhere, so it shows the number of hourly ticks; chat sessions aren't counted."));
+}
+$("#userange").addEventListener("click", e => {
+  const bt = e.target.closest("button"); if (!bt) return; useRange = bt.dataset.v;
+  $("#userange").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === bt))); renderUsage();
+});
+
 // ---------------------------------------------------------------- reports
 let feedAll = false;
 function richText(t){            // **bold** only; everything else stays plain text
@@ -1063,7 +1325,7 @@ function renderReports(){
     ...needs.map(r => h("div",{class:"r"}, h("span",{class:"who"}, r.chat), h("span",{}, ...richText(r.text.replace(/\*\*NEEDS OWNER\*\*:?\s*|NEEDS OWNER:?\s*/i, ""))), h("span",{class:"when"}, ago(r.t))))));
   if (!reps.length) { feed.append(h("p",{class:"empty"}, "No reports yet. Each chat adds lines to status/reports/<chat>.md.")); $("#feedmore").hidden = true; return; }
   const show = feedAll ? reps.slice(0, 60) : reps.slice(0, 8);
-  for (const r of show) feed.append(h("div",{class:"r" + (r.need ? " need" : "")}, h("span",{class:"when"}, whenLabel(r.t)), h("span",{class:"who", title:r.chat}, r.chat), h("span",{}, ...richText(r.text))));
+  for (const r of show) feed.append(h("div",{class:"r" + (r.need ? " need" : "")}, h("span",{class:"when"}, whenLabel(r.t)), h("span",{class:"who", title:r.chat}, r.chat), h("span",{class:"txt", title:r.text.replace(/\*\*/g,"")}, ...richText(r.text))));
   $("#feedmore").hidden = reps.length <= 8; $("#feedmorebtn").textContent = feedAll ? "Show fewer" : `Show more (${Math.min(reps.length, 60)})`;
 }
 $("#feedmorebtn").addEventListener("click", () => { feedAll = !feedAll; renderReports(); });
@@ -1121,6 +1383,7 @@ $("#libmorebtn").addEventListener("click", () => { libAll = !libAll; renderLibra
 
 // ---------------------------------------------------------------- clock + refresh
 function tickClock(){
+  if (M && D) { try { renderMacPill(); } catch {} }
   $("#fresh").textContent = lastLoad ? "updated " + ago(lastLoad) : loading ? "loading…" : "not loaded";
   const cd = $("#cd");
   if (cd && M && M.scheduled[0]) {
@@ -1129,7 +1392,7 @@ function tickClock(){
   }
 }
 setInterval(tickClock, 1000);
-setInterval(() => { if (TOKEN && REPO && document.visibilityState === "visible") load(); }, REFRESH_MS);
+setInterval(() => { if (TOKEN && REPO && (document.visibilityState === "visible" || notifyArmed)) load(); }, REFRESH_MS);   // keeps checking in the background while 'Tell me' is on
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && TOKEN && REPO && (!lastLoad || now() - lastLoad > 30e3)) load(); });
 $("#refresh").addEventListener("click", load);
 

@@ -1,0 +1,46 @@
+# Exact-time trigger for every scheduled workflow (docs/17-scheduler.md). GitHub's own `schedule:` events
+# barely fire on this repo. Two jobs:
+#  - check (every start, ~15 s, no concurrency): dispatches any slot that has no run yet, and says whether a
+#    clock loop is already running. cron-job.org starts this every 5 min, so it is also the restart path.
+#  - loop (only if no loop runs, or on hand-over): stays up ~5h45m (`reelmaker.clock --loop`), dispatches each
+#    slot ~30 s after its cron time, then starts the next clock run with handover=true.
+# The `schedule:` lines in each workflow stay the one place times are set. Idempotent: a slot that already
+# ran is left alone, so overlaps never cause double posts. No `schedule:` here: it must not depend on GitHub cron.
+name: clock
+run-name: ${{ inputs.handover == 'true' && 'clock (hand-over)' || 'clock' }}
+on:
+  workflow_dispatch:
+    inputs:
+      minutes: {description: "how long the loop stays up before handing over", default: "345"}
+      handover: {description: "start the loop even if one is still running (set by the ending loop)", default: "false"}
+  repository_dispatch: {types: [clock]}
+permissions:
+  actions: write     # dispatch due workflows and the next clock run (workflow_dispatch from GITHUB_TOKEN starts runs)
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs: {start: "${{ steps.c.outputs.start }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, sparse-checkout: "reelmaker\n.github/workflows", sparse-checkout-cone-mode: false}
+      - run: python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml
+      - id: c
+        env: {GH_TOKEN: "${{ github.token }}", HANDOVER: "${{ inputs.handover }}"}
+        run: |
+          python3 -m reelmaker.clock || true
+          if [ "$HANDOVER" = "true" ]; then echo "start=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 -c "from reelmaker import clock; print('start=' + ('false' if clock.loop_alive() else 'true'))" | tee -a "$GITHUB_OUTPUT"
+  loop:
+    needs: check
+    if: needs.check.outputs.start == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 358   # GitHub's limit is 360; the loop ends at ~345 and hands over
+    concurrency: {group: clock-loop, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, sparse-checkout: "reelmaker\n.github/workflows", sparse-checkout-cone-mode: false}
+      - run: python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml
+      - env: {GH_TOKEN: "${{ github.token }}", MINUTES: "${{ inputs.minutes || '345' }}"}
+        run: python3 -u -m reelmaker.clock --loop "$MINUTES"

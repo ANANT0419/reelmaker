@@ -11,5 +11,6 @@ jobs:
       - run: pip install -q pyyaml requests
       - env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_API: ${{ vars.IG_API }}
           IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
         run: python -m reelmaker.upload check-instagram

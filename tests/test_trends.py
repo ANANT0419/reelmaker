@@ -4,7 +4,7 @@ from datetime import date
 
 from reelmaker import trends
 
-CFG = {"niche_keywords": ["temple", "rama", "archaeolog*"],
+CFG = {"niche_keywords": ["temple", "rama", "archaeolog*"], "exclude_keywords": ["mla", "riot*", "death*"],
        "topics": [{"id": "solstice", "name": "Solstice", "keywords": ["solstice", "newgrange"]}],
        "events": [{"id": "solstice", "date": "2026-12-21", "name": "Winter solstice", "peak_last_year": 72271},
                   {"id": "small", "date": "2026-12-15", "name": "Small day", "peak_last_year": 5000}]}
@@ -15,6 +15,11 @@ class Radar(unittest.TestCase):
         self.assertIsNone(trends.topic_of("Barack Obama", CFG))
         self.assertEqual(trends.topic_of("Newgrange lights up", CFG), "solstice")
         self.assertEqual(trends.topic_of("Archaeologists find temples", CFG), "niche:Archaeologists find temples")
+
+    def test_excluded_never_a_topic(self):
+        self.assertIsNone(trends.topic_of("MLA urges ban near temple", CFG))
+        self.assertIsNone(trends.topic_of("Temple riots", CFG))
+        self.assertEqual(trends.topic_of("Temple found", CFG), "niche:Temple found")
 
     def test_traffic(self):
         self.assertEqual(trends.traffic("200+"), 200)

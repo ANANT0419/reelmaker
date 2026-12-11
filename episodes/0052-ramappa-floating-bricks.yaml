@@ -1,0 +1,82 @@
+# Episode 0052: Ramappa's tower is built of lightweight "floating" bricks, on a sandbox foundation (batch 6, hidden detail; length test: long)
+id: "0052"
+slug: ramappa-floating-bricks
+status: ready
+upload_title: "Why Is This Temple Tower Built From 'Floating' Bricks?"
+voice: am_michael
+speed: 1.16
+subject_words: [RAMAPPA, TELANGANA, KAKATIYA, BRICKS, FLOAT, SANDBOX, UNESCO]
+hashtags: ["#Ramappa", "#Telangana", "#IndianTemples", "#Shorts"]
+description: |
+  Why is this temple tower built from "floating" bricks? The Ramappa (Rudreshwara) temple in Palampet, Telangana, was begun in 1213 under the Kakatiyas and took about 40 years. Its stepped tower (vimana) is made of lightweight porous bricks, popularly called "floating bricks" (said to float on water), so the tower doesn't overload the roof. The temple stands on a "sandbox" foundation: the pit was filled with sand, lime, jaggery and myrobalan, which is credited with absorbing earthquake shocks. Local legend says it is named after its chief sculptor, Ramappa. UNESCO World Heritage Site since 2021.
+
+  Fact or legend: would a brick really float?
+
+photos_wanted:
+  tower: {q: "Ramappa Temple vimana", need: "the Ramappa temple with its stepped brick tower (vimana) clearly visible"}
+  wide: {q: "Ramappa Temple Palampet", need: "the whole Ramappa temple on its raised platform, wide"}
+  bracket: {q: "Ramappa Temple bracket figures madanika", need: "the black stone bracket figures (madanikas) on the Ramappa temple pillars"}
+  brick: {q: "Ramappa Temple brick tower close", need: "close view of the brickwork of the Ramappa tower"}
+  platform: {q: "Ramappa Temple star shaped platform", need: "the raised star-shaped platform / base of the Ramappa temple"}
+
+photos:
+  tower: "File:Vimana.JPG"
+  wide: "File:Ramappa Temple, Palampet - Mandapa entrance and bracket figures (2025).jpg"
+  bracket: "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 67.jpg"
+  brick: "File:Profile of the vimana.JPG"
+  platform: "File:RAMAPPA SCULPTURE 03.jpg"
+
+claims:
+  - {id: c1, status: estimate, text: "The tower (vimana) is built of lightweight porous bricks, popularly called 'floating bricks' (reportedly able to float on water; densities in popular sources vary).", sources: ["https://en.wikipedia.org/wiki/Ramappa_Temple", "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple"]}
+  - {id: c2, status: fact, text: "Begun in 1213 under the Kakatiya dynasty (commissioned by general Recherla Rudra); took about 40 years.", sources: ["https://en.wikipedia.org/wiki/Ramappa_Temple", "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple"]}
+  - {id: c3, status: fact, text: "The light bricks keep the tower from overloading the roof structure below.", sources: ["https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple", "https://thehansindia.com/telangana/ramappa-temple-a-masterpiece-of-kakatiya-architecture-699138"]}
+  - {id: c4, status: estimate, text: "It stands on a 'sandbox' foundation (pit filled with sand-lime, jaggery and myrobalan), credited with absorbing earthquake shocks.", sources: ["https://en.wikipedia.org/wiki/Ramappa_Temple", "https://thehansindia.com/telangana/ramappa-temple-a-masterpiece-of-kakatiya-architecture-699138"]}
+  - {id: c5, status: tradition, text: "Local legend says it is named after its chief sculptor/architect, Ramappa.", sources: ["https://en.wikipedia.org/wiki/Ramappa_Temple", "https://thehansindia.com/telangana/ramappa-temple-a-masterpiece-of-kakatiya-architecture-699138"]}
+  - {id: c6, status: fact, text: "Inscribed as a UNESCO World Heritage Site in 2021.", sources: ["https://en.wikipedia.org/wiki/Ramappa_Temple", "https://thehansindia.com/telangana/ramappa-temple-a-masterpiece-of-kakatiya-architecture-699138"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "The tower of this temple is built with bricks said to float on water."
+    claims: [c1]
+    template: photo
+    image: tower
+    top: {kicker: "BRICKS THAT", head: "FLOAT?", color: subject}
+    move: push_in
+    hits: [{at: BRICKS, fx: thud}, {at: FLOAT, fx: whoosh}]
+  - id: where
+    say: "This is Ramappa, in Telangana. Work started in twelve thirteen, and took about forty years."
+    claims: [c2]
+    template: photo
+    image: wide
+    top: {kicker: "TELANGANA · 1213", head: "RAMAPPA", color: sacred}
+    hits: [{at: THIRTEEN, fx: thud}]
+  - id: why
+    say: "The bricks are light and full of tiny holes. So the tall tower doesn't crush the roof underneath it."
+    claims: [c1, c3]
+    template: photo
+    image: brick
+    top: {kicker: "LIGHT, POROUS BRICKS", head: "LESS WEIGHT", color: emph}
+    move: push_in
+    hits: [{at: LIGHT, fx: tick}, {at: CRUSH, fx: boom}]
+  - id: sandbox
+    say: "And the whole temple sits on a sandbox: a pit filled with sand, lime and jaggery, said to soak up earthquakes."
+    claims: [c4]
+    template: photo
+    image: platform
+    top: {kicker: "UNDER THE TEMPLE", head: "A SANDBOX", color: emph}
+    hits: [{at: SANDBOX, fx: thud}, {at: EARTHQUAKES, fx: boom}]
+  - id: name
+    say: "Local legend says it's named after its sculptor, Ramappa. In twenty twenty one, it became a UNESCO World Heritage Site."
+    claims: [c5, c6]
+    template: photo
+    image: bracket
+    top: {kicker: "NAMED AFTER ITS SCULPTOR?", head: "UNESCO 2021", color: sacred}
+    hits: [{at: RAMAPPA, fx: thud}, {at: UNESCO, fx: whoosh}]
+  - id: question
+    say: "Bricks that float. Fact or legend? Would you drop one in water to check?"
+    claims: [c1]
+    template: end_question
+    image: tower
+    top: {kicker: "FACT OR LEGEND?", head: "WOULD IT FLOAT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

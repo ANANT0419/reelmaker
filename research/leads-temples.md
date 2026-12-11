@@ -37,6 +37,7 @@ two independent sources before it is scripted (`docs/09-research-method.md`). Sc
 - "Still in worship after 1,000 years": Brihadeeswarar, Angkor, Ise, Hagia Sophia (history of changing faiths).
 
 ## Growth leads (Dec 10, from `docs/15-growth.md`)
+Scripted in batch 6 (Dec 10): Nabakalebara (0050), Shani Shingnapur (0051), Ramappa bricks (0052), Lepakshi pillar (0053), Tirupati hair (0054), musical pillars at Nellaiappar (0055).
 Shaped by what beats channel medians in the niche: a "Why…?" about a living tradition, a then-vs-now with a real old photo, or a hidden detail, each answered with a fact/tradition label. Leads only: two sources each before scripting.
 - **Why Konark's assembly hall was filled with sand in 1903** (British engineers sealed it to stop collapse; the ASI began removing the sand in the 2020s). Then-vs-now: 1890s Commons photos vs today. *Hot this week on another channel: find our own angle or wait.*
 - **Jagannath's Nabakalebara**: the wooden idols are replaced every 12–19 years (in years with an extra lunar month); the last time was 2015. Why wood? Tradition vs documented practice.

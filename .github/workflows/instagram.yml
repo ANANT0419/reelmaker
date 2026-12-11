@@ -35,7 +35,9 @@ jobs:
           n=$(python3 -c "from reelmaker import instagram as i; print(len(i.due()))")
           echo "due: $n"; [ "$n" -gt 0 ] && echo "go=true" >> "$GITHUB_OUTPUT" || echo "go=false" >> "$GITHUB_OUTPUT"
       - if: steps.plan.outputs.go == 'true'
-        run: pip install -q pyyaml requests
+        run: |
+          pip install -q pyyaml requests
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)   # Instagram-spec copy (instagram.ig_copy)
       - name: post
         if: steps.plan.outputs.go == 'true'
         env:
@@ -47,6 +49,10 @@ jobs:
         run: |
           case "$EP" in ""|[0-9][0-9][0-9][0-9]) ;; *) echo "bad id $EP"; exit 1;; esac
           python -m reelmaker.instagram post $EP
+      - name: phone alert on a failed post (docs/17-scheduler.md 'Alerts')
+        if: failure()
+        run: |
+          python3 -m reelmaker.notify "reelmaker: Instagram post FAILED" "Run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" high
       - name: record
         if: always() && steps.plan.outputs.go == 'true'
         run: |

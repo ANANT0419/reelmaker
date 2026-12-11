@@ -45,7 +45,13 @@ and then; the code retries, and a failing source is listed in `source_errors`.
 - A due special uploads first, even when the regular buffer is full. `paused: true` and a hold in the dashboard (`approved: false`) stop specials too.
 - `produce.yml` chaining is unchanged (`posting next` returns specials). Instagram (since Dec 10, growth chat) posts on its own slots (`instagram_slots_ist`, 12:00 18:30 21:30 IST) 24 h after YouTube; specials skip that delay and go **first** at the next Instagram slot (`instagram.due`).
 
+## Sources in the radar (Dec 10, after the global study `reports/Global trend sources for Shorts.md`)
+Calendar · Wikipedia per-article, top (en) and **top for India** · Google Trends RSS (IN, US) · **news and heritage RSS** (Archaeology Magazine, Live Science, ScienceDaily, UNESCO WHC, The Hindu, Indian Express, Times of India, PIB English) · **YouTube Data API** with the channel's own login (4 searches an hour; page scraping removed, it breaks YouTube's terms) · **Instagram roundups** (Virlo daily; Later, SocialBee, Metricool weekly; Buffer monthly; SocialKetchup for India), refreshed daily, songs named on 2+ lists flagged · owner tips. An **exclusion list** (`exclude_keywords` in `research/trends.yaml`) drops politics, communal angles, crime and tragedies before anything counts.
+Next candidates (owner decisions): Reddit API approval, Google Trends API alpha, GDELT volume spikes, Bluesky/Mastodon trend lists, a computed festival calendar.
+
 ## Instagram watch (owner, Dec 10: trends move fastest on Instagram)
+**Status Dec 10: parked.** Tested live: Meta refuses hashtag search ("To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook") and reading other accounts ("Application does not have permission for this action"). Both need Meta **App Review** with business verification, a privacy-policy URL and a screencast; that is the owner's call. Until then Instagram trends come from the owner's tips, and the other sources (Google Trends, Wikipedia, YouTube) stand in. The code below stays ready: restore the lists in `research/trends.yaml` once approved.
+
 The radar runs **every hour** (YouTube search only every 6 h, to save Actions minutes) and reads Instagram through the Graph API with our own account:
 - **Hashtags** (`research/trends.yaml` → `instagram.hashtags`): each one's top posts; a post under 72 h old with 50,000+ likes is hot. Meta allows 30 unique hashtags per 7 days, so the list stays short and fixed.
 - **Profiles** (`instagram.profiles`): business/creator accounts in our niche; a post with 5× that account's median likes (and 10,000+) is hot. Empty for now: add handles the owner or the growth chat names.

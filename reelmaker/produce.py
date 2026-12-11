@@ -27,16 +27,34 @@ def run(*args: str) -> None:
     subprocess.run([sys.executable, "-m", *args], cwd=ROOT, check=True)
 
 
+def cached_photo_ok(img: Path, name: str, ref: str) -> bool:
+    """True if work/<id>/img/<name>.jpg was fetched for this same reference. The cache (and the photo
+    caches in render-check.yml and ~/.reelmaker/work on the Mac) is per key, so pointing a key at a new file
+    must not reuse the old photo (0033 `temple`, Dec 10). Older sidecars have no `ref`: compare the title."""
+    jpg, meta = img / f"{name}.jpg", img / f"{name}.json"
+    if not jpg.exists():
+        return False
+    try:
+        m = json.loads(meta.read_text())
+    except (OSError, ValueError):
+        return False
+    if "ref" in m:
+        return m["ref"] == ref
+    norm = lambda t: str(t or "").removeprefix("File:").replace("_", " ").strip()
+    return norm(m.get("title")) == norm(ref)
+
+
 def fetch_photos(ep: dict) -> None:
     from reelmaker import photos
     img = ROOT / "work" / ep["id"] / "img"
     img.mkdir(parents=True, exist_ok=True)
     for name, title in ep.get("photos", {}).items():
         dst = img / f"{name}.jpg"
-        if dst.exists():
+        if cached_photo_ok(img, name, title):
             continue
+        dst.unlink(missing_ok=True)
         item = photos.fetch(title, dst)
-        (img / f"{name}.json").write_text(json.dumps(item, indent=1))
+        (img / f"{name}.json").write_text(json.dumps({**item, "ref": title}, indent=1))
         print(f"  photo {name}: {item.get('author')} · {item.get('license')}", flush=True)
         time.sleep(4)   # be polite to the photo hosts
 

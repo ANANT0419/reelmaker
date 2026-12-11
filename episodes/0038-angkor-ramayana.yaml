@@ -1,7 +1,7 @@
 # Episode 0038: the Ramayana's final battle is carved on Angkor Wat, the world's largest religious monument (trend special: Ramayana in stone, 1/4)
 id: "0038"
 slug: angkor-ramayana
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): Ramayana film trending; posts at the midpoint slots
 upload_title: "The Ramayana's Final Battle Is Carved on Angkor Wat"
 voice: am_michael
@@ -14,11 +14,18 @@ description: |
   Part 1 of "The Ramayana in stone". Where else do you think the Ramayana travelled? 👇
 
 photos_wanted:
-  temple: {q: "Angkor Wat west facade towers", need: "Angkor Wat's five towers from the west, wide"}
+  temple: {q: "Angkor Wat sunrise", need: "the classic front view of Angkor Wat: its towers seen across the reflecting pool or from the causeway (not a side gallery)"}
   gallery: {q: "Angkor Wat bas-relief gallery", need: "the long roofed bas-relief gallery of Angkor Wat"}
   lanka: {q: "Angkor Wat Battle of Lanka relief", need: "the Battle of Lanka bas-relief (monkeys and demons fighting)"}
   rama: {q: "Angkor Wat Battle of Lanka Rama relief detail", need: "close-up of the Battle of Lanka relief: Rama, monkeys or ten-headed Ravana"}
   flag: {q: "Flag of Cambodia", need: "the Cambodian flag with Angkor Wat on it (the flag file or a flag flying)"}
+
+photos:
+  temple: "File:Sunrise at Angkor Wat Cambodia.jpg"
+  gallery: "File:The outer gallery bas-relifs - Angkor Wat (6201893667).jpg"
+  lanka: "File:Angkor Wat-West-Galerie-Lanka-28-2007-gje.jpg"
+  rama: "File:Angkor Wat-West-Galerie-Lanka-22-2007-gje.jpg"
+  flag: "File:Flag of Cambodia (16-9).png"
 
 claims:
   - {id: c1, status: fact, text: "Angkor Wat is listed by Guinness World Records as the largest religious structure in the world.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://www.guinnessworldrecords.com/world-records/largest-religious-structure"]}
@@ -26,14 +33,14 @@ claims:
   - {id: c3, status: fact, text: "The western gallery of the outer bas-reliefs shows the Battle of Lanka from the Ramayana.", sources: ["https://en.wikipedia.org/wiki/Angkor_Wat", "https://helloangkor.com/attractions/angkor-wat-the-bas-relief-galleries/"]}
   - {id: c4, status: fact, text: "In the relief, Rama and his monkey army battle the ten-headed Ravana. (Who carries Rama, Hanuman or Sugriva, is read differently by different guides, so the script doesn't say.)", sources: ["https://www.lonelyplanet.com/points-of-interest/battle-of-lanka/1468979", "https://helloangkor.com/attractions/angkor-wat-the-bas-relief-galleries/"]}
   - {id: c5, status: fact, text: "The flag of Cambodia shows Angkor Wat in white on its red band.", sources: ["https://en.wikipedia.org/wiki/Flag_of_Cambodia", "https://www.crwflags.com/fotw/flags/kh.html"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-10: claims sourced (two per hook number, readable pages); every frame of the Mac build sheet checked by Claude (trend chat)
 
 shots:
   - id: hook
     say: "The biggest religious monument on Earth has the Ramayana's final battle carved into its walls."
     claims: [c1, c3]
     template: photo
-    image: temple
+    image: lanka
     top: {kicker: "THE BIGGEST TEMPLE ON EARTH", head: "THE RAMAYANA", color: subject}
     move: push_in
     hits: [{at: BIGGEST, fx: boom}, {at: BATTLE, fx: thud}]
@@ -76,6 +83,6 @@ shots:
     say: "Where else do you think the Ramayana travelled?"
     claims: [c3]
     template: end_question
-    image: lanka
+    image: temple
     top: {kicker: "WHERE ELSE DID", head: "THE RAMAYANA GO?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

@@ -1,0 +1,94 @@
+# Episode 0050: Puri's Jagannath is re-carved from new neem wood every 12-19 years (batch 6, "Why...?" living tradition; length test: long)
+id: "0050"
+slug: jagannath-new-body
+status: ready
+upload_title: "Why Does Jagannath Get a New Body Every 12-19 Years?"
+voice: am_michael
+speed: 1.16
+subject_words: [JAGANNATH, PURI, NABAKALEBARA, NEEM, WOOD, BRAHMA, KOILI, BAIKUNTHA]
+hashtags: ["#Jagannath", "#Puri", "#IndianTemples", "#Shorts"]
+description: |
+  Why does Jagannath get a new body every 12–19 years? In the Nabakalebara ritual at the Jagannath Temple, Puri (Odisha), the wooden figures of Jagannath, Balabhadra, Subhadra and Sudarshana are carved again from neem wood ("daru brahma"). It is held in a year with an extra lunar month; the last one was in 2015, 19 years after 1996. Tradition sets signs for choosing each tree (for Jagannath, among others, a snake hole at the roots and a cremation ground nearby). Priests move the "Brahma", the deity's essence, from the old figures to the new ones, and the old figures are buried in the temple's Koili Baikuntha garden.
+
+  Send this to someone who's been to Puri.
+
+photos_wanted:
+  chariot: {q: "Jagannath Balabhadra Subhadra idols Rath Yatra", need: "the wooden figures of Jagannath and siblings on their chariots at Puri, faces visible"}
+  temple: {q: "Jagannath Temple Puri", need: "the Jagannath Temple at Puri, tower clearly visible"}
+  carts: {q: "Nabakalebar 2015", need: "the 2015 Nabakalebara: carts carrying the sacred neem logs, or the wood procession"}
+  neem: {q: "neem tree Azadirachta indica", need: "a big neem tree, whole"}
+  garden: {q: "Koili Baikuntha Puri", need: "the Koili Baikuntha garden inside the Puri temple"}
+
+photos:
+  chariot: "File:Puri Ratha Yatra.jpg"
+  temple: "File:Shri Jagannath Temple,Puri.jpg"
+  carts: "File:Nabakalebar 2015.jpg"
+  carts2: "File:Nabakalebar - 2015.jpg"
+  neem: "File:Neem tree with neem fruits.jpg"
+  garden: "File:Jagannath Temple, Puri 06.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "In the Nabakalebara ritual the wooden icons of Jagannath, Balabhadra, Subhadra and Sudarshana at Puri are re-created from new wood.", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://www.business-standard.com/article/news-ians/nabakalebara-ritual-to-make-new-jagannath-idols-begins-115032900538_1.html"]}
+  - {id: c2, status: fact, text: "It is held in a year with an extra lunar month of Ashadha (adhikamasa), typically every 12 to 19 years.", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://en.wikipedia.org/wiki/Nabakalebara_2015"]}
+  - {id: c3, status: fact, text: "The most recent was in 2015, 19 years after the 1996 ceremony.", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://www.deccanherald.com/archives/nabakalebara-major-event-2168895"]}
+  - {id: c4, status: tradition, text: "The figures are carved from neem wood (daru brahma); tradition lists signs for each tree, e.g. for Jagannath a snake hole at the roots and a cremation ground nearby (signs: Wikipedia only, section unreferenced; neem wood confirmed by Business Standard).", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://www.business-standard.com/article/news-ians/wood-of-lord-jagannath-s-idol-identified-in-odisha-115042900308_1.html"]}
+  - {id: c5, status: tradition, text: "Priests transfer the 'Brahma' (the deity's essence or divine life force) from the old figures into the new ones.", sources: ["https://en.wikipedia.org/wiki/Nabakalebara", "https://en.wikipedia.org/wiki/Nabakalebara_2015"]}
+  - {id: c6, status: fact, text: "The old figures are buried in the temple's Koili Baikuntha garden (one source; tradition-documented practice).", sources: ["https://en.wikipedia.org/wiki/Nabakalebara"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "Every twelve to nineteen years, the god of Puri gets a brand new body."
+    claims: [c1, c2]
+    template: photo
+    image: chariot
+    top: {kicker: "EVERY 12–19 YEARS", head: "A NEW BODY", color: subject}
+    move: push_in
+    hits: [{at: TWELVE, fx: thud}, {at: BODY, fx: thud}]
+  - id: what
+    say: "The wooden figures of Jagannath and his siblings are carved again from scratch. It's called Nabakalebara."
+    claims: [c1]
+    template: photo
+    image: temple
+    top: {kicker: "PURI · ODISHA", head: "NABAKALEBARA", color: sacred}
+    hits: [{at: SCRATCH, fx: chisel}]
+  - id: when
+    say: "It only happens in a year with an extra lunar month. The last one was in twenty fifteen, nineteen years after nineteen ninety six."
+    claims: [c2, c3]
+    template: piece
+    piece: timeline
+    image: carts
+    timeline: {from: 1990, to: 2025, marks: [[1996, "NABAKALEBARA", "1996"], [2015, "NABAKALEBARA", "2015"]], span: "19 YEARS"}
+    top: {kicker: "ONLY IN A YEAR WITH", head: "AN EXTRA MONTH", color: emph}
+    timeline_go: LAST
+    timeline_hit: NINETY
+    hits: [{at: NINETY, fx: thud}]
+  - id: tree
+    say: "The wood must be neem. And tradition says Jagannath's tree needs signs, like a snake hole at its roots and a cremation ground nearby."
+    claims: [c4]
+    template: photo
+    image: neem
+    top: {kicker: "TRADITION SAYS", head: "THE TREE NEEDS SIGNS", color: red}
+    hits: [{at: NEEM, fx: thud}, {at: SNAKE, fx: whoosh}]
+  - id: soul
+    say: "Then priests move what's called the Brahma, the god's essence, from the old figures into the new ones."
+    claims: [c5]
+    template: photo
+    image: carts2
+    top: {kicker: "TRADITION", head: "THE ESSENCE MOVES", color: sacred}
+    move: push_in
+    hits: [{at: BRAHMA, fx: thud}]
+  - id: burial
+    say: "And the old figures? They're buried, in the temple's own garden, Koili Baikuntha."
+    claims: [c6]
+    template: photo
+    image: garden
+    top: {kicker: "THE OLD FIGURES", head: "BURIED", color: emph}
+    hits: [{at: BURIED, fx: thud}]
+  - id: question
+    say: "A god who is reborn on a calendar. Would you go to see the next one?"
+    claims: [c2]
+    template: end_question
+    image: chariot
+    top: {kicker: "WOULD YOU GO", head: "TO THE NEXT ONE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

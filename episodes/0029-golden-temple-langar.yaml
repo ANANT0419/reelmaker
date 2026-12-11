@@ -1,7 +1,7 @@
 # Episode 0029: the Golden Temple's free kitchen feeds up to about 100,000 people a day (dot: scale)
 id: "0029"
 slug: golden-temple-langar
-status: draft
+status: ready
 upload_title: "This Kitchen Feeds Up to 100,000 People a Day, Free"
 voice: am_michael
 speed: 1.16
@@ -14,9 +14,15 @@ description: |
 
 photos_wanted:
   temple: {q: "Golden Temple Amritsar Harmandir Sahib", need: "the Golden Temple on its pool, good light"}
-  hall: {q: "Golden Temple langar hall people eating floor", need: "rows of people sitting on the floor eating in the langar hall"}
-  roti: {q: "Golden Temple langar chapati making volunteers", need: "volunteers making rotis/chapatis"}
-  pots: {q: "Golden Temple langar kitchen cauldron", need: "huge cooking pots/cauldrons in the langar kitchen"}
+  hall: {q: "Langar Golden Temple Amritsar", need: "rows of people sitting on the floor eating in the Golden Temple langar hall (Guru Ram Das Langar); must be the Amritsar langar, not another temple"}
+  roti: {q: "Langar Harmandir Sahib kitchen roti", need: "volunteers making rotis in the Golden Temple langar kitchen, Amritsar"}
+  pots: {q: "Langar kitchen Amritsar cooking", need: "huge cooking pots/cauldrons in the Golden Temple langar kitchen, Amritsar (not generic pots)"}
+
+photos:
+  temple: "File:The Golden Temple of Amrithsar 7.jpg"
+  hall: "File:The famous 'langar'- free meals for one and all (38938496121).jpg"
+  roti: "File:Langar , participatory community kitchen , Golden Temple ,Amritsar 02.jpg"
+  pots: "File:Langar , participatory community kitchen , Golden Temple ,Amritsar 01.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The langar serves roughly 50,000-100,000 free meals a day (Al Jazeera: 100,000; Scientific American: 75,000-100,000; Wikipedia: over 100,000).", sources: ["https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily", "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"]}
@@ -24,7 +30,7 @@ claims:
   - {id: c3, status: estimate, text: "It produces around 200,000 flatbreads and 1.5 tonnes of lentils a day (Al Jazeera, 2013).", sources: ["https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily", "https://en.wikipedia.org/wiki/Langar_(Sikhism)"]}
   - {id: c4, status: fact, text: "Much of the work is done by volunteers (seva).", sources: ["https://en.wikipedia.org/wiki/Langar_(Sikhism)", "https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily"]}
   - {id: c5, status: fact, text: "The langar tradition was started by Guru Nanak, the first Sikh Guru.", sources: ["https://en.wikipedia.org/wiki/Langar_(Sikhism)", "https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
@@ -65,5 +71,5 @@ shots:
     claims: [c2]
     template: end_question
     image: temple
-    top: {kicker: "HAVE YOU EVER", head: "EATEN AT A LANGAR?", color: sacred}
+    top: {kicker: "HAVE YOU EVER", head: "EATEN AT ONE?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"

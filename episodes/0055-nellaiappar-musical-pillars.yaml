@@ -1,0 +1,64 @@
+# Episode 0055: Nellaiappar's stone pillars that play notes (batch 6, hidden detail; length test: short)
+id: "0055"
+slug: nellaiappar-musical-pillars
+status: ready
+upload_title: "How Do These Stone Pillars Play Music?"
+voice: am_michael
+speed: 1.16
+subject_words: [NELLAIAPPAR, TIRUNELVELI, PILLARS, MUSICAL, STONE, NOTES]
+hashtags: ["#Nellaiappar", "#Tirunelveli", "#IndianTemples", "#Shorts"]
+description: |
+  How do these stone pillars play music? In the Mani Mandapam of the Nellaiappar temple, Tirunelveli (Tamil Nadu), two giant pillars are each carved from a single stone with 48 slim sub-pillars that give musical notes when struck. A study in the Journal of the Acoustical Society of America found that tapping one pillar sends vibrations into the neighbouring sub-pillars. The temple's sanctums are attributed to the 7th-century Pandya king Nindraseer Nedumaran.
+
+  Would you try playing one?
+
+photos_wanted:
+  pillars: {q: "Nellaiappar temple musical pillars", need: "the musical pillars (clusters of slim stone columns) at Nellaiappar"}
+  temple: {q: "Nellaiappar Temple Tirunelveli gopuram", need: "the Nellaiappar temple gopuram, Tirunelveli"}
+  corridor: {q: "Nellaiappar temple corridor pillars", need: "a pillared corridor inside Nellaiappar temple"}
+
+photos:
+  pillars: "File:NELLAIAPPAR TEMPLE 02.jpg"
+  temple: "File:Nellaiappar temple tower.jpg"
+  corridor: "File:Nellaiappar Temple12.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "The Mani Mandapam has two giant pillars, each carved from a single stone with 48 sub-pillars that produce musical notes when struck.", sources: ["https://en.wikipedia.org/wiki/Nellaiappar_Temple", "https://www.citedrive.com/en/discovery/exploring-the-musical-pillars-of-nellaiyappar-temple-in-tamil-nadu"]}
+  - {id: c2, status: fact, text: "A JASA study (doi 10.1121/10.0037277) found tapping one pillar transmits vibrations to nearby sub-pillars.", sources: ["https://www.citedrive.com/en/discovery/exploring-the-musical-pillars-of-nellaiyappar-temple-in-tamil-nadu", "https://physicstoday.aip.org/news/musical-pillars-made-of-solid-granite"]}
+  - {id: c3, status: estimate, text: "The sanctums and probably the musical-pillar hall are attributed to the 7th-century Pandya king Nindraseer Nedumaran.", sources: ["https://en.wikipedia.org/wiki/Nellaiappar_Temple", "https://www.citedrive.com/en/discovery/exploring-the-musical-pillars-of-nellaiyappar-temple-in-tamil-nadu"]}
+checks: []   # researched 2026-12-10 (tick)
+
+shots:
+  - id: hook
+    say: "Tap these stone pillars, and they play notes."
+    claims: [c1]
+    template: photo
+    image: pillars
+    top: {kicker: "STONE THAT", head: "PLAYS MUSIC", color: subject}
+    move: push_in
+    hits: [{at: TAP, fx: tick}, {at: NOTES, fx: tick}]
+  - id: where
+    say: "Nellaiappar temple, in Tirunelveli. Two giant pillars, each cut from one stone into forty eight slim columns."
+    claims: [c1, c3]
+    template: counter
+    image: temple
+    counter: {to: 48, unit: "COLUMNS", label: "FROM ONE STONE"}
+    counter_from: TWO
+    counter_to: COLUMNS
+    label_at: STONE
+    top: {kicker: "TAMIL NADU", head: "NELLAIAPPAR", color: sacred}
+    hits: [{at: COLUMNS, fx: chisel}]
+  - id: science
+    say: "The hall is thought to date back to a seventh century king. And scientists who studied the pillars found that tapping one sets its neighbours vibrating too."
+    claims: [c2, c3]
+    template: photo
+    image: corridor
+    top: {kicker: "ACOUSTICS STUDY", head: "THEY RESONATE", color: emph}
+    hits: [{at: VIBRATING, fx: tick}]
+  - id: question
+    say: "Would you try playing one?"
+    claims: [c1]
+    template: end_question
+    image: pillars
+    top: {kicker: "WOULD YOU", head: "PLAY ONE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"

@@ -1,7 +1,7 @@
 # Episode 0033: the English word "juggernaut" comes from Jagannath's chariots at Puri (dot: hidden link)
 id: "0033"
 slug: juggernaut-jagannath
-status: draft
+status: ready
 upload_title: "The Word 'Juggernaut' Comes From a Hindu God's Chariot"
 voice: am_michael
 speed: 1.16
@@ -16,8 +16,17 @@ photos_wanted:
   chariot: {q: "Rath Yatra Puri chariot", need: "a giant Ratha Yatra chariot at Puri with crowds pulling it"}
   crowd: {q: "Ratha Yatra Puri crowd", need: "a huge crowd at the Puri Ratha Yatra"}
   temple: {q: "Jagannath Temple Puri", need: "the Jagannath Temple at Puri"}
+  templenight: {q: "Jagannath Temple Puri night", need: "the Jagannath Temple main tower, lit at night"}
   wheel: {q: "Rath Yatra chariot wheel Puri", need: "a big wooden chariot wheel, close"}
   lorry: {q: "articulated lorry motorway UK", need: "a big lorry/truck on a road (the modern 'juggernaut')"}
+
+photos:
+  chariot: "File:Annual chariot festival 'Jagannath Yatra', Puri Odisha.jpg"
+  crowd: "File:Puri Ratha Yatra.jpg"
+  temple: "File:Shri Jagannath Temple,Puri.jpg"
+  templenight: "File:Lord Jagannath temple at night.jpg"   # new key: the build kept reusing its cached photo for `temple`
+  wheel: "File:Ratha Yatra in puri 01.jpg"
+  lorry: "File:DAF XF 105.460 - Pflanzenlogistik (2022).jpg"
 
 claims:
   - {id: c1, status: fact, text: "'Juggernaut' is the early English rendering of Jagannath, the deity of the Jagannath Temple at Puri.", sources: ["https://en.wikipedia.org/wiki/Juggernaut", "https://www.sciencefriday.com/articles/juggernaut-indian-temple-or-unstoppable-force/"]}
@@ -25,7 +34,7 @@ claims:
   - {id: c3, status: fact, text: "At the annual Ratha Yatra, the images ride huge chariots pulled through the streets by devotees.", sources: ["https://en.wikipedia.org/wiki/Ratha_Yatra", "https://en.wikipedia.org/wiki/Juggernaut"]}
   - {id: c4, status: contested, text: "Friar Odoric of Pordenone described devotees throwing themselves under the wheels; later European accounts repeated and elaborated it (widely seen as exaggerated).", sources: ["https://en.wikipedia.org/wiki/Juggernaut", "https://www.sciencefriday.com/articles/juggernaut-indian-temple-or-unstoppable-force/"]}
   - {id: c5, status: fact, text: "The figurative sense (an unstoppable, crushing force) became common in the mid-19th century; in British English it also means a large heavy lorry.", sources: ["https://en.wikipedia.org/wiki/Juggernaut", "https://www.sciencefriday.com/articles/juggernaut-indian-temple-or-unstoppable-force/"]}
-checks: []   # researched 2026-12-10 (tick)
+checks: []   # done 2026-12-10: claims sourced (two per hook number); every frame of the Mac build sheet checked by Claude (pipeline tick)
 
 shots:
   - id: hook
@@ -40,7 +49,7 @@ shots:
     say: "The god is Jagannath, lord of the universe, at his temple in Puri, India."
     claims: [c1, c2]
     template: photo
-    image: temple
+    image: templenight
     top: {kicker: "PURI · ODISHA", head: "JAGANNATH", color: sacred}
     hits: [{at: JAGANNATH, fx: thud}]
   - id: festival
@@ -56,7 +65,7 @@ shots:
     claims: [c4]
     template: photo
     image: wheel
-    top: {kicker: "A TRAVELLER'S TALE", head: "UNDER THE WHEELS?", color: red}
+    top: {kicker: "A TRAVELLER'S TALE", head: "UNDER THE WHEELS?", color: emph}
     hits: [{at: WHEELS, fx: thud}]
   - id: today
     say: "So in English, a juggernaut became anything unstoppable. In Britain, it's even a big lorry."

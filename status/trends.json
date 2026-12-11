@@ -1,13 +1,114 @@
 {
- "at": "2026-12-10T04:44:49Z",
+ "at": "2026-12-11T00:23:40Z",
  "fire": [
+  "christmas-history",
+  "niche:Ramayana (2026 film)",
   "solstice",
   "vaikuntha-ekadashi"
  ],
- "hot": [
-  "niche:Ramayana (2026 film)"
- ],
+ "hot": [],
  "topics": [
+  {
+   "topic": "christmas-history",
+   "name": "Christmas history",
+   "state": "fire",
+   "why": "planned: festival/date ahead with high demand last year",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "days_left": 14,
+     "peak_last_year": 94674,
+     "level": "planned",
+     "note": "outside our core niche; only a history angle"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Rockin' Around The Christmas Tree",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "later",
+     "topic": "christmas-history",
+     "item": "Christmas list",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 10,
+     "views": 110644,
+     "day": "2026-12-09",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 3,
+     "views": 86300,
+     "day": "2026-12-09",
+     "level": "hot"
+    }
+   ]
+  },
   {
    "topic": "solstice",
    "name": "Winter solstice and sun-aligned monuments",
@@ -19,7 +120,7 @@
      "topic": "solstice",
      "name": "Winter solstice (20:50 UTC)",
      "date": "2026-12-21",
-     "days_left": 11,
+     "days_left": 10,
      "peak_last_year": 72271,
      "level": "planned",
      "note": "Newgrange peaked 4,489/day and Stonehenge 10,424/day on Dec 21, 2025."
@@ -28,18 +129,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 3098,
-     "median30": 1314,
-     "ratio": 2.4,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Stonehenge",
-     "yesterday": 6110,
-     "median30": 2447,
-     "ratio": 2.5,
+     "yesterday": 2788,
+     "median30": 1324,
+     "ratio": 2.1,
      "level": "rising"
     }
    ]
@@ -55,36 +147,27 @@
      "topic": "vaikuntha-ekadashi",
      "name": "Vaikuntha Ekadashi + Gita Jayanti",
      "date": "2026-12-20",
-     "days_left": 10,
+     "days_left": 9,
      "peak_last_year": 33233,
      "level": "planned",
      "note": "Drik Panchang via LatestLY; some calendars give Dec 19 (Smarta). Tirumala Vaikunta Dwaram open 10 days."
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 174,
-     "median30": 67,
-     "ratio": 2.6,
-     "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "hot",
-   "why": "1 hot sources",
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
+   "state": "watch",
+   "why": "rising or upcoming",
    "signals": [
     {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 10,
-     "views": 125585,
-     "day": "2026-12-08",
-     "level": "hot"
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "archaeology-news",
+     "title": "Narcotics Control Bureau busts international online drug trafficking network in Bengaluru; call centre unearthed",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/narcotics-control-bureau-busts-international-online-drug-trafficking-network-in-bengaluru-call-centre-unearthed/article71800995.ece]]>",
+     "hours": -1,
+     "level": "rising"
     }
    ]
   },
@@ -99,53 +182,311 @@
      "topic": "arudra",
      "name": "Arudra Darshan (Chidambaram)",
      "date": "2026-12-24",
-     "days_left": 14,
+     "days_left": 13,
      "peak_last_year": 5291,
      "level": "watch",
      "note": "Prokerala and Drik Panchang; the Jan 3 date seen online was the 2025-26 season."
-    },
+    }
+   ]
+  },
+  {
+   "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
+   "name": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
     {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 55,
-     "median30": 25,
-     "ratio": 2.2,
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
+     "title": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort complex",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/asi-undertakes-restoration-of-sculpture-yard-parapet-wall-at-vellore-fort-complex/article71800063.ece]]>",
+     "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "christmas-history",
-   "name": "Christmas history",
+   "topic": "niche:Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+   "name": "Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "days_left": 15,
-     "peak_last_year": 94674,
-     "level": "watch",
-     "note": "outside our core niche; only a history angle"
-    },
-    {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 9651,
-     "median30": 4341,
-     "ratio": 2.2,
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+     "title": "Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/kalaburagi-to-host-three-day-national-level-farmers-conference-and-krishi-mela/article71800185.ece]]>",
+     "hours": -1,
      "level": "rising"
     }
    ]
   }
  ],
  "patterns": [],
+ "instagram_posts_seen": null,
+ "instagram_errors": [
+  "17841424768559116: HTTP 400 API access blocked."
+ ],
+ "instagram_roundups": {
+  "virlo": {
+   "fetched": "2026-12-10T09:39:47Z",
+   "url": "https://virlo.ai/data/trending-songs-on-instagram",
+   "items": [
+    {
+     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
+     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 48
+    },
+    {
+     "name": "December Magic",
+     "by": "Peaceful Reveries",
+     "n": 37
+    },
+    {
+     "name": "Dilruba Dilnasheen",
+     "by": "Rito Riba, Siddhant kaushal",
+     "n": 36
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 34
+    },
+    {
+     "name": "Body Language",
+     "by": "Just4U",
+     "n": 31
+    },
+    {
+     "name": "Christmas Vibes",
+     "by": "AndrisMusic",
+     "n": 30
+    },
+    {
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
+     "n": 29
+    },
+    {
+     "name": "Love is Blind (feat. Jung Kook of BTS)",
+     "by": "CODE KUNST, Jung Kook",
+     "n": 29
+    },
+    {
+     "name": "Twinkling Lights (Reimagined)",
+     "by": "Auni",
+     "n": 29
+    },
+    {
+     "name": "Boom Clap",
+     "by": "Charli xcx",
+     "n": 28
+    },
+    {
+     "name": "Saxophone Getting Louder",
+     "by": "NDIOUGA KÉBÉ RECORDS",
+     "n": 25
+    },
+    {
+     "name": "I Know What You Want x Madison Calley",
+     "by": "madisoncalley",
+     "n": 25
+    },
+    {
+     "name": "BbY WOW",
+     "by": "KAROL G, Judeline, rusowsky",
+     "n": 25
+    },
+    {
+     "name": "Rockin' Around The Christmas Tree",
+     "by": "Brenda Lee",
+     "n": 24
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "by": "Mariah Carey",
+     "n": 24
+    }
+   ]
+  },
+  "later": {
+   "fetched": "2026-12-10T09:39:47Z",
+   "url": "https://later.com/blog/instagram-reels-trends/",
+   "items": [
+    {
+     "name": "A girl's version of GTA6",
+     "date": "December 04, 2026"
+    },
+    {
+     "name": "The sun is the same",
+     "date": "December 04, 2026"
+    },
+    {
+     "name": "Christmas list",
+     "date": "December 04, 2026"
+    }
+   ]
+  },
+  "socialbee": {
+   "fetched": "2026-12-10T09:39:47Z",
+   "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
+   "items": [
+    {
+     "name": "Huss huss huss"
+    },
+    {
+     "name": "My Moon My Man by Feist (FINNEAS cover)"
+    }
+   ]
+  },
+  "metricool": {
+   "fetched": "2026-12-10T09:39:47Z",
+   "url": "https://metricool.com/trending-instagram-songs/",
+   "items": [
+    {
+     "name": "Y Viva España",
+     "by": "Manolo Escobar"
+    },
+    {
+     "name": "Un Beso y Una Flor",
+     "by": "Nino Bravo"
+    },
+    {
+     "name": "La Nieve (Original song from the film La Bola Negra)",
+     "by": "Guitarricadelafuente"
+    },
+    {
+     "name": "Labour",
+     "by": "Paris Paloma"
+    },
+    {
+     "name": "My Moon My Man",
+     "by": "Speetha"
+    },
+    {
+     "name": "Last Christmas",
+     "by": "Wham!"
+    },
+    {
+     "name": "Christmas Vibes",
+     "by": "AndrisMusic"
+    },
+    {
+     "name": "Luxury",
+     "by": "Cheema Y, Gur Sidhu"
+    },
+    {
+     "name": "Callaita",
+     "by": "Bad Bunny"
+    },
+    {
+     "name": "Bella Ciao",
+     "by": "Freya Catherine"
+    }
+   ]
+  },
+  "buffer": {
+   "fetched": "2026-12-10T09:39:47Z",
+   "url": "https://buffer.com/resources/trending-audio-instagram/",
+   "items": [
+    {
+     "name": "DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX)"
+    },
+    {
+     "name": "All I Want For Christmas Is You"
+    },
+    {
+     "name": "Upside Down"
+    },
+    {
+     "name": "Windows in Brazil (Sped Up)"
+    },
+    {
+     "name": "November Rain"
+    },
+    {
+     "name": "Mix"
+    },
+    {
+     "name": "Original audio by traavloo"
+    },
+    {
+     "name": "My Own Universe"
+    },
+    {
+     "name": "Pump It"
+    },
+    {
+     "name": "Luminary"
+    },
+    {
+     "name": "Underneath the Tree"
+    },
+    {
+     "name": "Patient Zero"
+    },
+    {
+     "name": "Nicole Kidman"
+    }
+   ]
+  },
+  "socialketchup": {
+   "fetched": "2026-12-10T09:39:47Z",
+   "url": "https://www.socialketchup.in/rss",
+   "items": [
+    {
+     "name": "Looking back at everything 2026 brought your way? Try these recap trends",
+     "date": "Mon, 07 Dec 2026",
+     "url": "https://www.socialketchup.in/creators/trends-to-try-for-2026-recap-12872569"
+    },
+    {
+     "name": "From Audio Twins to viral audios and transitions, these conversations took over social media this week",
+     "date": "Fri, 04 Dec 2026",
+     "url": "https://www.socialketchup.in/whats-trending/trend-roundup-041226-12865610"
+    },
+    {
+     "name": "#CreatorRewind: Viral conversations of 2026 that had the internet glued to their phones",
+     "date": "Thu, 03 Dec 2026",
+     "url": "https://www.socialketchup.in/creators/creator-rewind/viral-conversations-of-2026-12860368"
+    }
+   ]
+  },
+  "_consensus": [
+   {
+    "name": "last christmas",
+    "sources": [
+     "metricool",
+     "virlo"
+    ]
+   },
+   {
+    "name": "christmas vibes",
+    "sources": [
+     "metricool",
+     "virlo"
+    ]
+   },
+   {
+    "name": "all i want for christmas is you",
+    "sources": [
+     "buffer",
+     "virlo"
+    ]
+   },
+   {
+    "name": "my moon my man",
+    "sources": [
+     "metricool",
+     "socialbee"
+    ]
+   }
+  ]
+ },
  "source_errors": [
-  "instagram"
+  "instagram",
+  "news"
  ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }

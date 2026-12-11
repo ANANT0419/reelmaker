@@ -16,8 +16,19 @@ niche_keywords: [temple, mandir, shrine, cave, stepwell, pyramid, tomb, mummy, p
 # profiles: niche creator/business accounts to watch for outlier posts (business_discovery; personal accounts
 # can't be read). Add handles the owner or the growth chat names; an account must be checked before adding.
 instagram:
-  hashtags: [hindutemple, templesofindia, ancienthistory, archaeology, indianhistory, ramayana, mythology]
+  # PARKED Dec 10: Meta refuses both calls for our app. Hashtag search needs the 'Instagram Public Content
+  # Access' feature and reading other accounts (business_discovery) needs Advanced Access; both need Meta App
+  # Review + business verification (owner decision, docs/16-trends.md). Restore these lists once approved:
+  # hashtags: [hindutemple, templesofindia, ancienthistory, archaeology, indianhistory, ramayana, mythology]
+  hashtags: []
   profiles: []
+
+# Never proposed (owner rules: no politics, no communal angles, no exploiting tragedies or deaths). A title with any of
+# these words is dropped before it can count as a signal. Whole words; a trailing * is a prefix.
+exclude_keywords: [mla, mp, bjp, congress, aap, minister, election*, poll, party, booked, arrest*, police, court,
+  verdict, riot*, communal, clash*, violence, attack*, kill*, dead, death*, died, murder*, stampede, tragedy, accident,
+  blast, terror*, protest*, non-hindus, non-muslims, conversion, love jihad, hate, abus*, insult*, desecrat*, vandal*,
+  controvers*, row, boycott, ban]
 
 topics:
   - id: solstice
