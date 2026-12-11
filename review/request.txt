@@ -1,3 +1,4 @@
 # test
-# Visual-per-sentence example for the owner (docs/19).
+# builder: github
+# Visual-per-sentence example for the owner (docs/19). Mac was offline.
 0047-stonehenge-editv2
