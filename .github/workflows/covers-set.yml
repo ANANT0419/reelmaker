@@ -23,6 +23,9 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           WIKIMEDIA_CONTACT: ${{ vars.WIKIMEDIA_CONTACT }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}   # same photo sources as the build (photos.fetch)
+          FLICKR_API_KEY: ${{ secrets.FLICKR_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           IDS: ${{ inputs.ids }}
         run: |
           case "$IDS" in *[!0-9\ ]*) echo "bad ids"; exit 1;; esac
