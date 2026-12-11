@@ -47,3 +47,27 @@ github.com → Settings → Developer settings → Fine-grained tokens → the r
 ## Updating the page (the copy step)
 1. Change `studio/index.html`, bump `VERSION`, run `node studio/test/control-room.js` (Playwright, fake GitHub API built from the repo's real files and `studio/test/fixtures/`; screenshots of every section and state to `studio/test/shots/`, ignored by git).
 2. Merge to `main`, then copy the file to `ANANT0419/reelmaker-studio` as `index.html` (`gh api -X PUT repos/ANANT0419/reelmaker-studio/contents/index.html` with the old sha, or a commit in a clone). GitHub Pages updates within a few minutes.
+
+
+## System health (planned, for the System auditor chat)
+Placement: the first section under the top bar, above Health. It shows the overall state, a dependency graph you can click (a node lights up what it affects; colour = health), expiry countdowns, cleanup proposals with **Approve**, and recurring failures.
+
+Proposed data (the auditor writes it; the dashboard only reads it):
+
+`config/system-map.yaml`: the graph.
+```yaml
+nodes:                       # id: short, stable
+  - {id: clock, label: "Clock loop", kind: workflow, ref: .github/workflows/clock.yml}
+  - {id: yt_token, label: "YouTube token", kind: secret}
+edges:                       # from -> to = "to depends on from" (a broken "from" affects "to")
+  - {from: clock, to: produce}
+```
+`status/audit.json`: the latest audit.
+```json
+{"at": "2026-12-11T09:00:00Z", "state": "ok|warn|bad", "summary": "one plain line",
+ "nodes": {"clock": {"health": "ok|warn|bad|unknown", "note": "short", "url": "https://..."}},
+ "expiries": [{"what": "cron-job.org token", "expires": "2027-12-10", "renew": "how, one line", "url": "https://..."}],
+ "cleanup": [{"id": "c1", "what": "delete branch render/batch1", "why": "merged, 2 days idle", "risk": "low|med|high"}],
+ "failures": [{"what": "instagram.yml", "count": 3, "window": "7d", "last": "2026-12-11T04:40:00Z", "note": "Meta block", "url": "https://..."}]}
+```
+**Approve** appends `{id, approved_at}` to `status/audit-approvals.yaml` (re-read, sha, retry, like every other write). The auditor carries out approved items and drops them from `cleanup`. The dashboard never deletes anything itself.
