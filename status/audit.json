@@ -1,8 +1,8 @@
 {
- "at": "2026-12-11T07:41:03Z",
+ "at": "2026-12-11T07:44:22Z",
  "score": 68,
  "state": "watch",
- "summary": "0 problems, 8 warnings, 23 cleanup proposals",
+ "summary": "0 problems, 8 warnings, 24 cleanup proposals",
  "findings": [
   {
    "id": "cons.doc-ig15.07-pipeline.md:72",
@@ -221,6 +221,14 @@
  ],
  "proposals": [
   {
+   "id": "branch:claude/auditor",
+   "kind": "branch",
+   "target": "claude/auditor",
+   "reason": "fully merged into main (no commits of its own)",
+   "owner": "lead",
+   "needs_ok": null
+  },
+  {
    "id": "branch:claude/batch7-gate",
    "kind": "branch",
    "target": "claude/batch7-gate",
@@ -411,8 +419,8 @@
  "approved_pending": [],
  "cost": {
   "window_h": 24,
-  "runs": 351,
-  "github_min": 900,
+  "runs": 353,
+  "github_min": 901,
   "mac_min": 174,
   "by_workflow_min": {
    "clock.yml": 781,
@@ -425,12 +433,17 @@
    "stats.yml": 2,
    "covers.yml": 2,
    "instagram-check.yml": 1,
+   "audit.yml": 1,
    "probe-thumbs.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
   "youtube_uploads_24h": 22,
   "instagram_posts_24h": 2,
-  "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead"
+  "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
+  "instagram_quota": {
+   "used": 2,
+   "total": 100
+  }
  },
  "size_history": [
   [
