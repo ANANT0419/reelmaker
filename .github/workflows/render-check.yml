@@ -25,12 +25,14 @@ jobs:
     # docs/11-mac-runner.md; unset = GitHub after all), github = GitHub's ubuntu-latest (free: the repo is public).
     # A branch can override it for itself with a line "# builder: github" (or mac) in review/request.txt, and
     # "# test" there makes a quiet test build: no master release, no previews branch, nothing copied to main.
+    # "# hold: <why>" there skips the build entirely (e.g. batch 7 waits for the editing chat's review, docs/14).
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
       runner: ${{ steps.p.outputs.runner }}
       builder: ${{ steps.p.outputs.builder }}
       test: ${{ steps.p.outputs.test }}
+      hold: ${{ steps.p.outputs.hold }}
     steps:
       - id: p
         env: { GH_TOKEN: "${{ github.token }}", MAC: "${{ vars.REVIEW_RUNNER }}" }
@@ -41,11 +43,13 @@ jobs:
           o=$(printf '%s\n' "$req" | sed -nE 's/^# *builder: *(mac|github) *$/\1/p' | tail -1); [ -n "$o" ] && b=$o
           case "$b" in github) r=ubuntu-latest;; *) b=mac; r=${MAC:-ubuntu-latest};; esac
           t=false; printf '%s\n' "$req" | grep -qE '^# *test *$' && t=true
-          echo "builder=$b runner=$r test=$t" | tee -a "$GITHUB_STEP_SUMMARY"
-          { echo "builder=$b"; echo "runner=$r"; echo "test=$t"; } >> "$GITHUB_OUTPUT"
+          h=false; printf '%s\n' "$req" | grep -qE '^# *hold\b' && h=true
+          echo "builder=$b runner=$r test=$t hold=$h" | tee -a "$GITHUB_STEP_SUMMARY"
+          { echo "builder=$b"; echo "runner=$r"; echo "test=$t"; echo "hold=$h"; } >> "$GITHUB_OUTPUT"
 
   build:
     needs: pick
+    if: needs.pick.outputs.hold != 'true'
     runs-on: ${{ needs.pick.outputs.runner }}
     timeout-minutes: 120
     env:
