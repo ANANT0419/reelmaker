@@ -80,3 +80,18 @@ class OwnerTips(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_news_one_dead_feed_is_a_note_not_an_error(monkeypatch):
+    from datetime import datetime, timezone
+    from reelmaker import trends
+    monkeypatch.setattr(trends, "get", lambda url, tries=4, ua=None: None if "pib" in url else b"<rss></rss>")
+    out = trends.news(trends.load_input(), datetime(2026, 12, 11, tzinfo=timezone.utc))
+    assert [s["level"] for s in out] == ["note"] and out[0]["feeds_failed"] == ["pib"]
+
+
+def test_drug_bust_is_not_archaeology():
+    from reelmaker import trends
+    cfg = trends.load_input()
+    assert trends.topic_of("NCB busts drug trafficking network; call centre unearthed", cfg) is None
+    assert trends.topic_of("Kalaburagi to host Krishi Mela", cfg) is None

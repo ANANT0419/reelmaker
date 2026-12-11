@@ -55,10 +55,10 @@ REQUESTS = ROOT / "topics" / "requests.yaml"
 YT_VPH, YT_SUB_X, YT_AGE_H = 5_000, 3, 72
 
 
-def get(url: str, tries: int = 4) -> bytes | None:
+def get(url: str, tries: int = 4, ua: str | None = None) -> bytes | None:
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua or UA}), timeout=30) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -374,17 +374,18 @@ NEWS_FEEDS = {
     "pib": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=3",   # reg=3 keeps it English
 }
 NEWS_HOURS = 24
+NEWS_UA = "Mozilla/5.0 (compatible; reelmaker-trends/1.0)"   # PIB answers 403 to a user agent holding a URL (Dec 11)
 
 
 def news(cfg: dict, now: datetime) -> list[dict]:
     """Niche stories from the last 24 h. A topic covered by 3+ stories from 2+ feeds is hot."""
     from email.utils import parsedate_to_datetime
     import html as _html
-    out = []
+    out, failed = [], []
     for name, url in NEWS_FEEDS.items():
-        raw = get(url, tries=2)
+        raw = get(url, tries=2, ua=NEWS_UA)
         if not raw:
-            out.append({"source": "news", "feed": name, "level": "error"}); continue
+            failed.append(name); continue
         for it in re.findall(r"(?s)<item[ >](.*?)</item>", raw.decode("utf-8", "replace"))[:60]:
             ti = _html.unescape(re.sub(r"<!\[CDATA\[|\]\]>|<[^>]+>", "", (re.search(r"(?s)<title>(.*?)</title>", it) or [None, ""])[1])).strip()
             d = (re.search(r"(?s)<pubDate>(.*?)</pubDate>", it) or [None, ""])[1].strip()
@@ -408,6 +409,9 @@ def news(cfg: dict, now: datetime) -> list[dict]:
         if len(ss) >= 3 and len({x["feed"] for x in ss}) >= 2:
             for x in ss:
                 x["level"] = "hot"
+    if failed:   # one dead feed is a note; the source only counts as failing when most feeds are down
+        out.append({"source": "news", "feeds_failed": failed, "note": "feeds failing: " + ", ".join(failed),
+                    "level": "error" if len(failed) * 2 > len(NEWS_FEEDS) else "note"})
     return out
 
 
@@ -579,6 +583,7 @@ def run(use_youtube: bool = True, now: datetime | None = None) -> dict:
             "hot": [t["topic"] for t in topics if t["state"] == "hot"], "topics": topics, "patterns": patterns, "instagram_posts_seen": ig_seen, "instagram_errors": ig_err,
             "instagram_roundups": rups,
             "source_errors": errors,
+            "source_notes": [s["note"] for s in signals if s["level"] == "note"],
             "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend "
                       "chat proposes it to the owner first. Nothing here starts a batch by itself."}
 

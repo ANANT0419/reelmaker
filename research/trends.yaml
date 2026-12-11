@@ -28,7 +28,7 @@ instagram:
 exclude_keywords: [mla, mp, bjp, congress, aap, minister, election*, poll, party, booked, arrest*, police, court,
   verdict, riot*, communal, clash*, violence, attack*, kill*, dead, death*, died, murder*, stampede, tragedy, accident,
   blast, terror*, protest*, non-hindus, non-muslims, conversion, love jihad, hate, abus*, insult*, desecrat*, vandal*,
-  controvers*, row, boycott, ban]
+  controvers*, row, boycott, ban, drug*, narcotic*, trafficking, smuggl*, krishi]
 
 topics:
   - id: solstice
