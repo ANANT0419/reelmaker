@@ -149,6 +149,7 @@ def _lines(words: list[tuple[str, bool]], f, width: int) -> list[list[tuple[str,
 
 def _words(text: str) -> list[tuple[str, bool]]:
     out, hot = [], False
+    text = text.replace("→", " TO ").replace("–", "-").replace("—", "-")   # glyphs Bebas Neue lacks
     for tok in text.upper().split():
         start, end = tok.startswith("*"), tok.endswith("*") or tok.endswith("*?") or tok.endswith("*!")
         hot = hot or start
