@@ -97,7 +97,7 @@ def test_drug_bust_is_not_archaeology():
     assert trends.topic_of("Kalaburagi to host Krishi Mela", cfg) is None
 
 
-def test_calendar_fires_5_to_21_days_before_post_on_unless_decided():
+def test_calendar_fires_about_a_week_before_post_on_unless_decided():
     from datetime import date
     from reelmaker import trends
     cfg = {"calendar": [
@@ -105,7 +105,7 @@ def test_calendar_fires_5_to_21_days_before_post_on_unless_decided():
         {"id": "b", "name": "B", "date": "2027-01-15", "post_on": "2027-01-14", "peak_last_year": 50000, "status": "done"},
         {"id": "c", "name": "C", "date": "2027-01-15", "post_on": "2027-01-14", "peak_last_year": 900},
     ]}
-    lv = {s["topic"]: s["level"] for s in trends.calendar(cfg, date(2027, 1, 1))}
+    lv = {s["topic"]: s["level"] for s in trends.calendar(cfg, date(2027, 1, 7))}
     assert lv == {"a": "planned", "b": "watch", "c": "watch"}
     assert trends.calendar(cfg, date(2027, 1, 12))[0]["level"] == "watch"   # 2 days left: too late to build
 
@@ -131,4 +131,4 @@ def test_calendar_file_is_valid():
     for e in es:
         d, p = trends._d(e["date"]), trends._d(e.get("post_on") or e["date"])
         assert 0 <= (d - p).days <= 3, e["id"]   # post the day before or the day itself (a few days for weekends)
-        assert e.get("status", "idea") in {"idea", "proposed", "yes", "done", "deferred", "no"}
+        assert e.get("status", "idea") in {"idea", "stored", "yes", "done", "deferred", "no"}

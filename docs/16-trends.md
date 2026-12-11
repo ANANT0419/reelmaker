@@ -73,9 +73,9 @@ prior or on that day would be a hit." So the radar is no longer temple-only:
 - **Forward calendar** `research/calendar.yaml`, 4-8 weeks ahead: festivals of every major faith and culture,
   astronomy, anniversaries and big events. Each entry has `post_on` (the day before or the day itself), an angle, a
   status, and last year's demand (`python -m reelmaker.trends --calendar-peaks` fills `peak_last_year`). An entry fires
-  5-21 days before `post_on` when last year's peak was >= 20,000/day, unless it is already decided
-  (`yes`/`done`/`deferred`/`no`). The trend chat extends it every week and proposes the next 2-3 specials early enough
-  to build; the owner says yes before every batch.
+  4-8 days before `post_on` when last year's peak was >= 20,000/day, unless it is already decided
+  (`yes`/`done`/`deferred`/`no`). The trend chat extends it every week. Owner (Dec 11): **keep ideas in store; start each special about a week before
+  its date** (research, Mac build, check, schedule), not weeks ahead, so newer trends can still change the plan.
 - The old `events:` list in `research/trends.yaml` moved into the calendar.
 
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
@@ -91,6 +91,6 @@ prior or on that day would be a hit." So the radar is no longer temple-only:
 | Dec 10 | Vaikuntha Ekadashi / Srirangam (Dec 20) | en-Wiki peak 33,233/day on Dec 30, 2025 (186× base); YouTube: Tirumala "record registrations" videos at 10–24k views in days | yes (Dec 10): ready by ~Dec 17 |
 | Dec 10 | Ramayana film (out Nov 5) → the Ramayana in stone across Asia | "Ramayana (2026 film)" still #10 on en-Wiki in week 5 (125,585 views in a day); box office past ₹1,700 crore (Outlook, day 19) | yes (Dec 10): build now, 0038–0041 |
 | Dec 11 | Christmas history (Dec 25) | planned: en-Wiki "Christmas" peaked 94,674/day last year; fires 14 days out. Outside the core niche; only a history angle (e.g. India's oldest churches) | later (Dec 11): ask again by Dec 18 (last day to build for Dec 23–24) |
-| Dec 11 | Longest night: Yalda (Iran) + Dongzhi (China), Dec 21 | en-Wiki peaks last year: Yalda Night 28,159/day, Dongzhi 20,819 | proposed (2 reels, Dec 21; yes needed by ~Dec 15) |
-| Dec 11 | New Year: why Jan 1? | en-Wiki "New Year's Day" 225,008/day | proposed (4 reels, Dec 31; yes by ~Dec 24) |
-| Dec 11 | Sankranti week: Lohri, Sankranti/Pongal/Bihu, Vivekananda (Jan 12-15) | Makar Sankranti 110,609/day, Lohri 51,335, Vivekananda 49,962 | proposed (4-5 reels, Jan 12-15; yes by ~Jan 5) |
+| Dec 11 | Longest night: Yalda (Iran) + Dongzhi (China), Dec 21 | en-Wiki peaks last year: Yalda Night 28,159/day, Dongzhi 20,819 | stored: start ~Dec 13 (owner: work starts a week before) |
+| Dec 11 | New Year: why Jan 1? | en-Wiki "New Year's Day" 225,008/day | stored: start ~Dec 23 |
+| Dec 11 | Sankranti week: Lohri, Sankranti/Pongal/Bihu, Vivekananda (Jan 12-15) | Makar Sankranti 110,609/day, Lohri 51,335, Vivekananda 49,962 | stored: start ~Jan 5 |

@@ -57,7 +57,7 @@ YT_VPH, YT_SUB_X, YT_AGE_H = 5_000, 3, 72
 # World mode (owner, Dec 11: "trend can be for anything ... all over the world"): a big spike outside our niche
 # becomes `world:<name>`. Stricter bars than niche topics, and a spike (not an evergreen page) is required.
 WORLD_TOP_MIN, WORLD_TOP_IN_MIN, WORLD_GT_MIN, WORLD_SPIKE, WORLD_CHECKS = 150_000, 40_000, 100_000, 5, 6
-CAL_PLAN_DAYS = (5, 21)   # calendar.yaml: fire this many days before post_on (research + Mac build + owner's yes)
+CAL_PLAN_DAYS = (4, 8)   # calendar.yaml: start about a week before post_on (owner, Dec 11: keep ideas in store, stay current)
 CAL_DECIDED = {"done", "deferred", "no", "yes"}
 
 

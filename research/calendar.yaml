@@ -1,14 +1,15 @@
 # Forward calendar for trend specials (trend chat). Keep 4-8 weeks ahead; extend it every week.
 # Owner (Dec 11): "trend can be for anything ... all over the world ... if we upload a day prior or on that day it
 # would be a hit." Each entry: post_on = the day before or the day itself (IST). The radar (reelmaker/trends.py)
-# reads this file: an entry is `planned` (fires) when post_on is 5-21 days away and peak_last_year >= 20,000,
-# unless its status says it is already decided.
+# reads this file: an entry is `planned` (fires) when post_on is 4-8 days away and peak_last_year >= 20,000,
+# unless its status says it is already decided. Owner (Dec 11): keep ideas in store and start each about a week
+# before, so newer trends can still change the plan; don't build weeks ahead.
 #
 # Fields
 #   id, name, date (the day itself), post_on (day before or same day), kind (festival | astronomy | anniversary |
 #   event), region, wiki (en-Wikipedia article for demand), peak_last_year (max daily en-Wiki views within +-20 days
 #   of the date one year earlier, filled by `python -m reelmaker.trends --calendar-peaks`), angle (our
-#   "connecting the dots" idea), status (idea | proposed | yes | done | deferred | no), date_note (sources / doubts).
+#   "connecting the dots" idea), status (idea | stored | yes | done | deferred | no), date_note (sources / doubts).
 # Rules: no tragedies, no religious mockery, no communal or political angles. Festivals of other faiths get the
 # same respect as ours: history and places, not rituals judged.
 
@@ -24,9 +25,9 @@ entries:
   - {id: solstice, name: "Winter solstice", date: 2026-12-21, post_on: 2026-12-19, kind: astronomy, region: world,
      wiki: Winter_solstice, peak_last_year: 72271, status: done, angle: "sun-aligned monuments batch 0046-0049"}
   - {id: yalda, name: "Yalda Night (Iran)", date: 2026-12-21, post_on: 2026-12-21, kind: festival, region: Iran/world,
-     wiki: Yalda_Night, peak_last_year: 28159, angle: "Persian longest-night poetry night; ties to our solstice batch", date_note: "evening of Dec 21 (remitly)", status: proposed}
+     wiki: Yalda_Night, peak_last_year: 28159, angle: "Persian longest-night poetry night; ties to our solstice batch", date_note: "evening of Dec 21 (remitly)", status: stored}
   - {id: dongzhi, name: "Dongzhi (Chinese winter solstice festival)", date: 2026-12-22, post_on: 2026-12-21, kind: festival, region: China/world,
-     wiki: Dongzhi_Festival, peak_last_year: 20819, angle: "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)", date_note: "Dec 22 China time (solstice 20:50 UTC Dec 21)", status: proposed}
+     wiki: Dongzhi_Festival, peak_last_year: 20819, angle: "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)", date_note: "Dec 22 China time (solstice 20:50 UTC Dec 21)", status: stored}
   - {id: earthrise, name: "Apollo 8 'Earthrise' photo (Dec 24, 1968)", date: 2026-12-24, post_on: 2026-12-24, kind: anniversary, region: world,
      wiki: Earthrise, peak_last_year: 1407, angle: "the photo taken by accident on the fourth orbit", status: idea}
   - {id: arudra, name: "Arudra Darshan (Chidambaram)", date: 2026-12-24, post_on: 2026-12-23, kind: festival, region: India,
@@ -35,7 +36,7 @@ entries:
      wiki: Christmas, peak_last_year: 94674, angle: "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      status: deferred, date_note: "owner: plan it but do not build yet (Dec 11)"}
   - {id: new-year, name: "New Year's Day", date: 2027-01-01, post_on: 2026-12-31, kind: festival, region: world,
-     wiki: New_Year's_Day, peak_last_year: 225008, angle: "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)", status: proposed}
+     wiki: New_Year's_Day, peak_last_year: 225008, angle: "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)", status: stored}
   - {id: quadrantids, name: "Quadrantid meteor shower peak", date: 2027-01-03, post_on: 2027-01-03, kind: astronomy, region: world,
      wiki: Quadrantids, peak_last_year: 1453, angle: "named after a constellation that no longer exists (Quadrans Muralis)", status: idea}
   - {id: perihelion, name: "Earth at perihelion (closest to the Sun)", date: 2027-01-03, post_on: 2027-01-03, kind: astronomy, region: world,
@@ -45,12 +46,12 @@ entries:
   - {id: iphone-20, name: "iPhone unveiled 20 years ago (Jan 9, 2007)", date: 2027-01-09, post_on: 2027-01-09, kind: anniversary, region: world,
      wiki: IPhone_(1st_generation), peak_last_year: 7258, angle: "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism", status: idea}
   - {id: vivekananda, name: "Swami Vivekananda's birthday (National Youth Day)", date: 2027-01-12, post_on: 2027-01-12, kind: anniversary, region: India,
-     wiki: Swami_Vivekananda, peak_last_year: 49962, angle: "Chicago 1893 and the rock memorial at Kanyakumari", status: proposed}
+     wiki: Swami_Vivekananda, peak_last_year: 49962, angle: "Chicago 1893 and the rock memorial at Kanyakumari", status: stored}
   - {id: lohri, name: "Lohri", date: 2027-01-14, post_on: 2027-01-13, kind: festival, region: India,
-     wiki: Lohri, peak_last_year: 51335, angle: "Dulla Bhatti folk story; bonfire festivals of the same week worldwide", date_note: "Drik Panchang: evening Jan 14 (some lists say Jan 13)", status: proposed}
+     wiki: Lohri, peak_last_year: 51335, angle: "Dulla Bhatti folk story; bonfire festivals of the same week worldwide", date_note: "Drik Panchang: evening Jan 14 (some lists say Jan 13)", status: stored}
   - {id: sankranti, name: "Makar Sankranti + Thai Pongal + Magh Bihu", date: 2027-01-15, post_on: 2027-01-14, kind: festival, region: India,
      wiki: Makar_Sankranti, peak_last_year: 110609, angle: "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
-     date_note: "Drik Panchang Jan 15; Bihu Jan 15 (officeholidays)", status: proposed}
+     date_note: "Drik Panchang Jan 15; Bihu Jan 15 (officeholidays)", status: stored}
   - {id: guru-gobind-singh, name: "Guru Gobind Singh Prakash Purab", date: 2027-01-15, post_on: 2027-01-15, kind: festival, region: India,
      wiki: Guru_Gobind_Singh, peak_last_year: 14171, angle: "Takht Sri Patna Sahib, his birthplace", date_note: "lunar date per Astrosage; Nanakshahi calendar Jan 5", status: idea}
   - {id: wikipedia-26, name: "Wikipedia launched (Jan 15, 2001)", date: 2027-01-15, post_on: 2027-01-15, kind: anniversary, region: world,
