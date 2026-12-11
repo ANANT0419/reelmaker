@@ -22,6 +22,7 @@ import yaml
 
 from reelmaker import edit
 from reelmaker.pieces import OVERLAYS, PIECES
+from reelmaker.scenes import SCENES
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,6 +111,66 @@ def word_time(shot: dict, target: str, default: float) -> float:
         if norm(w["w"]) == target:
             return w["s"]
     return default
+
+
+def visuals_html(sid, i, sh, s0, s1, at, imgs):
+    """A visual for every sentence (owner, Dec 11; docs/19-editing.md). `visuals:` is a list of
+    {at: WORD (omit for the shot start), image: key | split: [top, bottom] | piece: scene name,
+     tag: "ILLUSTRATIVE · ...", grade: firelight, top: {kicker, head, color}, labels: [..]}.
+    Each one covers the frame from its word to the next visual (or the end of the shot)."""
+    vs_list = sh["visuals"]
+    starts = [s0 if not v.get("at") else max(s0, at(v["at"], s0) - 0.12) for v in vs_list]
+    layers, js, late = [], [], []
+    cur_top = f"#{sid}top" if sh.get("top") else None
+    for k, v in enumerate(vs_list):
+        vs = starts[k]
+        ve = starts[k + 1] if k + 1 < len(vs_list) else s1
+        dur = ve - vs
+        vid = f"{sid}v{k}"
+        inner = []
+        if v.get("image"):
+            inner.append(f'<div class="bgw"><div class="bg" id="{vid}bg" style="background-image:url({imgs[v["image"]]})"></div></div>'
+                         '<div class="grade"></div>')
+            js.append(f'tl.fromTo("#{vid}bg",{{scale:1.05}},{{scale:{1.05 + 0.018 * dur:.3f},duration:{dur + 0.4:.3f},ease:"none"}},{vs:.3f});')
+        if v.get("split"):
+            a, b = v["split"]
+            la, lb = (v.get("labels") or ["", ""])[:2]
+            inner.append(f'<div class="split"><div class="half a" id="{vid}a"><div class="bg" id="{vid}ba" style="background-image:url({imgs[a]})"></div>'
+                         f'<div class="slab" style="top:640px">{html.escape(la)}</div></div>'
+                         f'<div class="half b" id="{vid}b"><div class="bg" id="{vid}bb" style="background-image:url({imgs[b]})"></div>'
+                         f'<div class="slab" style="top:80px">{html.escape(lb)}</div></div>'
+                         f'<div class="seam" id="{vid}sm"></div><div class="or" id="{vid}or">OR</div></div>')
+            js += [f'tl.fromTo("#{vid}a",{{xPercent:-100}},{{xPercent:0,duration:0.6,ease:"expo.out"}},{vs:.3f});',
+                   f'tl.fromTo("#{vid}b",{{xPercent:100}},{{xPercent:0,duration:0.6,ease:"expo.out"}},{vs + 0.12:.3f});',
+                   f'tl.fromTo("#{vid}sm",{{scaleX:0}},{{scaleX:1,duration:0.5,ease:"power3.out"}},{vs + 0.4:.3f});',
+                   f'tl.fromTo("#{vid}or",{{scale:0,rotation:-90}},{{scale:1,rotation:0,duration:0.5,ease:"back.out(2)"}},{vs + 0.6:.3f});',
+                   f'tl.fromTo("#{vid}ba, #{vid}bb",{{scale:1.06}},{{scale:1.12,duration:{dur:.3f},ease:"none"}},{vs:.3f});']
+        if v.get("piece"):
+            fn = SCENES.get(v["piece"]) or PIECES[v["piece"]]
+            L, J = fn(vid, vs, dur, at, v)
+            inner += L; js += J
+        if v.get("grade") == "firelight":
+            L, J = SCENES["firelight"](vid + "f", vs, dur, at, v)
+            inner += L; js += J
+        if v.get("tag"):
+            inner.append(f'<div class="illus" id="{vid}tg">{html.escape(v["tag"])}</div>')
+            js.append(f'tl.fromTo("#{vid}tg",{{opacity:0,x:-20}},{{opacity:1,x:0,duration:0.3,ease:"power3.out"}},{vs + 0.3:.3f});')
+        layers.append(f'<div class="vis" id="{vid}">{"".join(inner)}</div>')
+        if not (i == 0 and vs <= s0 + 0.01):            # frame 0 is the poster: no fade on it
+            js.append(f'tl.fromTo("#{vid}",{{opacity:0,scale:1.04}},{{opacity:1,scale:1,duration:0.3,ease:"power2.out"}},{vs:.3f});')
+        if k + 1 < len(vs_list):
+            js.append(f'tl.set("#{vid}",{{opacity:0}},{ve + 0.35:.3f});')
+        if v.get("top"):
+            tp = v["top"]
+            col = PALETTE.get(tp.get("color", "emph"), PALETTE["emph"])
+            late.append(f'<div class="top" id="{vid}top"><div class="kick">{html.escape(tp.get("kicker", ""))}</div>'
+                        f'<div class="head" style="--c:{col}">{html.escape(tp["head"])}</div></div>')
+            js.append(f'tl.fromTo("#{vid}top",{{opacity:0}},{{opacity:1,duration:0.01}},{vs:.3f});')
+            js.append(f'tl.fromTo("#{vid}top .head",{{scale:0.6,opacity:0}},{{scale:1,opacity:1,duration:0.45,ease:"back.out(2)"}},{vs + 0.1:.3f});')
+            if cur_top:
+                js.append(f'tl.to("{cur_top}",{{opacity:0,duration:0.12}},{vs:.3f});')
+            cur_top = f"#{vid}top"
+    return layers, js, late
 
 
 def camera_v2(sid, sh, t, sp, meta, ep_focus, src, idx):
@@ -266,7 +327,11 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
     T = tl["total"]
     times = {s["id"]: s for s in tl["shots"]}
     imeta: dict = {}
-    imgs = prep_images(work, hf, {s["image"] for s in ep["shots"] if s.get("image")}, draft, imeta)
+    names = {s["image"] for s in ep["shots"] if s.get("image")}
+    for s_ in ep["shots"]:
+        for v in s_.get("visuals", []):
+            names |= ({v["image"]} if v.get("image") else set()) | set(v.get("split", []))
+    imgs = prep_images(work, hf, names, draft, imeta)
     v2 = edit.enabled(ep)
     eplan = edit.plan(ep, tl) if v2 else None
     hook_cam = None
@@ -475,6 +540,12 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             if sh.get(key):
                 L, J = fn(sid, s0, d, at, sh)
                 layers += L; js += J
+        late = []                       # per-visual headlines, stacked above the shot's own
+        if sh.get("visuals"):
+            L, J, late = visuals_html(sid, i, sh, s0, s1, at, imgs)
+            layers += L; js += J
+        if sh.get("tag"):
+            layers.append(f'<div class="illus">{html.escape(sh["tag"])}</div>')
 
         # jump-zoom on every other caption page: a "cut" feel without new footage
         if not v2 and sh.get("image") and tpl in ("photo", "evidence", "end_question", "carve_reveal", "place_title"):
@@ -512,6 +583,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}top",{{y:0}},{{y:-10,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             js.append(f'tl.fromTo("#{sid}top .head",{{"--glow":0}},{{"--glow":1,duration:0.35,yoyo:true,repeat:1,ease:"sine.inOut"}},{head_at + 0.45:.3f});')
 
+        layers += late
         if v2:
             js += transition_v2(sid, i, s0, eplan["shots"][sh["id"]]["transition"],
                                 eplan["shots"][ep["shots"][i + 1]["id"]]["transition"] if i + 1 < len(ep["shots"]) else None, s1,

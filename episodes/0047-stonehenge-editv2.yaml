@@ -29,6 +29,8 @@ photos:
   stones: "File:Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 02.JPG"
   summer: "File:Stonehenge, sunrise June 21 2019.jpg"
   durrington: "File:Southern Wall of Durrington Walls.jpg"
+  bones: "File:Yangshao Culture Original Excavation Site- Animal Bones.jpg"   # ILLUSTRATIVE (CC0): bones in the soil at a dig in China
+  pigjaw: "File:Suíno alta.jpg"   # ILLUSTRATIVE (CC BY-SA 4.0): a pig skeleton, Museum of Veterinary Anatomy FMVZ USP
 
 claims:
   - {id: c1, status: fact, text: "Stonehenge is aligned towards the summer-solstice sunrise and the winter-solstice sunset; at midwinter the setting sun lines up with the stone circle and the Avenue.", sources: ["https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-midwinter-feasts/", "https://en.wikipedia.org/wiki/Stonehenge"]}
@@ -38,42 +40,53 @@ claims:
 checks: []   # done 2026-12-11: claims sourced; every frame of the Mac build sheet checked by Claude (trend chat). Weak spots: the pig photo is a modern farm pig with a red ear mark; the Durrington Walls frames are plain grass (the site is a grassy bank)
 
 shots:
+  # Example for the owner (Dec 11): a visual for every sentence. Stand-ins are tagged ILLUSTRATIVE.
   - id: hook
     say: "Everyone goes to Stonehenge for the summer sunrise. But it's lined up with the winter sunset too."
     claims: [c1]
     template: photo
     image: summer
     top: {kicker: "NOT JUST SUMMER", head: "STONEHENGE", color: subject}
-    move: push_in
     hits: [{at: SUMMER, fx: whoosh}, {at: WINTER, fx: boom}]
+    visuals:
+      - {image: summer}
+      - {at: WINTER, image: sunset, top: {kicker: "ALSO LINED UP WITH", head: "WINTER SUNSET", color: pivot}}
   - id: sunset
     say: "At midwinter, the setting sun lines up with the stone circle and its avenue."
     claims: [c1]
     template: photo
     image: sunset
     top: {kicker: "MIDWINTER", head: "SUNSET LINE", color: sacred}
-    hits: [{at: MIDWINTER, fx: thud}]
+    visuals:
+      - {piece: solstice_plan, sunset_at: SETTING, sunrise_at: AVENUE}
   - id: village
     say: "Nearby, at Durrington Walls, is where the builders are thought to have lived."
     claims: [c2]
     template: photo
     image: durrington
     top: {kicker: "THE BUILDERS' VILLAGE?", head: "DURRINGTON WALLS", color: emph}
+    visuals:
+      - {piece: site_map, place_at: DURRINGTON}
   - id: pigs
     say: "Archaeologists found tens of thousands of bones there, mostly pigs, killed at about nine months old."
     claims: [c3]
     template: photo
     image: pig
-    top: {kicker: "MOSTLY PIGS", head: "9 MONTHS OLD", color: subject}
+    top: {kicker: "DURRINGTON WALLS", head: "THE BONES", color: emph}
     hits: [{at: PIGS, fx: thud}, {at: NINE, fx: boom}]
+    visuals:
+      - {image: bones, piece: bone_count, count: 10000, label: "BONES FOUND", pig_at: PIGS, tag: "ILLUSTRATIVE · ANIMAL BONES AT ANOTHER DIG"}
+      - {at: KILLED, image: pigjaw, tag: "ILLUSTRATIVE · A PIG SKELETON, MUSEUM", top: {kicker: "KILLED AT ABOUT", head: "9 MONTHS OLD", color: subject}}
   - id: math
     say: "Born in spring, nine months later, that's midwinter. A winter feast."
     claims: [c3, c4]
     template: photo
     image: stones
-    top: {kicker: "SPRING + 9 MONTHS", head: "A MIDWINTER FEAST", color: pivot}
-    move: push_in
+    top: {kicker: "SPRING + 9 MONTHS", head: "= MIDWINTER", color: subject}
     hits: [{at: MIDWINTER, fx: boom}, {at: FEAST, fx: thud}]
+    visuals:
+      - {piece: year_ring, born_at: BORN, end_at: MIDWINTER}
+      - {at: WINTER, image: stones, grade: firelight, top: {kicker: "A MIDWINTER", head: "FEAST", color: pivot}}
   - id: question
     say: "Summer sunrise or winter sunset, which would you go for?"
     claims: [c1]
@@ -81,3 +94,5 @@ shots:
     image: sunset
     top: {kicker: "SUMMER OR WINTER?", head: "PICK ONE", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {split: [summer, sunset], labels: ["SUMMER SUNRISE", "WINTER SUNSET"]}
