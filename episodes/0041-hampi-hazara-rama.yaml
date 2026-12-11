@@ -4,6 +4,7 @@ slug: hampi-hazara-rama
 status: ready
 special: true   # trend special (docs/16-trends.md)
 upload_title: "The Temple of a Thousand Ramas at Hampi"
+cover: {text: "A *thousand* Ramas?", image: temple, kicker: "HAMPI", color: subject}   # thumbnails chat sample (docs/18)
 voice: am_michael
 speed: 1.16
 subject_words: [HAMPI, HAZARA, RAMA, RAMAYANA, VIJAYANAGARA, KISHKINDHA, HANUMAN]

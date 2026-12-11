@@ -3,6 +3,7 @@ id: "0053"
 slug: lepakshi-hanging-pillar
 status: ready
 upload_title: "Does This Temple Pillar Really Hang in the Air?"
+cover: {text: "Does this pillar *hang*?", image: pillar, kicker: "LEPAKSHI", color: subject}   # thumbnails chat sample (docs/18)
 voice: am_michael
 speed: 1.16
 subject_words: [LEPAKSHI, PILLAR, HANGING, VEERABHADRA, ANDHRA, CLOTH]

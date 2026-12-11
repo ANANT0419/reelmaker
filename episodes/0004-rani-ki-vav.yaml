@@ -3,6 +3,7 @@ id: "0004"
 slug: rani-ki-vav
 status: ready
 upload_title: "They Built This Temple Upside Down"
+cover: {text: "A temple built *upside down*", image: wide, kicker: "RANI KI VAV · GUJARAT", color: sacred}   # thumbnails chat sample (docs/18)
 voice: am_michael
 speed: 1.16
 subject_words: [TEMPLE, STEPWELL, WATER, PATAN, SILT, DOWN, UNESCO, LEVELS]

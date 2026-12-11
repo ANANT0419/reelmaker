@@ -3,6 +3,7 @@ id: "0051"
 slug: village-no-doors
 status: ready
 upload_title: "Why Does This Village Have No Front Doors?"
+cover: {text: "A village with *no doors*", image: village, kicker: "SHANI SHINGNAPUR", color: subject}   # thumbnails chat sample (docs/18)
 voice: am_michael
 speed: 1.16
 subject_words: [SHANI, SHINGNAPUR, DOORS, LOCKS, BANK, MAHARASHTRA]

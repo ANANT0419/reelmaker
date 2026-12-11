@@ -3,6 +3,7 @@ id: "0054"
 slug: tirumala-hair
 status: ready
 upload_title: "Why Do Lakhs Shave Their Heads at This Temple?"
+cover: {text: "Why *lakhs* shave their heads", image: temple, kicker: "TIRUMALA", color: subject}   # thumbnails chat sample (docs/18)
 voice: am_michael
 speed: 1.16
 subject_words: [TIRUMALA, TIRUPATI, VENKATESWARA, HAIR, TONSURE, AUCTION, CRORE]

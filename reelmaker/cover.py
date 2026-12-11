@@ -113,8 +113,8 @@ def _shade(im: Image.Image) -> Image.Image:
     """Darken behind the text (top) and under the platform UI (bottom); keep the middle bright."""
     m = Image.new("L", (1, H))
     for y in range(H):
-        if y < TEXT_BOTTOM + 140:
-            a = 150 * (1 - max(0, y - 250) / (TEXT_BOTTOM + 140 - 250)) ** 1.4 if y > 250 else 150
+        if y < TEXT_BOTTOM + 220:
+            a = 185 * (1 - max(0, y - 330) / (TEXT_BOTTOM + 220 - 330)) ** 1.2 if y > 330 else 185
         elif y > 1450:
             a = 120 * ((y - 1450) / (H - 1450)) ** 1.6
         else:
@@ -144,6 +144,8 @@ def _words(text: str) -> list[tuple[str, bool]]:
         out.append((tok.replace("*", ""), hot))
         if end:
             hot = False
+    if out and not any(h for _, h in out):   # no *stars*: the last word carries the accent
+        out[-1] = (out[-1][0], True)
     return out
 
 

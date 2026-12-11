@@ -2,6 +2,7 @@
 id: "0002"
 slug: kailasa-carved
 upload_title: "This Temple Was Never Built"
+cover: {text: "Carved from the *top down*", image: aerial, kicker: "KAILASA · ELLORA", color: sacred}   # thumbnails chat sample (docs/18)
 voice: am_michael          # Kokoro; tone target: relaxed, amused (see CLAUDE.md)
 speed: 1.16
 accent: subject            # emerald-mint is the reference's subject colour; ours is basalt gold
