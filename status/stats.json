@@ -1,11 +1,17 @@
 {
- "at": "2026-12-11T06:15:46Z",
+ "at": "2026-12-11T11:11:10Z",
  "has": {
   "video_stats": true,
   "analytics": true
  },
  "analytics_error": null,
  "note": "analytics lag about 2 days",
+ "countries": [
+  [
+   "IN",
+   526
+  ]
+ ],
  "videos": [
   {
    "episode": "0002",
@@ -16,8 +22,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1392,
-   "likeCount": 41,
+   "viewCount": 1393,
+   "likeCount": 42,
    "commentCount": 0
   },
   {
@@ -42,7 +48,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1579,
+   "viewCount": 1584,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -55,7 +61,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1194,
+   "viewCount": 1242,
    "likeCount": 28,
    "commentCount": 0
   },
@@ -68,7 +74,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1414,
+   "viewCount": 1417,
    "likeCount": 11,
    "commentCount": 0
   },
@@ -94,7 +100,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 913,
+   "viewCount": 1033,
    "likeCount": 17,
    "commentCount": 0
   },
@@ -120,7 +126,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 1029,
+   "viewCount": 1033,
    "likeCount": 12,
    "commentCount": 0
   },
@@ -146,7 +152,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 951,
+   "viewCount": 969,
    "likeCount": 23,
    "commentCount": 0
   },
@@ -159,8 +165,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 905,
-   "likeCount": 17,
+   "viewCount": 992,
+   "likeCount": 21,
    "commentCount": 0
   },
   {
@@ -172,8 +178,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 942,
-   "likeCount": 21,
+   "viewCount": 947,
+   "likeCount": 23,
    "commentCount": 0
   },
   {
@@ -185,7 +191,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1308,
+   "viewCount": 1311,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -263,8 +269,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1007,
-   "likeCount": 17,
+   "viewCount": 1009,
+   "likeCount": 18,
    "commentCount": 0
   },
   {
@@ -276,7 +282,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 753,
+   "viewCount": 889,
    "likeCount": 22,
    "commentCount": 0
   },
@@ -302,7 +308,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 377,
+   "viewCount": 445,
    "likeCount": 5,
    "commentCount": 1
   },
@@ -402,12 +408,12 @@
    "video": "VoQY0Ol6McI",
    "url": "https://youtube.com/shorts/VoQY0Ol6McI",
    "title": "Three Religions Carved Side by Side Into One Cliff #Shorts",
-   "published": "2026-12-10T04:10:11Z",
-   "privacy": "private",
-   "publish_at": "2026-12-11T07:30:00Z",
+   "published": "2026-12-11T07:30:28Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 250,
+   "likeCount": 12,
    "commentCount": 0
   },
   {
@@ -458,8 +464,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 60,
-   "likeCount": 0,
+   "viewCount": 164,
+   "likeCount": 5,
    "commentCount": 0
   },
   {
@@ -467,9 +473,9 @@
    "video": "C_ljuguS3uM",
    "url": "https://youtube.com/shorts/C_ljuguS3uM",
    "title": "A 1,100-Year-Old Temple in Java Tells the Ramayana in Stone #Shorts",
-   "published": "2026-12-10T14:41:14Z",
-   "privacy": "private",
-   "publish_at": "2026-12-11T10:30:00Z",
+   "published": "2026-12-11T10:30:14Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT35S",
    "viewCount": 0,
    "likeCount": 0,
@@ -484,7 +490,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 972,
+   "viewCount": 1074,
    "likeCount": 13,
    "commentCount": 1
   },
@@ -497,8 +503,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1677,
-   "likeCount": 43,
+   "viewCount": 1920,
+   "likeCount": 54,
    "commentCount": 0
   },
   {
