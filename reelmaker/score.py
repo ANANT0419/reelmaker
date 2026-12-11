@@ -75,6 +75,37 @@ def pad(total: float) -> np.ndarray:
     return out
 
 
+CHORDS = [[50, 57, 60, 64, 65], [46, 53, 57, 60, 62], [41, 53, 57, 60, 67], [40, 52, 55, 60, 64]]   # pad's chords
+SEG = 7.5
+
+
+def pulse(total: float, drops: list[float], bpm: float = 96) -> np.ndarray:
+    """Soft plucked arpeggio on the pad's chord tones (owner OK Dec 11, docs/19 #9): gives the bed a
+    pulse like the LENSGRAPHER reels, and drops out for one beat before each payoff in `drops`."""
+    n = int(total * SR)
+    out = np.zeros(n)
+    step = 60 / bpm / 2                                   # eighth notes
+    nt = np.arange(int(0.9 * SR)) / SR
+    pattern = [0, 2, 1, 3, 2, 4, 1, 3]
+    k = 0
+    tm = 0.6
+    while tm < total - 0.4:
+        if not any(d - 60 / bpm - 0.05 < tm < d for d in drops):
+            ch = CHORDS[int(tm / SEG) % len(CHORDS)]
+            m = ch[pattern[k % 8] % len(ch)] + 12
+            f = hz(m)
+            accent = 1.0 if k % 4 == 0 else (0.75 if k % 2 == 0 else 0.55)
+            tone = (np.sin(2 * np.pi * f * nt) + 0.4 * np.sin(4 * np.pi * f * nt) * np.exp(-nt * 10)
+                    + 0.15 * np.sin(6 * np.pi * f * nt) * np.exp(-nt * 18))
+            env = (1 - np.exp(-nt * 400)) * np.exp(-nt * 7)
+            i = int(tm * SR)
+            j = min(n, i + len(nt))
+            out[i:j] += (tone * env)[: j - i] * accent
+        tm += step
+        k += 1
+    return lowpass(out / max(1e-9, np.max(np.abs(out))), 3500)
+
+
 def boom(dur: float = 2.2) -> np.ndarray:
     n = int(dur * SR)
     t = np.arange(n) / SR
@@ -122,6 +153,13 @@ def chisel(taps: int = 3, gap: float = 0.17) -> np.ndarray:
     return out
 
 
+def pop(dur: float = 0.14) -> np.ndarray:
+    """Soft UI pop for callouts and insets: a quick pitch drop with a little body."""
+    t = np.arange(int(dur * SR)) / SR
+    f = 900 * np.exp(-t * 30) + 260
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 34) * 0.9
+
+
 def place(track: np.ndarray, clip: np.ndarray, at: float, gain_db: float) -> None:
     i = max(0, int(at * SR))
     j = min(len(track), i + len(clip))
@@ -150,6 +188,20 @@ def main(path: Path) -> None:
             env = env * (1 + 1.4 * np.exp(-((t - (c + 0.6)) / 1.1) ** 2))
     env *= np.clip((total - t) / 1.4, 0, 1) * 0.85 + 0.15 * (t > total - 1.4)
     music *= env
+    from reelmaker import edit as _edit
+    if ep.get("music", "pulse") == "pulse":                     # owner OK Dec 11
+        drops = [s["start"] for s in tl["shots"]
+                 if "boom" in next(x for x in ep["shots"] if x["id"] == s["id"]).get("sfx", [])]
+        drops.append(tl["shots"][-1]["start"])            # the closing question
+        for s in tl["shots"]:
+            yml = next(x for x in ep["shots"] if x["id"] == s["id"])
+            for h in yml.get("hits", []):
+                if h.get("fx") == "boom":
+                    key = re.sub(r"[^A-Za-z0-9']", "", h["at"]).upper()
+                    ht = next((w["s"] for w in s["words"] if re.sub(r"[^A-Za-z0-9']", "", w["w"]).upper() == key), None)
+                    if ht is not None:
+                        drops.append(ht)
+        music = music + pulse(total, drops) * 10 ** (-27 / 20) * np.clip(t / 0.8, 0, 1) * np.clip((total - t) / 1.0, 0, 1)
 
     sfx = np.zeros(n)
     for s in tl["shots"]:
@@ -170,9 +222,23 @@ def main(path: Path) -> None:
             gen, gain = {"tick": (tick, -22), "thud": (thud, -12), "chisel": (chisel, -20),
                          "boom": (boom, -11), "whoosh": (lambda: whoosh(0.7), -22)}[h["fx"]]
             place(sfx, gen(), ht - 0.03, gain)
-    # soft whoosh on every cut keeps the micro-rhythm
-    for s in tl["shots"][1:]:
-        place(sfx, whoosh(0.6), s["start"] - 0.25, -31)
+    from reelmaker import edit
+    if edit.enabled(ep):          # edit plan v2: sound follows the camera (same plan as compose.py)
+        for at, kind in edit.plan(ep, tl)["sfx"]:
+            if kind == "whip":
+                place(sfx, whoosh(0.5), at, -25)
+            elif kind == "swish":
+                place(sfx, whoosh(0.4), at, -32)
+            elif kind == "pop":
+                place(sfx, pop(), at + 0.35, -21)
+        cut_gain = -31
+        for s in tl["shots"][1:]:
+            if edit.plan(ep, tl)["shots"][s["id"]]["transition"] == "dip":
+                place(sfx, whoosh(0.6), s["start"] - 0.25, cut_gain)
+    else:
+        # soft whoosh on every cut keeps the micro-rhythm
+        for s in tl["shots"][1:]:
+            place(sfx, whoosh(0.6), s["start"] - 0.25, -31)
 
     mix = voice + music + sfx
     stereo = np.stack([mix, mix], axis=1)

@@ -36,7 +36,7 @@ or keyframed, 60 fps (CLAUDE.md render rules).
 
 | # | Technique | Impact | Effort | Status |
 |---|---|---|---|---|
-| 1 | **Camera beats inside each photo.** On caption-page starts (>= 1.25 s apart, gaps filled at 2.4 s) the camera re-frames: wide → detail → medium → next detail, a 0.5 s `expo.inOut` move, then a slow drift towards the next framing. Focus points from the episode (`focus:`) or found automatically (edge-energy grid). Zoom capped by the photo's real resolution. Replaces the uniform push, the jump-zoom and the shake. | high | done | **built** (`edit.py`, `camera_v2`) |
+| 1 | ~~**Camera beats inside each photo.**~~ (owner: no, Dec 11; opt-in `camera: v2`) On caption-page starts (>= 1.25 s apart, gaps filled at 2.4 s) the camera re-frames: wide → detail → medium → next detail, a 0.5 s `expo.inOut` move, then a slow drift towards the next framing. Focus points from the episode (`focus:`) or found automatically (edge-energy grid). Zoom capped by the photo's real resolution. Replaces the uniform push, the jump-zoom and the shake. | high | done | **built** (`edit.py`, `camera_v2`) |
 | 2 | **Callouts**: `callout: {at: WORD, x, y, label}`. The camera centres the point; a ring pops and pulses, an arrow draws on, an italic label lands on the word. The edit does the pointing, like their ring + "Chili ↘". | high | done | **built** |
 | 3 | **Magnifier inset**: `inset: {at: WORD, x, y, zoom, label}`. Camera pulls wide, a round lens shows the detail: one photo, two views at once. | high | done | **built** (not yet in a sample) |
 | 4 | **Transitions + SFX from one plan**: dip / whip left / zoom-through / whip right in turn (photo layer only, blurred, scaled so no edge shows; text stays put). `score.py` reads the same plan: whoosh on whips, soft swish on re-frames, pop on callouts. Hits become an eased punch-in instead of a shake. | medium | done | **built** |
@@ -67,6 +67,59 @@ or keyframed, 60 fps (CLAUDE.md render rules).
 - **Openverse / Europeana**: keys pending with the owner (docs/10-status.md).
 - **Cut-out props**: rembg (MIT, CPU) on CC0 objects for prop hooks and stickers.
 - **Drawn diagrams** (our own SVG): plans, sections, timelines, scale comparisons. The best "show, don't tell" device in both channels.
+
+## THE RULE: a visual for every sentence (owner, Dec 11: default for every new reel)
+The owner watched the zoom-camera samples and said no: more zooming is not the answer, **more and better
+visuals are**. Example that set the bar: 0047 Stonehenge on `render/editing-v2` (5 photos + 4 animated
+scenes in 28 s). For every new episode:
+
+1. **Every sentence gets its own visual.** Split each shot's `say:` by sentence (long sentences by clause) and
+   give each part a visual under `visuals:`. A visual stays until the next one starts, so 2-3 s each is normal.
+2. **Pick the visual in this order:**
+   1. **The real thing** (the place, the object, the document). Credible original photos first.
+   2. **A tagged stand-in** when the real one can't be photographed or found: a real photo of the same
+      *kind* of thing from somewhere else (bones from another dig, a similar carving, the same animal).
+      Always `tag: "ILLUSTRATIVE · <what it really is>"`. Never pass a stand-in off as the real one.
+   3. **An animated scene** when the sentence is a number, a place, a time span or a mechanism: maps,
+      counters, plans, calendars, comparisons. These should look rich, not basic: layers drawing on,
+      icons in the hundreds, real geometry, colour that follows the meaning.
+3. **Each visual is caused by a word**: `at: WORD` starts it on the word that motivates it.
+4. **Give each visual its own headline** when the beat changes (`top:` inside the visual).
+5. **Find 2-3x more photos**: list one `photos_wanted:` entry per visual (say `ILLUSTRATIVE:` in `need:`
+   for stand-ins), push to a `render/*` branch, pick from the scout's sheets. Sources beyond Commons: museum
+   open access (Met, Smithsonian, Rijksmuseum, Art Institute of Chicago, Cleveland: CC0), old maps
+   (Library of Congress, British Library), our own drawings.
+6. **No zoom tricks**: the old slow push stays; the re-framing camera is off (`camera: v2` opts in, not
+   recommended). Sentence captions and the music pulse are on by default.
+7. The build prints `note: shot X has N sentences on one picture` when a photo shot breaks the rule.
+
+### `visuals:` syntax
+```yaml
+  - id: pigs
+    say: "Archaeologists found tens of thousands of bones there, mostly pigs, killed at about nine months old."
+    template: photo
+    image: pig                        # fallback underneath
+    top: {kicker: "DURRINGTON WALLS", head: "THE BONES", color: emph}
+    visuals:
+      - {image: bones, piece: bone_count, count: 10000, label: "BONES FOUND", pig_at: PIGS,
+         tag: "ILLUSTRATIVE · ANIMAL BONES AT ANOTHER DIG"}
+      - {at: KILLED, image: pigjaw, tag: "ILLUSTRATIVE · A PIG SKELETON, MUSEUM",
+         top: {kicker: "KILLED AT ABOUT", head: "9 MONTHS OLD", color: subject}}
+```
+Keys: `at` (word; omit = shot start), `image`, `split: [top, bottom]` + `labels`, `piece` (any scene or
+set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
+
+### Animated scenes (`reelmaker/scenes.py`) and when to use them
+| Scene | For a sentence about | Keys |
+|---|---|---|
+| `solstice_plan` | how a monument is aligned (sun, stars) | `sunrise_at`, `sunset_at` |
+| `site_map` | where things are and how far apart (drawn map, rivers, routes, pins, distance) | `place_at` (Stonehenge area now; make a copy per site) |
+| `bone_count` | "how many": icons pour in, counter runs, a share recolours | `count`, `label`, `pig_at`, `pig_label` |
+| `year_ring` | a span of months in the year (born → slaughtered, monsoon → harvest, festival dates) | `born_at`, `end_at` |
+| `firelight` (as `grade:`) | feasts, rituals, lamps, night | none |
+| split screen (`split:`) | either/or, then vs now, two places | `labels` |
+Plus the older set-pieces in `reelmaker/pieces.py` (timeline, bars, height, workers, …). When a sentence
+needs a scene that doesn't exist, ask the editing chat (or write one in `scenes.py` to the same standard).
 
 ## Samples to compare
 `render/editing-v2` (test builds: no masters, no previews, nothing on main): **0053 Lepakshi** (with a callout on

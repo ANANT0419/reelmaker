@@ -20,7 +20,9 @@ from pathlib import Path
 
 import yaml
 
+from reelmaker import edit
 from reelmaker.pieces import OVERLAYS, PIECES
+from reelmaker.scenes import SCENES
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -45,8 +47,9 @@ def norm(w: str) -> str:
     return re.sub(r"[^A-Za-z0-9']", "", w).upper()
 
 
-def prep_images(work: Path, hf: Path, names: set[str], draft: bool) -> dict[str, str]:
-    """Resize photos for a 1080x1920 cover with room to move; fall back in draft mode."""
+def prep_images(work: Path, hf: Path, names: set[str], draft: bool, meta: dict | None = None) -> dict[str, str]:
+    """Resize photos for a 1080x1920 cover with room to move; fall back in draft mode.
+    `meta` (if given) gets aspect, original size and automatic focus points per photo."""
     (hf / "assets").mkdir(parents=True, exist_ok=True)
     out = {}
     for n in names:
@@ -61,6 +64,9 @@ def prep_images(work: Path, hf: Path, names: set[str], draft: bool) -> dict[str,
             ImageDraw.Draw(im).text((80, 1100), f"PHOTO: {n}", fill=(150, 160, 170))
         else:
             im = Image.open(src).convert("RGB")
+        if meta is not None:
+            meta[n] = {"aspect": im.width / im.height, "w": im.width, "h": im.height,
+                       "focus": edit.focus_points(im)}
         s = max(1300 / im.width, 2300 / im.height)
         im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
         dst = hf / "assets" / f"{n}.jpg"
@@ -81,11 +87,233 @@ def caption_pages(words: list[dict]) -> list[list[dict]]:
     return pages
 
 
+def sentence_pages(words: list[dict], max_words: int = 10) -> list[list[dict]]:
+    """One sentence per page; a long sentence splits at the comma nearest its middle (else the middle)."""
+    def split(seg):
+        if len(seg) <= max_words:
+            return [seg]
+        commas = [k + 1 for k, w in enumerate(seg[:-1]) if w["w"][-1:] in ",;:" and 3 <= k + 1 <= len(seg) - 3]
+        cut = min(commas, key=lambda k: abs(k - len(seg) / 2)) if commas else len(seg) // 2
+        return split(seg[:cut]) + split(seg[cut:])
+    pages, cur = [], []
+    for w in words:
+        cur.append(w)
+        if w["w"][-1:] in ".?!":
+            pages += split(cur)
+            cur = []
+    if cur:
+        pages += split(cur)
+    return pages
+
+
 def word_time(shot: dict, target: str, default: float) -> float:
     for w in shot["words"]:
         if norm(w["w"]) == target:
             return w["s"]
     return default
+
+
+def visuals_html(sid, i, sh, s0, s1, at, imgs):
+    """A visual for every sentence (owner, Dec 11; docs/19-editing.md). `visuals:` is a list of
+    {at: WORD (omit for the shot start), image: key | split: [top, bottom] | piece: scene name,
+     tag: "ILLUSTRATIVE · ...", grade: firelight, top: {kicker, head, color}, labels: [..]}.
+    Each one covers the frame from its word to the next visual (or the end of the shot)."""
+    vs_list = sh["visuals"]
+    starts = [s0 if not v.get("at") else max(s0, at(v["at"], s0) - 0.12) for v in vs_list]
+    layers, js, late = [], [], []
+    cur_top = f"#{sid}top" if sh.get("top") else None
+    for k, v in enumerate(vs_list):
+        vs = starts[k]
+        ve = starts[k + 1] if k + 1 < len(vs_list) else s1
+        dur = ve - vs
+        vid = f"{sid}v{k}"
+        inner = []
+        if v.get("image"):
+            inner.append(f'<div class="bgw"><div class="bg" id="{vid}bg" style="background-image:url({imgs[v["image"]]})"></div></div>'
+                         '<div class="grade"></div>')
+            js.append(f'tl.fromTo("#{vid}bg",{{scale:1.05}},{{scale:{1.05 + 0.018 * dur:.3f},duration:{dur + 0.4:.3f},ease:"none"}},{vs:.3f});')
+        if v.get("split"):
+            a, b = v["split"]
+            la, lb = (v.get("labels") or ["", ""])[:2]
+            inner.append(f'<div class="split"><div class="half a" id="{vid}a"><div class="bg" id="{vid}ba" style="background-image:url({imgs[a]})"></div>'
+                         f'<div class="slab" style="top:640px">{html.escape(la)}</div></div>'
+                         f'<div class="half b" id="{vid}b"><div class="bg" id="{vid}bb" style="background-image:url({imgs[b]})"></div>'
+                         f'<div class="slab" style="top:80px">{html.escape(lb)}</div></div>'
+                         f'<div class="seam" id="{vid}sm"></div><div class="or" id="{vid}or">OR</div></div>')
+            js += [f'tl.fromTo("#{vid}a",{{xPercent:-100}},{{xPercent:0,duration:0.6,ease:"expo.out"}},{vs:.3f});',
+                   f'tl.fromTo("#{vid}b",{{xPercent:100}},{{xPercent:0,duration:0.6,ease:"expo.out"}},{vs + 0.12:.3f});',
+                   f'tl.fromTo("#{vid}sm",{{scaleX:0}},{{scaleX:1,duration:0.5,ease:"power3.out"}},{vs + 0.4:.3f});',
+                   f'tl.fromTo("#{vid}or",{{scale:0,rotation:-90}},{{scale:1,rotation:0,duration:0.5,ease:"back.out(2)"}},{vs + 0.6:.3f});',
+                   f'tl.fromTo("#{vid}ba, #{vid}bb",{{scale:1.06}},{{scale:1.12,duration:{dur:.3f},ease:"none"}},{vs:.3f});']
+        if v.get("piece"):
+            fn = SCENES.get(v["piece"]) or PIECES[v["piece"]]
+            L, J = fn(vid, vs, dur, at, v)
+            inner += L; js += J
+        if v.get("grade") == "firelight":
+            L, J = SCENES["firelight"](vid + "f", vs, dur, at, v)
+            inner += L; js += J
+        if v.get("tag"):
+            inner.append(f'<div class="illus" id="{vid}tg">{html.escape(v["tag"])}</div>')
+            js.append(f'tl.fromTo("#{vid}tg",{{opacity:0,x:-20}},{{opacity:1,x:0,duration:0.3,ease:"power3.out"}},{vs + 0.3:.3f});')
+        layers.append(f'<div class="vis" id="{vid}">{"".join(inner)}</div>')
+        if vs > s0 + 0.01:      # a visual that opens the shot is on screen from its first frame (no flash of the base photo)
+            js.append(f'tl.fromTo("#{vid}",{{opacity:0,scale:1.04}},{{opacity:1,scale:1,duration:0.3,ease:"power2.out"}},{vs:.3f});')
+        if k + 1 < len(vs_list):
+            js.append(f'tl.set("#{vid}",{{opacity:0}},{ve + 0.35:.3f});')
+        if v.get("top"):
+            tp = v["top"]
+            col = PALETTE.get(tp.get("color", "emph"), PALETTE["emph"])
+            late.append(f'<div class="top" id="{vid}top"><div class="kick">{html.escape(tp.get("kicker", ""))}</div>'
+                        f'<div class="head" style="--c:{col}">{html.escape(tp["head"])}</div></div>')
+            js.append(f'tl.fromTo("#{vid}top",{{opacity:0}},{{opacity:1,duration:0.01}},{vs:.3f});')
+            js.append(f'tl.fromTo("#{vid}top .head",{{scale:0.6,opacity:0}},{{scale:1,opacity:1,duration:0.45,ease:"back.out(2)"}},{vs + 0.1:.3f});')
+            if cur_top:
+                js.append(f'tl.to("{cur_top}",{{opacity:0,duration:0.12}},{vs:.3f});')
+            cur_top = f"#{vid}top"
+    return layers, js, late
+
+
+def camera_v2(sid, sh, t, sp, meta, ep_focus, src, idx):
+    """Edit plan v2 camera on one photo (see reelmaker/edit.py). Returns (layers, js, first_cam).
+    Re-frames on each beat with a fast eased move, drifts between beats, and draws callouts
+    and the magnifier inset. Transforms and opacity only."""
+    s0, s1 = t["start"], t["end"]
+    aspect = meta["aspect"] if meta else 1080 / 1920
+    pts = [tuple(p) for p in (sh.get("focus") or ep_focus or (meta or {}).get("focus") or [(0.5, 0.5)])]
+    cap = edit.zoom_cap(meta["w"], meta["h"]) if meta else 1.5
+    box = [edit.to_box(x, y, aspect) for x, y in pts]
+    layers, js = [], []
+    callouts = list(edit._list(sh.get("callout")))
+    insets = list(edit._list(sh.get("inset")))
+    beats = sp["beats"]
+    cams = []
+    k_detail = 0
+    for n, (tm, kind) in enumerate(beats):
+        if kind == "open":
+            c = box[0]
+            cam = edit.framing(0.5 + (c[0] - 0.5) * 0.35, 0.5 + (c[1] - 0.5) * 0.35, 1.08)
+        elif kind == "callout":
+            co = callouts.pop(0)
+            bx, by = edit.to_box(co["x"], co["y"], aspect)
+            cam = edit.framing(bx, by, min(cap, co.get("z", 1.3)))
+            sx, sy = edit.screen_of(bx, by, cam)
+            layers.append(callout_html(sid, n, sx, sy, co))
+            js += callout_js(sid, n, tm, s1)
+        elif kind == "inset":
+            ins = insets.pop(0)
+            bx, by = edit.to_box(ins["x"], ins["y"], aspect)
+            cam = edit.framing(0.5, 0.5, 1.06)
+            sx, sy = edit.screen_of(bx, by, cam)
+            layers.append(inset_html(sid, n, sx, sy, bx, by, ins, src, aspect))
+            js += inset_js(sid, n, tm, s1)
+        elif kind == "punch":
+            px, py, pz = cams[-1]
+            cam = (px, py, round(min(cap + 0.1, pz * 1.12), 4))
+        else:
+            k_detail += 1
+            c = box[k_detail % len(box)] if len(box) > 1 else box[0]
+            z = min(cap, 1.55) if k_detail % 2 else min(cap, 1.28)
+            if len(box) == 1 and k_detail % 2 == 0:      # one point only: alternate a wider view on the other side
+                c = (1 - c[0] * 0.6 - 0.2, c[1])
+            cam = edit.framing(c[0], c[1], z)
+        cams.append(cam)
+    # hook: frame 0 is the poster (docs/18-thumbnails.md): open framing, then a small settle
+    x0, y0, z0 = cams[0]
+    first = (x0, y0, round(z0 * 1.04, 4)) if idx == 0 else cams[0]
+    js.append(f'tl.set("#{sid}bg",{{x:{first[0]},y:{first[1]},scale:{first[2]}}},{s0:.3f});')
+    if idx == 0:
+        js.append(f'tl.to("#{sid}bg",{{x:{x0},y:{y0},scale:{z0},duration:0.6,ease:"power3.out"}},{s0:.3f});')
+    for n, (tm, kind) in enumerate(beats):
+        x, y, z = cams[n]
+        nxt = beats[n + 1][0] if n + 1 < len(beats) else s1
+        if n:
+            dur = 0.32 if kind == "punch" else edit.WHIP
+            js.append(f'tl.to("#{sid}bg",{{x:{x},y:{y},scale:{z},duration:{dur},ease:"expo.inOut"}},{tm - dur * 0.5:.3f});')
+        # drift until the next beat: hold still-ish for callouts, else slow push towards the next framing
+        start = tm + (edit.WHIP * 0.5 if n else (0.6 if idx == 0 else 0))
+        span = nxt - start - (edit.WHIP * 0.5 if n + 1 < len(beats) else 0)
+        if span > 0.2:
+            dz = 0.006 if kind in ("callout", "inset") else 0.022
+            if n + 1 < len(beats):
+                nx, ny, _ = cams[n + 1]
+                dx, dy = (nx - x) * 0.06, (ny - y) * 0.06
+            else:
+                dx, dy = 0, 0
+            js.append(f'tl.to("#{sid}bg",{{x:{x + dx:.1f},y:{y + dy:.1f},scale:{z * (1 + dz * span):.4f},duration:{span:.3f},ease:"none"}},{start:.3f});')
+    return layers, js, first      # first framing: the loop ending fades back to it
+
+
+def callout_html(sid, n, sx, sy, co):
+    side = co.get("side") or ("left" if sx > 540 else "right")
+    lx = sx - 330 if side == "left" else sx + 90
+    ly = max(380, min(1240, sy - 210))
+    ax0, ay0 = (lx + 260, ly + 70) if side == "left" else (lx + 20, ly + 70)
+    # arrow from the label towards the ring, bending slightly
+    hx = 1 if side == "right" else -1          # arrowhead opens back towards the label
+    mx, my = (ax0 + sx) / 2 + (40 if side == "left" else -40), (ay0 + sy) / 2 - 30
+    ex, ey = sx + (70 if side == "right" else -70), sy - 70
+    return (f'<div class="callout" id="{sid}co{n}">'
+            f'<i class="cring" style="left:{sx - 85:.0f}px;top:{sy - 85:.0f}px"></i>'
+            f'<i class="cring r2" style="left:{sx - 85:.0f}px;top:{sy - 85:.0f}px"></i>'
+            f'<svg width="1080" height="1920"><path class="carr" pathLength="1" d="M{ax0:.0f} {ay0:.0f} Q{mx:.0f} {my:.0f} {ex:.0f} {ey:.0f}"/>'
+            f'<path class="carr ahead" pathLength="1" d="M{ex + hx * 30:.0f} {ey - 14:.0f} L{ex:.0f} {ey:.0f} L{ex + hx * 8:.0f} {ey - 32:.0f}"/></svg>'
+            f'<span class="clabel" style="left:{lx:.0f}px;top:{ly:.0f}px">{html.escape(co.get("label", ""))}</span></div>')
+
+
+def callout_js(sid, n, tm, s1):
+    c = f"#{sid}co{n}"
+    return [f'tl.fromTo("{c} .cring",{{opacity:0,scale:0.4}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.8)"}},{tm + 0.15:.3f});',
+            f'tl.fromTo("{c} .r2",{{opacity:0.8,scale:1}},{{opacity:0,scale:1.9,duration:0.9,ease:"power2.out",immediateRender:false}},{tm + 0.45:.3f});',
+            f'tl.fromTo("{c} .carr",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.3,stagger:0.18,ease:"power2.out"}},{tm + 0.25:.3f});',
+            f'tl.fromTo("{c} .clabel",{{opacity:0,y:14,rotation:-4}},{{opacity:1,y:0,rotation:-4,duration:0.35,ease:"back.out(2)"}},{tm + 0.2:.3f});',
+            f'tl.to("{c}",{{opacity:0,duration:0.2}},{(tm + 2.6) if tm + 2.9 < s1 else s1 - 0.2:.3f});']
+
+
+def inset_html(sid, n, sx, sy, bx, by, ins, src, aspect):
+    m = 1.06 * ins.get("zoom", 2.6)            # magnification of the .bg box (camera is at 1.06)
+    r = 230
+    cx, cy = 540, 640 if sy > 960 else 1240
+    dw = max(edit.BOX_W, edit.BOX_H * aspect)   # background-size: cover inside the box
+    dh = dw / aspect
+    ix, iy = bx * edit.BOX_W - (edit.BOX_W - dw) / 2, by * edit.BOX_H - (edit.BOX_H - dh) / 2
+    return (f'<div class="inset" id="{sid}in{n}">'
+            f'<i class="cring" style="left:{sx - 70:.0f}px;top:{sy - 70:.0f}px;width:140px;height:140px"></i>'
+            f'<div class="lens" style="left:{cx - r}px;top:{cy - r}px;width:{2 * r}px;height:{2 * r}px;'
+            f'background-image:url({src});background-size:{dw * m:.0f}px {dh * m:.0f}px;'
+            f'background-position:{r - ix * m:.0f}px {r - iy * m:.0f}px"></div>'
+            f'<span class="clabel" style="left:{cx - 200}px;top:{cy + r + 18}px;width:400px;text-align:center">{html.escape(ins.get("label", ""))}</span></div>')
+
+
+def inset_js(sid, n, tm, s1):
+    c = f"#{sid}in{n}"
+    return [f'tl.fromTo("{c} .cring",{{opacity:0,scale:0.4}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.8)"}},{tm + 0.15:.3f});',
+            f'tl.fromTo("{c} .lens",{{opacity:0,scale:0.3}},{{opacity:1,scale:1,duration:0.55,ease:"back.out(1.5)"}},{tm + 0.35:.3f});',
+            f'tl.fromTo("{c} .clabel",{{opacity:0,y:12}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{tm + 0.6:.3f});',
+            f'tl.to("{c}",{{opacity:0,duration:0.25}},{min(s1 - 0.3, tm + 3.2):.3f});']
+
+
+def transition_v2(sid, i, s0, kind, next_kind, s1, has_photo=True):
+    """Entry of this shot + exit into the next one. Clips don't overlap, so a whip is an
+    exit move (last 0.2 s) followed by an entry move (first 0.34 s)."""
+    st, bw = f"#{sid}stage", f"#{sid}bw"     # bw = photo wrapper: scale 1.35 covers a 180 px slide
+    js = []
+    if kind == "whip_l" or kind == "whip_r":
+        sgn = 1 if kind == "whip_l" else -1
+        js.append(f'tl.fromTo("{bw}",{{x:{sgn * 180},scale:1.35,filter:"blur(12px)"}},{{x:0,scale:1,filter:"blur(0px)",duration:0.38,ease:"expo.out"}},{s0:.3f});')
+    elif kind == "zoom":
+        js.append(f'tl.fromTo("{bw}",{{scale:1.4,filter:"blur(8px)"}},{{scale:1,filter:"blur(0px)",duration:0.4,ease:"expo.out"}},{s0:.3f});')
+    elif kind == "dip":
+        js.append(f'tl.fromTo("{st}",{{opacity:0}},{{opacity:1,duration:0.2,ease:"power2.out"}},{s0:.3f});')
+    if not has_photo and next_kind in ("whip_l", "whip_r", "zoom"):
+        next_kind = "dip"
+    if next_kind in ("whip_l", "whip_r"):
+        sgn = -1 if next_kind == "whip_l" else 1
+        js.append(f'tl.to("{bw}",{{x:{sgn * 180},scale:1.35,filter:"blur(12px)",duration:0.2,ease:"power3.in"}},{s1 - 0.2:.3f});')
+    elif next_kind == "zoom":
+        js.append(f'tl.to("{bw}",{{scale:1.5,filter:"blur(6px)",duration:0.2,ease:"power3.in"}},{s1 - 0.2:.3f});')
+    elif next_kind == "dip":
+        js.append(f'tl.to("{st}",{{opacity:0.15,duration:0.16,ease:"power2.in"}},{s1 - 0.16:.3f});')
+    return js
 
 
 def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
@@ -98,7 +326,15 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
     tl = json.loads((work / "timeline.json").read_text())
     T = tl["total"]
     times = {s["id"]: s for s in tl["shots"]}
-    imgs = prep_images(work, hf, {s["image"] for s in ep["shots"] if s.get("image")}, draft)
+    imeta: dict = {}
+    names = {s["image"] for s in ep["shots"] if s.get("image")}
+    for s_ in ep["shots"]:
+        for v in s_.get("visuals", []):
+            names |= ({v["image"]} if v.get("image") else set()) | set(v.get("split", []))
+    imgs = prep_images(work, hf, names, draft, imeta)
+    v2 = edit.enabled(ep)
+    eplan = edit.plan(ep, tl) if v2 else None
+    hook_cam = None
     fonts = hf / "assets" / "fonts"
     shutil.copytree(ROOT / "assets" / "fonts", fonts)
 
@@ -116,6 +352,10 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
         return (f'<div class="clip {cls}" data-start="{start:.3f}" data-duration="{dur:.3f}" '
                 f'data-track-index="{track}" style="{style}">{inner}</div>')
 
+    for sh in ep["shots"]:   # the visual rule (docs/19-editing.md): one visual per sentence
+        n_sent = len(re.findall(r"[.?!](\s|$)", sh.get("say", "").strip() + " "))
+        if sh.get("template") == "photo" and n_sent >= 2 and not sh.get("visuals"):
+            print(f"  note: shot {sh['id']} has {n_sent} sentences on one picture; add `visuals:` (docs/19 rule)")
     for i, sh in enumerate(ep["shots"]):
         t = times[sh["id"]]
         s0, s1 = t["start"], t["end"]
@@ -129,15 +369,26 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             blur = " bgblur" if tpl in ("evidence", "piece") else ""
             layers.append(f'<div class="bgw" id="{sid}bw"><div class="bg{blur}" id="{sid}bg" style="background-image:url({imgs[sh["image"]]})"></div></div>')
             move = sh.get("move", "push_in")
-            if tpl in ("carve_reveal", "carve_diagram", "place_title", "counter", "end_question", "piece"):
+            if v2 and tpl in edit.PHOTO_TEMPLATES:
+                move = "v2"
+                L2, J2, cam0 = camera_v2(sid, sh, t, eplan["shots"][sh["id"]], imeta.get(sh["image"]),
+                                         ep.get("focus", {}).get(sh["image"]), imgs[sh["image"]], i)
+                layers += L2; js += J2
+                if i == 0:
+                    hook_cam = (imgs[sh["image"]], cam0)
+            elif tpl in ("carve_reveal", "carve_diagram", "place_title", "counter", "end_question", "piece"):
                 move = "push_in"
-            if move == "pan_left":
+            if move == "v2":
+                pass
+            elif move == "pan_left":
                 js.append(f'tl.fromTo("#{sid}bg",{{xPercent:4,scale:1.12}},{{xPercent:-4,scale:1.12,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             elif move == "pull_out":
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.16}},{{scale:1.04,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             else:
                 js.append(f'tl.fromTo("#{sid}bg",{{scale:1.04}},{{scale:1.04+{0.016 * d:.3f},duration:{d:.3f},ease:"none"}},{s0:.3f});')
-            if i == 0 and tpl not in ("evidence", "piece"):
+            if move == "v2":
+                pass   # camera_v2 handles frame 0 too (poster rule: photo fully on screen, small settle)
+            elif i == 0 and tpl not in ("evidence", "piece"):
                 # frame 0 is the reel's poster (Shorts feed while loading, Instagram's default cover): the photo is
                 # already fully on screen; it only settles (transform only). docs/18-thumbnails.md, owner OK Dec 11
                 js.append(f'tl.fromTo("#{sid}bw",{{scale:1.04}},{{scale:1,duration:0.6,ease:"power3.out"}},{s0:.3f});')
@@ -293,9 +544,15 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             if sh.get(key):
                 L, J = fn(sid, s0, d, at, sh)
                 layers += L; js += J
+        late = []                       # per-visual headlines, stacked above the shot's own
+        if sh.get("visuals"):
+            L, J, late = visuals_html(sid, i, sh, s0, s1, at, imgs)
+            layers += L; js += J
+        if sh.get("tag"):
+            layers.append(f'<div class="illus">{html.escape(sh["tag"])}</div>')
 
         # jump-zoom on every other caption page: a "cut" feel without new footage
-        if sh.get("image") and tpl in ("photo", "evidence", "end_question", "carve_reveal", "place_title"):
+        if not v2 and sh.get("image") and tpl in ("photo", "evidence", "end_question", "carve_reveal", "place_title"):
             pages = caption_pages(t["words"])
             for n, pg in enumerate(pages[1:], 1):
                 ps = pg[0]["s"]
@@ -304,7 +561,11 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
 
         # hits: a short camera shake on the beat
         for h in sh.get("hits", []):
-            if h["fx"] in ("boom", "thud"):
+            if h["fx"] in ("boom", "thud") and v2:
+                ht = at(h["at"], s0)
+                k = 1.06 if h["fx"] == "boom" else 1.035
+                js.append(f'tl.to("#{sid}stage",{{keyframes:{{scale:[1,{k},1]}},duration:0.42,ease:"power2.out"}},{ht - 0.02:.3f});')
+            elif h["fx"] in ("boom", "thud"):
                 ht = at(h["at"], s0)
                 amp = 14 if h["fx"] == "boom" else 8
                 js.append(f'tl.to("#{sid}stage",{{keyframes:{{x:[0,{amp},{-0.55 * amp},{0.25 * amp},0],y:[0,{-amp // 2},{0.3 * amp},0,0],easeEach:"sine.inOut"}},duration:0.5}},{ht:.3f});')
@@ -326,14 +587,37 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
             js.append(f'tl.fromTo("#{sid}top",{{y:0}},{{y:-10,duration:{d:.3f},ease:"none"}},{s0:.3f});')
             js.append(f'tl.fromTo("#{sid}top .head",{{"--glow":0}},{{"--glow":1,duration:0.35,yoyo:true,repeat:1,ease:"sine.inOut"}},{head_at + 0.45:.3f});')
 
+        layers += late
+        if v2:
+            js += transition_v2(sid, i, s0, eplan["shots"][sh["id"]]["transition"],
+                                eplan["shots"][ep["shots"][i + 1]["id"]]["transition"] if i + 1 < len(ep["shots"]) else None, s1,
+                                has_photo=bool(sh.get("image")) and tpl != "map_zoom")
+            if i == len(ep["shots"]) - 1 and hook_cam and ep.get("loop", True):
+                src, (cx, cy, cz) = hook_cam
+                layers.append(f'<div class="loopend" id="{sid}loop"><div class="bg" style="background-image:url({src});'
+                              f'transform:translate({cx}px,{cy}px) scale({cz})"></div></div>')
+                js.append(f'tl.fromTo("#{sid}loop",{{opacity:0}},{{opacity:1,duration:0.45,ease:"power2.in"}},{s1 - 0.5:.3f});')
         clips.append(clip(s0, d, 0, f'<div class="stage" id="{sid}stage">' + "".join(layers) + '</div>', cls="shot", style=f"z-index:{i + 1}"))
 
     subj_words = SUBJECT_WORDS | {w.upper() for w in ep.get("subject_words", [])}
-    # --- captions: 1-3 words per page, active word coloured ---
+    # --- captions ---
     cap_html = []
+    sentence_caps = ep.get("captions", "sentence") == "sentence"   # owner OK Dec 11
+    pager = sentence_pages if sentence_caps else caption_pages
     allpages = [(i, p, page) for i, sh in enumerate(ep["shots"])
-                for p, page in enumerate(caption_pages(times[sh["id"]]["words"]))]
-    for n, (i, p, page) in enumerate(allpages):
+                for p, page in enumerate(pager(times[sh["id"]]["words"]))]
+    for n, (i, p, page) in enumerate(allpages if sentence_caps else []):
+        # v2 (owner OK Dec 11, docs/19 #7): one sentence, small, sentence case, static; subject words tinted
+        ps = page[0]["s"] - 0.08
+        pe = page[-1]["e"] + 0.25
+        if n + 1 < len(allpages):
+            pe = min(pe, allpages[n + 1][2][0]["s"] - 0.1)
+        spans = " ".join(f'<span class="{"subj" if norm(w["w"]) in subj_words else ""}">{html.escape(w["w"].lstrip("-"))}</span>'
+                         for w in page)
+        cid = f"c{i}_{p}"
+        cap_html.append(clip(ps, max(0.3, pe - ps), 2, f'<div class="cap sent" id="{cid}">{spans}</div>', cls="capclip"))
+        js.append(f'tl.fromTo("#{cid}",{{opacity:0,y:10}},{{opacity:1,y:0,duration:0.16,ease:"power2.out"}},{ps:.3f});')
+    for n, (i, p, page) in enumerate([] if sentence_caps else allpages):
         sh = ep["shots"][i]
         if True:
             ps = page[0]["s"] - 0.05

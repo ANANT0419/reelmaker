@@ -45,7 +45,7 @@ Overused dots (Cleopatra/Moon, Oxford/Aztecs, Nintendo/Jack the Ripper, sharks/t
 - **Fame:** how well known both ends are.
 - **Gap:** how hard it fights intuition.
 - **Proof:** sources agree and are primary.
-- **Visual:** can be drawn or photographed.
+- **Visual:** can be drawn or photographed, *sentence by sentence*: if a line has no real photo, is there a tagged stand-in or a scene? (docs/19 rule)
 - **Freshness:** not already everywhere.
 - **Second beat:** is there a surprise after the first?
 
