@@ -1,7 +1,7 @@
 # Episode 0043: Srirangam's 72 m Rajagopuram stood unfinished for centuries and was completed only in 1987 (trend special: Vaikuntha Ekadashi, 2/4)
 id: "0043"
 slug: srirangam-rajagopuram
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): Vaikuntha Ekadashi, Dec 20
 special_at: "2026-12-17T10:30:00Z"   # 16:00 IST Dec 17 (midpoint slot)
 upload_title: "This Temple Tower Waited Centuries to Be Finished. It Was Done in 1987"
@@ -18,13 +18,19 @@ photos_wanted:
   tower: {q: "Srirangam Rajagopuram", need: "the Srirangam Rajagopuram, full height, from the street"}
   tiers: {q: "Srirangam Rajagopuram tiers close", need: "close-up of the Rajagopuram's carved tiers"}
   base: {q: "Srirangam Rajagopuram base gateway", need: "the stone base / gateway of the Rajagopuram"}
-  skyline: {q: "Srirangam skyline gopuram river", need: "Srirangam's skyline with the Rajagopuram towering over it"}
+  skyline: {q: "Srirangam Rajagopuram view from Rockfort", need: "Srirangam skyline with the tall Rajagopuram above the town, real Srirangam (not Jambukeswarar), sharp"}
+
+photos:
+  skyline: "File:Trichy, Sri Ranganathaswamy Temple (6993701071).jpg"
+  tower: "File:Srirangam-Rajagopuram-1.jpg"
+  tiers: "File:Srirangam Rajagopuram Tiruchirappalli India.jpg"
+  base: "File:Enterance-Srirangam-Rajagopuram-Trichy-TamilNadu-India.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Guinness World Records lists Srirangam's 13-tiered gateway tower as the tallest Hindu temple tower, at least 72 m (236 ft), dated 1987.", sources: ["https://www.guinnessworldrecords.com/world-records/91571-tallest-hindu-temple", "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"]}
   - {id: c2, status: fact, text: "Its base stood unfinished for centuries before the tower was completed in 1987 (start dates given: c. 1500 CE, or c. 1700).", sources: ["https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam", "https://organiser.org/2026/07/04/360410/bharat/top-10-tallest-gopurams-in-india-exploring-the-magnificent-mandir-towers-of-dravidian-architecture/amp/"]}
   - {id: c3, status: fact, text: "The tower was completed in 1987 by the Ahobila Mutt, a Sri Vaishnava monastery.", sources: ["https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam", "https://organiser.org/2026/07/04/360410/bharat/top-10-tallest-gopurams-in-india-exploring-the-magnificent-mandir-towers-of-dravidian-architecture/amp/"]}
-checks: []   # researched 2026-12-10 (trend chat)
+checks: []   # done 2026-12-11: claims sourced; every frame of the Mac build sheet checked by Claude (trend chat). Weak spot: the 1500s base-timeline frames are dark (blurred photo under the chart)
 
 shots:
   - id: hook
@@ -65,5 +71,5 @@ shots:
     claims: [c2]
     template: end_question
     image: tower
-    top: {kicker: "WHAT'S WAITED", head: "LONGEST NEAR YOU?", color: sacred}
+    top: {kicker: "WHAT NEAR YOU HAS", head: "WAITED LONGEST?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
