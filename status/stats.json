@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T18:21:02Z",
+ "at": "2026-12-11T18:56:12Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -24,7 +24,8 @@
    "duration": "PT46S",
    "viewCount": 1396,
    "likeCount": 41,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0003",
@@ -37,7 +38,8 @@
    "duration": "PT45S",
    "viewCount": 320,
    "likeCount": 4,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0004",
@@ -48,9 +50,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1588,
+   "viewCount": 1591,
    "likeCount": 32,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0005",
@@ -61,9 +64,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1247,
+   "viewCount": 1243,
    "likeCount": 27,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0008",
@@ -74,9 +78,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1417,
+   "viewCount": 1414,
    "likeCount": 11,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0009",
@@ -89,7 +94,8 @@
    "duration": "PT27S",
    "viewCount": 2,
    "likeCount": 1,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0010",
@@ -100,9 +106,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 1038,
+   "viewCount": 1039,
    "likeCount": 17,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0011",
@@ -115,7 +122,8 @@
    "duration": "PT26S",
    "viewCount": 1,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0012",
@@ -126,9 +134,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 1037,
+   "viewCount": 1040,
    "likeCount": 12,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0013",
@@ -152,9 +161,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 973,
+   "viewCount": 978,
    "likeCount": 23,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0015",
@@ -167,7 +177,8 @@
    "duration": "PT22S",
    "viewCount": 997,
    "likeCount": 22,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0016",
@@ -180,7 +191,8 @@
    "duration": "PT24S",
    "viewCount": 1001,
    "likeCount": 23,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0017",
@@ -191,9 +203,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1327,
-   "likeCount": 32,
-   "commentCount": 0
+   "viewCount": 1328,
+   "likeCount": 33,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0018",
@@ -206,7 +219,8 @@
    "duration": "PT28S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0019",
@@ -219,7 +233,8 @@
    "duration": "PT23S",
    "viewCount": 1,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0020",
@@ -232,7 +247,8 @@
    "duration": "PT23S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0021",
@@ -245,7 +261,8 @@
    "duration": "PT25S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0022",
@@ -258,7 +275,8 @@
    "duration": "PT20S",
    "viewCount": 1,
    "likeCount": 1,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0023",
@@ -271,7 +289,8 @@
    "duration": "PT27S",
    "viewCount": 1010,
    "likeCount": 18,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0024",
@@ -282,9 +301,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 961,
-   "likeCount": 23,
-   "commentCount": 0
+   "viewCount": 964,
+   "likeCount": 24,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0025",
@@ -295,9 +315,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 195,
+   "viewCount": 196,
    "likeCount": 2,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0026",
@@ -308,9 +329,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 511,
+   "viewCount": 520,
    "likeCount": 5,
-   "commentCount": 1
+   "commentCount": 1,
+   "sources": {}
   },
   {
    "episode": "0027",
@@ -321,9 +343,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 322,
-   "likeCount": 11,
-   "commentCount": 0
+   "viewCount": 350,
+   "likeCount": 13,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0028",
@@ -412,9 +435,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 947,
-   "likeCount": 26,
-   "commentCount": 0
+   "viewCount": 982,
+   "likeCount": 27,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0035",
@@ -464,9 +488,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 212,
+   "viewCount": 242,
    "likeCount": 6,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0039",
@@ -477,9 +502,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 161,
-   "likeCount": 11,
-   "commentCount": 0
+   "viewCount": 172,
+   "likeCount": 12,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0040",
@@ -490,9 +516,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1121,
+   "viewCount": 1163,
    "likeCount": 13,
-   "commentCount": 1
+   "commentCount": 1,
+   "sources": {}
   },
   {
    "episode": "0041",
@@ -503,9 +530,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2078,
+   "viewCount": 2120,
    "likeCount": 54,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0042",
