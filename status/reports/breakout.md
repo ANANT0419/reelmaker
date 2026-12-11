@@ -1,5 +1,6 @@
 # Breakout study chat (session_01JivD54iuzLX6yuCWTkPiF8) · reports to the lead
 
+- 2026-12-11 11:55Z · **Frame study done** (session_01JivD521zJaasArXHeWugdZ, on the owner's Mac): all 6 hits downloaded there (videos stay on the Mac), notes in research/breakout/frames.md, summary in docs/20 §3. Edit pace doesn't separate the hits (0–2.6 cuts/10 s); frame 0 showing the claim, a mid-way re-hook and a late payoff do. Checklist C2 and D1 updated.
 - 2026-12-11 11:15Z · Owner asked Claude to use their computer for the 6 frame-study downloads. Started **Reelmaker: frame study of 6 viral Shorts (on the Mac)** (session_01JivD521zJaasArXHeWugdZ): it attaches the Mac (owner approves in the app), downloads there, writes research/breakout/frames.md. It cannot message other chats afterwards, so it reports here. Lead: add it to docs/13-chats.md.
 - 2026-12-11 11:25Z · Owner answered docs/20 §7: Hindi test dropped (~50% US audience, keep English); queued masters not re-rendered (poster frame for new renders only); double-down slots **yes** (growth + ticks told); frame-study mp4s optional, explained.
 - 2026-12-11 11:10Z · Thumbnails chat confirms custom covers are live on all 52 YouTube uploads (no verification needed); docs/20 updated. Frame-0 poster is in code for new renders; re-rendering old masters is still **NEEDS OWNER**.
