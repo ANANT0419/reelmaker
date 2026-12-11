@@ -18,7 +18,9 @@ Rules
 - The lead chat can message other chats (send_message) and start new ones (create_session); the owner
   only needs to talk to the lead chat.
 
-Prompt to start a new lead chat: "continue reelmaker as lead: read docs/10-status.md and docs/13-chats.md".
+Prompt to start a new lead chat: "continue reelmaker as lead: read docs/22-lead-handover.md, docs/13-chats.md and docs/10-status.md".
+
+**Chat-length rule (owner, Dec 11):** when a chat gets long, it writes a handover note and moves to a fresh chat (details in docs/22-lead-handover.md).
 
 ## Rule (owner, Dec 10)
 The lead chat does not do module work. When the owner brings a task there, the lead's first move is to name the module chat that owns it (or start one), send it the brief, and tell the owner to continue there. The lead only takes demands, decides, wires chats together and relays updates.
