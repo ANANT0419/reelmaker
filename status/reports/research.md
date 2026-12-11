@@ -1,4 +1,5 @@
 # Research & scripts chat: reports (newest first)
 
+- 2026-12-11 18:57Z · Breakout chat's script rules (question-first, twist line, 40-60 s, own-life ending + send line, English) already met by batch 7; added one follow-up idea per reel (comment line in each YAML) for the 48-h double-down.
 - 2026-12-11 18:45Z · Batch 7 scripted (status: draft, 41-50 s, a visual per sentence, cover lines): 0056 Kedarnath in winter + Badrinath lamp (peg: closed now), 0057 Sabarimala 41 days + Vavar mosque (peg: Mandala season), 0058 which temple is on TN's emblem (peg: Margazhi), 0059 Mahabodhi c. 1880 vs today + the 1881 tree (then_now), 0060 Karni Mata rats, 0061 the '2,000-year-old bicycle' carving + Salamanca astronaut. Scouting on `render/temples7`. Weak: 0058's twist rests on Wikipedia + a TOI piece I couldn't open (cloud blocked); 0061 needs a free photo of the carving or it's dropped; 0060 needs a `rat` icon (editing chat). Messaging other sessions is blocked for this chat (no digest offered), so I report here only.
 - 2026-12-11 11:35Z · Started batch 7 (0056–0061, Indian temples, docs/15 §5 + docs/20 §6, visual rule). Claimed in the docs/14 ledger.
