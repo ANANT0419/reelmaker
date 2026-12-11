@@ -332,7 +332,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .scn-dim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.55) 40%, rgba(0,0,0,.65)); }
 .scn-bones { position: absolute; inset: 0; }
 .scn-bones svg { position: absolute; width: 80px; height: 42px; overflow: visible; filter: drop-shadow(0 4px 4px rgba(0,0,0,.7)); }
-.scn-bones path { fill: #F3E9D2; stroke: #5c4a33; stroke-width: 2; }
+.scn-bones g { stroke: #5c4a33; stroke-width: 2; }
 .scn-count { position: absolute; left: 0; right: 0; top: 400px; text-align: center; z-index: 7; }
 .scn-count b { font: 400 190px/1 "Bebas Neue"; color: #FFD23F; text-shadow: 0 6px 0 #000, 0 0 40px rgba(255,190,40,.6); }
 .scn-count em { font: 400 150px/1 "Bebas Neue"; font-style: normal; color: #FFD23F; display: inline-block; text-shadow: 0 6px 0 #000; }
@@ -374,4 +374,6 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .split .or { position: absolute; left: 470px; top: 890px; width: 140px; height: 140px; border-radius: 50%; background: #111; border: 6px solid #fff;
   font: 400 76px/128px "Bebas Neue"; text-align: center; color: #FFD23F; z-index: 5; box-shadow: 0 10px 30px rgba(0,0,0,.7); }
 .scn-pin.r span { left: -400px; width: 440px; text-align: right; top: -92px; }
-.yr-centre { top: 640px; }
+.yr-centre { top: 665px; }
+.scn-bg.desert { background: radial-gradient(110% 70% at 45% 45%, #6b5434 0%, #45351f 45%, #1c140b 100%); }
+.scn-pin.l span { left: -30px; width: 600px; text-align: left; top: -92px; }

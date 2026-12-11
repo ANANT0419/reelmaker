@@ -37,6 +37,16 @@ def _stars(sid, n=70):
 BONE = ('<path d="M-30,-6 L30,-6 A9,9 0 1 1 36,-14 A9,9 0 1 1 36,0 A9,9 0 1 1 36,14 A9,9 0 1 1 30,6 '
         'L-30,6 A9,9 0 1 1 -36,14 A9,9 0 1 1 -36,0 A9,9 0 1 1 -36,-14 A9,9 0 1 1 -30,-6 Z"/>')
 
+COIN = '<circle r="26"/><circle r="18" fill="none" stroke="#7a5a12" stroke-width="3"/><path d="M-6,-10 L6,-10 M-8,0 L8,0 M-6,10 L6,10" stroke="#7a5a12" stroke-width="4"/>'
+PERSON = '<circle cx="0" cy="-16" r="11"/><path d="M-16,26 C-16,2 -10,-4 0,-4 C10,-4 16,2 16,26 Z"/>'
+LAMP = ('<path d="M-30,4 C-30,20 30,20 30,4 Z"/><path d="M0,-26 C10,-12 8,-4 0,0 C-8,-4 -10,-12 0,-26 Z" fill="#FFB03A" '
+        'stroke="#FFE08A" stroke-width="2" style="filter:drop-shadow(0 0 8px #FF9A1F)"/>')
+BRICK = '<rect x="-30" y="-12" width="60" height="24" rx="3"/><path d="M-30,0 L30,0 M0,-12 L0,0 M-15,0 L-15,12 M15,0 L15,12" stroke="#5c3a24" stroke-width="2"/>'
+POT = '<path d="M-14,-24 L14,-24 L12,-16 C26,-8 26,18 12,24 L-12,24 C-26,18 -26,-8 -12,-16 Z"/>'
+ICONS = {"bone": (BONE, "#F3E9D2", "-46 -24 92 48"), "coin": (COIN, "#F2C14E", "-30 -30 60 60"),
+         "person": (PERSON, "#E9E4DA", "-22 -30 44 60"), "lamp": (LAMP, "#C9864A", "-34 -30 68 52"),
+         "brick": (BRICK, "#B8643A", "-32 -14 64 28"), "pot": (POT, "#C27A4A", "-28 -28 56 56")}
+
 PIG = ('<path d="M-46,4 C-46,-22 -22,-34 4,-34 C26,-34 44,-24 50,-8 L62,-10 C66,-10 68,-4 66,0 '
        'L58,6 C56,20 44,30 30,30 L26,44 L16,44 L14,32 L-14,32 L-16,44 L-26,44 L-28,30 '
        'C-40,26 -46,16 -46,4 Z M-30,-28 L-22,-46 L-12,-32 Z"/><circle cx="34" cy="-12" r="3.4" fill="#2a1a1d"/>')
@@ -121,20 +131,41 @@ def solstice_plan(sid, s0, d, at, it):
     return layers, js
 
 
-# ---------- 2. Site map: Stonehenge, the Avenue, the Avon, Durrington Walls ----------
-def _ll(lat, lon):
-    """Lat/lon -> screen px, ~205 px per km, centred between Stonehenge and Durrington Walls."""
-    return 470 + (lon + 1.806) * 14309, 880 + (51.183 - lat) * 22796
-
-
+# ---------- 2. Site map: any place, from coordinates ----------
 AVON = [(51.214, -1.781), (51.204, -1.7795), (51.196, -1.7805), (51.189, -1.7835), (51.182, -1.7815),
         (51.176, -1.7765), (51.1715, -1.7815), (51.1685, -1.7895), (51.163, -1.7905), (51.152, -1.787)]
 AVENUE = [(51.1789, -1.8262), (51.1818, -1.8222), (51.1834, -1.8196), (51.1832, -1.8120), (51.1822, -1.8040),
           (51.1790, -1.7975), (51.1745, -1.7925), (51.1712, -1.7885)]
+STONEHENGE_MAP = {
+    "pins": [{"name": "STONEHENGE", "lat": 51.1789, "lon": -1.8262, "color": "#8FE3FF", "ring": 22},
+             {"name": "DURRINGTON WALLS", "lat": 51.1925, "lon": -1.7867, "color": "#FFD23F", "ring": 50},
+             {"name": "WOODHENGE", "lat": 51.1895, "lon": -1.7856, "small": True, "ring": 12}],
+    "lines": [{"kind": "river", "label": "RIVER AVON", "pts": AVON},
+              {"kind": "route", "label": "THE AVENUE", "pts": AVENUE}],
+}
+COLORS = ["#8FE3FF", "#FFD23F", "#FF8A1F", "#6EE7A8", "#FF9DB4"]
 
 
-def _path(pts):
-    xy = [_ll(*p) for p in pts]
+def _km(a, b):
+    la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 6371 * 2 * math.asin(math.sqrt(h))
+
+
+def _projector(points, box=(190, 560, 890, 1180)):
+    """Fit lat/lon points into a screen box (equirectangular, fine at city/region scale).
+    Returns (f(lat, lon) -> (x, y), pixels per km)."""
+    lats = [p[0] for p in points]; lons = [p[1] for p in points]
+    latc = (max(lats) + min(lats)) / 2; lonc = (max(lons) + min(lons)) / 2
+    kx, ky = 111.32 * math.cos(math.radians(latc)), 111.2        # km per degree
+    wkm = max(0.3, (max(lons) - min(lons)) * kx); hkm = max(0.3, (max(lats) - min(lats)) * ky)
+    x0, y0, x1, y1 = box
+    ppk = min((x1 - x0) / wkm, (y1 - y0) / hkm)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    return (lambda lat, lon: (cx + (lon - lonc) * kx * ppk, cy - (lat - latc) * ky * ppk)), ppk
+
+
+def _curve(xy):
     d = f"M{xy[0][0]:.0f} {xy[0][1]:.0f}"
     for (x0, y0), (x1, y1) in zip(xy, xy[1:]):
         d += f" Q{x0:.0f} {y0:.0f} {(x0 + x1) / 2:.0f} {(y0 + y1) / 2:.0f}"
@@ -142,65 +173,120 @@ def _path(pts):
 
 
 def site_map(sid, s0, d, at, it):
-    sh = _ll(51.1789, -1.8262)
-    dw = _ll(51.1925, -1.7867)
-    wh = _ll(51.1895, -1.7856)
+    """A drawn map of any site. Keys: pins: [{name, lat, lon, color?, ring? (px), small?, at?}],
+    lines: [{kind: river|route|road|wall, label?, pts: [[lat, lon], ...]}], distance: "≈ 3 KM"
+    (auto from the first two pins), place_at: WORD (second pin), style: land|desert|night.
+    Coordinates must come from a source (Wikipedia's infobox is fine)."""
+    cfg = STONEHENGE_MAP if not it.get("pins") else it
+    pins = cfg["pins"]; lines = cfg.get("lines", [])
+    pp = [(p["lat"], p["lon"]) for p in pins]
+    la0, la1 = min(q[0] for q in pp), max(q[0] for q in pp)
+    lo0, lo1 = min(q[1] for q in pp), max(q[1] for q in pp)
+    mla, mlo = max(0.3 * (la1 - la0), 0.004), max(0.3 * (lo1 - lo0), 0.006)     # fit the pins; lines only nearby
+    near = [tuple(q) for l in lines for q in l["pts"]
+            if la0 - mla <= q[0] <= la1 + mla and lo0 - mlo <= q[1] <= lo1 + mlo]
+    P, ppk = _projector(pp + near)
     r = _rng(sid)
     contours = "".join(
         f'<ellipse class="cont" cx="{r.uniform(80, 1000):.0f}" cy="{r.uniform(450, 1350):.0f}" '
         f'rx="{r.uniform(90, 260):.0f}" ry="{r.uniform(50, 160):.0f}" transform="rotate({r.uniform(-40, 40):.0f})"/>'
         for _ in range(16))
-    svg = [
-        f'<g class="terrain">{contours}</g>',
-        f'<path class="dr river" pathLength="1" d="{_path(AVON)}"/>',
-        f'<path class="dr river core" pathLength="1" d="{_path(AVON)}"/>',
-        f'<path class="dr avenue" pathLength="1" d="{_path(AVENUE)}"/>',
-        f'<circle class="henge big" cx="{dw[0]:.0f}" cy="{dw[1]:.0f}" r="50"/>',
-        f'<circle class="henge" cx="{wh[0]:.0f}" cy="{wh[1]:.0f}" r="12"/>',
-        f'<circle class="henge sh" cx="{sh[0]:.0f}" cy="{sh[1]:.0f}" r="22"/>',
-        f'<path class="dr dist" pathLength="1" d="M{sh[0]:.0f} {sh[1]:.0f} Q{(sh[0] + dw[0]) / 2 - 40:.0f} {(sh[1] + dw[1]) / 2 - 120:.0f} {dw[0]:.0f} {dw[1]:.0f}"/>',
-    ]
-    mx, my = (sh[0] + dw[0]) / 2 - 20, (sh[1] + dw[1]) / 2 - 110
-    pins = [
-        (f"{sid}p1", sh, "STONEHENGE", "#8FE3FF"),
-        (f"{sid}p2", dw, "DURRINGTON WALLS", "#FFD23F"),
-    ]
-    pin_html = "".join(f'<div class="scn-pin{" r" if x > 600 else ""}" id="{i}" style="left:{x:.0f}px;top:{y:.0f}px;--c:{c}"><i></i>'
-                       f'<span>{t}</span></div>' for i, (x, y), t, c in pins)
-    small = (f'<div class="scn-small" id="{sid}s1" style="left:{_ll(51.168, -1.790)[0] - 230:.0f}px;top:{_ll(51.168, -1.790)[1]:.0f}px">RIVER AVON</div>'
-             f'<div class="scn-small" id="{sid}s2" style="left:{_ll(51.1836, -1.8150)[0] - 60:.0f}px;top:{_ll(51.1836, -1.8150)[1] - 46:.0f}px">THE AVENUE</div>'
-             f'<div class="scn-small" id="{sid}s3" style="left:{wh[0] + 18:.0f}px;top:{wh[1] + 6:.0f}px">WOODHENGE</div>')
-    layers = [_bg("land"),
+    svg = [f'<g class="terrain">{contours}</g>']
+    lab = []
+    for k, l in enumerate(lines):
+        xy = [P(*q) for q in l["pts"]]
+        cls = {"river": "river", "route": "avenue", "road": "avenue", "wall": "avenue"}.get(l.get("kind", "route"), "avenue")
+        if cls == "river":
+            svg.append(f'<path class="dr river" pathLength="1" d="{_curve(xy)}"/>')
+            svg.append(f'<path class="dr river core" pathLength="1" d="{_curve(xy)}"/>')
+        else:
+            svg.append(f'<path class="dr avenue" pathLength="1" d="{_curve(xy)}"/>')
+        if l.get("label"):
+            mx, my = xy[len(xy) * 2 // 3]
+            lx = mx - 250 if mx > 700 else mx + 20
+            lab.append(f'<div class="scn-small" id="{sid}s{k}" style="left:{max(40, min(820, lx)):.0f}px;top:{my - 46:.0f}px">{html.escape(l["label"])}</div>')
+    pin_html = []
+    for k, p in enumerate(pins):
+        x, y = P(p["lat"], p["lon"])
+        c = p.get("color", COLORS[k % len(COLORS)])
+        if p.get("ring"):
+            svg.append(f'<circle class="henge h{k}" cx="{x:.0f}" cy="{y:.0f}" r="{p["ring"]}" style="stroke:{c};fill:{c}22"/>')
+        if p.get("small"):
+            lab.append(f'<div class="scn-small" id="{sid}q{k}" style="left:{x + 18:.0f}px;top:{y + 6:.0f}px">{html.escape(p["name"])}</div>')
+        else:
+            pin_html.append(f'<div class="scn-pin{" r" if x > 640 else (" l" if x < 440 else "")}" id="{sid}p{k}" style="left:{x:.0f}px;top:{y:.0f}px;--c:{c}"><i></i>'
+                            f'<span>{html.escape(p["name"])}</span></div>')
+    big = [p for p in pins if not p.get("small")]
+    km_html = ""
+    if len(big) >= 2:
+        (x0, y0), (x1, y1) = P(big[0]["lat"], big[0]["lon"]), P(big[1]["lat"], big[1]["lon"])
+        dist = it.get("distance") or _fmt_km(_km((big[0]["lat"], big[0]["lon"]), (big[1]["lat"], big[1]["lon"])))
+        svg.append(f'<path class="dr dist" pathLength="1" d="M{x0:.0f} {y0:.0f} Q{(x0 + x1) / 2 - 40:.0f} {(y0 + y1) / 2 - 120:.0f} {x1:.0f} {y1:.0f}"/>')
+        mx, my = (x0 + x1) / 2 - 20, (y0 + y1) / 2 - 110
+        km_html = f'<div class="scn-km" id="{sid}km" style="left:{max(40, mx - 60):.0f}px;top:{my - 50:.0f}px">{html.escape(dist)}</div>'
+    bar_km = _nice(220 / ppk)
+    layers = [_bg(it.get("style", "land")),
               f'<div class="scn-map" id="{sid}mp"><svg width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(svg)}</svg>'
-              f'{pin_html}{small}<div class="scn-km" id="{sid}km" style="left:{mx - 60:.0f}px;top:{my - 50:.0f}px">≈ 3 KM</div></div>',
-              f'<div class="scn-scale" style="left:80px;top:1270px"><i style="width:205px"></i><span>1 KM</span></div>',
+              f'{"".join(pin_html)}{"".join(lab)}{km_html}</div>',
+              f'<div class="scn-scale" style="left:80px;top:1270px"><i style="width:{bar_km * ppk:.0f}px"></i><span>{_fmt_bar(bar_km)}</span></div>',
               f'<div class="scn-compass" style="left:80px;top:440px"><i></i><span>N</span></div>',
               f'<div class="scn-note" style="top:1300px;left:auto;right:80px">SCHEMATIC MAP</div>']
-    t_pin2 = at(it.get("place_at", ""), s0 + d * 0.35) - 0.2
     M = f"#{sid}mp"
+    t_pin2 = at(it.get("place_at", ""), s0 + d * 0.35) - 0.2
     js = [
         f'tl.fromTo("{M}",{{scale:1.35,x:120,y:-60}},{{scale:1,x:0,y:0,duration:{max(1.4, d * 0.55):.3f},ease:"power3.inOut"}},{s0:.3f});',
         f'tl.fromTo("{M}",{{rotation:0}},{{rotation:-2,duration:{d:.3f},ease:"none"}},{s0:.3f});',
         f'tl.fromTo("{M} .terrain",{{opacity:0}},{{opacity:1,duration:0.6}},{s0:.3f});',
         f'tl.fromTo("{M} .river",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:1.2,ease:"power2.inOut"}},{s0 + 0.1:.3f});',
-        f'tl.fromTo("#{sid}p1",{{opacity:0,y:-40}},{{opacity:1,y:0,duration:0.45,ease:"bounce.out"}},{s0 + 0.3:.3f});',
-        f'tl.fromTo("{M} .sh",{{opacity:0,scale:0,transformOrigin:"50% 50%"}},{{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"}},{s0 + 0.35:.3f});',
-        f'tl.fromTo("{M} .avenue",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:1.0,ease:"power2.out"}},{s0 + 0.6:.3f});',
-        f'tl.fromTo("#{sid}s1, #{sid}s2",{{opacity:0}},{{opacity:1,duration:0.4,stagger:0.25}},{s0 + 0.9:.3f});',
-        f'tl.fromTo("{M} .dist",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.7,ease:"power2.inOut"}},{t_pin2 - 0.4:.3f});',
-        f'tl.fromTo("#{sid}p2",{{opacity:0,y:-40}},{{opacity:1,y:0,duration:0.45,ease:"bounce.out"}},{t_pin2:.3f});',
-        f'tl.fromTo("{M} .big, {M} .henge:not(.sh):not(.big)",{{opacity:0,scale:0,transformOrigin:"50% 50%"}},{{opacity:1,scale:1,duration:0.4,stagger:0.15,ease:"back.out(2)"}},{t_pin2 + 0.05:.3f});',
-        f'tl.fromTo("#{sid}s3",{{opacity:0}},{{opacity:1,duration:0.3}},{t_pin2 + 0.4:.3f});',
-        f'tl.fromTo("#{sid}km",{{opacity:0,scale:1.6}},{{opacity:1,scale:1,duration:0.3,ease:"power4.in"}},{t_pin2 + 0.3:.3f});',
-        f'tl.fromTo("#{sid}p2 i",{{boxShadow:"0 0 0 0 rgba(255,210,63,.8)"}},{{boxShadow:"0 0 0 40px rgba(255,210,63,0)",duration:1.0,repeat:1,ease:"power2.out"}},{t_pin2 + 0.4:.3f});',
+        f'tl.fromTo("{M} .avenue",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:1.0,stagger:0.2,ease:"power2.out"}},{s0 + 0.6:.3f});',
+        f'tl.fromTo("{M} .scn-small",{{opacity:0}},{{opacity:1,duration:0.4,stagger:0.2}},{s0 + 0.9:.3f});',
     ]
+    for k, p in enumerate(pins):
+        tk = at(p["at"], s0) - 0.2 if p.get("at") else (s0 + 0.3 if k == 0 else t_pin2 + 0.15 * (k - 1))
+        if not p.get("small"):
+            js.append(f'tl.fromTo("#{sid}p{k}",{{opacity:0,y:-40}},{{opacity:1,y:0,duration:0.45,ease:"bounce.out"}},{tk:.3f});')
+        if p.get("ring"):
+            js.append(f'tl.fromTo("{M} .h{k}",{{opacity:0,scale:0,transformOrigin:"50% 50%"}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(2)"}},{tk + 0.05:.3f});')
+    if km_html:
+        js += [f'tl.fromTo("{M} .dist",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.7,ease:"power2.inOut"}},{t_pin2 - 0.4:.3f});',
+               f'tl.fromTo("#{sid}km",{{opacity:0,scale:1.6}},{{opacity:1,scale:1,duration:0.3,ease:"power4.in"}},{t_pin2 + 0.3:.3f});']
+    if len(big) >= 2:
+        js.append(f'tl.fromTo("#{sid}p1 i",{{boxShadow:"0 0 0 0 rgba(255,210,63,.8)"}},{{boxShadow:"0 0 0 40px rgba(255,210,63,0)",duration:1.0,repeat:1,ease:"power2.out"}},{t_pin2 + 0.4:.3f});')
     return layers, js
 
 
+def _nice(x):
+    for v in (0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000):
+        if v >= x * 0.7:
+            return v
+    return 1000
+
+
+def _fmt_bar(km):
+    return f"{int(km * 1000)} M" if km < 1 else f"{km:g} KM"
+
+
+def _fmt_km(km):
+    if km < 1:
+        return f"≈ {int(round(km * 1000, -1))} M"
+    return f"≈ {km:.0f} KM" if km >= 10 or abs(km - round(km)) < 0.25 else f"≈ {km:.1f} KM"
+
+
 # ---------- 3. Bones: a field of bone icons that fills up, then turns pig-pink ----------
+def count_field(sid, s0, d, at, it):
+    """"How many": hundreds of icons pour in over a (dimmed) photo while a counter runs to the
+    narrated amount; on `highlight_at` a share of them recolours and a stamp lands.
+    Keys: icon: bone|coin|person|lamp|brick|pot, count, plus ("+" or ""), label,
+    highlight_at, highlight_label, highlight_color, share (0-1). Only numbers from the claim ledger."""
+    return bone_count(sid, s0, d, at, it)
+
+
 def bone_count(sid, s0, d, at, it):
     """Overlay for the (illustrative) bones photo: hundreds of bones drop in, a counter runs to
-    the narrated amount, then most of them turn pink on "pigs"."""
+    the narrated amount, then most of them turn pink on "pigs". (count_field is the general form.)"""
+    shape, fill, vb = ICONS[it.get("icon", "bone")]
+    share = float(it.get("share", 0.8))
+    hcol = it.get("highlight_color", "#FF9DB4")
     r = _rng(sid)
     cols, rows = 11, 10
     icons = []
@@ -210,9 +296,10 @@ def bone_count(sid, s0, d, at, it):
         y = 660 + rw * 58 + r.uniform(-10, 10)
         if x > 1020:
             continue
-        pig = r.random() < 0.8
+        pig = r.random() < share
         icons.append(f'<svg class="bn{" pg" if pig else ""}" style="left:{x - 40:.0f}px;top:{y - 20:.0f}px" '
-                     f'viewBox="-46 -24 92 48"><g transform="rotate({r.uniform(-50, 50):.0f})">{BONE}</g></svg>')
+                     f'viewBox="{vb}"><g transform="rotate({r.uniform(-50, 50) if it.get("icon", "bone") == "bone" else r.uniform(-12, 12):.0f})" '
+                     f'style="fill:{fill}">{shape}</g></svg>')
     order = list(range(len(icons)))
     r.shuffle(order)
     label = it.get("label", "BONES")
@@ -222,8 +309,10 @@ def bone_count(sid, s0, d, at, it):
               f'<div class="scn-bones" id="{sid}bf">{"".join(icons)}</div>',
               f'<div class="scn-count" id="{sid}ct"><b id="{sid}n">0</b><em id="{sid}pl">{html.escape(plus)}</em>'
               f'<span>{html.escape(label)}</span></div>',
-              f'<div class="scn-pill" id="{sid}pig">{html.escape(it.get("pig_label", "MOSTLY PIG"))}</div>']
-    t_pig = at(it.get("pig_at", "PIGS"), s0 + d * 0.6) - 0.1
+              (f'<div class="scn-pill" id="{sid}pig" style="background:{hcol}">{html.escape(it.get("highlight_label", it.get("pig_label", "MOSTLY PIG")))}</div>'
+               if it.get("highlight_at", it.get("pig_at", "PIGS" if it.get("icon", "bone") == "bone" else None)) else "")]
+    hl = it.get("highlight_at", it.get("pig_at", "PIGS" if it.get("icon", "bone") == "bone" else None))
+    t_pig = at(hl, s0 + d * 0.6) - 0.1 if hl else s0 + d + 5
     t_end = min(t_pig - 0.2, s0 + d * 0.55)
     B = f"#{sid}bf"
     js = [
@@ -235,7 +324,7 @@ def bone_count(sid, s0, d, at, it):
         f'onUpdate:()=>{{el.textContent=Math.round(o.v/10)*10>=1000?(Math.round(o.v/100)*100).toLocaleString("en-US"):Math.round(o.v)}}}},{s0 + 0.2:.3f});}})();',
         f'tl.fromTo("#{sid}pl",{{opacity:0,scale:2.5}},{{opacity:1,scale:1,duration:0.25,ease:"power4.in"}},{t_end:.3f});',
         f'tl.to("#{sid}ct",{{keyframes:{{scale:[1,1.08,1]}},duration:0.35,ease:"power2.out"}},{t_end + 0.2:.3f});',
-        f'tl.to("{B} .pg path",{{fill:"#FF9DB4",duration:0.3,stagger:{{each:0.006,from:"random"}},ease:"power1.out"}},{t_pig:.3f});',
+        f'tl.to("{B} .pg g",{{fill:"{hcol}",duration:0.3,stagger:{{each:0.006,from:"random"}},ease:"power1.out"}},{t_pig:.3f});',
         f'tl.to("{B} .bn:not(.pg)",{{opacity:0.35,duration:0.4}},{t_pig:.3f});',
         f'tl.fromTo("#{sid}pig",{{opacity:0,scale:2.2,rotation:-6}},{{opacity:1,scale:1,rotation:-6,duration:0.25,ease:"power4.in"}},{t_pig + 0.3:.3f});',
     ]
@@ -254,9 +343,16 @@ def _arc(cx, cy, r, a0, a1):
 
 
 def year_ring(sid, s0, d, at, it):
+    """A span inside the year on a 12-month dial. Keys: from_month / to_month (months from 1 Jan,
+    e.g. 2.66 = 21 March, 11.66 = 21 December), from_label/from_sub, to_label/to_sub,
+    unit (MONTHS), count (default: the span in whole months), icon: pig|lamp|dot,
+    born_at / end_at (words). Defaults: spring equinox -> winter solstice, a pig."""
     cx, cy, R = 540, 840, 300
-    start = 30 * (2 + 20 / 31)        # ~21 March (spring equinox), degrees from 1 Jan at the top
-    end = 30 * (11 + 20 / 31)         # ~21 December (winter solstice)
+    fm, tm_ = float(it.get("from_month", 2 + 20 / 31)), float(it.get("to_month", 11 + 20 / 31))
+    if tm_ <= fm:
+        tm_ += 12
+    start, end = 30 * fm, 30 * tm_
+    count = int(it.get("count", round(tm_ - fm)))
     seasons = [(60, 150, "#6EE7A8"), (150, 240, "#FFD23F"), (240, 330, "#FF8A1F"), (330, 420, "#9FD8FF")]   # MAM JJA SON DJF
     svg = [f'<circle class="yr-base" cx="{cx}" cy="{cy}" r="{R}"/>']
     for a0, a1, c in seasons:
@@ -275,12 +371,15 @@ def year_ring(sid, s0, d, at, it):
     layers = [_bg("night"), f'<div class="scn-stars">{_stars(sid, 50)}</div>',
               f'<div class="yr" id="{sid}yr"><svg width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(svg)}</svg>{labels}',
               f'<div class="yr-dot born" id="{sid}b" style="left:{bx - 16:.0f}px;top:{by - 16:.0f}px"></div>',
-              f'<div class="yr-tag" id="{sid}bt" style="left:{bx + 34:.0f}px;top:{by - 30:.0f}px">BORN<small>SPRING</small></div>',
+              f'<div class="yr-tag" id="{sid}bt" style="left:340px;top:{cy - 255}px;width:400px;text-align:center">'
+              f'{html.escape(it.get("from_label", "BORN"))}<small>{html.escape(it.get("from_sub", "SPRING"))}</small></div>',
               f'<div class="yr-dot end" id="{sid}e" style="left:{ex - 22:.0f}px;top:{ey - 22:.0f}px"></div>',
-              f'<div class="yr-tag cold" id="{sid}et" style="left:340px;top:{cy + 120}px;width:400px;text-align:center">MIDWINTER<small>WINTER SOLSTICE</small></div>',
+              f'<div class="yr-tag cold" id="{sid}et" style="left:340px;top:{cy + 120}px;width:400px;text-align:center">'
+              f'{html.escape(it.get("to_label", "MIDWINTER"))}<small>{html.escape(it.get("to_sub", "WINTER SOLSTICE"))}</small></div>',
               f'<div class="yr-rider" id="{sid}rd" style="transform-origin:{cx}px {cy}px"><svg class="yr-pig" '
-              f'style="left:{cx - 46:.0f}px;top:{cy - R + 26:.0f}px" viewBox="-70 -50 140 100">{PIG}</svg></div></div>',
-              f'<div class="yr-centre" id="{sid}c"><b id="{sid}n">0</b><span>MONTHS</span></div>',
+              f'style="left:{cx - 46:.0f}px;top:{cy - R - 33:.0f}px" viewBox="{"-70 -50 140 100" if it.get("icon", "pig") == "pig" else "-34 -30 68 52"}">'
+              f'{PIG if it.get("icon", "pig") == "pig" else (LAMP if it.get("icon") == "lamp" else "<circle r=\"16\" fill=\"#FFD23F\"/>")}</svg></div></div>',
+              f'<div class="yr-centre" id="{sid}c"><b id="{sid}n">0</b><span>{html.escape(it.get("unit", "MONTHS"))}</span></div>',
               f'<div class="yr-snow" id="{sid}sn">' + "".join(
                   f'<i style="left:{x}px;animation-delay:0s"></i>' for x in range(60, 1040, 70)) + '</div>']
     t0 = at(it.get("born_at", "BORN"), s0 + 0.3)
@@ -298,7 +397,7 @@ def year_ring(sid, s0, d, at, it):
         f'tl.fromTo("#{sid}pg",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:{run:.3f},ease:"power1.inOut"}},{t0 + 0.2:.3f});',
         f'tl.to("#{sid}rd",{{rotation:{end:.2f},duration:{run:.3f},ease:"power1.inOut"}},{t0 + 0.2:.3f});',
         f'(function(){{const o={{v:0}};const el=document.getElementById("{sid}n");'
-        f'tl.to(o,{{v:9,duration:{run:.3f},ease:"power1.inOut",onUpdate:()=>{{el.textContent=Math.floor(o.v+0.02)}}}},{t0 + 0.2:.3f});}})();',
+        f'tl.to(o,{{v:{count},duration:{run:.3f},ease:"power1.inOut",onUpdate:()=>{{el.textContent=Math.floor(o.v+0.02)}}}},{t0 + 0.2:.3f});}})();',
         f'tl.fromTo("#{sid}c",{{opacity:0,scale:0.6}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(2)"}},{t0:.3f});',
         f'tl.fromTo("#{sid}e",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:0.45,ease:"back.out(3)"}},{t0 + 0.2 + run - 0.1:.3f});',
         f'tl.fromTo("#{sid}et",{{opacity:0,scale:1.5}},{{opacity:1,scale:1,duration:0.3,ease:"power4.in"}},{t0 + 0.2 + run:.3f});',
@@ -323,5 +422,5 @@ def firelight(sid, s0, d, at, it):
     return layers, js
 
 
-SCENES = {"solstice_plan": solstice_plan, "site_map": site_map, "bone_count": bone_count,
+SCENES = {"solstice_plan": solstice_plan, "site_map": site_map, "bone_count": bone_count, "count_field": count_field,
           "year_ring": year_ring, "firelight": firelight}
