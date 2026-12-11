@@ -275,3 +275,8 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
   box-shadow: 0 18px 50px rgba(0,0,0,.6), 0 0 0 3px rgba(0,0,0,.4); opacity: 0;
   filter: contrast(1.08) saturate(1.12); }
 .loopend { position: absolute; inset: 0; overflow: hidden; z-index: 40; opacity: 0; }
+
+/* v2 sentence captions (docs/19 #7): one sentence, small, static */
+.cap.sent { top: 1380px; left: 90px; right: 90px; font: 700 60px/1.22 "Montserrat"; text-transform: none;
+  -webkit-text-stroke: 0; text-shadow: 0 3px 0 rgba(0,0,0,.85), 0 0 18px rgba(0,0,0,.75), 0 6px 22px rgba(0,0,0,.6); }
+.cap.sent .subj { color: var(--subject); }

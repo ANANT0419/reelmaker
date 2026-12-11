@@ -42,9 +42,9 @@ or keyframed, 60 fps (CLAUDE.md render rules).
 | 4 | **Transitions + SFX from one plan**: dip / whip left / zoom-through / whip right in turn (photo layer only, blurred, scaled so no edge shows; text stays put). `score.py` reads the same plan: whoosh on whips, soft swish on re-frames, pop on callouts. Hits become an eased punch-in instead of a shake. | medium | done | **built** |
 | 5 | **Loop ending**: the last 0.45 s fades to the hook's first framing, so a replay is seamless (all 4 of theirs do this). | medium | done | **built** (`loop: false` to switch off) |
 | 6 | **Comparison cards**: blueprint card, big yellow count-up, two shapes to scale (tower vs Qutub Minar vs a person; temple footprint vs a football pitch), a filling gauge. New pieces in `pieces.py`. | high | medium | next |
-| 7 | **Sentence captions** (one line, small, static) instead of 2-3-word pops. Calmer, which suits a relaxed narrator, and it frees the screen for the visuals. | medium | low | **NEEDS OWNER** (style change) |
+| 7 | **Sentence captions** (one line, small, static) instead of 2-3-word pops. Calmer, which suits a relaxed narrator, and it frees the screen for the visuals. | medium | low | **built**, owner OK Dec 11 (`captions: words` keeps the old pops) |
 | 8 | **Prop hooks**: a cut-out object on the photo or map that is "wrong on purpose" and gets swept away by the real subject ("not this chili"). Needs per-episode ideas + a cut-out (rembg, free, CPU). | high | medium | idea; the batch chats write them into scripts |
-| 9 | **Music with a pulse**: a soft plucked layer over the pad, dropping out for a beat before the payoff. | medium | low | **NEEDS OWNER** (owner wants relaxed) |
+| 9 | **Music with a pulse**: a soft plucked layer over the pad, dropping out for a beat before the payoff. | medium | low | **built**, owner OK Dec 11 (96 BPM pluck on the pad's chords, -27 dB, drops one beat before booms and the closing question; `music: pad` switches it off) |
 | 10 | **Map as a base layer** for "where" beats: highlight the region, fly between places with one eased move (we already have `map_zoom` tiles). | medium | medium | next, with the maps code |
 | 11 | **Line draw-ons** on photos and maps (pilgrim route, sun line at the solstice, river course). | medium | low | next |
 | 12 | Peg-doll character acting out history | low for us | medium | skip (their brand, too jokey for our narrator) |
@@ -74,7 +74,7 @@ the gap under the pillar) and **0047 Stonehenge** (automatic focus only, no hand
 of both are on the `previews` branch. Videos land on the owner's Mac as `~/Desktop/reelmaker/0053-lepakshi-editv2.mp4`
 and `0047-stonehenge-editv2.mp4`, and as the run's artifact.
 
-## Merging (**NEEDS OWNER**)
+## Merging (owner OK Dec 11)
 `edit: v2` becomes the default for every new build once merged; `edit: v1` in an episode keeps the old look.
 Masters already made are not re-rendered (their fingerprint is the episode's video fields), so ready reels post
 as they are.

@@ -75,6 +75,37 @@ def pad(total: float) -> np.ndarray:
     return out
 
 
+CHORDS = [[50, 57, 60, 64, 65], [46, 53, 57, 60, 62], [41, 53, 57, 60, 67], [40, 52, 55, 60, 64]]   # pad's chords
+SEG = 7.5
+
+
+def pulse(total: float, drops: list[float], bpm: float = 96) -> np.ndarray:
+    """Soft plucked arpeggio on the pad's chord tones (owner OK Dec 11, docs/19 #9): gives the bed a
+    pulse like the LENSGRAPHER reels, and drops out for one beat before each payoff in `drops`."""
+    n = int(total * SR)
+    out = np.zeros(n)
+    step = 60 / bpm / 2                                   # eighth notes
+    nt = np.arange(int(0.9 * SR)) / SR
+    pattern = [0, 2, 1, 3, 2, 4, 1, 3]
+    k = 0
+    tm = 0.6
+    while tm < total - 0.4:
+        if not any(d - 60 / bpm - 0.05 < tm < d for d in drops):
+            ch = CHORDS[int(tm / SEG) % len(CHORDS)]
+            m = ch[pattern[k % 8] % len(ch)] + 12
+            f = hz(m)
+            accent = 1.0 if k % 4 == 0 else (0.75 if k % 2 == 0 else 0.55)
+            tone = (np.sin(2 * np.pi * f * nt) + 0.4 * np.sin(4 * np.pi * f * nt) * np.exp(-nt * 10)
+                    + 0.15 * np.sin(6 * np.pi * f * nt) * np.exp(-nt * 18))
+            env = (1 - np.exp(-nt * 400)) * np.exp(-nt * 7)
+            i = int(tm * SR)
+            j = min(n, i + len(nt))
+            out[i:j] += (tone * env)[: j - i] * accent
+        tm += step
+        k += 1
+    return lowpass(out / max(1e-9, np.max(np.abs(out))), 3500)
+
+
 def boom(dur: float = 2.2) -> np.ndarray:
     n = int(dur * SR)
     t = np.arange(n) / SR
@@ -157,6 +188,20 @@ def main(path: Path) -> None:
             env = env * (1 + 1.4 * np.exp(-((t - (c + 0.6)) / 1.1) ** 2))
     env *= np.clip((total - t) / 1.4, 0, 1) * 0.85 + 0.15 * (t > total - 1.4)
     music *= env
+    from reelmaker import edit as _edit
+    if _edit.enabled(ep) and ep.get("music", "pulse") == "pulse":
+        drops = [s["start"] for s in tl["shots"]
+                 if "boom" in next(x for x in ep["shots"] if x["id"] == s["id"]).get("sfx", [])]
+        drops.append(tl["shots"][-1]["start"])            # the closing question
+        for s in tl["shots"]:
+            yml = next(x for x in ep["shots"] if x["id"] == s["id"])
+            for h in yml.get("hits", []):
+                if h.get("fx") == "boom":
+                    key = re.sub(r"[^A-Za-z0-9']", "", h["at"]).upper()
+                    ht = next((w["s"] for w in s["words"] if re.sub(r"[^A-Za-z0-9']", "", w["w"]).upper() == key), None)
+                    if ht is not None:
+                        drops.append(ht)
+        music = music + pulse(total, drops) * 10 ** (-27 / 20) * np.clip(t / 0.8, 0, 1) * np.clip((total - t) / 1.0, 0, 1)
 
     sfx = np.zeros(n)
     for s in tl["shots"]:

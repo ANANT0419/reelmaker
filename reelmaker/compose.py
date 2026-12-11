@@ -86,6 +86,25 @@ def caption_pages(words: list[dict]) -> list[list[dict]]:
     return pages
 
 
+def sentence_pages(words: list[dict], max_words: int = 10) -> list[list[dict]]:
+    """One sentence per page; a long sentence splits at the comma nearest its middle (else the middle)."""
+    def split(seg):
+        if len(seg) <= max_words:
+            return [seg]
+        commas = [k + 1 for k, w in enumerate(seg[:-1]) if w["w"][-1:] in ",;:" and 3 <= k + 1 <= len(seg) - 3]
+        cut = min(commas, key=lambda k: abs(k - len(seg) / 2)) if commas else len(seg) // 2
+        return split(seg[:cut]) + split(seg[cut:])
+    pages, cur = [], []
+    for w in words:
+        cur.append(w)
+        if w["w"][-1:] in ".?!":
+            pages += split(cur)
+            cur = []
+    if cur:
+        pages += split(cur)
+    return pages
+
+
 def word_time(shot: dict, target: str, default: float) -> float:
     for w in shot["words"]:
         if norm(w["w"]) == target:
@@ -505,11 +524,24 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
         clips.append(clip(s0, d, 0, f'<div class="stage" id="{sid}stage">' + "".join(layers) + '</div>', cls="shot", style=f"z-index:{i + 1}"))
 
     subj_words = SUBJECT_WORDS | {w.upper() for w in ep.get("subject_words", [])}
-    # --- captions: 1-3 words per page, active word coloured ---
+    # --- captions ---
     cap_html = []
+    sentence_caps = v2 and ep.get("captions", "sentence") == "sentence"
+    pager = sentence_pages if sentence_caps else caption_pages
     allpages = [(i, p, page) for i, sh in enumerate(ep["shots"])
-                for p, page in enumerate(caption_pages(times[sh["id"]]["words"]))]
-    for n, (i, p, page) in enumerate(allpages):
+                for p, page in enumerate(pager(times[sh["id"]]["words"]))]
+    for n, (i, p, page) in enumerate(allpages if sentence_caps else []):
+        # v2 (owner OK Dec 11, docs/19 #7): one sentence, small, sentence case, static; subject words tinted
+        ps = page[0]["s"] - 0.08
+        pe = page[-1]["e"] + 0.25
+        if n + 1 < len(allpages):
+            pe = min(pe, allpages[n + 1][2][0]["s"] - 0.1)
+        spans = " ".join(f'<span class="{"subj" if norm(w["w"]) in subj_words else ""}">{html.escape(w["w"].lstrip("-"))}</span>'
+                         for w in page)
+        cid = f"c{i}_{p}"
+        cap_html.append(clip(ps, max(0.3, pe - ps), 2, f'<div class="cap sent" id="{cid}">{spans}</div>', cls="capclip"))
+        js.append(f'tl.fromTo("#{cid}",{{opacity:0,y:10}},{{opacity:1,y:0,duration:0.16,ease:"power2.out"}},{ps:.3f});')
+    for n, (i, p, page) in enumerate([] if sentence_caps else allpages):
         sh = ep["shots"][i]
         if True:
             ps = page[0]["s"] - 0.05
