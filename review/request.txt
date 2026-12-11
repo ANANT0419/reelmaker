@@ -1,4 +1,3 @@
 # test
-# Editing v2 samples (docs/19-editing.md). Test build: no masters, no previews, nothing copied to main.
-0053-lepakshi-editv2
+# Visual-per-sentence example (docs/19). Scout first: bones + pigjaw candidates.
 0047-stonehenge-editv2

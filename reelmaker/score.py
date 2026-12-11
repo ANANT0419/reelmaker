@@ -189,7 +189,7 @@ def main(path: Path) -> None:
     env *= np.clip((total - t) / 1.4, 0, 1) * 0.85 + 0.15 * (t > total - 1.4)
     music *= env
     from reelmaker import edit as _edit
-    if _edit.enabled(ep) and ep.get("music", "pulse") == "pulse":
+    if ep.get("music", "pulse") == "pulse":                     # owner OK Dec 11
         drops = [s["start"] for s in tl["shots"]
                  if "boom" in next(x for x in ep["shots"] if x["id"] == s["id"]).get("sfx", [])]
         drops.append(tl["shots"][-1]["start"])            # the closing question

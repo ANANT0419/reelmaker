@@ -20,6 +20,8 @@ photos_wanted:
   summer: {q: "Stonehenge summer solstice sunrise", need: "a summer-solstice sunrise crowd at Stonehenge"}
   durrington: {q: "Durrington Walls", need: "Durrington Walls henge (or its excavation)"}
   pig: {q: "domestic pig Sus scrofa domesticus", need: "a photo of a domestic pig (a real animal, not art)"}
+  bones: {q: "Neolithic animal bones", need: "ILLUSTRATIVE: a close, dramatic photo of excavated prehistoric animal bones and teeth (any site), lots of bones, high resolution"}
+  pigjaw: {q: "pig jaw archaeological find", need: "ILLUSTRATIVE: an archaeological pig jaw or pig bone find, museum or excavation photo, sharp detail"}
 
 photos:
   sunset: "unsplash:eAQ55UFJHJ0"

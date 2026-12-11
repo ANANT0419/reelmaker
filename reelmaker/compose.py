@@ -526,7 +526,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
     subj_words = SUBJECT_WORDS | {w.upper() for w in ep.get("subject_words", [])}
     # --- captions ---
     cap_html = []
-    sentence_caps = v2 and ep.get("captions", "sentence") == "sentence"
+    sentence_caps = ep.get("captions", "sentence") == "sentence"   # owner OK Dec 11
     pager = sentence_pages if sentence_caps else caption_pages
     allpages = [(i, p, page) for i, sh in enumerate(ep["shots"])
                 for p, page in enumerate(pager(times[sh["id"]]["words"]))]

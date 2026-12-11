@@ -17,7 +17,7 @@ motivated by a word. With few photos we get there by *directing the eye inside t
 
 Everything is transforms or opacity, eased or keyframed (CLAUDE.md render rules).
 The same plan gives score.py its sound cues, so picture and SFX stay in sync.
-Opt out per episode with `edit: v1`.
+Opt in per episode with `camera: v2` (the owner preferred the old camera, Dec 11).
 """
 from __future__ import annotations
 
@@ -36,7 +36,9 @@ def norm(w: str) -> str:
 
 
 def enabled(ep: dict) -> bool:
-    return str(ep.get("edit", "v2")) != "v1"
+    """The re-framing camera (v2) is opt-in: the owner preferred the old camera (Dec 11).
+    Sentence captions and the music pulse are on by default and don't depend on this."""
+    return str(ep.get("camera", "v1")) == "v2"
 
 
 def word_at(words: list[dict], key, default: float) -> float:
