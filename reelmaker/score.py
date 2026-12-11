@@ -122,6 +122,13 @@ def chisel(taps: int = 3, gap: float = 0.17) -> np.ndarray:
     return out
 
 
+def pop(dur: float = 0.14) -> np.ndarray:
+    """Soft UI pop for callouts and insets: a quick pitch drop with a little body."""
+    t = np.arange(int(dur * SR)) / SR
+    f = 900 * np.exp(-t * 30) + 260
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 34) * 0.9
+
+
 def place(track: np.ndarray, clip: np.ndarray, at: float, gain_db: float) -> None:
     i = max(0, int(at * SR))
     j = min(len(track), i + len(clip))
@@ -170,9 +177,23 @@ def main(path: Path) -> None:
             gen, gain = {"tick": (tick, -22), "thud": (thud, -12), "chisel": (chisel, -20),
                          "boom": (boom, -11), "whoosh": (lambda: whoosh(0.7), -22)}[h["fx"]]
             place(sfx, gen(), ht - 0.03, gain)
-    # soft whoosh on every cut keeps the micro-rhythm
-    for s in tl["shots"][1:]:
-        place(sfx, whoosh(0.6), s["start"] - 0.25, -31)
+    from reelmaker import edit
+    if edit.enabled(ep):          # edit plan v2: sound follows the camera (same plan as compose.py)
+        for at, kind in edit.plan(ep, tl)["sfx"]:
+            if kind == "whip":
+                place(sfx, whoosh(0.5), at, -25)
+            elif kind == "swish":
+                place(sfx, whoosh(0.4), at, -32)
+            elif kind == "pop":
+                place(sfx, pop(), at + 0.35, -21)
+        cut_gain = -31
+        for s in tl["shots"][1:]:
+            if edit.plan(ep, tl)["shots"][s["id"]]["transition"] == "dip":
+                place(sfx, whoosh(0.6), s["start"] - 0.25, cut_gain)
+    else:
+        # soft whoosh on every cut keeps the micro-rhythm
+        for s in tl["shots"][1:]:
+            place(sfx, whoosh(0.6), s["start"] - 0.25, -31)
 
     mix = voice + music + sfx
     stereo = np.stack([mix, mix], axis=1)

@@ -260,3 +260,18 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .inv { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 12; }
 .inv .earth2 { fill: #2e241b; }
 .inv .tpl { fill: #d9b783; stroke: #6b5338; stroke-width: 4; filter: drop-shadow(0 0 24px rgba(255,210,63,.45)); }
+
+/* edit plan v2 (reelmaker/edit.py): callouts, magnifier inset, loop end */
+.callout, .inset { position: absolute; inset: 0; z-index: 18; pointer-events: none; }
+.callout .cring, .inset .cring { position: absolute; width: 170px; height: 170px; border-radius: 50%;
+  border: 6px solid #fff; box-shadow: 0 0 0 3px rgba(0,0,0,.35), 0 0 24px rgba(0,0,0,.5); opacity: 0; }
+.callout .cring.r2 { border-color: var(--emph); box-shadow: none; }
+.callout svg { position: absolute; inset: 0; overflow: visible; }
+.callout .carr { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1; stroke-dashoffset: 1; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+.clabel { position: absolute; font-family: "Montserrat"; font-weight: 800; font-style: italic; font-size: 54px;
+  color: #fff; text-shadow: 0 3px 0 #000, 0 0 16px rgba(0,0,0,.7); white-space: nowrap; opacity: 0; }
+.inset .lens { position: absolute; border-radius: 50%; border: 8px solid #fff; background-repeat: no-repeat;
+  box-shadow: 0 18px 50px rgba(0,0,0,.6), 0 0 0 3px rgba(0,0,0,.4); opacity: 0;
+  filter: contrast(1.08) saturate(1.12); }
+.loopend { position: absolute; inset: 0; overflow: hidden; z-index: 40; opacity: 0; }

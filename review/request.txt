@@ -1,3 +1,4 @@
-# episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# test
+# Editing v2 samples (docs/19-editing.md). Test build: no masters, no previews, nothing copied to main.
+0053-lepakshi-editv2
+0047-stonehenge-editv2
