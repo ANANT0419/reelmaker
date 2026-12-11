@@ -1,7 +1,7 @@
 # Episode 0045: the Bhagavad Gita (1785) was the first work translated directly from Sanskrit into English (trend special: Gita Jayanti / Vaikuntha Ekadashi, 4/4)
 id: "0045"
 slug: gita-1785
-status: draft
+status: ready
 special: true   # trend special (docs/16-trends.md): Gita Jayanti, Dec 20
 special_at: "2026-12-18T10:30:00Z"   # 16:00 IST Dec 18 (midpoint slot)
 upload_title: "The First Book Ever Translated From Sanskrit Into English"
@@ -33,7 +33,7 @@ claims:
   - {id: c2, status: fact, text: "Charles Wilkins learned Sanskrit in Benares and worked with the support of Governor-General Warren Hastings.", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
   - {id: c3, status: fact, text: "Wilkins was helped by the Benares pandit Kasinatha Bhattacharya, whom he did not credit (per historian Richard H. Davis).", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Charles_Wilkins"]}
   - {id: c4, status: fact, text: "Within two years Wilkins's translation had been translated into French and Russian (a French version appeared in 1787).", sources: ["https://rarebooksocietyofindia.org/book_archive/Wilkins_Kasinatha_Hastings_and_the_First.pdf", "https://en.wikipedia.org/wiki/Bhagavad_Gita"]}
-checks: []   # researched 2026-12-10 (trend chat). Weak spots: no free scan of the 1785 title page (hook shows a Gita manuscript); London = Herman Moll's early-18th-century map of Middlesex and London
+checks: []   # done 2026-12-11: claims sourced; every frame of the Mac build sheet checked by Claude (trend chat). Weak spots: no free scan of the 1785 title page (hook shows a Gita manuscript); London = Herman Moll's early-18th-century map of Middlesex and London
 
 shots:
   - id: hook

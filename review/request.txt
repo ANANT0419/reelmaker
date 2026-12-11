@@ -1,3 +1,2 @@
 # episodes to build on render/* branches (one per line)
-# 0045: rebuild with the photo-cache fix from main (London was still the old fountain photo)
-0045-gita-1785
+# Vaikuntha: all four (0042-0045) checked and ready
