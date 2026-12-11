@@ -1,3 +1,4 @@
-# episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# builder: github
+# test
+0053-lepakshi-hanging-pillar
+0024-khajuraho-85
