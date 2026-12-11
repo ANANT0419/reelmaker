@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T02:23:45Z",
+ "at": "2026-12-11T06:15:46Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -42,7 +42,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1576,
+   "viewCount": 1579,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -55,8 +55,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 767,
-   "likeCount": 19,
+   "viewCount": 1194,
+   "likeCount": 28,
    "commentCount": 0
   },
   {
@@ -68,7 +68,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1413,
+   "viewCount": 1414,
    "likeCount": 11,
    "commentCount": 0
   },
@@ -81,7 +81,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1,
+   "viewCount": 2,
    "likeCount": 1,
    "commentCount": 0
   },
@@ -94,8 +94,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 642,
-   "likeCount": 10,
+   "viewCount": 913,
+   "likeCount": 17,
    "commentCount": 0
   },
   {
@@ -120,7 +120,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 1028,
+   "viewCount": 1029,
    "likeCount": 12,
    "commentCount": 0
   },
@@ -147,7 +147,7 @@
    "publish_at": null,
    "duration": "PT24S",
    "viewCount": 951,
-   "likeCount": 22,
+   "likeCount": 23,
    "commentCount": 0
   },
   {
@@ -172,7 +172,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 936,
+   "viewCount": 942,
    "likeCount": 21,
    "commentCount": 0
   },
@@ -185,7 +185,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1304,
+   "viewCount": 1308,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -263,7 +263,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1005,
+   "viewCount": 1007,
    "likeCount": 17,
    "commentCount": 0
   },
@@ -276,8 +276,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 717,
-   "likeCount": 16,
+   "viewCount": 753,
+   "likeCount": 22,
    "commentCount": 0
   },
   {
@@ -298,13 +298,13 @@
    "video": "fopJki81NZ4",
    "url": "https://youtube.com/shorts/fopJki81NZ4",
    "title": "This Temple Took Nearly 2,000 Years to Build #Shorts",
-   "published": "2026-12-10T03:09:13Z",
-   "privacy": "private",
-   "publish_at": "2026-12-11T02:30:00Z",
+   "published": "2026-12-11T02:30:22Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 377,
+   "likeCount": 5,
+   "commentCount": 1
   },
   {
    "episode": "0027",
@@ -454,11 +454,11 @@
    "video": "h-eq4AubrEs",
    "url": "https://youtube.com/shorts/h-eq4AubrEs",
    "title": "The Ramayana's Final Battle Is Carved on Angkor Wat #Shorts",
-   "published": "2026-12-10T14:39:51Z",
-   "privacy": "private",
-   "publish_at": "2026-12-11T05:00:00Z",
+   "published": "2026-12-11T05:00:02Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 0,
+   "viewCount": 60,
    "likeCount": 0,
    "commentCount": 0
   },
@@ -484,9 +484,9 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 944,
-   "likeCount": 11,
-   "commentCount": 0
+   "viewCount": 972,
+   "likeCount": 13,
+   "commentCount": 1
   },
   {
    "episode": "0041",
@@ -497,8 +497,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1425,
-   "likeCount": 34,
+   "viewCount": 1677,
+   "likeCount": 43,
    "commentCount": 0
   },
   {
@@ -510,6 +510,19 @@
    "privacy": "private",
    "publish_at": "2026-12-17T05:00:00Z",
    "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0043",
+   "video": "h4yApwgbuuM",
+   "url": "https://youtube.com/shorts/h4yApwgbuuM",
+   "title": "This Temple Tower Waited Centuries to Be Finished. It Was Done in 1987 #Shorts",
+   "published": "2026-12-11T02:33:21Z",
+   "privacy": "private",
+   "publish_at": "2026-12-17T10:30:00Z",
+   "duration": "PT22S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
@@ -528,6 +541,19 @@
    "commentCount": 0
   },
   {
+   "episode": "0045",
+   "video": "sqDl1EtcAIs",
+   "url": "https://youtube.com/shorts/sqDl1EtcAIs",
+   "title": "The First Book Ever Translated From Sanskrit Into English #Shorts",
+   "published": "2026-12-11T02:43:27Z",
+   "privacy": "private",
+   "publish_at": "2026-12-18T10:30:00Z",
+   "duration": "PT25S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
    "episode": "0046",
    "video": "0M_axTznGtE",
    "url": "https://youtube.com/shorts/0M_axTznGtE",
@@ -536,6 +562,19 @@
    "privacy": "private",
    "publish_at": "2026-12-19T05:00:00Z",
    "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0047",
+   "video": "au6v1LFoQmo",
+   "url": "https://youtube.com/shorts/au6v1LFoQmo",
+   "title": "Stonehenge Was Built for Winter Too #Shorts",
+   "published": "2026-12-11T02:34:34Z",
+   "privacy": "private",
+   "publish_at": "2026-12-19T10:30:00Z",
+   "duration": "PT29S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
