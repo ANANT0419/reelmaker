@@ -1,18 +1,18 @@
 {
- "at": "2026-12-11T11:21:13Z",
+ "at": "2026-12-11T18:41:22Z",
  "state": "warn",
- "summary": "Everything runs; 9 warnings and 5 cleanup proposals to look at.",
- "score": 64,
+ "summary": "Everything runs; 11 warnings and 4 cleanup proposals to look at.",
+ "score": 56,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48772187413"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849912996"
   },
   "wf.produce": {
    "health": "warn",
    "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48764789750"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849874427"
   },
   "wf.render-check": {
    "health": "warn",
@@ -21,8 +21,8 @@
   },
   "wf.instagram": {
    "health": "warn",
-   "note": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48741018283"
+   "note": "instagram.yml failed 3 times in 7 days (branches: main); last 2026-12-11T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/48832712",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48832712792"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -36,23 +36,23 @@
   },
   "wf.watchdog": {
    "health": "warn",
-   "note": "Watchdog: The hourly Claude tick has stopped. last Claude tick 3.6 h ago: idle: 18 scheduled ahead (cap 20), no new batch; watchdog healthy.",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48765900712"
+   "note": "Watchdog: 2 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48832712792 https://github.com/ANAN",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849886517"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48770210566"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48846751529"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48771176571"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48846227690"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48766056037"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48850071582"
   },
   "wf.schedule-public": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48772242821"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849995367"
   },
   "mod.produce": {
    "health": "ok",
@@ -204,16 +204,6 @@
    "note": "",
    "url": null
   },
-  "mod.build": {
-   "health": "ok",
-   "note": "",
-   "url": null
-  },
-  "mod.render": {
-   "health": "ok",
-   "note": "",
-   "url": null
-  },
   "data.config": {
    "health": "warn",
    "note": "docs/14-continuous.md:55 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 13:00 19:00.",
@@ -304,7 +294,7 @@
    "note": "",
    "url": null
   },
-  "claude.editing-checkin": {
+  "claude.research": {
    "health": "ok",
    "note": "",
    "url": null
@@ -411,37 +401,35 @@
    "approved": true
   },
   {
+   "id": "branch:render/temples6",
+   "what": "delete branch render/temples6",
+   "why": "all its reels (0054) are posted; 7 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
    "id": "previews:posted",
-   "what": "delete 19 preview videos",
-   "why": "19 preview videos of reels already on every platform; needs the dashboard chat's OK",
+   "what": "delete 20 preview videos",
+   "why": "20 preview videos of reels already on every platform; needs the dashboard chat's OK",
    "risk": "med",
    "owner": "dashboard",
    "needs_ok": "dashboard",
-   "size_mb": 53.3,
-   "approved": true
-  },
-  {
-   "id": "module:build",
-   "what": "delete code reelmaker/build.py",
-   "why": "nothing runs it; needs the lead chat's OK",
-   "risk": "high",
-   "owner": "lead",
-   "needs_ok": "lead",
-   "size_mb": null,
-   "approved": true
-  },
-  {
-   "id": "module:render",
-   "what": "delete code reelmaker/render.py",
-   "why": "nothing runs it (only build, itself unused); needs the lead chat's OK",
-   "risk": "high",
-   "owner": "lead",
-   "needs_ok": "lead",
-   "size_mb": null,
+   "size_mb": 56.9,
    "approved": true
   }
  ],
  "failures": [
+  {
+   "what": "instagram.yml",
+   "count": 3,
+   "window": "7d",
+   "last": "2026-12-11T17:07:33Z",
+   "note": "branches: main",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48832712792"
+  },
   {
    "what": "produce.yml",
    "count": 4,
@@ -506,8 +494,22 @@
    "id": "meta.wd-problem.0",
    "area": "meta",
    "level": "warn",
-   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 3.6 h ago: idle: 18 scheduled ahead (cap 20), no new batch; watchdog healthy. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/1",
+   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0039 0025 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
    "node": "wf.watchdog"
+  },
+  {
+   "id": "meta.wd-problem.1",
+   "area": "meta",
+   "level": "warn",
+   "text": "Watchdog: 2 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48832712792 https://github.com/ANANT0419/reelmaker/actions/runs/48821367274",
+   "node": "wf.watchdog"
+  },
+  {
+   "id": "rec.instagram.yml",
+   "area": "recurring",
+   "level": "warn",
+   "text": "instagram.yml failed 3 times in 7 days (branches: main); last 2026-12-11T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/48832712792",
+   "node": "wf.instagram"
   },
   {
    "id": "rec.produce.yml",
@@ -527,7 +529,7 @@
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "30 masters kept for reels not yet on every platform.",
+   "text": "29 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -547,25 +549,25 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 377,
-  "github_min": 1245,
-  "mac_min": 100,
+  "runs": 418,
+  "github_min": 1206,
+  "mac_min": 67,
   "by_workflow_min": {
-   "clock.yml": 1136,
+   "clock.yml": 1112,
    "render-check.yml": 31,
-   "produce.yml": 25,
-   "trends.yml": 16,
-   "watchdog.yml": 10,
-   "instagram.yml": 10,
-   "covers-set.yml": 7,
-   "audit.yml": 3,
-   "stats.yml": 2,
+   "trends.yml": 18,
+   "produce.yml": 13,
+   "covers-set.yml": 8,
+   "watchdog.yml": 7,
+   "instagram.yml": 6,
+   "audit.yml": 5,
+   "stats.yml": 3,
    "covers.yml": 2,
    "probe-thumbs.yml": 1,
    "instagram-check.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
-  "youtube_uploads_24h": 13,
+  "youtube_uploads_24h": 9,
   "instagram_posts_24h": 2,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
@@ -576,7 +578,7 @@
  "size_history": [
   [
    "2026-12-11",
-   295932
+   294428
   ]
  ]
 }
