@@ -1,19 +1,20 @@
 # System map: what depends on what (Dec 11, System auditor chat)
 
 Every moving part of reelmaker, built from the repo and the live GitHub state on 2026-12-11, not from memory.
-Machine-readable source: `config/system-map.yaml` (this file is generated from it; edit the YAML, then regenerate).
-The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status/audit.json`) colours every node by health;
-the dashboard's **System health** section draws this graph. *Needs* = what this part depends on; *Affects* = what breaks with it.
+Machine-readable source: `config/system-map.yaml` (nodes + edges, format agreed with the dashboard chat in `docs/08-studio.md` 'System health'). This file is generated from it: edit the YAML, then regenerate.
+The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status/audit.json`) colours every node by health; the dashboard's **System health** section draws the graph. *Needs* = what a part depends on; *Affects* = what breaks with it.
 
 ## How the audit works
-- **Runs**: daily 09:17 IST (the clock dispatches it), on demand (Actions → audit → Run workflow), and when `status/cleanup-approved.json` is pushed (cleanup).
-- **Checks**: consistency (settings vs crons vs code vs docs, the dashboard's Instagram rules vs `instagram.py`), the watchdog of the watchdog (watchdog ran < 2 h ago, clock loop alive, cron-job.org ping < 15 min, tick heartbeat, ntfy up), expiries within 30 days, workflows failing ≥ 3 times in 7 days, leftovers (merged/finished branches, masters and review folders of fully posted reels, old previews, workflows and modules nothing runs, quiet reports, repo size), cost (runner minutes in 24 h, GitHub vs Mac; Instagram publishing quota; YouTube uploads in 24 h).
-- **Score**: 100 − 20 per problem − 4 per warning. State: healthy / watch / attention. Phone alert (ntfy) only for problems that are new since the last audit.
-- **Nothing is deleted automatically.** Leftovers become `proposals` in `status/audit.json`, each with a reason and an owner chat. The owner approves (dashboard Approve, or a yes in chat → a chat adds the id) in `status/cleanup-approved.json`:
-  ```json
-  {"approved": ["branch:render/batch1", {"id": "previews:posted", "chat_ok": true}], "done": []}
+- **Runs**: daily 09:17 IST (the clock dispatches it), on demand (Actions → audit → Run workflow), and when `status/audit-approvals.yaml` is pushed (cleanup).
+- **Checks**: consistency (settings vs crons vs code vs docs; the dashboard's Instagram rules vs `instagram.py`), the watchdog of the watchdog (watchdog ran < 2 h ago, clock loop alive, cron-job.org ping < 15 min, tick heartbeat, ntfy up), expiries within 30 days, workflows failing ≥ 3 times in 7 days, leftovers (merged or finished branches, masters and review folders of fully posted reels, old previews, workflows and modules nothing runs, quiet reports, repo size), cost (runner minutes in 24 h, GitHub vs Mac; Instagram publishing quota; YouTube uploads in 24 h).
+- **Output** (`status/audit.json`): `at`, `state` ok|warn|bad, `summary` (one sentence), `score` (100 − 20 per problem − 4 per warning), `nodes {id: {health, note, url}}`, `expiries [{what, expires, days_left, renew, url}]`, `cleanup [{id, what, why, risk, owner, needs_ok, approved}]`, `failures [{what, count, window, last, note, url}]`, plus `findings`, `cost`, `size_history`.
+- **Alerts**: phone (ntfy) only for problems that are new since the last audit.
+- **Nothing is deleted automatically.** Leftovers become `cleanup` proposals with a reason, a risk and an owner chat. The owner approves (dashboard **Approve**, or a yes in chat → a chat appends it) in `status/audit-approvals.yaml`:
+  ```yaml
+  - {id: "branch:render/batch1", approved_at: "2026-12-11T09:00Z"}
+  - {id: "previews:posted", approved_at: "2026-12-11T09:00Z", chat_ok: true}   # chat_ok: the owning chat agreed (mailbox)
   ```
-  The push runs `audit.yml`, which re-runs the audit and removes only ids that are **still proposed** (so a master whose reel is not on every platform can never go). Items with `needs_ok` (owned by another chat) stay until the entry carries `"chat_ok": true`, set after that chat agrees through its mailbox (`status/reports/<chat>.md`). Code items (`module:`, `workflow:`) are never deleted by the job; a chat removes them. Results land in `done`.
+  The push runs `audit.yml`, which re-runs the audit and carries out only ids that are **still proposed** (so a master whose reel is not on every platform can never go), then marks each entry `done` with its `result`. Items with `needs_ok` wait until the entry has `chat_ok: true`, added after that chat agrees through its mailbox (`status/reports/&lt;chat&gt;.md`). Code items (`module:`, `workflow:`) are never deleted by the job; a chat removes them.
 - Objective items need only the owner's yes: masters and review folders of fully posted reels (cleanup.py's own rule), merged branches (nothing lost) and finished batch branches (all their reels posted; ticks own them). The rest also need the owning chat's OK.
 
 ## Expiries and renewals
@@ -129,13 +130,3 @@ the dashboard's **System health** section draws this graph. *Needs* = what this 
 | `svc.wikimedia` | Commons API + pageviews (vars.WIKIMEDIA_CONTACT) |  |  |  | mod.commons, mod.photos, mod.sources, mod.trends, wf.covers-set, wf.render-check, wf.trends | photos, trend radar | build |
 | `svc.unsplash` | UNSPLASH_ACCESS_KEY, 50 req/h, fallback only |  |  |  | mod.photos, mod.sources, wf.render-check | fallback photos | build |
 | `svc.openverse` | anonymous (throttled) unless OPENVERSE_* secrets |  |  |  | mod.sources, wf.render-check | extra photo candidates | build |
-
-## Dashboard: "System health" section (brief for the dashboard chat, owner-approved Dec 11)
-A main, prominent section of the control room. Data: `status/audit.json` (fields: `score`, `state` healthy|watch|attention, `summary`, `findings[{id,area,level,text,node}]`, `nodes{id: ok|warn|bad}`, `expiries[{id,what,date,days_left,renew,node}]`, `recurring[{workflow,failures,branches,last,url}]`, `proposals[{id,kind,target,reason,owner,needs_ok,size_mb}]`, `approved_pending`, `cost{github_min,mac_min,by_workflow_min,youtube_uploads_24h,instagram_posts_24h,instagram_quota}`) and `config/system-map.yaml` (edges = `depends`; "affects" = reverse edges, transitively).
-1. Overall score and state, one line of summary, the newest audit time.
-2. The dependency map as an interactive graph, nodes coloured by `nodes` health; click a node → its trigger, what it needs, everything it affects, its findings, its owner chat.
-3. Expiries with a countdown (days_left), renew instructions on click.
-4. Cleanup proposals with **Approve** buttons: Approve appends the id to `status/cleanup-approved.json` (`{"approved": [...], "done": [...]}`; create if missing). That push runs `audit.yml` cleanup, which deletes only ids the audit still proposes. Items with `needs_ok` show "needs <chat> OK" (the job keeps them waiting until `chat_ok`). Show `done` results.
-5. Recurring failures (workflow, count, branches, link).
-6. A "Run audit now" button (workflow_dispatch `audit.yml`).
-This adds one write path for the dashboard (`status/cleanup-approved.json`); note it in `docs/08-studio.md` and CLAUDE.md's control-room line. Phone alerts stay in the audit (ntfy, new real problems only).

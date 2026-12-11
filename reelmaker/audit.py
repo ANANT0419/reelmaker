@@ -8,12 +8,13 @@ Reads config/system-map.yaml and the live repo (runs, branches, releases, status
   leftovers    merged/finished branches, masters and review folders of fully posted reels, old previews,
                workflows not on main or never run, modules nothing uses, stale reports, repo size growth
   cost         runner time in the last 24 h (GitHub, Mac), Instagram publishing quota
-Nothing is deleted here. Leftovers become `proposals`; only ids the owner approved in
-status/cleanup-approved.json are removed, by `cleanup` (run by audit.yml when that file is pushed).
+Nothing is deleted here. Leftovers become `cleanup` proposals; only ids the owner approved in
+status/audit-approvals.yaml ({id, approved_at}, written by the dashboard or a chat) are carried out by `cleanup`
+(run by audit.yml when that file is pushed). Output format agreed with the dashboard chat: docs/08-studio.md 'System health'.
 
   python -m reelmaker.audit              run, write status/audit.json locally, print a summary
   python -m reelmaker.audit publish      (audit.yml) same, then ntfy for NEW real problems only
-  python -m reelmaker.audit cleanup      remove approved items that are still proposed; logs into the approved file
+  python -m reelmaker.audit cleanup      carry out approved items that are still proposed; marks each entry done
 
 Needs the gh CLI (GH_TOKEN in Actions). Never prints secrets.
 """
@@ -38,7 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = os.environ.get("GITHUB_REPOSITORY") or "ANANT0419/reelmaker"
 NOW = datetime.now(timezone.utc)
 OUT = ROOT / "status" / "audit.json"
-APPROVED = ROOT / "status" / "cleanup-approved.json"
+APPROVED = ROOT / "status" / "audit-approvals.yaml"   # dashboard Approve appends {id, approved_at}
 MAP = ROOT / "config" / "system-map.yaml"
 PROTECTED = {"main", "previews"}
 F: list[dict] = []          # findings
@@ -211,7 +212,7 @@ def expiries() -> None:
                 d = (json.loads(read(e["date_from"])).get("expires") or None)
             except ValueError:
                 d = None
-        row = {k: e.get(k) for k in ("id", "what", "renew", "node")}
+        row = {k: e.get(k) for k in ("id", "what", "renew", "node", "url")}
         if not d:
             EXP.append({**row, "date": None, "days_left": None, "note": "no fixed expiry"})
             continue
@@ -450,16 +451,23 @@ def cost() -> None:
 
 
 # ------------------------------------------------------------------------------------------------ run
-def node_health(nodes: dict) -> dict:
-    rank = {"ok": 0, "warn": 1, "bad": 2}
-    out = {n: "ok" for n in nodes}
+def node_health(nodes: list) -> dict:
+    """{id: {health, note, url}} for the dashboard graph (docs/08-studio.md 'System health')."""
+    rank = {"unknown": -1, "ok": 0, "warn": 1, "bad": 2}
+    out = {n["id"]: {"health": "ok", "note": "", "url": None} for n in nodes}
     for n, r in LAST.items():
-        if r and r.get("conclusion") == "failure" and n in out:
-            out[n] = "warn"
+        if n in out and r:
+            out[n]["url"] = r["html_url"]
+            if r.get("conclusion") == "failure":
+                out[n].update(health="warn", note=f"last run failed {r['created_at'][:16]}Z")
     for f in F:
-        if f["node"] in out and rank[f["level"]] > rank[out[f["node"]]]:
-            out[f["node"]] = f["level"]
+        o = out.get(f["node"])
+        if o and f["level"] != "ok" and rank[f["level"]] >= rank[o["health"]]:
+            o.update(health=f["level"], note=f["text"][:140])
     return out
+
+
+RISK = {"branch": "low", "review": "low", "release": "low", "previews": "med", "code": "high"}
 
 
 def run() -> dict:
@@ -477,17 +485,26 @@ def run() -> dict:
     bad = [f for f in F if f["level"] == "bad"]
     warn = [f for f in F if f["level"] == "warn"]
     score = max(0, 100 - 20 * len(bad) - 4 * len(warn))
-    try:
-        approved = json.loads(APPROVED.read_text()).get("approved") or []
-    except (OSError, ValueError):
-        approved = []
+    pend = {x.get("id") for x in approvals() if not x.get("done")}
+    if bad:
+        summary = f"{len(bad)} problem{'s' * (len(bad) > 1)} need attention: {bad[0]['text'].split(':')[0][:90]}."
+    elif warn:
+        summary = f"Everything runs; {len(warn)} warnings and {len(P)} cleanup proposals to look at."
+    else:
+        summary = f"Everything runs; {len(P)} cleanup proposals."
     out = {
-        "at": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "score": score,
-        "state": "attention" if bad else "watch" if warn else "healthy",
-        "summary": f"{len(bad)} problems, {len(warn)} warnings, {len(P)} cleanup proposals",
+        "at": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "state": "bad" if bad else "warn" if warn else "ok", "summary": summary,
+        "score": score,
+        "nodes": node_health(nodes),
+        "expiries": [{"what": e["what"], "expires": e["date"], "days_left": e["days_left"], "renew": e["renew"], "url": e.get("url"),
+                      "node": e["node"]} for e in sorted(EXP, key=lambda e: (e["days_left"] is None, e["days_left"] or 0))],
+        "cleanup": [{"id": p["id"], "what": f"delete {p['target'].count('.mp4')} preview videos" if p["kind"] == "previews" else f"delete {p['kind']} {p['target']}",
+                     "why": p["reason"] + (f"; needs the {p['needs_ok']} chat's OK" if p["needs_ok"] else ""), "risk": RISK.get(p["kind"], "med"),
+                     "owner": p["owner"], "needs_ok": p["needs_ok"], "size_mb": p.get("size_mb"), "approved": p["id"] in pend} for p in P],
+        "failures": [{"what": r["workflow"], "count": r["failures"], "window": "7d", "last": r["last"],
+                      "note": "branches: " + ", ".join(r["branches"][:6]), "url": r["url"]} for r in REC],
         "findings": sorted(F, key=lambda f: ({"bad": 0, "warn": 1, "ok": 2}[f["level"]], f["area"])),
-        "nodes": node_health(nodes), "expiries": sorted(EXP, key=lambda e: (e["days_left"] is None, e["days_left"] or 0)),
-        "recurring": REC, "proposals": P, "approved_pending": approved, "cost": COST, "size_history": SIZE,
+        "cost": COST, "size_history": SIZE,
     }
     OUT.write_text(json.dumps(out, indent=1) + "\n")
     return out
@@ -498,8 +515,8 @@ def summary(a: dict) -> None:
     for f in a["findings"]:
         if f["level"] != "ok":
             print(f" {'!!' if f['level'] == 'bad' else ' -'} [{f['area']}] {f['text']}")
-    for p in a["proposals"]:
-        print(f"  cleanup? {p['id']}: {p['reason']}" + (f" (needs {p['needs_ok']} OK)" if p["needs_ok"] else ""))
+    for p in a["cleanup"]:
+        print(f"  cleanup? {p['id']} [{p['risk']}]: {p['why']}" + (" (approved)" if p["approved"] else ""))
 
 
 def publish(a: dict) -> None:
@@ -512,29 +529,35 @@ def publish(a: dict) -> None:
 
 
 # ------------------------------------------------------------------------------------------------ cleanup (approved only)
-def cleanup() -> int:
-    from reelmaker import cleanup as cl
+def approvals() -> list[dict]:
     try:
-        doc = json.loads(APPROVED.read_text())
-    except (OSError, ValueError):
-        print("no status/cleanup-approved.json")
+        d = yaml.safe_load(APPROVED.read_text())
+    except (OSError, yaml.YAMLError):
+        return []
+    d = d.get("approvals", d) if isinstance(d, dict) else d
+    return [x if isinstance(x, dict) else {"id": x} for x in (d or [])]
+
+
+def cleanup() -> int:
+    """Carry out approved ids that the audit still proposes. Entries stay in the file, marked done."""
+    from reelmaker import cleanup as cl
+    items = approvals()
+    if not items:
+        print("nothing approved (status/audit-approvals.yaml)")
         return 0
-    a = run()
-    props = {p["id"]: p for p in a["proposals"]}
-    left, done = [], doc.get("done") or []
-    for item in doc.get("approved") or []:
-        iid, chat_ok = (item, False) if isinstance(item, str) else (item.get("id"), bool(item.get("chat_ok")))
-        p = props.get(iid)
-        res = None
+    run()
+    props = {p["id"]: p for p in P}
+    for item in items:
+        if item.get("done"):
+            continue
+        iid, p, res = item.get("id"), props.get(item.get("id")), None
         if not p:
             res = "skipped: no longer proposed (already gone, or not safe any more)"
-        elif p["needs_ok"] and not chat_ok:
-            left.append(item)
-            print(f"{iid}: waits for the {p['needs_ok']} chat's OK (mailbox), kept in the approved list")
+        elif p["needs_ok"] and not item.get("chat_ok"):
+            print(f"{iid}: waits for the {p['needs_ok']} chat's OK (chat_ok: true)")
             continue
         elif p["kind"] == "code":
-            left.append(item)
-            print(f"{iid}: code removal is done by a chat, not the cleanup job")
+            print(f"{iid}: code is removed by a chat, not by this job")
             continue
         elif p["kind"] == "branch":
             gh(f"repos/{REPO}/git/refs/heads/{p['target']}", "DELETE")
@@ -548,14 +571,14 @@ def cleanup() -> int:
                 res = "deleted" if r.returncode == 0 else f"failed: {r.stderr.strip()[:120]}"
         elif p["kind"] == "review":
             shutil.rmtree(ROOT / p["target"], ignore_errors=True)
-            res = "removed (committed by audit.yml)"
+            res = "removed"
         elif p["kind"] == "previews":
             res = drop_previews(p["target"].split())
         print(f"{iid}: {res}")
-        done.append({"id": iid, "at": NOW.strftime("%Y-%m-%dT%H:%MZ"), "result": res})
-    doc.update({"approved": left, "done": done[-100:]})
-    APPROVED.write_text(json.dumps(doc, indent=1) + "\n")
-    run()   # refresh status/audit.json after the removals
+        item.update(done=NOW.strftime("%Y-%m-%dT%H:%MZ"), result=res)
+    APPROVED.write_text("# Cleanup approvals (docs/21-system-map.md). The dashboard appends {id, approved_at}; the audit marks done.\n"
+                        + yaml.safe_dump(items, sort_keys=False, allow_unicode=True))
+    summary(run())   # refresh status/audit.json after the removals
     return 0
 
 

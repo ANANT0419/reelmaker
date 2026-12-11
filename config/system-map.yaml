@@ -1,205 +1,219 @@
 # reelmaker system map (machine-readable). Human version: docs/21-system-map.md. Built from the repo on
 # 2026-12-11 by the System auditor chat; reelmaker/audit.py reads it, the dashboard draws it.
 #
-# Per node: kind, trigger, reads, writes, depends (edges: this node needs those), breaks (what fails if this
-# node fails), owner (chat), expires (date, optional). Health per node is computed by the audit into
+# Format agreed with the dashboard chat (docs/08-studio.md 'System health'): nodes [{id, label, kind, ref, trigger,
+# reads, writes, breaks, owner}]; edges [{from, to}] = "to depends on from" (a broken 'from' affects 'to'). Health per node is computed by the audit into
 # status/audit.json "nodes". Secrets are listed by name only.
 
-chats:   # owner keys used below -> Claude session
-  lead: session_01JivD5232a2FZqUmyd8fBtv
-  ticks: session_01JivD544Cp1m92G9icir1rU
-  dashboard: session_01JivD552c6qHttsbPjSakM7
-  instagram: session_01JivD56La7cLyn61TxRX5jw
-  growth: session_01JivD56ZLpZkTsunwhvnjb2
-  trends: session_01JivD54o13EAAsKtiUDkfaD
-  build: session_01JivD52bF48ZD3rpHFp8vTr
-  scheduler: session_01JivD56631Ck8hwcmwVc6h8
-  thumbnails: session_01JivD553frCEzutubfUwwBn
-  editing: session_01JivD55ceiegPUhV6DVoiaN
-  breakout: session_01JivD54iuzLX6yuCWTkPiF8
-  auditor: (this chat; reports in status/reports/auditor.md)
 
-expiries:   # the audit warns 30 days ahead; owner renews
-  - {id: cronjob-token, what: "cron-job.org GitHub token (fine-grained PAT, Actions r/w)", date: 2027-12-10, approx: true, renew: "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header", node: svc.cronjob}
-  - {id: interaction-limit, what: "Repo interaction limit 'collaborators only' (protects the Mac runner)", date: 2027-06-10, renew: "Settings → Moderation options → Interaction limits", node: mac.runner}
-  - {id: ig-token, what: "IG_TOKEN (system-user token)", date_from: status/ig_token.json, never_if_null: true, renew: "docs/15-instagram-setup.md steps 4-5", node: svc.instagram}
-  - {id: yt-refresh-token, what: "YT_REFRESH_TOKEN (Google OAuth app 'In production': no fixed expiry; dies if unused 6 months or the password changes)", date: null, renew: "docs/07-pipeline.md 'YouTube' step 4", node: svc.youtube}
+chats: {lead: session_01JivD5232a2FZqUmyd8fBtv, ticks: session_01JivD544Cp1m92G9icir1rU, dashboard: session_01JivD552c6qHttsbPjSakM7, instagram: session_01JivD56La7cLyn61TxRX5jw, growth: session_01JivD56ZLpZkTsunwhvnjb2,
+  trends: session_01JivD54o13EAAsKtiUDkfaD, build: session_01JivD52bF48ZD3rpHFp8vTr, scheduler: session_01JivD56631Ck8hwcmwVc6h8, thumbnails: session_01JivD553frCEzutubfUwwBn, editing: session_01JivD55ceiegPUhV6DVoiaN,
+  breakout: session_01JivD54iuzLX6yuCWTkPiF8, auditor: (this chat; reports in status/reports/auditor.md)}
+
+expiries:
+- {id: cronjob-token, what: 'cron-job.org GitHub token (fine-grained PAT, Actions r/w)', date: 2027-12-10, approx: true, renew: 'docs/17-scheduler.md ''Optional pinger'' step 1, paste into the cron-job.org
+    header', node: svc.cronjob, url: 'https://console.cron-job.org/jobs'}
+- {id: interaction-limit, what: Repo interaction limit 'collaborators only' (protects the Mac runner), date: 2027-06-10, renew: Settings → Moderation options → Interaction limits, node: mac.runner, url: 'https://github.com/ANANT0419/reelmaker/settings/interaction_limits'}
+- {id: ig-token, what: IG_TOKEN (system-user token), date_from: status/ig_token.json, never_if_null: true, renew: docs/15-instagram-setup.md steps 4-5, node: svc.instagram}
+- {id: yt-refresh-token, what: 'YT_REFRESH_TOKEN (Google OAuth app ''In production'': no fixed expiry; dies if unused 6 months or the password changes)', date: null, renew: docs/07-pipeline.md 'YouTube'
+    step 4, node: svc.youtube}
 
 nodes:
-  # ---------------------------------------------------------------- GitHub workflows
-  wf.clock:
-    kind: workflow
-    trigger: "workflow_dispatch only: its own successor (loop, ~5h45m) + cron-job.org every 5 min"
-    reads: [".github/workflows/*.yml schedule lines", "Actions run list"]
-    writes: ["dispatches every scheduled workflow ~30 s after its cron time", "ntfy: late slots"]
-    depends: [mod.clock, svc.github, svc.cronjob, svc.ntfy]
-    breaks: "every timed job (watchdog, trends, stats, instagram, produce fallback, covers-set, audit) runs late or never; the tick restarts it within 1 h"
-    owner: scheduler
-  wf.produce:
-    kind: workflow
-    trigger: "push to main (episodes/*.yaml, episodes/settings/**, config/pipeline.json); cron 33 2-16/2 (fallback); Studio 'Post now'"
-    reads: [episodes/*.yaml, episodes/settings/, config/pipeline.json, "release master-<id>"]
-    writes: [episodes/uploads/<id>.json, episodes/published.json, "YouTube private upload + publishAt", "deletes master-<id> when all platforms done"]
-    depends: [mod.produce, mod.posting, mod.master, mod.upload, mod.cleanup, svc.youtube, data.config, data.episodes, gh.masters]
-    breaks: "nothing new reaches YouTube; the scheduled buffer drains (18 ahead ≈ 6 days at 3/day)"
-    owner: lead
-  wf.render-check:
-    kind: workflow
-    trigger: "push to render/** (episodes, review/request.txt, reelmaker/**)"
-    reads: [episodes/*.yaml, review/request.txt, config/pipeline.json builder (from main)]
-    writes: ["review/<id>/ sheets (branch + main)", "release master-<id>", "previews branch", "~/Desktop/reelmaker on the Mac"]
-    depends: [mod.scout, mod.produce, mod.review, mod.master, mac.runner, svc.wikimedia, svc.unsplash, svc.openverse]
-    breaks: "no new reels get built; batches stall at scouting/building"
-    owner: build
-  wf.instagram:
-    kind: workflow
-    trigger: "cron 7 and 67 min after each Instagram slot (37 6,7 / 7 13,14 / 7 16,17 UTC), via the clock"
-    reads: [episodes/uploads/, config/pipeline.json, status/stats.json, "release master-<id>", status/covers/]
-    writes: [episodes/uploads/<id>.json instagram, "Instagram Reel", "ntfy on failure", "deletes master-<id>"]
-    depends: [mod.instagram, mod.upload, mod.cleanup, svc.instagram, svc.ntfy, gh.masters, data.config]
-    breaks: "Instagram stops posting; masters pile up"
-    owner: instagram
-  wf.instagram-token:
-    kind: workflow
-    trigger: "cron 17 3 1 * * (monthly); clock skips it"
-    reads: [IG_TOKEN, SECRETS_PAT]
-    writes: [status/ig_token.json, "secret IG_TOKEN (if SECRETS_PAT)"]
-    depends: [mod.upload, mod.instagram, svc.instagram]
-    breaks: "a 60-day token would lapse (today's token never expires, so: nothing)"
-    owner: instagram
-  wf.instagram-check:
-    kind: workflow
-    trigger: manual
-    reads: [IG_TOKEN]
-    writes: [log only]
-    depends: [mod.upload, svc.instagram]
-    breaks: nothing (diagnostic)
-    owner: instagram
-  wf.watchdog:
-    kind: workflow
-    trigger: "cron 40 * * * * via the clock"
-    reads: [status/tick.json, Actions runs, config/pipeline.json, episodes/uploads/, status/ig_token.json]
-    writes: [status/watchdog.json, "GitHub issue 'reelmaker needs attention' (label watchdog)", "ntfy when problems change", "restarts the clock loop"]
-    depends: [mod.watchdog, mod.clock, mod.notify, svc.ntfy, wf.clock]
-    breaks: "problems go unnoticed until the daily audit; dashboard alert box goes stale"
-    owner: scheduler
-  wf.trends:
-    kind: workflow
-    trigger: "cron 23 * * * * via the clock"
-    reads: [research/calendar.yaml, config/trends, Wikipedia pageviews, news, YouTube, Instagram]
-    writes: [status/trends.json, "issues labelled trend", topics/requests.yaml]
-    depends: [mod.trends, svc.youtube, svc.instagram, svc.wikimedia]
-    breaks: "no trend radar; specials are found late"
-    owner: trends
-  wf.stats:
-    kind: workflow
-    trigger: "cron 23 2 + 15 6,12,15 (07:53, 11:45, 18:15, 21:15 IST) via the clock"
-    reads: [episodes/uploads/, YouTube Data + Analytics API]
-    writes: [status/stats.json]
-    depends: [mod.stats, svc.youtube]
-    breaks: "Instagram picks by stale views per hour; dashboard library numbers go stale"
-    owner: growth
-  wf.covers-set:
-    kind: workflow
-    trigger: "cron 41 */2 via the clock"
-    reads: [episodes/*.yaml, episodes/uploads/]
-    writes: [status/covers/<id>.jpg, status/covers.json, "YouTube thumbnail"]
-    depends: [mod.cover, mod.photos, svc.youtube, svc.wikimedia]
-    breaks: "YouTube keeps auto thumbnails; Instagram cover_url missing"
-    owner: thumbnails
-  wf.schedule-public:
-    kind: workflow
-    trigger: manual
-    reads: [episodes/uploads/]
-    writes: [episodes/uploads/ publish_at, YouTube publishAt]
-    depends: [mod.upload, svc.youtube]
-    breaks: nothing (repair tool)
-    owner: lead
-  wf.masters:
-    kind: workflow
-    trigger: manual (put/check/clean)
-    reads: [episodes/*.yaml]
-    writes: ["releases master-<id>"]
-    depends: [mod.master, mod.cleanup]
-    breaks: nothing (repair tool)
-    owner: lead
-  wf.audit:
-    kind: workflow
-    trigger: "cron 47 3 * * * (09:17 IST) via the clock; manual; push of status/cleanup-approved.json (runs the cleanup)"
-    reads: [config/system-map.yaml, everything below]
-    writes: [status/audit.json, "ntfy on new real problems", "deletes only approved items"]
-    depends: [mod.audit, mod.notify, svc.ntfy, wf.clock]
-    breaks: "nobody checks the checkers; leftovers pile up"
-    owner: auditor
+  - {id: wf.clock, label: clock.yml, kind: workflow, ref: .github/workflows/clock.yml, trigger: 'workflow_dispatch only: its own successor (loop, ~5h45m) + cron-job.org every 5 min', reads: [.github/workflows/*.yml schedule lines, Actions run list], writes: [dispatches every scheduled workflow ~30 s after its cron time, 'ntfy: late slots'], breaks: 'every timed job (watchdog, trends, stats, instagram, produce fallback, covers-set, audit) runs late or never; the tick restarts it within 1 h', owner: scheduler}
+  - {id: wf.produce, label: produce.yml, kind: workflow, ref: .github/workflows/produce.yml, trigger: 'push to main (episodes/*.yaml, episodes/settings/**, config/pipeline.json); cron 33 2-16/2 (fallback); Studio ''Post now''', reads: [episodes/*.yaml, episodes/settings/, config/pipeline.json, release master-<id>], writes: [episodes/uploads/<id>.json, episodes/published.json, YouTube private upload + publishAt, deletes master-<id> when all platforms done], breaks: nothing new reaches YouTube; the scheduled buffer drains (18 ahead ≈ 6 days at 3/day), owner: lead}
+  - {id: wf.render-check, label: render-check.yml, kind: workflow, ref: .github/workflows/render-check.yml, trigger: 'push to render/** (episodes, review/request.txt, reelmaker/**)', reads: [episodes/*.yaml, review/request.txt, config/pipeline.json builder (from main)], writes: [review/<id>/ sheets (branch + main), release master-<id>, previews branch, ~/Desktop/reelmaker on the Mac], breaks: no new reels get built; batches stall at scouting/building, owner: build}
+  - {id: wf.instagram, label: instagram.yml, kind: workflow, ref: .github/workflows/instagram.yml, trigger: 'cron 7 and 67 min after each Instagram slot (37 6,7 / 7 13,14 / 7 16,17 UTC), via the clock', reads: [episodes/uploads/, config/pipeline.json, status/stats.json, release master-<id>, status/covers/], writes: [episodes/uploads/<id>.json instagram, Instagram Reel, ntfy on failure, deletes master-<id>], breaks: Instagram stops posting; masters pile up, owner: instagram}
+  - {id: wf.instagram-token, label: instagram-token.yml, kind: workflow, ref: .github/workflows/instagram-token.yml, trigger: cron 17 3 1 * * (monthly); clock skips it, reads: [IG_TOKEN, SECRETS_PAT], writes: [status/ig_token.json, secret IG_TOKEN (if SECRETS_PAT)], breaks: 'a 60-day token would lapse (today''s token never expires, so: nothing)', owner: instagram}
+  - {id: wf.instagram-check, label: instagram-check.yml, kind: workflow, ref: .github/workflows/instagram-check.yml, trigger: manual, reads: [IG_TOKEN], writes: [log only], breaks: nothing (diagnostic), owner: instagram}
+  - {id: wf.watchdog, label: watchdog.yml, kind: workflow, ref: .github/workflows/watchdog.yml, trigger: cron 40 * * * * via the clock, reads: [status/tick.json, Actions runs, config/pipeline.json, episodes/uploads/, status/ig_token.json], writes: [status/watchdog.json, GitHub issue 'reelmaker needs attention' (label watchdog), ntfy when problems change, restarts the clock loop], breaks: problems go unnoticed until the daily audit; dashboard alert box goes stale, owner: scheduler}
+  - {id: wf.trends, label: trends.yml, kind: workflow, ref: .github/workflows/trends.yml, trigger: cron 23 * * * * via the clock, reads: [research/calendar.yaml, config/trends, Wikipedia pageviews, news, YouTube, Instagram], writes: [status/trends.json, issues labelled trend, topics/requests.yaml], breaks: no trend radar; specials are found late, owner: trends}
+  - {id: wf.stats, label: stats.yml, kind: workflow, ref: .github/workflows/stats.yml, trigger: 'cron 23 2 + 15 6,12,15 (07:53, 11:45, 18:15, 21:15 IST) via the clock', reads: [episodes/uploads/, YouTube Data + Analytics API], writes: [status/stats.json], breaks: Instagram picks by stale views per hour; dashboard library numbers go stale, owner: growth}
+  - {id: wf.covers-set, label: covers-set.yml, kind: workflow, ref: .github/workflows/covers-set.yml, trigger: cron 41 */2 via the clock, reads: [episodes/*.yaml, episodes/uploads/], writes: [status/covers/<id>.jpg, status/covers.json, YouTube thumbnail], breaks: YouTube keeps auto thumbnails; Instagram cover_url missing, owner: thumbnails}
+  - {id: wf.schedule-public, label: schedule-public.yml, kind: workflow, ref: .github/workflows/schedule-public.yml, trigger: manual, reads: [episodes/uploads/], writes: [episodes/uploads/ publish_at, YouTube publishAt], breaks: nothing (repair tool), owner: lead}
+  - {id: wf.masters, label: masters.yml, kind: workflow, ref: .github/workflows/masters.yml, trigger: manual (put/check/clean), reads: [episodes/*.yaml], writes: [releases master-<id>], breaks: nothing (repair tool), owner: lead}
+  - {id: wf.audit, label: audit.yml, kind: workflow, ref: .github/workflows/audit.yml, trigger: 'cron 47 3 * * * (09:17 IST) via the clock; manual; push of status/audit-approvals.yaml (runs the cleanup)', reads: [config/system-map.yaml, everything below], writes: [status/audit.json, ntfy on new real problems, deletes only approved items], breaks: nobody checks the checkers; leftovers pile up, owner: auditor}
+  - {id: mod.produce, label: produce.py, kind: module, ref: reelmaker/produce.py, trigger: 'wf.produce, wf.render-check', reads: [episodes/*.yaml], writes: [out/, episodes/published.json], breaks: builds and uploads, owner: lead}
+  - {id: mod.posting, label: posting.py, kind: module, ref: reelmaker/posting.py, trigger: imported, reads: [config/pipeline.json, episodes/settings/, episodes/uploads/], breaks: 'slots, buffer, platform lists for produce, instagram, watchdog, cleanup', owner: lead}
+  - {id: mod.upload, label: upload.py, kind: module, ref: reelmaker/upload.py, trigger: imported, reads: [YT_* secrets, IG_TOKEN], writes: [episodes/uploads/<id>.json], breaks: every upload, owner: lead}
+  - {id: mod.instagram, label: instagram.py, kind: module, ref: reelmaker/instagram.py, trigger: wf.instagram, reads: [episodes/uploads/, status/stats.json, config/pipeline.json], writes: [episodes/uploads/<id>.json], breaks: Instagram posting; dashboard forecast copies its rules, owner: instagram}
+  - {id: mod.master, label: master.py, kind: module, ref: reelmaker/master.py, trigger: imported, reads: [episodes/*.yaml], writes: [releases master-<id>], breaks: render-once; posting re-renders on GitHub, owner: lead}
+  - {id: mod.cleanup, label: cleanup.py, kind: module, ref: reelmaker/cleanup.py, trigger: after each post, reads: [episodes/published.json, episodes/uploads/], writes: ['deletes master-<id>, review/<id>/'], breaks: masters and review folders pile up, owner: lead}
+  - {id: mod.clock, label: clock.py, kind: module, ref: reelmaker/clock.py, trigger: 'wf.clock, wf.watchdog, tick step 0a', reads: [.github/workflows/*.yml], writes: [workflow dispatches], breaks: timed jobs, owner: scheduler}
+  - {id: mod.watchdog, label: watchdog.py, kind: module, ref: reelmaker/watchdog.py, trigger: wf.watchdog, reads: [status/tick.json, status/ig_token.json], writes: [status/watchdog.json], breaks: hourly alerts, owner: scheduler}
+  - {id: mod.notify, label: notify.py, kind: module, ref: reelmaker/notify.py, trigger: imported, reads: [config/pipeline.json ntfy_topic], writes: [ntfy push], breaks: phone alerts, owner: scheduler}
+  - {id: mod.trends, label: trends.py, kind: module, ref: reelmaker/trends.py, trigger: wf.trends, reads: [research/calendar.yaml], writes: [status/trends.json], breaks: trend radar, owner: trends}
+  - {id: mod.stats, label: stats.py, kind: module, ref: reelmaker/stats.py, trigger: wf.stats, reads: [episodes/uploads/], writes: [status/stats.json], breaks: 'views, Instagram pick order', owner: growth}
+  - {id: mod.cover, label: cover.py, kind: module, ref: reelmaker/cover.py, trigger: wf.covers-set, reads: [episodes/*.yaml], writes: [status/covers/], breaks: custom thumbnails, owner: thumbnails}
+  - {id: mod.scout, label: scout.py, kind: module, ref: reelmaker/scout.py, trigger: wf.render-check, reads: [episodes/*.yaml photos_wanted], writes: [review/<id>/photos/], breaks: photo candidates, owner: build}
+  - {id: mod.sources, label: sources.py, kind: module, ref: reelmaker/sources.py, trigger: imported, breaks: scouting beyond Commons, owner: build}
+  - {id: mod.photos, label: photos.py, kind: module, ref: reelmaker/photos.py, trigger: imported, writes: [photo cache], breaks: every build, owner: build}
+  - {id: mod.commons, label: commons.py, kind: module, ref: reelmaker/commons.py, trigger: imported, breaks: photos, owner: build}
+  - {id: mod.review, label: review.py, kind: module, ref: reelmaker/review.py, trigger: wf.render-check, reads: [out/], writes: [review/<id>/sheet.jpg], breaks: contact sheets the tick checks, owner: build}
+  - {id: mod.compose, label: compose.py, kind: module, ref: reelmaker/compose.py, trigger: mod.produce, reads: [style/stylesheet.yaml, reelmaker/templates], writes: [out/<id>/upload.mp4], breaks: 'rendering (render code: editing chat only)', owner: editing}
+  - {id: mod.pieces, label: pieces.py, kind: module, ref: reelmaker/pieces.py, trigger: imported, breaks: set-pieces, owner: editing}
+  - {id: mod.scenes, label: scenes.py, kind: module, ref: reelmaker/scenes.py, trigger: imported, breaks: animated scenes, owner: editing}
+  - {id: mod.edit, label: edit.py, kind: module, ref: reelmaker/edit.py, trigger: imported, breaks: cuts and mix, owner: editing}
+  - {id: mod.narrate, label: narrate.py, kind: module, ref: reelmaker/narrate.py, trigger: imported, reads: [models/], writes: [voice + word times], breaks: voice, owner: lead}
+  - {id: mod.voice, label: voice.py, kind: module, ref: reelmaker/voice.py, trigger: imported, reads: [models/ (Kokoro)], breaks: voice, owner: lead}
+  - {id: mod.score, label: score.py, kind: module, ref: reelmaker/score.py, trigger: imported, writes: [music + sfx], breaks: music, owner: lead}
+  - {id: mod.maptiles, label: maptiles.py, kind: module, ref: reelmaker/maptiles.py, trigger: imported, reads: [EOX tiles], breaks: map shots, owner: lead}
+  - {id: mod.dots, label: dots.py, kind: module, ref: reelmaker/dots.py, trigger: 'CLI (ticks, research)', reads: [research/anchors.yaml], writes: [stdout], breaks: research leads, owner: ticks}
+  - {id: mod.audit, label: audit.py, kind: module, ref: reelmaker/audit.py, trigger: wf.audit, reads: [config/system-map.yaml, Actions runs, branches, releases, status/*], writes: [status/audit.json], breaks: the audit, owner: auditor}
+  - {id: mod.build, label: build.py, kind: module, ref: reelmaker/build.py, trigger: 'nothing (v0 CLI, README only)', reads: [episodes/*.yaml], writes: [out/], breaks: nothing, owner: lead}
+  - {id: mod.render, label: render.py, kind: module, ref: reelmaker/render.py, trigger: only mod.build (v0 ffmpeg Ken Burns), breaks: nothing, owner: lead}
+  - {id: data.config, label: config, kind: file, trigger: owner via dashboard, writes: [config/pipeline.json], breaks: 'slots, buffer, pause, Instagram on/off, builder, ntfy topic', owner: dashboard}
+  - {id: data.episodes, label: episodes, kind: files, trigger: 'ticks, batch/trend chats', writes: [episodes/*.yaml, episodes/settings/, episodes/uploads/, episodes/published.json], breaks: what gets built and posted, owner: ticks}
+  - {id: status.tick, label: status/tick, kind: file, trigger: every Claude tick, writes: [status/tick.json], breaks: watchdog says the tick stopped, owner: ticks}
+  - {id: status.watchdog, label: status/watchdog, kind: file, trigger: wf.watchdog, writes: [status/watchdog.json], breaks: dashboard alert box, owner: scheduler}
+  - {id: status.stats, label: status/stats, kind: file, trigger: wf.stats, writes: [status/stats.json], breaks: 'Instagram pick order, dashboard library', owner: growth}
+  - {id: status.trends, label: status/trends, kind: file, trigger: wf.trends, writes: [status/trends.json], breaks: dashboard trends, owner: trends}
+  - {id: status.covers, label: status/covers, kind: files, trigger: wf.covers-set, writes: [status/covers/, status/covers.json], breaks: Instagram cover, owner: thumbnails}
+  - {id: status.ig_token, label: status/ig_token, kind: file, trigger: wf.instagram-token, writes: [status/ig_token.json], breaks: token expiry warning, owner: instagram}
+  - {id: status.audit, label: status/audit, kind: file, trigger: wf.audit, writes: [status/audit.json], breaks: dashboard System health, owner: auditor}
+  - {id: status.reports, label: status/reports, kind: files, trigger: every chat, writes: [status/reports/*.md], breaks: lead loses the picture, owner: lead}
+  - {id: gh.masters, label: masters, kind: releases, trigger: 'wf.render-check puts, cleanup deletes', writes: [releases master-<id> (full video)], breaks: posting re-renders on GitHub (slow) or fails, owner: lead}
+  - {id: gh.render-branches, label: render-branches, kind: branches, trigger: 'ticks, trend chat, editing/thumbnail chats', writes: [render/*], breaks: builds, owner: ticks}
+  - {id: gh.previews, label: previews, kind: branch, trigger: wf.render-check, writes: ['previews (one commit, 720p mp4 per reel)'], breaks: dashboard 'Watch preview', owner: dashboard}
+  - {id: gh.secrets, label: secrets, kind: secrets, trigger: owner, writes: [YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, IG_TOKEN, SECRETS_PAT, UNSPLASH_ACCESS_KEY, OPENVERSE_CLIENT_ID, OPENVERSE_CLIENT_SECRET, FLICKR_API_KEY, PEXELS_API_KEY, FB_APP_ID, FB_APP_SECRET, 'vars: IG_API, IG_USER_ID, WIKIMEDIA_CONTACT, REVIEW_RUNNER'], breaks: 'uploads (YT_*), Instagram (IG_*), Mac builds (REVIEW_RUNNER)', owner: lead}
+  - {id: dash.control-room, label: Control room, kind: page, trigger: owner opens anant0419.github.io/reelmaker-studio, reads: [status/*, episodes/, config/pipeline.json, Actions runs], writes: [config/pipeline.json, episodes/settings/<id>.json, topics/requests.yaml, status/audit-approvals.yaml], breaks: owner steers blind, owner: dashboard}
+  - {id: mac.runner, label: Mac runner, kind: machine, trigger: 'self-hosted runner anants-macbook-air, label reelmaker-mac', writes: [~/Desktop/reelmaker], breaks: 'builds when builder=mac (offline daily 08:25-08:50 IST)', owner: build}
+  - {id: claude.ticks, label: ticks, kind: claude, trigger: 'scheduled task ''reelmaker pipeline tick'' trig_01JXyzphdzn9u46RBhGo9KxP (hourly :05)', reads: [docs/14-continuous.md], writes: [status/tick.json, episodes/, render/*], breaks: no new batches; clock loop backstop, owner: ticks}
+  - {id: claude.trend-watch, label: trend watch, kind: claude, trigger: 'scheduled task ''Trend watch check-in'' trig_016MATm4cpDYyVnRUHzKsGYK (07:17 13:17 19:17 01:17 IST)', reads: [status/trends.json], writes: [status/reports/trends.md], breaks: trends not raised to the owner, owner: trends}
+  - {id: claude.editing-checkin, label: editing checkin, kind: claude, trigger: 'scheduled task trig_01By2QPM1gHvz9zDg2SboNCi (every 3 h :21; delete itself after batch 7 builds)', reads: [docs/14-continuous.md], writes: [render/<batch7>], breaks: batch 7 stays held, owner: editing}
+  - {id: claude.xmas-reminder, label: xmas reminder, kind: claude, trigger: 'one-shot trig_01XzQNxtv4HNxH38Uw58jvL1 at 2026-12-17 04:30Z', breaks: Christmas batch question, owner: trends}
+  - {id: svc.github, label: Github, kind: service, trigger: '-', breaks: everything automatic, owner: lead}
+  - {id: svc.youtube, label: Youtube, kind: service, trigger: 'YouTube Data API v3 + Analytics (YT_REFRESH_TOKEN, full youtube scope)', breaks: 'uploads, schedules, stats, covers, trends(YT)', owner: growth}
+  - {id: svc.instagram, label: Instagram, kind: service, trigger: 'Graph API (IG_API vars, IG_TOKEN), 100 posts/24 h', breaks: 'Instagram posts, trends(IG)', owner: instagram}
+  - {id: svc.cronjob, label: Cronjob, kind: service, trigger: 'owner''s cron-job.org job, every 5 min, POST clock.yml dispatch', breaks: clock chain restart within 5 min (the tick still restarts it within 1 h), owner: scheduler}
+  - {id: svc.ntfy, label: Ntfy, kind: service, trigger: ntfy.sh topic from config ntfy_topic, breaks: phone alerts (issue + dashboard still show problems), owner: scheduler}
+  - {id: svc.wikimedia, label: Wikimedia, kind: service, trigger: Commons API + pageviews (vars.WIKIMEDIA_CONTACT), breaks: 'photos, trend radar', owner: build}
+  - {id: svc.unsplash, label: Unsplash, kind: service, trigger: 'UNSPLASH_ACCESS_KEY, 50 req/h, fallback only', breaks: fallback photos, owner: build}
+  - {id: svc.openverse, label: Openverse, kind: service, trigger: anonymous (throttled) unless OPENVERSE_* secrets, breaks: extra photo candidates, owner: build}
 
-  # ---------------------------------------------------------------- Python modules
-  mod.produce: {kind: module, trigger: "wf.produce, wf.render-check", reads: [episodes/*.yaml], writes: [out/, episodes/published.json], depends: [mod.compose, mod.narrate, mod.score, mod.photos, mod.maptiles, mod.master, mod.posting, mod.upload], breaks: "builds and uploads", owner: lead}
-  mod.posting: {kind: module, trigger: imported, reads: [config/pipeline.json, episodes/settings/, episodes/uploads/], writes: [], depends: [data.config], breaks: "slots, buffer, platform lists for produce, instagram, watchdog, cleanup", owner: lead}
-  mod.upload: {kind: module, trigger: imported, reads: [YT_* secrets, IG_TOKEN], writes: [episodes/uploads/<id>.json], depends: [svc.youtube, svc.instagram], breaks: "every upload", owner: lead}
-  mod.instagram: {kind: module, trigger: wf.instagram, reads: [episodes/uploads/, status/stats.json, config/pipeline.json], writes: [episodes/uploads/<id>.json], depends: [mod.posting, mod.upload, mod.master, mod.cleanup], breaks: "Instagram posting; dashboard forecast copies its rules", owner: instagram}
-  mod.master: {kind: module, trigger: imported, reads: [episodes/*.yaml], writes: ["releases master-<id>"], depends: [svc.github], breaks: "render-once; posting re-renders on GitHub", owner: lead}
-  mod.cleanup: {kind: module, trigger: "after each post", reads: [episodes/published.json, episodes/uploads/], writes: ["deletes master-<id>, review/<id>/"], depends: [mod.posting], breaks: "masters and review folders pile up", owner: lead}
-  mod.clock: {kind: module, trigger: "wf.clock, wf.watchdog, tick step 0a", reads: [.github/workflows/*.yml], writes: [workflow dispatches], depends: [svc.github], breaks: "timed jobs", owner: scheduler}
-  mod.watchdog: {kind: module, trigger: wf.watchdog, reads: [status/tick.json, status/ig_token.json], writes: [status/watchdog.json], depends: [mod.clock, mod.posting, mod.instagram, mod.notify], breaks: "hourly alerts", owner: scheduler}
-  mod.notify: {kind: module, trigger: imported, reads: [config/pipeline.json ntfy_topic], writes: [ntfy push], depends: [svc.ntfy], breaks: "phone alerts", owner: scheduler}
-  mod.trends: {kind: module, trigger: wf.trends, reads: [research/calendar.yaml], writes: [status/trends.json], depends: [svc.wikimedia, svc.youtube, svc.instagram], breaks: "trend radar", owner: trends}
-  mod.stats: {kind: module, trigger: wf.stats, reads: [episodes/uploads/], writes: [status/stats.json], depends: [svc.youtube, mod.upload], breaks: "views, Instagram pick order", owner: growth}
-  mod.cover: {kind: module, trigger: wf.covers-set, reads: [episodes/*.yaml], writes: [status/covers/], depends: [mod.photos, mod.upload], breaks: "custom thumbnails", owner: thumbnails}
-  mod.scout: {kind: module, trigger: wf.render-check, reads: [episodes/*.yaml photos_wanted], writes: [review/<id>/photos/], depends: [mod.sources, mod.photos], breaks: "photo candidates", owner: build}
-  mod.sources: {kind: module, trigger: imported, reads: [], writes: [], depends: [mod.commons, svc.wikimedia, svc.openverse, svc.unsplash], breaks: "scouting beyond Commons", owner: build}
-  mod.photos: {kind: module, trigger: imported, reads: [], writes: [photo cache], depends: [mod.commons, mod.sources, svc.wikimedia, svc.unsplash], breaks: "every build", owner: build}
-  mod.commons: {kind: module, trigger: imported, reads: [], writes: [], depends: [svc.wikimedia], breaks: "photos", owner: build}
-  mod.review: {kind: module, trigger: wf.render-check, reads: [out/], writes: [review/<id>/sheet.jpg], depends: [], breaks: "contact sheets the tick checks", owner: build}
-  mod.compose: {kind: module, trigger: mod.produce, reads: [style/stylesheet.yaml, reelmaker/templates], writes: [out/<id>/upload.mp4], depends: [mod.pieces, mod.scenes, mod.edit], breaks: "rendering (render code: editing chat only)", owner: editing}
-  mod.pieces: {kind: module, trigger: imported, reads: [], writes: [], depends: [], breaks: "set-pieces", owner: editing}
-  mod.scenes: {kind: module, trigger: imported, reads: [], writes: [], depends: [], breaks: "animated scenes", owner: editing}
-  mod.edit: {kind: module, trigger: imported, reads: [], writes: [], depends: [], breaks: "cuts and mix", owner: editing}
-  mod.narrate: {kind: module, trigger: imported, reads: [models/], writes: [voice + word times], depends: [mod.voice], breaks: "voice", owner: lead}
-  mod.voice: {kind: module, trigger: imported, reads: [models/ (Kokoro)], writes: [], depends: [], breaks: "voice", owner: lead}
-  mod.score: {kind: module, trigger: imported, reads: [], writes: [music + sfx], depends: [mod.edit], breaks: "music", owner: lead}
-  mod.maptiles: {kind: module, trigger: imported, reads: [EOX tiles], writes: [], depends: [], breaks: "map shots", owner: lead}
-  mod.dots: {kind: module, trigger: "CLI (ticks, research)", reads: [research/anchors.yaml], writes: [stdout], depends: [], breaks: "research leads", owner: ticks}
-  mod.audit: {kind: module, trigger: wf.audit, reads: [config/system-map.yaml, Actions runs, branches, releases, status/*], writes: [status/audit.json], depends: [mod.clock, mod.posting, mod.cleanup, mod.notify], breaks: "the audit", owner: auditor}
-  mod.build: {kind: module, trigger: "nothing (v0 CLI, README only)", reads: [episodes/*.yaml], writes: [out/], depends: [mod.render, mod.voice, mod.commons], breaks: nothing, owner: lead}
-  mod.render: {kind: module, trigger: "only mod.build (v0 ffmpeg Ken Burns)", reads: [], writes: [], depends: [], breaks: nothing, owner: lead}
-
-  # ---------------------------------------------------------------- data on main / GitHub
-  data.config: {kind: file, trigger: "owner via dashboard", reads: [], writes: [config/pipeline.json], depends: [], breaks: "slots, buffer, pause, Instagram on/off, builder, ntfy topic", owner: dashboard}
-  data.episodes: {kind: files, trigger: "ticks, batch/trend chats", reads: [], writes: [episodes/*.yaml, episodes/settings/, episodes/uploads/, episodes/published.json], depends: [], breaks: "what gets built and posted", owner: ticks}
-  status.tick: {kind: file, trigger: "every Claude tick", reads: [], writes: [status/tick.json], depends: [claude.ticks], breaks: "watchdog says the tick stopped", owner: ticks}
-  status.watchdog: {kind: file, trigger: wf.watchdog, reads: [], writes: [status/watchdog.json], depends: [wf.watchdog], breaks: "dashboard alert box", owner: scheduler}
-  status.stats: {kind: file, trigger: wf.stats, reads: [], writes: [status/stats.json], depends: [wf.stats], breaks: "Instagram pick order, dashboard library", owner: growth}
-  status.trends: {kind: file, trigger: wf.trends, reads: [], writes: [status/trends.json], depends: [wf.trends], breaks: "dashboard trends", owner: trends}
-  status.covers: {kind: files, trigger: wf.covers-set, reads: [], writes: [status/covers/, status/covers.json], depends: [wf.covers-set], breaks: "Instagram cover", owner: thumbnails}
-  status.ig_token: {kind: file, trigger: wf.instagram-token, reads: [], writes: [status/ig_token.json], depends: [wf.instagram-token], breaks: "token expiry warning", owner: instagram}
-  status.audit: {kind: file, trigger: wf.audit, reads: [], writes: [status/audit.json], depends: [wf.audit], breaks: "dashboard System health", owner: auditor}
-  status.reports: {kind: files, trigger: "every chat", reads: [], writes: [status/reports/*.md], depends: [], breaks: "lead loses the picture", owner: lead}
-  gh.masters: {kind: releases, trigger: "wf.render-check puts, cleanup deletes", reads: [], writes: ["releases master-<id> (full video)"], depends: [svc.github], breaks: "posting re-renders on GitHub (slow) or fails", owner: lead}
-  gh.render-branches: {kind: branches, trigger: "ticks, trend chat, editing/thumbnail chats", reads: [], writes: ["render/*"], depends: [], breaks: "builds", owner: ticks}
-  gh.previews: {kind: branch, trigger: wf.render-check, reads: [], writes: ["previews (one commit, 720p mp4 per reel)"], depends: [wf.render-check], breaks: "dashboard 'Watch preview'", owner: dashboard}
-  gh.secrets:
-    kind: secrets
-    trigger: owner
-    reads: []
-    writes: [YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, IG_TOKEN, SECRETS_PAT, UNSPLASH_ACCESS_KEY, OPENVERSE_CLIENT_ID, OPENVERSE_CLIENT_SECRET, FLICKR_API_KEY, PEXELS_API_KEY, FB_APP_ID, FB_APP_SECRET, "vars: IG_API, IG_USER_ID, WIKIMEDIA_CONTACT, REVIEW_RUNNER"]
-    depends: []
-    breaks: "uploads (YT_*), Instagram (IG_*), Mac builds (REVIEW_RUNNER)"
-    owner: lead
-
-  # ---------------------------------------------------------------- dashboard, Mac, Claude
-  dash.control-room: {kind: page, trigger: "owner opens anant0419.github.io/reelmaker-studio", reads: [status/*, episodes/, config/pipeline.json, Actions runs], writes: [config/pipeline.json, episodes/settings/<id>.json, topics/requests.yaml, status/cleanup-approved.json], depends: [svc.github, status.watchdog, status.stats, status.audit], breaks: "owner steers blind", owner: dashboard}
-  mac.runner: {kind: machine, trigger: "self-hosted runner anants-macbook-air, label reelmaker-mac", reads: [], writes: ["~/Desktop/reelmaker"], depends: [], breaks: "builds when builder=mac (offline daily 08:25-08:50 IST)", owner: build}
-  claude.ticks: {kind: claude, trigger: "scheduled task 'reelmaker pipeline tick' trig_01JXyzphdzn9u46RBhGo9KxP (hourly :05)", reads: [docs/14-continuous.md], writes: [status/tick.json, episodes/, render/*], depends: [svc.github], breaks: "no new batches; clock loop backstop", owner: ticks}
-  claude.trend-watch: {kind: claude, trigger: "scheduled task 'Trend watch check-in' trig_016MATm4cpDYyVnRUHzKsGYK (07:17 13:17 19:17 01:17 IST)", reads: [status/trends.json], writes: [status/reports/trends.md], depends: [status.trends], breaks: "trends not raised to the owner", owner: trends}
-  claude.editing-checkin: {kind: claude, trigger: "scheduled task trig_01By2QPM1gHvz9zDg2SboNCi (every 3 h :21; delete itself after batch 7 builds)", reads: [docs/14-continuous.md], writes: [render/<batch7>], depends: [], breaks: "batch 7 stays held", owner: editing}
-  claude.xmas-reminder: {kind: claude, trigger: "one-shot trig_01XzQNxtv4HNxH38Uw58jvL1 at 2026-12-17 04:30Z", reads: [], writes: [], depends: [], breaks: "Christmas batch question", owner: trends}
-
-  # ---------------------------------------------------------------- outside services
-  svc.github: {kind: service, trigger: "-", reads: [], writes: [], depends: [], breaks: "everything automatic", owner: lead}
-  svc.youtube: {kind: service, trigger: "YouTube Data API v3 + Analytics (YT_REFRESH_TOKEN, full youtube scope)", reads: [], writes: [], depends: [gh.secrets], breaks: "uploads, schedules, stats, covers, trends(YT)", owner: growth}
-  svc.instagram: {kind: service, trigger: "Graph API (IG_API vars, IG_TOKEN), 100 posts/24 h", reads: [], writes: [], depends: [gh.secrets], breaks: "Instagram posts, trends(IG)", owner: instagram}
-  svc.cronjob: {kind: service, trigger: "owner's cron-job.org job, every 5 min, POST clock.yml dispatch", reads: [], writes: [], depends: [], breaks: "clock chain restart within 5 min (the tick still restarts it within 1 h)", owner: scheduler}
-  svc.ntfy: {kind: service, trigger: "ntfy.sh topic from config ntfy_topic", reads: [], writes: [], depends: [], breaks: "phone alerts (issue + dashboard still show problems)", owner: scheduler}
-  svc.wikimedia: {kind: service, trigger: "Commons API + pageviews (vars.WIKIMEDIA_CONTACT)", reads: [], writes: [], depends: [], breaks: "photos, trend radar", owner: build}
-  svc.unsplash: {kind: service, trigger: "UNSPLASH_ACCESS_KEY, 50 req/h, fallback only", reads: [], writes: [], depends: [], breaks: "fallback photos", owner: build}
-  svc.openverse: {kind: service, trigger: "anonymous (throttled) unless OPENVERSE_* secrets", reads: [], writes: [], depends: [], breaks: "extra photo candidates", owner: build}
+edges:
+  - {from: mod.clock, to: wf.clock}
+  - {from: svc.github, to: wf.clock}
+  - {from: svc.cronjob, to: wf.clock}
+  - {from: svc.ntfy, to: wf.clock}
+  - {from: mod.produce, to: wf.produce}
+  - {from: mod.posting, to: wf.produce}
+  - {from: mod.master, to: wf.produce}
+  - {from: mod.upload, to: wf.produce}
+  - {from: mod.cleanup, to: wf.produce}
+  - {from: svc.youtube, to: wf.produce}
+  - {from: data.config, to: wf.produce}
+  - {from: data.episodes, to: wf.produce}
+  - {from: gh.masters, to: wf.produce}
+  - {from: mod.scout, to: wf.render-check}
+  - {from: mod.produce, to: wf.render-check}
+  - {from: mod.review, to: wf.render-check}
+  - {from: mod.master, to: wf.render-check}
+  - {from: mac.runner, to: wf.render-check}
+  - {from: svc.wikimedia, to: wf.render-check}
+  - {from: svc.unsplash, to: wf.render-check}
+  - {from: svc.openverse, to: wf.render-check}
+  - {from: mod.instagram, to: wf.instagram}
+  - {from: mod.upload, to: wf.instagram}
+  - {from: mod.cleanup, to: wf.instagram}
+  - {from: svc.instagram, to: wf.instagram}
+  - {from: svc.ntfy, to: wf.instagram}
+  - {from: gh.masters, to: wf.instagram}
+  - {from: data.config, to: wf.instagram}
+  - {from: mod.upload, to: wf.instagram-token}
+  - {from: mod.instagram, to: wf.instagram-token}
+  - {from: svc.instagram, to: wf.instagram-token}
+  - {from: mod.upload, to: wf.instagram-check}
+  - {from: svc.instagram, to: wf.instagram-check}
+  - {from: mod.watchdog, to: wf.watchdog}
+  - {from: mod.clock, to: wf.watchdog}
+  - {from: mod.notify, to: wf.watchdog}
+  - {from: svc.ntfy, to: wf.watchdog}
+  - {from: wf.clock, to: wf.watchdog}
+  - {from: mod.trends, to: wf.trends}
+  - {from: svc.youtube, to: wf.trends}
+  - {from: svc.instagram, to: wf.trends}
+  - {from: svc.wikimedia, to: wf.trends}
+  - {from: mod.stats, to: wf.stats}
+  - {from: svc.youtube, to: wf.stats}
+  - {from: mod.cover, to: wf.covers-set}
+  - {from: mod.photos, to: wf.covers-set}
+  - {from: svc.youtube, to: wf.covers-set}
+  - {from: svc.wikimedia, to: wf.covers-set}
+  - {from: mod.upload, to: wf.schedule-public}
+  - {from: svc.youtube, to: wf.schedule-public}
+  - {from: mod.master, to: wf.masters}
+  - {from: mod.cleanup, to: wf.masters}
+  - {from: mod.audit, to: wf.audit}
+  - {from: mod.notify, to: wf.audit}
+  - {from: svc.ntfy, to: wf.audit}
+  - {from: wf.clock, to: wf.audit}
+  - {from: mod.compose, to: mod.produce}
+  - {from: mod.narrate, to: mod.produce}
+  - {from: mod.score, to: mod.produce}
+  - {from: mod.photos, to: mod.produce}
+  - {from: mod.maptiles, to: mod.produce}
+  - {from: mod.master, to: mod.produce}
+  - {from: mod.posting, to: mod.produce}
+  - {from: mod.upload, to: mod.produce}
+  - {from: data.config, to: mod.posting}
+  - {from: svc.youtube, to: mod.upload}
+  - {from: svc.instagram, to: mod.upload}
+  - {from: mod.posting, to: mod.instagram}
+  - {from: mod.upload, to: mod.instagram}
+  - {from: mod.master, to: mod.instagram}
+  - {from: mod.cleanup, to: mod.instagram}
+  - {from: svc.github, to: mod.master}
+  - {from: mod.posting, to: mod.cleanup}
+  - {from: svc.github, to: mod.clock}
+  - {from: mod.clock, to: mod.watchdog}
+  - {from: mod.posting, to: mod.watchdog}
+  - {from: mod.instagram, to: mod.watchdog}
+  - {from: mod.notify, to: mod.watchdog}
+  - {from: svc.ntfy, to: mod.notify}
+  - {from: svc.wikimedia, to: mod.trends}
+  - {from: svc.youtube, to: mod.trends}
+  - {from: svc.instagram, to: mod.trends}
+  - {from: svc.youtube, to: mod.stats}
+  - {from: mod.upload, to: mod.stats}
+  - {from: mod.photos, to: mod.cover}
+  - {from: mod.upload, to: mod.cover}
+  - {from: mod.sources, to: mod.scout}
+  - {from: mod.photos, to: mod.scout}
+  - {from: mod.commons, to: mod.sources}
+  - {from: svc.wikimedia, to: mod.sources}
+  - {from: svc.openverse, to: mod.sources}
+  - {from: svc.unsplash, to: mod.sources}
+  - {from: mod.commons, to: mod.photos}
+  - {from: mod.sources, to: mod.photos}
+  - {from: svc.wikimedia, to: mod.photos}
+  - {from: svc.unsplash, to: mod.photos}
+  - {from: svc.wikimedia, to: mod.commons}
+  - {from: mod.pieces, to: mod.compose}
+  - {from: mod.scenes, to: mod.compose}
+  - {from: mod.edit, to: mod.compose}
+  - {from: mod.voice, to: mod.narrate}
+  - {from: mod.edit, to: mod.score}
+  - {from: mod.clock, to: mod.audit}
+  - {from: mod.posting, to: mod.audit}
+  - {from: mod.cleanup, to: mod.audit}
+  - {from: mod.notify, to: mod.audit}
+  - {from: mod.render, to: mod.build}
+  - {from: mod.voice, to: mod.build}
+  - {from: mod.commons, to: mod.build}
+  - {from: claude.ticks, to: status.tick}
+  - {from: wf.watchdog, to: status.watchdog}
+  - {from: wf.stats, to: status.stats}
+  - {from: wf.trends, to: status.trends}
+  - {from: wf.covers-set, to: status.covers}
+  - {from: wf.instagram-token, to: status.ig_token}
+  - {from: wf.audit, to: status.audit}
+  - {from: svc.github, to: gh.masters}
+  - {from: wf.render-check, to: gh.previews}
+  - {from: svc.github, to: dash.control-room}
+  - {from: status.watchdog, to: dash.control-room}
+  - {from: status.stats, to: dash.control-room}
+  - {from: status.audit, to: dash.control-room}
+  - {from: svc.github, to: claude.ticks}
+  - {from: status.trends, to: claude.trend-watch}
+  - {from: gh.secrets, to: svc.youtube}
+  - {from: gh.secrets, to: svc.instagram}
