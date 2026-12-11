@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T15:15:55Z",
+ "at": "2026-12-11T18:21:02Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -48,7 +48,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1585,
+   "viewCount": 1588,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -61,7 +61,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1246,
+   "viewCount": 1247,
    "likeCount": 27,
    "commentCount": 0
   },
@@ -100,7 +100,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 1036,
+   "viewCount": 1038,
    "likeCount": 17,
    "commentCount": 0
   },
@@ -165,7 +165,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 996,
+   "viewCount": 997,
    "likeCount": 22,
    "commentCount": 0
   },
@@ -191,7 +191,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1318,
+   "viewCount": 1327,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -269,7 +269,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1009,
+   "viewCount": 1010,
    "likeCount": 18,
    "commentCount": 0
   },
@@ -282,8 +282,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 959,
-   "likeCount": 22,
+   "viewCount": 961,
+   "likeCount": 23,
    "commentCount": 0
   },
   {
@@ -295,7 +295,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 75,
+   "viewCount": 195,
    "likeCount": 2,
    "commentCount": 0
   },
@@ -308,7 +308,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 491,
+   "viewCount": 511,
    "likeCount": 5,
    "commentCount": 1
   },
@@ -321,8 +321,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 84,
-   "likeCount": 1,
+   "viewCount": 322,
+   "likeCount": 11,
    "commentCount": 0
   },
   {
@@ -412,8 +412,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 577,
-   "likeCount": 21,
+   "viewCount": 947,
+   "likeCount": 26,
    "commentCount": 0
   },
   {
@@ -477,8 +477,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 103,
-   "likeCount": 5,
+   "viewCount": 161,
+   "likeCount": 11,
    "commentCount": 0
   },
   {
@@ -490,7 +490,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1098,
+   "viewCount": 1121,
    "likeCount": 13,
    "commentCount": 1
   },
@@ -503,7 +503,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2082,
+   "viewCount": 2078,
    "likeCount": 54,
    "commentCount": 0
   },
