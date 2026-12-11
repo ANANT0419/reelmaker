@@ -1,0 +1,38 @@
+# System audit (docs/21-system-map.md, reelmaker/audit.py): daily, on demand, and the approved cleanup.
+#  - daily (the clock dispatches it; GitHub cron is only a backup) and Run workflow: writes status/audit.json,
+#    phone alert (ntfy) only for NEW real problems.
+#  - a push of status/cleanup-approved.json (dashboard Approve button, or a chat after the owner's yes) runs the
+#    cleanup: it removes exactly the approved ids that the audit still proposes. Nothing else is ever deleted.
+name: audit
+on:
+  schedule: [{cron: "47 3 * * *"}]   # 09:17 IST
+  workflow_dispatch:
+    inputs:
+      action: {description: "audit or cleanup (approved items only)", required: false, default: audit}
+  push:
+    branches: [main]
+    paths: ["status/cleanup-approved.json"]
+permissions: {contents: write, actions: read}
+concurrency: {group: audit, cancel-in-progress: false}
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
+          IG_API: ${{ vars.IG_API }}
+          ACTION: ${{ github.event_name == 'push' && 'cleanup' || inputs.action || 'audit' }}
+        run: |
+          git config user.name "reelmaker-bot"; git config user.email "actions@users.noreply.github.com"
+          if [ "$ACTION" = cleanup ]; then python3 -m reelmaker.audit cleanup; else python3 -m reelmaker.audit publish; fi
+          git add -A status/audit.json status/cleanup-approved.json review 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "audit: $(python3 -c "import json;a=json.load(open('status/audit.json'));print(a['score'],a['state'])")"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1
