@@ -1,0 +1,21 @@
+# Cover samples for review (thumbnails chat, docs/18-thumbnails.md). Runs on render/thumbs-* branches only:
+# renders out/covers/<id>.jpg + review sheets for the episodes in review/covers.txt, commits them to review/covers/.
+name: covers
+on:
+  push:
+    branches: ["render/thumbs-*"]
+    paths: ["reelmaker/cover.py", "review/covers.txt", "episodes/*.yaml", ".github/workflows/covers.yml"]
+permissions: { contents: write }
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests pyyaml pillow
+      - env: { WIKIMEDIA_CONTACT: "${{ vars.WIKIMEDIA_CONTACT }}" }
+        run: python -m reelmaker.cover $(sed 's#^#episodes/#; s#$#.yaml#' review/covers.txt | xargs -n1 sh -c 'ls $0 2>/dev/null || ls episodes/$(basename $0 .yaml)-*.yaml') --sheet --out review/covers || true
+      - run: |
+          git config user.name "reelmaker-bot"; git config user.email "reelmaker-bot@users.noreply.github.com"
+          git add review/covers; git diff --cached --quiet && exit 0
+          git commit -qm "cover samples [skip ci]"; git pull -q --rebase && git push -q
