@@ -35,6 +35,7 @@ The lead chat does not do module work. When the owner brings a task there, the l
 - **Reelmaker: on-time scheduler** (session_01JivD56631Ck8hwcmwVc6h8): GitHub cron, the clock backstop, external exact-time triggers (docs/17-scheduler.md).
 - **Reelmaker: thumbnails & CTR** (session_01JivD553frCEzutubfUwwBn): Shorts/Reels covers, first frame, CTR study (docs/18-thumbnails.md, mailbox thumbnails.md).
 - **Reelmaker: editing & motion** (session_01JivD55ceiegPUhV6DVoiaN): editing level (study of @LENSGRAPHER Shorts), camera moves, transitions, more visuals per photo (docs/19-editing.md, mailbox editing.md).
+- **Reelmaker: breakout study** (session_01JivD54iuzLX6yuCWTkPiF8): why Shorts channels explode; scored checklist for every aspect of a Short (docs/20-breakout.md, mailbox breakout.md).
 New chats: start them in the cloud with the repo selected.
 
 ## Reporting back to the lead chat (every branch chat)
