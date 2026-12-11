@@ -1,5 +1,6 @@
 # Pipeline tick reports (newest first)
 
+- 2026-12-11 11:40Z · Per the owner (Pro plan): ticks now every 3 h on Sonnet and no longer research or write scripts; when the buffer is low they ask the research chat (batch 7 is already with it). docs/14 "One tick" step 3 and the docs/13 row updated.
 - 2026-12-10 22:05Z · Batch 6 complete: all 6 ready (0054 last). 18 reels scheduled ahead (cap 20), so no new batch this tick; research resumes when the buffer drops.
 - 2026-12-10 21:05Z · 0050, 0051, 0052, 0053, 0055 ready (they post automatically). 0054 rebuilding: no free photo of shaven pilgrims exists (the search keeps finding Tirumala butterflies), so its hook now shows the temple's gold dome.
 - 2026-12-10 20:05Z · Batch 6 photos picked; 0050–0053 and 0055 building, 0054 re-scouting (the tonsure search found butterflies). Some shots use the temple instead of the exact object (no free photos of the doorless houses, lockless bank, floating bricks or burial garden). Ticks 16:05–19:05Z missed (worker restarts); nothing broke.

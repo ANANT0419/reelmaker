@@ -6,7 +6,7 @@ each started with a short prompt and finished with a handoff in `docs/10-status.
 | Chat | Owns | Starts from |
 |---|---|---|
 | **Lead chat** (one at a time) | Plans, decides what's next, starts the other chats, keeps `docs/10-status.md` | `docs/10-status.md` |
-| **Pipeline tick** (scheduled, every 4 h, fresh session) | Moves every batch one step: research → photos → build → checks → ready (`docs/14-continuous.md`) | `docs/14-continuous.md` |
+| **Pipeline tick** (scheduled, every 3 h, fresh session; Sonnet) | Moves every batch one step: research → photos → build → checks → ready (`docs/14-continuous.md`) | `docs/14-continuous.md` |
 | **Batch chat** (one per batch, e.g. "Temple batch 2") | Modules 2-3 + 9 for its episodes: research, script, photo picks, build, fix, report | its episodes + `docs/09-research-method.md` |
 | **Studio chat** | Module 12 (`studio/index.html`, copy in `reelmaker-studio`) | `docs/08-studio.md` |
 | **Module chat** (as needed, e.g. "Photos module", "Voice: test CosyVoice2") | One module's upgrade | `docs/12-modules.md` row + its files |
@@ -25,7 +25,7 @@ The lead chat does not do module work. When the owner brings a task there, the l
 
 ## Current chats (Dec 10)
 - **Lead**: this one (session_01JivD5232a2FZqUmyd8fBtv): decisions, fixes, wiring.
-- **Reelmaker: pipeline ticks (24/7)** (session_01JivD544Cp1m92G9icir1rU): hourly research, photos, checks, ready. Fed by the scheduled task.
+- **Reelmaker: pipeline ticks (24/7)** (session_01JivD544Cp1m92G9icir1rU): every 3 h (Sonnet, owner Dec 11): heartbeat, clock, builds to ready, ledger; asks the research chat for new batches instead of researching. Fed by the scheduled task.
 - **Reelmaker: Mission Control dashboard** (session_01JivD552c6qHttsbPjSakM7): replaces the old Studio; mockups first.
 - **Reelmaker: Instagram** (session_01JivD56La7cLyn61TxRX5jw): Instagram Reels posting at the slot times; owner does the Meta login.
 - **YouTube access and stats** (`reelmaker/stats.py`, `stats.yml`, the full-scope login): owned by the growth chat from now on.
