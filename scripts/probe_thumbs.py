@@ -1,37 +1,41 @@
-"""One-off probe (thumbnails chat): what can our token read about Shorts surfaces? Prints aggregate numbers only."""
-import json
-from datetime import date
+"""One-off probe (thumbnails chat), round 2: public stats of niche Shorts (Data API, read-only)."""
+import re
 import requests
 from reelmaker.upload import yt_token
-from reelmaker.stats import our_videos
 
-tok = yt_token()
-H = {"Authorization": f"Bearer {tok}"}
-END = date.today().isoformat()
+H = {"Authorization": f"Bearer {yt_token()}"}
+API = "https://www.googleapis.com/youtube/v3/"
 
-def q(label, **p):
-    p = {"ids": "channel==MINE", "startDate": "2026-11-01", "endDate": END, **p}
-    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", headers=H, params=p, timeout=60)
-    print(f"\n### {label}  [{r.status_code}]")
-    if r.status_code != 200:
-        print(r.text[:400]); return
-    j = r.json(); print([h["name"] for h in j.get("columnHeaders", [])])
-    for row in j.get("rows", [])[:60]: print(row)
+def get(ep, **p):
+    r = requests.get(API + ep, headers=H, params=p, timeout=30); r.raise_for_status(); return r.json()
 
-q("views by traffic source", metrics="views,estimatedMinutesWatched", dimensions="insightTrafficSourceType", sort="-views")
-q("views by source x content type", metrics="views", dimensions="insightTrafficSourceType,creatorContentType", sort="-views")
-q("thumbnail impressions (channel)", metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate")
-q("thumbnail impressions by content type", metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate,views", dimensions="creatorContentType")
-q("thumbnail impressions by video", metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate,views", dimensions="video", sort="-views", maxResults=60)
-q("views by source x day (last 10d)", metrics="views", dimensions="day,insightTrafficSourceType", startDate="2026-12-01", sort="day")
-q("search terms (YT_SEARCH detail)", metrics="views", dimensions="insightTrafficSourceDetail", filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=25)
-q("engagedViews/shorts", metrics="views,engagedViews", dimensions="creatorContentType")
-# Channel status: can we set custom thumbnails at all?
-r = requests.get("https://www.googleapis.com/youtube/v3/channels", headers=H, params={"part": "status,snippet", "mine": "true"}, timeout=30)
-st = (r.json().get("items") or [{}])[0].get("status", {})
-print("\n### channel status", r.status_code, {k: st.get(k) for k in ("longUploadsStatus", "isLinked", "madeForKids", "privacyStatus")})
-# Current thumbnails of two public Shorts (default = auto frame)
-vids = list(our_videos())[:3]
-r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=H, params={"part": "snippet", "id": ",".join(vids)}, timeout=30)
-for it in r.json().get("items", []):
-    print(it["id"], {k: v.get("url") for k, v in it["snippet"].get("thumbnails", {}).items()})
+def secs(d):
+    m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+    return sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
+
+def videos(ids):
+    out = []
+    for i in range(0, len(ids), 50):
+        for it in get("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i+50])).get("items", []):
+            s = secs(it["contentDetails"].get("duration"))
+            if s <= 180:
+                out.append((int(it["statistics"].get("viewCount", 0)), it["id"], s, it["snippet"]["publishedAt"][:10],
+                            it["snippet"]["channelTitle"], it["snippet"]["channelId"], it["snippet"]["title"]))
+    return out
+
+ids = [l.strip() for l in open("scripts/probe_ids.txt") if l.strip()]
+rows = videos(ids)
+print("### SEARCH")
+for r in sorted(rows, reverse=True): print("\t".join(map(str, r)))
+chans = {r[5] for r in sorted(rows, reverse=True)[:25]}
+for h in ["StoriesUnarchived", "PraveenMohan", "thetemplegirl"]:
+    it = get("channels", part="id", forHandle=h).get("items")
+    if it: chans.add(it[0]["id"])
+print("### CHANNELS")
+for c in chans:
+    ch = get("channels", part="contentDetails,statistics,snippet", id=c)["items"][0]
+    up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    pl = get("playlistItems", part="contentDetails", playlistId=up, maxResults=50)
+    vs = videos([i["contentDetails"]["videoId"] for i in pl.get("items", [])])
+    print(f"## {ch['snippet']['title']}\t{c}\tsubs={ch['statistics'].get('subscriberCount')}\tshorts_in_last50={len(vs)}")
+    for r in sorted(vs, reverse=True)[:12]: print("\t".join(map(str, r[:5] + (r[6],))))
