@@ -69,9 +69,18 @@ button{cursor:pointer}
 .say-line .ok{color:var(--live)}.say-line .warn{color:var(--warn)}.say-line .bad{color:var(--bad)}
 
 /* layout */
-.row{display:grid;gap:14px;margin-top:14px}
-.card{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative;min-width:0}
-.lbl{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+.row{display:grid;gap:16px;margin-top:16px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.018),transparent 40%),var(--s1);border:1px solid var(--line);border-radius:14px;padding:18px 20px;position:relative;min-width:0;transition:border-color .3s var(--ease),box-shadow .3s var(--ease)}
+.card:hover{border-color:var(--line2);box-shadow:0 10px 30px -18px rgba(0,0,0,.7)}
+body.settled .enter{animation:none}
+.ring{width:38px;height:38px;flex:none;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:4}
+.ring .bg{stroke:var(--line2)}.ring .fg{stroke:var(--warn);stroke-linecap:round;transition:stroke-dashoffset 1s linear}
+.macpill .ring{width:16px;height:16px}.macpill .ring circle{stroke-width:5}
+.skel .lbl{opacity:.6}
+.skel:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.035) 50%,transparent 70%);background-size:200% 100%;animation:shimmer 1.4s linear infinite;pointer-events:none}
+@keyframes shimmer{from{background-position:120% 0}to{background-position:-80% 0}}
+.lbl{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);font-weight:600;line-height:1.6}
 .h{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .meta{color:var(--ink3);font-size:11.5px}
 .enter{animation:enter .5s var(--ease) both}
@@ -93,7 +102,22 @@ button{cursor:pointer}
 @keyframes grow{from{transform:scaleY(0)}to{transform:none}}
 
 /* hero */
-.hero{grid-template-columns:360px minmax(0,1fr)}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.platform{display:inline-flex;align-items:center;gap:6px}
+.platform i{width:8px;height:8px;border-radius:2px;background:#ff5a4e;display:inline-block}
+.platform.ig i{background:linear-gradient(135deg,#f9ce34,#ee2a7b 55%,#6228d7)}
+.inline-list{margin-top:12px;border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:6px}
+.inline-list div{display:grid;grid-template-columns:128px 40px minmax(0,1fr) auto;gap:10px;font-size:12px;align-items:center}
+.inline-list .w{font:11px var(--mono);color:var(--ink3);white-space:nowrap}
+.inline-list .i{font:11px var(--mono);color:var(--ink3)}
+.inline-list .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.inline-list .v{font:11px var(--mono);color:var(--ink3);text-align:right}
+.iglane{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.iglane .lane{font-size:10.5px;color:var(--ink3);letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-right:2px}
+.igp{display:inline-flex;gap:6px;align-items:center;padding:3px 9px 3px 7px;border-radius:99px;border:1px solid var(--line2);font:11px var(--mono);color:var(--ink2);text-decoration:none}
+.igp i{width:7px;height:7px;border-radius:2px;background:linear-gradient(135deg,#f9ce34,#ee2a7b 55%,#6228d7)}
+.igp.done{opacity:.45}.igp.nx{border-color:#ee2a7b;color:var(--ink)}
+.igp.open{border-style:dashed;color:var(--ink3)}
 .next{display:flex;gap:16px;margin-top:12px}
 .thumb{width:108px;height:192px;border-radius:9px;object-fit:cover;border:1px solid var(--line2);flex:none;background:var(--s2);display:block}
 .tile{display:flex;flex-direction:column;justify-content:space-between;padding:8px;overflow:hidden;color:rgba(255,255,255,.88);font-size:10px;line-height:1.25;font-weight:600;letter-spacing:-.005em}
@@ -102,7 +126,7 @@ button{cursor:pointer}
 .cd{font-size:40px;font-weight:500;letter-spacing:-.03em;margin:6px 0 2px;line-height:1.1}
 .ttl{font-size:14px;font-weight:550;line-height:1.3;margin-top:10px}
 .btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.btn{border:1px solid var(--line2);background:var(--s2);color:var(--ink);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:background .2s,border-color .2s,transform .12s var(--ease)}
+.btn{white-space:nowrap;border:1px solid var(--line2);background:var(--s2);color:var(--ink);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:background .2s,border-color .2s,transform .12s var(--ease)}
 .btn:hover{background:var(--s3)}
 .btn:active{transform:scale(.97)}
 .btn.ghost{background:none;color:var(--ink2)}
@@ -223,6 +247,7 @@ a.chip:hover{border-color:var(--line2)}
 .needs{margin-top:14px;border:1px solid rgba(245,184,90,.45);background:var(--warn-dim);border-radius:12px;padding:12px 16px}
 .needs .lbl{color:var(--warn)}
 .needs .r{display:flex;gap:10px;margin-top:6px;font-size:13px;color:#f8e2b8;align-items:baseline}
+.needs .r .tx{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .needs .r .who{font:11px var(--mono);color:var(--warn);white-space:nowrap}
 .needs .r .when{font:11px var(--mono);color:var(--ink3);white-space:nowrap;margin-left:auto}
 @media (max-width:640px){.feed .r{grid-template-columns:1fr}.needs .r{flex-wrap:wrap}}
@@ -287,6 +312,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 
 @media (max-width:1100px){
   .hero,.mid{grid-template-columns:minmax(0,1fr)}
+  .inline-list div{grid-template-columns:110px 36px minmax(0,1fr) auto}
   .health{grid-template-columns:repeat(2,minmax(0,1fr))}
   .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
   .nav{display:none}
@@ -380,9 +406,12 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 
     <section class="row hero">
       <div class="card skel" id="nextcard"><div class="lbl">Goes public next</div><div class="cd">—</div><div class="ttl">—</div></div>
+      <div class="card skel" id="igcard"><div class="lbl">Next on Instagram</div><div class="cd">—</div><div class="ttl">—</div></div>
+    </section>
+    <section class="row">
       <div class="card" id="tlcard">
         <div class="h"><span class="lbl" id="tltitle">Next 48 hours</span>
-          <div class="legend"><span>scheduled</span><span class="c">ready, likely slot</span><span class="b">open slot</span></div></div>
+          <div class="legend"><span>YouTube scheduled</span><span class="c">ready, likely slot</span><span class="b">open slot</span></div></div>
         <div class="tl" id="tl"></div>
         <div class="tlfoot"><span class="meta" id="tlfoot"></span><span class="meta mono">India time (IST)</span></div>
       </div>
@@ -452,7 +481,7 @@ dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
 <script>
 "use strict";
 // ---------------------------------------------------------------- config
-const VERSION = "2026.12.10-8";      // bump on every change; the page warns when the repo has a newer one
+const VERSION = "2026.12.11-2";      // bump on every change; the page warns when the repo has a newer one
 const BRANCH = "main";
 const REFRESH_MS = 60_000;
 const TZ = "Asia/Kolkata";
@@ -501,7 +530,7 @@ function ago(t){
   if (d < MIN) return Math.round(d/1000) + " s ago";
   if (d < HOUR) return Math.round(d/MIN) + " min ago";
   if (d < DAY) { const hh = Math.floor(d/HOUR), mm = Math.round((d%HOUR)/MIN); return hh + " h" + (mm ? " " + mm + " min" : "") + " ago"; }
-  return Math.round(d/DAY) + " days ago";
+  const dd = Math.round(d/DAY); return dd + (dd === 1 ? " day ago" : " days ago");
 }
 function dur(ms){
   if (ms == null || ms < 0) return "—";
@@ -637,13 +666,14 @@ async function load(){
   $("#refresh").classList.add("spin");
   try {
     const soft = p => p.catch(e => { if (e.kind === "auth" || e.kind === "network" || e.kind === "rate") throw e; return {__err: e}; });
-    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, rcRuns, clockRuns, issues, branches, wdog, stats, repDir] = await Promise.all([
+    const [epDir, upDir, setDir, tick, cfg, pub, ledger, reqs, runs, rcRuns, clockRuns, igRuns, issues, branches, wdog, stats, repDir] = await Promise.all([
       listDir("episodes"), listDir("episodes/uploads"), listDir("episodes/settings"),
       soft(readFile("status/tick.json")), soft(readFile("config/pipeline.json")), soft(readFile("episodes/published.json")),
       soft(readFile("docs/14-continuous.md")), soft(readFile("topics/requests.yaml")),
       soft(gh(R(`/actions/runs?per_page=80`))),
       soft(gh(R(`/actions/workflows/render-check.yml/runs?per_page=60`))),
       soft(gh(R(`/actions/workflows/clock.yml/runs?per_page=30`))),
+      soft(gh(R(`/actions/workflows/instagram.yml/runs?per_page=10`))),
       soft(gh(R(`/issues?labels=watchdog&state=all&per_page=5`))),
       soft(gh(R(`/branches?per_page=100`))),
       soft(readFile("status/watchdog.json")),
@@ -675,6 +705,7 @@ async function load(){
       runs: runs && !runs.__err ? runs.workflow_runs || [] : null, runsErr: runs && runs.__err,
       rcRuns: rcRuns && !rcRuns.__err ? rcRuns.workflow_runs || null : null,
       clockRuns: clockRuns && !clockRuns.__err ? clockRuns.workflow_runs || [] : null,
+      igRuns: igRuns && !igRuns.__err ? igRuns.workflow_runs || [] : null,
       issues: Array.isArray(issues) ? issues.filter(i => !i.pull_request) : null, issuesErr: issues && issues.__err,
       branches: Array.isArray(branches) ? branches.map(b => b.name) : [],
       wdog: j(wdog, null),
@@ -751,8 +782,42 @@ function render(){
   M = model();
   $("#app").hidden = false; $("#connect").hidden = true; $("#nav").hidden = false; $("#pill").hidden = false; $("#refresh").hidden = false;
   document.querySelectorAll(".skel").forEach(x => x.classList.remove("skel"));
-  renderBanners(); renderReports(); renderHealth(); renderOnTime(); renderMac(); renderMacPill(); renderUsage(); loadUsage(); loadJobStarts(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
+  renderBanners(); renderReports(); renderHealth(); renderIG(); renderOnTime(); renderMac(); renderMacPill(); renderUsage(); loadUsage(); loadJobStarts(); renderNext(); renderTimeline(); renderQueue(); renderControls(); renderRequests(); renderProduction(); renderLibrary();
   tickClock();
+  countUps();
+  requestAnimationFrame(() => setTimeout(() => document.body.classList.add("settled"), 700));
+}
+// Numbers count up to their new value; text that changed since the last refresh flashes once.
+const REDUCED = (() => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; } })();
+const lastVals = new Map();
+function countUps(){
+  const els = document.querySelectorAll(".hv, .col .n, .use .v, .opt b, #libtitle, #tlfoot");
+  els.forEach((el, k) => {
+    const key = (el.closest("[id]") || {}).id + ":" + k, txt = el.textContent, prev = lastVals.get(key);
+    lastVals.set(key, txt);
+    if (prev === txt) return;
+    if (prev != null) { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+    const m = txt.match(/^(\D*?)(\d+(?:\.\d+)?)(.*)$/s);
+    if (REDUCED || !m || txt.includes(":")) return;
+    const to = parseFloat(m[2]), dec = (m[2].split(".")[1] || "").length, pm = prev && prev.match(/^(\D*?)(\d+(?:\.\d+)?)/);
+    const from = pm ? parseFloat(pm[2]) : 0; if (from === to || to > 100000) return;
+    const t0 = performance.now(), D_ = 650;
+    const step = now_ => { const f = Math.min(1, (now_ - t0) / D_), e = 1 - Math.pow(1 - f, 3);
+      if (el.textContent.startsWith(m[1])) el.textContent = m[1] + (from + (to - from) * e).toFixed(dec) + m[3];
+      if (f < 1) requestAnimationFrame(step); else el.textContent = txt; };
+    requestAnimationFrame(step);
+  });
+}
+function ringSVG(frac, size){
+  const r = 15, c = 2*Math.PI*r, svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 38 38"); svg.setAttribute("class", "ring"); svg.setAttribute("aria-hidden", "true");
+  for (const [cls, off] of [["bg", 0], ["fg", c * (1 - Math.max(0, Math.min(1, frac)))]]) {
+    const ci = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    ci.setAttribute("cx", 19); ci.setAttribute("cy", 19); ci.setAttribute("r", r); ci.setAttribute("class", cls);
+    if (cls === "fg") { ci.setAttribute("stroke-dasharray", c.toFixed(1)); ci.setAttribute("stroke-dashoffset", off.toFixed(1)); }
+    svg.append(ci);
+  }
+  return svg;
 }
 
 function renderBanners(){
@@ -869,7 +934,7 @@ function thumbEl(ep, cls){
 function upcoming(){ return [...M.scheduled, ...M.projected]; }
 
 function renderNext(){
-  const c = $("#nextcard"); c.className = "card enter"; c.replaceChildren(h("div",{class:"lbl"}, "Goes public next"));
+  const c = $("#nextcard"); c.className = "card enter"; c.replaceChildren(h("div",{class:"lbl platform"}, h("i"), "Next on YouTube"));
   const nx = M.scheduled[0];
   if (!nx) {
     const p = M.projected[0];
@@ -884,6 +949,85 @@ function renderNext(){
       h("div",{class:"ttl"}, nx.title),
       h("div",{class:"meta"}, nx.id + " · uploaded " + (nx.uploadedAt ? ago(nx.uploadedAt) : "")),
       h("div",{class:"btns"}, ext(nx.yt.url, "Open on YouTube", "btn"), ext(`https://studio.youtube.com/video/${nx.yt.id}/edit`, "YouTube Studio", "btn ghost")))));
+}
+
+// ---------------------------------------------------------------- Instagram (same rules as reelmaker/instagram.py)
+// Its own slots; a reel is ready instagram_delay_hours after its YouTube public time (specials: at once);
+// at each slot the ready reel with the most YouTube views per hour goes (specials first, then oldest).
+function igModel(){
+  const cfg = D.cfg, t = now();
+  if (cfg.instagram_since == null) return {off: true};
+  const slots = [...new Set((cfg.instagram_slots_ist || ["12:00","18:30","21:30"]).filter(x => /^\d\d:\d\d$/.test(x)))].sort();
+  const delay = (Number(cfg.instagram_delay_hours ?? 24)) * HOUR, since = ts(cfg.instagram_since);
+  const st = D.stats, stAt = st ? ts(st.at) : null;
+  const vph = id => { const v = st && Array.isArray(st.videos) ? st.videos.find(x => String(x.episode) === id) : null;
+    if (!v || !v.published || v.viewCount == null || !stAt) return 0; return Number(v.viewCount) / Math.max((stAt - ts(v.published)) / HOUR, 1); };
+  const slotAtOrAfter = x => { const d0 = istDayStart(x); for (let d = 0; d < 4; d++) for (const s of slots) { const v = slotTime(d0 + d*DAY, s); if (v >= x) return v; } return x; };
+  const waiting = [], posted = [];
+  for (const [id, log] of Object.entries(D.uploads)) {
+    const yt = log.youtube || {};
+    if (log.instagram && log.instagram.at) { posted.push({id, at: log.instagram.at * 1000, url: log.instagram.url}); continue; }
+    const set = D.settings[id] || {};
+    const plats = Array.isArray(set.platforms) ? set.platforms : ["youtube", "instagram"];
+    if (!plats.includes("instagram")) continue;
+    const pub = ts(yt.publish_at) ?? (yt.at ? yt.at*1000 : null) ?? (log.instagram_at ? log.instagram_at*1000 : null);
+    if (pub == null || since == null || pub < since) continue;
+    const ready = yt.special ? pub : yt.id ? pub + delay : pub;
+    waiting.push({id, special: !!yt.special, ready, vph: vph(id), yt: yt.id ? yt : null});
+  }
+  posted.sort((a,b) => b.at - a.at);
+  const lastPost = posted[0] ? posted[0].at : 0;
+  // simulate the next slots: is the latest slot still open (within 2 h, nothing posted since)?
+  const lastSlot = (() => { let best = null; const d0 = istDayStart(t); for (const d of [0, -1]) for (const s of slots) { const v = slotTime(d0 + d*DAY, s); if (v <= t && (best == null || v > best)) best = v; } return best; })();
+  const missedSlot = lastSlot != null && t - lastSlot >= 2*HOUR && lastPost < lastSlot && waiting.some(w => slotAtOrAfter(w.ready) <= lastSlot) ? lastSlot : null;
+  let cursor = lastSlot != null && t - lastSlot < 2*HOUR && lastPost < lastSlot ? lastSlot : slotAtOrAfter(t + 1000);
+  const pool = waiting.map(w => ({...w, slot: slotAtOrAfter(w.ready)}));
+  const plan = [];
+  for (let k = 0; k < 6 && cursor; k++) {
+    const cand = pool.filter(w => w.slot <= cursor).sort((a,b) => (b.special - a.special) || (b.vph - a.vph) || (a.slot - b.slot) || a.id.localeCompare(b.id));
+    plan.push({at: cursor, pick: cand[0] || null, open: cursor <= t});
+    if (cand[0]) pool.splice(pool.indexOf(cand[0]), 1);
+    cursor = slotAtOrAfter(cursor + MIN);
+  }
+  return {slots, delay, plan, posted, waiting: waiting.length, missed: missedSlot};
+}
+function renderIG(){
+  const c = $("#igcard"); c.className = "card" + (document.body.classList.contains("settled") ? "" : " enter");
+  const G = M.ig = igModel(); c.replaceChildren(h("div",{class:"h"}, h("span",{class:"lbl platform ig"}, h("i"), "Next on Instagram"), h("span",{class:"meta"}, G.off ? "" : `${G.slots.join(" · ")} IST`)));
+  if (G.off) { c.append(h("div",{class:"empty"}, "Instagram is off (config instagram_since).")); return; }
+  // red state, same checks as the watchdog: the newest finished instagram run failed (in the last 6 h),
+  // or a slot closed 2 h ago with a ready reel and nothing posted
+  const fin = (D.igRuns || []).filter(r => r.status === "completed");
+  const lastRun = fin[0], failed = lastRun && lastRun.conclusion === "failure" && now() - ts(lastRun.created_at) < 6*HOUR ? lastRun : null;
+  const missed = G.plan.length && G.missed;
+  if (failed || missed) {
+    c.classList.add("bad");
+    c.append(h("div",{class:"banner bad", style:"margin-top:10px"}, h("span",{}, failed ? "The last Instagram posting run failed " + ago(ts(failed.created_at)) + ". " : "",
+      missed ? `The ${hm(G.missed)} slot passed without a post. ` : "", "Phone alert and watchdog say the same."),
+      failed ? ext(failed.html_url, "Open the log", "btn") : null));
+  }
+  const nx = G.plan.find(p => p.pick);
+  if (!nx) { c.append(h("div",{class:"empty"}, "No reel is waiting for Instagram yet. Reels qualify " + Math.round(G.delay/HOUR) + " h after they go public on YouTube.")); }
+  else {
+    const e = {...(M.byId[nx.pick.id] || {id: nx.pick.id, title: nx.pick.id}), yt: nx.pick.yt};
+    c.append(h("div",{class:"next"}, thumbEl(e, "thumb"),
+      h("div",{style:"min-width:0"},
+        h("div",{class:"cd mono", id:"igcd"}, nx.open ? "posting now" : countdown(nx.at - now())),
+        h("div",{class:"meta mono"}, (nx.open ? "SLOT OPEN SINCE " + hm(nx.at) : whenLabel(nx.at).toUpperCase()) + " IST"),
+        h("div",{class:"ttl"}, e.title),
+        h("div",{class:"meta"}, e.id + (nx.pick.special ? " · special (skips the wait)" : nx.pick.vph ? ` · ${Math.round(nx.pick.vph)} YouTube views/h, the best of the ready reels` : " · first in line")),
+        h("div",{class:"btns"}, nx.pick.yt ? ext(nx.pick.yt.url, "Watch on YouTube", "btn ghost") : null))));
+    if (G.plan[0] && !G.plan[0].pick) c.append(h("div",{class:"meta", style:"margin-top:8px"}, `The ${hm(G.plan[0].at)} slot has nothing ready yet, so this one waits for ${hm(nx.at)}.`));
+  }
+  const rest = G.plan.filter(p => p.pick && p !== nx).slice(0, 3);
+  const list = h("div",{class:"inline-list"});
+  for (const p of rest) { const e = M.byId[p.pick.id] || {title: p.pick.id};
+    list.append(h("div",{}, h("span",{class:"w"}, whenLabel(p.at)), h("span",{class:"i"}, p.pick.id), h("span",{class:"n", title: e.title}, e.title), h("span",{class:"v"}, p.pick.vph ? Math.round(p.pick.vph) + "/h" : ""))); }
+  const last = G.posted[0];
+  if (last) { const e = M.byId[last.id] || {title: last.id};
+    list.append(h("div",{}, h("span",{class:"w"}, "posted " + ago(last.at)), h("span",{class:"i"}, last.id), h("span",{class:"n", title: e.title}, e.title), ext(last.url, "open ↗", "v"))); }
+  if (rest.length || last) c.append(list);
+  c.append(h("div",{class:"meta", style:"margin-top:8px"}, "Forecast: reels qualify " + Math.round(G.delay/HOUR) + " h after YouTube; the best YouTube performer at each slot goes first, so the order can change as views come in."));
 }
 
 function renderTimeline(){
@@ -918,7 +1062,21 @@ function renderTimeline(){
       row.append(el); prev = st;
     }
     if (!nowPlaced && pts.length) row.append(h("span",{class:"nowm"}, h("span",{}, "NOW " + hm(t))));
-    col.append(row); tl.append(col);
+    col.append(row);
+    const G = M.ig;
+    if (G && !G.off) {
+      const lane = h("div",{class:"iglane"}, h("span",{class:"lane"}, "Instagram"));
+      const firstNext = G.plan.find(p => p.pick);
+      for (const sl of G.slots) {
+        const at = slotTime(day0, sl), p = G.plan.find(x => x.at === at);
+        const done = G.posted.find(x => x.at >= at && x.at < at + 2*HOUR);
+        if (done) { const a = ext(done.url, "", "igp done"); a.append(h("i"), sl + " " + done.id + " ✓"); lane.append(a); }
+        else if (p && p.pick) lane.append(h("span",{class:"igp" + (p === firstNext ? " nx" : ""), title: (M.byId[p.pick.id] || {}).title || ""}, h("i"), sl + " " + p.pick.id));
+        else lane.append(h("span",{class:"igp open"}, h("i"), sl + (at > t ? " —" : "")));
+      }
+      col.append(lane);
+    }
+    tl.append(col);
   }
   const later = items.filter(x => x.publishAt >= d0 + 2*DAY);
   const days = slots.length ? (M.scheduled.length / slots.length) : 0;
@@ -1214,7 +1372,7 @@ function renderMac(){
   const left = E.end == null ? null : Math.max(0, E.end - t);
   const all = left == null ? null : left + E.queued * (st.med || 0);
   body.append(
-    h("div",{class:"verdict wait"}, h("span",{class:"dot warn"}), left == null ? "Wait for the current build." : left <= 3*MIN ? "Almost: wait ~" + dur(left) + "." : "Wait ~" + dur(left) + "."),
+    h("div",{class:"verdict wait"}, E.expect ? ringSVG(E.el / E.expect) : h("span",{class:"dot warn"}), left == null ? "Wait for the current build." : left <= 3*MIN ? "Almost: wait ~" + dur(left) + "." : "Wait ~" + dur(left) + "."),
     h("div",{class:"why"}, `“${E.names[0].slice(0, 60)}” is ${dur(E.el)} into a ~${dur(E.expect)} build${E.n ? " (" + E.n + " reel" + (E.n === 1 ? "" : "s") + ")" : ""}. Closing now loses it, and it starts again from scratch later.` +
       (E.queued ? " The next queued build starts right after; closing then loses at most a minute of it." : "")),
     h("div",{class:"opts"},
@@ -1230,12 +1388,14 @@ function renderMacPill(){
   pill.hidden = false;
   const tip = "Only reel builds run on the Mac. Closing it mid-build loses that build (it restarts later); builds waiting in line just wait. Click for details.";
   if (E.safe) {
-    pill.className = "macpill ok"; $("#macpilltxt").textContent = "✓ Safe to close now"; $("#macpillshort").textContent = "✓ Safe";
+    pill.className = "macpill ok"; const oR = pill.querySelector(".ring"); if (oR) oR.remove(); $("#macpilltxt").textContent = "✓ Safe to close now"; $("#macpillshort").textContent = "✓ Safe";
     pill.title = (E.queued ? E.queued + " build" + (E.queued === 1 ? "" : "s") + " waiting; they lose nothing. " : "Nothing is building. ") + tip;
     $("#notifybtn").hidden = true;
   } else {
     const left = E.end == null ? null : Math.max(0, E.end - now());
     pill.className = "macpill wait";
+    const fr = E.expect ? Math.min(1, (now() - E.started) / E.expect) : 0, oldR = pill.querySelector(".ring");
+    const nr = ringSVG(fr); if (oldR) oldR.replaceWith(nr); else pill.prepend(nr);
     $("#macpilltxt").textContent = left == null ? "Mac is building: wait" : left < MIN ? "Safe to close any moment" : `Safe to close at ${hm(E.end)} (in ${dur(left)})`;
     $("#macpillshort").textContent = left == null ? "Building" : "Safe " + hm(E.end);
     pill.title = "Building now: " + E.names.join(", ") + ". " + (E.queued ? "The next queued build starts right after; closing then loses at most a minute. " : "") + tip;
@@ -1320,9 +1480,11 @@ function richText(t){            // **bold** only; everything else stays plain t
 function renderReports(){
   const reps = D.reports || [], feed = $("#feed"); feed.replaceChildren();
   // owner actions: NEEDS OWNER lines from the last 48 h, at the top of the page
-  const needs = reps.filter(r => r.need && now() - r.t < 2*DAY).slice(0, 5), nb = $("#needs"); nb.replaceChildren();
+  // newest NEEDS OWNER line per chat from the last 48 h (a later line from the same chat supersedes it)
+  const seen = new Set(), needs = reps.filter(r => r.need && now() - r.t < 2*DAY && !seen.has(r.chat) && seen.add(r.chat)).slice(0, 4), nb = $("#needs"); nb.replaceChildren();
   if (needs.length) nb.append(h("div",{class:"needs enter"}, h("div",{class:"lbl"}, "Needs you · from the chats"),
-    ...needs.map(r => h("div",{class:"r"}, h("span",{class:"who"}, r.chat), h("span",{}, ...richText(r.text.replace(/\*\*NEEDS OWNER\*\*:?\s*|NEEDS OWNER:?\s*/i, ""))), h("span",{class:"when"}, ago(r.t))))));
+    ...needs.map(r => h("div",{class:"r"}, h("span",{class:"who"}, r.chat), h("span",{class:"tx", title: r.text.replace(/\*\*/g, "")}, ...richText(r.text.replace(/\*\*NEEDS OWNER\*\*:?\s*|NEEDS OWNER:?\s*/i, ""))), h("span",{class:"when"}, ago(r.t)))),
+    h("div",{class:"meta", style:"margin-top:6px"}, "Hover a line for the full text; the Reports card below has everything.")));
   if (!reps.length) { feed.append(h("p",{class:"empty"}, "No reports yet. Each chat adds lines to status/reports/<chat>.md.")); $("#feedmore").hidden = true; return; }
   const show = feedAll ? reps.slice(0, 60) : reps.slice(0, 8);
   for (const r of show) feed.append(h("div",{class:"r" + (r.need ? " need" : "")}, h("span",{class:"when"}, whenLabel(r.t)), h("span",{class:"who", title:r.chat}, r.chat), h("span",{class:"txt", title:r.text.replace(/\*\*/g,"")}, ...richText(r.text))));
@@ -1383,6 +1545,7 @@ $("#libmorebtn").addEventListener("click", () => { libAll = !libAll; renderLibra
 
 // ---------------------------------------------------------------- clock + refresh
 function tickClock(){
+  const igcd = $("#igcd"); if (igcd && M && M.ig && !M.ig.off) { const nx = M.ig.plan.find(p => p.pick); if (nx && !nx.open) { const l = nx.at - now(); if (l <= 0 && !loading) load(); else igcd.textContent = countdown(l); } }
   if (M && D) { try { renderMacPill(); } catch {} }
   $("#fresh").textContent = lastLoad ? "updated " + ago(lastLoad) : loading ? "loading…" : "not loaded";
   const cd = $("#cd");

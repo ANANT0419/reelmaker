@@ -50,6 +50,7 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
     if (p === "/actions/runs") return json({workflow_runs: (u.searchParams.get("page") || "1") === "1" ? st.runs : []});
     if (p === "/actions/workflows/render-check.yml/runs") return json({workflow_runs: st.runs.filter(r => (r.path || "").endsWith("render-check.yml"))});
     if ((m0 = p.match(/^\/actions\/runs\/(\d+)\/jobs$/))) { const r = st.runs.find(x => String(x.id) === m0[1]); return json({jobs: r && r.job_started_at ? [{started_at: r.job_started_at}] : []}); }
+    if (p === "/actions/workflows/instagram.yml/runs") return json({workflow_runs: st.igRuns || []});
     if (p === "/actions/workflows/clock.yml/runs") return json({workflow_runs: st.clockRuns || []});
     if (p === "/commits") return json(st.tickCommits || []);
     if (p === "/issues" && st.issuesForbidden) return json({message: "Resource not accessible by personal access token"}, 403);
@@ -243,6 +244,35 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   check(wb && JSON.parse(wb.text).builder === "github" && JSON.parse(wb.text).ntfy_topic === "reelmaker-test123", "builder saved, other keys kept");
   check(/Safe to close now/.test(await s.page.textContent("#macpill")), "Mac safe when building on GitHub");
   await shot(s.page, "s-ontime.png", "#ontime"); await shot(s.page, "s-controls-full.png", "#controls");
+  check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
+  await s.ctx.close();
+
+  console.log("4g. Instagram forecast");
+  s = await scenario(browser, "instagram", {clock: "2026-12-11T05:00:00Z", mutate: st => {
+    const c = JSON.parse(st.files["config/pipeline.json"]); Object.assign(c, {instagram_since: "2026-12-10T00:00:00Z", instagram_slots_ist: ["12:00", "18:30", "21:30"], instagram_delay_hours: 24});
+    st.files["config/pipeline.json"] = JSON.stringify(c, null, 1);
+    for (const k of Object.keys(st.files)) if (/^episodes\/uploads\//.test(k)) delete st.files[k];
+    const up = (id, o) => st.files[`episodes/uploads/${id}.json`] = JSON.stringify(o);
+    up("0023", {youtube: {id: "aaaaaaaaaaa", url: "https://youtube.com/shorts/aaaaaaaaaaa", at: 1796872040, publish_at: "2026-12-10T04:00:00Z"}, instagram: {id: "1", at: 1796876828, url: "https://www.instagram.com/reel/AAA/"}});
+    up("0024", {youtube: {id: "bbbbbbbbbbb", url: "https://youtube.com/shorts/bbbbbbbbbbb", at: 1796872098, publish_at: "2026-12-10T05:15:00Z"}});
+    up("0038", {youtube: {id: "ccccccccccc", url: "https://youtube.com/shorts/ccccccccccc", at: 1796872098, publish_at: "2026-12-10T02:30:00Z"}});
+    up("0026", {youtube: {id: "ddddddddddd", url: "https://youtube.com/shorts/ddddddddddd", at: 1796872155, publish_at: "2026-12-11T02:30:00Z"}});
+    st.files["status/stats.json"] = JSON.stringify({at: "2026-12-11T04:00:00Z", has: {video_stats: true, analytics: false}, videos: [
+      {episode: "0024", published: "2026-12-10T05:15:00Z", viewCount: 700}, {episode: "0038", published: "2026-12-10T02:30:00Z", viewCount: 1300}, {episode: "0026", published: "2026-12-11T02:30:00Z", viewCount: 200}]}); }});
+  await ready(s.page);
+  const ig = await s.page.textContent("#igcard");
+  check(/0038/.test(ig.split("posted")[0].slice(0, 400)) && /Next on Instagram/.test(ig), "next Instagram reel is the best views/h ready one (0038)");
+  check(/0024/.test(ig) && /posted/.test(ig) && /0023/.test(ig), "lists the one after and the last posted");
+  check(/12:00 0038/.test(await s.page.textContent("#tl")), "schedule shows the Instagram lane");
+  const c1 = await s.page.textContent("#igcd"); await s.page.clock.runFor(2000); check(c1 !== await s.page.textContent("#igcd"), "Instagram countdown ticks");
+  await shot(s.page, "s-instagram.png", ".hero"); await shot(s.page, "s-schedule.png", "#tlcard");
+  check(await s.page.locator("#igcard.bad").count() === 0, "Instagram card calm when runs are fine");
+  await s.ctx.close();
+  s = await scenario(browser, "igfail", {clock: "2026-12-11T05:00:00Z", mutate: st => {
+    st.igRuns = [{id: 5, status: "completed", conclusion: "failure", created_at: "2026-12-11T04:40:00Z", html_url: "https://github.com/x/runs/5"}]; }});
+  await ready(s.page);
+  check(await s.page.locator("#igcard.bad").count() === 1 && /posting run failed/.test(await s.page.textContent("#igcard")), "Instagram card red when the last post run failed");
+  await shot(s.page, "s-instagram-failed.png", "#igcard");
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 
