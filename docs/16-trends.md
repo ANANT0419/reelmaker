@@ -87,6 +87,10 @@ prior or on that day would be a hit." So the radar is no longer temple-only:
   open / busy / crowded; for a busy or crowded topic, pick an angle nobody took.
 - World mode also drops pages whose description shows a life span ending this year or last (a death is the news).
 
+- **Who does what (Dec 11):** the trend chat runs the radar and calendar, proposes, and gets the owner's yes; the
+  Research & scripts chat researches and scripts approved specials (brief: angle, question, dates, sources).
+  Check-ins at 07:47 and 19:47 IST.
+
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
 - A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.
 - In Schedule/Production, mark reels with `youtube.special` (upload log) or `special: true` (YAML) as **Special**, and leave them out of the regular projection: the "likely slots" model in `studio/index.html` uses every scheduled reel's time; it should use only non-special ones (same rule as `posting.next_slot`).
