@@ -1,5 +1,6 @@
 # Breakout study chat (session_01JivD54iuzLX6yuCWTkPiF8) · reports to the lead
 
+- 2026-12-11 11:25Z · Owner answered docs/20 §7: Hindi test dropped (~50% US audience, keep English); queued masters not re-rendered (poster frame for new renders only); double-down slots **yes** (growth + ticks told); frame-study mp4s optional, explained.
 - 2026-12-11 11:10Z · Thumbnails chat confirms custom covers are live on all 52 YouTube uploads (no verification needed); docs/20 updated. Frame-0 poster is in code for new renders; re-rendering old masters is still **NEEDS OWNER**.
 - 2026-12-11 08:40Z · **Done: docs/20-breakout.md** (checklist of 30 items, 16 case studies, audit, top 10 changes with owners). Top 3: question-first topics (ticks), a 48-h double-down rule (growth + ticks), a then-vs-now "spot what's missing" format (editing + ticks). Briefs delivered by send_message to the editing, thumbnails, growth, trends and ticks chats (only the lead refuses messages from this session).
 - 2026-12-11 08:40Z · **NEEDS OWNER** (docs/20 §7): (1) Hindi test, one reel in five? (2) re-render the ~30 queued masters so they open on a poster frame and loop? (3) may the pipeline add up to 3 follow-ups in special slots within 48 h of a hit? (4) mp4s of 6 hit Shorts in a Google Drive folder for a frame study (IDs in §7).
