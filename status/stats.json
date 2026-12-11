@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T14:38:10Z",
+ "at": "2026-12-11T02:23:45Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -16,8 +16,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1350,
-   "likeCount": 39,
+   "viewCount": 1392,
+   "likeCount": 41,
    "commentCount": 0
   },
   {
@@ -29,7 +29,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 321,
+   "viewCount": 320,
    "likeCount": 4,
    "commentCount": 0
   },
@@ -42,7 +42,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1419,
+   "viewCount": 1576,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -55,8 +55,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 500,
-   "likeCount": 14,
+   "viewCount": 767,
+   "likeCount": 19,
    "commentCount": 0
   },
   {
@@ -68,7 +68,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1401,
+   "viewCount": 1413,
    "likeCount": 11,
    "commentCount": 0
   },
@@ -94,8 +94,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 581,
-   "likeCount": 7,
+   "viewCount": 642,
+   "likeCount": 10,
    "commentCount": 0
   },
   {
@@ -120,7 +120,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 869,
+   "viewCount": 1028,
    "likeCount": 12,
    "commentCount": 0
   },
@@ -146,8 +146,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 777,
-   "likeCount": 20,
+   "viewCount": 951,
+   "likeCount": 22,
    "commentCount": 0
   },
   {
@@ -159,8 +159,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 833,
-   "likeCount": 16,
+   "viewCount": 905,
+   "likeCount": 17,
    "commentCount": 0
   },
   {
@@ -172,8 +172,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 700,
-   "likeCount": 15,
+   "viewCount": 936,
+   "likeCount": 21,
    "commentCount": 0
   },
   {
@@ -185,7 +185,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1277,
+   "viewCount": 1304,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -250,7 +250,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT20S",
-   "viewCount": 2,
+   "viewCount": 1,
    "likeCount": 1,
    "commentCount": 0
   },
@@ -263,7 +263,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1006,
+   "viewCount": 1005,
    "likeCount": 17,
    "commentCount": 0
   },
@@ -276,8 +276,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 487,
-   "likeCount": 13,
+   "viewCount": 717,
+   "likeCount": 16,
    "commentCount": 0
   },
   {
@@ -450,16 +450,42 @@
    "commentCount": 0
   },
   {
+   "episode": "0038",
+   "video": "h-eq4AubrEs",
+   "url": "https://youtube.com/shorts/h-eq4AubrEs",
+   "title": "The Ramayana's Final Battle Is Carved on Angkor Wat #Shorts",
+   "published": "2026-12-10T14:39:51Z",
+   "privacy": "private",
+   "publish_at": "2026-12-11T05:00:00Z",
+   "duration": "PT29S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0039",
+   "video": "C_ljuguS3uM",
+   "url": "https://youtube.com/shorts/C_ljuguS3uM",
+   "title": "A 1,100-Year-Old Temple in Java Tells the Ramayana in Stone #Shorts",
+   "published": "2026-12-10T14:41:14Z",
+   "privacy": "private",
+   "publish_at": "2026-12-11T10:30:00Z",
+   "duration": "PT35S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
    "episode": "0040",
    "video": "YW8t38dgDG8",
    "url": "https://youtube.com/shorts/YW8t38dgDG8",
    "title": "Why Thailand's King Is Called Rama the Tenth #Shorts",
-   "published": "2026-12-10T10:16:07Z",
-   "privacy": "private",
-   "publish_at": "2026-12-10T20:00:00Z",
+   "published": "2026-12-10T20:00:37Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 944,
+   "likeCount": 11,
    "commentCount": 0
   },
   {
@@ -471,8 +497,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 610,
-   "likeCount": 15,
+   "viewCount": 1425,
+   "likeCount": 34,
    "commentCount": 0
   },
   {
@@ -483,6 +509,32 @@
    "published": "2026-12-10T09:43:36Z",
    "privacy": "private",
    "publish_at": "2026-12-17T05:00:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0044",
+   "video": "ZP5npIYgFRc",
+   "url": "https://youtube.com/shorts/ZP5npIYgFRc",
+   "title": "The Temple Door That Opens Once a Year #Shorts",
+   "published": "2026-12-10T14:42:27Z",
+   "privacy": "private",
+   "publish_at": "2026-12-18T05:00:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0046",
+   "video": "0M_axTznGtE",
+   "url": "https://youtube.com/shorts/0M_axTznGtE",
+   "title": "This Tomb Is Older Than the Pyramids, and Lights Up Once a Year #Shorts",
+   "published": "2026-12-10T14:43:45Z",
+   "privacy": "private",
+   "publish_at": "2026-12-19T05:00:00Z",
    "duration": "PT27S",
    "viewCount": 0,
    "likeCount": 0,
@@ -510,6 +562,84 @@
    "privacy": "private",
    "publish_at": "2026-12-20T10:30:00Z",
    "duration": "PT30S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0050",
+   "video": "DuIrnwA3rNU",
+   "url": "https://youtube.com/shorts/DuIrnwA3rNU",
+   "title": "Why Does Jagannath Get a New Body Every 12-19 Years? #Shorts",
+   "published": "2026-12-10T21:07:51Z",
+   "privacy": "private",
+   "publish_at": "2026-12-15T07:30:00Z",
+   "duration": "PT42S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0051",
+   "video": "m0lF4C42vsE",
+   "url": "https://youtube.com/shorts/m0lF4C42vsE",
+   "title": "Why Does This Village Have No Front Doors? #Shorts",
+   "published": "2026-12-10T21:08:57Z",
+   "privacy": "private",
+   "publish_at": "2026-12-15T13:30:00Z",
+   "duration": "PT19S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0052",
+   "video": "R_dXavvJxMc",
+   "url": "https://youtube.com/shorts/R_dXavvJxMc",
+   "title": "Why Is This Temple Tower Built From 'Floating' Bricks? #Shorts",
+   "published": "2026-12-10T21:10:12Z",
+   "privacy": "private",
+   "publish_at": "2026-12-16T02:30:00Z",
+   "duration": "PT34S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0053",
+   "video": "8qhxXcd7lQU",
+   "url": "https://youtube.com/shorts/8qhxXcd7lQU",
+   "title": "Does This Temple Pillar Really Hang in the Air? #Shorts",
+   "published": "2026-12-10T21:11:44Z",
+   "privacy": "private",
+   "publish_at": "2026-12-16T07:30:00Z",
+   "duration": "PT21S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0054",
+   "video": "-ROTeRS0uJ4",
+   "url": "https://youtube.com/shorts/-ROTeRS0uJ4",
+   "title": "Why Do Lakhs Shave Their Heads at This Temple? #Shorts",
+   "published": "2026-12-10T22:06:46Z",
+   "privacy": "private",
+   "publish_at": "2026-12-17T02:30:00Z",
+   "duration": "PT29S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0055",
+   "video": "orQruLkxLEE",
+   "url": "https://youtube.com/shorts/orQruLkxLEE",
+   "title": "How Do These Stone Pillars Play Music? #Shorts",
+   "published": "2026-12-10T21:12:49Z",
+   "privacy": "private",
+   "publish_at": "2026-12-16T13:30:00Z",
+   "duration": "PT21S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0

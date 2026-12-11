@@ -1,5 +1,9 @@
 # Pipeline tick reports (newest first)
 
+- 2026-12-10 22:05Z · Batch 6 complete: all 6 ready (0054 last). 18 reels scheduled ahead (cap 20), so no new batch this tick; research resumes when the buffer drops.
+- 2026-12-10 21:05Z · 0050, 0051, 0052, 0053, 0055 ready (they post automatically). 0054 rebuilding: no free photo of shaven pilgrims exists (the search keeps finding Tirumala butterflies), so its hook now shows the temple's gold dome.
+- 2026-12-10 20:05Z · Batch 6 photos picked; 0050–0053 and 0055 building, 0054 re-scouting (the tonsure search found butterflies). Some shots use the temple instead of the exact object (no free photos of the doorless houses, lockless bank, floating bricks or burial garden). Ticks 16:05–19:05Z missed (worker restarts); nothing broke.
+
 - 2026-12-10 15:10Z · Research back on (owner): batch 6 (0050–0055, Indian temples per docs/15 §5; length test 3 long vs 3 short) drafted and scouting. Ticks 11:05–14:05Z were missed (usage limit); clock then dispatched instagram, produce, stats, trends and watchdog. 13 reels scheduled ahead.
 - 2026-12-10 10:10Z · Ledger complete: all 15 ready (0023–0037). Ticks now idle (heartbeat + clock); the Mac can rest. **NEEDS OWNER**: decide the next batch after the algorithm study (research_new_batches is false).
 - 2026-12-10 09:40Z · Batch 5 (0033–0037) fully ready; 14 of 15 ready (0023–0028, 0030–0037). Last: 0029 rebuilding (end title). Ticks 06:05–09:05Z were missed while this session restarted; nothing broke. Bug: render/temples4 builds fail at the artifact-upload step after saving sheets.

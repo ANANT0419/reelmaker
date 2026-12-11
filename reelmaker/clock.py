@@ -166,16 +166,27 @@ def next_fire(now: datetime) -> datetime:
 
 
 def loop_alive() -> bool:
-    """True if a clock.yml run is running or waiting (the self-renewing loop is alive)."""
+    """True if another clock run has its `loop` job running or waiting (the self-renewing loop is alive)."""
+    me = os.environ.get("GITHUB_RUN_ID", "")
     for st in ("in_progress", "queued", "pending", "waiting"):
-        r = gh(f"repos/{REPO}/actions/workflows/clock.yml/runs?status={st}&per_page=1")
-        if r.returncode == 0 and json.loads(r.stdout).get("total_count"):
-            return True
+        r = gh(f"repos/{REPO}/actions/workflows/clock.yml/runs?status={st}&per_page=20")
+        if r.returncode:
+            continue
+        for run in json.loads(r.stdout).get("workflow_runs") or []:
+            if str(run["id"]) == me:
+                continue
+            if run.get("name") == "clock (hand-over)":   # its loop job starts right after its check job
+                return True
+            j = gh(f"repos/{REPO}/actions/runs/{run['id']}/jobs")
+            if j.returncode == 0 and any(x["name"] in ("loop", "tick") and x["status"] in ("in_progress", "queued", "waiting", "pending")
+                                         for x in json.loads(j.stdout).get("jobs") or []):
+                return True
     return False
 
 
-def start_loop() -> bool:
-    r = gh("-X", "POST", f"repos/{REPO}/actions/workflows/clock.yml/dispatches", "-f", "ref=main")
+def start_loop(handover: bool = False) -> bool:
+    r = gh("-X", "POST", f"repos/{REPO}/actions/workflows/clock.yml/dispatches", "-f", "ref=main",
+           *(["-f", "inputs[handover]=true"] if handover else []))
     return r.returncode == 0
 
 
@@ -217,7 +228,7 @@ def run_loop(minutes: float) -> int:
             break
         wake = min(next_fire(now) + timedelta(seconds=30), now + timedelta(minutes=15), end)
         time.sleep(max((wake - now).total_seconds(), 5))
-    ok = start_loop()
+    ok = start_loop(handover=True)
     print("next clock run " + ("dispatched" if ok else "dispatch FAILED (the Claude tick will restart it)"))
     return 0 if ok else 1
 

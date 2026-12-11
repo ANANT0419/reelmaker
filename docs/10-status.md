@@ -4,11 +4,11 @@ Read this first in a new session (chats are split by job: `docs/13-chats.md`), t
 
 ## Now: the shared picture (every chat works from this; lead keeps it current)
 - **Settings** (`config/pipeline.json`, owner): YouTube slots 08:00 / 13:00 / 19:00 IST; keep 4-20 scheduled ahead; research_new_batches **on** (Indian temples, docs/15 Strategy + section 5, 35-50 s, question titles); Instagram slots 12:00 / 18:30 / 21:30 IST, at least 24 h after YouTube (specials exempt); builds on the **Mac** (cloud tested and ready, off until the owner says).
-- **YouTube**: 20+ reels public, ~12,100 views total (stats 14:38Z). 13 scheduled ahead, through 15 Dec. Specials: Ramayana 0038-0041 (0041 Hampi public 16:00 IST Dec 10), Vaikuntha 0042/0044 (Dec 17-18), solstice 0046/0048/0049 (around Dec 20); next special slot Sat 12 Dec 01:30 IST.
+- **YouTube**: 20+ reels public, ~12,100 views total (stats 14:38Z). 13 scheduled ahead, through 15 Dec. Specials (IST, checked against upload logs): Ramayana 0041 Dec 10 16:00, 0040 Dec 11 01:30, 0038 Dec 11 10:30, 0039 Dec 11 16:00; Vaikuntha 0042 Dec 17 10:30, 0044 Dec 18 10:30 (0043 Dec 17 16:00 and 0045 Dec 18 16:00 still building); solstice 0046 Dec 19 10:30, 0048 Dec 20 10:30, 0049 Dec 20 16:00 (0047 Dec 19 16:00 still building).
 - **Instagram** (@aporia3.14): 0023 and 0041 posted. 0041 first failed at 20:07 IST (192 kbps audio + MP4 edit list outside Meta's spec); instagram.py now posts an Instagram-spec copy; reposted (https://www.instagram.com/reel/DgxZyQaKrcB/).
 - **On time** (scheduler chat, docs/17): GitHub cron is not relied on. Layer 1: `clock.yml` self-renewing loop (~30 s after each slot, no token). Layer 2: owner's **cron-job.org** job pinging clock.yml every 5 min (set up by the owner Dec 10 ~15:00Z, verified: runs at 15:01 and 15:05Z). Layer 3: tick `--ensure-loop`. Claude usage limits no longer stop posting.
 - **Alerts**: phone push via the ntfy app, topic in `config/pipeline.json` (`ntfy_topic`): late slots, failed Instagram posts, watchdog problems. Watchdog issue mentions @ANANT0419. **Owner to do**: install ntfy and subscribe to the topic.
-- **Research and builds**: batches 3-5 (0023-0037) all ready. Batch 6 (0050-0055) researched, building on `render/temples6`.
+- **Research and builds**: batches 3-5 (0023-0037) all ready. Batch 6 (0050-0055, length test 3 long vs 3 short) all ready (22:05Z). Buffer 18 scheduled + ready reels, above the 20 cap: batch 7 waits until it drops.
 - **Owner to-dos still open**: subscribe in ntfy (1 min); renew the interaction limit by 2027-06-10; cron-job.org token expires in a year. Optional: Meta app review (Instagram trend radar), Reddit API, Google Trends API alpha.
 
 ## Older notes (Dec 9-10; superseded where they disagree with "Now")
