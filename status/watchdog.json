@@ -1,7 +1,5 @@
 {
- "ok": false,
- "problems": [
-  "covers-set.yml slot 08:11 IST ran 35 min late."
- ],
+ "ok": true,
+ "problems": [],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/6"
 }
