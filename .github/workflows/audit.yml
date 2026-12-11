@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "reelmaker-bot"; git config user.email "actions@users.noreply.github.com"
           if [ "$ACTION" = cleanup ]; then python3 -m reelmaker.audit cleanup; else python3 -m reelmaker.audit publish; fi
-          git add -A status/audit.json status/cleanup-approved.json review 2>/dev/null || true
+          for f in status/audit.json status/cleanup-approved.json review; do [ -e "$f" ] && git add -A "$f"; done
           git diff --cached --quiet && exit 0
           git commit -qm "audit: $(python3 -c "import json;a=json.load(open('status/audit.json'));print(a['score'],a['state'])")"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
