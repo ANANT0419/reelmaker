@@ -141,7 +141,7 @@ Score each item 0 / 1 / 2. **Gate items (G)** must score 2 or the reel isn't rea
 ### H. Cover, series, posting
 | # | Item | 2 = | Why | Now | Gap |
 |---|---|---|---|---|---|
-| H1 | **Custom cover** | Set on YouTube and Instagram | official: covers only show on shelves/search/profile (docs/18) | Built Dec 11, needs a verified channel | NEEDS OWNER (verify) |
+| H1 | **Custom cover** | Set on YouTube and Instagram | official: covers only show on shelves/search/profile (docs/18) | Live on all 52 YouTube uploads (Dec 11, thumbnails chat; `covers-set.yml` every 2 h); Instagram `cover_url` from the next post | Series cover style once series exist |
 | H2 | **Series** | Each reel belongs to a named series ("Then vs Now", "Why…?", "Ramayana in stone") with a playlist | official: Shorts series feature (Sep 23 2026); measured: pv_explores and HeyHistorically both repeat one format after the hit | Ramayana series only | Growth chat: playlists |
 | H3 | **Double down within 48 h** | When a reel beats 5× the channel median, the next 3–5 reels use the same format/topic family | measured: the breakouts that lasted in §3 followed up within 1–4 days; those that didn't (BuiltIn3D) or went generic (YugTalesX) fell back | Pipeline queues 4–9 days ahead | §6 #2 |
 | H4 | **Pace** | 1–3 a day, ≥ 4 h apart, no bursts | official: no penalty for frequency (Sherman); measured: Metricool per-Short best at 2–4/week; vidIQ: best-of-N | 3 a day + specials | Keep |
@@ -161,7 +161,7 @@ Score each item 0 / 1 / 2. **Gate items (G)** must score 2 or the reel isn't rea
 - C1: frame 0 is a near-black starfield on every master (docs/18). Fixed in code Dec 11 for new renders.
 - G1: no loop; every reel ends on a question card.
 - G2/G4: 0–1 comments on every reel; no pinned comment; no replies.
-- H1: no custom cover yet (built Dec 11, waiting on channel verification).
+- H1: no custom cover at the time these reels went out (covers were back-filled on all uploads Dec 11).
 - D5: same neutral TTS voice at 1.16×.
 - H2: only one series (Ramayana in stone).
 
@@ -209,7 +209,7 @@ Score each item 0 / 1 / 2. **Gate items (G)** must score 2 or the reel isn't rea
 | 7 | **Endings that earn comments and sends.** A question viewers answer from their own life or region ("Which temple near you has a door nobody opens?"), a send line for Indian places ("Send this to someone from Odisha"), and a pinned first comment with the source. Reply to the first comments within 2 h. | medium | low | **ticks** (script); **growth** (pin + replies) | Our comments 0–1/reel vs 316 on the reference's hit; Reels rank on reshares [5] |
 | 8 | **Hindi test.** One reel in five narrated in Hindi (Hinglish on-screen text), same research, as its own experiment. | potentially high | medium | **growth** (experiment); voice module | basicgurumpsc, mastermind__, mystictemple9, UGPOCKET; YouTube 2026 report [4] |
 | 9 | **A narrator with a point of view + truth stamps.** One amused aside per reel; FACT / TRADITION / CONTESTED stamped as said. Our signature against mystery bait. | medium | medium | **editing** (stamps, voice tests) | C&T 2026 [4]; thelostblog's vague bait now fails |
-| 10 | **Named series + covers.** Every reel in a series ("Then vs Now", "Is It True?", "Ramayana in Stone") with a playlist and YouTube's Shorts series feature; custom covers once the channel is verified. | low-medium | low | **covers (thumbnails)** + **growth** | Shorts series (Sep 2026) [3]; docs/18 |
+| 10 | **Named series + covers.** Every reel in a series ("Then vs Now", "Is It True?", "Ramayana in Stone") with a playlist and YouTube's Shorts series feature; series cover style in `cover.py` (custom covers are already live on every upload). | low-medium | low | **covers (thumbnails)** + **growth** | Shorts series (Sep 2026) [3]; docs/18 |
 
 One experiment alongside: **question vs statement titles** (B2), alternating on similar topics for two weeks (growth chat). Our niche says questions; vidIQ's 4M-video study says question endings are 0.82× [18].
 
