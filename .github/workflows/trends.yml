@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       scheduled: {description: "act like the hourly cron run (set by reelmaker.clock)", type: boolean, default: false}
+      crowding: {description: "only run a crowding check for this search (docs/20 A4), no radar", type: string, default: ""}
 permissions:
   contents: write
   issues: write
@@ -17,7 +18,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main, sparse-checkout: "reelmaker\nresearch/trends.yaml\nstatus\ntopics", sparse-checkout-cone-mode: false}
+        with: {ref: main, sparse-checkout: "reelmaker\nresearch/trends.yaml\nresearch/calendar.yaml\nstatus\ntopics", sparse-checkout-cone-mode: false}
       - run: pip install -q pyyaml
       - env:
           GH_TOKEN: ${{ github.token }}
@@ -27,7 +28,9 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          CROWDING: ${{ inputs.crowding }}
         run: |
+          if [ -n "$CROWDING" ]; then python3 -m reelmaker.trends --crowding "$CROWDING"; exit 0; fi
           yt=""; case "$(date -u +%H)" in 00|06|12|18) ;; *) yt="--no-youtube" ;; esac
           [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scheduled }}" != "true" ] && yt=""
           python3 -m reelmaker.trends $yt | tee report.txt
