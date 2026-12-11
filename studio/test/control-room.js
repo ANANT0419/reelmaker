@@ -246,6 +246,28 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
   check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
   await s.ctx.close();
 
+  console.log("4g. Instagram forecast");
+  s = await scenario(browser, "instagram", {clock: "2026-12-11T05:00:00Z", mutate: st => {
+    const c = JSON.parse(st.files["config/pipeline.json"]); Object.assign(c, {instagram_since: "2026-12-10T00:00:00Z", instagram_slots_ist: ["12:00", "18:30", "21:30"], instagram_delay_hours: 24});
+    st.files["config/pipeline.json"] = JSON.stringify(c, null, 1);
+    for (const k of Object.keys(st.files)) if (/^episodes\/uploads\//.test(k)) delete st.files[k];
+    const up = (id, o) => st.files[`episodes/uploads/${id}.json`] = JSON.stringify(o);
+    up("0023", {youtube: {id: "aaaaaaaaaaa", url: "https://youtube.com/shorts/aaaaaaaaaaa", at: 1796872040, publish_at: "2026-12-10T04:00:00Z"}, instagram: {id: "1", at: 1796876828, url: "https://www.instagram.com/reel/AAA/"}});
+    up("0024", {youtube: {id: "bbbbbbbbbbb", url: "https://youtube.com/shorts/bbbbbbbbbbb", at: 1796872098, publish_at: "2026-12-10T05:15:00Z"}});
+    up("0038", {youtube: {id: "ccccccccccc", url: "https://youtube.com/shorts/ccccccccccc", at: 1796872098, publish_at: "2026-12-10T02:30:00Z"}});
+    up("0026", {youtube: {id: "ddddddddddd", url: "https://youtube.com/shorts/ddddddddddd", at: 1796872155, publish_at: "2026-12-11T02:30:00Z"}});
+    st.files["status/stats.json"] = JSON.stringify({at: "2026-12-11T04:00:00Z", has: {video_stats: true, analytics: false}, videos: [
+      {episode: "0024", published: "2026-12-10T05:15:00Z", viewCount: 700}, {episode: "0038", published: "2026-12-10T02:30:00Z", viewCount: 1300}, {episode: "0026", published: "2026-12-11T02:30:00Z", viewCount: 200}]}); }});
+  await ready(s.page);
+  const ig = await s.page.textContent("#igcard");
+  check(/0038/.test(ig.split("posted")[0].slice(0, 400)) && /Next on Instagram/.test(ig), "next Instagram reel is the best views/h ready one (0038)");
+  check(/0024/.test(ig) && /posted/.test(ig) && /0023/.test(ig), "lists the one after and the last posted");
+  check(/12:00 0038/.test(await s.page.textContent("#tl")), "schedule shows the Instagram lane");
+  const c1 = await s.page.textContent("#igcd"); await s.page.clock.runFor(2000); check(c1 !== await s.page.textContent("#igcd"), "Instagram countdown ticks");
+  await shot(s.page, "s-instagram.png", ".hero"); await shot(s.page, "s-schedule.png", "#tlcard");
+  check(s.errors.length === 0, "no page errors " + s.errors.join(" | "));
+  await s.ctx.close();
+
   console.log("5. empty: nothing scheduled, nothing posted, no ledger");
   s = await scenario(browser, "empty", {mutate: st => {
     for (const k of Object.keys(st.files)) if (/^episodes\//.test(k)) delete st.files[k];
