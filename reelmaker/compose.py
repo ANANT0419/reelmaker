@@ -156,7 +156,7 @@ def visuals_html(sid, i, sh, s0, s1, at, imgs):
             inner.append(f'<div class="illus" id="{vid}tg">{html.escape(v["tag"])}</div>')
             js.append(f'tl.fromTo("#{vid}tg",{{opacity:0,x:-20}},{{opacity:1,x:0,duration:0.3,ease:"power3.out"}},{vs + 0.3:.3f});')
         layers.append(f'<div class="vis" id="{vid}">{"".join(inner)}</div>')
-        if not (i == 0 and vs <= s0 + 0.01):            # frame 0 is the poster: no fade on it
+        if vs > s0 + 0.01:      # a visual that opens the shot is on screen from its first frame (no flash of the base photo)
             js.append(f'tl.fromTo("#{vid}",{{opacity:0,scale:1.04}},{{opacity:1,scale:1,duration:0.3,ease:"power2.out"}},{vs:.3f});')
         if k + 1 < len(vs_list):
             js.append(f'tl.set("#{vid}",{{opacity:0}},{ve + 0.35:.3f});')
