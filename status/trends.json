@@ -1,6 +1,7 @@
 {
- "at": "2026-12-10T09:39:47Z",
+ "at": "2026-12-11T00:23:40Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)",
   "solstice",
   "vaikuntha-ekadashi"
@@ -8,157 +9,20 @@
  "hot": [],
  "topics": [
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 10,
-     "views": 125585,
-     "day": "2026-12-08",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 3,
-     "views": 98000,
-     "day": "2026-12-08",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "solstice",
-   "name": "Winter solstice and sun-aligned monuments",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "solstice",
-     "name": "Winter solstice (20:50 UTC)",
-     "date": "2026-12-21",
-     "days_left": 11,
-     "peak_last_year": 72271,
-     "level": "planned",
-     "note": "Newgrange peaked 4,489/day and Stonehenge 10,424/day on Dec 21, 2025."
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 3098,
-     "median30": 1314,
-     "ratio": 2.4,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Stonehenge",
-     "yesterday": 6110,
-     "median30": 2447,
-     "ratio": 2.5,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi and Gita Jayanti",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi + Gita Jayanti",
-     "date": "2026-12-20",
-     "days_left": 10,
-     "peak_last_year": 33233,
-     "level": "planned",
-     "note": "Drik Panchang via LatestLY; some calendars give Dec 19 (Smarta). Tirumala Vaikunta Dwaram open 10 days."
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 174,
-     "median30": 67,
-     "ratio": 2.6,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி 🙏பரமபத வாசல் திறப்பு!",
-     "url": "https://youtube.com/shorts/PsTpQffDnjw",
-     "channel": "கயன் நிலவன் 🥰",
-     "views": 117122,
-     "hours": 22,
-     "views_per_hour": 5312,
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan, Nataraja of Chidambaram",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "arudra",
-     "name": "Arudra Darshan (Chidambaram)",
-     "date": "2026-12-24",
-     "days_left": 14,
-     "peak_last_year": 5291,
-     "level": "watch",
-     "note": "Prokerala and Drik Panchang; the Jan 3 date seen online was the 2025-26 season."
-    },
-    {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 55,
-     "median30": 25,
-     "ratio": 2.2,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "christmas-history",
    "name": "Christmas history",
-   "state": "watch",
-   "why": "rising or upcoming",
+   "state": "fire",
+   "why": "planned: festival/date ahead with high demand last year",
    "signals": [
     {
      "source": "calendar",
      "topic": "christmas-history",
      "name": "Christmas",
      "date": "2026-12-25",
-     "days_left": 15,
+     "days_left": 14,
      "peak_last_year": 94674,
-     "level": "watch",
+     "level": "planned",
      "note": "outside our core niche; only a history angle"
-    },
-    {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 9651,
-     "median30": 4341,
-     "ratio": 2.2,
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -219,45 +83,152 @@
    ]
   },
   {
-   "topic": "niche:Elaborate Greek Tomb Investigated in Romania",
-   "name": "Elaborate Greek Tomb Investigated in Romania",
-   "state": "watch",
-   "why": "rising or upcoming",
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
-     "source": "news",
-     "feed": "archaeology.org",
-     "topic": "niche:Elaborate Greek Tomb Investigated in Romania",
-     "title": "Elaborate Greek Tomb Investigated in Romania",
-     "url": "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/",
-     "hours": 15,
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 10,
+     "views": 110644,
+     "day": "2026-12-09",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 3,
+     "views": 86300,
+     "day": "2026-12-09",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "solstice",
+   "name": "Winter solstice and sun-aligned monuments",
+   "state": "fire",
+   "why": "planned: festival/date ahead with high demand last year",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "solstice",
+     "name": "Winter solstice (20:50 UTC)",
+     "date": "2026-12-21",
+     "days_left": 10,
+     "peak_last_year": 72271,
+     "level": "planned",
+     "note": "Newgrange peaked 4,489/day and Stonehenge 10,424/day on Dec 21, 2025."
+    },
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Winter_solstice",
+     "yesterday": 2788,
+     "median30": 1324,
+     "ratio": 2.1,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:सूर्य ग्रहण",
-   "name": "सूर्य ग्रहण",
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi and Gita Jayanti",
+   "state": "fire",
+   "why": "planned: festival/date ahead with high demand last year",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi + Gita Jayanti",
+     "date": "2026-12-20",
+     "days_left": 9,
+     "peak_last_year": 33233,
+     "level": "planned",
+     "note": "Drik Panchang via LatestLY; some calendars give Dec 19 (Smarta). Tirumala Vaikunta Dwaram open 10 days."
+    }
+   ]
+  },
+  {
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:सूर्य ग्रहण",
-     "query": "सूर्य ग्रहण",
-     "traffic": 200,
-     "news": [
-      "New Year 2027 Grahan: 2027 की 5 सबसे खतरनाक तारीखें! आसमान में बड़े ग्रहों की हरकत, सावधान"
-     ],
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "archaeology-news",
+     "title": "Narcotics Control Bureau busts international online drug trafficking network in Bengaluru; call centre unearthed",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/narcotics-control-bureau-busts-international-online-drug-trafficking-network-in-bengaluru-call-centre-unearthed/article71800995.ece]]>",
+     "hours": -1,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan, Nataraja of Chidambaram",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "arudra",
+     "name": "Arudra Darshan (Chidambaram)",
+     "date": "2026-12-24",
+     "days_left": 13,
+     "peak_last_year": 5291,
+     "level": "watch",
+     "note": "Prokerala and Drik Panchang; the Jan 3 date seen online was the 2025-26 season."
+    }
+   ]
+  },
+  {
+   "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
+   "name": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort compl",
+     "title": "ASI undertakes restoration of Sculpture Yard, parapet wall at Vellore Fort complex",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/asi-undertakes-restoration-of-sculpture-yard-parapet-wall-at-vellore-fort-complex/article71800063.ece]]>",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+   "name": "Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+     "title": "Kalaburagi to host three-day national-level  farmers’ conference and Krishi Mela",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/kalaburagi-to-host-three-day-national-level-farmers-conference-and-krishi-mela/article71800185.ece]]>",
+     "hours": -1,
      "level": "rising"
     }
    ]
   }
  ],
  "patterns": [],
- "instagram_posts_seen": 0,
- "instagram_errors": [],
+ "instagram_posts_seen": null,
+ "instagram_errors": [
+  "17841424768559116: HTTP 400 API access blocked."
+ ],
  "instagram_roundups": {
   "virlo": {
    "fetched": "2026-12-10T09:39:47Z",
@@ -514,6 +485,7 @@
   ]
  },
  "source_errors": [
+  "instagram",
   "news"
  ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
