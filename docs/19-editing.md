@@ -117,7 +117,9 @@ set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
 | `count_field` | "how many": icons pour in, a counter runs, a share recolours | `icon: bone\|coin\|person\|lamp\|brick\|pot`, `count`, `plus`, `label`, `highlight_at`, `highlight_label`, `highlight_color`, `share` (`bone_count` = the bones defaults) |
 | `year_ring` | a span of months (born → slaughtered, monsoon → harvest, a festival season) | `from_month`/`to_month` (months from 1 Jan, 2.66 = 21 Mar), `from_label`/`from_sub`, `to_label`/`to_sub`, `unit`, `count`, `icon: pig\|lamp\|dot`, `born_at`, `end_at` |
 | `firelight` (as `grade:`) | feasts, rituals, lamps, night | none |
-| split screen (`split:`) | either/or, then vs now, two places | `labels` |
+| split screen (`split:`) | either/or, two places | `labels` |
+| **then vs now** (`then_now: [old, new]`) | a real old photo against today: aged old photo, a wipe to today, rings on what changed, wipes back (loops). Breakout study: the format behind a 354K-view series | `labels: ["1900s", "TODAY"]`, `swap_at`, `back_at`, `marks: [{x, y, label, at}]` (screen fractions). Scout both photos from the same angle |
+| **truth stamp** (`stamp:` on a shot or visual) | the claim's status, slammed in on a word: FACT, TRADITION, CONTESTED?, LEGEND, ≈ ESTIMATE | `stamp: tradition` or `{kind, at, text, x, y}`. **Automatic** on shots whose claims are tradition / contested / estimate (`stamps: off` in the episode to switch off, `stamp: off` on a shot) |
 Plus the older set-pieces in `reelmaker/pieces.py` (timeline, bars, height, workers, …). When a sentence
 needs a scene that doesn't exist, ask the editing chat (or write one in `scenes.py` to the same standard).
 
