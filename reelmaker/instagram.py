@@ -110,13 +110,30 @@ def slot_open(now: datetime | None = None) -> bool:
     return now - s < SLOT_OPEN and _last_post() < s.timestamp()
 
 
+REFUSED = posting.ROOT / "status" / "ig_refused.json"   # reels Meta refused on every attempt: {id: {at, error, count}}
+REFUSED_WAIT = timedelta(hours=20)                       # skip such a reel this long, then try it once more
+
+
+def refused() -> dict:
+    try:
+        return json.loads(REFUSED.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _skipped(eid: str, now: datetime) -> bool:
+    r = refused().get(eid)
+    return bool(r) and now.timestamp() - r.get("at", 0) < REFUSED_WAIT.total_seconds()
+
+
 def due(now: datetime | None = None) -> list[tuple[str, datetime]]:
-    """Reels that may be posted right now (a slot is open), best YouTube performer first."""
+    """Reels that may be posted right now (a slot is open), best YouTube performer first.
+    A reel Meta refused on every attempt is left out for REFUSED_WAIT, so one bad file never blocks a slot."""
     now = now or datetime.now(timezone.utc)
     if not slot_open(now):
         return []
     # trend specials first (date-tied; they have no YouTube track record yet), then best YouTube performer
-    return sorted([r for r in waiting() if r[1] <= now],
+    return sorted([r for r in waiting() if r[1] <= now and not _skipped(r[0], now)],
                   key=lambda r: (not posting.upload_log(r[0]).get("youtube", {}).get("special"), -views_per_hour(r[0]), r[1], r[0]))
 
 
@@ -195,16 +212,47 @@ def post(eid: str | None = None) -> int:
         gap = datetime.now(timezone.utc).timestamp() - last
         if gap < MIN_GAP.total_seconds():   # catching up after a pause: keep posts apart, no bursts
             print(f"Instagram: last post {gap / 60:.0f} min ago; waiting (min gap {MIN_GAP})"); return 0
+        tried = False
         for cand, _ in due():
             p = episode_path(cand)
-            if p and master.check(p):
-                eid = cand
-                break
-            print(f"{cand}: due but has no reviewed master; skipped (re-run its review build to make one)")
-        else:
+            if not (p and master.check(p)):
+                print(f"{cand}: due but has no reviewed master; skipped (re-run its review build to make one)")
+                continue
+            tried = True
+            try:
+                return _post_one(cand)
+            except upload.IGRefused as e:   # this file only: note it, alert once, try the next due reel
+                _mark_refused(cand, str(e))
+                print(f"{cand}: Instagram refused it on every attempt; skipped for {REFUSED_WAIT}, trying the next due reel", flush=True)
+        if not tried:
             w = waiting()
             print("Instagram: nothing due" + (f"; next {w[0][0]} at {w[0][1].astimezone(posting.IST):%d %b %H:%M} IST" if w else ""))
-            return 0
+        else:
+            print("Instagram: every due reel was refused this run (alerts sent once per reel)")
+        return 0
+    try:
+        return _post_one(eid)
+    except upload.IGRefused as e:
+        _mark_refused(eid, str(e)); print(f"{eid}: Instagram refused it on every attempt"); return 1
+
+
+def _mark_refused(eid: str, err: str) -> None:
+    from reelmaker import notify
+    r = refused()
+    rec = r.get(eid, {"count": 0})
+    first = rec.get("count", 0) == 0
+    rec.update({"at": datetime.now(timezone.utc).timestamp(), "error": err[:400], "count": rec.get("count", 0) + 1})
+    r[eid] = rec
+    REFUSED.write_text(json.dumps(r, indent=1, sort_keys=True) + "\n")
+    if first:   # one alert per reel, not one per run
+        notify.push(f"reelmaker: Instagram refused {eid}",
+                    f"Meta refused reel {eid} on every attempt (with and without cover, and re-encoded). It is skipped for "
+                    f"{REFUSED_WAIT} and the next due reel posts instead. Error: {err[:300]}", "default")
+
+
+def _post_one(eid: str) -> int:
+    from reelmaker import master, upload, cleanup
+    import yaml
     log = posting.upload_log(eid)
     if "instagram" in log:
         print(f"{eid} is already on Instagram: {log['instagram'].get('url', log['instagram']['id'])}"); return 0
@@ -236,6 +284,9 @@ def post(eid: str | None = None) -> int:
         pass
     (posting.UPLOADS / f"{eid}.json").write_text(json.dumps(log, indent=1))
     print("Instagram:", log["instagram"].get("url", mid))
+    r = refused()
+    if r.pop(eid, None) is not None:
+        REFUSED.write_text(json.dumps(r, indent=1, sort_keys=True) + "\n")
     if os.environ.get("GH_TOKEN"):
         cleanup.clean(eid)
     return 0

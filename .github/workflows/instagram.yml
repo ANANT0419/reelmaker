@@ -59,7 +59,7 @@ jobs:
           git config user.name reelmaker-bot; git config user.email noreply@example.com
           mkdir -p "$RUNNER_TEMP/rec"; cp -r episodes/uploads status "$RUNNER_TEMP/rec/" 2>/dev/null || true
           for try in 1 2 3 4; do
-            git add -A episodes/uploads status/ig_token.json review 2>/dev/null || true
+            git add -A episodes/uploads status/ig_token.json status/ig_refused.json review 2>/dev/null || true
             git diff --cached --quiet && exit 0
             git commit -qm "instagram: $(date -u +%F\ %H:%M) ${EP}"
             git push -q && exit 0
