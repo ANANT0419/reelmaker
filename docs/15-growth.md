@@ -319,7 +319,7 @@ What separates them:
 5. **What did not separate them:** length (20–46 s on both sides), posting time (strong reels went out at 01:30, 13:00, 16:00 and 22:00 IST), and retention. The iron pillar held 67% of each view but the feed stopped at ~300. Retention matters only once the feed has already chosen a reel.
 6. **The 7 stuck reels are a feed problem, not a content problem.** Feed views 0–1, and their hooks look like the strong ones. No content rule comes from them.
 
-**Rules for batch 8** (for the research and scripts chat):
+**Rules for batch 8: DRAFT, waiting for the owner's decision** (the lead shows them to the owner; they don't go to the research and scripts chat until he says so):
 1. **First line ≤ 9 words: the impossible-sounding fact, said flat, about what is on screen.** No date, "In 18xx", "More than N years ago" or "The biggest X on Earth has…" in the opening; the date goes in line 2.
 2. **Title = that same fact in ≤ 8 words with an active physical verb** (built, carved, cut, moved, sealed, buried, flooded, survived). Avoid "tells the story", "is carved on", "vanished", "connection".
 3. **One hard fact per reel, visible in frame 1.** The first image shows the thing the line claims (the cliff with three shrines, the pit dug downward). Story links ("X appears in Y") go in the second half, not the hook.
