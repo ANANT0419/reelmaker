@@ -104,6 +104,7 @@ shots:
     visuals:
       - {image: reopen}
       - {at: MIRACLE, image: lamp, grade: firelight, tag: "ILLUSTRATIVE · A GHEE LAMP, NOT BADRINATH'S", top: {kicker: "MIRACLE OR", head: "A GOOD LAMP?", color: pivot}}
+      - {at: DECIDE, image: badri, top: {kicker: "BADRINATH", head: "YOU DECIDE", color: sacred}}
   - id: question
     say: "Which would you visit first, Kedarnath or Badrinath? Send this to whoever's planning the Char Dham."
     claims: [c1, c4]

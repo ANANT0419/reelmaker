@@ -49,7 +49,8 @@ shots:
     top: {kicker: "ON A TAMIL TEMPLE", head: "A BICYCLE?", color: subject}
     hits: [{at: BICYCLE, fx: boom}]
     visuals:
-      - {image: carving}
+      - {image: temple, top: {kicker: "TAMIL NADU", head: "AN OLD TEMPLE WALL", color: sacred}}
+      - {at: THAT'S, image: carving, marks: [{x: 0.5, y: 0.45, label: "A CYCLIST", at: BICYCLE}]}   # x/y to set once the carving photo is picked
   - id: claim
     say: "Viral posts call it two thousand years old. Proof, they say, that ancient India had bikes."
     claims: [c2]
@@ -59,6 +60,7 @@ shots:
     stamp: {kind: contested, at: PROOF}
     visuals:
       - {image: carving}
+      - {at: PROOF, image: oldbike, tag: "ILLUSTRATIVE · AN OLD ROADSTER BICYCLE", top: {kicker: "PROOF OF", head: "ANCIENT BIKES?", color: pivot}}
   - id: temple
     say: "The temple really is old: Panchavarnaswamy, in Trichy, praised in seventh-century hymns."
     claims: [c3]
@@ -75,6 +77,7 @@ shots:
     top: {kicker: "GERMANY · 1817", head: "THE FIRST BIKE", color: emph}
     visuals:
       - {image: draisine}
+      - {at: PEDALS, image: draisine, marks: [{x: 0.5, y: 0.6, label: "NO PEDALS", at: PEDALS}]}
   - id: rehook
     say: "So who carved it? A local historian links it to a renovation in the nineteen-twenties, when a bicycle was still a novelty in town."
     claims: [c5]

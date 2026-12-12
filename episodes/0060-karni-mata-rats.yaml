@@ -77,7 +77,8 @@ shots:
     top: {kicker: "REBORN AS", head: "RATS", color: pivot}
     hits: [{at: RATS, fx: thud}]
     visuals:
-      - {image: close}
+      - {image: goddess, top: {kicker: "YAMA", head: "REFUSED", color: pivot}}
+      - {at: PROMISED, image: close}
   - id: rules
     say: "Food a rat has nibbled is a blessing to eat. Step on one by accident, and you replace it with a rat of silver or gold."
     claims: [c4]

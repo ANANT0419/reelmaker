@@ -56,6 +56,7 @@ shots:
     hits: [{at: BLACK, fx: thud}, {at: DAYS, fx: boom}]
     visuals:
       - {image: pilgrims}
+      - {at: FORTY, image: irumudi, top: {kicker: "FOR", head: "41 DAYS", color: sacred}}
   - id: where
     say: "They're bound for Sabarimala, a hill temple deep in Kerala's forests."
     claims: [c2]
