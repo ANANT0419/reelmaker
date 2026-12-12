@@ -162,6 +162,22 @@ def then_now_html(vid, vs, dur, at, v, imgs):
     return L, J
 
 
+def marks_html(vid, vs, dur, at, marks):
+    """Rings that land on details of a photo, each on its word. marks: [{x, y, label, at, r}]
+    (x, y = screen fractions 0-1, r = ring radius px). Same look as the then-vs-now rings."""
+    L, J = [], []
+    for k, m in enumerate(marks):
+        r = m.get("r", 90)
+        tm = at(m["at"], vs + 0.6 + 0.7 * k) - 0.1 if m.get("at") else vs + 0.6 + 0.7 * k
+        L.append(f'<div class="tn-mark" id="{vid}k{k}" style="left:{m["x"] * 1080 - r:.0f}px;top:{m["y"] * 1920 - r:.0f}px;'
+                 f'width:{2 * r}px;height:{2 * r}px"><i></i><span style="top:{2 * r + 16}px;left:{r - 200}px">'
+                 f'{html.escape(m.get("label", ""))}</span></div>')
+        J += [f'tl.fromTo("#{vid}k{k} i",{{opacity:0,scale:2.2}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"}},{tm:.3f});',
+              f'tl.fromTo("#{vid}k{k} span",{{opacity:0,y:12}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{tm + 0.2:.3f});',
+              f'tl.to("#{vid}k{k} i",{{keyframes:{{scale:[1,1.1,1]}},duration:0.6,repeat:1,ease:"sine.inOut"}},{tm + 0.5:.3f});']
+    return L, J
+
+
 STAMPS = {"fact": ("FACT", "#3DDC84"), "tradition": ("TRADITION", "#E9B44C"), "contested": ("CONTESTED?", "#E8322B"),
           "legend": ("LEGEND", "#B98CFF"), "estimate": ("≈ ESTIMATE", "#6FC3FF")}
 
@@ -237,6 +253,9 @@ def visuals_html(sid, i, sh, s0, s1, at, imgs):
             inner += L; js += J
         if v.get("then_now"):
             L, J = then_now_html(vid, vs, dur, at, v, imgs)
+            inner += L; js += J
+        elif v.get("marks"):                  # rings + labels on details of a photo ("look closely…")
+            L, J = marks_html(vid, vs, dur, at, v["marks"])
             inner += L; js += J
         if v.get("stamp"):
             L, J = truth_stamp(vid + "st", vs, dur, at, v["stamp"])

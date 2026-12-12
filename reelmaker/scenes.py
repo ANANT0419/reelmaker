@@ -43,7 +43,10 @@ LAMP = ('<path d="M-30,4 C-30,20 30,20 30,4 Z"/><path d="M0,-26 C10,-12 8,-4 0,0
         'stroke="#FFE08A" stroke-width="2" style="filter:drop-shadow(0 0 8px #FF9A1F)"/>')
 BRICK = '<rect x="-30" y="-12" width="60" height="24" rx="3"/><path d="M-30,0 L30,0 M0,-12 L0,0 M-15,0 L-15,12 M15,0 L15,12" stroke="#5c3a24" stroke-width="2"/>'
 POT = '<path d="M-14,-24 L14,-24 L12,-16 C26,-8 26,18 12,24 L-12,24 C-26,18 -26,-8 -12,-16 Z"/>'
-ICONS = {"bone": (BONE, "#F3E9D2", "-46 -24 92 48"), "coin": (COIN, "#F2C14E", "-30 -30 60 60"),
+RAT = ('<path d="M-30,8 C-36,-10 -14,-20 6,-18 C18,-17 28,-10 34,-2 L44,2 C46,4 44,8 40,8 L30,10 C22,16 -18,18 -30,8 Z"/>'
+       '<circle cx="18" cy="-14" r="7"/><circle cx="34" cy="-2" r="2.4" fill="#111"/>'
+       '<path d="M-30,6 C-46,4 -52,-8 -44,-16" fill="none" stroke="#3a2e27" stroke-width="3.5" stroke-linecap="round"/>')
+ICONS = {"bone": (BONE, "#F3E9D2", "-46 -24 92 48"), "rat": (RAT, "#B49C88", "-54 -26 102 46"), "coin": (COIN, "#F2C14E", "-30 -30 60 60"),
          "person": (PERSON, "#E9E4DA", "-22 -30 44 60"), "lamp": (LAMP, "#C9864A", "-34 -30 68 52"),
          "brick": (BRICK, "#B8643A", "-32 -14 64 28"), "pot": (POT, "#C27A4A", "-28 -28 56 56")}
 
@@ -273,6 +276,15 @@ def _fmt_km(km):
 
 
 # ---------- 3. Bones: a field of bone icons that fills up, then turns pig-pink ----------
+def _ink(hex_col):
+    """Dark text on light highlight colours, white on dark ones."""
+    h = hex_col.lstrip("#")
+    if len(h) != 6:
+        return "#fff"
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    return "#111" if 0.299 * r + 0.587 * g + 0.114 * b > 170 else "#fff"
+
+
 def count_field(sid, s0, d, at, it):
     """"How many": hundreds of icons pour in over a (dimmed) photo while a counter runs to the
     narrated amount; on `highlight_at` a share of them recolours and a stamp lands.
@@ -300,6 +312,9 @@ def bone_count(sid, s0, d, at, it):
         icons.append(f'<svg class="bn{" pg" if pig else ""}" style="left:{x - 40:.0f}px;top:{y - 20:.0f}px" '
                      f'viewBox="{vb}"><g transform="rotate({r.uniform(-50, 50) if it.get("icon", "bone") == "bone" else r.uniform(-12, 12):.0f})" '
                      f'style="fill:{fill}">{shape}</g></svg>')
+    if share > 0 and not any(' pg"' in ic for ic in icons):     # a tiny share still shows one
+        k = r.randrange(len(icons))
+        icons[k] = icons[k].replace('class="bn"', 'class="bn pg"', 1)
     order = list(range(len(icons)))
     r.shuffle(order)
     label = it.get("label", "BONES")
@@ -309,7 +324,7 @@ def bone_count(sid, s0, d, at, it):
               f'<div class="scn-bones" id="{sid}bf">{"".join(icons)}</div>',
               f'<div class="scn-count" id="{sid}ct"><b id="{sid}n">0</b><em id="{sid}pl">{html.escape(plus)}</em>'
               f'<span>{html.escape(label)}</span></div>',
-              (f'<div class="scn-pill" id="{sid}pig" style="background:{hcol}">{html.escape(it.get("highlight_label", it.get("pig_label", "MOSTLY PIG")))}</div>'
+              (f'<div class="scn-pill" id="{sid}pig" style="background:{hcol};color:{_ink(hcol)}">{html.escape(it.get("highlight_label", it.get("pig_label", "MOSTLY PIG")))}</div>'
                if it.get("highlight_at", it.get("pig_at", "PIGS" if it.get("icon", "bone") == "bone" else None)) else "")]
     hl = it.get("highlight_at", it.get("pig_at", "PIGS" if it.get("icon", "bone") == "bone" else None))
     t_pig = at(hl, s0 + d * 0.6) - 0.1 if hl else s0 + d + 5
