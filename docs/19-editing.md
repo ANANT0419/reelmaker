@@ -129,6 +129,32 @@ set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
 Plus the older set-pieces in `reelmaker/pieces.py` (timeline, bars, height, workers, …). When a sentence
 needs a scene that doesn't exist, ask the editing chat (or write one in `scenes.py` to the same standard).
 
+## PROPOSAL (NEEDS OWNER): where an animated beat earns its place
+Owner, Dec 12: not a whole animated reel; at most a short animated part inside a normal photo-led reel.
+Sample: `render/editing-legendbeat` (0060 with ~4 s of paper-cut animation on "she asked Yama … Yama refused").
+
+**Use an animated beat only when all three hold:**
+1. The sentence is a moment **no camera saw and no credible picture shows**: a legend's action (a plea, a refusal, a
+   transformation), an event before photography (a storm toppling the old Bodhi tree, a tower being carved
+   downward), or a hidden process (how a pillar hangs, how water fills a stepwell).
+2. There is **no real photo, painting or tagged stand-in** that shows it. A real old painting beats animation
+   (e.g. the c. 1800 Pahari Yama painting).
+3. It **moves the story** (an action happens), not decoration.
+
+**How much:** max **one** animated beat per reel, **≤ 4-5 s** (about 10 % of the runtime), one look across the
+channel (paper-cut, unless the owner picks shadow puppet). It enters and leaves on words, like every visual.
+
+**Never:**
+- in the hook (frame 0 is the poster and must be a real photo) or the closing question;
+- in place of a photo that exists, or for facts, numbers and places (those are maps, counters, rings);
+- deities' faces or real people: figures are silhouettes only; a deity is shown through its real idol photo;
+- without the LEGEND / TRADITION stamp when the beat is a legend;
+- as a whole reel, or two story beats in a row.
+
+**Where it fits in our usual reels (examples):** legend turns (Karni Mata asks Yama; why a god left a temple),
+lost moments (a temple carved top-down, a storm in 1876, a river changing course), mechanisms (a hanging pillar,
+a musical pillar's resonance) — when no diagram or photo already does the job.
+
 ## Samples to compare
 `render/editing-v2` (test builds: no masters, no previews, nothing on main): **0053 Lepakshi** (with a callout on
 the gap under the pillar) and **0047 Stonehenge** (automatic focus only, no hand-placed marks). Old versions
