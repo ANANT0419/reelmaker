@@ -16,14 +16,19 @@ description: |
   Seen something modern hiding on an old temple near you? Tell me where.
 
 photos_wanted:
-  carving: {q: "Panchavarnaswamy temple bicycle carving", need: "the relief of a man on a bicycle on the Panchavarnaswamy temple, Woraiyur (Tiruchirappalli), close and sharp. If Commons has none, say so: the reel depends on it"}
+  carving: {q: "Woraiyur bicycle sculpture pillar", need: "the relief of a man on a bicycle on the Panchavarnaswamy temple, Woraiyur (Tiruchirappalli), close and sharp. If Commons has none, say so: the reel depends on it"}
   temple: {q: "Panchavarnaswamy Temple Woraiyur", need: "the Panchavarnaswamy temple at Woraiyur, Tiruchirappalli: gopuram or entrance"}
   draisine: {q: "Draisine Laufmaschine 1817 museum", need: "a real draisine / Laufmaschine (Drais running machine, no pedals) in a museum, side view"}
   oldbike: {q: "1920s bicycle India photograph", need: "ILLUSTRATIVE: an old photo of a bicycle or cyclist from the 1910s-1920s (India if possible)"}
   astronaut: {q: "Salamanca cathedral astronaut", need: "the astronaut carving on the Puerta de Ramos of the New Cathedral, Salamanca, close"}
   cathedral: {q: "New Cathedral of Salamanca facade", need: "the New Cathedral of Salamanca, Puerta de Ramos (north side) or the facade, wide"}
 
-photos: {}
+photos:
+  temple: "File:Panchavarnaswamy12.jpg"   # the gopuram
+  draisine: "File:Draisine or Laufmaschine, around 1820. Archetype of the Bicycle. Pic 01.jpg"   # lead image of Wikipedia's Dandy horse
+  oldbike: "unsplash:7Pjt3h1ooGI"   # ILLUSTRATIVE: an old roadster bicycle
+  astronaut: "File:The astronaut in the Salamanca cathedral - El astronauta en la catedral de Salamanca.jpg"
+  cathedral: "File:Puerta de Ramos de la Catedral Nueva de Salamanca 02.JPG"   # the Puerta de Ramos itself
 
 claims:
   - {id: c1, status: fact, text: "A relief of a man on a bicycle is carved on the Panchavarnaswamy temple at Woraiyur, Tiruchirappalli, Tamil Nadu.", sources: ["https://www.altnews.in/invention-of-bicycle-credited-to-ancient-india-based-on-misleading-photos", "https://www.thequint.com/news/webqoof/fake-news-bicycle-carving-in-south-indian-temple"]}
@@ -79,7 +84,7 @@ shots:
     hits: [{at: TWENTIES, fx: boom}]
     visuals:
       - {image: carving, top: {kicker: "SO WHO", head: "CARVED IT?", color: pivot}}
-      - {at: RENOVATION, image: oldbike, tag: "ILLUSTRATIVE · AN EARLY 20TH-CENTURY BICYCLE"}
+      - {at: RENOVATION, image: oldbike, tag: "ILLUSTRATIVE · AN OLD ROADSTER BICYCLE"}
   - id: spain
     say: "Spain has the same puzzle: an astronaut, on a sixteenth-century cathedral in Salamanca."
     claims: [c6]

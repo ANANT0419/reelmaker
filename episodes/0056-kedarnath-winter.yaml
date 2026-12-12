@@ -16,15 +16,20 @@ description: |
   Which would you visit first, Kedarnath or Badrinath? Send this to whoever's planning the Char Dham.
 
 photos_wanted:
-  snow: {q: "Kedarnath temple snow", need: "Kedarnath temple covered in or surrounded by deep snow (winter), the temple large in frame"}
+  snow: {q: "Kedarnath snowfall winter", need: "Kedarnath temple covered in or surrounded by deep snow (winter), the temple large in frame"}
   temple: {q: "Kedarnath Temple", need: "Kedarnath temple front, open season, the stone facade and the mountains behind, high resolution"}
-  doli: {q: "Kedarnath doli procession", need: "the Kedarnath palanquin (doli) carried by people in procession; if none, ILLUSTRATIVE: any Uttarakhand deity doli procession"}
+  doli: {q: "Uttarakhand deity doli palanquin procession", need: "ILLUSTRATIVE: a deity palanquin (doli) carried on shoulders in a Himalayan procession, Uttarakhand or Himachal (Commons has no Kedarnath doli photo)"}
   omkar: {q: "Omkareshwar Temple Ukhimath", need: "the Omkareshwar temple at Ukhimath (Kedarnath's winter seat)"}
   badri: {q: "Badrinath Temple snow", need: "Badrinath temple with its colourful facade, ideally with snow on the peaks"}
   lamp: {q: "ghee lamp diya brass", need: "ILLUSTRATIVE: a single lit brass ghee lamp (diya) in a dark temple setting, close, high resolution"}
   reopen: {q: "Badrinath Temple devotees", need: "crowds of devotees at Badrinath temple (the doors open again in spring)"}
 
-photos: {}
+photos:
+  temple: "File:Kedarnath Temple in Rainy season.jpg"
+  omkar: "File:005232023 Omkareshwar temple, Ukhimath Uttarakhand 014.jpg"   # the winter seat itself
+  badri: "File:Badrinath Temple.JPG"
+  lamp: "unsplash:XmInJnbzCOU"   # ILLUSTRATIVE: a lit lamp, not Badrinath's
+  reopen: "File:Devotees at Badrinath Temple (India).jpg"
 
 claims:
   - {id: c1, status: fact, text: "Kedarnath is open to pilgrims only from about April/May (Akshaya Tritiya) to October/November; it closes for winter on Bhai Dooj (23 Oct 2025; 11 Nov 2026).", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://www.newsonair.gov.in/shri-kedarnath-and-shri-yamunotri-temples-close-for-winter-on-bhaiya-dooj", "https://telanganatoday.com/portals-of-shri-kedarnath-dham-close-for-winter-utsav-doli-departs-for-ukhimath"]}

@@ -24,7 +24,13 @@ photos_wanted:
   close: {q: "Karni Mata temple rat close up", need: "one or two rats close up at the Karni Mata temple, eyes and whiskers sharp"}
   white: {q: "White rat at the temple of Karni Mata", need: "the white rat at the Karni Mata temple (File:White rat at the temple of Karni Mata.jpg)"}
 
-photos: {}
+photos:
+  rats: "File:Rats in Karni Mata Temple.jpg"
+  facade: "File:Karni Mata Temple Deshnok Near Bikaner Rajasthan India 2013-09-08 16-29.jpg"
+  doors: "File:Karni Mata Temple at Deshnoke-Lord Ganesha.png"   # silver panel (Ganesha with his rat)
+  goddess: "File:Karni mata idol.jpg"
+  close: "File:20191212 Szczury w Świątyni Karni Maty w Deśnok 1052 8157 DxO.jpg"
+  white: "File:White rat at the temple of Karni Mata.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The temple is home to an estimated 20,000-25,000 black rats (Rattus rattus), called kaba.", sources: ["https://www.discoverwildlife.com/people/karni-mata-temple-rats", "https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://www.mapsofindia.com/my-india/travel/karni-mata-temple-deshnoke-temple-of-rats"]}
@@ -80,7 +86,7 @@ shots:
     top: {kicker: "TEMPLE RULES", head: "NIBBLED = BLESSED", color: emph}
     visuals:
       - {image: rats}
-      - {at: STEP, image: doors, tag: "THE TEMPLE'S SILVER DOORS", top: {kicker: "STEP ON ONE?", head: "PAY IN SILVER", color: pivot}}
+      - {at: STEP, image: doors, tag: "THE TEMPLE'S SILVER PANELS", top: {kicker: "STEP ON ONE?", head: "PAY IN SILVER", color: pivot}}
   - id: rehook
     say: "But the rat everyone is hoping to see is white."
     claims: [c5]
