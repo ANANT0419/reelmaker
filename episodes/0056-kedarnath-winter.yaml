@@ -25,6 +25,8 @@ photos_wanted:
   reopen: {q: "Badrinath Temple devotees", need: "crowds of devotees at Badrinath temple (the doors open again in spring)"}
 
 photos:
+  snow: "unsplash:cuaXhebKtnw"   # the temple tower under snowy peaks (no photo of it buried in snow exists on Commons/Unsplash)
+  doli: "File:005232023 Omkareshwar temple, Ukhimath Uttarakhand 064.jpg"   # ILLUSTRATIVE stand-in: no doli photo exists; an idol at the Ukhimath temple
   temple: "File:Kedarnath Temple in Rainy season.jpg"
   omkar: "File:005232023 Omkareshwar temple, Ukhimath Uttarakhand 014.jpg"   # the winter seat itself
   badri: "File:Badrinath Temple.JPG"
@@ -38,11 +40,11 @@ claims:
   - {id: c4, status: fact, text: "Badrinath also closes for winter (Oct-Nov); on closing day priests light a ghee lamp (Akhanda Jyoti) before the idol, filled to last six months.", sources: ["https://en.wikipedia.org/wiki/Badrinath_Temple", "https://www.newsonair.gov.in/uttarakhand-badrinath-dham-closes-for-winter"]}
   - {id: c5, status: tradition, text: "Priests and devotees say the lamp is found still burning when the doors reopen about six months later (devotional claim, not independently verified).", sources: ["https://www.oneindia.com/2010/05/20/badrinathshrine-reopens-after-sixmonths.html", "https://madhwasakha.com/video-gallery/badrinath-akhanda-jyoti-2018/12"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Kedarnath Temple 30.7352 N, 79.0669 E; Ukhimath 30.5183 N, 79.0953 E.", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://en.wikipedia.org/wiki/Ukhimath"]}
-checks: []   # researched 2026-12-11 (research chat). Weak: c5 rests on priests' and devotees' word (labelled tradition, stamped). Coordinates in g1 only.
+checks: []   # researched 2026-12-11 (research chat). Photos 2026-12-12: WEAKEST VISUAL = the doli line (no palanquin photo anywhere; stand-in idol, tagged). A drawn palanquin scene would be better (editing chat). Weak: c5 rests on priests' and devotees' word (labelled tradition, stamped). Coordinates in g1 only.
 
 shots:
   - id: hook
-    say: "Right now, Kedarnath temple is shut, and buried in snow. So where did its god go?"
+    say: "Right now, Kedarnath temple is shut for winter, high in the Himalayan snow. So where did its god go?"
     claims: [c1]
     template: photo
     image: snow
@@ -58,7 +60,7 @@ shots:
     image: doli
     top: {kicker: "CLOSING DAY", head: "THE DOLI", color: subject}
     visuals:
-      - {image: doli}
+      - {image: doli, tag: "ILLUSTRATIVE · AN IDOL AT UKHIMATH, NOT THE FESTIVAL IDOL"}
   - id: route
     say: "It's walked down the mountain, with night stops at Rampur and Guptkashi, until it reaches Ukhimath."
     claims: [c3, g1]

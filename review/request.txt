@@ -1,4 +1,7 @@
+# hold: editing review (batch 7, research chat 2026-12-12; the editing chat reviews, fixes and removes this line to build)
 # episodes to build on render/* branches (one per line)
-# batch 7 (research chat): re-scout of the photos still missing (0056 snow + doli, 0061 carving); 0057-0060 picked. A hold line goes here next (editing review, docs/14)
 0056-kedarnath-winter
-0061-bicycle-carving
+0057-sabarimala-41-days
+0058-tn-emblem-gopuram
+0059-mahabodhi-1880
+0060-karni-mata-rats
