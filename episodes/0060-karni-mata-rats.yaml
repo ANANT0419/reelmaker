@@ -103,8 +103,9 @@ shots:
     template: photo
     image: white
     top: {kicker: "ONLY A HANDFUL", head: "GOOD LUCK", color: sacred}
+    stamp: {kind: tradition, at: BELIEVED, x: 0.66, y: 0.42}   # moved up, clear of the WHITE: A HANDFUL label
     visuals:
-      - {image: rats, piece: count_field, icon: rat, count: 20000, plus: "", highlight_at: HANDFUL, highlight_label: "WHITE: A HANDFUL", highlight_color: "#FFFFFF", share: 0.002}
+      - {image: rats, piece: count_field, icon: rat, count: 20000, plus: "", label: "BLACK RATS (ESTIMATE)", highlight_at: HANDFUL, highlight_label: "WHITE: A HANDFUL", highlight_color: "#FFFFFF", share: 0.002}
       - {at: SPOT, image: white}
   - id: question
     say: "Would you go in? Send this to the friend who screams at mice."

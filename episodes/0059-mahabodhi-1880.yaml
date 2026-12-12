@@ -119,6 +119,7 @@ shots:
     template: end_question
     image: then
     top: {kicker: "SAME TREE?", head: "YOU DECIDE", color: sacred}
+    stamp: off   # CONTESTED? already stamped in 'where'; here it covered the TODAY label
     cta: "TELL ME IN THE COMMENTS"
     visuals:
       - {then_now: [then, now], labels: ["c. 1880", "TODAY"], swap_at: SAME, back_at: THINK}
