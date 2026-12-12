@@ -201,7 +201,7 @@ def world_signals(source: str, cands: list[dict], today: date, cfg: dict | None 
         sp = spike(a["article"], today, a.get("project") or "en.wikipedia")
         if sp and sp[1] >= WORLD_SPIKE:
             desc = describe(a["article"], a.get("project") or "en.wikipedia")
-            if any(has(desc, k) for k in bad) or recently_died(desc, today):
+            if any(has(desc, k) for k in bad) or recently_died(desc, today) or re.search(r"wikimedia|ويكيميديا|विकिमीडिया|main page", desc, re.I):
                 continue
             out.append({"description": desc, "source": source, "topic": "world:" + a["article"].replace("_", " ")[:80], "article": a["article"],
                         "project": a.get("project"), "rank": a.get("rank"), "views": a["views"], "ratio": round(sp[1], 1),
