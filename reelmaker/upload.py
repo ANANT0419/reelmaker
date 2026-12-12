@@ -348,7 +348,7 @@ def yt_special(ids: list[str]) -> None:
         yt = log.get("youtube") or {}
         if not yt.get("id"):
             print(f"{i}: no YouTube upload recorded, skipped"); continue
-        want = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(timezone.utc)
+        want = (at if isinstance(at, datetime) else datetime.fromisoformat(str(at).replace("Z", "+00:00"))).astimezone(timezone.utc)
         others = [t for t in posting.scheduled_times(special=None) if t != (datetime.fromisoformat(
             yt["publish_at"].replace("Z", "+00:00")) if yt.get("publish_at") else None)]
         if (want - datetime.now(timezone.utc)).total_seconds() < 20 * 60 or want in others or posting.near_regular(want):
