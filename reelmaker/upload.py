@@ -332,6 +332,48 @@ def yt_schedule(ids: list[str]) -> None:
         print(f"{i}: goes public at {got} (UTC)")
 
 
+def yt_special(ids: list[str]) -> None:
+    """Move already-uploaded private videos to the special_at time in their episode YAML (a special slot, outside
+    the regular three). Refuses a time that is under 20 min away, taken, or near a regular slot."""
+    from datetime import datetime, timezone
+    tok = yt_token()
+    hdr = {"Authorization": f"Bearer {tok}"}
+    for i in ids:
+        ep = next(iter(sorted((ROOT / "episodes").glob(f"{i}-*.yaml"))), None)
+        at = posting.special_at(ep) if ep else None
+        if not (ep and posting.is_special(ep) and at):
+            print(f"{i}: episode needs special: true and special_at, skipped"); continue
+        log_path = ROOT / "episodes" / "uploads" / f"{i}.json"
+        log = json.loads(log_path.read_text()) if log_path.exists() else {}
+        yt = log.get("youtube") or {}
+        if not yt.get("id"):
+            print(f"{i}: no YouTube upload recorded, skipped"); continue
+        want = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(timezone.utc)
+        others = [t for t in posting.scheduled_times(special=None) if t != (datetime.fromisoformat(
+            yt["publish_at"].replace("Z", "+00:00")) if yt.get("publish_at") else None)]
+        if (want - datetime.now(timezone.utc)).total_seconds() < 20 * 60 or want in others or posting.near_regular(want):
+            print(f"{i}: {at} is too soon, taken or next to a regular slot, skipped"); continue
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                         params={"part": "status", "id": yt["id"]}).json()
+        if not r.get("items"):
+            print(f"{i}: video {yt['id']} not visible to this login, skipped"); continue
+        st = r["items"][0]["status"]
+        if st.get("privacyStatus") != "private":
+            print(f"{i}: already {st.get('privacyStatus')}, left alone"); continue
+        keep = {k: st[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        stamp = want.strftime("%Y-%m-%dT%H:%M:%SZ")
+        u = requests.put("https://www.googleapis.com/youtube/v3/videos?part=status", headers=hdr, timeout=30,
+                         json={"id": yt["id"], "status": {**keep, "privacyStatus": "private", "publishAt": stamp}})
+        got = u.json().get("status", {}).get("publishAt") if u.ok else None
+        if not got:
+            print(f"{i}: YouTube refused or dropped the time: {u.status_code} {u.text[:300]}"); continue
+        yt.update(publish_at=got, special=True)
+        log["youtube"] = yt
+        log_path.write_text(json.dumps(log, indent=1))
+        print(f"{i}: moved to special slot, public at {got} (UTC)")
+
+
 def yt_unschedule(ids: list[str]) -> None:
     """Remove a scheduled public time: the video stays private until the owner publishes it by hand."""
     tok = yt_token()
@@ -373,6 +415,8 @@ def main() -> None:
         return ig_refresh()
     if len(sys.argv) > 1 and sys.argv[1] == "check-instagram":
         return ig_check()
+    if len(sys.argv) > 1 and sys.argv[1] == "special":
+        return yt_special(sys.argv[2:])
     if len(sys.argv) > 1 and sys.argv[1] == "schedule":
         return yt_schedule(sys.argv[2:])
     ap = argparse.ArgumentParser()
