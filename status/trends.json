@@ -1,10 +1,9 @@
 {
- "at": "2026-12-12T06:23:41Z",
+ "at": "2026-12-12T07:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:The Game Awards 2026",
   "world:الصفحة الرئيسة"
@@ -33,38 +32,6 @@
      "rank": 3,
      "views": 85200,
      "day": "2026-12-11",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 5,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి ఒక్క రోజే కదా? తిరుమలలో వైకుంఠ ద్వారం 10 రోజులు ఎందుకు? #shorts",
-     "url": "https://youtube.com/shorts/Lr9NR8gRg2Y",
-     "channel": "YeduCheppalu",
-     "views": 703203,
-     "hours": 41,
-     "views_per_hour": 17197,
      "level": "hot"
     }
    ]
@@ -213,12 +180,12 @@
     },
     {
      "source": "gtrends",
-     "geo": "US",
+     "geo": "IN",
      "topic": "christmas-history",
-     "query": "toys",
-     "traffic": 200,
+     "query": "ರೈಲು",
+     "traffic": 500,
      "news": [
-      "Toys for Tots aims to collect 140K gifts for children in Horry and Georgetown counties"
+      "ಕ್ರಿಸ್‌ಮಸ್‌ 3 ದಿನ ಸರಣಿ ರಜೆ: ಬೆಂಗಳೂರು ಬೆಳಗಾವಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ ಸೇರಿ 2 ವಿಶೇಷ ರೈಲು; ವೇಳಾಪಟ್ಟಿ ಬಿಡುಗಡೆ"
      ],
      "level": "rising"
     },
@@ -432,7 +399,7 @@
      "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 20,
+     "hours": 21,
      "level": "rising"
     }
    ]
@@ -449,7 +416,7 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 13,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -606,6 +573,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 5,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
