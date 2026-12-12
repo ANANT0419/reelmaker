@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       episodes: {description: "episode ids, space separated (e.g. 0012 0013)", required: true}
-      action: {description: "schedule (next free slots) or unschedule (stay private)", required: false, default: schedule}
+      action: {description: "schedule (next free slots), unschedule (stay private) or special (move to the special_at in the episode YAML)", required: false, default: schedule}
 permissions:
   contents: write
 concurrency: {group: produce, cancel-in-progress: false}
@@ -24,7 +24,7 @@ jobs:
           ACTION: ${{ inputs.action }}
         run: |
           for ep in $EPS; do case "$ep" in *[!0-9]*) echo "bad id $ep"; exit 1;; esac; done
-          case "$ACTION" in unschedule) python -m reelmaker.upload unschedule $EPS;; *) python -m reelmaker.upload schedule $EPS;; esac
+          case "$ACTION" in unschedule) python -m reelmaker.upload unschedule $EPS;; special) python -m reelmaker.upload special $EPS;; *) python -m reelmaker.upload schedule $EPS;; esac
       - name: record
         run: |
           git config user.name "reelmaker-bot"; git config user.email "reelmaker-bot@users.noreply.github.com"

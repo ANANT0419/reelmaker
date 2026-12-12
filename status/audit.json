@@ -1,28 +1,28 @@
 {
- "at": "2026-12-11T18:41:22Z",
+ "at": "2026-12-12T03:47:41Z",
  "state": "warn",
- "summary": "Everything runs; 11 warnings and 4 cleanup proposals to look at.",
- "score": 56,
+ "summary": "Everything runs; 9 warnings and 7 cleanup proposals to look at.",
+ "score": 64,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849912996"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48926923297"
   },
   "wf.produce": {
    "health": "warn",
    "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849874427"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48922227162"
   },
   "wf.render-check": {
    "health": "warn",
-   "note": "render-check.yml failed 20 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/thumbs-cove",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48730999048"
+   "note": "render-check.yml failed 21 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, r",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48926984809"
   },
   "wf.instagram": {
    "health": "warn",
    "note": "instagram.yml failed 3 times in 7 days (branches: main); last 2026-12-11T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/48832712",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48832712792"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48901612829"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -35,24 +35,24 @@
    "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48702148998"
   },
   "wf.watchdog": {
-   "health": "warn",
-   "note": "Watchdog: 2 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48832712792 https://github.com/ANAN",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849886517"
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48926441421"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48846751529"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48924825486"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48846227690"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48918879424"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48850071582"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48920703872"
   },
   "wf.schedule-public": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48849995367"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48927093948"
   },
   "mod.produce": {
    "health": "ok",
@@ -349,7 +349,7 @@
   {
    "what": "Repo interaction limit 'collaborators only' (protects the Mac runner)",
    "expires": "2027-06-10",
-   "days_left": 181,
+   "days_left": 180,
    "renew": "Settings \u2192 Moderation options \u2192 Interaction limits",
    "url": "https://github.com/ANANT0419/reelmaker/settings/interaction_limits",
    "node": "mac.runner"
@@ -357,7 +357,7 @@
   {
    "what": "cron-job.org GitHub token (fine-grained PAT, Actions r/w)",
    "expires": "2027-12-10",
-   "days_left": 364,
+   "days_left": 363,
    "renew": "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header",
    "url": "https://console.cron-job.org/jobs",
    "node": "svc.cronjob"
@@ -380,6 +380,16 @@
   }
  ],
  "cleanup": [
+  {
+   "id": "branch:claude/marks",
+   "what": "delete branch claude/marks",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
   {
    "id": "branch:claude/thennow-stamps",
    "what": "delete branch claude/thennow-stamps",
@@ -411,13 +421,33 @@
    "approved": false
   },
   {
+   "id": "branch:render/thumbs-firstframe",
+   "what": "delete branch render/thumbs-firstframe",
+   "why": "all its reels (0024 0053) are posted; 2 commits not on main are review sheets/build history; needs the thumbnails chat's OK",
+   "risk": "low",
+   "owner": "thumbnails",
+   "needs_ok": "thumbnails",
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "review:0039",
+   "what": "delete review review/0039/",
+   "why": "reel is on every platform; sheets no longer needed",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
+   "size_mb": 1.8,
+   "approved": false
+  },
+  {
    "id": "previews:posted",
-   "what": "delete 20 preview videos",
-   "why": "20 preview videos of reels already on every platform; needs the dashboard chat's OK",
+   "what": "delete 21 preview videos",
+   "why": "21 preview videos of reels already on every platform; needs the dashboard chat's OK",
    "risk": "med",
    "owner": "dashboard",
    "needs_ok": "dashboard",
-   "size_mb": 56.9,
+   "size_mb": 62.0,
    "approved": true
   }
  ],
@@ -440,11 +470,11 @@
   },
   {
    "what": "render-check.yml",
-   "count": 20,
+   "count": 21,
    "window": "7d",
-   "last": "2026-12-11T06:26:32Z",
-   "note": "branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/thumbs-covers, render/trend-ramayana",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48728319806"
+   "last": "2026-12-12T03:01:40Z",
+   "note": "branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, render/thumbs-covers",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48922679411"
   }
  ],
  "findings": [
@@ -491,20 +521,6 @@
    "node": "wf.instagram"
   },
   {
-   "id": "meta.wd-problem.0",
-   "area": "meta",
-   "level": "warn",
-   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0039 0025 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
-   "node": "wf.watchdog"
-  },
-  {
-   "id": "meta.wd-problem.1",
-   "area": "meta",
-   "level": "warn",
-   "text": "Watchdog: 2 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48832712792 https://github.com/ANANT0419/reelmaker/actions/runs/48821367274",
-   "node": "wf.watchdog"
-  },
-  {
    "id": "rec.instagram.yml",
    "area": "recurring",
    "level": "warn",
@@ -522,14 +538,14 @@
    "id": "rec.render-check.yml",
    "area": "recurring",
    "level": "warn",
-   "text": "render-check.yml failed 20 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/thumbs-covers, render/trend-ramayana); last 2026-12-11T06:26Z https://github.com/ANANT0419/reelmaker/actions/runs/48728319806 (review builds: often a bad photo key or the Mac off)",
+   "text": "render-check.yml failed 21 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, render/thumbs-covers); last 2026-12-12T03:01Z https://github.com/ANANT0419/reelmaker/actions/runs/48922679411 (review builds: often a bad photo key or the Mac off)",
    "node": "wf.render-check"
   },
   {
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "29 masters kept for reels not yet on every platform.",
+   "text": "33 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -549,29 +565,27 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 418,
-  "github_min": 1206,
-  "mac_min": 67,
+  "runs": 409,
+  "github_min": 1039,
+  "mac_min": 92,
   "by_workflow_min": {
-   "clock.yml": 1112,
-   "render-check.yml": 31,
-   "trends.yml": 18,
-   "produce.yml": 13,
-   "covers-set.yml": 8,
-   "watchdog.yml": 7,
-   "instagram.yml": 6,
-   "audit.yml": 5,
-   "stats.yml": 3,
-   "covers.yml": 2,
-   "probe-thumbs.yml": 1,
-   "instagram-check.yml": 1
+   "clock.yml": 973,
+   "trends.yml": 17,
+   "render-check.yml": 16,
+   "instagram.yml": 9,
+   "watchdog.yml": 8,
+   "audit.yml": 7,
+   "stats.yml": 4,
+   "covers-set.yml": 3,
+   "produce.yml": 2,
+   "traffic.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
-  "youtube_uploads_24h": 9,
-  "instagram_posts_24h": 2,
+  "youtube_uploads_24h": 0,
+  "instagram_posts_24h": 3,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
-   "used": 2,
+   "used": 3,
    "total": 100
   }
  },
@@ -579,6 +593,10 @@
   [
    "2026-12-11",
    294428
+  ],
+  [
+   "2026-12-12",
+   356791
   ]
  ]
 }

@@ -3,6 +3,8 @@
 id: "0056"
 slug: kedarnath-winter
 status: ready
+special: true
+special_at: "2026-12-13T05:00:00Z"   # 10:30 IST Dec 13 (lead: test of the new editing style, Dec 12)
 upload_title: "Where Does Kedarnath's God Go Every Winter?"
 voice: am_michael
 speed: 1.16

@@ -161,6 +161,10 @@ def main() -> int:
                                "analytics_error": an_err, "note": "analytics lag about 2 days",
                                "countries": chan_countries,
                                "videos": rows}, indent=1) + "\n")
+    hist = OUT.parent / "stats-history.jsonl"   # one compact line per run: views over time (reelmaker/titletest.py)
+    with hist.open("a") as f:
+        f.write(json.dumps({"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                            "v": {r["episode"]: r.get("viewCount") for r in rows if r.get("privacy") == "public"}}) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(rows)} videos, {len(live)} with live stats, {len(an)} with analytics")
     for r in rows:
         a = r.get("analytics", {})

@@ -3,6 +3,8 @@
 id: "0060"
 slug: karni-mata-rats
 status: ready
+special: true
+special_at: "2026-12-12T10:30:00Z"   # 16:00 IST Dec 12 (lead: test of the new editing style, Dec 12)
 upload_title: "Why Does This Temple Protect 20,000 Rats?"
 voice: am_michael
 speed: 1.16
