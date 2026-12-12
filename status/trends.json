@@ -1,10 +1,9 @@
 {
- "at": "2026-12-12T12:23:42Z",
+ "at": "2026-12-12T13:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:The Game Awards 2026",
   "world:الصفحة الرئيسة"
@@ -33,49 +32,6 @@
      "rank": 3,
      "views": 85200,
      "day": "2026-12-11",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 5,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి ఒక్క రోజే కదా? తిరుమలలో వైకుంఠ ద్వారం 10 రోజులు ఎందుకు? #shorts",
-     "url": "https://youtube.com/shorts/Lr9NR8gRg2Y",
-     "channel": "YeduCheppalu",
-     "views": 768132,
-     "hours": 47,
-     "views_per_hour": 16381,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி முதல் வேகம் எடுக்கும் 4 ராசிகள் இனி தொட்டதெல்லாம் பொன்னாகும்!🔥💰#shorts #astrology #yt",
-     "url": "https://youtube.com/shorts/PNMZomLc7nw",
-     "channel": "Murugan Dharisanam",
-     "views": 44000,
-     "hours": 5,
-     "views_per_hour": 8556,
      "level": "hot"
     }
    ]
@@ -411,7 +367,7 @@
      "topic": "niche:Catholic church in Keralam raises alarm over reportedly shrinking population sha",
      "title": "Catholic church in Keralam raises alarm over reportedly shrinking population share; fears loss of social, political representation",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/catholic-church-in-keralam-raises-alarm-over-reportedly-shrinking-population-share-fears-loss-of-social-political-representation/article71807150.ece]]>",
-     "hours": -5,
+     "hours": -4,
      "level": "rising"
     }
    ]
@@ -428,7 +384,7 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 19,
+     "hours": 20,
      "level": "rising"
     }
    ]
@@ -445,7 +401,7 @@
      "topic": "niche:From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
      "title": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
      "url": "<![CDATA[https://www.thehindu.com/entertainment/movies/ramayana-suzume-japanese-film-festival-japan-foundation-chennai-jff-2026/article71734816.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -462,7 +418,7 @@
      "topic": "niche:Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December",
      "title": "Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December 21",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Kochi/justice-nagarathna-to-deliver-vr-krishna-iyer-memorial-law-lecture-on-december-21/article71807449.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -619,6 +575,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 5,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
