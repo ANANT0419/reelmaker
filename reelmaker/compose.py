@@ -23,8 +23,6 @@ import yaml
 from reelmaker import edit
 from reelmaker.pieces import OVERLAYS, PIECES
 from reelmaker.scenes import SCENES
-from reelmaker.legend import LEGEND
-SCENES = {**SCENES, **LEGEND}
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent

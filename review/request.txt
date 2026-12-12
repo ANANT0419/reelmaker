@@ -1,3 +1,3 @@
 # episodes to build on render/* branches (one per line)
-# owner Dec 12: 0060 sample with all three fixes (beats, no label on faces, animated legend scene)
+# restore the APPROVED pictures version of 0060 (owner, Dec 12) as master-0060 + previews
 0060-karni-mata-rats

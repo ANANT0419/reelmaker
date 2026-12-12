@@ -33,6 +33,7 @@ photos:
   goddess: "File:Karni mata idol.jpg"
   close: "File:20191212 Szczury w Świątyni Karni Maty w Deśnok 1052 8157 DxO.jpg"
   white: "File:White rat at the temple of Karni Mata.jpg"
+  yama: "File:Gursahai (attributed to), The Court of Yama, God of Death, ca. 1800, Guler, LACMA.jpg"   # public domain; a Pahari painting of Yama's court
 
 claims:
   - {id: c1, status: estimate, text: "The temple is home to an estimated 20,000-25,000 black rats (Rattus rattus), called kaba.", sources: ["https://www.discoverwildlife.com/people/karni-mata-temple-rats", "https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://www.mapsofindia.com/my-india/travel/karni-mata-temple-deshnoke-temple-of-rats"]}
@@ -68,33 +69,21 @@ shots:
     template: photo
     image: goddess
     top: {kicker: "THE LEGEND", head: "KARNI MATA", color: sacred}
-    stamp: {kind: legend, at: WHEN, x: 0.26, y: 0.27}   # after the idol photo: never on it
+    stamp: {kind: legend, at: LEGEND, x: 0.73, y: 0.68}
     visuals:   # owner, Dec 12: a new visual per story beat; the idol whole, no label on her face
       - {image: goddess, print: true, print_h: 800}
-      - piece: legend          # owner, Dec 12: the legend plays as an animated scene (look: paper-cut)
-        at: WHEN
-        look: papercut
-        beats:
-          - {show: [river, child], act: {child: sink}}
-          - {at: ASKED, show: [woman], hide: [child], act: {woman: plead}}
-          - {at: YAMA, act: {yama: enter}}
+      - {at: YAMA, image: yama, print: true, print_h: 800, tag: "PAHARI PAINTING, c. 1800", top: {kicker: "AND ASKED THE GOD OF DEATH", head: "YAMA", color: red}}
   - id: reborn
     say: "Yama refused. So she promised her family would be reborn here, as rats, and then as people again."
     claims: [c3]
     template: photo
     image: close
-    stamp: {kind: tradition, x: 0.26, y: 0.27}   # owner Dec 12: stamps in free space (the sky), off the figures
+    stamp: {kind: tradition, x: 0.5, y: 0.66}   # owner Dec 12: stamps in free space, off the painting's figures
     top: {kicker: "REBORN AS", head: "RATS", color: pivot}
     hits: [{at: RATS, fx: thud}]
     visuals:
-      - piece: legend
-        look: papercut
-        top: {kicker: "YAMA", head: "REFUSED", color: pivot}
-        beats:
-          - {show: [river, woman, yama], instant: true}
-          - {at: REFUSED, act: {yama: refuse}}
-          - {at: PROMISED, hide: [river], show: [temple]}
-          - {at: RATS, act: {rats: pour}}
+      - {image: yama, print: false, top: {kicker: "YAMA", head: "REFUSED", color: pivot}}
+      - {at: PROMISED, image: close}
   - id: rules
     say: "Food a rat has nibbled is a blessing to eat. Step on one by accident, and you replace it with a rat of silver or gold."
     claims: [c4]
