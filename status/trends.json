@@ -1,9 +1,10 @@
 {
- "at": "2026-12-12T14:23:43Z",
+ "at": "2026-12-12T18:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:The Game Awards 2026"
  ],
@@ -31,6 +32,38 @@
      "rank": 3,
      "views": 85200,
      "day": "2026-12-11",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 5,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி முதல் வேகம் எடுக்கும் 4 ராசிகள் இனி தொட்டதெல்லாம் பொன்னாகும்!🔥💰#shorts #astrology #yt",
+     "url": "https://youtube.com/shorts/PNMZomLc7nw",
+     "channel": "Murugan Dharisanam",
+     "views": 115336,
+     "hours": 11,
+     "views_per_hour": 10350,
      "level": "hot"
     }
    ]
@@ -335,52 +368,18 @@
    ]
   },
   {
-   "topic": "niche:Additional ₹25 crore to be secured for Chaya Someswara temple development: Komat",
-   "name": "Additional ₹25 crore to be secured for Chaya Someswara temple development: Komat",
+   "topic": "niche:No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
+   "name": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Additional ₹25 crore to be secured for Chaya Someswara temple development: Komat",
-     "title": "Additional ₹25 crore to be secured for Chaya Someswara temple development: Komatireddy",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/additional-25-crore-to-be-secured-for-chaya-someswara-temple-development-komatireddy/article71807470.ece]]>",
+     "topic": "niche:No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
+     "title": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha relinquishment",
+     "url": "<![CDATA[https://www.thehindu.com/news/cities/Vijayawada/no-protocol-darshan-at-vijayawada-kanaka-durga-temple-during-bhavani-deeksha-relinquishment/article71808492.ece]]>",
      "hours": -5,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Catholic church in Keralam raises alarm over reportedly shrinking population sha",
-   "name": "Catholic church in Keralam raises alarm over reportedly shrinking population sha",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Catholic church in Keralam raises alarm over reportedly shrinking population sha",
-     "title": "Catholic church in Keralam raises alarm over reportedly shrinking population share; fears loss of social, political representation",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/catholic-church-in-keralam-raises-alarm-over-reportedly-shrinking-population-share-fears-loss-of-social-political-representation/article71807150.ece]]>",
-     "hours": -3,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
-   "name": "China's oldest complete iron armor discovered near Terracotta Army — and it was ",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "livescience",
-     "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
-     "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
-     "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 21,
      "level": "rising"
     }
    ]
@@ -537,27 +536,6 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 5,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
      "level": "watch"
     }
    ]
