@@ -1,0 +1,195 @@
+{
+ "at": "2026-12-11T18:57:57Z",
+ "window": {
+  "startDate": "2026-11-13",
+  "endDate": "2026-12-11"
+ },
+ "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
+ "by_source": [
+  {
+   "insightTrafficSourceType": "PLAYLIST",
+   "creatorContentType": "videoOnDemand",
+   "views": 11,
+   "estimatedMinutesWatched": 3
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "creatorContentType": "videoOnDemand",
+   "views": 10,
+   "estimatedMinutesWatched": 19
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "videoOnDemand",
+   "views": 5,
+   "estimatedMinutesWatched": 1
+  },
+  {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "creatorContentType": "videoOnDemand",
+   "views": 3,
+   "estimatedMinutesWatched": 2
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "creatorContentType": "videoOnDemand",
+   "views": 2,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "shorts",
+   "views": 1,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "creatorContentType": "shorts",
+   "views": 1,
+   "estimatedMinutesWatched": 0
+  }
+ ],
+ "by_day": [
+  {
+   "day": "2026-11-14",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-11-14",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 3
+  },
+  {
+   "day": "2026-11-14",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 1
+  },
+  {
+   "day": "2026-11-14",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-15",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-15",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 5
+  },
+  {
+   "day": "2026-11-16",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-16",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-20",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-21",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 1
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-23",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 1
+  },
+  {
+   "day": "2026-11-24",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-11-24",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-25",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-26",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-27",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-27",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 2
+  },
+  {
+   "day": "2026-11-28",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-29",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-02",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 1
+  },
+  {
+   "day": "2026-12-03",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-12-04",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-06",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-06",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 2
+  }
+ ],
+ "search_terms": []
+}

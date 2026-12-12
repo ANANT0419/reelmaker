@@ -36,17 +36,22 @@ def main() -> int:
     span = {"startDate": start.isoformat(), "endDate": end.isoformat()}
     out = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "window": span,
            "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)"}
-    out["by_source"] = q(tok, metrics="views,estimatedMinutesWatched", dimensions="insightTrafficSourceType,creatorContentType",
-                         sort="-views", **span)
-    out["by_day"] = q(tok, metrics="views", dimensions="day,insightTrafficSourceType",
-                      filters="creatorContentType==SHORTS", sort="day", **span)
-    try:   # what people searched for before watching (YT_SEARCH detail)
-        out["search_terms"] = q(tok, metrics="views", dimensions="insightTrafficSourceDetail",
-                                filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=25, **span)
-    except requests.HTTPError as e:
-        out["search_terms_error"] = str(e)[:200]
+    queries = {   # each one on its own: a refused query is recorded, not fatal
+        "by_source": dict(metrics="views,estimatedMinutesWatched", dimensions="insightTrafficSourceType,creatorContentType",
+                          sort="-views"),
+        # day x source can't be filtered by creatorContentType (API 400); our channel is almost all Shorts anyway
+        "by_day": dict(metrics="views", dimensions="day,insightTrafficSourceType", sort="day"),
+        "search_terms": dict(metrics="views", dimensions="insightTrafficSourceDetail",   # what people searched
+                             filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=25),
+    }
+    for k, p in queries.items():
+        try:
+            out[k] = q(tok, **p, **span)
+        except requests.HTTPError as e:
+            out[k + "_error"] = f"{e.response.status_code} {e.response.text[:300]}"
+            print(f"{k}: {out[k + '_error']}")
     OUT.write_text(json.dumps(out, indent=1) + "\n")
-    shorts = [r for r in out["by_source"] if str(r.get("creatorContentType", "")).lower() == "shorts"]
+    shorts = [r for r in out.get("by_source", []) if str(r.get("creatorContentType", "")).lower() == "shorts"]
     tot = sum(r["views"] for r in shorts) or 1
     print(f"Shorts views {start}..{end}: {tot}")
     for r in shorts:

@@ -232,27 +232,34 @@ def ig_blocked(r: dict) -> bool:
 
 
 def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=None) -> str:
-    """Post a Reel. Tries, in order, until one works (each on a fresh container), and says which in the log:
-    1) the video with our cover (cover_url), 2) the same video without the cover, 3) a conservative re-encode
-    (reencode(video) -> Path, from instagram.py) with the cover, 4) the re-encode without it. Meta's rupload answers some files with a
-    bare non-retriable "ProcessingFailedError" (0041 on Dec 10, 0039 on Dec 11), so a failure must not end the slot."""
+    """Post a Reel. Tries, in order, until one works (each on a fresh container), and logs which:
+    1) the video with our cover (cover_url); 2) a conservative re-encode (reencode(video) -> Path, from
+    instagram.py) with our cover; 3) the video with a frame 1.2 s in as the cover (thumb_offset: the hook photo
+    and headline, even on masters made before the first-frame fix); 4) the re-encode with that frame.
+    Why: Meta's rupload answers some files with a bare non-retriable "ProcessingFailedError" (0041 on Dec 10 with
+    no cover; 0039 on Dec 11 only with cover_url, though its cover is a JPEG like 0038's and 0040's, which passed)."""
     tok = env("IG_TOKEN")
     pre = requests.get(f"{IG_API}/{ig_user_id() if os.environ.get('IG_USER_ID') else 'me'}", timeout=30,
                        params={"fields": "id", "access_token": tok}).json()
     if ig_blocked(pre):
         sys.exit(BLOCKED)
     uid = ig_user_id()
-    tries = [("with cover", video, cover_url)] if cover_url else []
-    tries.append(("no cover", video, None))
-    if reencode:   # if "no cover" also failed, the cover was not the problem: keep it on the re-encode
-        tries += [("re-encoded, with cover", None, cover_url)] if cover_url else []
-        tries.append(("re-encoded, no cover", None, None))
+    frame = {"thumb_offset": "1200"}
+    tries = []
+    if cover_url:
+        tries.append(("our cover", False, {"cover_url": cover_url}))
+        if reencode:
+            tries.append(("re-encoded, our cover", True, {"cover_url": cover_url}))
+    tries.append(("frame cover", False, frame))
+    if reencode:
+        tries.append(("re-encoded, frame cover", True, frame))
     errors, safe = [], None
-    for label, vid, cov in tries:
-        if vid is None:
+    for label, re_enc, extra in tries:
+        vid = video
+        if re_enc:
             safe = safe or reencode(video)
             vid = safe
-        err, cid = _ig_try(uid, tok, vid, caption, cov)
+        err, cid = _ig_try(uid, tok, vid, caption, extra)
         if err:
             print(f"Instagram attempt ({label}) failed: {err}", flush=True)
             errors.append(f"{label}: {err}")
@@ -265,12 +272,11 @@ def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=
     sys.exit("Instagram: every attempt failed: " + " | ".join(errors))
 
 
-def _ig_try(uid: str, tok: str, video: Path, caption: str, cover_url: str | None) -> tuple[str | None, str | None]:
-    """One container + byte upload + processing. Returns (error, container id)."""
+def _ig_try(uid: str, tok: str, video: Path, caption: str, extra: dict) -> tuple[str | None, str | None]:
+    """One container + byte upload + processing. extra: cover_url (our cover, reelmaker/cover.py, docs/18) or
+    thumb_offset (ms into the video). Returns (error, container id)."""
     form = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-            "share_to_feed": "true", "access_token": tok}
-    if cover_url:   # our designed cover (reelmaker/cover.py, docs/18); without it Instagram uses the first frame
-        form["cover_url"] = cover_url
+            "share_to_feed": "true", "access_token": tok, **extra}
     c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
     if "id" not in c:
         return f"container: {c.get('error', c)}", None
