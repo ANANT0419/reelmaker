@@ -1,9 +1,10 @@
 {
- "at": "2026-12-12T07:23:42Z",
+ "at": "2026-12-12T12:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:The Game Awards 2026",
   "world:الصفحة الرئيسة"
@@ -32,6 +33,49 @@
      "rank": 3,
      "views": 85200,
      "day": "2026-12-11",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 5,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి ఒక్క రోజే కదా? తిరుమలలో వైకుంఠ ద్వారం 10 రోజులు ఎందుకు? #shorts",
+     "url": "https://youtube.com/shorts/Lr9NR8gRg2Y",
+     "channel": "YeduCheppalu",
+     "views": 768132,
+     "hours": 47,
+     "views_per_hour": 16381,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி முதல் வேகம் எடுக்கும் 4 ராசிகள் இனி தொட்டதெல்லாம் பொன்னாகும்!🔥💰#shorts #astrology #yt",
+     "url": "https://youtube.com/shorts/PNMZomLc7nw",
+     "channel": "Murugan Dharisanam",
+     "views": 44000,
+     "hours": 5,
+     "views_per_hour": 8556,
      "level": "hot"
     }
    ]
@@ -179,42 +223,10 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "ರೈಲು",
-     "traffic": 500,
-     "news": [
-      "ಕ್ರಿಸ್‌ಮಸ್‌ 3 ದಿನ ಸರಣಿ ರಜೆ: ಬೆಂಗಳೂರು ಬೆಳಗಾವಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ ಸೇರಿ 2 ವಿಶೇಷ ರೈಲು; ವೇಳಾಪಟ್ಟಿ ಬಿಡುಗಡೆ"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You (Magical Christmas Mix)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "later",
-     "topic": "christmas-history",
-     "item": "Christmas list",
+     "item": "Last Christmas (Remastered)",
      "level": "rising"
     },
     {
@@ -388,18 +400,18 @@
    ]
   },
   {
-   "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
-   "name": "'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
+   "topic": "niche:Catholic church in Keralam raises alarm over reportedly shrinking population sha",
+   "name": "Catholic church in Keralam raises alarm over reportedly shrinking population sha",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "livescience",
-     "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
-     "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
-     "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 21,
+     "feed": "thehindu-national",
+     "topic": "niche:Catholic church in Keralam raises alarm over reportedly shrinking population sha",
+     "title": "Catholic church in Keralam raises alarm over reportedly shrinking population share; fears loss of social, political representation",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/catholic-church-in-keralam-raises-alarm-over-reportedly-shrinking-population-share-fears-loss-of-social-political-representation/article71807150.ece]]>",
+     "hours": -5,
      "level": "rising"
     }
    ]
@@ -416,7 +428,41 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 14,
+     "hours": 19,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
+   "name": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
+     "title": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
+     "url": "<![CDATA[https://www.thehindu.com/entertainment/movies/ramayana-suzume-japanese-film-festival-japan-foundation-chennai-jff-2026/article71734816.ece]]>",
+     "hours": -4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December",
+   "name": "Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December",
+     "title": "Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December 21",
+     "url": "<![CDATA[https://www.thehindu.com/news/cities/Kochi/justice-nagarathna-to-deliver-vr-krishna-iyer-memorial-law-lecture-on-december-21/article71807449.ece]]>",
+     "hours": -4,
      "level": "rising"
     }
    ]
@@ -578,27 +624,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 5,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    }
-   ]
-  },
-  {
    "topic": "vivekananda",
    "name": "Swami Vivekananda's birthday (National Youth Day)",
    "state": "watch",
@@ -688,28 +713,43 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-11T11:23:45Z",
+   "fetched": "2026-12-12T12:23:42Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "December Magic",
      "by": "Peaceful Reveries",
-     "n": 231
+     "n": 200
     },
     {
      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
      "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 48
+     "n": 54
+    },
+    {
+     "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+     "by": "Don Toliver",
+     "n": 39
     },
     {
      "name": "Love is Blind (feat. Jung Kook of BTS)",
      "by": "CODE KUNST, Jung Kook",
-     "n": 35
+     "n": 34
     },
     {
-     "name": "Boom Clap",
-     "by": "Charli xcx",
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
      "n": 32
+    },
+    {
+     "name": "Timeless (Instrumental) [feat. Playboi Carti]",
+     "by": "The Weeknd",
+     "n": 32
+    },
+    {
+     "name": "Snowman",
+     "by": "Sia",
+     "n": 31
     },
     {
      "name": "Dilruba Dilnasheen",
@@ -717,77 +757,62 @@
      "n": 29
     },
     {
-     "name": "Snowman",
-     "by": "Sia",
-     "n": 28
-    },
-    {
-     "name": "BbY WOW",
-     "by": "KAROL G, Judeline, rusowsky",
-     "n": 26
-    },
-    {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
-     "n": 25
+     "name": "Saxophone Getting Louder",
+     "by": "NDIOUGA KÉBÉ RECORDS",
+     "n": 29
     },
     {
      "name": "Aeroplane (From \"Think Indie\")",
      "by": "Paal Dabba",
-     "n": 25
+     "n": 28
     },
     {
-     "name": "Saxophone Getting Louder",
-     "by": "NDIOUGA KÉBÉ RECORDS",
+     "name": "The End Of The World (From “Avengers: Doomsday”)",
+     "by": "SIENNA SPIRO",
+     "n": 27
+    },
+    {
+     "name": "I Know What You Want x Madison Calley",
+     "by": "madisoncalley",
+     "n": 26
+    },
+    {
+     "name": "Last Christmas (Remastered)",
+     "by": "Wham!",
      "n": 25
     },
     {
      "name": "Twinkling Lights (Reimagined)",
      "by": "Auni",
-     "n": 24
+     "n": 25
     },
     {
-     "name": "All I Want For Christmas Is You (Magical Christmas Mix)",
-     "by": "Mariah Carey",
-     "n": 24
-    },
-    {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
-     "n": 23
-    },
-    {
-     "name": "I Know What You Want x Madison Calley",
-     "by": "madisoncalley",
-     "n": 23
-    },
-    {
-     "name": "All I Want for Christmas Is You",
-     "by": "Mariah Carey",
-     "n": 23
+     "name": "Outro",
+     "by": "M83",
+     "n": 25
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-11T11:23:45Z",
+   "fetched": "2026-12-12T12:23:42Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
-     "name": "A girl's version of GTA6",
-     "date": "December 04, 2026"
+     "name": "ChatGPT Wrapped",
+     "date": "December 11, 2026"
     },
     {
-     "name": "The sun is the same",
-     "date": "December 04, 2026"
+     "name": "Gift guides",
+     "date": "December 11, 2026"
     },
     {
-     "name": "Christmas list",
-     "date": "December 04, 2026"
+     "name": "What languages do you speak",
+     "date": "December 11, 2026"
     }
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-11T11:23:45Z",
+   "fetched": "2026-12-12T12:23:42Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -799,7 +824,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-11T11:23:45Z",
+   "fetched": "2026-12-12T12:23:42Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -845,7 +870,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-11T11:23:45Z",
+   "fetched": "2026-12-12T12:23:42Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -890,7 +915,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-11T11:23:45Z",
+   "fetched": "2026-12-12T12:23:42Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
@@ -906,13 +931,6 @@
    ]
   },
   "_consensus": [
-   {
-    "name": "all i want for christmas is you",
-    "sources": [
-     "buffer",
-     "virlo"
-    ]
-   },
    {
     "name": "last christmas",
     "sources": [
