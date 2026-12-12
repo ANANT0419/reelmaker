@@ -720,7 +720,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 js.append(f'tl.fromTo("#{sid}loop",{{opacity:0}},{{opacity:1,duration:0.45,ease:"power2.in"}},{s1 - 0.5:.3f});')
         clips.append(clip(s0, d, 0, f'<div class="stage" id="{sid}stage">' + "".join(layers) + '</div>', cls="shot", style=f"z-index:{i + 1}"))
 
-    subj_words = SUBJECT_WORDS | {w.upper() for w in ep.get("subject_words", [])}
+    subj_words = SUBJECT_WORDS | {str(w).upper() for w in ep.get("subject_words", [])}
     # --- captions ---
     cap_html = []
     sentence_caps = ep.get("captions", "sentence") == "sentence"   # owner OK Dec 11
