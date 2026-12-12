@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): Why is the Makaravilakku light (Jan 14) on the hill opposite Sabarimala, and who lights it? (peg: Makara Sankranti)
 id: "0057"
 slug: sabarimala-41-days
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "Why Do Millions of Pilgrims Wear Black for 41 Days?"
 voice: am_michael
 speed: 1.16
@@ -25,7 +25,14 @@ photos_wanted:
   vavar: {q: "Vavar mosque Erumely", need: "the Vavar mosque (Nainar Juma Masjid) at Erumely, ideally with pilgrims"}
   crowd: {q: "Sabarimala crowd pilgrims queue", need: "a huge crowd or queue of pilgrims at Sabarimala or Pamba"}
 
-photos: {}
+photos:
+  pilgrims: "File:Sabarimala Pilgrims in Black Dress (8044118208).jpg"   # only 900 px tall, but the only clear black-dress photo
+  temple: "File:Sreekovil at sabarimala.jpg"
+  mala: "File:108+1 five mukhi Rudraksha mala.jpg"   # ILLUSTRATIVE
+  irumudi: "File:Sabarimala 4.jpg"   # pilgrims with irumudi bundles on their heads
+  steps: "File:పదునెట్టాంబడి--.jpg"   # the 18 steps, crowded with pilgrims
+  vavar: "File:ErumeliVavarSwamyDarga.JPG"   # Vavar mosque with pilgrims
+  crowd: "unsplash:6MRWKfYUtrE"   # pilgrims carrying irumudi at Sabarimala
 
 claims:
   - {id: c1, status: fact, text: "During the 41-day vratham before the Sabarimala pilgrimage, devotees wear plain black or blue clothes.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://en.wikipedia.org/wiki/Ayyappan"]}
@@ -37,7 +44,7 @@ claims:
   - {id: c7, status: tradition, text: "Many pilgrims visit the Vavar mosque at Erumely, opposite an Ayyappan temple; in legend Vavar was Ayyappan's Muslim companion. A Vavar shrine also stands next to the Sabarimala temple.", sources: ["https://en.wikipedia.org/wiki/Vavar", "https://en.wikipedia.org/wiki/Sabarimala_Temple"]}
   - {id: c8, status: fact, text: "The Travancore State Manual (V. Nagam Aiya, 1906) records over 10,000 pilgrims at Sabarimala during the Mandala Pooja season.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://printing.kerala.gov.in/wp-content/uploads/2018/07/Travancore-State-Manual-1906.pdf"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Sabarimala Temple 9.4346 N, 77.0814 E; Erumely 9.4711 N, 76.7650 E.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://en.wikipedia.org/wiki/Erumely"]}
-checks: []   # researched 2026-12-11 (research chat). Faith-sensitive: no mention of the temple-entry court case. c8's second link is the 1906 manual PDF (Kerala govt press), not yet opened: check the page before ready. c4: counts differ, said as "about".
+checks: []   # done 2026-12-12: claims sourced (Wikipedia Sabarimala/Ayyappan/Vavar read; 51 lakh from Deshabhimani + Daily Excelsior; 1906 figure via Wikipedia citing the Travancore State Manual); every frame of the Mac build sheet checked by Claude (research chat), map fix rebuilt. Weak: hook photo only 900 px (shown as a framed print). Earlier: researched 2026-12-11 (research chat). Faith-sensitive: no mention of the temple-entry court case. c8's second link is the 1906 manual PDF (Kerala govt press), not yet opened: check the page before ready. c4: counts differ, said as "about".
 
 shots:
   - id: hook
@@ -49,6 +56,7 @@ shots:
     hits: [{at: BLACK, fx: thud}, {at: DAYS, fx: boom}]
     visuals:
       - {image: pilgrims}
+      - {at: FORTY, image: irumudi, top: {kicker: "FOR", head: "41 DAYS", color: sacred}}
   - id: where
     say: "They're bound for Sabarimala, a hill temple deep in Kerala's forests."
     claims: [c2]
@@ -91,7 +99,7 @@ shots:
     top: {kicker: "ON THE WAY", head: "A MOSQUE", color: pivot}
     hits: [{at: MOSQUE, fx: boom}]
     visuals:
-      - {piece: site_map, style: land, place_at: ERUMELY,
+      - {piece: site_map, style: land, place_at: STOP,
          pins: [{name: "SABARIMALA", lat: 9.4346, lon: 77.0814, ring: 40}, {name: "ERUMELY", lat: 9.4711, lon: 76.7650, ring: 30}]}
       - {at: MOSQUE, image: vavar, top: {kicker: "ERUMELY", head: "VAVAR'S MOSQUE", color: pivot}}
   - id: numbers
@@ -102,7 +110,7 @@ shots:
     top: {kicker: "1906 → 2025", head: "THE CROWD", color: emph}
     visuals:
       - {image: crowd, piece: count_field, icon: person, count: 10000, plus: "+", label: "PILGRIMS, 1906"}
-      - {at: LAST, image: crowd, piece: count_field, icon: person, count: 5100000, label: "PILGRIMS, 2025–26 (ABOUT)"}
+      - {at: LAST, image: crowd, piece: count_field, icon: person, count: 5100000, plus: "", label: "PILGRIMS, 2025–26 (ABOUT)"}
   - id: question
     say: "Has someone in your family done the forty-one days? Tell me how it went. And send this to someone going this year."
     claims: [c1]

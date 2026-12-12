@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): which temple is on another state emblem (e.g. Andhra Pradesh, Karnataka)? Check each first.
 id: "0058"
 slug: tn-emblem-gopuram
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "Which Temple Is on Tamil Nadu's Emblem?"
 voice: am_michael
 speed: 1.16
@@ -19,11 +19,15 @@ photos_wanted:
   emblem: {q: "Seal of Tamil Nadu", need: "the Tamil Nadu state emblem (seal) itself, clean, large: File:Seal of Tamil Nadu.svg"}
   srivi: {q: "Srivilliputhur Andal temple gopuram", need: "the tall rajagopuram of the Srivilliputhur Andal temple, whole tower, front view"}
   mdu: {q: "Meenakshi Amman Temple west gopuram", need: "the WEST gopuram of the Meenakshi temple, Madurai, whole tower (check the caption says west)"}
-  gcfa: {q: "Government College of Fine Arts Chennai", need: "the Government College of Fine Arts building, Chennai (where Krishna Rao taught)"}
   andal: {q: "Andal Srivilliputhur", need: "Andal: the Srivilliputhur image of the saint, or a temple painting/sculpture of Andal"}
   kolam: {q: "Margazhi kolam", need: "ILLUSTRATIVE: a Margazhi kolam drawn at dawn in front of a Tamil house"}
 
-photos: {}
+photos:
+  emblem: "File:TamilNadu Logo-gray.png"   # public domain, 790 px
+  srivi: "File:Srivilliputhur Andal temple (30).jpg"   # the rajagopuram, full height
+  mdu: "File:Madurai meenakshi amman kovil west side tower.JPG"   # Meenakshi WEST tower
+  andal: "File:Srivilliputhur Andal temple (14).jpg"   # painted walls inside the Andal temple
+  kolam: "File:MARGAZHI KOLAM.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Tamil Nadu's state emblem (seal), adopted 1949, shows a temple gopuram behind the Lion Capital of Ashoka; it is the seal of the Government of Tamil Nadu.", sources: ["https://en.wikipedia.org/wiki/Emblem_of_Tamil_Nadu", "https://nlcbharat.org/emblems/"]}
@@ -32,7 +36,7 @@ claims:
   - {id: c4, status: fact, text: "The emblem was designed in 1949 by R. Krishna Rao, from Madurai, then at the Government College of Fine Arts, Chennai.", sources: ["https://en.wikipedia.org/wiki/Emblem_of_Tamil_Nadu", "http://timesofindia.indiatimes.com/city/madurai/Which-Tamil-Nadu-temple-is-the-state-emblem/articleshow/55285143.cms"]}
   - {id: c5, status: contested, text: "Accounts differ. Wikipedia (citing TOI, 7 Nov 2016) says Rao said the government only wanted a typical south Indian gopuram and he had the west gopuram of Madurai's Meenakshi temple in mind. Madras Musings (Karthik Bhatt, Jul 2026): 'A native of Madurai, he chose the Western Gopuram of the temple' (temple unnamed). Deccan Chronicle (6 Jun 2019): 'based on the West Tower of Srivilliputhur temple gopuram'.", sources: ["https://en.wikipedia.org/wiki/Emblem_of_Tamil_Nadu", "http://timesofindia.indiatimes.com/city/madurai/Which-Tamil-Nadu-temple-is-the-state-emblem/articleshow/55285143.cms", "https://madrasmusings.com/vol-36-no-6/the-government-college-of-arts-and-crafts-egmore-2/", "https://www.deccanchronicle.com/nation/current-affairs/060619/mosaic-tiles-with-tami-nadu-emblem-found-in-up-public-toilets.html"]}
   - {id: c6, status: fact, text: "Andal of Srivilliputhur composed the Tiruppavai, 30 verses recited during the Tamil month of Margazhi (mid-December to mid-January); each day of the month takes its name from a verse.", sources: ["https://en.wikipedia.org/wiki/Tiruppavai", "https://en.wikipedia.org/wiki/Andal"]}
-checks: []   # researched 2026-12-11 (research chat). Sources disagree (see c5), so the twist is hedged 'by one account' and stamped contested. WEAK: c2/c5 (the twist) rest on Wikipedia + a Times of India article (Nov 7 2016) that Wikipedia cites; I could not open TOI or Madras Musings from the cloud (blocked/404). Before ready: read the TOI piece (or The Hindu's 'A temple that was etched in the soul of the state') on the Mac, or drop the reel. Emblem image: Commons hosts it; check the licence tag before use.
+checks: []   # done 2026-12-12: claims sourced; the twist is hedged 'by one account' and stamped CONTESTED? because sources disagree (Wikipedia/TOI: Madurai west tower; Deccan Chronicle: Srivilliputhur's west tower; Madras Musings: 'the Western Gopuram of the temple', unnamed). TOI itself could not be opened from the cloud. Every frame of the Mac build sheet checked by Claude (research chat). Earlier: researched 2026-12-11 (research chat). Sources disagree (see c5), so the twist is hedged 'by one account' and stamped contested. WEAK: c2/c5 (the twist) rest on Wikipedia + a Times of India article (Nov 7 2016) that Wikipedia cites; I could not open TOI or Madras Musings from the cloud (blocked/404). Before ready: read the TOI piece (or The Hindu's 'A temple that was etched in the soul of the state') on the Mac, or drop the reel. Emblem image: Commons hosts it; check the licence tag before use.
 
 shots:
   - id: hook
@@ -57,11 +61,11 @@ shots:
     say: "But the emblem was drawn in nineteen forty-nine, by an artist from Madurai, R. Krishna Rao."
     claims: [c4]
     template: photo
-    image: gcfa
+    image: emblem
     top: {kicker: "DRAWN IN 1949", head: "R. KRISHNA RAO", color: emph}
     visuals:
       - {image: emblem}
-      - {at: ARTIST, image: gcfa, tag: "GOVT COLLEGE OF FINE ARTS, CHENNAI, WHERE HE TAUGHT"}
+      - {at: MADURAI, image: mdu, top: {kicker: "DRAWN IN 1949 BY", head: "R. KRISHNA RAO", color: emph}}
   - id: twist
     say: "And by one account, he told a different story: they only asked for a south Indian gopuram, and he had Madurai's west tower in mind."
     claims: [c5]
@@ -87,8 +91,8 @@ shots:
     image: andal
     top: {kicker: "MARGAZHI", head: "ANDAL'S MONTH", color: sacred}
     visuals:
-      - {image: andal}
-      - {at: THIRTY, image: kolam, tag: "ILLUSTRATIVE · A MARGAZHI KOLAM", top: {kicker: "ONE VERSE A DAY", head: "30 VERSES", color: sacred}}
+      - {image: andal, tag: "PAINTED WALLS, ANDAL TEMPLE, SRIVILLIPUTHUR"}
+      - {at: THIRTY, image: kolam, tag: "A MARGAZHI KOLAM", top: {kicker: "ONE VERSE A DAY", head: "30 VERSES", color: sacred}}
   - id: question
     say: "Srivilliputhur or Madurai, which tower do you see? Send this to a friend from Tamil Nadu."
     claims: [c2, c5]

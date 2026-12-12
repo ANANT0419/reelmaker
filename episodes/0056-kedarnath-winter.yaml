@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): Kedarnath's head priest (Rawal) comes from Karnataka's Veerashaiva community, Badrinath's from Kerala: why do Himalayan temples have south Indian priests?
 id: "0056"
 slug: kedarnath-winter
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "Where Does Kedarnath's God Go Every Winter?"
 voice: am_michael
 speed: 1.16
@@ -16,15 +16,22 @@ description: |
   Which would you visit first, Kedarnath or Badrinath? Send this to whoever's planning the Char Dham.
 
 photos_wanted:
-  snow: {q: "Kedarnath temple snow", need: "Kedarnath temple covered in or surrounded by deep snow (winter), the temple large in frame"}
+  snow: {q: "Kedarnath snowfall winter", need: "Kedarnath temple covered in or surrounded by deep snow (winter), the temple large in frame"}
   temple: {q: "Kedarnath Temple", need: "Kedarnath temple front, open season, the stone facade and the mountains behind, high resolution"}
-  doli: {q: "Kedarnath doli procession", need: "the Kedarnath palanquin (doli) carried by people in procession; if none, ILLUSTRATIVE: any Uttarakhand deity doli procession"}
+  doli: {q: "Uttarakhand deity doli palanquin procession", need: "ILLUSTRATIVE: a deity palanquin (doli) carried on shoulders in a Himalayan procession, Uttarakhand or Himachal (Commons has no Kedarnath doli photo)"}
   omkar: {q: "Omkareshwar Temple Ukhimath", need: "the Omkareshwar temple at Ukhimath (Kedarnath's winter seat)"}
   badri: {q: "Badrinath Temple snow", need: "Badrinath temple with its colourful facade, ideally with snow on the peaks"}
   lamp: {q: "ghee lamp diya brass", need: "ILLUSTRATIVE: a single lit brass ghee lamp (diya) in a dark temple setting, close, high resolution"}
   reopen: {q: "Badrinath Temple devotees", need: "crowds of devotees at Badrinath temple (the doors open again in spring)"}
 
-photos: {}
+photos:
+  snow: "unsplash:cuaXhebKtnw"   # the temple tower under snowy peaks (no photo of it buried in snow exists on Commons/Unsplash)
+  doli: "File:005232023 Omkareshwar temple, Ukhimath Uttarakhand 064.jpg"   # ILLUSTRATIVE stand-in: no doli photo exists; an idol at the Ukhimath temple
+  temple: "File:Kedarnath Temple in Rainy season.jpg"
+  omkar: "File:005232023 Omkareshwar temple, Ukhimath Uttarakhand 014.jpg"   # the winter seat itself
+  badri: "File:Badrinath Temple.JPG"
+  lamp: "unsplash:XmInJnbzCOU"   # ILLUSTRATIVE: a lit lamp, not Badrinath's
+  reopen: "File:Devotees at Badrinath Temple (India).jpg"
 
 claims:
   - {id: c1, status: fact, text: "Kedarnath is open to pilgrims only from about April/May (Akshaya Tritiya) to October/November; it closes for winter on Bhai Dooj (23 Oct 2025; 11 Nov 2026).", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://www.newsonair.gov.in/shri-kedarnath-and-shri-yamunotri-temples-close-for-winter-on-bhaiya-dooj", "https://telanganatoday.com/portals-of-shri-kedarnath-dham-close-for-winter-utsav-doli-departs-for-ukhimath"]}
@@ -33,11 +40,11 @@ claims:
   - {id: c4, status: fact, text: "Badrinath also closes for winter (Oct-Nov); on closing day priests light a ghee lamp (Akhanda Jyoti) before the idol, filled to last six months.", sources: ["https://en.wikipedia.org/wiki/Badrinath_Temple", "https://www.newsonair.gov.in/uttarakhand-badrinath-dham-closes-for-winter"]}
   - {id: c5, status: tradition, text: "Priests and devotees say the lamp is found still burning when the doors reopen about six months later (devotional claim, not independently verified).", sources: ["https://www.oneindia.com/2010/05/20/badrinathshrine-reopens-after-sixmonths.html", "https://madhwasakha.com/video-gallery/badrinath-akhanda-jyoti-2018/12"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Kedarnath Temple 30.7352 N, 79.0669 E; Ukhimath 30.5183 N, 79.0953 E.", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://en.wikipedia.org/wiki/Ukhimath"]}
-checks: []   # researched 2026-12-11 (research chat). Weak: c5 rests on priests' and devotees' word (labelled tradition, stamped). Coordinates in g1 only.
+checks: []   # done 2026-12-12: claims sourced (Wikipedia + newsonair/Telangana Today/Lokmat, read); every frame of the Mac build sheet checked by Claude (research chat), fixes rebuilt. Weak: doli line on a tagged stand-in (no palanquin photo exists); c5 lamp claim labelled tradition and stamped. Earlier: researched 2026-12-11 (research chat). Photos 2026-12-12: WEAKEST VISUAL = the doli line (no palanquin photo anywhere; stand-in idol, tagged). A drawn palanquin scene would be better (editing chat). Weak: c5 rests on priests' and devotees' word (labelled tradition, stamped). Coordinates in g1 only.
 
 shots:
   - id: hook
-    say: "Right now, Kedarnath temple is shut, and buried in snow. So where did its god go?"
+    say: "Right now, Kedarnath temple is shut for winter, high in the Himalayan snow. So where did its god go?"
     claims: [c1]
     template: photo
     image: snow
@@ -53,7 +60,7 @@ shots:
     image: doli
     top: {kicker: "CLOSING DAY", head: "THE DOLI", color: subject}
     visuals:
-      - {image: doli}
+      - {image: doli, tag: "ILLUSTRATIVE · AN IDOL AT UKHIMATH, NOT THE FESTIVAL IDOL"}
   - id: route
     say: "It's walked down the mountain, with night stops at Rampur and Guptkashi, until it reaches Ukhimath."
     claims: [c3, g1]
@@ -70,8 +77,8 @@ shots:
     image: omkar
     top: {kicker: "WINTER SEAT", head: "OMKARESHWAR, UKHIMATH", color: sacred}
     visuals:
-      - {image: omkar}
-      - {at: SIX, piece: year_ring, from_month: 10.35, to_month: 4.3, from_label: "DOORS SHUT", from_sub: "BHAI DOOJ", to_label: "DOORS OPEN", to_sub: "APR–MAY", unit: MONTHS, count: 6, icon: lamp}
+      - {piece: year_ring, from_month: 10.35, to_month: 4.3, from_label: "DOORS SHUT", from_sub: "BHAI DOOJ", to_label: "DOORS OPEN", to_sub: "APR–MAY", unit: MONTHS, count: 6, icon: lamp}
+      - {at: HERE, image: omkar}
   - id: rehook
     say: "But up the valley, at Badrinath, they do something stranger."
     claims: [c4]
@@ -99,6 +106,7 @@ shots:
     visuals:
       - {image: reopen}
       - {at: MIRACLE, image: lamp, grade: firelight, tag: "ILLUSTRATIVE · A GHEE LAMP, NOT BADRINATH'S", top: {kicker: "MIRACLE OR", head: "A GOOD LAMP?", color: pivot}}
+      - {at: DECIDE, image: badri, top: {kicker: "BADRINATH", head: "YOU DECIDE", color: sacred}}
   - id: question
     say: "Which would you visit first, Kedarnath or Badrinath? Send this to whoever's planning the Char Dham."
     claims: [c1, c4]
