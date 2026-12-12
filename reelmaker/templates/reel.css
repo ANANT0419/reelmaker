@@ -407,3 +407,24 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05080
 .print { position: absolute; z-index: 2; background: #f4efe4; padding: 18px 18px 54px; box-sizing: content-box;
   box-shadow: 0 30px 60px rgba(0,0,0,.65), 0 0 0 1px rgba(0,0,0,.2); }
 .print .pimg { width: 100%; height: 100%; background-size: cover; background-position: center; filter: contrast(1.05); }
+
+/* legend scenes (reelmaker/legend.py) */
+.lg-sky { position: absolute; inset: 0; }
+.lg-sky.pc { background: linear-gradient(180deg, #1b1840 0%, #3b2457 35%, #9a3b3b 68%, #e0884a 100%); }
+.lg-sky.pp { background: radial-gradient(70% 55% at 50% 52%, #ffd28a 0%, #f2a447 38%, #b25a1c 70%, #3a1606 100%); }
+.lg-flicker { position: absolute; inset: 0; background: radial-gradient(60% 45% at 50% 55%, rgba(255,240,200,.55), transparent 70%); mix-blend-mode: screen; }
+.lg-sun { position: absolute; left: 640px; top: 520px; width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, #ffe6a8 0%, #f2b04a 55%, rgba(242,176,74,0) 72%); box-shadow: 0 0 120px rgba(255,190,90,.55); }
+.lg-layer { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; }
+.lg-gold { fill: none; stroke: #e9b44c; stroke-width: 3; opacity: .85; }
+.lg-river.papercut { fill: #24456b; stroke: #e9b44c; stroke-width: 3; }
+.lg-river.puppet { fill: rgba(40,60,90,.7); stroke: #1a0c06; stroke-width: 5; }
+
+.lg-el { position: absolute; width: 0; height: 0; opacity: 0; z-index: 3; }
+.lg-el svg { position: absolute; left: -260px; top: -460px; width: 520px; height: 520px; overflow: visible; transform-origin: 260px 460px; }
+.lg-el.pup svg { filter: drop-shadow(0 0 2px rgba(0,0,0,.6)) blur(.4px); }
+.lg-el .flame { fill: #ffcf6b; stroke: #ff9a1f; filter: drop-shadow(0 0 10px #ff9a1f); }
+.lg-el .door { fill: #e0884a; opacity: .7; }
+.lg-rats svg { position: absolute; width: 90px; height: 42px; opacity: 0; z-index: 4; overflow: visible; }
+.lg-grain { position: absolute; inset: -40px; opacity: .14; mix-blend-mode: overlay; pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>"); }
