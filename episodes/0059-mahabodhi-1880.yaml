@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): Then vs now: Sanchi or Nalanda in 1850s photos vs today; or Sri Lanka's Jaya Sri Maha Bodhi, the oldest planted tree with a known date (288 BCE)?
 id: "0059"
 slug: mahabodhi-1880
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "What Did the Buddha's Temple Look Like in 1880?"
 voice: am_michael
 speed: 1.16
@@ -21,9 +21,17 @@ photos_wanted:
   scaffold: {q: "Mahabodhi temple 1883 scaffolding", need: "OLD PHOTO: the Mahabodhi tower covered in scaffolding during the 1880s restoration (Beglar, V&A / British Library); else File:Bodh Gaya 1899.jpg"}
   tree: {q: "Bodhi tree Mahabodhi temple", need: "the Bodhi tree at Bodh Gaya today, with the temple wall or railings, prayer flags"}
   oldtree: {q: "Bodhi tree Buddhagaya 19th century photograph", need: "OLD PHOTO of the Bodhi tree at Bodh Gaya in the 19th century; if none, ILLUSTRATIVE: an old, decayed pipal (Ficus religiosa) tree"}
+  tree2: {q: "Bodhi tree Mahabodhi Temple offerings", need: "the Bodhi tree at Bodh Gaya close, its trunk and offerings"}
   srimaha: {q: "Jaya Sri Maha Bodhi Anuradhapura", need: "the Jaya Sri Maha Bodhi tree at Anuradhapura, Sri Lanka"}
 
-photos: {}
+photos:
+  then: "File:Bodh gaya before restoration.jpg"   # public domain, 506 px: small but the real thing
+  now: "File:Mahabodhi Temple - Early Morning - Bodh Gaya (4).jpg"   # east front down the walkway, close to the old angle
+  scaffold: "File:Bodh Gaya 1899.jpg"   # no 1880s scaffolding photo on Commons; the 1899 view after the rebuild (Wikipedia gallery)
+  tree: "File:Bodhi tree, Mahabodhi temple complex 05.jpg"   # tree with the tower behind
+  tree2: "File:Bodhi tree at Mahabodhi Temple DSCN8010 3.jpg"
+  oldtree: "unsplash:vy9wDan_kgU"   # ILLUSTRATIVE: a bare tree, black and white
+  srimaha: "File:Anuradhapura Bo Tree at Jaya Sri Maha Bodhi (2).jpg"
 
 claims:
   - {id: c1, status: tradition, text: "The Mahabodhi temple at Bodh Gaya stands at the place where the Buddha is said to have attained enlightenment.", sources: ["https://en.wikipedia.org/wiki/Mahabodhi_Temple", "https://www.britannica.com/topic/Mahabodhi-Temple"]}
@@ -33,7 +41,7 @@ claims:
   - {id: c5, status: fact, text: "Cunningham found the Bodhi tree 'very much decayed' in 1862; what remained was destroyed in a storm in 1876.", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_5"]}
   - {id: c6, status: fact, text: "The present Bodhi tree at Bodh Gaya was planted in 1881 (credited to Cunningham).", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_5"]}
   - {id: c7, status: contested, text: "Its origin is disputed: Wikipedia says a cutting of Sri Lanka's Jaya Sri Maha Bodhi (grown from a sapling of the original, 288 BCE per the Mahavamsa); Cunningham wrote that a young scion of the parent tree was ready to take its place.", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_4"]}
-checks: []   # researched 2026-12-11 (research chat). The Springer chapters were seen as search summaries only (read before ready). Old photos: public domain (19th c.); check the Commons tags.
+checks: []   # done 2026-12-12: claims sourced (Wikipedia Mahabodhi/Bodhi tree read, British Library + V&A catalogue records; Springer chapters seen as search summaries only); every frame of the Mac build sheet checked by Claude (research chat), end-stamp fix rebuilt. Weak: c. 1880 photo is 506 px (shown as a framed print); storm line on a tagged stand-in; no 1880s scaffolding photo (1899 view used, labelled). Earlier: researched 2026-12-11 (research chat). The Springer chapters were seen as search summaries only (read before ready). Old photos: public domain (19th c.); check the Commons tags.
 
 shots:
   - id: hook
@@ -44,7 +52,8 @@ shots:
     top: {kicker: "BODH GAYA · c. 1880", head: "THE BUDDHA'S TEMPLE", color: sacred}
     hits: [{at: EIGHTEEN, fx: thud}]
     visuals:
-      - {image: then}
+      - {image: now, top: {kicker: "BODH GAYA", head: "THE BUDDHA'S TEMPLE", color: sacred}}
+      - {at: AROUND, image: then, top: {kicker: "PHOTOGRAPHED", head: "c. 1880", color: emph}}
   - id: ruin
     say: "By then, the old brick tower was crumbling."
     claims: [c2]
@@ -54,13 +63,13 @@ shots:
     visuals:
       - {image: then}
   - id: rebuild
-    say: "From eighteen eighty, British archaeologists Alexander Cunningham and Joseph Beglar rebuilt it, in scaffolding up to the top."
+    say: "From eighteen eighty, British archaeologists Alexander Cunningham and Joseph Beglar rebuilt it."
     claims: [c3]
     template: photo
     image: scaffold
     top: {kicker: "FROM 1880", head: "REBUILT", color: subject}
     visuals:
-      - {image: scaffold}
+      - {image: scaffold, tag: "1899, JUST AFTER THE REBUILD"}
   - id: now
     say: "Today, its fifty-five-metre tower looks like this."
     claims: [c4]
@@ -87,15 +96,15 @@ shots:
     image: oldtree
     top: {kicker: "STORM", head: "1876", color: emph}
     visuals:
-      - {image: oldtree}
+      - {image: oldtree, tag: "ILLUSTRATIVE · A BARE TREE, NOT THE BODHI TREE"}
   - id: planted
     say: "The tree pilgrims touch today was planted in eighteen eighty-one."
     claims: [c6]
     template: photo
-    image: tree
+    image: tree2
     top: {kicker: "PLANTED", head: "1881", color: subject}
     visuals:
-      - {image: tree}
+      - {image: tree2}
   - id: where
     say: "Some say from a cutting of Sri Lanka's sacred tree, itself grown from the original. Others say from a shoot of the old one."
     claims: [c7]
@@ -110,6 +119,7 @@ shots:
     template: end_question
     image: then
     top: {kicker: "SAME TREE?", head: "YOU DECIDE", color: sacred}
+    stamp: off   # CONTESTED? already stamped in 'where'; here it covered the TODAY label
     cta: "TELL ME IN THE COMMENTS"
     visuals:
       - {then_now: [then, now], labels: ["c. 1880", "TODAY"], swap_at: SAME, back_at: THINK}
