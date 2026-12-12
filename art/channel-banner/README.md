@@ -9,6 +9,13 @@ and the name sits inside YouTube's 1546x423 centre safe area (the script asserts
 | 2 Aurora | minimal night sky, soft aurora curtains, quiet horizon (also a no-text version) | Cormorant Garamond |
 | 3 Ink | ink-wash mountain ridges in mist on warm paper, a small vermilion sun | Cormorant Garamond |
 | 4 Geometric | soft translucent shapes in low light | Inter Light, spaced caps |
+| **Round 2** (owner, Dec 12: spiritual, in the feeling of Isha; "the monk who mastered the Ferrari": stillness + drive) | | |
+| 5 Stillness | light trails of speed (crimson to amber) streaming around a calm golden centre where the name sits | Inter ExtraLight, spaced caps |
+| 6 Dawn | a meditator in silhouette on a hilltop, the rising sun behind his head, layered hills | Cormorant Garamond |
+| 7 Flame | a single oil lamp between ANANT and GARG, warm glow on dark maroon | Cormorant Garamond caps |
+
+Round 2 is inspired by the feeling only: no Isha logo, no likeness of Sadhguru or anyone, no copy of the Dhyanalinga
+(their trademarks and a real person's likeness). The meditator is a generic figure drawn from simple shapes (`make2.py`).
 
 `preview-*.jpg` shows each one as TV (whole image), desktop band, tablet, mobile, and a mock channel page with a
 round profile photo. To upload: YouTube Studio → Customisation → Branding → Banner image → Upload; check the crops there.
