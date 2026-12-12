@@ -47,7 +47,7 @@ ELEMENTS = {   # element: (svg, x, y, scale): feet on the river bank, clear of t
     "woman": (WOMAN, 290, 1230, 1.9),
     "child": (CHILD, 560, 1200, 2.2),
     "yama": (YAMA, 750, 1230, 1.65),
-    "temple": (TEMPLE, 600, 1230, 1.7),
+    "temple": (TEMPLE, 720, 1230, 1.7),
     "lamp": (LAMP, 540, 1200, 2.0),
 }
 
@@ -105,6 +105,10 @@ def legend(sid, s0, d, at, it):
     for b in beats:
         t = at(b["at"], s0) - 0.15 if b.get("at") else s0 + 0.2
         for e in b.get("show", []):
+            if b.get("instant"):      # continuing from the previous shot: already on screen
+                tgt = f"#{sid}rats svg" if e == "rats" else (f"#{sid}rv" if e == "river" else f"#{sid}{e}")
+                js.append(f'tl.set("{tgt}",{{opacity:1}},{s0:.3f});')
+                continue
             if e == "rats":
                 js.append(f'tl.fromTo("#{sid}rats svg",{{opacity:0,x:-80,scale:.6}},{{opacity:1,x:0,scale:1,duration:0.5,stagger:{{each:0.04,from:"random"}},ease:"power3.out"}},{t:.3f});')
             elif e == "river":
