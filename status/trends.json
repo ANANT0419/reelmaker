@@ -1,9 +1,10 @@
 {
- "at": "2026-12-12T03:23:47Z",
+ "at": "2026-12-12T06:23:41Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:The Game Awards 2026",
   "world:الصفحة الرئيسة"
@@ -37,6 +38,38 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 5,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి ఒక్క రోజే కదా? తిరుమలలో వైకుంఠ ద్వారం 10 రోజులు ఎందుకు? #shorts",
+     "url": "https://youtube.com/shorts/Lr9NR8gRg2Y",
+     "channel": "YeduCheppalu",
+     "views": 703203,
+     "hours": 41,
+     "views_per_hour": 17197,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Eetha",
    "name": "Eetha",
    "state": "hot",
@@ -50,7 +83,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 63200,
-     "ratio": 10.1,
+     "ratio": 8.7,
      "level": "hot",
      "world": true
     }
@@ -70,7 +103,7 @@
      "project": null,
      "rank": 4,
      "views": 403393,
-     "ratio": 13.9,
+     "ratio": 82.1,
      "level": "hot",
      "world": true
     }
@@ -179,12 +212,14 @@
      "level": "watch"
     },
     {
-     "source": "news",
-     "feed": "thehindu-national",
+     "source": "gtrends",
+     "geo": "US",
      "topic": "christmas-history",
-     "title": "NLAG to stage nine Christmas dramas across its three campuses in Hyderabad",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/nlag-to-stage-nine-christmas-dramas-across-its-three-campuses-in-hyderabad/article71805588.ece]]>",
-     "hours": 4,
+     "query": "toys",
+     "traffic": 200,
+     "news": [
+      "Toys for Tots aims to collect 140K gifts for children in Horry and Georgetown counties"
+     ],
      "level": "rising"
     },
     {
@@ -397,7 +432,7 @@
      "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 17,
+     "hours": 20,
      "level": "rising"
     }
    ]
@@ -414,41 +449,7 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 10,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Confusion prevails over New Year celebrations at Fort Kochi",
-   "name": "Confusion prevails over New Year celebrations at Fort Kochi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Confusion prevails over New Year celebrations at Fort Kochi",
-     "title": "Confusion prevails over New Year celebrations at Fort Kochi",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/confusion-prevails-over-new-year-celebrations-at-fort-kochi/article71805040.ece]]>",
-     "hours": 4,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
-   "name": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
-     "title": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece]]>",
-     "hours": 4,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -605,27 +606,6 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 5,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
      "level": "watch"
     }
    ]
@@ -955,6 +935,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
