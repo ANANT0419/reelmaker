@@ -1,11 +1,11 @@
 {
- "at": "2026-12-12T00:23:41Z",
+ "at": "2026-12-12T01:23:41Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
-  "world:Eetha"
+  "world:Eetha",
+  "world:मौसम"
  ],
  "topics": [
   {
@@ -36,38 +36,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 5,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి ఒక్క రోజే కదా? తిరుమలలో వైకుంఠ ద్వారం 10 రోజులు ఎందుకు? #shorts",
-     "url": "https://youtube.com/shorts/Lr9NR8gRg2Y",
-     "channel": "YeduCheppalu",
-     "views": 636240,
-     "hours": 35,
-     "views_per_hour": 18235,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Eetha",
    "name": "Eetha",
    "state": "hot",
@@ -82,6 +50,26 @@
      "rank": 3,
      "views": 71400,
      "ratio": 10.1,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:मौसम",
+   "name": "मौसम",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "world:मौसम",
+     "query": "मौसम",
+     "traffic": 500000,
+     "news": [
+      "दिल्ली-NCR में बारिश से बदला मौसम, अगले दो दिनों में पड़ेगी कड़ाके की ठंड"
+     ],
      "level": "hot",
      "world": true
     }
@@ -175,7 +163,7 @@
      "topic": "christmas-history",
      "title": "NLAG to stage nine Christmas dramas across its three campuses in Hyderabad",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/nlag-to-stage-nine-christmas-dramas-across-its-three-campuses-in-hyderabad/article71805588.ece]]>",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     },
     {
@@ -388,7 +376,7 @@
      "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -405,7 +393,7 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 7,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -422,25 +410,25 @@
      "topic": "niche:T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "title": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece]]>",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:uncg vs nc state",
-   "name": "uncg vs nc state",
+   "topic": "niche:oscar robertson",
+   "name": "oscar robertson",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
      "geo": "US",
-     "topic": "niche:uncg vs nc state",
-     "query": "uncg vs nc state",
-     "traffic": 500,
+     "topic": "niche:oscar robertson",
+     "query": "oscar robertson",
+     "traffic": 1000,
      "news": [
-      "Game thread: UNCG vs. NC State"
+      "Finished Oscar Robertson statue unveiled"
      ],
      "level": "rising"
     }
@@ -598,6 +586,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 5,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
