@@ -52,7 +52,7 @@ shots:
     top: {kicker: "BODH GAYA · c. 1880", head: "THE BUDDHA'S TEMPLE", color: sacred}
     hits: [{at: EIGHTEEN, fx: thud}]
     visuals:
-      - {image: tree, top: {kicker: "BODH GAYA", head: "THE BUDDHA'S TEMPLE", color: sacred}}
+      - {image: now, top: {kicker: "BODH GAYA", head: "THE BUDDHA'S TEMPLE", color: sacred}}
       - {at: AROUND, image: then, top: {kicker: "PHOTOGRAPHED", head: "c. 1880", color: emph}}
   - id: ruin
     say: "By then, the old brick tower was crumbling."

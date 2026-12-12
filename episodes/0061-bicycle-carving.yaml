@@ -50,7 +50,7 @@ shots:
     hits: [{at: BICYCLE, fx: boom}]
     visuals:
       - {image: temple, top: {kicker: "TAMIL NADU", head: "AN OLD TEMPLE WALL", color: sacred}}
-      - {at: THAT'S, image: carving, marks: [{x: 0.5, y: 0.45, label: "A CYCLIST", at: BICYCLE}]}   # x/y to set once the carving photo is picked
+      - {at: MAN, image: carving, marks: [{x: 0.5, y: 0.45, label: "A CYCLIST", at: BICYCLE}]}   # x/y to set once the carving photo is picked
   - id: claim
     say: "Viral posts call it two thousand years old. Proof, they say, that ancient India had bikes."
     claims: [c2]
