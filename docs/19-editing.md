@@ -129,7 +129,8 @@ set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
 Plus the older set-pieces in `reelmaker/pieces.py` (timeline, bars, height, workers, …). When a sentence
 needs a scene that doesn't exist, ask the editing chat (or write one in `scenes.py` to the same standard).
 
-## PROPOSAL (NEEDS OWNER): where an animated beat earns its place
+## ON HOLD (owner, Dec 12): revisit only if quality improves. Proposal: where an animated beat earns its place
+**Do not use animated beats (`piece: legend`) in any reel.** The standard is the approved second versions of 0056 and 0060 (rules #8 and #9): real photos, paintings and tagged stand-ins, one per story beat. The legend code and samples are kept on branch `claude/legend-looks` and `render/editing-legendbeat`, not on main.
 Owner, Dec 12: not a whole animated reel; at most a short animated part inside a normal photo-led reel.
 Sample: `render/editing-legendbeat` (0060 with ~4 s of paper-cut animation on "she asked Yama … Yama refused").
 
