@@ -1,5 +1,6 @@
 # Pipeline tick reports (newest first)
 
+- 2026-12-12 18:05Z · All batches ready, 16 reels scheduled on YouTube. Not my area, FYI: Instagram posting keeps failing (4 runs in 6 h; at 17:08Z 0060 was refused by Meta on every attempt, "byte upload 400 ProcessingFailedError"). The Instagram chat's skip rule (20 h) should handle it; **NEEDS OWNER** only if it keeps repeating.
 - 2026-12-11 11:40Z · Per the owner (Pro plan): ticks now every 3 h on Sonnet and no longer research or write scripts; when the buffer is low they ask the research chat (batch 7 is already with it). docs/14 "One tick" step 3 and the docs/13 row updated.
 - 2026-12-10 22:05Z · Batch 6 complete: all 6 ready (0054 last). 18 reels scheduled ahead (cap 20), so no new batch this tick; research resumes when the buffer drops.
 - 2026-12-10 21:05Z · 0050, 0051, 0052, 0053, 0055 ready (they post automatically). 0054 rebuilding: no free photo of shaven pilgrims exists (the search keeps finding Tirumala butterflies), so its hook now shows the temple's gold dome.
