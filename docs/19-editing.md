@@ -121,6 +121,7 @@ set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
 | `firelight` (as `grade:`) | feasts, rituals, lamps, night | none |
 | split screen (`split:`) | either/or, two places | `labels` |
 | **then vs now** (`then_now: [old, new]`) | a real old photo against today: aged old photo, a wipe to today, rings on what changed, wipes back (loops). Breakout study: the format behind a 354K-view series | `labels: ["1900s", "TODAY"]`, `swap_at`, `back_at`, `marks: [{x, y, label, at}]` (screen fractions). Scout both photos from the same angle |
+| **print** (automatic) | a photo under ~1,100 px tall is shown as a framed print over a blurred copy of itself instead of a blurry full-screen crop | `print: false` to force full screen, `print: true` to force the print |
 | **marks** (`marks:` on an image visual) | "look closely": red rings (+ label) land on details of a photo, each on its word | `marks: [{x, y, label, at, r}]` (screen fractions; r = ring radius px). Pick x/y by looking at the scout sheet |
 | **truth stamp** (`stamp:` on a shot or visual) | the claim's status, slammed in on a word: FACT, TRADITION, CONTESTED?, LEGEND, ≈ ESTIMATE | `stamp: tradition` or `{kind, at, text, x, y}`. **Automatic** on shots whose claims are tradition / contested / estimate (`stamps: off` in the episode to switch off, `stamp: off` on a shot) |
 Plus the older set-pieces in `reelmaker/pieces.py` (timeline, bars, height, workers, …). When a sentence

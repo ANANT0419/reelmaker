@@ -51,7 +51,7 @@ shots:
     hits: [{at: RATS, fx: thud}, {at: HURT, fx: boom}]
     visuals:
       - {image: rats}
-      - {at: NOBODY, image: rats, piece: count_field, icon: rat, count: 20000, label: "RATS (ESTIMATE)"}
+      - {at: NOBODY, image: rats, piece: count_field, icon: rat, count: 20000, plus: "", label: "RATS (ESTIMATE)"}
   - id: where
     say: "It's the Karni Mata temple at Deshnoke, near Bikaner."
     claims: [c2]
@@ -104,7 +104,7 @@ shots:
     image: white
     top: {kicker: "ONLY A HANDFUL", head: "GOOD LUCK", color: sacred}
     visuals:
-      - {image: rats, piece: count_field, icon: rat, count: 20000, highlight_at: HANDFUL, highlight_label: "WHITE: A HANDFUL", highlight_color: "#FFFFFF", share: 0.002}
+      - {image: rats, piece: count_field, icon: rat, count: 20000, plus: "", highlight_at: HANDFUL, highlight_label: "WHITE: A HANDFUL", highlight_color: "#FFFFFF", share: 0.002}
       - {at: SPOT, image: white}
   - id: question
     say: "Would you go in? Send this to the friend who screams at mice."

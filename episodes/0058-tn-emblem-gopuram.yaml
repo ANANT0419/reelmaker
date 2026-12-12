@@ -65,6 +65,7 @@ shots:
     top: {kicker: "DRAWN IN 1949", head: "R. KRISHNA RAO", color: emph}
     visuals:
       - {image: emblem}
+      - {at: MADURAI, image: mdu, top: {kicker: "DRAWN IN 1949 BY", head: "R. KRISHNA RAO", color: emph}}
   - id: twist
     say: "And by one account, he told a different story: they only asked for a south Indian gopuram, and he had Madurai's west tower in mind."
     claims: [c5]

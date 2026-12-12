@@ -1,4 +1,3 @@
-# hold: editing review (batch 7, research chat 2026-12-12; the editing chat reviews, fixes and removes this line to build)
 # episodes to build on render/* branches (one per line)
 0056-kedarnath-winter
 0057-sabarimala-41-days

@@ -110,7 +110,7 @@ shots:
     top: {kicker: "1906 → 2025", head: "THE CROWD", color: emph}
     visuals:
       - {image: crowd, piece: count_field, icon: person, count: 10000, plus: "+", label: "PILGRIMS, 1906"}
-      - {at: LAST, image: crowd, piece: count_field, icon: person, count: 5100000, label: "PILGRIMS, 2025–26 (ABOUT)"}
+      - {at: LAST, image: crowd, piece: count_field, icon: person, count: 5100000, plus: "", label: "PILGRIMS, 2025–26 (ABOUT)"}
   - id: question
     say: "Has someone in your family done the forty-one days? Tell me how it went. And send this to someone going this year."
     claims: [c1]
