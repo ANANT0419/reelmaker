@@ -1,6 +1,3 @@
 # episodes to build on render/* branches (one per line)
 0056-kedarnath-winter
 0057-sabarimala-41-days
-0058-tn-emblem-gopuram
-0059-mahabodhi-1880
-0060-karni-mata-rats
