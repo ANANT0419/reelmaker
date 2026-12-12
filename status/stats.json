@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:23:54Z",
+ "at": "2026-12-12T06:16:05Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -58,7 +58,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1412,
+   "viewCount": 1421,
    "likeCount": 41,
    "commentCount": 0,
    "sources": {
@@ -152,7 +152,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1610,
+   "viewCount": 1621,
    "likeCount": 32,
    "commentCount": 0,
    "sources": {
@@ -205,7 +205,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1261,
+   "viewCount": 1266,
    "likeCount": 27,
    "commentCount": 0,
    "sources": {
@@ -571,7 +571,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1342,
+   "viewCount": 1351,
    "likeCount": 33,
    "commentCount": 0,
    "sources": {
@@ -761,7 +761,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1010,
+   "viewCount": 1012,
    "likeCount": 18,
    "commentCount": 0,
    "sources": {
@@ -851,8 +851,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 261,
-   "likeCount": 2,
+   "viewCount": 274,
+   "likeCount": 3,
    "commentCount": 0,
    "sources": {}
   },
@@ -865,7 +865,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 542,
+   "viewCount": 551,
    "likeCount": 5,
    "commentCount": 1,
    "sources": {}
@@ -879,8 +879,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 617,
-   "likeCount": 19,
+   "viewCount": 803,
+   "likeCount": 20,
    "commentCount": 0,
    "sources": {}
   },
@@ -971,8 +971,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1206,
-   "likeCount": 30,
+   "viewCount": 1229,
+   "likeCount": 31,
    "commentCount": 0,
    "sources": {}
   },
@@ -994,13 +994,14 @@
    "video": "NLvKJjl55FA",
    "url": "https://youtube.com/shorts/NLvKJjl55FA",
    "title": "Monks Reached These Monasteries in a Net on a Rope #Shorts",
-   "published": "2026-12-10T04:11:24Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T02:30:00Z",
+   "published": "2026-12-12T02:30:23Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 127,
+   "likeCount": 1,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0037",
@@ -1024,8 +1025,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 316,
-   "likeCount": 9,
+   "viewCount": 357,
+   "likeCount": 10,
    "commentCount": 0,
    "sources": {}
   },
@@ -1038,8 +1039,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 261,
-   "likeCount": 12,
+   "viewCount": 306,
+   "likeCount": 13,
    "commentCount": 0,
    "sources": {}
   },
@@ -1052,7 +1053,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1178,
+   "viewCount": 1180,
    "likeCount": 13,
    "commentCount": 1,
    "sources": {}
@@ -1066,7 +1067,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2120,
+   "viewCount": 2121,
    "likeCount": 54,
    "commentCount": 0,
    "sources": {}
@@ -1249,6 +1250,71 @@
    "privacy": "private",
    "publish_at": "2026-12-16T13:30:00Z",
    "duration": "PT21S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0056",
+   "video": "e8ThpKTVI-w",
+   "url": "https://youtube.com/shorts/e8ThpKTVI-w",
+   "title": "Where Does Kedarnath's God Go Every Winter? #Shorts",
+   "published": "2026-12-12T03:58:14Z",
+   "privacy": "private",
+   "publish_at": "2026-12-13T05:00:00Z",
+   "duration": "PT44S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0057",
+   "video": "u9fYJHKulyM",
+   "url": "https://youtube.com/shorts/u9fYJHKulyM",
+   "title": "Why Do Millions of Pilgrims Wear Black for 41 Days? #Shorts",
+   "published": "2026-12-12T03:59:37Z",
+   "privacy": "private",
+   "publish_at": "2026-12-17T13:30:00Z",
+   "duration": "PT45S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0058",
+   "video": "GgCHjVgciGs",
+   "url": "https://youtube.com/shorts/GgCHjVgciGs",
+   "title": "Which Temple Is on Tamil Nadu's Emblem? #Shorts",
+   "published": "2026-12-12T04:00:48Z",
+   "privacy": "private",
+   "publish_at": "2026-12-18T02:30:00Z",
+   "duration": "PT42S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0059",
+   "video": "uqTpjODUlSs",
+   "url": "https://youtube.com/shorts/uqTpjODUlSs",
+   "title": "What Did the Buddha's Temple Look Like in 1880? #Shorts",
+   "published": "2026-12-12T04:08:22Z",
+   "privacy": "private",
+   "publish_at": "2026-12-18T07:30:00Z",
+   "duration": "PT39S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0060",
+   "video": "5L81kFCBpuI",
+   "url": "https://youtube.com/shorts/5L81kFCBpuI",
+   "title": "Why Does This Temple Protect 20,000 Rats? #Shorts",
+   "published": "2026-12-12T04:09:43Z",
+   "privacy": "private",
+   "publish_at": "2026-12-12T10:30:00Z",
+   "duration": "PT44S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
