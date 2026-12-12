@@ -29,3 +29,10 @@ out from him across the banner, ochre and pigment-dotted on the left (the past),
 present), cyan dashes and glowing data nodes on the right (the future). ANANT sits on the past side, GARG on the future.
 Two palettes: `dawn` (dark, glowing) and `ink` (light paper, book-cover feel); each also without text.
 The ridges are anti-aliased level lines of a smoothed distance field around the figure, so they stay buttery at full size.
+
+## Round 4 (owner, Dec 12: "take inspiration from this", a split painted figure in saffron and deep blue)
+**9 Two halves** (`make4.py`): the idea of the reference (one being split down the middle, swapped complementary
+colours, raw painterly texture), redrawn as original art: a meditating ascetic, bust, the monk on the left (saffron,
+eye closed, rudraksha mala) and the master on the right (deep blue, eye open, crescent in the hair, white beads),
+on a brushed navy | vermilion ground with a glowing seam. ANANT in saffron on the blue side, GARG in blue on the red.
+Not a copy of the reference painting and not a depiction of a specific deity's likeness. Also without text.
