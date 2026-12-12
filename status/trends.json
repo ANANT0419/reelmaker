@@ -1,12 +1,11 @@
 {
- "at": "2026-12-12T13:23:42Z",
+ "at": "2026-12-12T14:23:43Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "world:Eetha",
-  "world:The Game Awards 2026",
-  "world:الصفحة الرئيسة"
+  "world:The Game Awards 2026"
  ],
  "topics": [
   {
@@ -71,26 +70,6 @@
      "rank": 4,
      "views": 403393,
      "ratio": 82.1,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:الصفحة الرئيسة",
-   "name": "الصفحة الرئيسة",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "صفحة مشروع ويكيميديا الرئيسة",
-     "source": "wikitop_in",
-     "topic": "world:الصفحة الرئيسة",
-     "article": "الصفحة_الرئيسة",
-     "project": "ar.wikipedia",
-     "rank": 1,
-     "views": 786000,
-     "ratio": 423.3,
      "level": "hot",
      "world": true
     }
@@ -356,6 +335,23 @@
    ]
   },
   {
+   "topic": "niche:Additional ₹25 crore to be secured for Chaya Someswara temple development: Komat",
+   "name": "Additional ₹25 crore to be secured for Chaya Someswara temple development: Komat",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Additional ₹25 crore to be secured for Chaya Someswara temple development: Komat",
+     "title": "Additional ₹25 crore to be secured for Chaya Someswara temple development: Komatireddy",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/additional-25-crore-to-be-secured-for-chaya-someswara-temple-development-komatireddy/article71807470.ece]]>",
+     "hours": -5,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:Catholic church in Keralam raises alarm over reportedly shrinking population sha",
    "name": "Catholic church in Keralam raises alarm over reportedly shrinking population sha",
    "state": "watch",
@@ -367,7 +363,7 @@
      "topic": "niche:Catholic church in Keralam raises alarm over reportedly shrinking population sha",
      "title": "Catholic church in Keralam raises alarm over reportedly shrinking population share; fears loss of social, political representation",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/catholic-church-in-keralam-raises-alarm-over-reportedly-shrinking-population-share-fears-loss-of-social-political-representation/article71807150.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -384,41 +380,7 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 20,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
-   "name": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
-     "title": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
-     "url": "<![CDATA[https://www.thehindu.com/entertainment/movies/ramayana-suzume-japanese-film-festival-japan-foundation-chennai-jff-2026/article71734816.ece]]>",
-     "hours": -3,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December",
-   "name": "Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December",
-     "title": "Justice Nagarathna to deliver V.R. Krishna Iyer Memorial Law Lecture on December 21",
-     "url": "<![CDATA[https://www.thehindu.com/news/cities/Kochi/justice-nagarathna-to-deliver-vr-krishna-iyer-memorial-law-lecture-on-december-21/article71807449.ece]]>",
-     "hours": -3,
+     "hours": 21,
      "level": "rising"
     }
    ]
