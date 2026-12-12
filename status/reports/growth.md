@@ -1,5 +1,7 @@
 # Growth chat reports (newest first)
 
+- 2026-12-12 05:40Z · Owner approved the batch 8 rules (length 35-50 s, 40-60 s for stories) and the question-vs-statement title test. docs/15 §11 updated. The research chat was told to hold the rules: the lead releases them. Measurement: stats.py now appends status/stats-history.jsonl each run; `python -m reelmaker.titletest` gives each reel's views at 24 h by title form. I report once batch 8 is 24 h old. Batch 8 should alternate question and statement titles in posting order.
+
 - 2026-12-12 05:10Z · Owner (via lead): the batch 8 rules are a DRAFT until he decides. I had already sent them to the Research & scripts chat at 04:30Z, so I've told it to hold them. docs/15 §11 is marked DRAFT. Batch 7 style test: checkpoints for 0060 (public 16:00 IST Dec 12) and 0056 (10:30 IST Dec 13) at 6/24/48 h, reported to the lead.
 
 - 2026-12-12 04:30Z · Strong vs weak study (lead/owner ask): docs/15-growth.md §11. Separators: a ≤9-word impossible-sounding first line about what's on screen (weak ones open on a date or a long clause); one hard physical fact rather than a 'links to the Ramayana' story; active-verb titles. Audience is mostly US (5,814 vs India 2,505). Length, time and retention don't separate. The 7 stuck reels got 0-1 Shorts-feed views: never tested by the feed, so no content cause. Rules sent to the Research & scripts chat for batch 8 (with a question-vs-statement title test).
