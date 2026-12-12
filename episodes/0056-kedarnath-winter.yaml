@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): Kedarnath's head priest (Rawal) comes from Karnataka's Veerashaiva community, Badrinath's from Kerala: why do Himalayan temples have south Indian priests?
 id: "0056"
 slug: kedarnath-winter
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "Where Does Kedarnath's God Go Every Winter?"
 voice: am_michael
 speed: 1.16
@@ -40,7 +40,7 @@ claims:
   - {id: c4, status: fact, text: "Badrinath also closes for winter (Oct-Nov); on closing day priests light a ghee lamp (Akhanda Jyoti) before the idol, filled to last six months.", sources: ["https://en.wikipedia.org/wiki/Badrinath_Temple", "https://www.newsonair.gov.in/uttarakhand-badrinath-dham-closes-for-winter"]}
   - {id: c5, status: tradition, text: "Priests and devotees say the lamp is found still burning when the doors reopen about six months later (devotional claim, not independently verified).", sources: ["https://www.oneindia.com/2010/05/20/badrinathshrine-reopens-after-sixmonths.html", "https://madhwasakha.com/video-gallery/badrinath-akhanda-jyoti-2018/12"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Kedarnath Temple 30.7352 N, 79.0669 E; Ukhimath 30.5183 N, 79.0953 E.", sources: ["https://en.wikipedia.org/wiki/Kedarnath_Temple", "https://en.wikipedia.org/wiki/Ukhimath"]}
-checks: []   # researched 2026-12-11 (research chat). Photos 2026-12-12: WEAKEST VISUAL = the doli line (no palanquin photo anywhere; stand-in idol, tagged). A drawn palanquin scene would be better (editing chat). Weak: c5 rests on priests' and devotees' word (labelled tradition, stamped). Coordinates in g1 only.
+checks: []   # done 2026-12-12: claims sourced (Wikipedia + newsonair/Telangana Today/Lokmat, read); every frame of the Mac build sheet checked by Claude (research chat), fixes rebuilt. Weak: doli line on a tagged stand-in (no palanquin photo exists); c5 lamp claim labelled tradition and stamped. Earlier: researched 2026-12-11 (research chat). Photos 2026-12-12: WEAKEST VISUAL = the doli line (no palanquin photo anywhere; stand-in idol, tagged). A drawn palanquin scene would be better (editing chat). Weak: c5 rests on priests' and devotees' word (labelled tradition, stamped). Coordinates in g1 only.
 
 shots:
   - id: hook

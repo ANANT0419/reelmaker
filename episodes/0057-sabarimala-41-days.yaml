@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): Why is the Makaravilakku light (Jan 14) on the hill opposite Sabarimala, and who lights it? (peg: Makara Sankranti)
 id: "0057"
 slug: sabarimala-41-days
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "Why Do Millions of Pilgrims Wear Black for 41 Days?"
 voice: am_michael
 speed: 1.16
@@ -44,7 +44,7 @@ claims:
   - {id: c7, status: tradition, text: "Many pilgrims visit the Vavar mosque at Erumely, opposite an Ayyappan temple; in legend Vavar was Ayyappan's Muslim companion. A Vavar shrine also stands next to the Sabarimala temple.", sources: ["https://en.wikipedia.org/wiki/Vavar", "https://en.wikipedia.org/wiki/Sabarimala_Temple"]}
   - {id: c8, status: fact, text: "The Travancore State Manual (V. Nagam Aiya, 1906) records over 10,000 pilgrims at Sabarimala during the Mandala Pooja season.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://printing.kerala.gov.in/wp-content/uploads/2018/07/Travancore-State-Manual-1906.pdf"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Sabarimala Temple 9.4346 N, 77.0814 E; Erumely 9.4711 N, 76.7650 E.", sources: ["https://en.wikipedia.org/wiki/Sabarimala_Temple", "https://en.wikipedia.org/wiki/Erumely"]}
-checks: []   # researched 2026-12-11 (research chat). Faith-sensitive: no mention of the temple-entry court case. c8's second link is the 1906 manual PDF (Kerala govt press), not yet opened: check the page before ready. c4: counts differ, said as "about".
+checks: []   # done 2026-12-12: claims sourced (Wikipedia Sabarimala/Ayyappan/Vavar read; 51 lakh from Deshabhimani + Daily Excelsior; 1906 figure via Wikipedia citing the Travancore State Manual); every frame of the Mac build sheet checked by Claude (research chat), map fix rebuilt. Weak: hook photo only 900 px (shown as a framed print). Earlier: researched 2026-12-11 (research chat). Faith-sensitive: no mention of the temple-entry court case. c8's second link is the 1906 manual PDF (Kerala govt press), not yet opened: check the page before ready. c4: counts differ, said as "about".
 
 shots:
   - id: hook

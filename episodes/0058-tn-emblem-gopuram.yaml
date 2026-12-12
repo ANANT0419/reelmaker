@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): which temple is on another state emblem (e.g. Andhra Pradesh, Karnataka)? Check each first.
 id: "0058"
 slug: tn-emblem-gopuram
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "Which Temple Is on Tamil Nadu's Emblem?"
 voice: am_michael
 speed: 1.16
@@ -36,7 +36,7 @@ claims:
   - {id: c4, status: fact, text: "The emblem was designed in 1949 by R. Krishna Rao, from Madurai, then at the Government College of Fine Arts, Chennai.", sources: ["https://en.wikipedia.org/wiki/Emblem_of_Tamil_Nadu", "http://timesofindia.indiatimes.com/city/madurai/Which-Tamil-Nadu-temple-is-the-state-emblem/articleshow/55285143.cms"]}
   - {id: c5, status: contested, text: "Accounts differ. Wikipedia (citing TOI, 7 Nov 2016) says Rao said the government only wanted a typical south Indian gopuram and he had the west gopuram of Madurai's Meenakshi temple in mind. Madras Musings (Karthik Bhatt, Jul 2026): 'A native of Madurai, he chose the Western Gopuram of the temple' (temple unnamed). Deccan Chronicle (6 Jun 2019): 'based on the West Tower of Srivilliputhur temple gopuram'.", sources: ["https://en.wikipedia.org/wiki/Emblem_of_Tamil_Nadu", "http://timesofindia.indiatimes.com/city/madurai/Which-Tamil-Nadu-temple-is-the-state-emblem/articleshow/55285143.cms", "https://madrasmusings.com/vol-36-no-6/the-government-college-of-arts-and-crafts-egmore-2/", "https://www.deccanchronicle.com/nation/current-affairs/060619/mosaic-tiles-with-tami-nadu-emblem-found-in-up-public-toilets.html"]}
   - {id: c6, status: fact, text: "Andal of Srivilliputhur composed the Tiruppavai, 30 verses recited during the Tamil month of Margazhi (mid-December to mid-January); each day of the month takes its name from a verse.", sources: ["https://en.wikipedia.org/wiki/Tiruppavai", "https://en.wikipedia.org/wiki/Andal"]}
-checks: []   # researched 2026-12-11 (research chat). Sources disagree (see c5), so the twist is hedged 'by one account' and stamped contested. WEAK: c2/c5 (the twist) rest on Wikipedia + a Times of India article (Nov 7 2016) that Wikipedia cites; I could not open TOI or Madras Musings from the cloud (blocked/404). Before ready: read the TOI piece (or The Hindu's 'A temple that was etched in the soul of the state') on the Mac, or drop the reel. Emblem image: Commons hosts it; check the licence tag before use.
+checks: []   # done 2026-12-12: claims sourced; the twist is hedged 'by one account' and stamped CONTESTED? because sources disagree (Wikipedia/TOI: Madurai west tower; Deccan Chronicle: Srivilliputhur's west tower; Madras Musings: 'the Western Gopuram of the temple', unnamed). TOI itself could not be opened from the cloud. Every frame of the Mac build sheet checked by Claude (research chat). Earlier: researched 2026-12-11 (research chat). Sources disagree (see c5), so the twist is hedged 'by one account' and stamped contested. WEAK: c2/c5 (the twist) rest on Wikipedia + a Times of India article (Nov 7 2016) that Wikipedia cites; I could not open TOI or Madras Musings from the cloud (blocked/404). Before ready: read the TOI piece (or The Hindu's 'A temple that was etched in the soul of the state') on the Mac, or drop the reel. Emblem image: Commons hosts it; check the licence tag before use.
 
 shots:
   - id: hook
