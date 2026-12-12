@@ -288,6 +288,46 @@ The owner's point, and the study agrees: the two platforms reward different thin
 
 What stays the same on both: the reel itself (the same master), the research, and the truth labels.
 
+## 11. Strong vs weak reels: rules for batch 8 (Dec 12)
+
+**measured**, from `status/stats.json` at 02:24 UTC Dec 12. Live views; Analytics (retention and traffic source) covers the reels public up to Dec 10.
+- "Rate" = views per hour since the reel went public, which compares reels of different ages.
+- "Feed" = Shorts-feed views (traffic source SHORTS).
+- "Viewed" = average percentage viewed.
+
+| | Reel | Views (age) | Rate | First line | Feed / viewed |
+|---|---|---|---|---|---|
+| strong | 0034 Three religions, one cliff | 1,206 (19 h) | 63/h | "Three religions, carved side by side, into one cliff." | n/a |
+| strong | 0041 Temple of a Thousand Ramas, Hampi | 2,120 (40 h) | 53/h | "This temple's name is often read as, a thousand Ramas." | n/a |
+| strong | 0027 India's emblem is a real sculpture | 617 (13 h) | 47/h | "India's national emblem is a real sculpture." | n/a |
+| strong | 0040 Thailand's king is Rama the Tenth | 1,178 (30 h) | 39/h | "Thailand's king is called Rama the Tenth. And that's not a coincidence." | n/a |
+| strong | 0004 Built upside down | 1,610 (64 h) | 25/h | "This temple was built upside down." | 1,334 / 54% |
+| strong | 0017 Cut into blocks, moved up a hill | 1,342 (58 h) | 23/h | "In the nineteen sixties, engineers sawed this entire temple into blocks…" | 1,244 / 71% |
+| strong | 0002 Never built | 1,412 (65 h) | 22/h | "This temple was never built." | 1,295 / 63% |
+| weak | 0026 Took 2,000 years to build | 542 (24 h) | 22/h | "This temple took almost two thousand years to build." | n/a |
+| weak | 0025 As large as Rome, then vanished | 261 (13 h) | 20/h | "In fifteen twenty, a visitor said this city looked as large as Rome." | n/a |
+| weak | 0039 Java tells the Ramayana in stone | 261 (16 h) | 16/h | "More than eleven hundred years ago, Java finished a temple for Shiva, and wrapped it in…" | n/a |
+| weak | 0038 Ramayana battle carved on Angkor | 316 (21 h) | 15/h | "The biggest religious monument on Earth has the Ramayana's final battle carved into its walls." | n/a |
+| weak | 0003 Iron pillar, barely rusted | 320 (64 h) | 5/h | "This iron pillar has stood out in the rain for sixteen hundred years." | 314 / 67% |
+| stuck | 0009, 0011, 0018–0022 | 0–2 (53–60 h) | 0 | (normal hooks) | **0–1 / –** |
+
+What separates them:
+1. **The opening line.** Strong reels open with a short, flat statement of something that sounds impossible about a thing on screen: never built, upside down, three religions in one cliff, a king numbered like a sequel. Most are ≤ 9 words. Weak reels open on a date or background clause ("In fifteen twenty…", "More than eleven hundred years ago…") or a long sentence (14+ words) before the surprise.
+2. **Concrete physical surprise beats a "this connects to that story" link.** In the Ramayana series, Hampi (2,120) and Rama the Tenth (1,178) are one hard fact each. "The Ramayana is carved on Angkor/Java" (261–316) is a cultural link that needs explaining first.
+3. **Titles follow the same split.** Strong titles: a plain physical claim with an active verb ("Built Upside Down", "Cut Into Blocks and Moved", "Carved Side by Side"). Weak ones: "Tells the Ramayana in Stone", "Is Carved on", "Then It Vanished", "Took Nearly 2,000 Years". None of our titles has been a question yet, so question titles are still untested here.
+4. **The audience is mostly US.** Channel views by country: **US 5,814, India 2,505**, then Philippines, UK, Canada. The owner was right. Strong reels work for someone who has never heard of Hampi; weak ones assume you know the Ramayana or Java.
+5. **What did not separate them:** length (20–46 s on both sides), posting time (strong reels went out at 01:30, 13:00, 16:00 and 22:00 IST), and retention. The iron pillar held 67% of each view but the feed stopped at ~300. Retention matters only once the feed has already chosen a reel.
+6. **The 7 stuck reels are a feed problem, not a content problem.** Feed views 0–1, and their hooks look like the strong ones. No content rule comes from them.
+
+**Rules for batch 8** (for the research and scripts chat):
+1. **First line ≤ 9 words: the impossible-sounding fact, said flat, about what is on screen.** No date, "In 18xx", "More than N years ago" or "The biggest X on Earth has…" in the opening; the date goes in line 2.
+2. **Title = that same fact in ≤ 8 words with an active physical verb** (built, carved, cut, moved, sealed, buried, flooded, survived). Avoid "tells the story", "is carved on", "vanished", "connection".
+3. **One hard fact per reel, visible in frame 1.** The first image shows the thing the line claims (the cliff with three shrines, the pit dug downward). Story links ("X appears in Y") go in the second half, not the hook.
+4. **Write for a US viewer who has never heard the name.** Gloss every Indian name in ≤ 3 words the first time ("Hampi, a ruined capital"). One familiar Western comparison per reel is welcome, not required.
+5. **Topic test before scripting:** could the hook land as a single sentence to someone who knows nothing about India? If it needs the Ramayana explained first, it is a second-half beat, not a reel.
+6. **Keep:** 25–40 s; the regular slots; the length test from §5 (no evidence yet that longer wins).
+7. **Test in batch 8:** make half the titles questions built on the same fact ("Why Was This Temple Built Upside Down?") and half plain statements; compare the rate at 24 h.
+
 ---
 
 ## Sources
