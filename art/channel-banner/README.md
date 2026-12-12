@@ -22,3 +22,10 @@ round profile photo. To upload: YouTube Studio → Customisation → Branding �
 
 Fonts: Inter and Cormorant Garamond (both SIL Open Font Licence, Google Fonts). Rebuild:
 `python make.py out FONTDIR` with CormorantGaramond[wght].ttf in FONTDIR (github.com/google/fonts, ofl/cormorantgaramond).
+
+## Round 3 (owner, Dec 12: "very creative", Harari-trilogy-cover spirit, past / present / future + yoga and meditation)
+**8 The fingerprint of time** (`make3.py`): a seated meditator at the centre; the ridges of a vast fingerprint ripple
+out from him across the banner, ochre and pigment-dotted on the left (the past), calm luminous gold around him (the
+present), cyan dashes and glowing data nodes on the right (the future). ANANT sits on the past side, GARG on the future.
+Two palettes: `dawn` (dark, glowing) and `ink` (light paper, book-cover feel); each also without text.
+The ridges are anti-aliased level lines of a smoothed distance field around the figure, so they stay buttery at full size.
