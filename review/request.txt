@@ -1,3 +1,3 @@
-# episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# test
+# SAMPLE (owner, Dec 12): approved pictures 0060 with ONE short animated legend beat. Test build: no master, no previews, nothing copied to main.
+0060-karni-mata-legendbeat
