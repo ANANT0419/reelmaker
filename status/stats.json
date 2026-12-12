@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T06:16:05Z",
+ "at": "2026-12-12T12:16:00Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -58,7 +58,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1421,
+   "viewCount": 1434,
    "likeCount": 41,
    "commentCount": 0,
    "sources": {
@@ -152,7 +152,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1621,
+   "viewCount": 1647,
    "likeCount": 32,
    "commentCount": 0,
    "sources": {
@@ -205,7 +205,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1266,
+   "viewCount": 1273,
    "likeCount": 27,
    "commentCount": 0,
    "sources": {
@@ -371,7 +371,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1,
+   "viewCount": 2,
    "likeCount": 0,
    "commentCount": 0,
    "sources": {
@@ -431,13 +431,14 @@
    "video": "nqrWxQRnuac",
    "url": "https://youtube.com/shorts/nqrWxQRnuac",
    "title": "The World's Biggest Hindu Temple Isn't in India #Shorts",
-   "published": "2026-12-09T16:19:35Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T07:30:00Z",
+   "published": "2026-12-12T07:30:28Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 398,
+   "likeCount": 13,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0014",
@@ -489,7 +490,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 993,
+   "viewCount": 994,
    "likeCount": 22,
    "commentCount": 0,
    "sources": {
@@ -530,7 +531,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1001,
+   "viewCount": 1002,
    "likeCount": 23,
    "commentCount": 0,
    "sources": {
@@ -571,7 +572,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1351,
+   "viewCount": 1355,
    "likeCount": 33,
    "commentCount": 0,
    "sources": {
@@ -628,17 +629,6 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0
-   },
-   "analytics": {
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
    }
   },
   {
@@ -683,17 +673,6 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0
-   },
-   "analytics": {
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
    }
   },
   {
@@ -710,17 +689,6 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0
-   },
-   "analytics": {
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
    }
   },
   {
@@ -761,7 +729,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1012,
+   "viewCount": 1014,
    "likeCount": 18,
    "commentCount": 0,
    "sources": {
@@ -810,7 +778,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 972,
+   "viewCount": 982,
    "likeCount": 24,
    "commentCount": 0,
    "sources": {
@@ -851,8 +819,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 274,
-   "likeCount": 3,
+   "viewCount": 299,
+   "likeCount": 4,
    "commentCount": 0,
    "sources": {}
   },
@@ -865,7 +833,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 551,
+   "viewCount": 567,
    "likeCount": 5,
    "commentCount": 1,
    "sources": {}
@@ -879,8 +847,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 803,
-   "likeCount": 20,
+   "viewCount": 1008,
+   "likeCount": 28,
    "commentCount": 0,
    "sources": {}
   },
@@ -971,8 +939,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1229,
-   "likeCount": 31,
+   "viewCount": 1347,
+   "likeCount": 33,
    "commentCount": 0,
    "sources": {}
   },
@@ -998,8 +966,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 127,
-   "likeCount": 1,
+   "viewCount": 212,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -1025,7 +993,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 357,
+   "viewCount": 416,
    "likeCount": 10,
    "commentCount": 0,
    "sources": {}
@@ -1039,8 +1007,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 306,
-   "likeCount": 13,
+   "viewCount": 390,
+   "likeCount": 15,
    "commentCount": 0,
    "sources": {}
   },
@@ -1053,7 +1021,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1180,
+   "viewCount": 1181,
    "likeCount": 13,
    "commentCount": 1,
    "sources": {}
@@ -1067,8 +1035,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2121,
-   "likeCount": 54,
+   "viewCount": 2138,
+   "likeCount": 55,
    "commentCount": 0,
    "sources": {}
   },
@@ -1256,10 +1224,10 @@
   },
   {
    "episode": "0056",
-   "video": "e8ThpKTVI-w",
-   "url": "https://youtube.com/shorts/e8ThpKTVI-w",
+   "video": "yvQxAbBPpGQ",
+   "url": "https://youtube.com/shorts/yvQxAbBPpGQ",
    "title": "Where Does Kedarnath's God Go Every Winter? #Shorts",
-   "published": "2026-12-12T03:58:14Z",
+   "published": "2026-12-12T08:41:01Z",
    "privacy": "private",
    "publish_at": "2026-12-13T05:00:00Z",
    "duration": "PT44S",
@@ -1308,16 +1276,17 @@
   },
   {
    "episode": "0060",
-   "video": "5L81kFCBpuI",
-   "url": "https://youtube.com/shorts/5L81kFCBpuI",
+   "video": "7jJVd3pgiV8",
+   "url": "https://youtube.com/shorts/7jJVd3pgiV8",
    "title": "Why Does This Temple Protect 20,000 Rats? #Shorts",
-   "published": "2026-12-12T04:09:43Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T10:30:00Z",
+   "published": "2026-12-12T10:30:22Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 160,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {}
   }
  ]
 }
