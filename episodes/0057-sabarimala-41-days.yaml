@@ -99,7 +99,7 @@ shots:
     top: {kicker: "ON THE WAY", head: "A MOSQUE", color: pivot}
     hits: [{at: MOSQUE, fx: boom}]
     visuals:
-      - {piece: site_map, style: land, place_at: ERUMELY,
+      - {piece: site_map, style: land, place_at: STOP,
          pins: [{name: "SABARIMALA", lat: 9.4346, lon: 77.0814, ring: 40}, {name: "ERUMELY", lat: 9.4711, lon: 76.7650, ring: 30}]}
       - {at: MOSQUE, image: vavar, top: {kicker: "ERUMELY", head: "VAVAR'S MOSQUE", color: pivot}}
   - id: numbers

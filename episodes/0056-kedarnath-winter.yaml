@@ -77,8 +77,8 @@ shots:
     image: omkar
     top: {kicker: "WINTER SEAT", head: "OMKARESHWAR, UKHIMATH", color: sacred}
     visuals:
-      - {image: omkar}
-      - {at: SIX, piece: year_ring, from_month: 10.35, to_month: 4.3, from_label: "DOORS SHUT", from_sub: "BHAI DOOJ", to_label: "DOORS OPEN", to_sub: "APR–MAY", unit: MONTHS, count: 6, icon: lamp}
+      - {piece: year_ring, from_month: 10.35, to_month: 4.3, from_label: "DOORS SHUT", from_sub: "BHAI DOOJ", to_label: "DOORS OPEN", to_sub: "APR–MAY", unit: MONTHS, count: 6, icon: lamp}
+      - {at: HERE, image: omkar}
   - id: rehook
     say: "But up the valley, at Badrinath, they do something stranger."
     claims: [c4]
