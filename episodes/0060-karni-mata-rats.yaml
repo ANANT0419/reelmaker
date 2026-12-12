@@ -69,15 +69,16 @@ shots:
     template: photo
     image: goddess
     top: {kicker: "THE LEGEND", head: "KARNI MATA", color: sacred}
-    stamp: {kind: legend, at: LEGEND, x: 0.5, y: 0.68}
+    stamp: {kind: legend, at: LEGEND, x: 0.73, y: 0.68}
     visuals:   # owner, Dec 12: a new visual per story beat; the idol whole, no label on her face
       - {image: goddess, print: true, print_h: 800}
-      - {at: YAMA, image: yama, print: true, print_h: 800, tag: "YAMA'S COURT · PAHARI PAINTING, c. 1800", top: {kicker: "AND ASKED", head: "YAMA, GOD OF DEATH", color: red}}
+      - {at: YAMA, image: yama, print: true, print_h: 800, tag: "PAHARI PAINTING, c. 1800", top: {kicker: "AND ASKED THE GOD OF DEATH", head: "YAMA", color: red}}
   - id: reborn
     say: "Yama refused. So she promised her family would be reborn here, as rats, and then as people again."
     claims: [c3]
     template: photo
     image: close
+    stamp: {kind: tradition, x: 0.5, y: 0.66}   # owner Dec 12: stamps in free space, off the painting's figures
     top: {kicker: "REBORN AS", head: "RATS", color: pivot}
     hits: [{at: RATS, fx: thud}]
     visuals:
