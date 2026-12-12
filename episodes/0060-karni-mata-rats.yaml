@@ -68,7 +68,7 @@ shots:
     template: photo
     image: goddess
     top: {kicker: "THE LEGEND", head: "KARNI MATA", color: sacred}
-    stamp: {kind: legend, at: LEGEND, x: 0.26, y: 0.27}
+    stamp: {kind: legend, at: WHEN, x: 0.26, y: 0.27}   # after the idol photo: never on it
     visuals:   # owner, Dec 12: a new visual per story beat; the idol whole, no label on her face
       - {image: goddess, print: true, print_h: 800}
       - piece: legend          # owner, Dec 12: the legend plays as an animated scene (look: paper-cut)
