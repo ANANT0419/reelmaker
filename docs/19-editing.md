@@ -116,7 +116,7 @@ set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
 |---|---|---|
 | `solstice_plan` | how a monument is aligned (sun, stars) | `sunrise_at`, `sunset_at` |
 | `site_map` | where things are and how far apart: any site | `pins: [{name, lat, lon, ring?, small?, at?}]`, `lines: [{kind: river\|route, label, pts: [[lat, lon], …]}]`, `distance` (auto from the first two pins), `place_at`, `style: land\|desert\|night` |
-| `count_field` | "how many": icons pour in, a counter runs, a share recolours | `icon: bone\|coin\|person\|lamp\|brick\|pot`, `count`, `plus`, `label`, `highlight_at`, `highlight_label`, `highlight_color`, `share` (`bone_count` = the bones defaults) |
+| `count_field` | "how many": icons pour in, a counter runs, a share recolours | `icon: bone\|coin\|person\|lamp\|brick\|pot\|rat`, `count`, `plus`, `label`, `highlight_at`, `highlight_label`, `highlight_color`, `share` (`bone_count` = the bones defaults) |
 | `year_ring` | a span of months (born → slaughtered, monsoon → harvest, a festival season) | `from_month`/`to_month` (months from 1 Jan, 2.66 = 21 Mar), `from_label`/`from_sub`, `to_label`/`to_sub`, `unit`, `count`, `icon: pig\|lamp\|dot`, `born_at`, `end_at` |
 | `firelight` (as `grade:`) | feasts, rituals, lamps, night | none |
 | split screen (`split:`) | either/or, two places | `labels` |
