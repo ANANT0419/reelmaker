@@ -231,9 +231,11 @@ def visuals_html(sid, i, sh, s0, s1, at, imgs, imeta=None):
         as_print = v.get("print", bool(m) and m.get("h", 9999) < 1100)   # small photo: a framed print, not mush
         if v.get("image") and as_print:
             a = m.get("aspect", 0.75)
-            w = min(900, 1000 * a); h = w / a
+            mh = v.get("print_h", 1000)                 # max height; keep labels and stamps off the picture
+            cy = v.get("print_y", 860 if mh >= 1000 else 380 + mh / 2)
+            w = min(900, mh * a); h = w / a
             inner.append(f'<div class="bgw"><div class="bg bgblur" style="background-image:url({imgs[v["image"]]})"></div></div>'
-                         f'<div class="print" id="{vid}pr" style="width:{w:.0f}px;height:{h:.0f}px;left:{540 - w / 2:.0f}px;top:{860 - h / 2:.0f}px">'
+                         f'<div class="print" id="{vid}pr" style="width:{w:.0f}px;height:{h:.0f}px;left:{540 - w / 2:.0f}px;top:{cy - h / 2:.0f}px">'
                          f'<div class="pimg" style="background-image:url({imgs[v["image"]]})"></div></div>')
             js.append(f'tl.fromTo("#{vid}pr",{{scale:0.96,rotation:-3}},{{scale:1.03,rotation:-1,duration:{dur + 0.4:.3f},ease:"sine.inOut"}},{vs:.3f});')
         elif v.get("image"):
