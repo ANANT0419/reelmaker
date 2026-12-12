@@ -1,11 +1,10 @@
 {
- "at": "2026-12-12T01:23:41Z",
+ "at": "2026-12-12T02:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha",
-  "world:मौसम"
+  "world:Eetha"
  ],
  "topics": [
   {
@@ -50,26 +49,6 @@
      "rank": 3,
      "views": 71400,
      "ratio": 10.1,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:मौसम",
-   "name": "मौसम",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "world:मौसम",
-     "query": "मौसम",
-     "traffic": 500000,
-     "news": [
-      "दिल्ली-NCR में बारिश से बदला मौसम, अगले दो दिनों में पड़ेगी कड़ाके की ठंड"
-     ],
      "level": "hot",
      "world": true
     }
@@ -163,7 +142,7 @@
      "topic": "christmas-history",
      "title": "NLAG to stage nine Christmas dramas across its three campuses in Hyderabad",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/nlag-to-stage-nine-christmas-dramas-across-its-three-campuses-in-hyderabad/article71805588.ece]]>",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     },
     {
@@ -376,7 +355,7 @@
      "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 15,
+     "hours": 16,
      "level": "rising"
     }
    ]
@@ -393,7 +372,24 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 8,
+     "hours": 9,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Confusion prevails over New Year celebrations at Fort Kochi",
+   "name": "Confusion prevails over New Year celebrations at Fort Kochi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Confusion prevails over New Year celebrations at Fort Kochi",
+     "title": "Confusion prevails over New Year celebrations at Fort Kochi",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/confusion-prevails-over-new-year-celebrations-at-fort-kochi/article71805040.ece]]>",
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -410,26 +406,7 @@
      "topic": "niche:T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "title": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece]]>",
-     "hours": 2,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:oscar robertson",
-   "name": "oscar robertson",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:oscar robertson",
-     "query": "oscar robertson",
-     "traffic": 1000,
-     "news": [
-      "Finished Oscar Robertson statue unveiled"
-     ],
+     "hours": 3,
      "level": "rising"
     }
    ]
