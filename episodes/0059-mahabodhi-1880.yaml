@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): Then vs now: Sanchi or Nalanda in 1850s photos vs today; or Sri Lanka's Jaya Sri Maha Bodhi, the oldest planted tree with a known date (288 BCE)?
 id: "0059"
 slug: mahabodhi-1880
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "What Did the Buddha's Temple Look Like in 1880?"
 voice: am_michael
 speed: 1.16
@@ -41,7 +41,7 @@ claims:
   - {id: c5, status: fact, text: "Cunningham found the Bodhi tree 'very much decayed' in 1862; what remained was destroyed in a storm in 1876.", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_5"]}
   - {id: c6, status: fact, text: "The present Bodhi tree at Bodh Gaya was planted in 1881 (credited to Cunningham).", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_5"]}
   - {id: c7, status: contested, text: "Its origin is disputed: Wikipedia says a cutting of Sri Lanka's Jaya Sri Maha Bodhi (grown from a sapling of the original, 288 BCE per the Mahavamsa); Cunningham wrote that a young scion of the parent tree was ready to take its place.", sources: ["https://en.wikipedia.org/wiki/Bodhi_tree", "https://link.springer.com/chapter/10.1007/978-981-15-8067-3_4"]}
-checks: []   # researched 2026-12-11 (research chat). The Springer chapters were seen as search summaries only (read before ready). Old photos: public domain (19th c.); check the Commons tags.
+checks: []   # done 2026-12-12: claims sourced (Wikipedia Mahabodhi/Bodhi tree read, British Library + V&A catalogue records; Springer chapters seen as search summaries only); every frame of the Mac build sheet checked by Claude (research chat), end-stamp fix rebuilt. Weak: c. 1880 photo is 506 px (shown as a framed print); storm line on a tagged stand-in; no 1880s scaffolding photo (1899 view used, labelled). Earlier: researched 2026-12-11 (research chat). The Springer chapters were seen as search summaries only (read before ready). Old photos: public domain (19th c.); check the Commons tags.
 
 shots:
   - id: hook

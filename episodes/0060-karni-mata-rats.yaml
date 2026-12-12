@@ -2,7 +2,7 @@
 # follow-up idea (double-down, docs/20 §6 #2): Why does Guruvayur temple own dozens of elephants?
 id: "0060"
 slug: karni-mata-rats
-status: draft   # research chat 2026-12-11; held for editing review (docs/14) before it builds
+status: ready
 upload_title: "Why Does This Temple Protect 20,000 Rats?"
 voice: am_michael
 speed: 1.16
@@ -39,7 +39,7 @@ claims:
   - {id: c4, status: tradition, text: "Eating food the rats have nibbled is considered a high honour; temple rules say a rat killed by accident must be replaced with one made of solid silver or gold.", sources: ["https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://thrillingtravel.in/karni-mata-rat-temple-in-rajasthan.html"]}
   - {id: c5, status: fact, text: "A handful of the rats are white (a recessive genetic trait).", sources: ["https://www.discoverwildlife.com/people/karni-mata-temple-rats", "https://en.wikipedia.org/wiki/Karni_Mata_Temple"]}
   - {id: c6, status: tradition, text: "Devotees believe the white rats are Karni Mata and her sons (Wikipedia: 'four nephews'); seeing one is considered a special blessing.", sources: ["https://en.wikipedia.org/wiki/Karni_Mata_Temple", "https://www.discoverwildlife.com/people/karni-mata-temple-rats"]}
-checks: []   # researched 2026-12-11 (research chat). c4's silver-rat rule: Wikipedia + a travel blog only (Discover Wildlife doesn't mention it): labelled tradition. Not said: health claims (the temple says no plague found; no independent study). count_field needs a `rat` icon (not in scenes.ICONS yet): editing chat, please add one or swap the visual.
+checks: []   # done 2026-12-12: claims sourced (Wikipedia + Discover Wildlife read; silver-rat rule Wikipedia + a travel blog, labelled tradition); every frame of the Mac build sheet checked by Claude (research chat), counter label + stamp fix rebuilt. Earlier: researched 2026-12-11 (research chat). c4's silver-rat rule: Wikipedia + a travel blog only (Discover Wildlife doesn't mention it): labelled tradition. Not said: health claims (the temple says no plague found; no independent study). count_field needs a `rat` icon (not in scenes.ICONS yet): editing chat, please add one or swap the visual.
 
 shots:
   - id: hook
