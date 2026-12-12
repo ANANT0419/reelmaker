@@ -374,6 +374,39 @@ def yt_special(ids: list[str]) -> None:
         print(f"{i}: moved to special slot, public at {got} (UTC)")
 
 
+def yt_delete(ids: list[str]) -> None:
+    """Delete a still-private upload so the episode can be uploaded again from a fixed master (owner-approved
+    swaps only). Public videos are never deleted. Clears the upload log and the published mark, so the next
+    produce run uploads the episode again; the old id is kept in episodes/uploads/replaced.txt."""
+    tok = yt_token()
+    hdr = {"Authorization": f"Bearer {tok}"}
+    pub = ROOT / "episodes" / "published.json"
+    for i in ids:
+        log_path = ROOT / "episodes" / "uploads" / f"{i}.json"
+        log = json.loads(log_path.read_text()) if log_path.exists() else {}
+        yt = log.get("youtube") or {}
+        if not yt.get("id"):
+            print(f"{i}: no YouTube upload recorded, skipped"); continue
+        if log.get("instagram") or log.get("instagram_id"):
+            print(f"{i}: already on Instagram, skipped (swap it there by hand)"); continue
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                         params={"part": "status", "id": yt["id"]}).json()
+        if not r.get("items"):
+            print(f"{i}: video {yt['id']} not visible to this login, skipped"); continue
+        if r["items"][0]["status"].get("privacyStatus") != "private":
+            print(f"{i}: {yt['id']} is not private, never deleted"); continue
+        d = requests.delete("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30, params={"id": yt["id"]})
+        if d.status_code != 204:
+            print(f"{i}: YouTube refused the delete: {d.status_code} {d.text[:300]}"); continue
+        with open(ROOT / "episodes" / "uploads" / "replaced.txt", "a") as f:
+            f.write(f"{i} {yt['id']} deleted {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}\n")
+        log_path.unlink()
+        if pub.exists():
+            done = [x for x in json.loads(pub.read_text()) if x != i]
+            pub.write_text(json.dumps(sorted(done), indent=1) + "\n")
+        print(f"{i}: deleted {yt['id']}; ready to upload again")
+
+
 def yt_unschedule(ids: list[str]) -> None:
     """Remove a scheduled public time: the video stays private until the owner publishes it by hand."""
     tok = yt_token()
@@ -415,6 +448,8 @@ def main() -> None:
         return ig_refresh()
     if len(sys.argv) > 1 and sys.argv[1] == "check-instagram":
         return ig_check()
+    if len(sys.argv) > 1 and sys.argv[1] == "delete":
+        return yt_delete(sys.argv[2:])
     if len(sys.argv) > 1 and sys.argv[1] == "special":
         return yt_special(sys.argv[2:])
     if len(sys.argv) > 1 and sys.argv[1] == "schedule":
