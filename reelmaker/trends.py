@@ -284,7 +284,7 @@ def gtrends(cfg: dict) -> list[dict]:
                             "news": news[:1], "level": lvl})
             elif excluded(text, cfg):   # kept (as `quiet`) so a wiki spike on the same name is dropped too
                 out.append({"source": "gtrends", "geo": geo, "query": title, "level": "quiet", "excluded": True})
-            elif tr >= WORLD_GT_MIN:
+            elif tr >= WORLD_GT_MIN and not any(has(title, k) for k in cfg.get("world_skip_queries", [])):
                 out.append({"source": "gtrends", "geo": geo, "topic": "world:" + title[:80], "query": title, "traffic": tr,
                             "news": news[:1], "level": "hot", "world": True})
     return out

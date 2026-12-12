@@ -38,6 +38,10 @@ world_exclude_descriptions: [politician, political*, statesman, president, prime
   army, general, admiral, soldier, militant, activist, criminal, murderer, terrorist, judge, lawyer, journalist, war,
   conflict, election*, massacre, disaster, attack*, shooting, crash, pornographic, adult film]
 
+# World mode: everyday searches that are always huge (weather, scores, results, lotteries) are not trends.
+world_skip_queries: [weather, मौसम, mausam, rain, temperature, aqi, cricket score, live score, score, vs, result*,
+  lottery, lotto, horoscope, rashifal, gold rate, gold price, petrol price, stock*, share price, sensex, nifty]
+
 topics:
   - id: solstice
     name: Winter solstice and sun-aligned monuments
