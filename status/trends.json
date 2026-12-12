@@ -1,10 +1,12 @@
 {
- "at": "2026-12-12T02:23:42Z",
+ "at": "2026-12-12T03:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha"
+  "world:Eetha",
+  "world:The Game Awards 2026",
+  "world:الصفحة الرئيسة"
  ],
  "topics": [
   {
@@ -17,9 +19,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 14,
-     "views": 103101,
-     "day": "2026-12-10",
+     "rank": 19,
+     "views": 108871,
+     "day": "2026-12-11",
      "level": "hot"
     },
     {
@@ -27,9 +29,9 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 2,
-     "views": 80200,
-     "day": "2026-12-10",
+     "rank": 3,
+     "views": 85200,
+     "day": "2026-12-11",
      "level": "hot"
     }
    ]
@@ -46,9 +48,49 @@
      "topic": "world:Eetha",
      "article": "Eetha",
      "project": "en.wikipedia",
-     "rank": 3,
-     "views": 71400,
+     "rank": 5,
+     "views": 63200,
      "ratio": 10.1,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:The Game Awards 2026",
+   "name": "The Game Awards 2026",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Video game awards show",
+     "source": "wikitop",
+     "topic": "world:The Game Awards 2026",
+     "article": "The_Game_Awards_2026",
+     "project": null,
+     "rank": 4,
+     "views": 403393,
+     "ratio": 13.9,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:الصفحة الرئيسة",
+   "name": "الصفحة الرئيسة",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "صفحة مشروع ويكيميديا الرئيسة",
+     "source": "wikitop_in",
+     "topic": "world:الصفحة الرئيسة",
+     "article": "الصفحة_الرئيسة",
+     "project": "ar.wikipedia",
+     "rank": 1,
+     "views": 786000,
+     "ratio": 423.3,
      "level": "hot",
      "world": true
     }
@@ -142,7 +184,7 @@
      "topic": "christmas-history",
      "title": "NLAG to stage nine Christmas dramas across its three campuses in Hyderabad",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/nlag-to-stage-nine-christmas-dramas-across-its-three-campuses-in-hyderabad/article71805588.ece]]>",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     },
     {
@@ -355,7 +397,7 @@
      "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 16,
+     "hours": 17,
      "level": "rising"
     }
    ]
@@ -372,7 +414,7 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 9,
+     "hours": 10,
      "level": "rising"
     }
    ]
@@ -389,7 +431,7 @@
      "topic": "niche:Confusion prevails over New Year celebrations at Fort Kochi",
      "title": "Confusion prevails over New Year celebrations at Fort Kochi",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/confusion-prevails-over-new-year-celebrations-at-fort-kochi/article71805040.ece]]>",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -406,7 +448,7 @@
      "topic": "niche:T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "title": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece]]>",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -539,9 +581,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 2923,
-     "median30": 1344,
-     "ratio": 2.2,
+     "yesterday": 2863,
+     "median30": 1346,
+     "ratio": 2.1,
      "level": "rising"
     }
    ]
@@ -913,8 +955,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
