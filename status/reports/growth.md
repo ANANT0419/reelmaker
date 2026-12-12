@@ -1,5 +1,7 @@
 # Growth chat reports (newest first)
 
+- 2026-12-12 16:40Z · Style test, 6 h: 0060 (new style, 44 s, question title) has 290 views at 6.1 h (48/h, 5 likes). Old style at similar ages: 0013 628 at 9 h; 0023 ~1,000 by 10 h; 0015 and 0023 each had 150-170 within 30 min. So 0060 is in the normal range, on the slower side; too early to call. New flag: **0028 (Tsunami carvings) has 1 view at 3.1 h**, the same stuck pattern as the 7; watching.
+
 - 2026-12-12 05:40Z · Owner approved the batch 8 rules (length 35-50 s, 40-60 s for stories) and the question-vs-statement title test. docs/15 §11 updated. The research chat was told to hold the rules: the lead releases them. Measurement: stats.py now appends status/stats-history.jsonl each run; `python -m reelmaker.titletest` gives each reel's views at 24 h by title form. I report once batch 8 is 24 h old. Batch 8 should alternate question and statement titles in posting order.
 
 - 2026-12-12 05:10Z · Owner (via lead): the batch 8 rules are a DRAFT until he decides. I had already sent them to the Research & scripts chat at 04:30Z, so I've told it to hold them. docs/15 §11 is marked DRAFT. Batch 7 style test: checkpoints for 0060 (public 16:00 IST Dec 12) and 0056 (10:30 IST Dec 13) at 6/24/48 h, reported to the lead.
