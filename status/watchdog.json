@@ -1,5 +1,7 @@
 {
- "ok": true,
- "problems": [],
+ "ok": false,
+ "problems": [
+  "1 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48977890685"
+ ],
  "issue": null
 }
