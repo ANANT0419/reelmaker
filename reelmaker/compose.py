@@ -212,7 +212,7 @@ def auto_stamp(ep, sh):
     return None
 
 
-def visuals_html(sid, i, sh, s0, s1, at, imgs):
+def visuals_html(sid, i, sh, s0, s1, at, imgs, imeta=None):
     """A visual for every sentence (owner, Dec 11; docs/19-editing.md). `visuals:` is a list of
     {at: WORD (omit for the shot start), image: key | split: [top, bottom] | piece: scene name,
      tag: "ILLUSTRATIVE · ...", grade: firelight, top: {kicker, head, color}, labels: [..]}.
@@ -227,7 +227,16 @@ def visuals_html(sid, i, sh, s0, s1, at, imgs):
         dur = ve - vs
         vid = f"{sid}v{k}"
         inner = []
-        if v.get("image"):
+        m = (imeta or {}).get(v.get("image"), {})
+        as_print = v.get("print", bool(m) and m.get("h", 9999) < 1100)   # small photo: a framed print, not mush
+        if v.get("image") and as_print:
+            a = m.get("aspect", 0.75)
+            w = min(900, 1000 * a); h = w / a
+            inner.append(f'<div class="bgw"><div class="bg bgblur" style="background-image:url({imgs[v["image"]]})"></div></div>'
+                         f'<div class="print" id="{vid}pr" style="width:{w:.0f}px;height:{h:.0f}px;left:{540 - w / 2:.0f}px;top:{860 - h / 2:.0f}px">'
+                         f'<div class="pimg" style="background-image:url({imgs[v["image"]]})"></div></div>')
+            js.append(f'tl.fromTo("#{vid}pr",{{scale:0.96,rotation:-3}},{{scale:1.03,rotation:-1,duration:{dur + 0.4:.3f},ease:"sine.inOut"}},{vs:.3f});')
+        elif v.get("image"):
             inner.append(f'<div class="bgw"><div class="bg" id="{vid}bg" style="background-image:url({imgs[v["image"]]})"></div></div>'
                          '<div class="grade"></div>')
             js.append(f'tl.fromTo("#{vid}bg",{{scale:1.05}},{{scale:{1.05 + 0.018 * dur:.3f},duration:{dur + 0.4:.3f},ease:"none"}},{vs:.3f});')
@@ -654,7 +663,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 layers += L; js += J
         late = []                       # per-visual headlines, stacked above the shot's own
         if sh.get("visuals"):
-            L, J, late = visuals_html(sid, i, sh, s0, s1, at, imgs)
+            L, J, late = visuals_html(sid, i, sh, s0, s1, at, imgs, imeta)
             layers += L; js += J
         if sh.get("tag"):
             layers.append(f'<div class="illus">{html.escape(sh["tag"])}</div>')
