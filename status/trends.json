@@ -1,9 +1,10 @@
 {
- "at": "2026-12-11T23:25:57Z",
+ "at": "2026-12-12T00:23:41Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha"
  ],
  "topics": [
@@ -35,6 +36,38 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 5,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి ఒక్క రోజే కదా? తిరుమలలో వైకుంఠ ద్వారం 10 రోజులు ఎందుకు? #shorts",
+     "url": "https://youtube.com/shorts/Lr9NR8gRg2Y",
+     "channel": "YeduCheppalu",
+     "views": 636240,
+     "hours": 35,
+     "views_per_hour": 18235,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Eetha",
    "name": "Eetha",
    "state": "hot",
@@ -48,7 +81,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 71400,
-     "ratio": 10.7,
+     "ratio": 10.1,
      "level": "hot",
      "world": true
     }
@@ -66,7 +99,7 @@
      "name": "Amundsen reaches the South Pole (115 years)",
      "date": "2026-12-14",
      "post_on": "2026-12-14",
-     "days_left": 3,
+     "days_left": 2,
      "peak_last_year": 2027,
      "kind": "anniversary",
      "angle": "how he won with dogs and Inuit skills while Scott's ponies failed (no tragedy focus)",
@@ -87,7 +120,7 @@
      "name": "Arudra Darshan (Chidambaram)",
      "date": "2026-12-24",
      "post_on": "2026-12-23",
-     "days_left": 12,
+     "days_left": 11,
      "peak_last_year": 5291,
      "kind": "festival",
      "angle": "Nataraja at Chidambaram and the CERN statue",
@@ -108,7 +141,7 @@
      "name": "Burns Night (Scotland)",
      "date": "2027-01-25",
      "post_on": "2027-01-25",
-     "days_left": 45,
+     "days_left": 44,
      "peak_last_year": 30323,
      "kind": "festival",
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
@@ -129,7 +162,7 @@
      "name": "Christmas",
      "date": "2026-12-25",
      "post_on": "2026-12-24",
-     "days_left": 13,
+     "days_left": 12,
      "peak_last_year": 94674,
      "kind": "festival",
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
@@ -142,7 +175,7 @@
      "topic": "christmas-history",
      "title": "NLAG to stage nine Christmas dramas across its three campuses in Hyderabad",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/nlag-to-stage-nine-christmas-dramas-across-its-three-campuses-in-hyderabad/article71805588.ece]]>",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     },
     {
@@ -208,7 +241,7 @@
      "name": "Dongzhi (Chinese winter solstice festival)",
      "date": "2026-12-22",
      "post_on": "2026-12-21",
-     "days_left": 10,
+     "days_left": 9,
      "peak_last_year": 20819,
      "kind": "festival",
      "angle": "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)",
@@ -229,7 +262,7 @@
      "name": "Apollo 8 'Earthrise' photo (Dec 24, 1968)",
      "date": "2026-12-24",
      "post_on": "2026-12-24",
-     "days_left": 13,
+     "days_left": 12,
      "peak_last_year": 1407,
      "kind": "anniversary",
      "angle": "the photo taken by accident on the fourth orbit",
@@ -250,7 +283,7 @@
      "name": "Geminid meteor shower peak",
      "date": "2026-12-14",
      "post_on": "2026-12-13",
-     "days_left": 2,
+     "days_left": 1,
      "peak_last_year": 8810,
      "kind": "astronomy",
      "angle": "the only big shower that comes from an asteroid (3200 Phaethon), not a comet",
@@ -271,7 +304,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 35,
+     "days_left": 34,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -292,7 +325,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 29,
+     "days_left": 28,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -313,7 +346,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 33,
+     "days_left": 32,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -334,7 +367,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 20,
+     "days_left": 19,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -355,7 +388,7 @@
      "topic": "niche:'For the ancient Egyptians, their name was so important': How the Penn Museum's ",
      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "hours": 13,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -372,7 +405,7 @@
      "topic": "niche:China's oldest complete iron armor discovered near Terracotta Army — and it was ",
      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -389,25 +422,25 @@
      "topic": "niche:T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "title": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece]]>",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:ramayana collection",
-   "name": "ramayana collection",
+   "topic": "niche:uncg vs nc state",
+   "name": "uncg vs nc state",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:ramayana collection",
-     "query": "ramayana collection",
-     "traffic": 200,
+     "geo": "US",
+     "topic": "niche:uncg vs nc state",
+     "query": "uncg vs nc state",
+     "traffic": 500,
      "news": [
-      "Does today’s India know what to make of the Ramayana?"
+      "Game thread: UNCG vs. NC State"
      ],
      "level": "rising"
     }
@@ -425,7 +458,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 26,
+     "days_left": 25,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -446,7 +479,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 23,
+     "days_left": 22,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -467,7 +500,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 23,
+     "days_left": 22,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -488,7 +521,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 45,
+     "days_left": 44,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -509,7 +542,7 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 34,
+     "days_left": 33,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
@@ -530,7 +563,7 @@
      "name": "Winter solstice",
      "date": "2026-12-21",
      "post_on": "2026-12-19",
-     "days_left": 8,
+     "days_left": 7,
      "peak_last_year": 72271,
      "kind": "astronomy",
      "angle": "sun-aligned monuments batch 0046-0049",
@@ -542,7 +575,7 @@
      "topic": "solstice",
      "article": "Winter_solstice",
      "yesterday": 2923,
-     "median30": 1334,
+     "median30": 1344,
      "ratio": 2.2,
      "level": "rising"
     }
@@ -560,32 +593,11 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 41,
+     "days_left": 40,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 6,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
      "level": "watch"
     }
    ]
@@ -602,7 +614,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 32,
+     "days_left": 31,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -623,7 +635,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 35,
+     "days_left": 34,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -644,7 +656,7 @@
      "name": "Wright brothers' first flight (Dec 17, 1903)",
      "date": "2026-12-17",
      "post_on": "2026-12-17",
-     "days_left": 6,
+     "days_left": 5,
      "peak_last_year": 7469,
      "kind": "anniversary",
      "angle": "12 seconds, shorter than a Boeing 747's wingspan; or older flying myths (Pushpaka vimana, labelled legend)",
@@ -665,7 +677,7 @@
      "name": "Yalda Night (Iran)",
      "date": "2026-12-21",
      "post_on": "2026-12-21",
-     "days_left": 10,
+     "days_left": 9,
      "peak_last_year": 28159,
      "kind": "festival",
      "angle": "Persian longest-night poetry night; ties to our solstice batch",
