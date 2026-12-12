@@ -1,8 +1,7 @@
 {
  "ok": false,
  "problems": [
-  "Instagram missed its 18:30 IST slot: 0024 0025 0034 0060 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
-  "2 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48983553082 https://github.com/ANANT0419/reelmaker/actions/runs/48977890685"
+  "3 Instagram run(s) failed in the last 6 h: https://github.com/ANANT0419/reelmaker/actions/runs/48995576124 https://github.com/ANANT0419/reelmaker/actions/runs/48983553082 https://github.com/ANANT0419/reelmaker/actions/runs/48977890685"
  ],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/9"
 }
