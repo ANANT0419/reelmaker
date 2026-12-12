@@ -92,6 +92,8 @@ scenes in 28 s). For every new episode:
 6. **No zoom tricks**: the old slow push stays; the re-framing camera is off (`camera: v2` opts in, not
    recommended). Sentence captions and the music pulse are on by default.
 7. The build prints `note: shot X has N sentences on one picture` when a photo shot breaks the rule.
+8. **Story beats get their own visual** (owner, Dec 12, on 0060): in a legend or story, every beat (who, what they asked, the answer, the result) changes the picture. No picture holds across beats for more than ~2.5 s. If you lack images, use a second framing of a painting, a print of a related artwork, or a scene.
+9. **No label over a face or the subject** (owner, Dec 12): headlines, tags and stamps sit in free space. When you show and name a legend image (an idol, a painting), show it **whole** (`print: true`, `print_h: 800` keeps it below the headline with room for a stamp under it) and put the label above or below it. Check every frame of the sheet for this.
 
 **Approved example (owner, Dec 11: "yeah, it looks good")**: `templates/episodes/visual-per-sentence-example.yaml` (0047 Stonehenge: 7 photos incl. 2 tagged stand-ins, 4 scenes, split screen). Copy its shot patterns.
 
@@ -121,7 +123,7 @@ set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
 | `firelight` (as `grade:`) | feasts, rituals, lamps, night | none |
 | split screen (`split:`) | either/or, two places | `labels` |
 | **then vs now** (`then_now: [old, new]`) | a real old photo against today: aged old photo, a wipe to today, rings on what changed, wipes back (loops). Breakout study: the format behind a 354K-view series | `labels: ["1900s", "TODAY"]`, `swap_at`, `back_at`, `marks: [{x, y, label, at}]` (screen fractions). Scout both photos from the same angle |
-| **print** (automatic) | a photo under ~1,100 px tall is shown as a framed print over a blurred copy of itself instead of a blurry full-screen crop | `print: false` to force full screen, `print: true` to force the print |
+| **print** (automatic; `print_h`, `print_y`) | a photo under ~1,100 px tall is shown as a framed print over a blurred copy of itself instead of a blurry full-screen crop | `print: false` to force full screen, `print: true` to force the print |
 | **marks** (`marks:` on an image visual) | "look closely": red rings (+ label) land on details of a photo, each on its word | `marks: [{x, y, label, at, r}]` (screen fractions; r = ring radius px). Pick x/y by looking at the scout sheet |
 | **truth stamp** (`stamp:` on a shot or visual) | the claim's status, slammed in on a word: FACT, TRADITION, CONTESTED?, LEGEND, ≈ ESTIMATE | `stamp: tradition` or `{kind, at, text, x, y}`. **Automatic** on shots whose claims are tradition / contested / estimate (`stamps: off` in the episode to switch off, `stamp: off` on a shot) |
 Plus the older set-pieces in `reelmaker/pieces.py` (timeline, bars, height, workers, …). When a sentence
