@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T12:16:07Z",
+ "at": "2026-12-13T15:16:08Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 32779,
   "subscriberCount": 131,
-  "videoCount": 45
+  "videoCount": 46
  },
  "channel_days": [
   [
@@ -469,7 +469,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 1043,
+   "viewCount": 1044,
    "likeCount": 13,
    "commentCount": 0,
    "sources": {
@@ -511,7 +511,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 908,
+   "viewCount": 920,
    "likeCount": 24,
    "commentCount": 0,
    "sources": {}
@@ -813,7 +813,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1029,
+   "viewCount": 1030,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -862,8 +862,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1004,
-   "likeCount": 25,
+   "viewCount": 1013,
+   "likeCount": 26,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -903,7 +903,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 648,
+   "viewCount": 649,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {}
@@ -953,7 +953,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2272,
+   "viewCount": 2274,
    "likeCount": 68,
    "commentCount": 0,
    "sources": {}
@@ -994,8 +994,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 503,
-   "likeCount": 9,
+   "viewCount": 573,
+   "likeCount": 10,
    "commentCount": 0,
    "sources": {}
   },
@@ -1047,7 +1047,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1643,
+   "viewCount": 1644,
    "likeCount": 43,
    "commentCount": 0,
    "sources": {
@@ -1077,7 +1077,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 220,
+   "viewCount": 267,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1101,13 +1101,14 @@
    "video": "PxG2rsTA1qI",
    "url": "https://youtube.com/shorts/PxG2rsTA1qI",
    "title": "People Shot at This Urn Looking for Treasure #Shorts",
-   "published": "2026-12-10T05:11:28Z",
-   "privacy": "private",
-   "publish_at": "2026-12-13T13:30:00Z",
+   "published": "2026-12-13T13:30:14Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 0,
+   "viewCount": 12,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0038",
@@ -1118,8 +1119,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 484,
-   "likeCount": 14,
+   "viewCount": 490,
+   "likeCount": 15,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1155,8 +1156,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 622,
-   "likeCount": 27,
+   "viewCount": 641,
+   "likeCount": 28,
    "commentCount": 0,
    "sources": {}
   },
@@ -1169,7 +1170,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1189,
+   "viewCount": 1190,
    "likeCount": 13,
    "commentCount": 1,
    "sources": {
@@ -1223,8 +1224,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2209,
-   "likeCount": 57,
+   "viewCount": 2227,
+   "likeCount": 58,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1458,8 +1459,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 28,
-   "likeCount": 3,
+   "viewCount": 44,
+   "likeCount": 6,
    "commentCount": 1,
    "sources": {}
   },
@@ -1511,7 +1512,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 396,
+   "viewCount": 399,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
