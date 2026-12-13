@@ -19,7 +19,7 @@ description: |
 
 photos_wanted:
   table: {q: "Yalda night table pomegranate watermelon", need: "a Yalda Night table: pomegranates, watermelon, nuts, candles, ideally the book of Hafez, bright and close"}
-  family: {q: "Yalda night family gathering Iran", need: "a family or friends gathered at night for Yalda in Iran, warm light (faces fine if real)"}
+  family: {q: "Yalda night family home gathering", need: "an Iranian family or friends sitting together at home on Yalda Night, at night, around fruit and candles (a real Yalda photo, not a market or an exhibition)"}
   candles: {q: "Persian candle night gathering korsi", need: "ILLUSTRATIVE: a candle-lit night gathering or a korsi (low heated table) in Iran"}
   pomegranate: {q: "Granato por la Jalda-nokto", need: "pomegranates for Yalda, cut open, deep red, close"}
   watermelon: {q: "watermelon Yalda", need: "watermelon cut for Yalda night, red, close"}
@@ -27,7 +27,17 @@ photos_wanted:
   tomb: {q: "Tomb of Hafez Shiraz", need: "the tomb of Hafez in Shiraz (Hafezieh), the pavilion"}
   reader: {q: "Persian Lady recites Hafez Poems in Yalda Night", need: "a person reading Hafez on Yalda Night (File:Persian Lady recites Hafez Poems in Yalda Night.jpg)"}
 
-photos: {}
+photos:
+  table: "File:L04vb2pizbcs.jpg"
+  fruits: "File:Fruits used in yalda at 2017.jpg"
+  candles: "met:448461"
+  reader: "File:Persian Lady recites Hafez Poems in Yalda Night.jpg"
+  pomegranate: "File:انار دانه شده در شب یلدا ، ازنا ۱۳۹۷.jpg"
+  watermelon: "unsplash:802n4MChUYk"
+  tomb: "File:Mausoleo de Hafez, Shiraz, Irán, 2016-09-24, DD 15.jpg"
+  hafez: "File:Manuscrits de la Bibliothèque nationale et universitaire de Strasbourg. Manuscrits persans. Divan de Hafiz - btv1b10224689t (060 of 175).jpg"
+  hafez2: "File:Manuscrits de la Bibliothèque nationale et universitaire de Strasbourg. Manuscrits persans. Divan de Hafiz - btv1b10224689t (159 of 175).jpg"
+  hands: "unsplash:EtRhJD54BQY"
 
 claims:
   - {id: c1, status: fact, text: "Yalda (Chella) Night is celebrated on the winter solstice, the longest night of the year (around 21 December); families gather to eat and read poetry, especially Hafez, until well after midnight.", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://ich.unesco.org/en/RL/yalda-chella-01877", "https://en.icro.ir/Customs/Yalda"]}
@@ -57,7 +67,7 @@ shots:
     top: {kicker: "THE LONGEST NIGHT", head: "YALDA", color: sacred}
     visuals:
       - {image: family}
-      - {at: FRUIT, image: pomegranate, top: {kicker: "FRUIT AND", head: "POETRY", color: sacred}}
+      - {at: FRUIT, image: fruits, top: {kicker: "FRUIT AND", head: "POETRY", color: sacred}}
   - id: why
     say: "In old Persian belief, the darkest night was unlucky. So you stayed together, and stayed awake, to keep evil away."
     claims: [c3]
@@ -65,8 +75,8 @@ shots:
     image: candles
     top: {kicker: "THE OLD BELIEF", head: "AN UNLUCKY NIGHT", color: pivot}
     visuals:
-      - {image: candles, grade: firelight, tag: "ILLUSTRATIVE · A CANDLE-LIT GATHERING"}
-      - {at: STAYED, image: family, top: {kicker: "SO YOU", head: "STAY TOGETHER", color: subject}}
+      - {image: candles, print: true, print_h: 800, tag: "ILLUSTRATIVE · PERSIAN PAINTING, 1670s"}
+      - {at: STAYED, image: reader, top: {kicker: "SO YOU", head: "STAY TOGETHER", color: subject}}
   - id: red
     say: "The table is red: pomegranates and watermelon. Eat watermelon tonight, they say, and you'll stay healthy all summer."
     claims: [c2, c4]
@@ -93,8 +103,8 @@ shots:
     top: {kicker: "FAL-E HAFEZ", head: "OPEN AT RANDOM", color: sacred}
     visuals:
       - {image: hafez}
-      - {at: ANSWER, image: reader, top: {kicker: "HAFEZ, 1300s", head: "YOUR ANSWER", color: sacred}}
-      - {at: THREE, image: hafez, top: {kicker: "NOT MORE THAN", head: "THREE TIMES", color: pivot}}
+      - {at: ANSWER, image: hafez2, top: {kicker: "HAFEZ, 1300s", head: "YOUR ANSWER", color: sacred}}
+      - {at: THREE, image: hands, tag: "ILLUSTRATIVE", top: {kicker: "NOT MORE THAN", head: "THREE TIMES", color: pivot}}
   - id: unesco
     say: "In 2022, UNESCO listed Yalda as heritage shared by Iran and Afghanistan."
     claims: [c6, g1]
