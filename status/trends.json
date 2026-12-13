@@ -1,9 +1,10 @@
 {
- "at": "2026-12-13T17:23:43Z",
+ "at": "2026-12-13T18:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha"
  ],
  "topics": [
@@ -30,6 +31,49 @@
      "rank": 3,
      "views": 76000,
      "day": "2026-12-12",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 4,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
+     "url": "https://youtube.com/shorts/wnol0xmR7S8",
+     "channel": "Murugan Dharisanam",
+     "views": 182529,
+     "hours": 12,
+     "views_per_hour": 14635,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ವೈಕುಂಠ ಏಕಾದಶಿ 2026🙏 #vaikunthaekadashi",
+     "url": "https://youtube.com/shorts/wOdxDnashu0",
+     "channel": "KalaWorld",
+     "views": 144683,
+     "hours": 26,
+     "views_per_hour": 5574,
      "level": "hot"
     }
    ]
@@ -137,23 +181,12 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "parma vs fiorentina",
-     "traffic": 200,
-     "news": [
-      "Parma vs Fiorentina: Where to watch on TV and live stream, channel, kick-off time and line-ups"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "news",
      "feed": "thehindu-national",
      "topic": "christmas-history",
      "title": "Christmas carols resonate in four languages at Secunderabad YMCA",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/christmas-carols-resonate-in-four-languages-at-secunderabad-ymca/article71811115.ece]]>",
-     "hours": -3,
+     "hours": -2,
      "level": "rising"
     },
     {
@@ -366,7 +399,7 @@
      "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -383,7 +416,7 @@
      "topic": "niche:Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
      "title": "Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/mandali-buddha-prasad-releases-telugu-book-of-jiddu-krishnamurthys-speeches/article71811114.ece]]>",
-     "hours": -3,
+     "hours": -2,
      "level": "rising"
     }
    ]
@@ -400,7 +433,7 @@
      "topic": "niche:Over 500 candidates secure employment at Samagra Shiksha job mela",
      "title": "Over 500 candidates secure employment at Samagra Shiksha job mela",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/over-500-candidates-secure-employment-at-samagra-shiksha-job-mela/article71811030.ece]]>",
-     "hours": -5,
+     "hours": -4,
      "level": "rising"
     }
    ]
@@ -417,7 +450,56 @@
      "topic": "niche:Painting competition for students held at rock-cut cave temple in Ranipet",
      "title": "Painting competition for students held at rock-cut cave temple in Ranipet",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/painting-competition-for-students-held-at-rock-cut-cave-in-ranipet/article71810976.ece]]>",
-     "hours": -4,
+     "hours": -3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:guru tegh bahadur shaheedi diwas holiday",
+   "name": "guru tegh bahadur shaheedi diwas holiday",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:guru tegh bahadur shaheedi diwas holiday",
+     "query": "guru tegh bahadur shaheedi diwas holiday",
+     "traffic": 10000,
+     "news": [
+      "UP Schools, Colleges, Government Offices To Remain Closed On December 14, Exams Postponed"
+     ],
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:palace vs man utd",
+   "name": "palace vs man utd",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:palace vs man utd",
+     "query": "palace vs man utd",
+     "traffic": 5000,
+     "news": [
+      "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:palace vs man utd",
+     "query": "palace vs man utd",
+     "traffic": 2000,
+     "news": [
+      "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score"
+     ],
      "level": "rising"
     }
    ]
@@ -434,7 +516,7 @@
      "topic": "niche:‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
      "title": "‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/rathotsavam-draws-huge-crowds-at-tiruchanur-padmavati-temple/article71811029.ece]]>",
-     "hours": -3,
+     "hours": -2,
      "level": "rising"
     }
    ]
@@ -582,27 +664,6 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 4,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
      "level": "watch"
     }
    ]
@@ -939,8 +1000,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
