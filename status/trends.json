@@ -1,10 +1,9 @@
 {
- "at": "2026-12-13T12:23:42Z",
+ "at": "2026-12-13T13:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Anthony Joshua",
   "world:Deontay Wilder",
   "world:Eetha",
@@ -37,49 +36,6 @@
      "rank": 3,
      "views": 76000,
      "day": "2026-12-12",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 4,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி முதல் வேகம் எடுக்கும் 4 ராசிகள் இனி தொட்டதெல்லாம் பொன்னாகும்!🔥💰#shorts #astrology #yt",
-     "url": "https://youtube.com/shorts/PNMZomLc7nw",
-     "channel": "Murugan Dharisanam",
-     "views": 151887,
-     "hours": 29,
-     "views_per_hour": 5212,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
-     "url": "https://youtube.com/shorts/wnol0xmR7S8",
-     "channel": "Murugan Dharisanam",
-     "views": 48860,
-     "hours": 6,
-     "views_per_hour": 7551,
      "level": "hot"
     }
    ]
@@ -312,7 +268,7 @@
      "topic": "christmas-history",
      "title": "Child-led Christmas marketplace in Littlepreneurs Season 2 at T-Works",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/child-led-christmas-marketplace-in-littlepreneurs-season-2-at-t-works/article71810197.ece]]>",
-     "hours": -3,
+     "hours": -2,
      "level": "rising"
     },
     {
@@ -525,22 +481,22 @@
      "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
      "title": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at Thekkampatti",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/temple-elephants-from-south-tamil-nadu-leave-for-48-day-rejuvenation-camp-at-thekkampatti/article71810421.ece]]>",
-     "hours": -3,
+     "hours": -2,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:man utd vs brighton",
-   "name": "man utd vs brighton",
+   "topic": "niche:crystal palace vs man city",
+   "name": "crystal palace vs man city",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:man utd vs brighton",
-     "query": "man utd vs brighton",
+     "geo": "US",
+     "topic": "niche:crystal palace vs man city",
+     "query": "crystal palace vs man city",
      "traffic": 200,
      "news": [
       "WSL: Hemp out for Man City at Crystal Palace, Europe-chasing Man Utd face Brighton"
@@ -692,6 +648,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 4,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
