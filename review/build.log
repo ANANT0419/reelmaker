@@ -1,28 +1,8 @@
-photos still to pick for 0063-gaocheng-shadow: scouting candidates
+photos still to pick for 0062-yalda-night: scouting candidates
 /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
   px = list(g.getdata())
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
 (flickr: skipped, no FLICKR_API_KEY)
 (pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Gaocheng+Observatory&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Gaocheng+Observatory+shigui+stone+ruler&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Dengfeng+observatory+tower+top&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Guo+Shoujing+statue&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Inter+gravissimas+1582&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=tangyuan+Dongzhi&fo=json&c=20)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Dongzhi+festival+family+tangyuan+making&fo=json&c=20)
-candidates: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0063/photos
+(loc: 403 Client Error: Forbidden for url: https://www.loc.gov/photos/?q=Yalda+night+family+home+gathering&fo=json&c=20)
+candidates: /Users/anantgarg/actions-runner/_work/reelmaker/reelmaker/review/0062/photos
