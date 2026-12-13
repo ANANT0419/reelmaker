@@ -1,13 +1,18 @@
 {
- "at": "2026-12-13T01:23:40Z",
+ "at": "2026-12-13T03:23:41Z",
  "fire": [
   "dongzhi",
   "niche:Ramayana (2026 film)",
   "yalda"
  ],
  "hot": [
+  "world:Anthony Joshua",
+  "world:Deontay Wilder",
   "world:Eetha",
-  "world:The Game Awards 2026"
+  "world:Martin Bakole",
+  "world:Oleksandr Usyk",
+  "world:Tyson Fury",
+  "world:Wrestlepalooza (2026)"
  ],
  "topics": [
   {
@@ -26,7 +31,7 @@
      "peak_last_year": 20819,
      "kind": "festival",
      "angle": "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)",
-     "status": "stored",
+     "status": true,
      "level": "planned"
     }
    ]
@@ -41,9 +46,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 19,
-     "views": 108871,
-     "day": "2026-12-11",
+     "rank": 18,
+     "views": 97483,
+     "day": "2026-12-12",
      "level": "hot"
     },
     {
@@ -52,8 +57,8 @@
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
      "rank": 3,
-     "views": 85200,
-     "day": "2026-12-11",
+     "views": 76000,
+     "day": "2026-12-12",
      "level": "hot"
     }
    ]
@@ -74,8 +79,48 @@
      "peak_last_year": 28159,
      "kind": "festival",
      "angle": "Persian longest-night poetry night; ties to our solstice batch",
-     "status": "stored",
+     "status": true,
      "level": "planned"
+    }
+   ]
+  },
+  {
+   "topic": "world:Anthony Joshua",
+   "name": "Anthony Joshua",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "British boxer (born 1989)",
+     "source": "wikitop",
+     "topic": "world:Anthony Joshua",
+     "article": "Anthony_Joshua",
+     "project": null,
+     "rank": 4,
+     "views": 440358,
+     "ratio": 70.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Deontay Wilder",
+   "name": "Deontay Wilder",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "American boxer (born 1985)",
+     "source": "wikitop",
+     "topic": "world:Deontay Wilder",
+     "article": "Deontay_Wilder",
+     "project": null,
+     "rank": 8,
+     "views": 215453,
+     "ratio": 9.1,
+     "level": "hot",
+     "world": true
     }
    ]
   },
@@ -91,8 +136,8 @@
      "topic": "world:Eetha",
      "article": "Eetha",
      "project": "en.wikipedia",
-     "rank": 5,
-     "views": 63200,
+     "rank": 4,
+     "views": 69100,
      "ratio": 8.5,
      "level": "hot",
      "world": true
@@ -100,20 +145,80 @@
    ]
   },
   {
-   "topic": "world:The Game Awards 2026",
-   "name": "The Game Awards 2026",
+   "topic": "world:Martin Bakole",
+   "name": "Martin Bakole",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Video game awards show",
+     "description": "Congolese boxer (born 1993)",
      "source": "wikitop",
-     "topic": "world:The Game Awards 2026",
-     "article": "The_Game_Awards_2026",
+     "topic": "world:Martin Bakole",
+     "article": "Martin_Bakole",
      "project": null,
-     "rank": 4,
-     "views": 403393,
-     "ratio": 79.6,
+     "rank": 7,
+     "views": 231750,
+     "ratio": 28.7,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Oleksandr Usyk",
+   "name": "Oleksandr Usyk",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Ukrainian boxer (born 1987)",
+     "source": "wikitop",
+     "topic": "world:Oleksandr Usyk",
+     "article": "Oleksandr_Usyk",
+     "project": null,
+     "rank": 10,
+     "views": 171394,
+     "ratio": 8.8,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Tyson Fury",
+   "name": "Tyson Fury",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "British boxer (born 1988)",
+     "source": "wikitop",
+     "topic": "world:Tyson Fury",
+     "article": "Tyson_Fury",
+     "project": null,
+     "rank": 5,
+     "views": 384550,
+     "ratio": 7.8,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Wrestlepalooza (2026)",
+   "name": "Wrestlepalooza (2026)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "WWE professional wrestling event",
+     "source": "wikitop",
+     "topic": "world:Wrestlepalooza (2026)",
+     "article": "Wrestlepalooza_(2026)",
+     "project": null,
+     "rank": 9,
+     "views": 206907,
+     "ratio": 33.1,
      "level": "hot",
      "world": true
     }
@@ -200,17 +305,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "snow globe town",
-     "traffic": 500,
-     "news": [
-      "Hallmark Turns a Brad Paisley Christmas Song Into a Holiday Romance Starring Kimberley Sustad"
-     ],
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -380,7 +474,24 @@
      "topic": "niche:Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "title": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece]]>",
-     "hours": 0,
+     "hours": 2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:National symbols should be approached with critical and creative engagement: T.M",
+   "name": "National symbols should be approached with critical and creative engagement: T.M",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:National symbols should be approached with critical and creative engagement: T.M",
+     "title": "National symbols should be approached with critical and creative engagement: T.M. Krishna",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/national-symbols-should-be-approached-with-critical-and-creative-engagement-tm-krishna/article71808621.ece]]>",
+     "hours": 2,
      "level": "rising"
     }
    ]
@@ -397,7 +508,7 @@
      "topic": "niche:No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
      "title": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha relinquishment",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Vijayawada/no-protocol-darshan-at-vijayawada-kanaka-durga-temple-during-bhavani-deeksha-relinquishment/article71808492.ece]]>",
-     "hours": 2,
+     "hours": 4,
      "level": "rising"
     }
    ]
