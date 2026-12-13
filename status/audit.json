@@ -1,28 +1,28 @@
 {
- "at": "2026-12-13T03:47:49Z",
+ "at": "2026-12-13T18:29:45Z",
  "state": "warn",
- "summary": "Everything runs; 11 warnings and 8 cleanup proposals to look at.",
- "score": 56,
+ "summary": "Everything runs; 10 warnings and 8 cleanup proposals to look at.",
+ "score": 60,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49063160234"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49146705506"
   },
   "wf.produce": {
    "health": "warn",
    "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49056967609"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49134874543"
   },
   "wf.render-check": {
    "health": "warn",
-   "note": "render-check.yml failed 21 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, r",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49056053601"
+   "note": "render-check.yml failed 22 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, r",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49067778196"
   },
   "wf.instagram": {
    "health": "warn",
    "note": "instagram.yml failed 7 times in 7 days (branches: main); last 2026-12-12T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/49001766",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49035768331"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49138402501"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -35,24 +35,24 @@
    "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48702148998"
   },
   "wf.watchdog": {
-   "health": "warn",
-   "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 ready, nothing posted. See the latest 'instagram' run in the Actions",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49062726691"
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49141928832"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49061277211"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49146502510"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49056089165"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49132180439"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49057654540"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49135661345"
   },
   "wf.schedule-public": {
    "health": "warn",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49063319566"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49147131244"
   },
   "mod.produce": {
    "health": "ok",
@@ -480,11 +480,11 @@
   },
   {
    "what": "render-check.yml",
-   "count": 21,
+   "count": 22,
    "window": "7d",
-   "last": "2026-12-12T03:01:40Z",
+   "last": "2026-12-13T02:23:07Z",
    "note": "branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, render/thumbs-covers",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48922679411"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49056053601"
   },
   {
    "what": "schedule-public.yml",
@@ -539,13 +539,6 @@
    "node": "wf.instagram"
   },
   {
-   "id": "meta.wd-problem.0",
-   "area": "meta",
-   "level": "warn",
-   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
-   "node": "wf.watchdog"
-  },
-  {
    "id": "rec.instagram.yml",
    "area": "recurring",
    "level": "warn",
@@ -563,7 +556,7 @@
    "id": "rec.render-check.yml",
    "area": "recurring",
    "level": "warn",
-   "text": "render-check.yml failed 21 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, render/thumbs-covers); last 2026-12-12T03:01Z https://github.com/ANANT0419/reelmaker/actions/runs/48922679411 (review builds: often a bad photo key or the Mac off)",
+   "text": "render-check.yml failed 22 times in 7 days (branches: render/batch1, render/editing-v2, render/mac-test, render/temples4, render/temples7, render/thumbs-covers); last 2026-12-13T02:23Z https://github.com/ANANT0419/reelmaker/actions/runs/49056053601 (review builds: often a bad photo key or the Mac off)",
    "node": "wf.render-check"
   },
   {
@@ -577,7 +570,7 @@
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "31 masters kept for reels not yet on every platform.",
+   "text": "27 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -597,29 +590,27 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 410,
-  "github_min": 1164,
-  "mac_min": 41,
+  "runs": 402,
+  "github_min": 1152,
+  "mac_min": 47,
   "by_workflow_min": {
-   "clock.yml": 1097,
-   "instagram.yml": 21,
-   "trends.yml": 17,
-   "produce.yml": 10,
-   "watchdog.yml": 7,
+   "clock.yml": 1096,
+   "trends.yml": 18,
+   "instagram.yml": 14,
+   "watchdog.yml": 8,
+   "produce.yml": 5,
+   "stats.yml": 5,
    "covers-set.yml": 4,
-   "stats.yml": 4,
-   "audit.yml": 1,
-   "schedule-public.yml": 1,
-   "render-check.yml": 1,
+   "audit.yml": 2,
    "traffic.yml": 1,
-   "ytcheck.yml": 0
+   "render-check.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
-  "youtube_uploads_24h": 5,
-  "instagram_posts_24h": 1,
+  "youtube_uploads_24h": 2,
+  "instagram_posts_24h": 0,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
-   "used": 2,
+   "used": 6,
    "total": 100
   }
  },
@@ -634,7 +625,7 @@
   ],
   [
    "2026-12-13",
-   388161
+   399888
   ]
  ]
 }
