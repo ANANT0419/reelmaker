@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Yi Xing's line of gnomons from Mongolia to Vietnam (8th c.) that measured the Earth
 id: "0063"
 slug: gaocheng-shadow
-status: draft   # research chat 2026-12-13
+status: ready   # research chat 2026-12-13
 special: true   # trend special (docs/16-trends.md): longest night / Dongzhi, Dec 21-22
 special_at: "2026-12-21T10:30:00Z"   # 16:00 IST Dec 21 (trend chat)
 upload_title: "This Chinese Tower Was Built to Measure Shadows"   # title test: statement
@@ -24,9 +24,16 @@ photos_wanted:
   guo: {q: "Guo Shoujing statue", need: "a statue or portrait of the astronomer Guo Shoujing (label it as a statue)"}
   bull: {q: "Inter gravissimas 1582", need: "the 1582 papal bull Inter gravissimas that introduced the Gregorian calendar (document photo)"}
   tangyuan: {q: "tangyuan Dongzhi", need: "a bowl of tangyuan (sweet glutinous rice balls), close, warm light"}
-  family: {q: "Dongzhi festival family tangyuan making", need: "people making or eating tangyuan together for Dongzhi"}
 
-photos: {}
+photos:
+  tower: "File:Dengfeng Observatory.jpg"
+  top: "File:1276 AD Yuan Dynasty Gaocheng Astronomical Observatory, Dengfeng, China 01.jpg"
+  ruler: "File:20250608 Gaocheng Observatory 02.jpg"
+  tower2: "File:20250608 Gaocheng Observatory 03.jpg"
+  guo: "File:Guo shoujing sculpture huitong temple beijing 2011 03 13.jpg"
+  bull: "File:Inter-grav.jpg"
+  tangyuan: "File:Transparent tangyuan (glutinous rice balls, 汤圆) - Flickr - GeorgeTan^4 - Thanks for your support.jpg"
+  bowl: "File:圓仔.jpg"
 
 claims:
   - {id: c1, status: fact, text: "The Gaocheng (Dengfeng) observatory in Henan was built in the early Yuan dynasty (1276 per Wikipedia; 1279 per NASA) by astronomer Guo Shoujing; it was designed to predict the time of the solstice.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/gaocheng.htm"]}
@@ -37,7 +44,7 @@ claims:
   - {id: c6, status: fact, text: "Dongzhi, the winter-solstice festival, is a time for families to eat together; tangyuan (glutinous rice balls) symbolize reunion.", sources: ["https://en.wikipedia.org/wiki/Dongzhi", "https://en.wikipedia.org/wiki/Tangyuan"]}
   - {id: c7, status: fact, text: "The observatory is part of the UNESCO World Heritage Site 'Historic Monuments of Dengfeng in The Centre of Heaven and Earth' (2010).", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://whc.unesco.org/en/list/1305"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Gaocheng observatory 34.4028 N, 113.1408 E; Beijing 39.9042 N, 116.4074 E.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://en.wikipedia.org/wiki/Beijing"]}
-checks: []   # researched 2026-12-13 (research chat). Read: Wikipedia (Gaocheng, Guo Shoujing, Dongzhi, Tangyuan), NASA Sun-Earth Day page. UNESCO WHC and Britannica blocked from the cloud. Build year said as 'the 1270s' (sources differ); ruler 'about thirty metres' (28-31 m).
+checks: []   # 2026-12-13 sheet checked frame by frame (research chat): tower + ruler in frame 1, map pins in time, statue and 1582 bull whole with tags, tangyuan close. Dropped an unclear "winter dinner" stand-in. researched 2026-12-13 (research chat). Read: Wikipedia (Gaocheng, Guo Shoujing, Dongzhi, Tangyuan), NASA Sun-Earth Day page. UNESCO WHC and Britannica blocked from the cloud. Build year said as 'the 1270s' (sources differ); ruler 'about thirty metres' (28-31 m).
 
 shots:
   - id: hook
@@ -66,24 +73,24 @@ shots:
     top: {kicker: "THE NOON SHADOW", head: "A 30-METRE RULER", color: emph}
     visuals:
       - {image: top, top: {kicker: "BETWEEN THE ROOMS", head: "A BAR", color: emph}}
-      - {at: RULER, image: ruler}
+      - {at: RULER, image: ruler, top: {kicker: "THE NOON SHADOW", head: "A 30-METRE RULER", color: emph}}
   - id: solstice
     say: "At the winter solstice, that shadow is at its longest, reaching almost the end of the ruler."
     claims: [c3]
     template: photo
-    image: ruler
+    image: tower
     top: {kicker: "WINTER SOLSTICE", head: "LONGEST SHADOW", color: pivot}
     hits: [{at: LONGEST, fx: boom}]
     visuals:
-      - {image: ruler, marks: [{x: 0.5, y: 0.3, label: "SOLSTICE SHADOW", at: END}]}   # x/y to set from the scout sheet
+      - {image: tower}
   - id: rehook
     say: "And measuring that shadow fixed the length of the year."
     claims: [c4]
     template: photo
-    image: tower
+    image: tower2
     top: {kicker: "FROM ONE SHADOW", head: "THE YEAR", color: pivot}
     visuals:
-      - {image: tower}
+      - {image: tower2}
   - id: year
     say: "Astronomer Guo Shoujing got three hundred sixty-five days, five hours and forty-nine minutes."
     claims: [c4]
@@ -91,7 +98,7 @@ shots:
     image: guo
     top: {kicker: "GUO SHOUJING · 1281", head: "365 D 5 H 49 M", color: subject}
     visuals:
-      - {image: guo, print: true, print_h: 800, tag: "A STATUE OF GUO SHOUJING"}
+      - {image: guo, print: true, print_h: 800, tag: "A STATUE OF GUO SHOUJING, BEIJING"}
   - id: europe
     say: "That's today's calendar year, about three hundred years before Europe adopted it."
     claims: [c4, c5]
@@ -99,7 +106,7 @@ shots:
     image: bull
     top: {kicker: "EUROPE · 1582", head: "300 YEARS LATER", color: emph}
     visuals:
-      - {image: bull, print: true, print_h: 800, tag: "THE 1582 PAPAL BULL THAT BROUGHT IN THE GREGORIAN CALENDAR"}
+      - {image: bull, print: true, print_h: 800, tag: "THE 1582 PAPAL BULL: THE GREGORIAN CALENDAR"}
   - id: dongzhi
     say: "In China the solstice is still a festival, Dongzhi, when families share sweet rice balls called tangyuan."
     claims: [c6]
@@ -107,14 +114,14 @@ shots:
     image: tangyuan
     top: {kicker: "DONGZHI", head: "TANGYUAN", color: sacred}
     visuals:
-      - {image: family}
-      - {at: SWEET, image: tangyuan}
+      - {image: tangyuan}
+      - {at: SWEET, image: bowl}
   - id: question
     say: "What does your family eat on the longest night? Tell me below."
     claims: [c6]
     template: end_question
-    image: tangyuan
+    image: bowl
     top: {kicker: "THE LONGEST NIGHT", head: "WHAT DO YOU EAT?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: tangyuan}
+      - {image: bowl}
