@@ -42,6 +42,11 @@ world_exclude_descriptions: [politician, political*, statesman, president, prime
 world_skip_queries: [weather, मौसम, mausam, rain, temperature, aqi, cricket score, live score, score, vs, result*,
   lottery, lotto, horoscope, rashifal, gold rate, gold price, petrol price, stock*, share price, sensex, nifty]
 
+# World mode: plain sports and celebrity pages (no history angle; trend chat rule). Skipped, not excluded by owner rules.
+world_skip_descriptions: [boxer, wrestler, wrestling event, mixed martial artist, footballer, association football,
+  cricketer, tennis player, basketball player, american football, baseball, golfer, racing driver, sports event,
+  fight card, reality television, television series episode, video game awards, influencer, youtuber]
+
 topics:
   - id: solstice
     name: Winter solstice and sun-aligned monuments

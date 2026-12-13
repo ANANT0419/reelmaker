@@ -196,7 +196,7 @@ def world_signals(source: str, cands: list[dict], today: date, cfg: dict | None 
     """Big non-niche pages that are spiking (checked one by one, at most WORLD_CHECKS). Pages whose description
     is political, military or criminal are dropped (owner rules)."""
     out = []
-    bad = (cfg or {}).get("world_exclude_descriptions", [])
+    bad = (cfg or {}).get("world_exclude_descriptions", []) + (cfg or {}).get("world_skip_descriptions", [])
     for a in cands[:WORLD_CHECKS]:
         sp = spike(a["article"], today, a.get("project") or "en.wikipedia")
         if sp and sp[1] >= WORLD_SPIKE:
