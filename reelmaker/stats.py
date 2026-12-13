@@ -15,7 +15,7 @@ Shorts-only numbers in Studio ("viewed vs swiped away", "shown in feed") are not
 import json
 import sys
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -104,6 +104,27 @@ def sources(tok: str, vid: str) -> dict:
     return {row[0]: row[1] for row in r.json().get("rows", [])}
 
 
+def channel_stats(tok: str) -> dict:
+    """The channel's own totals (what Studio shows), live: viewCount, subscriberCount, videoCount."""
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=30,
+                     headers={"Authorization": f"Bearer {tok}"}, params={"part": "statistics", "mine": "true"})
+    r.raise_for_status()
+    items = r.json().get("items", [])
+    st = items[0]["statistics"] if items else {}
+    return {k: int(st[k]) for k in ("viewCount", "subscriberCount", "videoCount") if k in st}
+
+
+def channel_days(tok: str, days: int = 14) -> list[list]:
+    """[[date, views], ...] channel views per day from Analytics (about 2 days behind)."""
+    start = (date.today() - timedelta(days=days)).isoformat()
+    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", timeout=60,
+                     headers={"Authorization": f"Bearer {tok}"},
+                     params={"ids": "channel==MINE", "startDate": start, "endDate": date.today().isoformat(),
+                             "metrics": "views", "dimensions": "day", "sort": "day"})
+    r.raise_for_status()
+    return r.json().get("rows", [])
+
+
 def main() -> int:
     env("YT_REFRESH_TOKEN")
     tok = yt_token()
@@ -129,6 +150,18 @@ def main() -> int:
         except (PermissionError, requests.HTTPError) as e:
             an_err = str(e)[:300]
             print("analytics failed:", an_err, "(is the YouTube Analytics API enabled in the Cloud project?)")
+    chan, chan_days = {}, []
+    if can_data:
+        try:
+            chan = channel_stats(tok)
+            print("channel:", chan)
+        except requests.HTTPError as e:
+            print("channel stats failed:", str(e)[:200])
+    if can_an and not an_err:
+        try:
+            chan_days = channel_days(tok)
+        except requests.HTTPError as e:
+            print("channel days failed:", str(e)[:200])
     by_country, chan_countries = {}, []
     if can_an and not an_err:
         try:
@@ -160,10 +193,11 @@ def main() -> int:
                                "has": {"video_stats": can_data, "analytics": can_an and not an_err},
                                "analytics_error": an_err, "note": "analytics lag about 2 days",
                                "countries": chan_countries,
+                               "channel": chan, "channel_days": chan_days,
                                "videos": rows}, indent=1) + "\n")
     hist = OUT.parent / "stats-history.jsonl"   # one compact line per run: views over time (reelmaker/titletest.py)
     with hist.open("a") as f:
-        f.write(json.dumps({"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        f.write(json.dumps({"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "channel": chan,
                             "v": {r["episode"]: r.get("viewCount") for r in rows if r.get("privacy") == "public"}}) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(rows)} videos, {len(live)} with live stats, {len(an)} with analytics")
     for r in rows:
