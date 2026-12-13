@@ -1,16 +1,10 @@
 {
- "at": "2026-12-13T13:23:42Z",
+ "at": "2026-12-13T14:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Anthony Joshua",
-  "world:Deontay Wilder",
-  "world:Eetha",
-  "world:Martin Bakole",
-  "world:Oleksandr Usyk",
-  "world:Tyson Fury",
-  "world:Wrestlepalooza (2026)"
+  "world:Eetha"
  ],
  "topics": [
   {
@@ -41,46 +35,6 @@
    ]
   },
   {
-   "topic": "world:Anthony Joshua",
-   "name": "Anthony Joshua",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "British boxer (born 1989)",
-     "source": "wikitop",
-     "topic": "world:Anthony Joshua",
-     "article": "Anthony_Joshua",
-     "project": null,
-     "rank": 4,
-     "views": 440358,
-     "ratio": 70.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Deontay Wilder",
-   "name": "Deontay Wilder",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "American boxer (born 1985)",
-     "source": "wikitop",
-     "topic": "world:Deontay Wilder",
-     "article": "Deontay_Wilder",
-     "project": null,
-     "rank": 8,
-     "views": 215453,
-     "ratio": 59.6,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
    "topic": "world:Eetha",
    "name": "Eetha",
    "state": "hot",
@@ -95,86 +49,6 @@
      "rank": 4,
      "views": 69100,
      "ratio": 9.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Martin Bakole",
-   "name": "Martin Bakole",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Congolese boxer (born 1993)",
-     "source": "wikitop",
-     "topic": "world:Martin Bakole",
-     "article": "Martin_Bakole",
-     "project": null,
-     "rank": 7,
-     "views": 231750,
-     "ratio": 222.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Oleksandr Usyk",
-   "name": "Oleksandr Usyk",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Ukrainian boxer (born 1987)",
-     "source": "wikitop",
-     "topic": "world:Oleksandr Usyk",
-     "article": "Oleksandr_Usyk",
-     "project": null,
-     "rank": 10,
-     "views": 171394,
-     "ratio": 33.1,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Tyson Fury",
-   "name": "Tyson Fury",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "British boxer (born 1988)",
-     "source": "wikitop",
-     "topic": "world:Tyson Fury",
-     "article": "Tyson_Fury",
-     "project": null,
-     "rank": 5,
-     "views": 384550,
-     "ratio": 26.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Wrestlepalooza (2026)",
-   "name": "Wrestlepalooza (2026)",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "WWE professional wrestling event",
-     "source": "wikitop",
-     "topic": "world:Wrestlepalooza (2026)",
-     "article": "Wrestlepalooza_(2026)",
-     "project": null,
-     "rank": 9,
-     "views": 206907,
-     "ratio": 33.1,
      "level": "hot",
      "world": true
     }
@@ -261,15 +135,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Child-led Christmas marketplace in Littlepreneurs Season 2 at T-Works",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/child-led-christmas-marketplace-in-littlepreneurs-season-2-at-t-works/article71810197.ece]]>",
-     "hours": -2,
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -470,6 +335,57 @@
    ]
   },
   {
+   "topic": "niche:Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura dis",
+   "name": "Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura dis",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura dis",
+     "title": "Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura district",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/over-27000-participants-take-part-in-vrukshathon-heritage-run-in-vijayapura-district/article71810751.ece]]>",
+     "hours": -5,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Painting competition for students held at Rock Cut Cave in Ranipet",
+   "name": "Painting competition for students held at Rock Cut Cave in Ranipet",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Painting competition for students held at Rock Cut Cave in Ranipet",
+     "title": "Painting competition for students held at Rock Cut Cave in Ranipet",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/painting-competition-for-students-held-at-rock-cut-cave-in-ranipet/article71810976.ece]]>",
+     "hours": -5,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Saras Mela to feature 250 stalls, competitions, cultural events",
+   "name": "Saras Mela to feature 250 stalls, competitions, cultural events",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Saras Mela to feature 250 stalls, competitions, cultural events",
+     "title": "Saras Mela to feature 250 stalls, competitions, cultural events",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/saras-mela-to-feature-250-stalls-competitions-cultural-events/article71810610.ece]]>",
+     "hours": -5,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
    "name": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
    "state": "watch",
@@ -481,26 +397,7 @@
      "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
      "title": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at Thekkampatti",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/temple-elephants-from-south-tamil-nadu-leave-for-48-day-rejuvenation-camp-at-thekkampatti/article71810421.ece]]>",
-     "hours": -2,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:crystal palace vs man city",
-   "name": "crystal palace vs man city",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:crystal palace vs man city",
-     "query": "crystal palace vs man city",
-     "traffic": 200,
-     "news": [
-      "WSL: Hemp out for Man City at Crystal Palace, Europe-chasing Man Utd face Brighton"
-     ],
+     "hours": -5,
      "level": "rising"
     }
    ]
