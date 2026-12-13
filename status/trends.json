@@ -1,10 +1,11 @@
 {
- "at": "2026-12-13T14:23:42Z",
+ "at": "2026-12-13T16:23:51Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha"
+  "world:Eetha",
+  "world:premier league table"
  ],
  "topics": [
   {
@@ -49,6 +50,26 @@
      "rank": 4,
      "views": 69100,
      "ratio": 9.2,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:premier league table",
+   "name": "premier league table",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "world:premier league table",
+     "query": "premier league table",
+     "traffic": 100000,
+     "news": [
+      "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw"
+     ],
      "level": "hot",
      "world": true
     }
@@ -135,6 +156,15 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Christmas carols resonate in four languages at Secunderabad YMCA",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/christmas-carols-resonate-in-four-languages-at-secunderabad-ymca/article71811115.ece]]>",
+     "hours": -4,
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -335,33 +365,50 @@
    ]
   },
   {
-   "topic": "niche:Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura dis",
-   "name": "Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura dis",
+   "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
+   "name": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura dis",
-     "title": "Over 27,000 participants take part in Vrukshathon Heritage Run in Vijayapura district",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/over-27000-participants-take-part-in-vrukshathon-heritage-run-in-vijayapura-district/article71810751.ece]]>",
+     "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
+     "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
      "hours": -5,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Painting competition for students held at Rock Cut Cave in Ranipet",
-   "name": "Painting competition for students held at Rock Cut Cave in Ranipet",
+   "topic": "niche:Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
+   "name": "Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Painting competition for students held at Rock Cut Cave in Ranipet",
-     "title": "Painting competition for students held at Rock Cut Cave in Ranipet",
+     "topic": "niche:Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
+     "title": "Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/mandali-buddha-prasad-releases-telugu-book-of-jiddu-krishnamurthys-speeches/article71811114.ece]]>",
+     "hours": -4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Painting competition for students held at rock-cut cave temple in Ranipet",
+   "name": "Painting competition for students held at rock-cut cave temple in Ranipet",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Painting competition for students held at rock-cut cave temple in Ranipet",
+     "title": "Painting competition for students held at rock-cut cave temple in Ranipet",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/painting-competition-for-students-held-at-rock-cut-cave-in-ranipet/article71810976.ece]]>",
      "hours": -5,
      "level": "rising"
@@ -369,35 +416,18 @@
    ]
   },
   {
-   "topic": "niche:Saras Mela to feature 250 stalls, competitions, cultural events",
-   "name": "Saras Mela to feature 250 stalls, competitions, cultural events",
+   "topic": "niche:‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
+   "name": "‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Saras Mela to feature 250 stalls, competitions, cultural events",
-     "title": "Saras Mela to feature 250 stalls, competitions, cultural events",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/saras-mela-to-feature-250-stalls-competitions-cultural-events/article71810610.ece]]>",
-     "hours": -5,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
-   "name": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
-     "title": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at Thekkampatti",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/temple-elephants-from-south-tamil-nadu-leave-for-48-day-rejuvenation-camp-at-thekkampatti/article71810421.ece]]>",
-     "hours": -5,
+     "topic": "niche:‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
+     "title": "‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/rathotsavam-draws-huge-crowds-at-tiruchanur-padmavati-temple/article71811029.ece]]>",
+     "hours": -4,
      "level": "rising"
     }
    ]
@@ -902,8 +932,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
