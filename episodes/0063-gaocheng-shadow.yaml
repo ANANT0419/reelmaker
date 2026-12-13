@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Yi Xing's line of gnomons from Mongolia to Vietnam (8th c.) that measured the Earth
 id: "0063"
 slug: gaocheng-shadow
-status: draft   # research chat 2026-12-13
+status: ready   # research chat 2026-12-13
 special: true   # trend special (docs/16-trends.md): longest night / Dongzhi, Dec 21-22
 special_at: "2026-12-21T10:30:00Z"   # 16:00 IST Dec 21 (trend chat)
 upload_title: "This Chinese Tower Was Built to Measure Shadows"   # title test: statement
@@ -44,7 +44,7 @@ claims:
   - {id: c6, status: fact, text: "Dongzhi, the winter-solstice festival, is a time for families to eat together; tangyuan (glutinous rice balls) symbolize reunion.", sources: ["https://en.wikipedia.org/wiki/Dongzhi", "https://en.wikipedia.org/wiki/Tangyuan"]}
   - {id: c7, status: fact, text: "The observatory is part of the UNESCO World Heritage Site 'Historic Monuments of Dengfeng in The Centre of Heaven and Earth' (2010).", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://whc.unesco.org/en/list/1305"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Gaocheng observatory 34.4028 N, 113.1408 E; Beijing 39.9042 N, 116.4074 E.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://en.wikipedia.org/wiki/Beijing"]}
-checks: []   # researched 2026-12-13 (research chat). Read: Wikipedia (Gaocheng, Guo Shoujing, Dongzhi, Tangyuan), NASA Sun-Earth Day page. UNESCO WHC and Britannica blocked from the cloud. Build year said as 'the 1270s' (sources differ); ruler 'about thirty metres' (28-31 m).
+checks: []   # 2026-12-13 sheet checked frame by frame (research chat): tower + ruler in frame 1, map pins in time, statue and 1582 bull whole with tags, tangyuan close. Dropped an unclear "winter dinner" stand-in. researched 2026-12-13 (research chat). Read: Wikipedia (Gaocheng, Guo Shoujing, Dongzhi, Tangyuan), NASA Sun-Earth Day page. UNESCO WHC and Britannica blocked from the cloud. Build year said as 'the 1270s' (sources differ); ruler 'about thirty metres' (28-31 m).
 
 shots:
   - id: hook
