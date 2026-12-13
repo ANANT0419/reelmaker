@@ -1,11 +1,10 @@
 {
- "at": "2026-12-13T16:23:51Z",
+ "at": "2026-12-13T17:23:43Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha",
-  "world:premier league table"
+  "world:Eetha"
  ],
  "topics": [
   {
@@ -50,26 +49,6 @@
      "rank": 4,
      "views": 69100,
      "ratio": 9.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:premier league table",
-   "name": "premier league table",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "world:premier league table",
-     "query": "premier league table",
-     "traffic": 100000,
-     "news": [
-      "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw"
-     ],
      "level": "hot",
      "world": true
     }
@@ -158,12 +137,23 @@
      "level": "watch"
     },
     {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "parma vs fiorentina",
+     "traffic": 200,
+     "news": [
+      "Parma vs Fiorentina: Where to watch on TV and live stream, channel, kick-off time and line-ups"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "news",
      "feed": "thehindu-national",
      "topic": "christmas-history",
      "title": "Christmas carols resonate in four languages at Secunderabad YMCA",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/christmas-carols-resonate-in-four-languages-at-secunderabad-ymca/article71811115.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     },
     {
@@ -376,7 +366,7 @@
      "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
-     "hours": -5,
+     "hours": -4,
      "level": "rising"
     }
    ]
@@ -393,7 +383,24 @@
      "topic": "niche:Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
      "title": "Mandali Buddha Prasad releases Telugu book of Jiddu Krishnamurti’s speeches",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/mandali-buddha-prasad-releases-telugu-book-of-jiddu-krishnamurthys-speeches/article71811114.ece]]>",
-     "hours": -4,
+     "hours": -3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Over 500 candidates secure employment at Samagra Shiksha job mela",
+   "name": "Over 500 candidates secure employment at Samagra Shiksha job mela",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Over 500 candidates secure employment at Samagra Shiksha job mela",
+     "title": "Over 500 candidates secure employment at Samagra Shiksha job mela",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/over-500-candidates-secure-employment-at-samagra-shiksha-job-mela/article71811030.ece]]>",
+     "hours": -5,
      "level": "rising"
     }
    ]
@@ -410,7 +417,7 @@
      "topic": "niche:Painting competition for students held at rock-cut cave temple in Ranipet",
      "title": "Painting competition for students held at rock-cut cave temple in Ranipet",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/painting-competition-for-students-held-at-rock-cut-cave-in-ranipet/article71810976.ece]]>",
-     "hours": -5,
+     "hours": -4,
      "level": "rising"
     }
    ]
@@ -427,7 +434,7 @@
      "topic": "niche:‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
      "title": "‘Rathotsavam’ draws huge crowds at Tiruchanur Padmavati temple",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/rathotsavam-draws-huge-crowds-at-tiruchanur-padmavati-temple/article71811029.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -932,6 +939,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
