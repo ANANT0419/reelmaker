@@ -1,3 +1,4 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# trend special: longest night (research chat). Scouting first.
+0062-yalda-night
+0063-gaocheng-shadow
