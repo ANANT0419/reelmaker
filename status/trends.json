@@ -1,10 +1,9 @@
 {
- "at": "2026-12-13T06:23:42Z",
+ "at": "2026-12-13T07:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Anthony Joshua",
   "world:Deontay Wilder",
   "world:Eetha",
@@ -37,38 +36,6 @@
      "rank": 3,
      "views": 76000,
      "day": "2026-12-12",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 4,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி முதல் வேகம் எடுக்கும் 4 ராசிகள் இனி தொட்டதெல்லாம் பொன்னாகும்!🔥💰#shorts #astrology #yt",
-     "url": "https://youtube.com/shorts/PNMZomLc7nw",
-     "channel": "Murugan Dharisanam",
-     "views": 146065,
-     "hours": 23,
-     "views_per_hour": 6311,
      "level": "hot"
     }
    ]
@@ -296,17 +263,6 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "adam driver",
-     "traffic": 1000,
-     "news": [
-      "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
@@ -495,7 +451,7 @@
      "topic": "niche:Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "title": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece]]>",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -512,24 +468,26 @@
      "topic": "niche:National symbols should be approached with critical and creative engagement: T.M",
      "title": "National symbols should be approached with critical and creative engagement: T.M. Krishna",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/national-symbols-should-be-approached-with-critical-and-creative-engagement-tm-krishna/article71808621.ece]]>",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
-   "name": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
+   "topic": "niche:arvind krishna",
+   "name": "arvind krishna",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
-     "title": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha relinquishment",
-     "url": "<![CDATA[https://www.thehindu.com/news/cities/Vijayawada/no-protocol-darshan-at-vijayawada-kanaka-durga-temple-during-bhavani-deeksha-relinquishment/article71808492.ece]]>",
-     "hours": 7,
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:arvind krishna",
+     "query": "arvind krishna",
+     "traffic": 200,
+     "news": [
+      "Vance tells Fortune 100 CEOs that Trump &apos;won the argument&apos; on immigration"
+     ],
      "level": "rising"
     }
    ]
@@ -677,6 +635,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 4,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
@@ -999,8 +978,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
