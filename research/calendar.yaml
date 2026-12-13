@@ -25,9 +25,9 @@ entries:
   - {id: solstice, name: "Winter solstice", date: 2026-12-21, post_on: 2026-12-19, kind: astronomy, region: world,
      wiki: Winter_solstice, peak_last_year: 72271, status: done, angle: "sun-aligned monuments batch 0046-0049"}
   - {id: yalda, name: "Yalda Night (Iran)", date: 2026-12-21, post_on: 2026-12-21, kind: festival, region: Iran/world,
-     wiki: Yalda_Night, peak_last_year: 28159, angle: "Persian longest-night poetry night; ties to our solstice batch", date_note: "evening of Dec 21 (remitly)", status: yes}
+     wiki: Yalda_Night, peak_last_year: 28159, angle: "Persian longest-night poetry night; ties to our solstice batch", date_note: "evening of Dec 21 (remitly)", status: done}
   - {id: dongzhi, name: "Dongzhi (Chinese winter solstice festival)", date: 2026-12-22, post_on: 2026-12-21, kind: festival, region: China/world,
-     wiki: Dongzhi_Festival, peak_last_year: 20819, angle: "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)", date_note: "Dec 22 China time (solstice 20:50 UTC Dec 21)", status: yes}
+     wiki: Dongzhi_Festival, peak_last_year: 20819, angle: "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)", date_note: "Dec 22 China time (solstice 20:50 UTC Dec 21)", status: done}
   - {id: earthrise, name: "Apollo 8 'Earthrise' photo (Dec 24, 1968)", date: 2026-12-24, post_on: 2026-12-24, kind: anniversary, region: world,
      wiki: Earthrise, peak_last_year: 1407, angle: "the photo taken by accident on the fourth orbit", status: idea}
   - {id: arudra, name: "Arudra Darshan (Chidambaram)", date: 2026-12-24, post_on: 2026-12-23, kind: festival, region: India,
