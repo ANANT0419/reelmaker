@@ -1,40 +1,52 @@
 {
- "at": "2026-12-12T18:57:15Z",
+ "at": "2026-12-13T03:47:51Z",
  "window": {
-  "startDate": "2026-11-14",
-  "endDate": "2026-12-12"
+  "startDate": "2026-11-15",
+  "endDate": "2026-12-13"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 10638,
-   "estimatedMinutesWatched": 1758
-  },
-  {
-   "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "creatorContentType": "shorts",
-   "views": 165,
-   "estimatedMinutesWatched": 25
+   "views": 18048,
+   "estimatedMinutesWatched": 2924
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 155,
-   "estimatedMinutesWatched": 23
+   "views": 337,
+   "estimatedMinutesWatched": 42
   },
   {
-   "insightTrafficSourceType": "YT_CHANNEL",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 24,
-   "estimatedMinutesWatched": 3
+   "views": 282,
+   "estimatedMinutesWatched": 42
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "creatorContentType": "shorts",
+   "views": 56,
+   "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "videoOnDemand",
+   "views": 56,
+   "estimatedMinutesWatched": 42
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "shorts",
+   "views": 49,
+   "estimatedMinutesWatched": 9
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "videoOnDemand",
    "views": 18,
-   "estimatedMinutesWatched": 21
+   "estimatedMinutesWatched": 12
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -43,28 +55,16 @@
    "estimatedMinutesWatched": 3
   },
   {
-   "insightTrafficSourceType": "YT_CHANNEL",
+   "insightTrafficSourceType": "RELATED_VIDEO",
    "creatorContentType": "videoOnDemand",
-   "views": 10,
+   "views": 7,
    "estimatedMinutesWatched": 4
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 5,
-   "estimatedMinutesWatched": 0
-  },
-  {
-   "insightTrafficSourceType": "RELATED_VIDEO",
-   "creatorContentType": "videoOnDemand",
-   "views": 4,
-   "estimatedMinutesWatched": 3
-  },
-  {
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "creatorContentType": "shorts",
-   "views": 3,
-   "estimatedMinutesWatched": 0
+   "views": 7,
+   "estimatedMinutesWatched": 1
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
@@ -77,35 +77,9 @@
    "creatorContentType": "shorts",
    "views": 1,
    "estimatedMinutesWatched": 0
-  },
-  {
-   "insightTrafficSourceType": "EXT_URL",
-   "creatorContentType": "shorts",
-   "views": 1,
-   "estimatedMinutesWatched": 0
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-14",
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 0
-  },
-  {
-   "day": "2026-11-14",
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 3
-  },
-  {
-   "day": "2026-11-14",
-   "insightTrafficSourceType": "EXT_URL",
-   "views": 1
-  },
-  {
-   "day": "2026-11-14",
-   "insightTrafficSourceType": "PLAYLIST",
-   "views": 1
-  },
   {
    "day": "2026-11-15",
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -265,6 +239,51 @@
    "day": "2026-12-09",
    "insightTrafficSourceType": "SHORTS",
    "views": 10638
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 94
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 33
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 182
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 3
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 117
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 2
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 7410
   }
  ],
  "search_terms": [
@@ -277,12 +296,40 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "hampi temple",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "japan hot springs",
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "aditi chavan",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "egypt pyramids",
+   "views": 3
+  },
+  {
    "insightTrafficSourceDetail": "mammoth sound",
    "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "thai king",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "ajanta caves in india",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "borobudur temple",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "hampi",
+   "views": 2
   },
   {
    "insightTrafficSourceDetail": "jawai leopard safari",
@@ -293,7 +340,15 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "onsen",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "onsen japan",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "panchayat mla scene",
    "views": 2
   },
   {
@@ -301,11 +356,23 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "pyramids of egypt",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "rimworld",
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "roblox zomboid",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "scp 745",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "thailand king",
    "views": 2
   },
   {
@@ -317,56 +384,8 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "1954 godzilla",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "army vs police fight",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "badmas",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "borobudur temple",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "borsalino one piece",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "cats istanbul",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "dimapur town",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "ellora kailash temple",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "en croissant",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "exploding zits",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "fax machine",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "food",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "govee uplighter floor lamp",
-   "views": 1
+   "insightTrafficSourceDetail": "you just won 10000 dollars prank",
+   "views": 2
   }
  ]
 }
