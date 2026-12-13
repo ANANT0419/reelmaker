@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T06:15:59Z",
+ "at": "2026-12-13T11:06:10Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 32779,
   "subscriberCount": 131,
-  "videoCount": 44
+  "videoCount": 45
  },
  "channel_days": [
   [
@@ -261,7 +261,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1278,
+   "viewCount": 1288,
    "likeCount": 27,
    "commentCount": 0,
    "sources": {
@@ -511,8 +511,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 837,
-   "likeCount": 24,
+   "viewCount": 869,
+   "likeCount": 23,
    "commentCount": 0,
    "sources": {}
   },
@@ -813,7 +813,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1025,
+   "viewCount": 1029,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -862,7 +862,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 997,
+   "viewCount": 998,
    "likeCount": 25,
    "commentCount": 0,
    "sources": {
@@ -903,7 +903,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 644,
+   "viewCount": 648,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {}
@@ -953,8 +953,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2262,
-   "likeCount": 66,
+   "viewCount": 2272,
+   "likeCount": 68,
    "commentCount": 0,
    "sources": {}
   },
@@ -994,8 +994,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 330,
-   "likeCount": 6,
+   "viewCount": 429,
+   "likeCount": 8,
    "commentCount": 0,
    "sources": {}
   },
@@ -1047,8 +1047,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1599,
-   "likeCount": 37,
+   "viewCount": 1637,
+   "likeCount": 43,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1073,13 +1073,14 @@
    "video": "4rrV7xLDLuU",
    "url": "https://youtube.com/shorts/4rrV7xLDLuU",
    "title": "This Plain Once Had Over 10,000 Temples #Shorts",
-   "published": "2026-12-10T05:10:21Z",
-   "privacy": "private",
-   "publish_at": "2026-12-13T07:30:00Z",
+   "published": "2026-12-13T07:30:12Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 191,
+   "likeCount": 4,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0036",
@@ -1090,7 +1091,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 318,
+   "viewCount": 331,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
@@ -1117,8 +1118,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 481,
-   "likeCount": 12,
+   "viewCount": 484,
+   "likeCount": 14,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1154,8 +1155,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 594,
-   "likeCount": 25,
+   "viewCount": 622,
+   "likeCount": 27,
    "commentCount": 0,
    "sources": {}
   },
@@ -1168,7 +1169,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1186,
+   "viewCount": 1188,
    "likeCount": 13,
    "commentCount": 1,
    "sources": {
@@ -1222,8 +1223,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2193,
-   "likeCount": 55,
+   "viewCount": 2209,
+   "likeCount": 57,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1457,9 +1458,9 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 1,
-   "likeCount": 0,
-   "commentCount": 0,
+   "viewCount": 12,
+   "likeCount": 2,
+   "commentCount": 1,
    "sources": {}
   },
   {
@@ -1510,7 +1511,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 391,
+   "viewCount": 396,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
