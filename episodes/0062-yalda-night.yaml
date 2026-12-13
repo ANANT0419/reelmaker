@@ -38,6 +38,7 @@ photos:
   hafez: "File:Manuscrits de la Bibliothèque nationale et universitaire de Strasbourg. Manuscrits persans. Divan de Hafiz - btv1b10224689t (060 of 175).jpg"
   hafez2: "File:Manuscrits de la Bibliothèque nationale et universitaire de Strasbourg. Manuscrits persans. Divan de Hafiz - btv1b10224689t (159 of 175).jpg"
   hands: "unsplash:EtRhJD54BQY"
+  family: "unsplash:6OmQvl4PefE"
 
 claims:
   - {id: c1, status: fact, text: "Yalda (Chella) Night is celebrated on the winter solstice, the longest night of the year (around 21 December); families gather to eat and read poetry, especially Hafez, until well after midnight.", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://ich.unesco.org/en/RL/yalda-chella-01877", "https://en.icro.ir/Customs/Yalda"]}
@@ -66,7 +67,7 @@ shots:
     image: family
     top: {kicker: "THE LONGEST NIGHT", head: "YALDA", color: sacred}
     visuals:
-      - {image: family}
+      - {image: family, tag: "ILLUSTRATIVE"}
       - {at: FRUIT, image: fruits, top: {kicker: "FRUIT AND", head: "POETRY", color: sacred}}
   - id: why
     say: "In old Persian belief, the darkest night was unlucky. So you stayed together, and stayed awake, to keep evil away."

@@ -24,7 +24,6 @@ photos_wanted:
   guo: {q: "Guo Shoujing statue", need: "a statue or portrait of the astronomer Guo Shoujing (label it as a statue)"}
   bull: {q: "Inter gravissimas 1582", need: "the 1582 papal bull Inter gravissimas that introduced the Gregorian calendar (document photo)"}
   tangyuan: {q: "tangyuan Dongzhi", need: "a bowl of tangyuan (sweet glutinous rice balls), close, warm light"}
-  family: {q: "Dongzhi festival family tangyuan making", need: "people making or eating tangyuan together for Dongzhi"}
 
 photos:
   tower: "File:Dengfeng Observatory.jpg"
@@ -35,7 +34,6 @@ photos:
   bull: "File:Inter-grav.jpg"
   tangyuan: "File:Transparent tangyuan (glutinous rice balls, 汤圆) - Flickr - GeorgeTan^4 - Thanks for your support.jpg"
   bowl: "File:圓仔.jpg"
-  family: "File:Chinese winter dinner at home.jpg"
 
 claims:
   - {id: c1, status: fact, text: "The Gaocheng (Dengfeng) observatory in Henan was built in the early Yuan dynasty (1276 per Wikipedia; 1279 per NASA) by astronomer Guo Shoujing; it was designed to predict the time of the solstice.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/gaocheng.htm"]}
@@ -75,7 +73,7 @@ shots:
     top: {kicker: "THE NOON SHADOW", head: "A 30-METRE RULER", color: emph}
     visuals:
       - {image: top, top: {kicker: "BETWEEN THE ROOMS", head: "A BAR", color: emph}}
-      - {at: RULER, image: ruler}
+      - {at: RULER, image: ruler, top: {kicker: "THE NOON SHADOW", head: "A 30-METRE RULER", color: emph}}
   - id: solstice
     say: "At the winter solstice, that shadow is at its longest, reaching almost the end of the ruler."
     claims: [c3]
@@ -116,8 +114,8 @@ shots:
     image: tangyuan
     top: {kicker: "DONGZHI", head: "TANGYUAN", color: sacred}
     visuals:
-      - {image: family, tag: "ILLUSTRATIVE · A WINTER FAMILY DINNER"}
-      - {at: SWEET, image: tangyuan}
+      - {image: tangyuan}
+      - {at: SWEET, image: bowl}
   - id: question
     say: "What does your family eat on the longest night? Tell me below."
     claims: [c6]
