@@ -1,9 +1,7 @@
 {
- "at": "2026-12-13T03:23:41Z",
+ "at": "2026-12-13T05:23:44Z",
  "fire": [
-  "dongzhi",
-  "niche:Ramayana (2026 film)",
-  "yalda"
+  "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "world:Anthony Joshua",
@@ -15,27 +13,6 @@
   "world:Wrestlepalooza (2026)"
  ],
  "topics": [
-  {
-   "topic": "dongzhi",
-   "name": "Dongzhi (Chinese winter solstice festival)",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "dongzhi",
-     "name": "Dongzhi (Chinese winter solstice festival)",
-     "date": "2026-12-22",
-     "post_on": "2026-12-21",
-     "days_left": 8,
-     "peak_last_year": 20819,
-     "kind": "festival",
-     "angle": "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)",
-     "status": true,
-     "level": "planned"
-    }
-   ]
-  },
   {
    "topic": "niche:Ramayana (2026 film)",
    "name": "Ramayana (2026 film)",
@@ -60,27 +37,6 @@
      "views": 76000,
      "day": "2026-12-12",
      "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "yalda",
-   "name": "Yalda Night (Iran)",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "yalda",
-     "name": "Yalda Night (Iran)",
-     "date": "2026-12-21",
-     "post_on": "2026-12-21",
-     "days_left": 8,
-     "peak_last_year": 28159,
-     "kind": "festival",
-     "angle": "Persian longest-night poetry night; ties to our solstice batch",
-     "status": true,
-     "level": "planned"
     }
    ]
   },
@@ -118,7 +74,7 @@
      "project": null,
      "rank": 8,
      "views": 215453,
-     "ratio": 9.1,
+     "ratio": 59.6,
      "level": "hot",
      "world": true
     }
@@ -138,7 +94,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 69100,
-     "ratio": 8.5,
+     "ratio": 9.2,
      "level": "hot",
      "world": true
     }
@@ -158,7 +114,7 @@
      "project": null,
      "rank": 7,
      "views": 231750,
-     "ratio": 28.7,
+     "ratio": 222.2,
      "level": "hot",
      "world": true
     }
@@ -178,7 +134,7 @@
      "project": null,
      "rank": 10,
      "views": 171394,
-     "ratio": 8.8,
+     "ratio": 33.1,
      "level": "hot",
      "world": true
     }
@@ -198,7 +154,7 @@
      "project": null,
      "rank": 5,
      "views": 384550,
-     "ratio": 7.8,
+     "ratio": 26.5,
      "level": "hot",
      "world": true
     }
@@ -307,6 +263,28 @@
      "level": "watch"
     },
     {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "adam driver",
+     "traffic": 1000,
+     "news": [
+      "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "mikey day",
+     "traffic": 200,
+     "news": [
+      "Dress Pants (Mikey Day) and LEGOs (Marcello Hernández) seen during the Dec. 5 &quot;Weekend Update&quot; broadcast alongside co-anchors Colin Jost and Michael Che."
+     ],
+     "level": "rising"
+    },
+    {
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
@@ -333,6 +311,27 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "dongzhi",
+   "name": "Dongzhi (Chinese winter solstice festival)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "dongzhi",
+     "name": "Dongzhi (Chinese winter solstice festival)",
+     "date": "2026-12-22",
+     "post_on": "2026-12-21",
+     "days_left": 8,
+     "peak_last_year": 20819,
+     "kind": "festival",
+     "angle": "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)",
+     "status": "done",
+     "level": "watch"
     }
    ]
   },
@@ -474,7 +473,7 @@
      "topic": "niche:Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "title": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece]]>",
-     "hours": 2,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -491,7 +490,7 @@
      "topic": "niche:National symbols should be approached with critical and creative engagement: T.M",
      "title": "National symbols should be approached with critical and creative engagement: T.M. Krishna",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/national-symbols-should-be-approached-with-critical-and-creative-engagement-tm-krishna/article71808621.ece]]>",
-     "hours": 2,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -508,7 +507,7 @@
      "topic": "niche:No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
      "title": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha relinquishment",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Vijayawada/no-protocol-darshan-at-vijayawada-kanaka-durga-temple-during-bhavani-deeksha-relinquishment/article71808492.ece]]>",
-     "hours": 4,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -636,15 +635,6 @@
      "angle": "sun-aligned monuments batch 0046-0049",
      "status": "done",
      "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 2863,
-     "median30": 1347,
-     "ratio": 2.1,
-     "level": "rising"
     }
    ]
   },
@@ -749,6 +739,27 @@
      "kind": "anniversary",
      "angle": "12 seconds, shorter than a Boeing 747's wingspan; or older flying myths (Pushpaka vimana, labelled legend)",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "yalda",
+   "name": "Yalda Night (Iran)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "yalda",
+     "name": "Yalda Night (Iran)",
+     "date": "2026-12-21",
+     "post_on": "2026-12-21",
+     "days_left": 8,
+     "peak_last_year": 28159,
+     "kind": "festival",
+     "angle": "Persian longest-night poetry night; ties to our solstice batch",
+     "status": "done",
      "level": "watch"
     }
    ]
