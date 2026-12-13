@@ -1,12 +1,11 @@
 {
- "at": "2026-12-13T00:23:40Z",
+ "at": "2026-12-13T01:23:40Z",
  "fire": [
   "dongzhi",
   "niche:Ramayana (2026 film)",
   "yalda"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:The Game Awards 2026"
  ],
@@ -77,38 +76,6 @@
      "angle": "Persian longest-night poetry night; ties to our solstice batch",
      "status": "stored",
      "level": "planned"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 4,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி முதல் வேகம் எடுக்கும் 4 ராசிகள் இனி தொட்டதெல்லாம் பொன்னாகும்!🔥💰#shorts #astrology #yt",
-     "url": "https://youtube.com/shorts/PNMZomLc7nw",
-     "channel": "Murugan Dharisanam",
-     "views": 139172,
-     "hours": 17,
-     "views_per_hour": 8119,
-     "level": "hot"
     }
    ]
   },
@@ -233,6 +200,17 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "snow globe town",
+     "traffic": 500,
+     "news": [
+      "Hallmark Turns a Brad Paisley Christmas Song Into a Holiday Romance Starring Kimberley Sustad"
+     ],
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -402,7 +380,7 @@
      "topic": "niche:Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "title": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece]]>",
-     "hours": -1,
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -419,7 +397,7 @@
      "topic": "niche:No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha rel",
      "title": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha relinquishment",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Vijayawada/no-protocol-darshan-at-vijayawada-kanaka-durga-temple-during-bhavani-deeksha-relinquishment/article71808492.ece]]>",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     }
    ]
@@ -576,6 +554,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 4,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
