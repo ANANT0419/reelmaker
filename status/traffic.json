@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T03:47:51Z",
+ "at": "2026-12-13T18:29:13Z",
  "window": {
   "startDate": "2026-11-15",
   "endDate": "2026-12-13"
@@ -9,26 +9,20 @@
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 18048,
-   "estimatedMinutesWatched": 2924
+   "views": 17957,
+   "estimatedMinutesWatched": 2918
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 337,
-   "estimatedMinutesWatched": 42
+   "views": 342,
+   "estimatedMinutesWatched": 44
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 282,
-   "estimatedMinutesWatched": 42
-  },
-  {
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "creatorContentType": "shorts",
-   "views": 56,
-   "estimatedMinutesWatched": 8
+   "views": 276,
+   "estimatedMinutesWatched": 40
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -37,10 +31,16 @@
    "estimatedMinutesWatched": 42
   },
   {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "creatorContentType": "shorts",
+   "views": 53,
+   "estimatedMinutesWatched": 7
+  },
+  {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 49,
-   "estimatedMinutesWatched": 9
+   "views": 47,
+   "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -208,17 +208,17 @@
   {
    "day": "2026-12-09",
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 11
+   "views": 8
   },
   {
    "day": "2026-12-09",
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 28
+   "views": 26
   },
   {
    "day": "2026-12-09",
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 155
+   "views": 160
   },
   {
    "day": "2026-12-09",
@@ -228,7 +228,7 @@
   {
    "day": "2026-12-09",
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 165
+   "views": 159
   },
   {
    "day": "2026-12-09",
@@ -238,7 +238,7 @@
   {
    "day": "2026-12-09",
    "insightTrafficSourceType": "SHORTS",
-   "views": 10638
+   "views": 10547
   },
   {
    "day": "2026-12-10",
@@ -324,6 +324,10 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "amsterdam for kids",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "borobudur temple",
    "views": 2
   },
@@ -341,10 +345,6 @@
   },
   {
    "insightTrafficSourceDetail": "onsen",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "onsen japan",
    "views": 2
   },
   {
@@ -376,15 +376,15 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "thanjavur brihadeshwara temple history",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "the dodo",
    "views": 2
   },
   {
    "insightTrafficSourceDetail": "the frogs",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "you just won 10000 dollars prank",
    "views": 2
   }
  ]
