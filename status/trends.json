@@ -1,9 +1,10 @@
 {
- "at": "2026-12-13T07:23:50Z",
+ "at": "2026-12-13T12:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Anthony Joshua",
   "world:Deontay Wilder",
   "world:Eetha",
@@ -36,6 +37,49 @@
      "rank": 3,
      "views": 76000,
      "day": "2026-12-12",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 4,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி முதல் வேகம் எடுக்கும் 4 ராசிகள் இனி தொட்டதெல்லாம் பொன்னாகும்!🔥💰#shorts #astrology #yt",
+     "url": "https://youtube.com/shorts/PNMZomLc7nw",
+     "channel": "Murugan Dharisanam",
+     "views": 151887,
+     "hours": 29,
+     "views_per_hour": 5212,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
+     "url": "https://youtube.com/shorts/wnol0xmR7S8",
+     "channel": "Murugan Dharisanam",
+     "views": 48860,
+     "hours": 6,
+     "views_per_hour": 7551,
      "level": "hot"
     }
    ]
@@ -263,10 +307,40 @@
      "level": "watch"
     },
     {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Child-led Christmas marketplace in Littlepreneurs Season 2 at T-Works",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/child-led-christmas-marketplace-in-littlepreneurs-season-2-at-t-works/article71810197.ece]]>",
+     "hours": -3,
+     "level": "rising"
+    },
+    {
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
      "item": "Last Christmas (Remastered)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Joy",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
      "level": "rising"
     },
     {
@@ -440,53 +514,36 @@
    ]
   },
   {
-   "topic": "niche:Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
-   "name": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
+   "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
+   "name": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
-     "title": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
-     "url": "<![CDATA[https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece]]>",
-     "hours": 6,
+     "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
+     "title": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at Thekkampatti",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/temple-elephants-from-south-tamil-nadu-leave-for-48-day-rejuvenation-camp-at-thekkampatti/article71810421.ece]]>",
+     "hours": -3,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:National symbols should be approached with critical and creative engagement: T.M",
-   "name": "National symbols should be approached with critical and creative engagement: T.M",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:National symbols should be approached with critical and creative engagement: T.M",
-     "title": "National symbols should be approached with critical and creative engagement: T.M. Krishna",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/national-symbols-should-be-approached-with-critical-and-creative-engagement-tm-krishna/article71808621.ece]]>",
-     "hours": 6,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:arvind krishna",
-   "name": "arvind krishna",
+   "topic": "niche:man utd vs brighton",
+   "name": "man utd vs brighton",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
      "geo": "IN",
-     "topic": "niche:arvind krishna",
-     "query": "arvind krishna",
+     "topic": "niche:man utd vs brighton",
+     "query": "man utd vs brighton",
      "traffic": 200,
      "news": [
-      "Vance tells Fortune 100 CEOs that Trump &apos;won the argument&apos; on immigration"
+      "WSL: Hemp out for Man City at Crystal Palace, Europe-chasing Man Utd face Brighton"
      ],
      "level": "rising"
     }
@@ -640,27 +697,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 4,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    }
-   ]
-  },
-  {
    "topic": "vivekananda",
    "name": "Swami Vivekananda's birthday (National Youth Day)",
    "state": "watch",
@@ -750,67 +786,47 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-12T12:23:42Z",
+   "fetched": "2026-12-13T12:23:42Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "December Magic",
      "by": "Peaceful Reveries",
-     "n": 200
-    },
-    {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 54
+     "n": 138
     },
     {
      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
      "by": "Don Toliver",
-     "n": 39
+     "n": 50
+    },
+    {
+     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
+     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 44
     },
     {
      "name": "Love is Blind (feat. Jung Kook of BTS)",
      "by": "CODE KUNST, Jung Kook",
-     "n": 34
-    },
-    {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
      "n": 32
-    },
-    {
-     "name": "Timeless (Instrumental) [feat. Playboi Carti]",
-     "by": "The Weeknd",
-     "n": 32
-    },
-    {
-     "name": "Snowman",
-     "by": "Sia",
-     "n": 31
-    },
-    {
-     "name": "Dilruba Dilnasheen",
-     "by": "Rito Riba, Siddhant kaushal",
-     "n": 29
-    },
-    {
-     "name": "Saxophone Getting Louder",
-     "by": "NDIOUGA KÉBÉ RECORDS",
-     "n": 29
-    },
-    {
-     "name": "Aeroplane (From \"Think Indie\")",
-     "by": "Paal Dabba",
-     "n": 28
     },
     {
      "name": "The End Of The World (From “Avengers: Doomsday”)",
      "by": "SIENNA SPIRO",
-     "n": 27
+     "n": 29
     },
     {
-     "name": "I Know What You Want x Madison Calley",
-     "by": "madisoncalley",
+     "name": "Hot Cocoa Swing",
+     "by": "Peaceful Reveries",
+     "n": 28
+    },
+    {
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
+     "n": 26
+    },
+    {
+     "name": "Timeless (Instrumental) [feat. Playboi Carti]",
+     "by": "The Weeknd",
      "n": 26
     },
     {
@@ -819,19 +835,39 @@
      "n": 25
     },
     {
-     "name": "Twinkling Lights (Reimagined)",
-     "by": "Auni",
+     "name": "Christmas Joy",
+     "by": "Vladimir Takinov",
      "n": 25
     },
     {
-     "name": "Outro",
-     "by": "M83",
+     "name": "Dilruba Dilnasheen",
+     "by": "Rito Riba, Siddhant kaushal",
      "n": 25
+    },
+    {
+     "name": "My Moon My Man",
+     "by": "Abachia",
+     "n": 24
+    },
+    {
+     "name": "Saxophone Getting Louder",
+     "by": "NDIOUGA KÉBÉ RECORDS",
+     "n": 24
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "by": "Mariah Carey",
+     "n": 24
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 24
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-12T12:23:42Z",
+   "fetched": "2026-12-13T12:23:42Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -849,7 +885,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-12T12:23:42Z",
+   "fetched": "2026-12-13T12:23:42Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -861,7 +897,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-12T12:23:42Z",
+   "fetched": "2026-12-13T12:23:42Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -907,7 +943,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-12T12:23:42Z",
+   "fetched": "2026-12-13T12:23:42Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -952,7 +988,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-12T12:23:42Z",
+   "fetched": "2026-12-13T12:23:42Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
@@ -974,10 +1010,26 @@
      "metricool",
      "virlo"
     ]
+   },
+   {
+    "name": "my moon my man",
+    "sources": [
+     "metricool",
+     "virlo"
+    ]
+   },
+   {
+    "name": "all i want for christmas is you",
+    "sources": [
+     "buffer",
+     "virlo"
+    ]
    }
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
