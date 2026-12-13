@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Nowruz's 'Chaharshanbe Suri' fire-jumping (March) or why Hafez's tomb in Shiraz is a place of pilgrimage
 id: "0062"
 slug: yalda-night
-status: draft   # research chat 2026-12-13
+status: ready   # research chat 2026-12-13
 special: true   # trend special (docs/16-trends.md): longest night, Dec 21
 special_at: "2026-12-21T05:00:00Z"   # 10:30 IST Dec 21 (trend chat)
 upload_title: "Why Do Iranians Stay Up All Night?"   # title test: question
@@ -48,7 +48,7 @@ claims:
   - {id: c5, status: fact, text: "A favourite pastime is fal-e Hafez, divination by opening the Divan of Hafez (14th-century poet of Shiraz) at random; tradition says not more than three times, or the poet may get angry (the three-times rule: Wikipedia citing Iranica only).", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://en.icro.ir/Customs/Yalda", "https://en.wikipedia.org/wiki/Hafez"]}
   - {id: c6, status: fact, text: "UNESCO inscribed 'Yaldā/Chilla' on the Representative List of the Intangible Cultural Heritage in 2022, shared by Iran and Afghanistan.", sources: ["https://ich.unesco.org/en/RL/yalda-chella-01877", "https://en.wikipedia.org/wiki/Yalda_Night"]}
   - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Tehran 35.6892 N, 51.3890 E; Kabul 34.5553 N, 69.2075 E.", sources: ["https://en.wikipedia.org/wiki/Tehran", "https://en.wikipedia.org/wiki/Kabul"]}
-checks: []   # researched 2026-12-13 (research chat). Read: Wikipedia, UNESCO ICH 01877; ICRO and surfiran via search summaries; Encyclopaedia Iranica and Tehran Times blocked from the cloud. The 'three times' aside and the watermelon belief are labelled tradition. Not said: the popular 'birth of Mithra' link (Encyclopaedia Iranica rejects it; no reliable source for it).
+checks: []   # 2026-12-13 sheet checked frame by frame (research chat): real Yalda table in frame 1, stamps in free space and on the belief lines only, painting and reader whole, Kabul pin on time. Family at the korsi is a tagged stand-in (no free real Yalda family photo found). researched 2026-12-13 (research chat). Read: Wikipedia, UNESCO ICH 01877; ICRO and surfiran via search summaries; Encyclopaedia Iranica and Tehran Times blocked from the cloud. The 'three times' aside and the watermelon belief are labelled tradition. Not said: the popular 'birth of Mithra' link (Encyclopaedia Iranica rejects it; no reliable source for it).
 
 shots:
   - id: hook
