@@ -1,12 +1,13 @@
 {
- "at": "2026-12-14T03:23:42Z",
+ "at": "2026-12-14T05:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "world:Eetha",
   "world:UFC 335",
-  "world:Ujjwal Nikam"
+  "world:Ujjwal Nikam",
+  "world:bills nfl standings"
  ],
  "topics": [
   {
@@ -90,7 +91,27 @@
      "project": "en.wikipedia",
      "rank": 8,
      "views": 41100,
-     "ratio": 94.2,
+     "ratio": 100.5,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:bills nfl standings",
+   "name": "bills nfl standings",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "world:bills nfl standings",
+     "query": "bills nfl standings",
+     "traffic": 200000,
+     "news": [
+      "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday&apos;s games"
+     ],
      "level": "hot",
      "world": true
     }
@@ -367,7 +388,7 @@
      "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
-     "hours": -5,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -384,7 +405,7 @@
      "topic": "niche:Over 500 candidates secure employment at Samagra Shiksha job mela",
      "title": "Over 500 candidates secure employment at Samagra Shiksha job mela",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/over-500-candidates-secure-employment-at-samagra-shiksha-job-mela/article71811030.ece]]>",
-     "hours": 5,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -898,8 +919,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
