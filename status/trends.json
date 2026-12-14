@@ -1,11 +1,11 @@
 {
- "at": "2026-12-14T00:23:41Z",
+ "at": "2026-12-14T01:08:54Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
-  "world:Eetha"
+  "world:Eetha",
+  "world:raiders nfl standings"
  ],
  "topics": [
   {
@@ -36,38 +36,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 3,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
-     "url": "https://youtube.com/shorts/wnol0xmR7S8",
-     "channel": "Murugan Dharisanam",
-     "views": 241565,
-     "hours": 18,
-     "views_per_hour": 13079,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Eetha",
    "name": "Eetha",
    "state": "hot",
@@ -82,6 +50,26 @@
      "rank": 4,
      "views": 69100,
      "ratio": 9.1,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:raiders nfl standings",
+   "name": "raiders nfl standings",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "world:raiders nfl standings",
+     "query": "raiders nfl standings",
+     "traffic": 200000,
+     "news": [
+      "2026 NFL season, Week 14: What We Learned from Sunday&apos;s games"
+     ],
      "level": "hot",
      "world": true
     }
@@ -168,15 +156,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Christmas carols resonate in four languages at Secunderabad YMCA",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/christmas-carols-resonate-in-four-languages-at-secunderabad-ymca/article71811115.ece]]>",
-     "hours": 4,
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -367,7 +346,7 @@
      "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -384,7 +363,7 @@
      "topic": "niche:Over 500 candidates secure employment at Samagra Shiksha job mela",
      "title": "Over 500 candidates secure employment at Samagra Shiksha job mela",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/over-500-candidates-secure-employment-at-samagra-shiksha-job-mela/article71811030.ece]]>",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -401,7 +380,7 @@
      "topic": "niche:Painting competition for students held at rock-cut cave temple in Ranipet",
      "title": "Painting competition for students held at rock-cut cave temple in Ranipet",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/painting-competition-for-students-held-at-rock-cut-cave-in-ranipet/article71810976.ece]]>",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -549,6 +528,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 3,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
