@@ -1,10 +1,9 @@
 {
- "at": "2026-12-14T18:23:45Z",
+ "at": "2026-12-14T19:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:UFC 335",
   "world:Ujjwal Nikam"
@@ -33,82 +32,6 @@
      "rank": 3,
      "views": 78300,
      "day": "2026-12-13",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 3,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadasi kalasham alankaram🙏#govinda #god #diy #decoration #puja #festival #shorts #trending",
-     "url": "https://youtube.com/shorts/yD5F-BHY_XU",
-     "channel": "Shreyaasudha",
-     "views": 399673,
-     "hours": 37,
-     "views_per_hour": 10900,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
-     "url": "https://youtube.com/shorts/wnol0xmR7S8",
-     "channel": "Murugan Dharisanam",
-     "views": 296158,
-     "hours": 36,
-     "views_per_hour": 8120,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசிக்கு முன் ஸ்ரீரங்கத்தில் நடக்கும் ரகசியச் சடங்கு! 🙏 | பந்தக்கால் நடுதல்",
-     "url": "https://youtube.com/shorts/j_pnbuR0k2I",
-     "channel": "Nandeesar Mavatta Malar",
-     "views": 55722,
-     "hours": 9,
-     "views_per_hour": 6266,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadasi 2026 Date & Time | வைகுண்ட ஏகாதசி தேதி மற்றும் நேரம் #short",
-     "url": "https://youtube.com/shorts/RE-25MELhrk",
-     "channel": "தெய்வ ஒலி தமிழ்",
-     "views": 60264,
-     "hours": 9,
-     "views_per_hour": 6993,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadashi rahsyam ✨🙏🏻 #ai #vaikuntaekadasi2026#fasting",
-     "url": "https://youtube.com/shorts/2_Q8Q8p55jw",
-     "channel": "ASMRshorts",
-     "views": 93097,
-     "hours": 15,
-     "views_per_hour": 6394,
      "level": "hot"
     }
    ]
@@ -195,6 +118,23 @@
    ]
   },
   {
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "archaeology.org",
+     "topic": "archaeology-news",
+     "title": "Medieval Hillfort Excavated in the Czech Republic",
+     "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "arudra",
    "name": "Arudra Darshan (Chidambaram)",
    "state": "watch",
@@ -254,6 +194,17 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "pippa middleton",
+     "traffic": 200,
+     "news": [
+      "Pippa Middleton’s Earrings Have Sweet Connection to Kate’s Royal Wedding"
+     ],
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -437,26 +388,7 @@
      "topic": "niche:45,000-year-old bones reveal we may have had ancient human diets all wrong",
      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-     "hours": 7,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:shimla temperature",
-   "name": "shimla temperature",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:shimla temperature",
-     "query": "shimla temperature",
-     "traffic": 200,
-     "news": [
-      "Keylong shivers at minus 15.1 degrees, 150 roads closed in Himachal Pradesh"
-     ],
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -613,6 +545,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 3,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
