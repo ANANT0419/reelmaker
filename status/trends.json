@@ -1,11 +1,10 @@
 {
- "at": "2026-12-14T01:08:54Z",
+ "at": "2026-12-14T01:23:40Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha",
-  "world:raiders nfl standings"
+  "world:Eetha"
  ],
  "topics": [
   {
@@ -50,26 +49,6 @@
      "rank": 4,
      "views": 69100,
      "ratio": 9.1,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:raiders nfl standings",
-   "name": "raiders nfl standings",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "world:raiders nfl standings",
-     "query": "raiders nfl standings",
-     "traffic": 200000,
-     "news": [
-      "2026 NFL season, Week 14: What We Learned from Sunday&apos;s games"
-     ],
      "level": "hot",
      "world": true
     }
