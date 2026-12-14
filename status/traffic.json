@@ -1,52 +1,64 @@
 {
- "at": "2026-12-13T18:29:13Z",
+ "at": "2026-12-14T03:47:46Z",
  "window": {
-  "startDate": "2026-11-15",
-  "endDate": "2026-12-13"
+  "startDate": "2026-11-16",
+  "endDate": "2026-12-14"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 17957,
-   "estimatedMinutesWatched": 2918
+   "views": 21893,
+   "estimatedMinutesWatched": 3612
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 342,
-   "estimatedMinutesWatched": 44
+   "views": 474,
+   "estimatedMinutesWatched": 64
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 276,
-   "estimatedMinutesWatched": 40
+   "views": 339,
+   "estimatedMinutesWatched": 56
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "creatorContentType": "shorts",
+   "views": 109,
+   "estimatedMinutesWatched": 15
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "videoOnDemand",
+   "views": 79,
+   "estimatedMinutesWatched": 43
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "shorts",
    "views": 56,
-   "estimatedMinutesWatched": 42
+   "estimatedMinutesWatched": 9
   },
   {
-   "insightTrafficSourceType": "SUBSCRIBER",
+   "insightTrafficSourceType": "EXT_URL",
    "creatorContentType": "shorts",
-   "views": 53,
-   "estimatedMinutesWatched": 7
-  },
-  {
-   "insightTrafficSourceType": "YT_CHANNEL",
-   "creatorContentType": "shorts",
-   "views": 47,
-   "estimatedMinutesWatched": 8
+   "views": 44,
+   "estimatedMinutesWatched": 13
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "videoOnDemand",
-   "views": 18,
-   "estimatedMinutesWatched": 12
+   "views": 17,
+   "estimatedMinutesWatched": 15
+  },
+  {
+   "insightTrafficSourceType": "NOTIFICATION",
+   "creatorContentType": "shorts",
+   "views": 16,
+   "estimatedMinutesWatched": 3
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -57,14 +69,14 @@
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
    "creatorContentType": "videoOnDemand",
-   "views": 7,
-   "estimatedMinutesWatched": 4
+   "views": 8,
+   "estimatedMinutesWatched": 5
   },
   {
-   "insightTrafficSourceType": "NOTIFICATION",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
    "creatorContentType": "shorts",
-   "views": 7,
-   "estimatedMinutesWatched": 1
+   "views": 2,
+   "estimatedMinutesWatched": 0
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
@@ -73,23 +85,13 @@
    "estimatedMinutesWatched": 0
   },
   {
-   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "insightTrafficSourceType": "RELATED_VIDEO",
    "creatorContentType": "shorts",
-   "views": 1,
+   "views": 2,
    "estimatedMinutesWatched": 0
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-15",
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 1
-  },
-  {
-   "day": "2026-11-15",
-   "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 5
-  },
   {
    "day": "2026-11-16",
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -248,17 +250,17 @@
   {
    "day": "2026-12-10",
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 94
+   "views": 92
   },
   {
    "day": "2026-12-10",
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 33
+   "views": 31
   },
   {
    "day": "2026-12-10",
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 182
+   "views": 183
   },
   {
    "day": "2026-12-10",
@@ -268,7 +270,7 @@
   {
    "day": "2026-12-10",
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 117
+   "views": 115
   },
   {
    "day": "2026-12-10",
@@ -283,10 +285,63 @@
   {
    "day": "2026-12-10",
    "insightTrafficSourceType": "SHORTS",
-   "views": 7410
+   "views": 7352
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 1
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 82
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 15
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 131
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 3
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 65
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 44
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 9
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 3994
   }
  ],
  "search_terms": [
+  {
+   "insightTrafficSourceDetail": "thailand king",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "werewolf movies full movies",
+   "views": 5
+  },
   {
    "insightTrafficSourceDetail": "angel",
    "views": 4
@@ -316,6 +371,10 @@
    "views": 3
   },
   {
+   "insightTrafficSourceDetail": "pyramids of egypt",
+   "views": 3
+  },
+  {
    "insightTrafficSourceDetail": "thai king",
    "views": 3
   },
@@ -328,7 +387,15 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "barry guts and blackpowder",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "borobudur temple",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "gst updates latest",
    "views": 2
   },
   {
@@ -344,6 +411,10 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "national emblem",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "onsen",
    "views": 2
   },
@@ -356,35 +427,11 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "pyramids of egypt",
-   "views": 2
-  },
-  {
    "insightTrafficSourceDetail": "rimworld",
    "views": 2
   },
   {
    "insightTrafficSourceDetail": "roblox zomboid",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "scp 745",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "thailand king",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "thanjavur brihadeshwara temple history",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "the dodo",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "the frogs",
    "views": 2
   }
  ]
