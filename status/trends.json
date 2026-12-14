@@ -1,9 +1,10 @@
 {
- "at": "2026-12-14T07:23:44Z",
+ "at": "2026-12-14T12:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:UFC 335",
   "world:Ujjwal Nikam"
@@ -32,6 +33,49 @@
      "rank": 3,
      "views": 78300,
      "day": "2026-12-13",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 3,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "vaikunta ekadasi kalasham alankaram🙏#govinda #god #diy #decoration #puja #festival #shorts #trending",
+     "url": "https://youtube.com/shorts/yD5F-BHY_XU",
+     "channel": "Shreyaasudha",
+     "views": 274934,
+     "hours": 31,
+     "views_per_hour": 8965,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
+     "url": "https://youtube.com/shorts/wnol0xmR7S8",
+     "channel": "Murugan Dharisanam",
+     "views": 280628,
+     "hours": 30,
+     "views_per_hour": 9210,
      "level": "hot"
     }
    ]
@@ -182,10 +226,21 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "austin butler",
+     "query": "the weather channel",
+     "traffic": 1000,
+     "news": [
+      "White Christmas forecast could hinge on a holiday week storm"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "memphis weather",
      "traffic": 100,
      "news": [
-      "Austin Butler Shows Off His Muscles in Tight T-Shirt on ‘Miami Vice ’85’ Set (Photos)"
+      "FedEx meteorologists track weather to keep Christmas packages moving through Memphis"
      ],
      "level": "rising"
     },
@@ -193,21 +248,7 @@
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
-     "item": "Last Christmas (Remastered)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Joy",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
+     "item": "Last Christmas",
      "level": "rising"
     },
     {
@@ -215,6 +256,13 @@
      "via": "virlo",
      "topic": "christmas-history",
      "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Joy",
      "level": "rising"
     },
     {
@@ -367,18 +415,52 @@
    ]
   },
   {
-   "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
-   "name": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
+   "topic": "niche:48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
+   "name": "48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
-     "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
-     "hours": -1,
+     "topic": "niche:48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
+     "title": "48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/48-day-rejuvenation-camp-for-temple-elephants-to-begin-at-thekkampatti-on-december-14-2026/article71811054.ece]]>",
+     "hours": -3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five ",
+   "name": "Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five ",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five ",
+     "title": "Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five years",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-temple-elephants-reunite-at-thekkampatti-rejuvenation-camp-after-five-years/article71813270.ece]]>",
+     "hours": -4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
+   "name": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
+     "title": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at Thekkampatti",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/temple-elephants-from-south-tamil-nadu-leave-for-48-day-rejuvenation-camp-at-thekkampatti/article71810421.ece]]>",
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -540,27 +622,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 3,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    }
-   ]
-  },
-  {
    "topic": "vivekananda",
    "name": "Swami Vivekananda's birthday (National Youth Day)",
    "state": "watch",
@@ -650,88 +711,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-13T12:23:42Z",
+   "fetched": "2026-12-14T12:23:45Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
-     "name": "December Magic",
-     "by": "Peaceful Reveries",
-     "n": 138
-    },
-    {
      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
      "by": "Don Toliver",
-     "n": 50
+     "n": 134
     },
     {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 44
-    },
-    {
-     "name": "Love is Blind (feat. Jung Kook of BTS)",
-     "by": "CODE KUNST, Jung Kook",
-     "n": 32
-    },
-    {
-     "name": "The End Of The World (From “Avengers: Doomsday”)",
-     "by": "SIENNA SPIRO",
-     "n": 29
+     "name": "December Magic",
+     "by": "Peaceful Reveries",
+     "n": 98
     },
     {
      "name": "Hot Cocoa Swing",
      "by": "Peaceful Reveries",
+     "n": 43
+    },
+    {
+     "name": "Snowman",
+     "by": "Sia",
+     "n": 30
+    },
+    {
+     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
+     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 30
+    },
+    {
+     "name": "Last Christmas",
+     "by": "Wham!",
+     "n": 30
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
      "n": 28
     },
     {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
+     "name": "I Know What You Want x Madison Calley",
+     "by": "madisoncalley",
      "n": 26
-    },
-    {
-     "name": "Timeless (Instrumental) [feat. Playboi Carti]",
-     "by": "The Weeknd",
-     "n": 26
-    },
-    {
-     "name": "Last Christmas (Remastered)",
-     "by": "Wham!",
-     "n": 25
     },
     {
      "name": "Christmas Joy",
      "by": "Vladimir Takinov",
-     "n": 25
+     "n": 26
     },
     {
-     "name": "Dilruba Dilnasheen",
-     "by": "Rito Riba, Siddhant kaushal",
-     "n": 25
+     "name": "two faced",
+     "by": "purc",
+     "n": 26
+    },
+    {
+     "name": "SHINE YOUR LIGHT",
+     "by": "JVKE, Forrest Frank",
+     "n": 26
     },
     {
      "name": "My Moon My Man",
      "by": "Abachia",
-     "n": 24
+     "n": 25
+    },
+    {
+     "name": "The End Of The World (From “Avengers: Doomsday”)",
+     "by": "SIENNA SPIRO",
+     "n": 25
+    },
+    {
+     "name": "Aeroplane (From \"Think Indie\")",
+     "by": "Paal Dabba",
+     "n": 25
     },
     {
      "name": "Saxophone Getting Louder",
      "by": "NDIOUGA KÉBÉ RECORDS",
      "n": 24
-    },
-    {
-     "name": "All I Want for Christmas Is You",
-     "by": "Mariah Carey",
-     "n": 24
-    },
-    {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
-     "n": 24
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-13T12:23:42Z",
+   "fetched": "2026-12-14T12:23:45Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -749,7 +810,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-13T12:23:42Z",
+   "fetched": "2026-12-14T12:23:45Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -761,7 +822,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-13T12:23:42Z",
+   "fetched": "2026-12-14T12:23:45Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -807,7 +868,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-13T12:23:42Z",
+   "fetched": "2026-12-14T12:23:45Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -852,18 +913,13 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-13T12:23:42Z",
+   "fetched": "2026-12-14T12:23:45Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
      "name": "#BingeRewind: The streaming trends that defined 2026",
      "date": "Fri, 11 Dec 2026",
      "url": "https://www.socialketchup.in/binge/streaming-entertainment-12880823"
-    },
-    {
-     "name": "Looking back at everything 2026 brought your way? Try these recap trends",
-     "date": "Mon, 07 Dec 2026",
-     "url": "https://www.socialketchup.in/creators/trends-to-try-for-2026-recap-12872569"
     }
    ]
   },
@@ -879,13 +935,6 @@
     "name": "my moon my man",
     "sources": [
      "metricool",
-     "virlo"
-    ]
-   },
-   {
-    "name": "all i want for christmas is you",
-    "sources": [
-     "buffer",
      "virlo"
     ]
    }
