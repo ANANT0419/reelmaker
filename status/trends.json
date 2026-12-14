@@ -1,10 +1,9 @@
 {
- "at": "2026-12-14T12:23:45Z",
+ "at": "2026-12-14T13:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:UFC 335",
   "world:Ujjwal Nikam"
@@ -33,49 +32,6 @@
      "rank": 3,
      "views": 78300,
      "day": "2026-12-13",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 3,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadasi kalasham alankaram🙏#govinda #god #diy #decoration #puja #festival #shorts #trending",
-     "url": "https://youtube.com/shorts/yD5F-BHY_XU",
-     "channel": "Shreyaasudha",
-     "views": 274934,
-     "hours": 31,
-     "views_per_hour": 8965,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
-     "url": "https://youtube.com/shorts/wnol0xmR7S8",
-     "channel": "Murugan Dharisanam",
-     "views": 280628,
-     "hours": 30,
-     "views_per_hour": 9210,
      "level": "hot"
     }
    ]
@@ -221,28 +177,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "the weather channel",
-     "traffic": 1000,
-     "news": [
-      "White Christmas forecast could hinge on a holiday week storm"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "memphis weather",
-     "traffic": 100,
-     "news": [
-      "FedEx meteorologists track weather to keep Christmas packages moving through Memphis"
-     ],
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -415,18 +349,18 @@
    ]
   },
   {
-   "topic": "niche:48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
-   "name": "48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
+   "topic": "niche:Relinquishment of ‘Karthika Masa Shiva Deeksha’ at Srisailam from December 20-26",
+   "name": "Relinquishment of ‘Karthika Masa Shiva Deeksha’ at Srisailam from December 20-26",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
-     "title": "48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/48-day-rejuvenation-camp-for-temple-elephants-to-begin-at-thekkampatti-on-december-14-2026/article71811054.ece]]>",
-     "hours": -3,
+     "topic": "niche:Relinquishment of ‘Karthika Masa Shiva Deeksha’ at Srisailam from December 20-26",
+     "title": "Relinquishment of ‘Karthika Masa Shiva Deeksha’ at Srisailam from December 20-26",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/relinquishment-of-karthika-masa-shiva-deeksha-at-srisailam-from-december-20-26/article71813672.ece]]>",
+     "hours": -5,
      "level": "rising"
     }
    ]
@@ -443,23 +377,6 @@
      "topic": "niche:Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five ",
      "title": "Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five years",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-temple-elephants-reunite-at-thekkampatti-rejuvenation-camp-after-five-years/article71813270.ece]]>",
-     "hours": -4,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
-   "name": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at The",
-     "title": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at Thekkampatti",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/temple-elephants-from-south-tamil-nadu-leave-for-48-day-rejuvenation-camp-at-thekkampatti/article71810421.ece]]>",
      "hours": -3,
      "level": "rising"
     }
@@ -617,6 +534,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 3,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
