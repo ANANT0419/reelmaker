@@ -1,18 +1,18 @@
 {
- "at": "2026-12-14T03:47:42Z",
- "state": "warn",
- "summary": "Everything runs; 11 warnings and 8 cleanup proposals to look at.",
- "score": 56,
+ "at": "2026-12-14T20:02:41Z",
+ "state": "bad",
+ "summary": "1 problem need attention: Claude tick heartbeat is 13.9 h old..",
+ "score": 32,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49207552772"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49379638415"
   },
   "wf.produce": {
    "health": "warn",
    "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49199239424"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49353815742"
   },
   "wf.render-check": {
    "health": "warn",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "instagram.yml failed 7 times in 7 days (branches: main); last 2026-12-12T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/49001766",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49170914753"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49343641908"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -36,23 +36,23 @@
   },
   "wf.watchdog": {
    "health": "warn",
-   "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 ready, nothing posted. See the latest 'instagram' run",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49206960058"
+   "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 ready, nothing posted. See the latest ",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49375444066"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49205008874"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49371956895"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49198086484"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49350164283"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49200139721"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49363284524"
   },
   "wf.schedule-public": {
    "health": "warn",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49207762462"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49379877094"
   },
   "mod.produce": {
    "health": "ok",
@@ -285,8 +285,8 @@
    "url": null
   },
   "claude.ticks": {
-   "health": "ok",
-   "note": "",
+   "health": "bad",
+   "note": "Claude tick heartbeat is 13.9 h old.",
    "url": null
   },
   "claude.trend-watch": {
@@ -497,6 +497,13 @@
  ],
  "findings": [
   {
+   "id": "meta.tick",
+   "area": "meta",
+   "level": "bad",
+   "text": "Claude tick heartbeat is 13.9 h old.",
+   "node": "claude.ticks"
+  },
+  {
    "id": "cons.doc-ig15.07-pipeline.md:72",
    "area": "docs",
    "level": "warn",
@@ -542,7 +549,14 @@
    "id": "meta.wd-problem.0",
    "area": "meta",
    "level": "warn",
-   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
+   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 13.6 h ago: idle: all batches ready; 12 scheduled ahead. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How",
+   "node": "wf.watchdog"
+  },
+  {
+   "id": "meta.wd-problem.1",
+   "area": "meta",
+   "level": "warn",
+   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
    "node": "wf.watchdog"
   },
   {
@@ -577,7 +591,7 @@
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "27 masters kept for reels not yet on every platform.",
+   "text": "23 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -646,27 +660,26 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 398,
-  "github_min": 1498,
-  "mac_min": 32,
+  "runs": 387,
+  "github_min": 1168,
+  "mac_min": 0,
   "by_workflow_min": {
-   "clock.yml": 1442,
-   "trends.yml": 17,
-   "instagram.yml": 14,
-   "watchdog.yml": 8,
-   "stats.yml": 5,
-   "produce.yml": 5,
+   "clock.yml": 1098,
+   "instagram.yml": 32,
+   "trends.yml": 18,
+   "watchdog.yml": 9,
+   "stats.yml": 4,
    "covers-set.yml": 4,
+   "produce.yml": 2,
    "audit.yml": 1,
-   "traffic.yml": 1,
-   "render-check.yml": 0
+   "traffic.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
-  "youtube_uploads_24h": 2,
+  "youtube_uploads_24h": 0,
   "instagram_posts_24h": 0,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
-   "used": 6,
+   "used": 3,
    "total": 100
   }
  },
@@ -685,7 +698,7 @@
   ],
   [
    "2026-12-14",
-   399952
+   400096
   ]
  ]
 }
