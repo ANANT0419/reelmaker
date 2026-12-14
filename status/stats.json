@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T02:24:04Z",
+ "at": "2026-12-14T05:06:06Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 34270,
   "subscriberCount": 132,
-  "videoCount": 46
+  "videoCount": 47
  },
  "channel_days": [
   [
@@ -119,10 +119,10 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 3,
-    "YT_CHANNEL": 5,
+    "YT_CHANNEL": 6,
     "YT_SEARCH": 29,
     "YT_OTHER_PAGE": 21,
-    "SHORTS": 1376
+    "SHORTS": 1374
    },
    "analytics": {
     "views": 1434,
@@ -215,9 +215,9 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 4,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 34,
+    "YT_SEARCH": 35,
     "RELATED_VIDEO": 2,
-    "YT_OTHER_PAGE": 33,
+    "YT_OTHER_PAGE": 32,
     "SHORTS": 1571
    },
    "analytics": {
@@ -271,7 +271,7 @@
     "YT_CHANNEL": 1,
     "YT_SEARCH": 26,
     "YT_OTHER_PAGE": 7,
-    "SHORTS": 1242
+    "SHORTS": 1237
    },
    "analytics": {
     "views": 1276,
@@ -321,11 +321,11 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 3,
+    "YT_CHANNEL": 1,
     "YT_SEARCH": 18,
     "YT_OTHER_PAGE": 37,
     "NOTIFICATION": 2,
-    "SHORTS": 1359
+    "SHORTS": 1358
    },
    "analytics": {
     "views": 1419,
@@ -407,7 +407,7 @@
     "YT_SEARCH": 32,
     "YT_OTHER_PAGE": 7,
     "NOTIFICATION": 2,
-    "SHORTS": 1000
+    "SHORTS": 997
    },
    "analytics": {
     "views": 1041,
@@ -479,7 +479,7 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 1,
-    "YT_SEARCH": 32,
+    "YT_SEARCH": 31,
     "YT_OTHER_PAGE": 16,
     "NOTIFICATION": 2,
     "SHORTS": 990
@@ -603,7 +603,7 @@
     "YT_CHANNEL": 6,
     "YT_SEARCH": 12,
     "YT_OTHER_PAGE": 17,
-    "SHORTS": 963
+    "SHORTS": 959
    },
    "analytics": {
     "views": 999,
@@ -686,7 +686,7 @@
     "YT_CHANNEL": 1,
     "YT_SEARCH": 11,
     "YT_OTHER_PAGE": 17,
-    "SHORTS": 1323
+    "SHORTS": 1324
    },
    "analytics": {
     "views": 1354,
@@ -841,9 +841,9 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 24,
+    "YT_SEARCH": 25,
     "YT_OTHER_PAGE": 11,
-    "SHORTS": 975
+    "SHORTS": 974
    },
    "analytics": {
     "views": 1013,
@@ -893,7 +893,7 @@
     "YT_CHANNEL": 1,
     "YT_SEARCH": 24,
     "YT_OTHER_PAGE": 12,
-    "SHORTS": 940
+    "SHORTS": 938
    },
    "analytics": {
     "views": 980,
@@ -974,8 +974,8 @@
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 2,
     "YT_SEARCH": 13,
-    "YT_OTHER_PAGE": 11,
-    "SHORTS": 546
+    "YT_OTHER_PAGE": 10,
+    "SHORTS": 537
    },
    "analytics": {
     "views": 572,
@@ -1004,7 +1004,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2290,
+   "viewCount": 2292,
    "likeCount": 68,
    "commentCount": 0,
    "sources": {
@@ -1082,7 +1082,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 708,
+   "viewCount": 722,
    "likeCount": 10,
    "commentCount": 0,
    "sources": {}
@@ -1092,13 +1092,14 @@
    "video": "FdbgU3sI3cQ",
    "url": "https://youtube.com/shorts/FdbgU3sI3cQ",
    "title": "This Giant Wooden Hall Is the Smaller Version #Shorts",
-   "published": "2026-12-10T09:32:29Z",
-   "privacy": "private",
-   "publish_at": "2026-12-14T02:30:00Z",
+   "published": "2026-12-14T02:30:16Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
+   "viewCount": 98,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0032",
@@ -1135,7 +1136,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1665,
+   "viewCount": 1669,
    "likeCount": 44,
    "commentCount": 0,
    "sources": {
@@ -1190,7 +1191,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 368,
+   "viewCount": 377,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1204,7 +1205,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 425,
+   "viewCount": 430,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {
@@ -1266,7 +1267,7 @@
     "YT_CHANNEL": 5,
     "YT_SEARCH": 13,
     "YT_OTHER_PAGE": 5,
-    "SHORTS": 382
+    "SHORTS": 372
    },
    "analytics": {
     "views": 405,
@@ -1299,8 +1300,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 692,
-   "likeCount": 29,
+   "viewCount": 696,
+   "likeCount": 30,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1342,16 +1343,15 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1190,
+   "viewCount": 1191,
    "likeCount": 13,
    "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 1,
     "YT_CHANNEL": 1,
     "YT_SEARCH": 37,
     "YT_OTHER_PAGE": 20,
-    "SHORTS": 1132
+    "SHORTS": 1123
    },
    "analytics": {
     "views": 1191,
@@ -1396,15 +1396,15 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2284,
+   "viewCount": 2287,
    "likeCount": 60,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 71,
+    "SUBSCRIBER": 70,
     "YT_SEARCH": 55,
     "YT_OTHER_PAGE": 28,
-    "SHORTS": 1997
+    "SHORTS": 1984
    },
    "analytics": {
     "views": 2151,
@@ -1631,7 +1631,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 83,
+   "viewCount": 84,
    "likeCount": 8,
    "commentCount": 1,
    "sources": {}
@@ -1684,7 +1684,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 412,
+   "viewCount": 413,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
