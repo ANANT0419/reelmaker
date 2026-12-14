@@ -1,9 +1,10 @@
 {
- "at": "2026-12-14T05:23:49Z",
+ "at": "2026-12-14T06:23:41Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:UFC 335",
   "world:Ujjwal Nikam",
@@ -33,6 +34,49 @@
      "rank": 3,
      "views": 78300,
      "day": "2026-12-13",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 3,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "vaikunta ekadasi kalasham alankaram🙏#govinda #god #diy #decoration #puja #festival #shorts #trending",
+     "url": "https://youtube.com/shorts/yD5F-BHY_XU",
+     "channel": "Shreyaasudha",
+     "views": 142804,
+     "hours": 25,
+     "views_per_hour": 5789,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
+     "url": "https://youtube.com/shorts/wnol0xmR7S8",
+     "channel": "Murugan Dharisanam",
+     "views": 251391,
+     "hours": 24,
+     "views_per_hour": 10273,
      "level": "hot"
     }
    ]
@@ -388,24 +432,7 @@
      "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
-     "hours": -3,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Over 500 candidates secure employment at Samagra Shiksha job mela",
-   "name": "Over 500 candidates secure employment at Samagra Shiksha job mela",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Over 500 candidates secure employment at Samagra Shiksha job mela",
-     "title": "Over 500 candidates secure employment at Samagra Shiksha job mela",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/over-500-candidates-secure-employment-at-samagra-shiksha-job-mela/article71811030.ece]]>",
-     "hours": 7,
+     "hours": -2,
      "level": "rising"
     }
    ]
@@ -562,27 +589,6 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 3,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
      "level": "watch"
     }
    ]
@@ -919,6 +925,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
