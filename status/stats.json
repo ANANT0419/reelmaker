@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T12:16:07Z",
+ "at": "2026-12-14T15:15:42Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 35098,
   "subscriberCount": 132,
-  "videoCount": 48
+  "videoCount": 49
  },
  "channel_days": [
   [
@@ -113,7 +113,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1519,
+   "viewCount": 1521,
    "likeCount": 41,
    "commentCount": 0,
    "sources": {
@@ -515,7 +515,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 926,
+   "viewCount": 928,
    "likeCount": 25,
    "commentCount": 0,
    "sources": {
@@ -677,7 +677,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1381,
+   "viewCount": 1388,
    "likeCount": 33,
    "commentCount": 0,
    "sources": {
@@ -1004,7 +1004,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2309,
+   "viewCount": 2308,
    "likeCount": 69,
    "commentCount": 0,
    "sources": {
@@ -1082,8 +1082,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 771,
-   "likeCount": 13,
+   "viewCount": 775,
+   "likeCount": 14,
    "commentCount": 0,
    "sources": {}
   },
@@ -1096,8 +1096,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 240,
-   "likeCount": 3,
+   "viewCount": 255,
+   "likeCount": 6,
    "commentCount": 0,
    "sources": {}
   },
@@ -1110,7 +1110,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 92,
+   "viewCount": 156,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -1120,13 +1120,14 @@
    "video": "AoQCiaxqJnA",
    "url": "https://youtube.com/shorts/AoQCiaxqJnA",
    "title": "The Word 'Juggernaut' Comes From a Hindu God's Chariot #Shorts",
-   "published": "2026-12-10T09:36:36Z",
-   "privacy": "private",
-   "publish_at": "2026-12-14T13:30:00Z",
+   "published": "2026-12-14T13:30:24Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 96,
+   "likeCount": 12,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0034",
@@ -1137,7 +1138,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1679,
+   "viewCount": 1690,
    "likeCount": 44,
    "commentCount": 0,
    "sources": {
@@ -1192,8 +1193,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 404,
-   "likeCount": 6,
+   "viewCount": 408,
+   "likeCount": 7,
    "commentCount": 0,
    "sources": {}
   },
@@ -1246,7 +1247,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 192,
+   "viewCount": 191,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {}
@@ -1301,7 +1302,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 701,
+   "viewCount": 702,
    "likeCount": 30,
    "commentCount": 0,
    "sources": {
@@ -1397,8 +1398,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2304,
-   "likeCount": 60,
+   "viewCount": 2317,
+   "likeCount": 61,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1632,7 +1633,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 97,
+   "viewCount": 107,
    "likeCount": 9,
    "commentCount": 1,
    "sources": {}
@@ -1685,7 +1686,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 415,
+   "viewCount": 414,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
