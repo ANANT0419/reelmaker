@@ -69,6 +69,11 @@ entries:
      wiki: Solar_eclipse, peak_last_year: 5849, question: "What did Rahu and Ketu have to do with eclipses?", angle: "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring", date_note: "NASA GSFC path", status: idea}
   - {id: vasant-panchami, name: "Vasant Panchami / Saraswati Puja", date: 2027-02-11, post_on: 2027-02-10, kind: festival, region: India,
      wiki: Vasant_Panchami, peak_last_year: 96547, question: "Did the Saraswati river really exist?", angle: "the Saraswati river: myth, satellite paleochannels and Harappan sites", date_note: "Feb 11 (Drik Panchang)", status: idea}
+  - {id: ramadan-2027, name: "Ramadan begins", date: 2027-02-08, post_on: 2027-02-07, kind: festival, region: world,
+     wiki: Ramadan, peak_last_year: 151579, question: "Why does Ramadan move 11 days earlier every year?", angle: "the lunar calendar; India's oldest mosque (Cheraman Juma, Kodungallur: tradition says 629 AD, label tradition)",
+     date_note: "expected Feb 8 (UAE astronomers via Gulf News, Khaleej Times); depends on the crescent sighting", status: idea}
+  - {id: valentines, name: "Valentine's Day", date: 2027-02-14, post_on: 2027-02-13, kind: festival, region: world,
+     wiki: Valentine's_Day, peak_last_year: 354896, question: "Who was the real St Valentine?", angle: "the saint(s), Chaucer's 1382 poem that tied it to love", status: idea}
 
 # Live pegs (news, films, viral moments): not dated, so they are not entries. Publish within 24-48 h of the peg
 # (docs/20 §6 #5); a film or news peg fades after about 3 weeks. Logged in docs/16 candidates log.

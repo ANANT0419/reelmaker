@@ -1,5 +1,6 @@
 # Trend chat reports (newest first)
 
+- 2026-12-14 02:25Z · Monday: calendar extended past 8 weeks (to Feb 14): Ramadan (expected Feb 8, 151K/day peak last year) and Valentine's Day (355K). Check-in: nothing new firing (Ramayana film peg fading, Eetha India-only).
 - 2026-12-13 14:20Z · Check-in: nothing new. A boxing weekend filled the world list (Joshua, Fury, Usyk...) and a WWE event: plain sports pages are now skipped by description. 0062 Yalda uploaded, public 2026-12-21T05:00Z.
 - 2026-12-13 04:50Z · Longest-night special ready (research chat): 0063 Gaocheng/Dongzhi uploaded, public 2026-12-21T10:30Z; 0062 Yalda due, pinned to 2026-12-21T05:00Z. Calendar entries marked done.
 - 2026-12-13 02:30Z · Check-in: Yalda + Dongzhi (Dec 21) entered the week-before window; nothing newer to replace them. Crowding: Yalda crowded in Persian (food/decor), no English history Shorts; Dongzhi open. Brief sent to the Research & scripts chat: 2 reels, specials at 10:30 and 16:00 IST Dec 21 (slots free), branch render/trend-longest-night, ready by ~Dec 19.
