@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T03:47:46Z",
+ "at": "2026-12-14T20:02:19Z",
  "window": {
   "startDate": "2026-11-16",
   "endDate": "2026-12-14"
@@ -9,68 +9,68 @@
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 21893,
-   "estimatedMinutesWatched": 3612
+   "views": 26165,
+   "estimatedMinutesWatched": 4253
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 474,
-   "estimatedMinutesWatched": 64
+   "views": 593,
+   "estimatedMinutesWatched": 77
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 339,
-   "estimatedMinutesWatched": 56
+   "views": 401,
+   "estimatedMinutesWatched": 66
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 109,
-   "estimatedMinutesWatched": 15
+   "views": 136,
+   "estimatedMinutesWatched": 17
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "videoOnDemand",
-   "views": 79,
-   "estimatedMinutesWatched": 43
+   "views": 85,
+   "estimatedMinutesWatched": 46
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 56,
-   "estimatedMinutesWatched": 9
+   "views": 60,
+   "estimatedMinutesWatched": 10
   },
   {
    "insightTrafficSourceType": "EXT_URL",
    "creatorContentType": "shorts",
-   "views": 44,
-   "estimatedMinutesWatched": 13
-  },
-  {
-   "insightTrafficSourceType": "YT_CHANNEL",
-   "creatorContentType": "videoOnDemand",
-   "views": 17,
-   "estimatedMinutesWatched": 15
+   "views": 55,
+   "estimatedMinutesWatched": 16
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 16,
-   "estimatedMinutesWatched": 3
+   "views": 22,
+   "estimatedMinutesWatched": 5
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "videoOnDemand",
+   "views": 18,
+   "estimatedMinutesWatched": 16
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
    "creatorContentType": "videoOnDemand",
-   "views": 11,
+   "views": 12,
    "estimatedMinutesWatched": 3
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
    "creatorContentType": "videoOnDemand",
-   "views": 8,
-   "estimatedMinutesWatched": 5
+   "views": 9,
+   "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -331,9 +331,63 @@
    "day": "2026-12-11",
    "insightTrafficSourceType": "SHORTS",
    "views": 3994
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 33
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 5
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 119
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 62
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 11
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 6
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 4272
   }
  ],
  "search_terms": [
+  {
+   "insightTrafficSourceDetail": "ellora caves",
+   "views": 6
+  },
   {
    "insightTrafficSourceDetail": "thailand king",
    "views": 5
@@ -347,15 +401,19 @@
    "views": 4
   },
   {
-   "insightTrafficSourceDetail": "ellora caves",
-   "views": 4
-  },
-  {
    "insightTrafficSourceDetail": "hampi temple",
    "views": 4
   },
   {
    "insightTrafficSourceDetail": "japan hot springs",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "mammoth sound",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "raul death gta 6",
    "views": 4
   },
   {
@@ -367,7 +425,7 @@
    "views": 3
   },
   {
-   "insightTrafficSourceDetail": "mammoth sound",
+   "insightTrafficSourceDetail": "national emblem",
    "views": 3
   },
   {
@@ -395,11 +453,19 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "f1 hans zimmer",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "gst updates latest",
    "views": 2
   },
   {
    "insightTrafficSourceDetail": "hampi",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "hazara rama temple",
    "views": 2
   },
   {
@@ -411,27 +477,11 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "national emblem",
-   "views": 2
-  },
-  {
    "insightTrafficSourceDetail": "onsen",
    "views": 2
   },
   {
    "insightTrafficSourceDetail": "panchayat mla scene",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "patan",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "rimworld",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "roblox zomboid",
    "views": 2
   }
  ]
