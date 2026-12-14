@@ -1,18 +1,18 @@
 {
- "at": "2026-12-13T18:29:45Z",
+ "at": "2026-12-14T03:47:42Z",
  "state": "warn",
- "summary": "Everything runs; 10 warnings and 8 cleanup proposals to look at.",
- "score": 60,
+ "summary": "Everything runs; 11 warnings and 8 cleanup proposals to look at.",
+ "score": 56,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49146705506"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49207552772"
   },
   "wf.produce": {
    "health": "warn",
    "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49134874543"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49199239424"
   },
   "wf.render-check": {
    "health": "warn",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "instagram.yml failed 7 times in 7 days (branches: main); last 2026-12-12T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/49001766",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49138402501"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49170914753"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -35,24 +35,24 @@
    "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48702148998"
   },
   "wf.watchdog": {
-   "health": "ok",
-   "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49141928832"
+   "health": "warn",
+   "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 ready, nothing posted. See the latest 'instagram' run",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49206960058"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49146502510"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49205008874"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49132180439"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49198086484"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49135661345"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49200139721"
   },
   "wf.schedule-public": {
    "health": "warn",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49147131244"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49207762462"
   },
   "mod.produce": {
    "health": "ok",
@@ -349,7 +349,7 @@
   {
    "what": "Repo interaction limit 'collaborators only' (protects the Mac runner)",
    "expires": "2027-06-10",
-   "days_left": 179,
+   "days_left": 178,
    "renew": "Settings \u2192 Moderation options \u2192 Interaction limits",
    "url": "https://github.com/ANANT0419/reelmaker/settings/interaction_limits",
    "node": "mac.runner"
@@ -357,7 +357,7 @@
   {
    "what": "cron-job.org GitHub token (fine-grained PAT, Actions r/w)",
    "expires": "2027-12-10",
-   "days_left": 362,
+   "days_left": 361,
    "renew": "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header",
    "url": "https://console.cron-job.org/jobs",
    "node": "svc.cronjob"
@@ -539,6 +539,13 @@
    "node": "wf.instagram"
   },
   {
+   "id": "meta.wd-problem.0",
+   "area": "meta",
+   "level": "warn",
+   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
+   "node": "wf.watchdog"
+  },
+  {
    "id": "rec.instagram.yml",
    "area": "recurring",
    "level": "warn",
@@ -586,24 +593,73 @@
    "level": "ok",
    "text": "probe-thumbs.yml runs only from branches (not on main).",
    "node": null
+  },
+  {
+   "id": "left.report.auditor",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/auditor.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
+   "id": "left.report.breakout",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/breakout.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
+   "id": "left.report.build",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/build.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
+   "id": "left.report.dashboard",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/dashboard.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
+   "id": "left.report.instagram",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/instagram.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
+   "id": "left.report.scheduler",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/scheduler.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
+   "id": "left.report.showerthoughts",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/showerthoughts.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
   }
  ],
  "cost": {
   "window_h": 24,
-  "runs": 402,
-  "github_min": 1152,
-  "mac_min": 47,
+  "runs": 398,
+  "github_min": 1498,
+  "mac_min": 32,
   "by_workflow_min": {
-   "clock.yml": 1096,
-   "trends.yml": 18,
+   "clock.yml": 1442,
+   "trends.yml": 17,
    "instagram.yml": 14,
    "watchdog.yml": 8,
-   "produce.yml": 5,
    "stats.yml": 5,
+   "produce.yml": 5,
    "covers-set.yml": 4,
-   "audit.yml": 2,
+   "audit.yml": 1,
    "traffic.yml": 1,
-   "render-check.yml": 1
+   "render-check.yml": 0
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
   "youtube_uploads_24h": 2,
@@ -626,6 +682,10 @@
   [
    "2026-12-13",
    399888
+  ],
+  [
+   "2026-12-14",
+   399952
   ]
  ]
 }
