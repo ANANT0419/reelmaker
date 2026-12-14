@@ -1,14 +1,12 @@
 {
- "at": "2026-12-14T06:23:41Z",
+ "at": "2026-12-14T07:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:UFC 335",
-  "world:Ujjwal Nikam",
-  "world:bills nfl standings"
+  "world:Ujjwal Nikam"
  ],
  "topics": [
   {
@@ -34,49 +32,6 @@
      "rank": 3,
      "views": 78300,
      "day": "2026-12-13",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 3,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadasi kalasham alankaram🙏#govinda #god #diy #decoration #puja #festival #shorts #trending",
-     "url": "https://youtube.com/shorts/yD5F-BHY_XU",
-     "channel": "Shreyaasudha",
-     "views": 142804,
-     "hours": 25,
-     "views_per_hour": 5789,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
-     "url": "https://youtube.com/shorts/wnol0xmR7S8",
-     "channel": "Murugan Dharisanam",
-     "views": 251391,
-     "hours": 24,
-     "views_per_hour": 10273,
      "level": "hot"
     }
    ]
@@ -136,26 +91,6 @@
      "rank": 8,
      "views": 41100,
      "ratio": 100.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:bills nfl standings",
-   "name": "bills nfl standings",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "world:bills nfl standings",
-     "query": "bills nfl standings",
-     "traffic": 200000,
-     "news": [
-      "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday&apos;s games"
-     ],
      "level": "hot",
      "world": true
     }
@@ -242,6 +177,17 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "austin butler",
+     "traffic": 100,
+     "news": [
+      "Austin Butler Shows Off His Muscles in Tight T-Shirt on ‘Miami Vice ’85’ Set (Photos)"
+     ],
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -432,7 +378,7 @@
      "topic": "niche:Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "title": "Heritage Foods launches ₹75-crore paneer production facility in Tirupati",
      "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece]]>",
-     "hours": -2,
+     "hours": -1,
      "level": "rising"
     }
    ]
@@ -589,6 +535,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 3,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
