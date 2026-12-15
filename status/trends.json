@@ -1,12 +1,10 @@
 {
- "at": "2026-12-15T01:23:43Z",
+ "at": "2026-12-15T03:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha",
-  "world:UFC 335",
-  "world:Ujjwal Nikam"
+  "world:Eetha"
  ],
  "topics": [
   {
@@ -19,9 +17,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 17,
-     "views": 100676,
-     "day": "2026-12-13",
+     "rank": 16,
+     "views": 84349,
+     "day": "2026-12-14",
      "level": "hot"
     },
     {
@@ -30,8 +28,8 @@
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
      "rank": 3,
-     "views": 78300,
-     "day": "2026-12-13",
+     "views": 64900,
+     "day": "2026-12-14",
      "level": "hot"
     }
    ]
@@ -49,48 +47,8 @@
      "article": "Eetha",
      "project": "en.wikipedia",
      "rank": 4,
-     "views": 71700,
+     "views": 64600,
      "ratio": 8.9,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:UFC 335",
-   "name": "UFC 335",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Mixed martial arts event in 2026",
-     "source": "wikitop",
-     "topic": "world:UFC 335",
-     "article": "UFC_335",
-     "project": null,
-     "rank": 6,
-     "views": 211554,
-     "ratio": 31.9,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Ujjwal Nikam",
-   "name": "Ujjwal Nikam",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Indian special public prosecutor (born 1953)",
-     "source": "wikitop_in",
-     "topic": "world:Ujjwal Nikam",
-     "article": "Ujjwal_Nikam",
-     "project": "en.wikipedia",
-     "rank": 8,
-     "views": 41100,
-     "ratio": 103.1,
      "level": "hot",
      "world": true
     }
@@ -108,7 +66,7 @@
      "topic": "archaeology-news",
      "title": "Medieval Hillfort Excavated in the Czech Republic",
      "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/",
-     "hours": 6,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -173,6 +131,15 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "yesterday": 10607,
+     "median30": 5178,
+     "ratio": 2.0,
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -356,7 +323,7 @@
      "topic": "niche:4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid,",
      "title": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
-     "hours": 4,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -373,7 +340,7 @@
      "topic": "niche:45,000-year-old bones reveal we may have had ancient human diets all wrong",
      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-     "hours": 14,
+     "hours": 16,
      "level": "rising"
     }
    ]
@@ -506,9 +473,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 3125,
-     "median30": 1494,
-     "ratio": 2.1,
+     "yesterday": 4188,
+     "median30": 1505,
+     "ratio": 2.8,
      "level": "rising"
     }
    ]
@@ -552,6 +519,15 @@
      "angle": "Srirangam batch 0042-0045",
      "status": "done",
      "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 185,
+     "median30": 86,
+     "ratio": 2.1,
+     "level": "rising"
     }
    ]
   },
@@ -875,8 +851,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
