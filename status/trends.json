@@ -1,9 +1,10 @@
 {
- "at": "2026-12-15T13:23:45Z",
+ "at": "2026-12-15T18:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha"
  ],
  "topics": [
@@ -30,6 +31,102 @@
      "rank": 3,
      "views": 64900,
      "day": "2026-12-14",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 2,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 185,
+     "median30": 86,
+     "ratio": 2.1,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதேசியின் முழு விவரங்கள் 🪔🦚🐓🙏",
+     "url": "https://youtube.com/shorts/fUr_1znp37I",
+     "channel": "life of wonder 🤔",
+     "views": 314419,
+     "hours": 34,
+     "views_per_hour": 9288,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "vaikunta ekadashi rahsyam ✨🙏🏻 #ai #vaikuntaekadasi2026#fasting",
+     "url": "https://youtube.com/shorts/2_Q8Q8p55jw",
+     "channel": "ASMRshorts",
+     "views": 216211,
+     "hours": 39,
+     "views_per_hour": 5607,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta Ekadasi rasi palan, Perumal worship, Sorgavasal darshan, 12 rasi luck percentage, Margazhi",
+     "url": "https://youtube.com/shorts/bt0mMH-L8cY",
+     "channel": "Simply Kovil",
+     "views": 200112,
+     "hours": 15,
+     "views_per_hour": 13523,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Sorgavasal Mantra Tamil | Vaikunta Ekadasi 2026 | சொர்க்கவாசல் கடக்கும்போது சொல்ல 1 வரி",
+     "url": "https://youtube.com/shorts/AqXtfY0uoz4",
+     "channel": "Aram Arivom",
+     "views": 182125,
+     "hours": 15,
+     "views_per_hour": 12457,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "🪔 ముక్కోటి ఏకాదశి రోజు, విష్ణుమూర్తి అనుగ్రహం కోసం, ఈ నాలుగు సమర్పించండి",
+     "url": "https://youtube.com/shorts/UA7VIIH_Ktg",
+     "channel": "shashitalks",
+     "views": 221232,
+     "hours": 33,
+     "views_per_hour": 6781,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశినాడు వచ్చి మీ  జన్మ ధన్యం చేసుకోండి | Vaikunta Ekadashi | Jiyaguda Temple | V6 News",
+     "url": "https://youtube.com/shorts/lgPaaijOWE8",
+     "channel": "V6 News Telugu",
+     "views": 39098,
+     "hours": 5,
+     "views_per_hour": 7603,
      "level": "hot"
     }
    ]
@@ -66,7 +163,7 @@
      "topic": "archaeology-news",
      "title": "Medieval Hillfort Excavated in the Czech Republic",
      "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/",
-     "hours": 18,
+     "hours": 23,
      "level": "rising"
     }
    ]
@@ -139,6 +236,15 @@
      "yesterday": 10607,
      "median30": 5178,
      "ratio": 2.0,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Kozhikode Electrical Inspectorate issues safety guidelines for safe Christmas, New Year celebrations",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/kozhikode-electrical-inspectorate-issues-safety-guidelines-for-safe-christmas-new-year-celebrations/article71818143.ece]]>",
+     "hours": -5,
      "level": "rising"
     },
     {
@@ -330,26 +436,7 @@
      "topic": "niche:4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid,",
      "title": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
-     "hours": 16,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:mongolia",
-   "name": "mongolia",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:mongolia",
-     "query": "mongolia",
-     "traffic": 100,
-     "news": [
-      "How an alum is shaping the next generation of leaders in Mongolia"
-     ],
+     "hours": 21,
      "level": "rising"
     }
    ]
@@ -507,36 +594,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 2,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 185,
-     "median30": 86,
-     "ratio": 2.1,
-     "level": "rising"
     }
    ]
   },
