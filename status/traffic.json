@@ -1,39 +1,39 @@
 {
- "at": "2026-12-14T20:02:19Z",
+ "at": "2026-12-15T03:47:55Z",
  "window": {
-  "startDate": "2026-11-16",
-  "endDate": "2026-12-14"
+  "startDate": "2026-11-17",
+  "endDate": "2026-12-15"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 26165,
-   "estimatedMinutesWatched": 4253
+   "views": 26135,
+   "estimatedMinutesWatched": 4250
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 593,
-   "estimatedMinutesWatched": 77
+   "views": 592,
+   "estimatedMinutesWatched": 74
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 401,
-   "estimatedMinutesWatched": 66
+   "views": 398,
+   "estimatedMinutesWatched": 65
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 136,
+   "views": 135,
    "estimatedMinutesWatched": 17
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "videoOnDemand",
-   "views": 85,
+   "views": 84,
    "estimatedMinutesWatched": 46
   },
   {
@@ -63,7 +63,7 @@
   {
    "insightTrafficSourceType": "PLAYLIST",
    "creatorContentType": "videoOnDemand",
-   "views": 12,
+   "views": 11,
    "estimatedMinutesWatched": 3
   },
   {
@@ -71,12 +71,6 @@
    "creatorContentType": "videoOnDemand",
    "views": 9,
    "estimatedMinutesWatched": 8
-  },
-  {
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "creatorContentType": "shorts",
-   "views": 2,
-   "estimatedMinutesWatched": 0
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
@@ -89,19 +83,15 @@
    "creatorContentType": "shorts",
    "views": 2,
    "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "creatorContentType": "shorts",
+   "views": 1,
+   "estimatedMinutesWatched": 0
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-16",
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 1
-  },
-  {
-   "day": "2026-11-16",
-   "insightTrafficSourceType": "PLAYLIST",
-   "views": 1
-  },
   {
    "day": "2026-11-20",
    "insightTrafficSourceType": "PLAYLIST",
@@ -290,12 +280,12 @@
   {
    "day": "2026-12-11",
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 1
+   "views": 0
   },
   {
    "day": "2026-12-11",
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 82
+   "views": 81
   },
   {
    "day": "2026-12-11",
@@ -305,7 +295,7 @@
   {
    "day": "2026-12-11",
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 131
+   "views": 130
   },
   {
    "day": "2026-12-11",
@@ -315,7 +305,7 @@
   {
    "day": "2026-12-11",
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 65
+   "views": 62
   },
   {
    "day": "2026-12-11",
@@ -330,7 +320,7 @@
   {
    "day": "2026-12-11",
    "insightTrafficSourceType": "SHORTS",
-   "views": 3994
+   "views": 3964
   },
   {
    "day": "2026-12-12",
