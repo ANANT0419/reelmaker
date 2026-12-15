@@ -1,10 +1,9 @@
 {
- "at": "2026-12-15T00:23:42Z",
+ "at": "2026-12-15T01:23:43Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:UFC 335",
   "world:Ujjwal Nikam"
@@ -33,82 +32,6 @@
      "rank": 3,
      "views": 78300,
      "day": "2026-12-13",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 2,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadasi kalasham alankaram🙏#govinda #god #diy #decoration #puja #festival #shorts #trending",
-     "url": "https://youtube.com/shorts/yD5F-BHY_XU",
-     "channel": "Shreyaasudha",
-     "views": 430419,
-     "hours": 43,
-     "views_per_hour": 10088,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadashi rahsyam ✨🙏🏻 #ai #vaikuntaekadasi2026#fasting",
-     "url": "https://youtube.com/shorts/2_Q8Q8p55jw",
-     "channel": "ASMRshorts",
-     "views": 130429,
-     "hours": 21,
-     "views_per_hour": 6344,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் மற்றும் நேரம்🙏✨#short #god #ytstudio #govinda",
-     "url": "https://youtube.com/shorts/wnol0xmR7S8",
-     "channel": "Murugan Dharisanam",
-     "views": 301826,
-     "hours": 42,
-     "views_per_hour": 7107,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadasi 2026 Date & Time | வைகுண்ட ஏகாதசி தேதி மற்றும் நேரம் #short",
-     "url": "https://youtube.com/shorts/RE-25MELhrk",
-     "channel": "தெய்வ ஒலி தமிழ்",
-     "views": 86110,
-     "hours": 15,
-     "views_per_hour": 5891,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசிக்கு முன் ஸ்ரீரங்கத்தில் நடக்கும் ரகசியச் சடங்கு! 🙏 | பந்தக்கால் நடுதல்",
-     "url": "https://youtube.com/shorts/j_pnbuR0k2I",
-     "channel": "Nandeesar Mavatta Malar",
-     "views": 97337,
-     "hours": 15,
-     "views_per_hour": 6536,
      "level": "hot"
     }
    ]
@@ -185,7 +108,7 @@
      "topic": "archaeology-news",
      "title": "Medieval Hillfort Excavated in the Czech Republic",
      "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -433,7 +356,7 @@
      "topic": "niche:4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid,",
      "title": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -450,7 +373,7 @@
      "topic": "niche:45,000-year-old bones reveal we may have had ancient human diets all wrong",
      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-     "hours": 13,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -607,6 +530,27 @@
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 2,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
      "level": "watch"
     }
    ]
