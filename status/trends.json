@@ -1,9 +1,10 @@
 {
- "at": "2026-12-15T07:23:41Z",
+ "at": "2026-12-15T12:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha"
  ],
  "topics": [
@@ -30,6 +31,91 @@
      "rank": 3,
      "views": 64900,
      "day": "2026-12-14",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 2,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 185,
+     "median30": 86,
+     "ratio": 2.1,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதேசியின் முழு விவரங்கள் 🪔🦚🐓🙏",
+     "url": "https://youtube.com/shorts/fUr_1znp37I",
+     "channel": "life of wonder 🤔",
+     "views": 305727,
+     "hours": 28,
+     "views_per_hour": 10976,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "vaikunta ekadashi rahsyam ✨🙏🏻 #ai #vaikuntaekadasi2026#fasting",
+     "url": "https://youtube.com/shorts/2_Q8Q8p55jw",
+     "channel": "ASMRshorts",
+     "views": 178468,
+     "hours": 33,
+     "views_per_hour": 5481,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "🪔 ముక్కోటి ఏకాదశి రోజు, విష్ణుమూర్తి అనుగ్రహం కోసం, ఈ నాలుగు సమర్పించండి",
+     "url": "https://youtube.com/shorts/UA7VIIH_Ktg",
+     "channel": "shashitalks",
+     "views": 174565,
+     "hours": 27,
+     "views_per_hour": 6556,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசிக்கு முன் ஸ்ரீரங்கத்தில் நடக்கும் ரகசியச் சடங்கு! 🙏 | பந்தக்கால் நடுதல்",
+     "url": "https://youtube.com/shorts/j_pnbuR0k2I",
+     "channel": "Nandeesar Mavatta Malar",
+     "views": 144587,
+     "hours": 27,
+     "views_per_hour": 5376,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Sorgavasal Mantra Tamil | Vaikunta Ekadasi 2026 | சொர்க்கவாசல் கடக்கும்போது சொல்ல 1 வரி",
+     "url": "https://youtube.com/shorts/AqXtfY0uoz4",
+     "channel": "Aram Arivom",
+     "views": 60596,
+     "hours": 9,
+     "views_per_hour": 7027,
      "level": "hot"
     }
    ]
@@ -66,7 +152,7 @@
      "topic": "archaeology-news",
      "title": "Medieval Hillfort Excavated in the Czech Republic",
      "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/",
-     "hours": 12,
+     "hours": 17,
      "level": "rising"
     }
    ]
@@ -142,10 +228,28 @@
      "level": "rising"
     },
     {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "weather near me",
+     "traffic": 200,
+     "news": [
+      "Golf ball-sized hail reported as severe storms move through Southeast Texas"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
      "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
      "level": "rising"
     },
     {
@@ -323,43 +427,7 @@
      "topic": "niche:4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid,",
      "title": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
-     "hours": 10,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:45,000-year-old bones reveal we may have had ancient human diets all wrong",
-   "name": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "sciencedaily",
-     "topic": "niche:45,000-year-old bones reveal we may have had ancient human diets all wrong",
-     "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-     "hours": 20,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:silver palace redeem code",
-   "name": "silver palace redeem code",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:silver palace redeem code",
-     "query": "silver palace redeem code",
-     "traffic": 200,
-     "news": [
-      "All Silver Palace Codes &amp; How To Redeem Them (December 2026)"
-     ],
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -521,36 +589,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 2,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 185,
-     "median30": 86,
-     "ratio": 2.1,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "vivekananda",
    "name": "Swami Vivekananda's birthday (National Youth Day)",
    "state": "watch",
@@ -640,88 +678,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-14T12:23:45Z",
+   "fetched": "2026-12-15T12:23:49Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
      "by": "Don Toliver",
-     "n": 134
-    },
-    {
-     "name": "December Magic",
-     "by": "Peaceful Reveries",
-     "n": 98
+     "n": 117
     },
     {
      "name": "Hot Cocoa Swing",
      "by": "Peaceful Reveries",
-     "n": 43
+     "n": 55
+    },
+    {
+     "name": "December Magic",
+     "by": "Peaceful Reveries",
+     "n": 47
+    },
+    {
+     "name": "Last Christmas",
+     "by": "Wham!",
+     "n": 33
     },
     {
      "name": "Snowman",
      "by": "Sia",
+     "n": 31
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "by": "Mariah Carey",
      "n": 30
     },
     {
      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
      "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 30
-    },
-    {
-     "name": "Last Christmas",
-     "by": "Wham!",
-     "n": 30
+     "n": 29
     },
     {
      "name": "Last Christmas (Instrumental)",
      "by": "Wham!",
-     "n": 28
-    },
-    {
-     "name": "I Know What You Want x Madison Calley",
-     "by": "madisoncalley",
-     "n": 26
+     "n": 29
     },
     {
      "name": "Christmas Joy",
      "by": "Vladimir Takinov",
-     "n": 26
-    },
-    {
-     "name": "two faced",
-     "by": "purc",
-     "n": 26
+     "n": 27
     },
     {
      "name": "SHINE YOUR LIGHT",
      "by": "JVKE, Forrest Frank",
-     "n": 26
-    },
-    {
-     "name": "My Moon My Man",
-     "by": "Abachia",
      "n": 25
     },
     {
-     "name": "The End Of The World (From “Avengers: Doomsday”)",
-     "by": "SIENNA SPIRO",
-     "n": 25
+     "name": "Body Language",
+     "by": "Just4U",
+     "n": 24
     },
     {
-     "name": "Aeroplane (From \"Think Indie\")",
-     "by": "Paal Dabba",
-     "n": 25
+     "name": "I Know What You Want x Madison Calley",
+     "by": "madisoncalley",
+     "n": 22
     },
     {
      "name": "Saxophone Getting Louder",
      "by": "NDIOUGA KÉBÉ RECORDS",
-     "n": 24
+     "n": 22
+    },
+    {
+     "name": "two faced",
+     "by": "purc",
+     "n": 22
+    },
+    {
+     "name": "Aura Farming",
+     "by": "Mustafa Saboori",
+     "n": 19
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-14T12:23:45Z",
+   "fetched": "2026-12-15T12:23:49Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -739,7 +777,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-14T12:23:45Z",
+   "fetched": "2026-12-15T12:23:49Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -751,7 +789,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-14T12:23:45Z",
+   "fetched": "2026-12-15T12:23:49Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -797,7 +835,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-14T12:23:45Z",
+   "fetched": "2026-12-15T12:23:49Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -842,7 +880,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-14T12:23:45Z",
+   "fetched": "2026-12-15T12:23:49Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
@@ -861,17 +899,15 @@
     ]
    },
    {
-    "name": "my moon my man",
+    "name": "all i want for christmas is you",
     "sources": [
-     "metricool",
+     "buffer",
      "virlo"
     ]
    }
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
