@@ -1,11 +1,10 @@
 {
- "at": "2026-12-16T07:23:51Z",
+ "at": "2026-12-16T09:23:43Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha",
-  "world:King (2026 film)"
+  "world:Eetha"
  ],
  "topics": [
   {
@@ -50,26 +49,6 @@
      "rank": 6,
      "views": 49200,
      "ratio": 5.8,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:King (2026 film)",
-   "name": "King (2026 film)",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Upcoming Indian film by Siddharth Anand",
-     "source": "wikitop_in",
-     "topic": "world:King (2026 film)",
-     "article": "King_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 3,
-     "views": 73800,
-     "ratio": 7.8,
      "level": "hot",
      "world": true
     }
@@ -140,14 +119,14 @@
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
-     "item": "Last Christmas",
+     "item": "All I Want for Christmas Is You",
      "level": "rising"
     },
     {
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
+     "item": "Last Christmas",
      "level": "rising"
     },
     {
@@ -325,7 +304,7 @@
      "topic": "niche:Local Governor’s Tomb Uncovered in Egypt",
      "title": "Local Governor’s Tomb Uncovered in Egypt",
      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
-     "hours": 12,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -606,88 +585,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-15T12:23:49Z",
+   "fetched": "2026-12-16T09:23:43Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
-     "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-     "by": "Don Toliver",
-     "n": 117
-    },
-    {
      "name": "Hot Cocoa Swing",
      "by": "Peaceful Reveries",
-     "n": 55
+     "n": 235
     },
     {
-     "name": "December Magic",
-     "by": "Peaceful Reveries",
-     "n": 47
-    },
-    {
-     "name": "Last Christmas",
-     "by": "Wham!",
-     "n": 33
-    },
-    {
-     "name": "Snowman",
-     "by": "Sia",
-     "n": 31
-    },
-    {
-     "name": "All I Want for Christmas Is You",
-     "by": "Mariah Carey",
-     "n": 30
-    },
-    {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 29
-    },
-    {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
-     "n": 29
-    },
-    {
-     "name": "Christmas Joy",
-     "by": "Vladimir Takinov",
-     "n": 27
-    },
-    {
-     "name": "SHINE YOUR LIGHT",
-     "by": "JVKE, Forrest Frank",
-     "n": 25
-    },
-    {
-     "name": "Body Language",
-     "by": "Just4U",
-     "n": 24
-    },
-    {
-     "name": "I Know What You Want x Madison Calley",
-     "by": "madisoncalley",
-     "n": 22
-    },
-    {
-     "name": "Saxophone Getting Louder",
-     "by": "NDIOUGA KÉBÉ RECORDS",
-     "n": 22
-    },
-    {
-     "name": "two faced",
-     "by": "purc",
-     "n": 22
+     "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+     "by": "Don Toliver",
+     "n": 81
     },
     {
      "name": "Aura Farming",
      "by": "Mustafa Saboori",
-     "n": 19
+     "n": 45
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "by": "Mariah Carey",
+     "n": 37
+    },
+    {
+     "name": "Last Christmas",
+     "by": "Wham!",
+     "n": 36
+    },
+    {
+     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
+     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 35
+    },
+    {
+     "name": "SHINE YOUR LIGHT",
+     "by": "JVKE, Forrest Frank",
+     "n": 33
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 32
+    },
+    {
+     "name": "Snowman",
+     "by": "Sia",
+     "n": 30
+    },
+    {
+     "name": "Shounenki",
+     "by": "Tetsuya Takeda",
+     "n": 29
+    },
+    {
+     "name": "December Magic",
+     "by": "Peaceful Reveries",
+     "n": 29
+    },
+    {
+     "name": "two faced",
+     "by": "purc",
+     "n": 26
+    },
+    {
+     "name": "Aeroplane (From \"Think Indie\")",
+     "by": "Paal Dabba",
+     "n": 25
+    },
+    {
+     "name": "Solace",
+     "by": "Txmy",
+     "n": 25
+    },
+    {
+     "name": "Christmas Joy",
+     "by": "Vladimir Takinov",
+     "n": 25
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-15T12:23:49Z",
+   "fetched": "2026-12-16T09:23:43Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -705,7 +684,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-15T12:23:49Z",
+   "fetched": "2026-12-16T09:23:43Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -717,7 +696,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-15T12:23:49Z",
+   "fetched": "2026-12-16T09:23:43Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -763,7 +742,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-15T12:23:49Z",
+   "fetched": "2026-12-16T09:23:43Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -808,9 +787,14 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-15T12:23:49Z",
+   "fetched": "2026-12-16T09:23:43Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
+    {
+     "name": "If there's a viral healthy recipe on your feed, Diyaeatswell probably has a deadpan review of it",
+     "date": "Tue, 15 Dec 2026",
+     "url": "https://www.socialketchup.in/creators/diya-food-reviews-12912092"
+    },
     {
      "name": "#BingeRewind: The streaming trends that defined 2026",
      "date": "Fri, 11 Dec 2026",
@@ -820,22 +804,24 @@
   },
   "_consensus": [
    {
-    "name": "last christmas",
+    "name": "all i want for christmas is you",
     "sources": [
-     "metricool",
+     "buffer",
      "virlo"
     ]
    },
    {
-    "name": "all i want for christmas is you",
+    "name": "last christmas",
     "sources": [
-     "buffer",
+     "metricool",
      "virlo"
     ]
    }
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
