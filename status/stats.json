@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T15:16:01Z",
+ "at": "2026-12-16T17:05:53Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,7 +49,7 @@
   ]
  ],
  "channel": {
-  "viewCount": 38481,
+  "viewCount": 39072,
   "subscriberCount": 135,
   "videoCount": 55
  },
@@ -718,7 +718,29 @@
     "comments": 0,
     "shares": 1,
     "subscribersGained": 1,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      844
+     ],
+     [
+      "IN",
+      91
+     ],
+     [
+      "CA",
+      29
+     ],
+     [
+      "GB",
+      28
+     ],
+     [
+      "DE",
+      16
+     ]
+    ]
    }
   },
   {
@@ -886,7 +908,25 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 2,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      732
+     ],
+     [
+      "IN",
+      33
+     ],
+     [
+      "ID",
+      28
+     ],
+     [
+      "PH",
+      22
+     ]
+    ]
    }
   },
   {
@@ -919,7 +959,17 @@
     "comments": 0,
     "shares": 1,
     "subscribersGained": 1,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      439
+     ],
+     [
+      "US",
+      401
+     ]
+    ]
    }
   },
   {
@@ -950,7 +1000,21 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      343
+     ],
+     [
+      "US",
+      72
+     ],
+     [
+      "GB",
+      0
+     ]
+    ]
    }
   },
   {
@@ -981,7 +1045,13 @@
     "comments": 1,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      377
+     ]
+    ]
    }
   },
   {
@@ -993,7 +1063,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2331,
+   "viewCount": 2332,
    "likeCount": 70,
    "commentCount": 0,
    "sources": {
@@ -1014,7 +1084,29 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 1,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      1749
+     ],
+     [
+      "US",
+      246
+     ],
+     [
+      "GB",
+      26
+     ],
+     [
+      "CA",
+      22
+     ],
+     [
+      "MY",
+      21
+     ]
+    ]
    }
   },
   {
@@ -1029,6 +1121,11 @@
    "viewCount": 7,
    "likeCount": 2,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 2,
+    "NOTIFICATION": 1
+   },
    "analytics": {
     "views": 3,
     "estimatedMinutesWatched": 0,
@@ -1050,9 +1147,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 931,
-   "likeCount": 37,
-   "commentCount": 1
+   "viewCount": 941,
+   "likeCount": 38,
+   "commentCount": 1,
+   "sources": {}
   },
   {
    "episode": "0030",
@@ -1066,6 +1164,13 @@
    "viewCount": 847,
    "likeCount": 17,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_SEARCH": 21,
+    "YT_OTHER_PAGE": 5,
+    "SHORTS": 714
+   },
    "analytics": {
     "views": 759,
     "estimatedMinutesWatched": 69,
@@ -1075,7 +1180,21 @@
     "comments": 0,
     "shares": 1,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      308
+     ],
+     [
+      "US",
+      235
+     ],
+     [
+      "GB",
+      0
+     ]
+    ]
    }
   },
   {
@@ -1090,6 +1209,12 @@
    "viewCount": 335,
    "likeCount": 8,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_OTHER_PAGE": 6,
+    "SHORTS": 218
+   },
    "analytics": {
     "views": 227,
     "estimatedMinutesWatched": 18,
@@ -1099,7 +1224,13 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      159
+     ]
+    ]
    }
   },
   {
@@ -1114,6 +1245,10 @@
    "viewCount": 602,
    "likeCount": 17,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SHORTS": 10
+   },
    "analytics": {
     "views": 10,
     "estimatedMinutesWatched": 0,
@@ -1123,7 +1258,8 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": []
    }
   },
   {
@@ -1135,9 +1271,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 861,
+   "viewCount": 862,
    "likeCount": 41,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0034",
@@ -1151,6 +1288,16 @@
    "viewCount": 1729,
    "likeCount": 47,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 18,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 23,
+    "YT_OTHER_PAGE": 22,
+    "EXT_URL": 57,
+    "NOTIFICATION": 1,
+    "SHORTS": 1548
+   },
    "analytics": {
     "views": 1672,
     "estimatedMinutesWatched": 358,
@@ -1160,7 +1307,29 @@
     "comments": 0,
     "shares": 8,
     "subscribersGained": 2,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      953
+     ],
+     [
+      "US",
+      252
+     ],
+     [
+      "GB",
+      35
+     ],
+     [
+      "MY",
+      28
+     ],
+     [
+      "AU",
+      18
+     ]
+    ]
    }
   },
   {
@@ -1172,9 +1341,15 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 473,
+   "viewCount": 477,
    "likeCount": 11,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 13,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 382
+   },
    "analytics": {
     "views": 396,
     "estimatedMinutesWatched": 27,
@@ -1184,7 +1359,17 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      126
+     ],
+     [
+      "US",
+      114
+     ]
+    ]
    }
   },
   {
@@ -1199,6 +1384,14 @@
    "viewCount": 434,
    "likeCount": 8,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 7,
+    "NOTIFICATION": 1,
+    "SHORTS": 414
+   },
    "analytics": {
     "views": 432,
     "estimatedMinutesWatched": 33,
@@ -1208,7 +1401,17 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      163
+     ],
+     [
+      "GR",
+      0
+     ]
+    ]
    }
   },
   {
@@ -1223,6 +1426,11 @@
    "viewCount": 216,
    "likeCount": 5,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 2,
+    "SHORTS": 189
+   },
    "analytics": {
     "views": 191,
     "estimatedMinutesWatched": 16,
@@ -1232,7 +1440,13 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      83
+     ]
+    ]
    }
   },
   {
@@ -1247,6 +1461,14 @@
    "viewCount": 502,
    "likeCount": 17,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 15,
+    "YT_OTHER_PAGE": 6,
+    "SHORTS": 464
+   },
    "analytics": {
     "views": 491,
     "estimatedMinutesWatched": 77,
@@ -1256,7 +1478,17 @@
     "comments": 0,
     "shares": 1,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      194
+     ],
+     [
+      "IN",
+      140
+     ]
+    ]
    }
   },
   {
@@ -1271,6 +1503,15 @@
    "viewCount": 708,
    "likeCount": 30,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 5,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 21,
+    "YT_OTHER_PAGE": 9,
+    "NOTIFICATION": 4,
+    "SHORTS": 660
+   },
    "analytics": {
     "views": 700,
     "estimatedMinutesWatched": 105,
@@ -1280,7 +1521,17 @@
     "comments": 0,
     "shares": 1,
     "subscribersGained": 1,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      457
+     ],
+     [
+      "US",
+      97
+     ]
+    ]
    }
   },
   {
@@ -1292,9 +1543,16 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1209,
+   "viewCount": 1207,
    "likeCount": 16,
    "commentCount": 1,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 38,
+    "YT_OTHER_PAGE": 20,
+    "SHORTS": 1133
+   },
    "analytics": {
     "views": 1192,
     "estimatedMinutesWatched": 160,
@@ -1304,7 +1562,29 @@
     "comments": 1,
     "shares": 1,
     "subscribersGained": 1,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      367
+     ],
+     [
+      "IN",
+      314
+     ],
+     [
+      "DE",
+      53
+     ],
+     [
+      "GB",
+      43
+     ],
+     [
+      "TH",
+      29
+     ]
+    ]
    }
   },
   {
@@ -1316,9 +1596,18 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2387,
+   "viewCount": 2391,
    "likeCount": 62,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 75,
+    "YT_SEARCH": 79,
+    "YT_OTHER_PAGE": 29,
+    "EXT_URL": 2,
+    "NOTIFICATION": 1,
+    "SHORTS": 2113
+   },
    "analytics": {
     "views": 2299,
     "estimatedMinutesWatched": 454,
@@ -1328,7 +1617,29 @@
     "comments": 0,
     "shares": 4,
     "subscribersGained": 2,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      1547
+     ],
+     [
+      "US",
+      480
+     ],
+     [
+      "MY",
+      32
+     ],
+     [
+      "CA",
+      21
+     ],
+     [
+      "AU",
+      17
+     ]
+    ]
    }
   },
   {
@@ -1444,9 +1755,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 71,
+   "viewCount": 76,
    "likeCount": 5,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0051",
@@ -1459,7 +1771,8 @@
    "duration": "PT19S",
    "viewCount": 43,
    "likeCount": 2,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0052",
@@ -1470,9 +1783,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 114,
+   "viewCount": 147,
    "likeCount": 3,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0053",
@@ -1485,7 +1799,8 @@
    "duration": "PT21S",
    "viewCount": 287,
    "likeCount": 5,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0054",
@@ -1509,9 +1824,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 17,
-   "likeCount": 2,
-   "commentCount": 0
+   "viewCount": 80,
+   "likeCount": 5,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0056",
@@ -1525,6 +1841,12 @@
    "viewCount": 142,
    "likeCount": 11,
    "commentCount": 1,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 2,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 88
+   },
    "analytics": {
     "views": 91,
     "estimatedMinutesWatched": 15,
@@ -1534,7 +1856,13 @@
     "comments": 1,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      64
+     ]
+    ]
    }
   },
   {
@@ -1588,6 +1916,14 @@
    "viewCount": 421,
    "likeCount": 7,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 15,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS": 392
+   },
    "analytics": {
     "views": 417,
     "estimatedMinutesWatched": 48,
@@ -1597,7 +1933,21 @@
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "subscribersLost": 0
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      112
+     ],
+     [
+      "PH",
+      64
+     ],
+     [
+      "US",
+      46
+     ]
+    ]
    }
   },
   {
