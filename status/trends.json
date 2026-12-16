@@ -1,10 +1,9 @@
 {
- "at": "2026-12-16T12:23:45Z",
+ "at": "2026-12-16T13:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:King (2026 film)"
  ],
@@ -32,58 +31,6 @@
      "rank": 5,
      "views": 56600,
      "day": "2026-12-15",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 1,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 281,
-     "median30": 90,
-     "ratio": 3.1,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadasi rasi palan, Perumal worship, Sorgavasal darshan, 12 rasi luck percentage, Margazhi",
-     "url": "https://youtube.com/shorts/bt0mMH-L8cY",
-     "channel": "Simply Kovil",
-     "views": 358404,
-     "hours": 33,
-     "views_per_hour": 10928,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Sorgavasal Mantra Tamil | Vaikunta Ekadasi 2026 | சொர்க்கவாசல் கடக்கும்போது சொல்ல 1 வரி",
-     "url": "https://youtube.com/shorts/AqXtfY0uoz4",
-     "channel": "Aram Arivom",
-     "views": 220774,
-     "hours": 33,
-     "views_per_hour": 6768,
      "level": "hot"
     }
    ]
@@ -195,7 +142,7 @@
      "topic": "christmas-history",
      "title": "Excise department steps up raids across Keralam’s Kollam ahead of Christmas and New Year",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/excise-department-steps-up-raids-across-keralams-kollam-ahead-of-christmas-and-new-year/article71822392.ece]]>",
-     "hours": -5,
+     "hours": -4,
      "level": "rising"
     },
     {
@@ -376,6 +323,23 @@
    ]
   },
   {
+   "topic": "niche:146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "name": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "sciencedaily",
+     "topic": "niche:146,000-year-old discovery reveals the hidden genius of ancient humans",
+     "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+     "hours": 1,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
    "name": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
    "state": "watch",
@@ -387,7 +351,24 @@
      "topic": "niche:3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
      "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-     "hours": 0,
+     "hours": 1,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+   "name": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "sciencedaily",
+     "topic": "niche:Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+     "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -404,7 +385,7 @@
      "topic": "niche:Local Governor’s Tomb Uncovered in Egypt",
      "title": "Local Governor’s Tomb Uncovered in Egypt",
      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
-     "hours": 17,
+     "hours": 18,
      "level": "rising"
     }
    ]
@@ -421,7 +402,7 @@
      "topic": "niche:When Chennai’s Parthasarathy temple was almost demolished",
      "title": "When Chennai’s Parthasarathy temple was almost demolished",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/chennai/when-chennais-parthasarathy-temple-was-almost-demolished/article71817010.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -579,6 +560,36 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 1,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 281,
+     "median30": 90,
+     "ratio": 3.1,
+     "level": "rising"
     }
    ]
   },
