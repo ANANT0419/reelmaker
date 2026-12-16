@@ -1,10 +1,11 @@
 {
- "at": "2026-12-16T09:23:43Z",
+ "at": "2026-12-16T10:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha"
+  "world:Eetha",
+  "world:King (2026 film)"
  ],
  "topics": [
   {
@@ -48,7 +49,27 @@
      "project": "en.wikipedia",
      "rank": 6,
      "views": 49200,
-     "ratio": 5.8,
+     "ratio": 7.7,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:King (2026 film)",
+   "name": "King (2026 film)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Upcoming Indian film by Siddharth Anand",
+     "source": "wikitop_in",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 3,
+     "views": 73800,
+     "ratio": 7.8,
      "level": "hot",
      "world": true
     }
@@ -304,7 +325,7 @@
      "topic": "niche:Local Governor’s Tomb Uncovered in Egypt",
      "title": "Local Governor’s Tomb Uncovered in Egypt",
      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     }
    ]
