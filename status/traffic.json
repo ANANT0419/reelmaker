@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T03:47:46Z",
+ "at": "2026-12-16T14:53:03Z",
  "window": {
   "startDate": "2026-11-18",
   "endDate": "2026-12-16"
@@ -9,25 +9,25 @@
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 27678,
-   "estimatedMinutesWatched": 4410
+   "views": 27639,
+   "estimatedMinutesWatched": 4407
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 690,
-   "estimatedMinutesWatched": 89
+   "views": 698,
+   "estimatedMinutesWatched": 90
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 410,
-   "estimatedMinutesWatched": 66
+   "views": 407,
+   "estimatedMinutesWatched": 65
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 145,
+   "views": 144,
    "estimatedMinutesWatched": 18
   },
   {
@@ -39,7 +39,7 @@
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 61,
+   "views": 62,
    "estimatedMinutesWatched": 10
   },
   {
@@ -330,17 +330,17 @@
   {
    "day": "2026-12-12",
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 33
+   "views": 32
   },
   {
    "day": "2026-12-12",
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 5
+   "views": 6
   },
   {
    "day": "2026-12-12",
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 119
+   "views": 127
   },
   {
    "day": "2026-12-12",
@@ -350,7 +350,7 @@
   {
    "day": "2026-12-12",
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 62
+   "views": 59
   },
   {
    "day": "2026-12-12",
@@ -370,7 +370,7 @@
   {
    "day": "2026-12-12",
    "insightTrafficSourceType": "SHORTS",
-   "views": 4272
+   "views": 4233
   },
   {
    "day": "2026-12-13",
@@ -478,6 +478,10 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "doomsday movie trailer",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "f1 hans zimmer",
    "views": 2
   },
@@ -503,10 +507,6 @@
   },
   {
    "insightTrafficSourceDetail": "onsen",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "panchayat mla scene",
    "views": 2
   }
  ]
