@@ -1,18 +1,18 @@
 {
- "at": "2026-12-15T23:51:22Z",
+ "at": "2026-12-16T03:47:42Z",
  "state": "bad",
- "summary": "1 problem need attention: Claude tick heartbeat is 41.8 h old..",
+ "summary": "1 problem need attention: Claude tick heartbeat is 45.7 h old..",
  "score": 32,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49677710934"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49712681079"
   },
   "wf.produce": {
    "health": "warn",
    "note": "produce.yml failed 4 times in 7 days (branches: main); last 2026-12-09T16:24Z https://github.com/ANANT0419/reelmaker/actions/runs/4834855826",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49658448289"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49702570958"
   },
   "wf.render-check": {
    "health": "warn",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "instagram.yml failed 7 times in 7 days (branches: main); last 2026-12-12T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/49001766",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49598265430"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49703135130"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -37,22 +37,22 @@
   "wf.watchdog": {
    "health": "warn",
    "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 ready, nothing posted. ",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49676075600"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49711970224"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49673262234"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49709598496"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49655723865"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49701097141"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49665848503"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49703704373"
   },
   "wf.schedule-public": {
    "health": "warn",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49677791985"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49712927449"
   },
   "mod.produce": {
    "health": "ok",
@@ -286,7 +286,7 @@
   },
   "claude.ticks": {
    "health": "bad",
-   "note": "Claude tick heartbeat is 41.8 h old.",
+   "note": "Claude tick heartbeat is 45.7 h old.",
    "url": null
   },
   "claude.trend-watch": {
@@ -349,7 +349,7 @@
   {
    "what": "Repo interaction limit 'collaborators only' (protects the Mac runner)",
    "expires": "2027-06-10",
-   "days_left": 177,
+   "days_left": 176,
    "renew": "Settings \u2192 Moderation options \u2192 Interaction limits",
    "url": "https://github.com/ANANT0419/reelmaker/settings/interaction_limits",
    "node": "mac.runner"
@@ -357,7 +357,7 @@
   {
    "what": "cron-job.org GitHub token (fine-grained PAT, Actions r/w)",
    "expires": "2027-12-10",
-   "days_left": 360,
+   "days_left": 359,
    "renew": "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header",
    "url": "https://console.cron-job.org/jobs",
    "node": "svc.cronjob"
@@ -500,7 +500,7 @@
    "id": "meta.tick",
    "area": "meta",
    "level": "bad",
-   "text": "Claude tick heartbeat is 41.8 h old.",
+   "text": "Claude tick heartbeat is 45.7 h old.",
    "node": "claude.ticks"
   },
   {
@@ -549,7 +549,7 @@
    "id": "meta.wd-problem.0",
    "area": "meta",
    "level": "warn",
-   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 41.6 h ago: idle: all batches ready; 12 scheduled ahead. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How",
+   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 45.6 h ago: idle: all batches ready; 12 scheduled ahead. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How",
    "node": "wf.watchdog"
   },
   {
@@ -651,6 +651,13 @@
    "node": "status.reports"
   },
   {
+   "id": "left.report.research",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/research.md: last line 2026-12-13 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
    "id": "left.report.scheduler",
    "area": "leftovers",
    "level": "ok",
@@ -670,15 +677,22 @@
    "level": "ok",
    "text": "status/reports/thumbnails.md: last line 2026-12-12 (quiet chat?).",
    "node": "status.reports"
+  },
+  {
+   "id": "left.report.ticks",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/ticks.md: last line 2026-12-13 (quiet chat?).",
+   "node": "status.reports"
   }
  ],
  "cost": {
   "window_h": 24,
   "runs": 382,
-  "github_min": 1145,
+  "github_min": 1144,
   "mac_min": 0,
   "by_workflow_min": {
-   "clock.yml": 1100,
+   "clock.yml": 1099,
    "trends.yml": 16,
    "instagram.yml": 10,
    "watchdog.yml": 8,
@@ -717,6 +731,10 @@
   [
    "2026-12-15",
    400109
+  ],
+  [
+   "2026-12-16",
+   400160
   ]
  ]
 }
