@@ -1,9 +1,10 @@
 {
- "at": "2026-12-16T13:23:45Z",
+ "at": "2026-12-16T18:08:23Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:King (2026 film)"
  ],
@@ -31,6 +32,58 @@
      "rank": 5,
      "views": 56600,
      "day": "2026-12-15",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 1,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 281,
+     "median30": 90,
+     "ratio": 3.1,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta Ekadasi rasi palan, Perumal worship, Sorgavasal darshan, 12 rasi luck percentage, Margazhi",
+     "url": "https://youtube.com/shorts/bt0mMH-L8cY",
+     "channel": "Simply Kovil",
+     "views": 367336,
+     "hours": 39,
+     "views_per_hour": 9531,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Sorgavasal Mantra Tamil | Vaikunta Ekadasi 2026 | சொர்க்கவாசல் கடக்கும்போது சொல்ல 1 வரி",
+     "url": "https://youtube.com/shorts/AqXtfY0uoz4",
+     "channel": "Aram Arivom",
+     "views": 230071,
+     "hours": 38,
+     "views_per_hour": 5997,
      "level": "hot"
     }
    ]
@@ -135,15 +188,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Excise department steps up raids across Keralam’s Kollam ahead of Christmas and New Year",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/excise-department-steps-up-raids-across-keralams-kollam-ahead-of-christmas-and-new-year/article71822392.ece]]>",
-     "hours": -4,
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -334,7 +378,7 @@
      "topic": "niche:146,000-year-old discovery reveals the hidden genius of ancient humans",
      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-     "hours": 1,
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -351,7 +395,7 @@
      "topic": "niche:3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
      "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-     "hours": 1,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -368,7 +412,7 @@
      "topic": "niche:Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-     "hours": 1,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -385,24 +429,60 @@
      "topic": "niche:Local Governor’s Tomb Uncovered in Egypt",
      "title": "Local Governor’s Tomb Uncovered in Egypt",
      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
-     "hours": 18,
+     "hours": 23,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:When Chennai’s Parthasarathy temple was almost demolished",
-   "name": "When Chennai’s Parthasarathy temple was almost demolished",
+   "topic": "niche:Pappanji to be set ablaze at Fort Kochi’s Veli Ground too as Corporation steps i",
+   "name": "Pappanji to be set ablaze at Fort Kochi’s Veli Ground too as Corporation steps i",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:When Chennai’s Parthasarathy temple was almost demolished",
-     "title": "When Chennai’s Parthasarathy temple was almost demolished",
-     "url": "<![CDATA[https://www.thehindu.com/news/cities/chennai/when-chennais-parthasarathy-temple-was-almost-demolished/article71817010.ece]]>",
+     "topic": "niche:Pappanji to be set ablaze at Fort Kochi’s Veli Ground too as Corporation steps i",
+     "title": "Pappanji to be set ablaze at Fort Kochi’s Veli Ground too as Corporation steps in to organise event",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/pappanji-to-be-set-ablaze-at-fort-kochis-veli-ground-too-as-corporation-steps-in-to-organise-event/article71823835.ece]]>",
      "hours": -3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:President Droupadi Murmu offers prayers at temples in Rameswaram, Madurai",
+   "name": "President Droupadi Murmu offers prayers at temples in Rameswaram, Madurai",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:President Droupadi Murmu offers prayers at temples in Rameswaram, Madurai",
+     "title": "President Droupadi Murmu offers prayers at temples in Rameswaram, Madurai",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/president-droupadi-murmu-offers-prayers-at-temples-in-rameswaram-madurai/article71823416.ece]]>",
+     "hours": -4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:ivan toney",
+   "name": "ivan toney",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:ivan toney",
+     "query": "ivan toney",
+     "traffic": 200,
+     "news": [
+      "Al Ahli&apos;s Toney eclipses Ronaldo&apos;s Saudi Pro League scoring milestone"
+     ],
      "level": "rising"
     }
    ]
@@ -560,36 +640,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 1,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 281,
-     "median30": 90,
-     "ratio": 3.1,
-     "level": "rising"
     }
    ]
   },
