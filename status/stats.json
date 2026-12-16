@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:24:04Z",
+ "at": "2026-12-16T06:16:10Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 37952,
   "subscriberCount": 134,
-  "videoCount": 52
+  "videoCount": 53
  },
  "channel_days": [
   [
@@ -113,7 +113,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1533,
+   "viewCount": 1534,
    "likeCount": 44,
    "commentCount": 0,
    "sources": {
@@ -515,16 +515,16 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 933,
+   "viewCount": 935,
    "likeCount": 27,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 1,
-    "YT_CHANNEL": 1,
-    "YT_SEARCH": 39,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 42,
     "YT_OTHER_PAGE": 13,
-    "SHORTS": 875
+    "SHORTS": 869
    },
    "analytics": {
     "views": 929,
@@ -565,7 +565,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 993,
+   "viewCount": 994,
    "likeCount": 25,
    "commentCount": 0,
    "sources": {
@@ -943,12 +943,12 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 4,
+    "SUBSCRIBER": 3,
     "YT_CHANNEL": 1,
     "YT_SEARCH": 35,
     "YT_OTHER_PAGE": 12,
     "NOTIFICATION": 2,
-    "SHORTS": 962
+    "SHORTS": 960
    },
    "analytics": {
     "views": 1016,
@@ -1063,17 +1063,17 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2331,
+   "viewCount": 2329,
    "likeCount": 70,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 10,
     "YT_CHANNEL": 5,
-    "YT_SEARCH": 80,
-    "YT_OTHER_PAGE": 48,
+    "YT_SEARCH": 85,
+    "YT_OTHER_PAGE": 45,
     "NOTIFICATION": 4,
-    "SHORTS": 2164
+    "SHORTS": 2156
    },
    "analytics": {
     "views": 2311,
@@ -1147,8 +1147,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 767,
-   "likeCount": 33,
+   "viewCount": 858,
+   "likeCount": 36,
    "commentCount": 1,
    "sources": {}
   },
@@ -1169,7 +1169,7 @@
     "SUBSCRIBER": 3,
     "YT_SEARCH": 21,
     "YT_OTHER_PAGE": 5,
-    "SHORTS": 730
+    "SHORTS": 714
    },
    "analytics": {
     "views": 759,
@@ -1206,7 +1206,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 330,
+   "viewCount": 335,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {
@@ -1242,7 +1242,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 595,
+   "viewCount": 601,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -1271,7 +1271,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 823,
+   "viewCount": 845,
    "likeCount": 41,
    "commentCount": 0,
    "sources": {}
@@ -1285,7 +1285,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1726,
+   "viewCount": 1727,
    "likeCount": 47,
    "commentCount": 0,
    "sources": {
@@ -1341,7 +1341,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 468,
+   "viewCount": 470,
    "likeCount": 11,
    "commentCount": 0,
    "sources": {
@@ -1390,7 +1390,7 @@
     "YT_SEARCH": 5,
     "YT_OTHER_PAGE": 7,
     "NOTIFICATION": 1,
-    "SHORTS": 417
+    "SHORTS": 414
    },
    "analytics": {
     "views": 432,
@@ -1459,7 +1459,7 @@
    "publish_at": null,
    "duration": "PT29S",
    "viewCount": 497,
-   "likeCount": 16,
+   "likeCount": 17,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1543,7 +1543,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1206,
+   "viewCount": 1207,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1596,7 +1596,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2373,
+   "viewCount": 2377,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1755,7 +1755,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 54,
+   "viewCount": 56,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1770,7 +1770,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "viewCount": 38,
-   "likeCount": 1,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -1779,13 +1779,14 @@
    "video": "R_dXavvJxMc",
    "url": "https://youtube.com/shorts/R_dXavvJxMc",
    "title": "Why Is This Temple Tower Built From 'Floating' Bricks? #Shorts",
-   "published": "2026-12-10T21:10:12Z",
-   "privacy": "private",
-   "publish_at": "2026-12-16T02:30:00Z",
+   "published": "2026-12-16T02:30:07Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 41,
+   "likeCount": 1,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0053",
@@ -1835,7 +1836,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 139,
+   "viewCount": 140,
    "likeCount": 11,
    "commentCount": 1,
    "sources": {
@@ -1910,7 +1911,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 420,
+   "viewCount": 421,
    "likeCount": 7,
    "commentCount": 0,
    "sources": {
@@ -1919,7 +1920,7 @@
     "YT_CHANNEL": 1,
     "YT_SEARCH": 15,
     "YT_OTHER_PAGE": 2,
-    "SHORTS": 396
+    "SHORTS": 392
    },
    "analytics": {
     "views": 417,
