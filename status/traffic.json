@@ -1,8 +1,8 @@
 {
- "at": "2026-12-15T23:50:52Z",
+ "at": "2026-12-16T03:47:46Z",
  "window": {
-  "startDate": "2026-11-17",
-  "endDate": "2026-12-15"
+  "startDate": "2026-11-18",
+  "endDate": "2026-12-16"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
