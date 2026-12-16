@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:16:10Z",
+ "at": "2026-12-16T12:16:10Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 37952,
-  "subscriberCount": 134,
-  "videoCount": 53
+  "viewCount": 38481,
+  "subscriberCount": 135,
+  "videoCount": 54
  },
  "channel_days": [
   [
@@ -208,7 +208,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1706,
+   "viewCount": 1708,
    "likeCount": 34,
    "commentCount": 0,
    "sources": {
@@ -698,7 +698,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1390,
+   "viewCount": 1391,
    "likeCount": 35,
    "commentCount": 0,
    "sources": {
@@ -1063,7 +1063,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2329,
+   "viewCount": 2330,
    "likeCount": 70,
    "commentCount": 0,
    "sources": {
@@ -1118,7 +1118,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 6,
+   "viewCount": 7,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {
@@ -1147,8 +1147,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 858,
-   "likeCount": 36,
+   "viewCount": 908,
+   "likeCount": 37,
    "commentCount": 1,
    "sources": {}
   },
@@ -1161,8 +1161,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 846,
-   "likeCount": 16,
+   "viewCount": 847,
+   "likeCount": 17,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1242,7 +1242,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 601,
+   "viewCount": 602,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -1271,7 +1271,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 845,
+   "viewCount": 856,
    "likeCount": 41,
    "commentCount": 0,
    "sources": {}
@@ -1285,7 +1285,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1727,
+   "viewCount": 1728,
    "likeCount": 47,
    "commentCount": 0,
    "sources": {
@@ -1341,7 +1341,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 470,
+   "viewCount": 471,
    "likeCount": 11,
    "commentCount": 0,
    "sources": {
@@ -1458,7 +1458,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 497,
+   "viewCount": 499,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -1596,7 +1596,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2377,
+   "viewCount": 2379,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1755,7 +1755,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 56,
+   "viewCount": 66,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1769,7 +1769,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT19S",
-   "viewCount": 38,
+   "viewCount": 41,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -1783,8 +1783,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 41,
-   "likeCount": 1,
+   "viewCount": 88,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -1793,13 +1793,14 @@
    "video": "8qhxXcd7lQU",
    "url": "https://youtube.com/shorts/8qhxXcd7lQU",
    "title": "Does This Temple Pillar Really Hang in the Air? #Shorts",
-   "published": "2026-12-10T21:11:44Z",
-   "privacy": "private",
-   "publish_at": "2026-12-16T07:30:00Z",
+   "published": "2026-12-16T07:30:16Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 248,
+   "likeCount": 4,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0054",
@@ -1836,7 +1837,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT44S",
-   "viewCount": 140,
+   "viewCount": 142,
    "likeCount": 11,
    "commentCount": 1,
    "sources": {
