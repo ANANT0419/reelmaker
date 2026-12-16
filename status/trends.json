@@ -1,10 +1,9 @@
 {
- "at": "2026-12-16T00:23:44Z",
+ "at": "2026-12-16T01:23:40Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha"
  ],
  "topics": [
@@ -31,91 +30,6 @@
      "rank": 3,
      "views": 64900,
      "day": "2026-12-14",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 1,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 185,
-     "median30": 88,
-     "ratio": 2.1,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadashi rahsyam ✨🙏🏻 #ai #vaikuntaekadasi2026#fasting",
-     "url": "https://youtube.com/shorts/2_Q8Q8p55jw",
-     "channel": "ASMRshorts",
-     "views": 226911,
-     "hours": 45,
-     "views_per_hour": 5092,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadasi rasi palan, Perumal worship, Sorgavasal darshan, 12 rasi luck percentage, Margazhi",
-     "url": "https://youtube.com/shorts/bt0mMH-L8cY",
-     "channel": "Simply Kovil",
-     "views": 302577,
-     "hours": 21,
-     "views_per_hour": 14549,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🪔 ముక్కోటి ఏకాదశి రోజు, విష్ణుమూర్తి అనుగ్రహం కోసం, ఈ నాలుగు సమర్పించండి",
-     "url": "https://youtube.com/shorts/UA7VIIH_Ktg",
-     "channel": "shashitalks",
-     "views": 235264,
-     "hours": 39,
-     "views_per_hour": 6091,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Sorgavasal Mantra Tamil | Vaikunta Ekadasi 2026 | சொர்க்கவாசல் கடக்கும்போது சொல்ல 1 வரி",
-     "url": "https://youtube.com/shorts/AqXtfY0uoz4",
-     "channel": "Aram Arivom",
-     "views": 203248,
-     "hours": 21,
-     "views_per_hour": 9856,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశినాడు వచ్చి మీ  జన్మ ధన్యం చేసుకోండి | Vaikunta Ekadashi | Jiyaguda Temple | V6 News",
-     "url": "https://youtube.com/shorts/lgPaaijOWE8",
-     "channel": "V6 News Telugu",
-     "views": 62272,
-     "hours": 11,
-     "views_per_hour": 5589,
      "level": "hot"
     }
    ]
@@ -207,7 +121,7 @@
      "topic": "christmas-history",
      "title": "Kozhikode Electrical Inspectorate issues safety guidelines for safe Christmas, New Year celebrations",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/kozhikode-electrical-inspectorate-issues-safety-guidelines-for-safe-christmas-new-year-celebrations/article71818143.ece]]>",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     },
     {
@@ -399,7 +313,7 @@
      "topic": "niche:Local Governor’s Tomb Uncovered in Egypt",
      "title": "Local Governor’s Tomb Uncovered in Egypt",
      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -557,6 +471,36 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 1,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 185,
+     "median30": 88,
+     "ratio": 2.1,
+     "level": "rising"
     }
    ]
   },
