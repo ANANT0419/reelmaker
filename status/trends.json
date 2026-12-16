@@ -1,10 +1,11 @@
 {
- "at": "2026-12-16T01:23:40Z",
+ "at": "2026-12-16T04:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Eetha"
+  "world:Eetha",
+  "world:King (2026 film)"
  ],
  "topics": [
   {
@@ -17,9 +18,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 16,
-     "views": 84349,
-     "day": "2026-12-14",
+     "rank": 19,
+     "views": 73536,
+     "day": "2026-12-15",
      "level": "hot"
     },
     {
@@ -27,9 +28,9 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 3,
-     "views": 64900,
-     "day": "2026-12-14",
+     "rank": 5,
+     "views": 56600,
+     "day": "2026-12-15",
      "level": "hot"
     }
    ]
@@ -46,9 +47,29 @@
      "topic": "world:Eetha",
      "article": "Eetha",
      "project": "en.wikipedia",
-     "rank": 4,
-     "views": 64600,
-     "ratio": 7.7,
+     "rank": 6,
+     "views": 49200,
+     "ratio": 5.8,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:King (2026 film)",
+   "name": "King (2026 film)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Upcoming Indian film by Siddharth Anand",
+     "source": "wikitop_in",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 3,
+     "views": 73800,
+     "ratio": 7.8,
      "level": "hot",
      "world": true
     }
@@ -121,7 +142,7 @@
      "topic": "christmas-history",
      "title": "Kozhikode Electrical Inspectorate issues safety guidelines for safe Christmas, New Year celebrations",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/kozhikode-electrical-inspectorate-issues-safety-guidelines-for-safe-christmas-new-year-celebrations/article71818143.ece]]>",
-     "hours": 2,
+     "hours": 5,
      "level": "rising"
     },
     {
@@ -313,7 +334,7 @@
      "topic": "niche:Local Governor’s Tomb Uncovered in Egypt",
      "title": "Local Governor’s Tomb Uncovered in Egypt",
      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
-     "hours": 6,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -446,9 +467,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 4188,
-     "median30": 1516,
-     "ratio": 2.8,
+     "yesterday": 4292,
+     "median30": 1649,
+     "ratio": 2.6,
      "level": "rising"
     }
    ]
@@ -497,9 +518,9 @@
      "source": "wiki",
      "topic": "vaikuntha-ekadashi",
      "article": "Vaikuntha_Ekadashi",
-     "yesterday": 185,
-     "median30": 88,
-     "ratio": 2.1,
+     "yesterday": 281,
+     "median30": 90,
+     "ratio": 3.1,
      "level": "rising"
     }
    ]
