@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T02:24:01Z",
+ "at": "2026-12-17T06:16:17Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 39072,
+  "viewCount": 39650,
   "subscriberCount": 136,
-  "videoCount": 55
+  "videoCount": 57
  },
  "channel_days": [
   [
@@ -1072,7 +1072,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2333,
+   "viewCount": 2334,
    "likeCount": 70,
    "commentCount": 0,
    "sources": {
@@ -1157,7 +1157,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 958,
+   "viewCount": 971,
    "likeCount": 38,
    "commentCount": 1,
    "sources": {
@@ -1331,8 +1331,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 866,
-   "likeCount": 42,
+   "viewCount": 867,
+   "likeCount": 43,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 1,
@@ -1375,7 +1375,7 @@
    "publish_at": null,
    "duration": "PT28S",
    "viewCount": 1729,
-   "likeCount": 47,
+   "likeCount": 48,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1549,7 +1549,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 506,
+   "viewCount": 507,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -1738,13 +1738,14 @@
    "video": "-34iq2i7eK0",
    "url": "https://youtube.com/shorts/-34iq2i7eK0",
    "title": "The World's Largest Hindu Temple Has a Town Inside It #Shorts",
-   "published": "2026-12-10T09:43:36Z",
-   "privacy": "private",
-   "publish_at": "2026-12-17T05:00:00Z",
+   "published": "2026-12-17T05:00:22Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 27,
+   "likeCount": 1,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0043",
@@ -1888,7 +1889,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 169,
+   "viewCount": 187,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {}
@@ -1902,8 +1903,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 504,
-   "likeCount": 12,
+   "viewCount": 512,
+   "likeCount": 14,
    "commentCount": 0,
    "sources": {}
   },
@@ -1912,13 +1913,14 @@
    "video": "-ROTeRS0uJ4",
    "url": "https://youtube.com/shorts/-ROTeRS0uJ4",
    "title": "Why Do Lakhs Shave Their Heads at This Temple? #Shorts",
-   "published": "2026-12-10T22:06:46Z",
-   "privacy": "private",
-   "publish_at": "2026-12-17T02:30:00Z",
+   "published": "2026-12-17T02:30:27Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 188,
+   "likeCount": 5,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0055",
@@ -1929,7 +1931,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 124,
+   "viewCount": 127,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
