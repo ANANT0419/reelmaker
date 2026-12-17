@@ -1,46 +1,46 @@
 {
- "at": "2026-12-16T14:53:03Z",
+ "at": "2026-12-17T03:48:06Z",
  "window": {
-  "startDate": "2026-11-18",
-  "endDate": "2026-12-16"
+  "startDate": "2026-11-19",
+  "endDate": "2026-12-17"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 27639,
-   "estimatedMinutesWatched": 4407
+   "views": 29569,
+   "estimatedMinutesWatched": 4660
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 698,
-   "estimatedMinutesWatched": 90
+   "views": 763,
+   "estimatedMinutesWatched": 97
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 407,
-   "estimatedMinutesWatched": 65
+   "views": 449,
+   "estimatedMinutesWatched": 73
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 144,
-   "estimatedMinutesWatched": 18
-  },
-  {
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "creatorContentType": "videoOnDemand",
-   "views": 91,
-   "estimatedMinutesWatched": 50
+   "views": 165,
+   "estimatedMinutesWatched": 21
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 62,
-   "estimatedMinutesWatched": 10
+   "views": 100,
+   "estimatedMinutesWatched": 13
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "creatorContentType": "videoOnDemand",
+   "views": 93,
+   "estimatedMinutesWatched": 50
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -51,7 +51,7 @@
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 22,
+   "views": 23,
    "estimatedMinutesWatched": 5
   },
   {
@@ -69,8 +69,14 @@
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
    "creatorContentType": "videoOnDemand",
-   "views": 9,
-   "estimatedMinutesWatched": 8
+   "views": 10,
+   "estimatedMinutesWatched": 10
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "creatorContentType": "shorts",
+   "views": 2,
+   "estimatedMinutesWatched": 0
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
@@ -82,12 +88,6 @@
    "insightTrafficSourceType": "RELATED_VIDEO",
    "creatorContentType": "shorts",
    "views": 2,
-   "estimatedMinutesWatched": 0
-  },
-  {
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "creatorContentType": "shorts",
-   "views": 1,
    "estimatedMinutesWatched": 0
   }
  ],
@@ -406,15 +406,55 @@
    "day": "2026-12-13",
    "insightTrafficSourceType": "SHORTS",
    "views": 1543
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 1
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 23
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 38
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 65
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 42
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 1
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 1930
   }
  ],
  "search_terms": [
   {
-   "insightTrafficSourceDetail": "ellora caves",
-   "views": 6
+   "insightTrafficSourceDetail": "hampi temple",
+   "views": 7
   },
   {
-   "insightTrafficSourceDetail": "hampi temple",
+   "insightTrafficSourceDetail": "ellora caves",
    "views": 6
   },
   {
@@ -506,7 +546,7 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "onsen",
+   "insightTrafficSourceDetail": "nishiyama onsen keiunkan",
    "views": 2
   }
  ]
