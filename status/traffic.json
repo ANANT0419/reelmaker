@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T03:48:06Z",
+ "at": "2026-12-17T10:34:10Z",
  "window": {
   "startDate": "2026-11-19",
   "endDate": "2026-12-17"
@@ -9,20 +9,20 @@
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 29569,
+   "views": 29550,
    "estimatedMinutesWatched": 4660
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 763,
+   "views": 765,
    "estimatedMinutesWatched": 97
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 449,
-   "estimatedMinutesWatched": 73
+   "views": 446,
+   "estimatedMinutesWatched": 72
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -390,12 +390,12 @@
   {
    "day": "2026-12-13",
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 98
+   "views": 100
   },
   {
    "day": "2026-12-13",
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 12
+   "views": 9
   },
   {
    "day": "2026-12-13",
@@ -405,7 +405,7 @@
   {
    "day": "2026-12-13",
    "insightTrafficSourceType": "SHORTS",
-   "views": 1543
+   "views": 1524
   },
   {
    "day": "2026-12-14",
