@@ -1,10 +1,9 @@
 {
- "at": "2026-12-17T00:22:02Z",
+ "at": "2026-12-17T01:23:41Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Eetha",
   "world:King (2026 film)"
  ],
@@ -32,69 +31,6 @@
      "rank": 5,
      "views": 56600,
      "day": "2026-12-15",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 0,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 281,
-     "median30": 93,
-     "ratio": 3.0,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadasi rasi palan, Perumal worship, Sorgavasal darshan, 12 rasi luck percentage, Margazhi",
-     "url": "https://youtube.com/shorts/bt0mMH-L8cY",
-     "channel": "Simply Kovil",
-     "views": 369284,
-     "hours": 45,
-     "views_per_hour": 8249,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Sorgavasal Mantra Tamil | Vaikunta Ekadasi 2026 | சொர்க்கவாசல் கடக்கும்போது சொல்ல 1 வரி",
-     "url": "https://youtube.com/shorts/AqXtfY0uoz4",
-     "channel": "Aram Arivom",
-     "views": 233575,
-     "hours": 45,
-     "views_per_hour": 5238,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ద్వారం టోకెన్ రాలేదా? మీకు ఇంకా ఛాన్స్ ఉంది! | TTD Darshan",
-     "url": "https://youtube.com/shorts/emA1wl0ONbE",
-     "channel": "A Routine Guy",
-     "views": 136765,
-     "hours": 17,
-     "views_per_hour": 8145,
      "level": "hot"
     }
    ]
@@ -199,17 +135,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "white",
-     "traffic": 200,
-     "news": [
-      "Who will see a White Christmas? Map shows where snow is most likely"
-     ],
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -400,7 +325,7 @@
      "topic": "niche:146,000-year-old discovery reveals the hidden genius of ancient humans",
      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -417,7 +342,7 @@
      "topic": "niche:3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
      "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -434,7 +359,7 @@
      "topic": "niche:Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -451,7 +376,7 @@
      "topic": "niche:Punjab assembly condemns recent demolition of Gurdwara Sahib in Gujarat’s Vishna",
      "title": "Punjab assembly condemns recent demolition of Gurdwara Sahib in Gujarat’s Vishnagar",
      "url": "<![CDATA[https://www.thehindu.com/news/national/punjab/punjab-assembly-condemns-recent-demolition-of-gurdwara-sahibin-gujarats-vishnagar/article71823819.ece]]>",
-     "hours": -1,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -609,6 +534,36 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 0,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 281,
+     "median30": 93,
+     "ratio": 3.0,
+     "level": "rising"
     }
    ]
   },
