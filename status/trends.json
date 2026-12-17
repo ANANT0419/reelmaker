@@ -1,10 +1,9 @@
 {
- "at": "2026-12-17T06:18:18Z",
+ "at": "2026-12-17T07:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Ah Meng"
  ],
  "topics": [
@@ -36,54 +35,13 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 0,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 284,
-     "median30": 94,
-     "ratio": 3.0,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ద్వారం టోకెన్ రాలేదా? మీకు ఇంకా ఛాన్స్ ఉంది! | TTD Darshan",
-     "url": "https://youtube.com/shorts/emA1wl0ONbE",
-     "channel": "A Routine Guy",
-     "views": 139263,
-     "hours": 23,
-     "views_per_hour": 6127,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Ah Meng",
    "name": "Ah Meng",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Specific female Sumatran orangutan",
+     "description": "Sumatran orangutan (1960–2008)",
      "source": "wikitop",
      "topic": "world:Ah Meng",
      "article": "Ah_Meng",
@@ -348,7 +306,7 @@
      "topic": "niche:146,000-year-old discovery reveals the hidden genius of ancient humans",
      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -365,7 +323,7 @@
      "topic": "niche:3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
      "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -382,7 +340,7 @@
      "topic": "niche:Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -540,6 +498,36 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 0,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 284,
+     "median30": 94,
+     "ratio": 3.0,
+     "level": "rising"
     }
    ]
   },
@@ -875,8 +863,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
