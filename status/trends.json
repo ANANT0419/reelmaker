@@ -1,9 +1,10 @@
 {
- "at": "2026-12-17T07:23:50Z",
+ "at": "2026-12-17T12:23:42Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Ah Meng"
  ],
  "topics": [
@@ -35,13 +36,87 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 0,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 284,
+     "median30": 94,
+     "ratio": 3.0,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Tirumala Vaikunta Dwara Darshan 2026 | తిరుమల భక్తులకు గుడ్ న్యూస్ 8 రోజులు ఉచిత వైకుంఠ ద్వార దర్శనం",
+     "url": "https://youtube.com/shorts/VfZcL6Z6ZVc",
+     "channel": "Zee Telugu News",
+     "views": 167680,
+     "hours": 12,
+     "views_per_hour": 14101,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி 2026! சொர்க்கவாசல் திறக்கும் இந்த நாளில் இதை மட்டும் மறந்துவிடாதீர்கள்! @Shri guruji",
+     "url": "https://youtube.com/shorts/T1DZQgPztoM",
+     "channel": "Shri Guruji",
+     "views": 126453,
+     "hours": 23,
+     "views_per_hour": 5410,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంట ఏకాదశి ముక్కోటి ఏకాదశి",
+     "url": "https://youtube.com/shorts/mTi_PvVQbvU",
+     "channel": "SATHYA SAREES",
+     "views": 110418,
+     "hours": 19,
+     "views_per_hour": 5935,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ವೈಕುಂಠ ಏಕಾದಶಿಗೆ TTD ದೇವಸ್ಥಾನ ಸಜ್ಜು! ಡಿಸೆಂಬರ್ 20ರಂದು ಬೆಳಗ್ಗೆ 3ರಿಂದ ವಿಶೇಷ ದರ್ಶನ | karunada talks",
+     "url": "https://youtube.com/shorts/63MBaSu2Vl4",
+     "channel": "Karunada Talks",
+     "views": 162711,
+     "hours": 23,
+     "views_per_hour": 7070,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Ah Meng",
    "name": "Ah Meng",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Sumatran orangutan (1960–2008)",
+     "description": "Sumatran orangutan and Singapore tourism icon (1960–2008)",
      "source": "wikitop",
      "topic": "world:Ah Meng",
      "article": "Ah_Meng",
@@ -123,6 +198,28 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "delivery protection act",
+     "traffic": 100,
+     "news": [
+      "NYC Delivery Protection Act: Amazon warns of $5 surcharge ahead of City Council vote"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "anthropic cofounder 2027 predictions",
+     "traffic": 500,
+     "news": [
+      "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder"
+     ],
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -306,41 +403,41 @@
      "topic": "niche:146,000-year-old discovery reveals the hidden genius of ancient humans",
      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-     "hours": 19,
+     "hours": 24,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
-   "name": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
+   "topic": "niche:Historian wants Cholemarri ninth-century battlefield turned into heritage touris",
+   "name": "Historian wants Cholemarri ninth-century battlefield turned into heritage touris",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "livescience",
-     "topic": "niche:3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with",
-     "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
-     "url": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-     "hours": 19,
+     "feed": "thehindu-national",
+     "topic": "niche:Historian wants Cholemarri ninth-century battlefield turned into heritage touris",
+     "title": "Historian wants Cholemarri ninth-century battlefield turned into heritage tourism site",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/historian-wants-cholemarri-ninth-century-battlefield-turned-into-heritage-tourism-site/article71826795.ece]]>",
+     "hours": -4,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-   "name": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+   "topic": "niche:Youth must stay connected to civilisational heritage while embracing technology:",
+   "name": "Youth must stay connected to civilisational heritage while embracing technology:",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "sciencedaily",
-     "topic": "niche:Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-     "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-     "hours": 19,
+     "feed": "thehindu-national",
+     "topic": "niche:Youth must stay connected to civilisational heritage while embracing technology:",
+     "title": "Youth must stay connected to civilisational heritage while embracing technology: President Murmu",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/youth-must-stay-connected-to-civilisational-heritage-while-embracing-technology-president-murmu/article71826191.ece]]>",
+     "hours": -3,
      "level": "rising"
     }
    ]
@@ -498,36 +595,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 0,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 284,
-     "median30": 94,
-     "ratio": 3.0,
-     "level": "rising"
     }
    ]
   },
@@ -863,6 +930,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
