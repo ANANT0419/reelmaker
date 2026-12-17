@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T08:33:45Z",
+ "at": "2026-12-17T12:16:21Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 39650,
   "subscriberCount": 136,
-  "videoCount": 57
+  "videoCount": 58
  },
  "channel_days": [
   [
@@ -113,7 +113,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1537,
+   "viewCount": 1538,
    "likeCount": 44,
    "commentCount": 0,
    "sources": {
@@ -566,7 +566,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 995,
+   "viewCount": 996,
    "likeCount": 25,
    "commentCount": 0,
    "sources": {
@@ -896,7 +896,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1064,
+   "viewCount": 1065,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1072,7 +1072,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2336,
+   "viewCount": 2338,
    "likeCount": 71,
    "commentCount": 0,
    "sources": {
@@ -1157,8 +1157,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 972,
-   "likeCount": 39,
+   "viewCount": 975,
+   "likeCount": 40,
    "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1286,8 +1286,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 601,
-   "likeCount": 17,
+   "viewCount": 602,
+   "likeCount": 18,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1331,7 +1331,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 872,
+   "viewCount": 873,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1374,7 +1374,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1732,
+   "viewCount": 1734,
    "likeCount": 48,
    "commentCount": 0,
    "sources": {
@@ -1687,7 +1687,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2412,
+   "viewCount": 2414,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1742,8 +1742,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 296,
-   "likeCount": 12,
+   "viewCount": 661,
+   "likeCount": 32,
    "commentCount": 0,
    "sources": {}
   },
@@ -1752,13 +1752,14 @@
    "video": "h4yApwgbuuM",
    "url": "https://youtube.com/shorts/h4yApwgbuuM",
    "title": "This Temple Tower Waited Centuries to Be Finished. It Was Done in 1987 #Shorts",
-   "published": "2026-12-11T02:33:21Z",
-   "privacy": "private",
-   "publish_at": "2026-12-17T10:30:00Z",
+   "published": "2026-12-17T10:30:10Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 47,
+   "likeCount": 4,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0044",
@@ -1889,7 +1890,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 190,
+   "viewCount": 194,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {}
@@ -1903,8 +1904,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 544,
-   "likeCount": 16,
+   "viewCount": 573,
+   "likeCount": 19,
    "commentCount": 0,
    "sources": {}
   },
@@ -1917,8 +1918,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 243,
-   "likeCount": 6,
+   "viewCount": 259,
+   "likeCount": 8,
    "commentCount": 0,
    "sources": {}
   },
@@ -1931,7 +1932,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 140,
+   "viewCount": 149,
    "likeCount": 7,
    "commentCount": 0,
    "sources": {}
