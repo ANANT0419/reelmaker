@@ -1,9 +1,10 @@
 {
- "at": "2026-12-17T13:23:42Z",
+ "at": "2026-12-17T18:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Ah Meng"
  ],
  "topics": [
@@ -35,13 +36,87 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "vaikuntha-ekadashi",
+     "name": "Vaikuntha Ekadashi",
+     "date": "2026-12-20",
+     "post_on": "2026-12-17",
+     "days_left": 0,
+     "peak_last_year": 33233,
+     "kind": "festival",
+     "angle": "Srirangam batch 0042-0045",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 284,
+     "median30": 94,
+     "ratio": 3.0,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Tirumala Vaikunta Dwara Darshan 2026 | తిరుమల భక్తులకు గుడ్ న్యూస్ 8 రోజులు ఉచిత వైకుంఠ ద్వార దర్శనం",
+     "url": "https://youtube.com/shorts/VfZcL6Z6ZVc",
+     "channel": "Zee Telugu News",
+     "views": 241518,
+     "hours": 18,
+     "views_per_hour": 13499,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி 2026! சொர்க்கவாசல் திறக்கும் இந்த நாளில் இதை மட்டும் மறந்துவிடாதீர்கள்! @Shri guruji",
+     "url": "https://youtube.com/shorts/T1DZQgPztoM",
+     "channel": "Shri Guruji",
+     "views": 150619,
+     "hours": 29,
+     "views_per_hour": 5128,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta dwara darshanam 2026 dates #vaikuntadwaradarshan #vaikuntaekadashi #tirumala #trending",
+     "url": "https://youtube.com/shorts/wAGKds8yhHU",
+     "channel": "Samhi Diaries",
+     "views": 133524,
+     "hours": 10,
+     "views_per_hour": 13571,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంట ఏకాదశి ముక్కోటి ఏకాదశి",
+     "url": "https://youtube.com/shorts/mTi_PvVQbvU",
+     "channel": "SATHYA SAREES",
+     "views": 185243,
+     "hours": 25,
+     "views_per_hour": 7529,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Ah Meng",
    "name": "Ah Meng",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Sumatran orangutan and Singapore tourism icon (1960–2008)",
+     "description": "Specific female Sumatran orangutan",
      "source": "wikitop",
      "topic": "world:Ah Meng",
      "article": "Ah_Meng",
@@ -125,14 +200,12 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
+     "source": "news",
+     "feed": "thehindu-national",
      "topic": "christmas-history",
-     "query": "christmas music",
-     "traffic": 500,
-     "news": [
-      "Finding Light in the Dark: Christmas Songs and Grief"
-     ],
+     "title": "Pallium India to hosts Christmas and New Year celebrations",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece]]>",
+     "hours": -4,
      "level": "rising"
     },
     {
@@ -317,7 +390,7 @@
      "topic": "niche:Ancient cave walls have been hiding human DNA for thousands of years",
      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-     "hours": 11,
+     "hours": 16,
      "level": "rising"
     }
    ]
@@ -334,23 +407,23 @@
      "topic": "niche:Ancient “penis worms” hold genetic secrets from the dawn of animal life",
      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-     "hours": 2,
+     "hours": 7,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Historian wants Cholemarri ninth-century battlefield turned into heritage touris",
-   "name": "Historian wants Cholemarri ninth-century battlefield turned into heritage touris",
+   "topic": "niche:Jain Tales of Moksha, a translation of the 10th-century Vaddaradhane, launched",
+   "name": "Jain Tales of Moksha, a translation of the 10th-century Vaddaradhane, launched",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Historian wants Cholemarri ninth-century battlefield turned into heritage touris",
-     "title": "Historian wants Cholemarri ninth-century battlefield turned into heritage tourism site",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/andhra-pradesh/historian-wants-cholemarri-ninth-century-battlefield-turned-into-heritage-tourism-site/article71826795.ece]]>",
+     "topic": "niche:Jain Tales of Moksha, a translation of the 10th-century Vaddaradhane, launched",
+     "title": "Jain Tales of Moksha, a translation of the 10th-century Vaddaradhane, launched",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/karnataka/jain-tales-of-moksha-a-translation-of-the-10th-century-vaddaradhane-launched/article71828014.ece]]>",
      "hours": -3,
      "level": "rising"
     }
@@ -509,36 +582,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "vaikuntha-ekadashi",
-     "name": "Vaikuntha Ekadashi",
-     "date": "2026-12-20",
-     "post_on": "2026-12-17",
-     "days_left": 0,
-     "peak_last_year": 33233,
-     "kind": "festival",
-     "angle": "Srirangam batch 0042-0045",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 284,
-     "median30": 94,
-     "ratio": 3.0,
-     "level": "rising"
     }
    ]
   },
