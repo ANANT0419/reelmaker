@@ -1,40 +1,40 @@
 {
- "at": "2026-12-17T10:34:10Z",
+ "at": "2026-12-18T03:47:47Z",
  "window": {
-  "startDate": "2026-11-19",
-  "endDate": "2026-12-17"
+  "startDate": "2026-11-20",
+  "endDate": "2026-12-18"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 29550,
-   "estimatedMinutesWatched": 4660
+   "views": 30579,
+   "estimatedMinutesWatched": 4808
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 765,
-   "estimatedMinutesWatched": 97
+   "views": 827,
+   "estimatedMinutesWatched": 104
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 446,
-   "estimatedMinutesWatched": 72
+   "views": 475,
+   "estimatedMinutesWatched": 85
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 165,
+   "views": 175,
    "estimatedMinutesWatched": 21
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 100,
-   "estimatedMinutesWatched": 13
+   "views": 136,
+   "estimatedMinutesWatched": 16
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -45,13 +45,13 @@
   {
    "insightTrafficSourceType": "EXT_URL",
    "creatorContentType": "shorts",
-   "views": 59,
-   "estimatedMinutesWatched": 17
+   "views": 62,
+   "estimatedMinutesWatched": 18
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 23,
+   "views": 24,
    "estimatedMinutesWatched": 5
   },
   {
@@ -75,7 +75,7 @@
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
    "creatorContentType": "shorts",
-   "views": 2,
+   "views": 4,
    "estimatedMinutesWatched": 0
   },
   {
@@ -446,11 +446,55 @@
    "day": "2026-12-14",
    "insightTrafficSourceType": "SHORTS",
    "views": 1930
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 2
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 10
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 36
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 62
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 29
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 3
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 1
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 1029
   }
  ],
  "search_terms": [
   {
    "insightTrafficSourceDetail": "hampi temple",
+   "views": 8
+  },
+  {
+   "insightTrafficSourceDetail": "national emblem",
    "views": 7
   },
   {
@@ -483,10 +527,6 @@
   },
   {
    "insightTrafficSourceDetail": "egypt pyramids",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "national emblem",
    "views": 3
   },
   {
@@ -542,11 +582,11 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "mikee pbb now",
+   "insightTrafficSourceDetail": "kira lee telling owen she's pregnant",
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "nishiyama onsen keiunkan",
+   "insightTrafficSourceDetail": "mikee pbb now",
    "views": 2
   }
  ]
