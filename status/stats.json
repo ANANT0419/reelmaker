@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T08:25:55Z",
+ "at": "2026-12-18T12:16:51Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 42890,
   "subscriberCount": 136,
-  "videoCount": 62
+  "videoCount": 63
  },
  "channel_days": [
   [
@@ -899,7 +899,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1077,
+   "viewCount": 1081,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1075,7 +1075,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2350,
+   "viewCount": 2351,
    "likeCount": 71,
    "commentCount": 0,
    "sources": {
@@ -1272,7 +1272,7 @@
     "views": 335,
     "estimatedMinutesWatched": 63,
     "averageViewDuration": 35,
-    "averageViewPercentage": 135.93,
+    "averageViewPercentage": 134.81,
     "likes": 8,
     "comments": 0,
     "shares": 0,
@@ -1299,7 +1299,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 613,
+   "viewCount": 615,
    "likeCount": 18,
    "commentCount": 0,
    "sources": {
@@ -1344,7 +1344,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 879,
+   "viewCount": 882,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1444,7 +1444,7 @@
    "publish_at": null,
    "duration": "PT25S",
    "viewCount": 481,
-   "likeCount": 11,
+   "likeCount": 12,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1457,7 +1457,7 @@
     "views": 471,
     "estimatedMinutesWatched": 35,
     "averageViewDuration": 13,
-    "averageViewPercentage": 52.39,
+    "averageViewPercentage": 52.629999999999995,
     "likes": 11,
     "comments": 0,
     "shares": 0,
@@ -1539,7 +1539,7 @@
     "views": 216,
     "estimatedMinutesWatched": 18,
     "averageViewDuration": 14,
-    "averageViewPercentage": 53.07999999999999,
+    "averageViewPercentage": 52.32,
     "likes": 5,
     "comments": 0,
     "shares": 0,
@@ -1661,7 +1661,7 @@
     "views": 1207,
     "estimatedMinutesWatched": 163,
     "averageViewDuration": 17,
-    "averageViewPercentage": 67.43,
+    "averageViewPercentage": 67.44,
     "likes": 16,
     "comments": 1,
     "shares": 3,
@@ -1700,7 +1700,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2427,
+   "viewCount": 2432,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1756,7 +1756,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1377,
+   "viewCount": 1448,
    "likeCount": 40,
    "commentCount": 0,
    "sources": {}
@@ -1770,8 +1770,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 997,
-   "likeCount": 30,
+   "viewCount": 1002,
+   "likeCount": 31,
    "commentCount": 2,
    "sources": {}
   },
@@ -1784,8 +1784,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 57,
-   "likeCount": 5,
+   "viewCount": 162,
+   "likeCount": 8,
    "commentCount": 0,
    "sources": {}
   },
@@ -1794,13 +1794,14 @@
    "video": "sqDl1EtcAIs",
    "url": "https://youtube.com/shorts/sqDl1EtcAIs",
    "title": "The First Book Ever Translated From Sanskrit Into English #Shorts",
-   "published": "2026-12-11T02:43:27Z",
-   "privacy": "private",
-   "publish_at": "2026-12-18T10:30:00Z",
+   "published": "2026-12-18T10:30:27Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT25S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0046",
@@ -1977,7 +1978,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 709,
+   "viewCount": 712,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -2006,8 +2007,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 483,
-   "likeCount": 12,
+   "viewCount": 495,
+   "likeCount": 13,
    "commentCount": 0,
    "sources": {}
   },
@@ -2020,7 +2021,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 203,
+   "viewCount": 205,
    "likeCount": 9,
    "commentCount": 0,
    "sources": {}
@@ -2071,8 +2072,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 111,
-   "likeCount": 10,
+   "viewCount": 116,
+   "likeCount": 11,
    "commentCount": 0,
    "sources": {}
   },
@@ -2085,8 +2086,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 10,
-   "likeCount": 0,
+   "viewCount": 48,
+   "likeCount": 4,
    "commentCount": 0,
    "sources": {}
   },
@@ -2099,8 +2100,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT39S",
-   "viewCount": 4,
-   "likeCount": 0,
+   "viewCount": 48,
+   "likeCount": 3,
    "commentCount": 0,
    "sources": {}
   },
