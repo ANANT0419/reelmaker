@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T02:24:05Z",
+ "at": "2026-12-18T06:16:06Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 40712,
+  "viewCount": 42890,
   "subscriberCount": 136,
-  "videoCount": 59
+  "videoCount": 61
  },
  "channel_days": [
   [
@@ -208,7 +208,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1710,
+   "viewCount": 1711,
    "likeCount": 34,
    "commentCount": 0,
    "sources": {
@@ -701,7 +701,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1392,
+   "viewCount": 1393,
    "likeCount": 35,
    "commentCount": 0,
    "sources": {
@@ -1075,7 +1075,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2348,
+   "viewCount": 2349,
    "likeCount": 71,
    "commentCount": 0,
    "sources": {
@@ -1085,10 +1085,10 @@
     "YT_SEARCH": 101,
     "YT_OTHER_PAGE": 45,
     "NOTIFICATION": 4,
-    "SHORTS": 2161
+    "SHORTS": 2160
    },
    "analytics": {
-    "views": 2332,
+    "views": 2331,
     "estimatedMinutesWatched": 428,
     "averageViewDuration": 20,
     "averageViewPercentage": 76.76,
@@ -1160,7 +1160,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 976,
+   "viewCount": 977,
    "likeCount": 40,
    "commentCount": 1,
    "sources": {
@@ -1170,7 +1170,7 @@
     "YT_SEARCH": 12,
     "YT_OTHER_PAGE": 20,
     "EXT_URL": 2,
-    "SHORTS": 865
+    "SHORTS": 857
    },
    "analytics": {
     "views": 911,
@@ -1211,7 +1211,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 850,
+   "viewCount": 851,
    "likeCount": 18,
    "commentCount": 0,
    "sources": {
@@ -1223,7 +1223,7 @@
     "SHORTS": 812
    },
    "analytics": {
-    "views": 849,
+    "views": 847,
     "estimatedMinutesWatched": 80,
     "averageViewDuration": 15,
     "averageViewPercentage": 63.53,
@@ -1257,7 +1257,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 334,
+   "viewCount": 336,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {
@@ -1266,10 +1266,10 @@
     "YT_CHANNEL": 3,
     "YT_SEARCH": 2,
     "YT_OTHER_PAGE": 6,
-    "SHORTS": 321
+    "SHORTS": 320
    },
    "analytics": {
-    "views": 342,
+    "views": 335,
     "estimatedMinutesWatched": 63,
     "averageViewDuration": 35,
     "averageViewPercentage": 135.93,
@@ -1305,12 +1305,12 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 4,
-    "YT_SEARCH": 8,
+    "YT_SEARCH": 10,
     "YT_OTHER_PAGE": 24,
-    "SHORTS": 569
+    "SHORTS": 563
    },
    "analytics": {
-    "views": 606,
+    "views": 605,
     "estimatedMinutesWatched": 68,
     "averageViewDuration": 16,
     "averageViewPercentage": 52.98,
@@ -1348,13 +1348,13 @@
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
-    "NO_LINK_OTHER": 1,
+    "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 2,
-    "YT_CHANNEL": 2,
+    "YT_CHANNEL": 3,
     "YT_SEARCH": 16,
-    "YT_OTHER_PAGE": 12,
+    "YT_OTHER_PAGE": 11,
     "NOTIFICATION": 1,
-    "SHORTS": 819
+    "SHORTS": 817
    },
    "analytics": {
     "views": 853,
@@ -1387,7 +1387,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1744,
+   "viewCount": 1745,
    "likeCount": 48,
    "commentCount": 0,
    "sources": {
@@ -1398,7 +1398,7 @@
     "YT_OTHER_PAGE": 23,
     "EXT_URL": 58,
     "NOTIFICATION": 1,
-    "SHORTS": 1595
+    "SHORTS": 1594
    },
    "analytics": {
     "views": 1729,
@@ -1443,7 +1443,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 480,
+   "viewCount": 481,
    "likeCount": 11,
    "commentCount": 0,
    "sources": {
@@ -1454,7 +1454,7 @@
     "SHORTS": 448
    },
    "analytics": {
-    "views": 475,
+    "views": 471,
     "estimatedMinutesWatched": 35,
     "averageViewDuration": 13,
     "averageViewPercentage": 52.39,
@@ -1496,7 +1496,7 @@
     "SHORTS": 414
    },
    "analytics": {
-    "views": 434,
+    "views": 433,
     "estimatedMinutesWatched": 33,
     "averageViewDuration": 14,
     "averageViewPercentage": 57.550000000000004,
@@ -1536,7 +1536,7 @@
     "SHORTS": 210
    },
    "analytics": {
-    "views": 218,
+    "views": 216,
     "estimatedMinutesWatched": 18,
     "averageViewDuration": 14,
     "averageViewPercentage": 53.07999999999999,
@@ -1647,7 +1647,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1217,
+   "viewCount": 1220,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1700,7 +1700,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2423,
+   "viewCount": 2425,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1711,7 +1711,7 @@
     "YT_OTHER_PAGE": 29,
     "EXT_URL": 2,
     "NOTIFICATION": 1,
-    "SHORTS": 2162
+    "SHORTS": 2161
    },
    "analytics": {
     "views": 2379,
@@ -1756,7 +1756,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1343,
+   "viewCount": 1384,
    "likeCount": 40,
    "commentCount": 0,
    "sources": {}
@@ -1770,8 +1770,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 987,
-   "likeCount": 28,
+   "viewCount": 996,
+   "likeCount": 29,
    "commentCount": 2,
    "sources": {}
   },
@@ -1780,13 +1780,14 @@
    "video": "ZP5npIYgFRc",
    "url": "https://youtube.com/shorts/ZP5npIYgFRc",
    "title": "The Temple Door That Opens Once a Year #Shorts",
-   "published": "2026-12-10T14:42:27Z",
-   "privacy": "private",
-   "publish_at": "2026-12-18T05:00:00Z",
+   "published": "2026-12-18T05:00:31Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
+   "viewCount": 15,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0045",
@@ -1862,7 +1863,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 85,
+   "viewCount": 86,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {
@@ -1938,7 +1939,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 207,
+   "viewCount": 208,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {
@@ -1976,7 +1977,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 698,
+   "viewCount": 707,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -2005,7 +2006,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 442,
+   "viewCount": 459,
    "likeCount": 11,
    "commentCount": 0,
    "sources": {}
@@ -2019,7 +2020,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 196,
+   "viewCount": 202,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {}
@@ -2044,7 +2045,7 @@
     "SHORTS": 128
    },
    "analytics": {
-    "views": 141,
+    "views": 140,
     "estimatedMinutesWatched": 28,
     "averageViewDuration": 24,
     "averageViewPercentage": 55.85,
@@ -2070,8 +2071,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 79,
-   "likeCount": 6,
+   "viewCount": 99,
+   "likeCount": 8,
    "commentCount": 0,
    "sources": {}
   },
@@ -2080,13 +2081,14 @@
    "video": "GgCHjVgciGs",
    "url": "https://youtube.com/shorts/GgCHjVgciGs",
    "title": "Which Temple Is on Tamil Nadu's Emblem? #Shorts",
-   "published": "2026-12-12T04:00:48Z",
-   "privacy": "private",
-   "publish_at": "2026-12-18T02:30:00Z",
+   "published": "2026-12-18T02:30:19Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 0,
+   "viewCount": 10,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0059",
@@ -2122,7 +2124,7 @@
     "SHORTS": 392
    },
    "analytics": {
-    "views": 422,
+    "views": 421,
     "estimatedMinutesWatched": 48,
     "averageViewDuration": 22,
     "averageViewPercentage": 51.76,
