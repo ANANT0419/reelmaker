@@ -1,5 +1,6 @@
 # Trend chat reports (newest first)
 
+- 2026-12-18 10:10Z · Lead relayed an owner yes to the Christmas special (start Dec 18, post Dec 23-24). Plan, 4 reels, specials on render/trend-christmas: (1) "Goa's Bom Jesus is older than the Taj Mahal" Dec 23 10:30 IST; (2) "Santa Claus was a bishop from Turkey" Dec 23 16:00; (3) "Kerala's Christians trace their faith to 52 AD" (tradition-labelled) Dec 24 10:30; (4) "To enter Bethlehem's oldest church, you must bow" Dec 24 16:00. All four slots free. **NEEDS OWNER**: the owner told this chat 'not now' on Dec 11, so the brief to the research chat waits for the owner's yes here.
 - 2026-12-14 02:25Z · Monday: calendar extended past 8 weeks (to Feb 14): Ramadan (expected Feb 8, 151K/day peak last year) and Valentine's Day (355K). Check-in: nothing new firing (Ramayana film peg fading, Eetha India-only).
 - 2026-12-13 14:20Z · Check-in: nothing new. A boxing weekend filled the world list (Joshua, Fury, Usyk...) and a WWE event: plain sports pages are now skipped by description. 0062 Yalda uploaded, public 2026-12-21T05:00Z.
 - 2026-12-13 04:50Z · Longest-night special ready (research chat): 0063 Gaocheng/Dongzhi uploaded, public 2026-12-21T10:30Z; 0062 Yalda due, pinned to 2026-12-21T05:00Z. Calendar entries marked done.
