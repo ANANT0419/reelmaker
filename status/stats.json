@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:16:06Z",
+ "at": "2026-12-18T08:25:55Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 42890,
   "subscriberCount": 136,
-  "videoCount": 61
+  "videoCount": 62
  },
  "channel_days": [
   [
@@ -316,7 +316,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1430,
+   "viewCount": 1431,
    "likeCount": 12,
    "commentCount": 0,
    "sources": {
@@ -1075,7 +1075,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2349,
+   "viewCount": 2350,
    "likeCount": 71,
    "commentCount": 0,
    "sources": {
@@ -1344,7 +1344,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 878,
+   "viewCount": 879,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1700,7 +1700,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2425,
+   "viewCount": 2427,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1756,7 +1756,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1384,
+   "viewCount": 1377,
    "likeCount": 40,
    "commentCount": 0,
    "sources": {}
@@ -1770,8 +1770,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 996,
-   "likeCount": 29,
+   "viewCount": 997,
+   "likeCount": 30,
    "commentCount": 2,
    "sources": {}
   },
@@ -1784,8 +1784,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 15,
-   "likeCount": 0,
+   "viewCount": 57,
+   "likeCount": 5,
    "commentCount": 0,
    "sources": {}
   },
@@ -1977,7 +1977,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 707,
+   "viewCount": 709,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -2006,8 +2006,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 459,
-   "likeCount": 11,
+   "viewCount": 483,
+   "likeCount": 12,
    "commentCount": 0,
    "sources": {}
   },
@@ -2020,8 +2020,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 202,
-   "likeCount": 8,
+   "viewCount": 203,
+   "likeCount": 9,
    "commentCount": 0,
    "sources": {}
   },
@@ -2071,8 +2071,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 99,
-   "likeCount": 8,
+   "viewCount": 111,
+   "likeCount": 10,
    "commentCount": 0,
    "sources": {}
   },
@@ -2095,13 +2095,14 @@
    "video": "uqTpjODUlSs",
    "url": "https://youtube.com/shorts/uqTpjODUlSs",
    "title": "What Did the Buddha's Temple Look Like in 1880? #Shorts",
-   "published": "2026-12-12T04:08:22Z",
-   "privacy": "private",
-   "publish_at": "2026-12-18T07:30:00Z",
+   "published": "2026-12-18T07:30:23Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT39S",
-   "viewCount": 0,
+   "viewCount": 4,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0060",
