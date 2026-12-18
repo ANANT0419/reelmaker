@@ -1,12 +1,11 @@
 {
- "at": "2026-12-18T13:23:44Z",
+ "at": "2026-12-18T14:23:53Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "world:Ah Meng",
-  "world:Anna's Archive",
-  "world:Howard Lutnick"
+  "world:Anna's Archive"
  ],
  "topics": [
   {
@@ -77,26 +76,6 @@
    ]
   },
   {
-   "topic": "world:Howard Lutnick",
-   "name": "Howard Lutnick",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "American businessman and government official (born 1961)",
-     "source": "wikitop",
-     "topic": "world:Howard Lutnick",
-     "article": "Howard_Lutnick",
-     "project": null,
-     "rank": 11,
-     "views": 153606,
-     "ratio": 26.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
    "topic": "arudra",
    "name": "Arudra Darshan (Chidambaram)",
    "state": "watch",
@@ -158,23 +137,12 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "christmas music",
-     "traffic": 500,
-     "news": [
-      "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "news",
      "feed": "thehindu-culture",
      "topic": "christmas-history",
      "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     },
     {
@@ -359,26 +327,7 @@
      "topic": "niche:Ancient Romans may have loved this mysterious plant into extinction",
      "title": "Ancient Romans may have loved this mysterious plant into extinction",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-     "hours": 1,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:wisconsin measles amish outbreak",
-   "name": "wisconsin measles amish outbreak",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:wisconsin measles amish outbreak",
-     "query": "wisconsin measles amish outbreak",
-     "traffic": 200,
-     "news": [
-      "Wisconsin eclipses Pennsylvania with most measles cases in US"
-     ],
+     "hours": 2,
      "level": "rising"
     }
    ]
