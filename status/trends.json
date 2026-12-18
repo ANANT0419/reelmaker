@@ -1,10 +1,9 @@
 {
- "at": "2026-12-18T12:23:58Z",
+ "at": "2026-12-18T13:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Ah Meng",
   "world:Anna's Archive",
   "world:Howard Lutnick"
@@ -33,89 +32,6 @@
      "rank": 4,
      "views": 75700,
      "day": "2026-12-17",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 403,
-     "median30": 103,
-     "ratio": 3.9,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "డిసెంబర్ 20 - ఒకే రోజు 3 పర్వాలు! 🙏 | Mukkoti Ekadashi 2026 #shorts",
-     "url": "https://youtube.com/shorts/CTrftA2eY4Q",
-     "channel": "itihasa.telugu",
-     "views": 607779,
-     "hours": 10,
-     "views_per_hour": 61411,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Tirumala Vaikunta Dwara Darshan 2026 | తిరుమల భక్తులకు గుడ్ న్యూస్ 8 రోజులు ఉచిత వైకుంఠ ద్వార దర్శనం",
-     "url": "https://youtube.com/shorts/VfZcL6Z6ZVc",
-     "channel": "Zee Telugu News",
-     "views": 274014,
-     "hours": 36,
-     "views_per_hour": 7634,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி நாள் மற்றும் நேரம் | Vaikunda Yegathasi 2026 Date Time #vaikundaegadasi #yt #god",
-     "url": "https://youtube.com/shorts/FgmC2yoLShE",
-     "channel": "Murugan யுகம்",
-     "views": 644315,
-     "hours": 29,
-     "views_per_hour": 22112,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🔔 Important Vaikunta Ekadashi Tirumala Update",
-     "url": "https://youtube.com/shorts/Rj7jVd-fnB0",
-     "channel": "Barathiya Yatrikudu ",
-     "views": 246535,
-     "hours": 33,
-     "views_per_hour": 7459,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta dwara darshanam 2026 dates #vaikuntadwaradarshan #vaikuntaekadashi #tirumala #trending",
-     "url": "https://youtube.com/shorts/wAGKds8yhHU",
-     "channel": "Samhi Diaries",
-     "views": 216579,
-     "hours": 28,
-     "views_per_hour": 7779,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "திருப்பதி சொர்க்கவாசல் திறப்பு நேரம் நாள் 2026🔱✨ #vaikundaekadasi2026 #sorgavasal #tirumala #shorts",
-     "url": "https://youtube.com/shorts/CtzWR_wzgUI",
-     "channel": "Murugan யுகம்",
-     "views": 229794,
-     "hours": 23,
-     "views_per_hour": 9824,
      "level": "hot"
     }
    ]
@@ -242,12 +158,23 @@
      "level": "watch"
     },
     {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "christmas music",
+     "traffic": 500,
+     "news": [
+      "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "news",
      "feed": "thehindu-culture",
      "topic": "christmas-history",
      "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     },
     {
@@ -421,6 +348,42 @@
    ]
   },
   {
+   "topic": "niche:Ancient Romans may have loved this mysterious plant into extinction",
+   "name": "Ancient Romans may have loved this mysterious plant into extinction",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "sciencedaily",
+     "topic": "niche:Ancient Romans may have loved this mysterious plant into extinction",
+     "title": "Ancient Romans may have loved this mysterious plant into extinction",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+     "hours": 1,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:wisconsin measles amish outbreak",
+   "name": "wisconsin measles amish outbreak",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:wisconsin measles amish outbreak",
+     "query": "wisconsin measles amish outbreak",
+     "traffic": 200,
+     "news": [
+      "Wisconsin eclipses Pennsylvania with most measles cases in US"
+     ],
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "orthodox-christmas",
    "name": "Orthodox Christmas / Ethiopian Genna",
    "state": "watch",
@@ -573,6 +536,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 403,
+     "median30": 103,
+     "ratio": 3.9,
+     "level": "rising"
     }
    ]
   },
@@ -879,6 +859,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
