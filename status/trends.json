@@ -1,9 +1,10 @@
 {
- "at": "2026-12-18T14:23:53Z",
+ "at": "2026-12-18T16:23:01Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "christmas-history",
   "world:Ah Meng",
   "world:Anna's Archive"
  ],
@@ -32,6 +33,89 @@
      "views": 75700,
      "day": "2026-12-17",
      "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 6,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "deferred",
+     "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "weather forecast snow storm",
+     "traffic": 20000,
+     "news": [
+      "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow"
+     ],
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
+     "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
+     "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
+     "hours": 6,
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -114,78 +198,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 6,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "deferred",
-     "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
-     "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
-     "hours": 4,
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -327,7 +339,41 @@
      "topic": "niche:Ancient Romans may have loved this mysterious plant into extinction",
      "title": "Ancient Romans may have loved this mysterious plant into extinction",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-     "hours": 2,
+     "hours": 4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Heavy pilgrim rush prompts Keralam to tighten crowd management at Sabarimala",
+   "name": "Heavy pilgrim rush prompts Keralam to tighten crowd management at Sabarimala",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Heavy pilgrim rush prompts Keralam to tighten crowd management at Sabarimala",
+     "title": "Heavy pilgrim rush prompts Keralam to tighten crowd management at Sabarimala",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/heavy-pilgrim-rush-prompts-keralam-to-tighten-crowd-management-at-sabarimala/article71831965.ece]]>",
+     "hours": -4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Telangana argues for equity over existing use in Krishna water redistribution wi",
+   "name": "Telangana argues for equity over existing use in Krishna water redistribution wi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Telangana argues for equity over existing use in Krishna water redistribution wi",
+     "title": "Telangana argues for equity over existing use in Krishna water redistribution with AP",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/telangana-argues-for-equity-over-existing-use-in-krishna-water-redistribution-with-ap/article71832153.ece]]>",
+     "hours": -5,
      "level": "rising"
     }
    ]
