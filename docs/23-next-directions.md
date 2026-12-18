@@ -48,12 +48,81 @@ Not yet in the calendar and worth adding:
 
 ## 1. What is doing well now (adjacent Shorts/Reels, last 30-60 days)
 
-(in progress)
+Sources: our YouTube search scan of Dec 11 (research/breakout/search-scan-2026-12-11.jsonl, Shorts posted in the prior ~3 weeks)
+and the case studies in docs/20 §3. A fresh web search on Dec 18 turned up no newer verified numbers; third-party trackers
+were stale. So the numbers below are as of Dec 11, and the scan rows don't record the channel name.
+
+| Short (age on Dec 11) | Views | Type |
+|---|---|---|
+| The Lady with a Mirror at Hoysaleshwara Temple (3 wks) | 567K | one carved detail, named temple |
+| 33 Crore Gods Came to One Wedding, and the Earth Tipped Over (10 d) | 412K | myth told as a wild fact |
+| "Hampi's Stone Chariot in 1856 vs. 2026" (pv_explores, docs/20) | 354K | then-vs-now photo puzzle, 10 s |
+| The Entire Mahabharat in 100 Seconds (3 wks) | 234K | epic, compressed, numbers |
+| The British Didn't Conquer India From the Mughals (2 d) | 230K | myth-busting Indian history |
+| The whole town froze looking at these old photos (2 d) | 216K | old photos |
+| Was Krishna Right to Break the Rules of War? (Stories Unarchived, docs/20) | 192K | epic + moral question |
+| Ramayana Cast and Their Age (3 d) | 168K | film peg |
+| India's Freedom Came in Installments? (2 d) | 140K | myth-busting Indian history |
+| Why Konark's Temple Door Was Sealed for 123 Years (ItihasaSoul, docs/20) | 101K | story, 49 s, one hard number |
+| One War Made Rome So Rich, Romans Stopped Paying Taxes (3 wks) | 54K | one surprising consequence |
+| "146 Years Ago, India's Postman RAN Through the Jungle" (letslivehistory, docs/20) | 613K | real old footage, "N years ago" |
+| "Fact and detail of RAMAYANA" (UGPOCKET, Hindi, Nov 2; docs/20) | 8.6M | film peg |
+
+Older evergreen giants in the same scan: "Top 5 Mysterious Temples of India" 39M, "Pyramids v/s Indian Temples" 14M,
+"Historical Facts That Will Distort Your Perception Of Time" 9.3M. Vague "mystery" bait (thelostblog) now gets 10-50K (docs/20).
 
 ## 2. What they have in common
 
-(in progress)
+1. **Topic:** a named, real thing you can see (a carving, a door, a photo, a temple), or a big epic everyone half-knows.
+   Indian epics and Indian history corrections are the hottest pocket right now; the Ramayana film is the live peg.
+2. **Angle:** one surprise stated as fact ("the Earth tipped over", "Romans stopped paying taxes", "didn't conquer from
+   the Mughals"). A correction of what people think they know draws comments.
+3. **Hook:** the payload in the title and frame 1; no build-up. Numbers in the title (123 years, 100 seconds, 33 crore).
+4. **Length:** two modes. Visual puzzles and single facts, 10-30 s; stories with one hard number, ~50 s. Our data agrees on the
+   short mode; our 40-45 s stories haven't earned the long mode yet.
+5. **Visuals:** real old photos or footage, or the real carving close up. AI-looking or generic stock is absent from the top.
+6. **Title/cover:** a statement or a sharp yes/no question; the named place or person in the title. Emojis are common but not
+   needed (our best has none).
 
 ## 5. Ranked shortlist for the next batch
 
-(in progress)
+**1. Epics in stone and paint (Ramayana / Mahabharata you can see).** Why: our #1 (Hampi's Ramas, 2,427, 69%), Rama X 1,220;
+outside, the epic pocket is the hottest (412K, 234K, 192K, 168K), and the Ramayana film is "fire" on the radar today.
+Ideas: the Ramakien murals at Bangkok's Wat Phra Kaew (the Thai Ramayana around the Emerald Buddha); the Mattancherry Palace
+Ramayana murals in Kochi; the Mahabharata carved in order around Angkor Wat's other gallery (Kurukshetra panel).
+Risks: film-related claims go stale and attract fights; keep to the art and the text, label tradition, and skip Ram Setu-type
+contested geography.
+
+**2. One visible stone wonder, 25-30 s, statement title.** Why: our top 3-7 (emblem 77%, three religions 79%, upside-down
+temple, block-moved temple) and the Hoysaleswara mirror lady (567K). Ideas: the Belur/Halebidu bracket figures (the mirror
+lady itself, with the temple named); Rani ki Vav's 500+ sculptures buried in silt until the 1980s; Modhera's sun temple tank.
+Risks: we've used many famous ones; keep each to one detail, not a tour.
+
+**3. Then vs now, with real old photos of a named place.** Why: pv_explores 354K, letslivehistory 613K and 19M, the "old photos"
+reel 216K. Our Mahabodhi 1880 reel is too new to judge. Ideas: Hampi's Virupaksha in an 1856 photo vs today; Varanasi ghats
+in the 1860s; the Golden Temple in the 1870s. Risks: needs public-domain photos with a known date (British Library sets on
+Commons); this copies a format others own, so our edge is the fact in the voice-over, not the swap.
+
+**4. Indian history, corrected (what you were taught vs what happened).** Why: 230K and 140K within 2 days on Dec 11; it draws
+comments. Ideas: the British took most of India from the Marathas and the Sikhs, not the Mughals; Nalanda wasn't one fire;
+Ashoka's edicts were unread for 2,000 years until James Prinsep cracked the script in 1837. Risks: political and contested;
+every line needs two good sources, a calm tone, and the contested label used honestly. Owner may prefer to avoid.
+
+**5. Time-perspective pairs ("X was alive when Y").** Why: steady for us with the US half (705 AD hotel 1,431; mammoths/pyramid
+1,292; Oxford, Hastings, Colosseum ~1,000 at 60-73%), and 9.3M evergreen outside. Ideas: a new pair per reel, each checkable
+(e.g. a temple finished before a famous European building began). Risks: overused meme; mid-level views, not breakouts. A
+filler genre, good for the US audience.
+
+**6. Republic Day and India's symbols (post Jan 25).** Why: the emblem reel is our #2 (2,350, 77%); dated peg. Ideas: the
+Constitution was written by hand by one calligrapher (Prem Behari Narain) and illustrated by Nandalal Bose's artists; why the
+Ashoka Chakra has 24 spokes; the original emblem sculpture at Sarnath. Risks: tone (no flag-waving); one-day window.
+
+**7. Festival specials as visual spectacle only (Sankranti kites, Magh Mela at the Sangam, Thaipusam at Batu Caves).** Why: the
+calendar's biggest Indian dates; the trend chat already plans them. Risk: our ritual and belief reels did worst (Kedarnath 143,
+Jagannath 86, rats 423). Only make them if frame 1 is the spectacle and the fact is visible.
+
+**Stop or pause:** ritual/belief explainers at 40-45 s; vague "mystery" framing; question titles until the batch 8 test says
+otherwise.
+
+**NEEDS OWNER: pick 2-3 of these for the next batch.** Recommendation: 1 + 2 now (film peg is live), 3 as the experiment,
+6 for Jan 25.
