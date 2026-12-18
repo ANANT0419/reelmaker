@@ -34,7 +34,7 @@ exclude_keywords: [mla, mp, bjp, congress, aap, minister, election*, poll, party
   assault*, suicide, hostage*, missing, layoff*]
 
 # World mode: a spiking Wikipedia page outside the niche is dropped when its one-line description has one of these.
-world_exclude_descriptions: [politician, political*, statesman, president, prime minister, minister, diplomat, military,
+world_exclude_descriptions: [politician, government official, civil servant, secretary of, political*, statesman, president, prime minister, minister, diplomat, military,
   army, general, admiral, soldier, militant, activist, criminal, murderer, terrorist, judge, lawyer, journalist, war,
   conflict, election*, massacre, disaster, attack*, shooting, crash, pornographic, adult film]
 
