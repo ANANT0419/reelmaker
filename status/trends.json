@@ -1,10 +1,9 @@
 {
- "at": "2026-12-18T00:23:45Z",
+ "at": "2026-12-18T01:23:41Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Ah Meng"
  ],
  "topics": [
@@ -31,67 +30,6 @@
      "rank": 4,
      "views": 58700,
      "day": "2026-12-16",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 284,
-     "median30": 96,
-     "ratio": 3.0,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Tirumala Vaikunta Dwara Darshan 2026 | తిరుమల భక్తులకు గుడ్ న్యూస్ 8 రోజులు ఉచిత వైకుంఠ ద్వార దర్శనం",
-     "url": "https://youtube.com/shorts/VfZcL6Z6ZVc",
-     "channel": "Zee Telugu News",
-     "views": 255875,
-     "hours": 24,
-     "views_per_hour": 10709,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta dwara darshanam 2026 dates #vaikuntadwaradarshan #vaikuntaekadashi #tirumala #trending",
-     "url": "https://youtube.com/shorts/wAGKds8yhHU",
-     "channel": "Samhi Diaries",
-     "views": 156539,
-     "hours": 16,
-     "views_per_hour": 9883,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி நாள் மற்றும் நேரம் | Vaikunda Yegathasi 2026 Date Time #vaikundaegadasi #yt #god",
-     "url": "https://youtube.com/shorts/FgmC2yoLShE",
-     "channel": "Murugan யுகம்",
-     "views": 533538,
-     "hours": 17,
-     "views_per_hour": 31137,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🔔 Important Vaikunta Ekadashi Tirumala Update",
-     "url": "https://youtube.com/shorts/Rj7jVd-fnB0",
-     "channel": "Barathiya Yatrikudu ",
-     "views": 233407,
-     "hours": 21,
-     "views_per_hour": 11090,
      "level": "hot"
     }
    ]
@@ -192,7 +130,7 @@
      "topic": "christmas-history",
      "title": "Pallium India to hosts Christmas and New Year celebrations",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece]]>",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     },
     {
@@ -377,7 +315,7 @@
      "topic": "niche:Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memo",
      "title": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
      "url": "<![CDATA[https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece]]>",
-     "hours": -1,
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -394,7 +332,7 @@
      "topic": "niche:Ancient cave walls have been hiding human DNA for thousands of years",
      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-     "hours": 22,
+     "hours": 23,
      "level": "rising"
     }
    ]
@@ -411,7 +349,7 @@
      "topic": "niche:Ancient “penis worms” hold genetic secrets from the dawn of animal life",
      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-     "hours": 13,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -569,6 +507,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 284,
+     "median30": 96,
+     "ratio": 3.0,
+     "level": "rising"
     }
    ]
   },
