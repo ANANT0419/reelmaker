@@ -1,28 +1,28 @@
 {
- "at": "2026-12-18T03:47:45Z",
+ "at": "2026-12-18T10:04:23Z",
  "state": "bad",
- "summary": "1 problem need attention: Claude tick heartbeat is 93.7 h old..",
- "score": 32,
+ "summary": "1 problem need attention: Claude tick heartbeat is 100.0 h old..",
+ "score": 36,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50219584446"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50271797489"
   },
   "wf.produce": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50210341429"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50259257729"
   },
   "wf.render-check": {
-   "health": "warn",
-   "note": "render-check.yml failed 3 times in 7 days (branches: render/editing-v2, render/temples7, render/trend-longest-night); last 2026-12-13T02:23Z",
+   "health": "ok",
+   "note": "",
    "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49067778196"
   },
   "wf.instagram": {
    "health": "warn",
    "note": "instagram.yml failed 6 times in 7 days (branches: main); last 2026-12-12T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/49001766",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50150616478"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50249652384"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -36,23 +36,23 @@
   },
   "wf.watchdog": {
    "health": "warn",
-   "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 005",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50218944025"
+   "note": "Watchdog: Instagram missed its 12:00 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 005",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50268455394"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50216797426"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50270295538"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50209000171"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50256621868"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50211367387"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50259079778"
   },
   "wf.schedule-public": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50219812417"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50272273415"
   },
   "mod.produce": {
    "health": "ok",
@@ -286,7 +286,7 @@
   },
   "claude.ticks": {
    "health": "bad",
-   "note": "Claude tick heartbeat is 93.7 h old.",
+   "note": "Claude tick heartbeat is 100.0 h old.",
    "url": null
   },
   "claude.trend-watch": {
@@ -383,7 +383,7 @@
   {
    "id": "branch:claude/adoring-newton-fhvf0z",
    "what": "delete branch claude/adoring-newton-fhvf0z",
-   "why": "no commit for 7 days (10 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 7 days (11 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -453,7 +453,7 @@
   {
    "id": "branch:render/cloud-test",
    "what": "delete branch render/cloud-test",
-   "why": "no commit for 7 days (2 commits not on main); needs the build chat's OK",
+   "why": "no commit for 8 days (2 commits not on main); needs the build chat's OK",
    "risk": "low",
    "owner": "build",
    "needs_ok": "build",
@@ -503,7 +503,7 @@
   {
    "id": "branch:render/scout1",
    "what": "delete branch render/scout1",
-   "why": "no commit for 8 days (6 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 9 days (6 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -573,7 +573,7 @@
   {
    "id": "branch:render/trend-ramayana",
    "what": "delete branch render/trend-ramayana",
-   "why": "no commit for 7 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 8 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -583,7 +583,7 @@
   {
    "id": "branch:render/trend-solstice",
    "what": "delete branch render/trend-solstice",
-   "why": "no commit for 7 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 8 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -593,7 +593,7 @@
   {
    "id": "branch:render/trend-vaikuntha",
    "what": "delete branch render/trend-vaikuntha",
-   "why": "no commit for 7 days (21 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 8 days (21 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -629,14 +629,6 @@
    "last": "2026-12-12T17:07:34Z",
    "note": "branches: main",
    "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49001766419"
-  },
-  {
-   "what": "render-check.yml",
-   "count": 3,
-   "window": "7d",
-   "last": "2026-12-13T02:23:07Z",
-   "note": "branches: render/editing-v2, render/temples7, render/trend-longest-night",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/49056053601"
   }
  ],
  "findings": [
@@ -644,7 +636,7 @@
    "id": "meta.tick",
    "area": "meta",
    "level": "bad",
-   "text": "Claude tick heartbeat is 93.7 h old.",
+   "text": "Claude tick heartbeat is 100.0 h old.",
    "node": "claude.ticks"
   },
   {
@@ -700,21 +692,21 @@
    "id": "meta.wd-problem.0",
    "area": "meta",
    "level": "warn",
-   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 93.6 h ago: idle: all batches ready; 12 scheduled ahead. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How",
+   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 99.6 h ago: idle: all batches ready; 12 scheduled ahead. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How",
    "node": "wf.watchdog"
   },
   {
    "id": "meta.wd-problem.1",
    "area": "meta",
    "level": "warn",
-   "text": "Watchdog: Only 1 reels queued (want 4+) and nothing is building.",
+   "text": "Watchdog: Only 0 reels queued (want 4+) and nothing is building.",
    "node": "wf.watchdog"
   },
   {
    "id": "meta.wd-problem.2",
    "area": "meta",
    "level": "warn",
-   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 0052 0043 0053 0055 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
+   "text": "Watchdog: Instagram missed its 12:00 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 0052 0043 0053 0055 0044 0054 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
    "node": "wf.watchdog"
   },
   {
@@ -725,17 +717,10 @@
    "node": "wf.instagram"
   },
   {
-   "id": "rec.render-check.yml",
-   "area": "recurring",
-   "level": "warn",
-   "text": "render-check.yml failed 3 times in 7 days (branches: render/editing-v2, render/temples7, render/trend-longest-night); last 2026-12-13T02:23Z https://github.com/ANANT0419/reelmaker/actions/runs/49056053601 (review builds: often a bad photo key or the Mac off)",
-   "node": "wf.render-check"
-  },
-  {
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "12 masters kept for reels not yet on every platform.",
+   "text": "10 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -802,13 +787,6 @@
    "node": "status.reports"
   },
   {
-   "id": "left.report.research",
-   "area": "leftovers",
-   "level": "ok",
-   "text": "status/reports/research.md: last line 2026-12-13 (quiet chat?).",
-   "node": "status.reports"
-  },
-  {
    "id": "left.report.scheduler",
    "area": "leftovers",
    "level": "ok",
@@ -835,30 +813,23 @@
    "level": "ok",
    "text": "status/reports/ticks.md: last line 2026-12-13 (quiet chat?).",
    "node": "status.reports"
-  },
-  {
-   "id": "left.report.trends",
-   "area": "leftovers",
-   "level": "ok",
-   "text": "status/reports/trends.md: last line 2026-12-14 (quiet chat?).",
-   "node": "status.reports"
   }
  ],
  "cost": {
   "window_h": 24,
-  "runs": 395,
-  "github_min": 1165,
+  "runs": 399,
+  "github_min": 1173,
   "mac_min": 0,
   "by_workflow_min": {
-   "clock.yml": 1110,
+   "clock.yml": 1117,
    "trends.yml": 20,
    "watchdog.yml": 11,
-   "instagram.yml": 11,
+   "instagram.yml": 9,
    "covers-set.yml": 5,
    "stats.yml": 5,
    "produce.yml": 2,
-   "audit.yml": 1,
-   "traffic.yml": 0
+   "audit.yml": 2,
+   "traffic.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
   "youtube_uploads_24h": 0,
@@ -900,7 +871,7 @@
   ],
   [
    "2026-12-18",
-   400065
+   400143
   ]
  ]
 }
