@@ -1,10 +1,11 @@
 {
- "at": "2026-12-18T01:23:41Z",
+ "at": "2026-12-18T03:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Ah Meng"
+  "world:Ah Meng",
+  "world:Anna's Archive"
  ],
  "topics": [
   {
@@ -17,9 +18,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 17,
-     "views": 76048,
-     "day": "2026-12-16",
+     "rank": 16,
+     "views": 99511,
+     "day": "2026-12-17",
      "level": "hot"
     },
     {
@@ -28,8 +29,8 @@
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
      "rank": 4,
-     "views": 58700,
-     "day": "2026-12-16",
+     "views": 75700,
+     "day": "2026-12-17",
      "level": "hot"
     }
    ]
@@ -46,9 +47,29 @@
      "topic": "world:Ah Meng",
      "article": "Ah_Meng",
      "project": null,
-     "rank": 5,
-     "views": 383741,
-     "ratio": 11991.9,
+     "rank": 10,
+     "views": 171958,
+     "ratio": 5373.7,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Anna's Archive",
+   "name": "Anna's Archive",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Shadow library search engine",
+     "source": "wikitop",
+     "topic": "world:Anna's Archive",
+     "article": "Anna's_Archive",
+     "project": null,
+     "rank": 7,
+     "views": 229018,
+     "ratio": 5.9,
      "level": "hot",
      "world": true
     }
@@ -130,7 +151,7 @@
      "topic": "christmas-history",
      "title": "Pallium India to hosts Christmas and New Year celebrations",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece]]>",
-     "hours": 2,
+     "hours": 4,
      "level": "rising"
     },
     {
@@ -315,24 +336,7 @@
      "topic": "niche:Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memo",
      "title": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
      "url": "<![CDATA[https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece]]>",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Ancient cave walls have been hiding human DNA for thousands of years",
-   "name": "Ancient cave walls have been hiding human DNA for thousands of years",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "sciencedaily",
-     "topic": "niche:Ancient cave walls have been hiding human DNA for thousands of years",
-     "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-     "hours": 23,
+     "hours": 2,
      "level": "rising"
     }
    ]
@@ -349,7 +353,26 @@
      "topic": "niche:Ancient “penis worms” hold genetic secrets from the dawn of animal life",
      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-     "hours": 14,
+     "hours": 16,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:king 2026",
+   "name": "king 2026",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:king 2026",
+     "query": "king 2026",
+     "traffic": 200,
+     "news": [
+      "Shah Rukh Khan breaks his own record, King trailer clocks 71.2 million views in 24 hours"
+     ],
      "level": "rising"
     }
    ]
@@ -596,88 +619,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-17T06:18:18Z",
+   "fetched": "2026-12-18T03:23:45Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Hot Cocoa Swing",
      "by": "Peaceful Reveries",
-     "n": 249
-    },
-    {
-     "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-     "by": "Don Toliver",
-     "n": 87
-    },
-    {
-     "name": "Aura Farming",
-     "by": "Mustafa Saboori",
-     "n": 52
+     "n": 224
     },
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 46
+     "n": 57
     },
     {
-     "name": "All I Want for Christmas Is You",
-     "by": "Mariah Carey",
-     "n": 45
+     "name": "Aura Farming",
+     "by": "Mustafa Saboori",
+     "n": 55
     },
     {
      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
      "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 54
+    },
+    {
+     "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+     "by": "Don Toliver",
+     "n": 52
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "by": "Mariah Carey",
      "n": 43
     },
     {
      "name": "SHINE YOUR LIGHT",
      "by": "JVKE, Forrest Frank",
-     "n": 41
+     "n": 43
     },
     {
      "name": "Last Christmas (Instrumental)",
      "by": "Wham!",
-     "n": 38
-    },
-    {
-     "name": "Snowman",
-     "by": "Sia",
-     "n": 38
+     "n": 42
     },
     {
      "name": "two faced",
      "by": "purc",
-     "n": 33
+     "n": 42
     },
     {
-     "name": "December Magic",
-     "by": "Peaceful Reveries",
+     "name": "Shounenki",
+     "by": "Tetsuya Takeda",
+     "n": 37
+    },
+    {
+     "name": "Snowman",
+     "by": "Sia",
+     "n": 35
+    },
+    {
+     "name": "Underneath the Tree",
+     "by": "Kelly Clarkson",
+     "n": 32
+    },
+    {
+     "name": "Training Season (Live from the Royal Albert Hall)",
+     "by": "Dua Lipa",
+     "n": 32
+    },
+    {
+     "name": "Solace",
+     "by": "Txmy",
      "n": 31
     },
     {
      "name": "Aeroplane (From \"Think Indie\")",
      "by": "Paal Dabba",
-     "n": 30
-    },
-    {
-     "name": "Underneath the Tree",
-     "by": "Kelly Clarkson",
-     "n": 29
-    },
-    {
-     "name": "Shounenki",
-     "by": "Tetsuya Takeda",
-     "n": 29
-    },
-    {
-     "name": "I Know What You Want x Madison Calley",
-     "by": "madisoncalley",
-     "n": 28
+     "n": 31
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-17T06:18:18Z",
+   "fetched": "2026-12-18T03:23:45Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -695,19 +718,16 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-17T06:18:18Z",
+   "fetched": "2026-12-18T03:23:45Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
-     "name": "The House from Home Alone"
-    },
-    {
-     "name": "Santa Baby by Gwen Stefani"
+     "name": "Somewhere I Belong by Linkin Park"
     }
    ]
   },
   "metricool": {
-   "fetched": "2026-12-17T06:18:18Z",
+   "fetched": "2026-12-18T03:23:45Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -753,7 +773,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-17T06:18:18Z",
+   "fetched": "2026-12-18T03:23:45Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -798,18 +818,13 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-17T06:18:18Z",
+   "fetched": "2026-12-18T03:23:45Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
      "name": "If there's a viral healthy recipe on your feed, Diyaeatswell probably has a deadpan review of it",
      "date": "Tue, 15 Dec 2026",
      "url": "https://www.socialketchup.in/creators/diya-food-reviews-12912092"
-    },
-    {
-     "name": "#BingeRewind: The streaming trends that defined 2026",
-     "date": "Fri, 11 Dec 2026",
-     "url": "https://www.socialketchup.in/binge/streaming-entertainment-12880823"
     }
    ]
   },
