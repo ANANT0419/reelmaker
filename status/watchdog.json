@@ -1,9 +1,8 @@
 {
  "ok": false,
  "problems": [
-  "The hourly Claude tick has stopped. last Claude tick 95.6 h ago: idle: all batches ready; 12 scheduled ahead. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How the tick is wired').",
-  "Only 1 reels queued (want 4+) and nothing is building.",
-  "Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 0052 0043 0053 0055 ready, nothing posted. See the latest 'instagram' run in the Actions tab."
+  "The hourly Claude tick has stopped. last Claude tick 96.6 h ago: idle: all batches ready; 12 scheduled ahead. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How the tick is wired').",
+  "Only 1 reels queued (want 4+) and nothing is building."
  ],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/15"
 }
