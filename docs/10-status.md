@@ -2,8 +2,6 @@
 
 Read this first in a new session (chats are split by job: `docs/13-chats.md`), then `CLAUDE.md`, `docs/07-pipeline.md`, `docs/09-research-method.md`.
 
-**PAUSED (owner, Dec 14): no Claude activity until Fri Dec 18 15:30 IST. Claude scheduled tasks (tick, trend watch, checkpoints) are off; GitHub workflows keep posting. Chats: do nothing unless the owner writes to you.**
-
 ## Now: the shared picture (every chat works from this; lead keeps it current)
 - **Settings** (`config/pipeline.json`, owner): YouTube slots 08:00 / 13:00 / 19:00 IST; keep 4-20 scheduled ahead; research_new_batches **on** (Indian temples, docs/15 Strategy + section 5, 35-50 s, question titles); Instagram slots 12:00 / 18:30 / 21:30 IST, at least 24 h after YouTube (specials exempt); builds on the **Mac** (cloud tested and ready, off until the owner says).
 - **YouTube**: 20+ reels public, ~12,100 views total (stats 14:38Z). 13 scheduled ahead, through 15 Dec. Specials (IST, checked against upload logs): Ramayana 0041 Dec 10 16:00, 0040 Dec 11 01:30, 0038 Dec 11 10:30, 0039 Dec 11 16:00; Vaikuntha 0042 Dec 17 10:30, 0044 Dec 18 10:30 (0043 Dec 17 16:00 and 0045 Dec 18 16:00 still building); solstice 0046 Dec 19 10:30, 0048 Dec 20 10:30, 0049 Dec 20 16:00 (0047 Dec 19 16:00 still building).
