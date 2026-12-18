@@ -1,9 +1,10 @@
 {
- "at": "2026-12-18T07:23:52Z",
+ "at": "2026-12-18T12:23:58Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Ah Meng",
   "world:Anna's Archive",
   "world:Howard Lutnick"
@@ -32,6 +33,89 @@
      "rank": 4,
      "views": 75700,
      "day": "2026-12-17",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 403,
+     "median30": 103,
+     "ratio": 3.9,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "డిసెంబర్ 20 - ఒకే రోజు 3 పర్వాలు! 🙏 | Mukkoti Ekadashi 2026 #shorts",
+     "url": "https://youtube.com/shorts/CTrftA2eY4Q",
+     "channel": "itihasa.telugu",
+     "views": 607779,
+     "hours": 10,
+     "views_per_hour": 61411,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Tirumala Vaikunta Dwara Darshan 2026 | తిరుమల భక్తులకు గుడ్ న్యూస్ 8 రోజులు ఉచిత వైకుంఠ ద్వార దర్శనం",
+     "url": "https://youtube.com/shorts/VfZcL6Z6ZVc",
+     "channel": "Zee Telugu News",
+     "views": 274014,
+     "hours": 36,
+     "views_per_hour": 7634,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "2026 வைகுண்ட ஏகாதசி நாள் மற்றும் நேரம் | Vaikunda Yegathasi 2026 Date Time #vaikundaegadasi #yt #god",
+     "url": "https://youtube.com/shorts/FgmC2yoLShE",
+     "channel": "Murugan யுகம்",
+     "views": 644315,
+     "hours": 29,
+     "views_per_hour": 22112,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "🔔 Important Vaikunta Ekadashi Tirumala Update",
+     "url": "https://youtube.com/shorts/Rj7jVd-fnB0",
+     "channel": "Barathiya Yatrikudu ",
+     "views": 246535,
+     "hours": 33,
+     "views_per_hour": 7459,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta dwara darshanam 2026 dates #vaikuntadwaradarshan #vaikuntaekadashi #tirumala #trending",
+     "url": "https://youtube.com/shorts/wAGKds8yhHU",
+     "channel": "Samhi Diaries",
+     "views": 216579,
+     "hours": 28,
+     "views_per_hour": 7779,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "திருப்பதி சொர்க்கவாசல் திறப்பு நேரம் நாள் 2026🔱✨ #vaikundaekadasi2026 #sorgavasal #tirumala #shorts",
+     "url": "https://youtube.com/shorts/CtzWR_wzgUI",
+     "channel": "Murugan யுகம்",
+     "views": 229794,
+     "hours": 23,
+     "views_per_hour": 9824,
      "level": "hot"
     }
    ]
@@ -163,7 +247,7 @@
      "topic": "christmas-history",
      "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
-     "hours": -3,
+     "hours": 2,
      "level": "rising"
     },
     {
@@ -337,76 +421,6 @@
    ]
   },
   {
-   "topic": "niche:Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memo",
-   "name": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memo",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memo",
-     "title": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece]]>",
-     "hours": -3,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "name": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "sciencedaily",
-     "topic": "niche:Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-     "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-     "hours": 20,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Ash slurry from Telangana’s YTPS continues to flow into Krishna river",
-   "name": "Ash slurry from Telangana’s YTPS continues to flow into Krishna river",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Ash slurry from Telangana’s YTPS continues to flow into Krishna river",
-     "title": "Ash slurry from Telangana’s YTPS continues to flow into Krishna river",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/ash-slurry-from-ytps-continues-to-flow-into-krishna-river/article71827959.ece]]>",
-     "hours": -5,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:om operation mole 2026",
-   "name": "om operation mole 2026",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:om operation mole 2026",
-     "query": "om operation mole 2026",
-     "traffic": 500,
-     "news": [
-      "New OTT releases to watch this weekend: 10 new movies &amp; shows on Netflix, JioHotstar, ZEE5 &amp; more"
-     ],
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "orthodox-christmas",
    "name": "Orthodox Christmas / Ethiopian Genna",
    "state": "watch",
@@ -559,23 +573,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 403,
-     "median30": 103,
-     "ratio": 3.9,
-     "level": "rising"
     }
    ]
   },
@@ -882,8 +879,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
