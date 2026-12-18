@@ -1,9 +1,10 @@
 {
- "at": "2026-12-18T17:24:00Z",
+ "at": "2026-12-18T18:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Ah Meng",
   "world:Anna's Archive"
  ],
@@ -31,6 +32,131 @@
      "rank": 4,
      "views": 75700,
      "day": "2026-12-17",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 403,
+     "median30": 103,
+     "ratio": 3.9,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Traffic diversions around Jubilee Hills TTD temple on Vaikunta Ekadasi on December 20",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/traffic-diversions-around-jubilee-hills-ttd-temple-on-vaikunta-ekadasi-on-december-20/article71831969.ece]]>",
+     "hours": -5,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "డిసెంబర్ 20 - ఒకే రోజు 3 పర్వాలు! 🙏 | Mukkoti Ekadashi 2026 #shorts",
+     "url": "https://youtube.com/shorts/CTrftA2eY4Q",
+     "channel": "itihasa.telugu",
+     "views": 883304,
+     "hours": 16,
+     "views_per_hour": 55573,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశిన అన్నం ఎందుకు తినరు#shorts #youtubeshorts #vaikunthaekadashi #trending #namonarayana",
+     "url": "https://youtube.com/shorts/JSpr_9YIz-g",
+     "channel": "Saravana Bhava",
+     "views": 436306,
+     "hours": 32,
+     "views_per_hour": 13449,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Tirumala Vaikunta Dwara Darshan 2026 | తిరుమల భక్తులకు గుడ్ న్యూస్ 8 రోజులు ఉచిత వైకుంఠ ద్వార దర్శనం",
+     "url": "https://youtube.com/shorts/VfZcL6Z6ZVc",
+     "channel": "Zee Telugu News",
+     "views": 281862,
+     "hours": 42,
+     "views_per_hour": 6728,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ஸ்ரீரங்கம் வைகுண்ட ஏகாதசி 2026 🔥 மூடிய சொர்க்கவாசல் திறக்கும் நேரம்! | டிசம்பர் 20 அதிகாலை 5:15 AM 🙏",
+     "url": "https://youtube.com/shorts/G9IX-Py06u4",
+     "channel": "AK Civil Tech 3D",
+     "views": 264817,
+     "hours": 29,
+     "views_per_hour": 9166,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "🔔 Important Vaikunta Ekadashi Tirumala Update",
+     "url": "https://youtube.com/shorts/Rj7jVd-fnB0",
+     "channel": "Barathiya Yatrikudu ",
+     "views": 249496,
+     "hours": 39,
+     "views_per_hour": 6389,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta dwara darshanam 2026 dates #vaikuntadwaradarshan #vaikuntaekadashi #tirumala #trending",
+     "url": "https://youtube.com/shorts/wAGKds8yhHU",
+     "channel": "Samhi Diaries",
+     "views": 235642,
+     "hours": 34,
+     "views_per_hour": 6963,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "திருப்பதி சொர்க்கவாசல் திறப்பு நேரம் நாள் 2026🔱✨ #vaikundaekadasi2026 #sorgavasal #tirumala #shorts",
+     "url": "https://youtube.com/shorts/CtzWR_wzgUI",
+     "channel": "Murugan யுகம்",
+     "views": 257774,
+     "hours": 29,
+     "views_per_hour": 8771,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்டஏகாதசி விரதம் ✨#vaikunthaekadashi #margazhi #lordvenkateswara #perumal",
+     "url": "https://youtube.com/shorts/jtEJUfiZsU4",
+     "channel": "ஆன்மீக அறிவுலகம் 360",
+     "views": 175992,
+     "hours": 31,
+     "views_per_hour": 5627,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "​சொர்க்கவாசல் திறப்பு 2026! சரியான நேரம் இதுதான் ✨ | Vaikunta Ekadasi 2026 Date & Time #Shorts",
+     "url": "https://youtube.com/shorts/fQvuQegmrbk",
+     "channel": "Arul's Heritage | தமிழ் பக்தி & தியானம்",
+     "views": 99864,
+     "hours": 20,
+     "views_per_hour": 5020,
      "level": "hot"
     }
    ]
@@ -142,7 +268,7 @@
      "topic": "christmas-history",
      "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
-     "hours": 7,
+     "hours": 8,
      "level": "rising"
     },
     {
@@ -327,7 +453,7 @@
      "topic": "niche:Ancient Romans may have loved this mysterious plant into extinction",
      "title": "Ancient Romans may have loved this mysterious plant into extinction",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -344,7 +470,7 @@
      "topic": "niche:Krishna Byre Gowda proposes ₹2,809 crore road plan for Bengaluru outskirts",
      "title": "Krishna Byre Gowda proposes ₹2,809 crore road plan for Bengaluru outskirts",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/bangalore/krishna-byre-gowda-proposes-2809-crore-road-plan-for-bengaluru-outskirts/article71832433.ece]]>",
-     "hours": -5,
+     "hours": -4,
      "level": "rising"
     }
    ]
@@ -361,7 +487,26 @@
      "topic": "niche:Telangana argues for equity over existing use in Krishna water redistribution wi",
      "title": "Telangana argues for equity over existing use in Krishna water redistribution with AP",
      "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/telangana-argues-for-equity-over-existing-use-in-krishna-water-redistribution-with-ap/article71832153.ece]]>",
-     "hours": -4,
+     "hours": -3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:fort bend crawford football",
+   "name": "fort bend crawford football",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:fort bend crawford football",
+     "query": "fort bend crawford football",
+     "traffic": 200,
+     "news": [
+      "Watch live: Mansfield Timberview vs. Fort Bend Crawford in 5A Division II football state championship"
+     ],
      "level": "rising"
     }
    ]
@@ -519,23 +664,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 403,
-     "median30": 103,
-     "ratio": 3.9,
-     "level": "rising"
     }
    ]
   },
@@ -842,6 +970,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
