@@ -92,6 +92,10 @@ scenes in 28 s). For every new episode:
 6. **No zoom tricks**: the old slow push stays; the re-framing camera is off (`camera: v2` opts in, not
    recommended). Sentence captions and the music pulse are on by default.
 7. The build prints `note: shot X has N sentences on one picture` when a photo shot breaks the rule.
+8. **Story beats get their own visual** (owner, Dec 12, on 0060): in a legend or story, every beat (who, what they asked, the answer, the result) changes the picture. No picture holds across beats for more than ~2.5 s. If you lack images, use a second framing of a painting, a print of a related artwork, or a scene.
+9. **No label over a face or the subject** (owner, Dec 12): headlines, tags and stamps sit in free space. When you show and name a legend image (an idol, a painting), show it **whole** (`print: true`, `print_h: 800` keeps it below the headline with room for a stamp under it) and put the label above or below it. Check every frame of the sheet for this.
+
+**Approved example (owner, Dec 11: "yeah, it looks good")**: `templates/episodes/visual-per-sentence-example.yaml` (0047 Stonehenge: 7 photos incl. 2 tagged stand-ins, 4 scenes, split screen). Copy its shot patterns.
 
 ### `visuals:` syntax
 ```yaml
@@ -114,14 +118,43 @@ set-piece, its own keys alongside), `grade: firelight`, `tag`, `top`.
 |---|---|---|
 | `solstice_plan` | how a monument is aligned (sun, stars) | `sunrise_at`, `sunset_at` |
 | `site_map` | where things are and how far apart: any site | `pins: [{name, lat, lon, ring?, small?, at?}]`, `lines: [{kind: river\|route, label, pts: [[lat, lon], …]}]`, `distance` (auto from the first two pins), `place_at`, `style: land\|desert\|night` |
-| `count_field` | "how many": icons pour in, a counter runs, a share recolours | `icon: bone\|coin\|person\|lamp\|brick\|pot`, `count`, `plus`, `label`, `highlight_at`, `highlight_label`, `highlight_color`, `share` (`bone_count` = the bones defaults) |
+| `count_field` | "how many": icons pour in, a counter runs, a share recolours | `icon: bone\|coin\|person\|lamp\|brick\|pot\|rat`, `count`, `plus`, `label`, `highlight_at`, `highlight_label`, `highlight_color`, `share` (`bone_count` = the bones defaults) |
 | `year_ring` | a span of months (born → slaughtered, monsoon → harvest, a festival season) | `from_month`/`to_month` (months from 1 Jan, 2.66 = 21 Mar), `from_label`/`from_sub`, `to_label`/`to_sub`, `unit`, `count`, `icon: pig\|lamp\|dot`, `born_at`, `end_at` |
 | `firelight` (as `grade:`) | feasts, rituals, lamps, night | none |
 | split screen (`split:`) | either/or, two places | `labels` |
 | **then vs now** (`then_now: [old, new]`) | a real old photo against today: aged old photo, a wipe to today, rings on what changed, wipes back (loops). Breakout study: the format behind a 354K-view series | `labels: ["1900s", "TODAY"]`, `swap_at`, `back_at`, `marks: [{x, y, label, at}]` (screen fractions). Scout both photos from the same angle |
+| **print** (automatic; `print_h`, `print_y`) | a photo under ~1,100 px tall is shown as a framed print over a blurred copy of itself instead of a blurry full-screen crop | `print: false` to force full screen, `print: true` to force the print |
+| **marks** (`marks:` on an image visual) | "look closely": red rings (+ label) land on details of a photo, each on its word | `marks: [{x, y, label, at, r}]` (screen fractions; r = ring radius px). Pick x/y by looking at the scout sheet |
 | **truth stamp** (`stamp:` on a shot or visual) | the claim's status, slammed in on a word: FACT, TRADITION, CONTESTED?, LEGEND, ≈ ESTIMATE | `stamp: tradition` or `{kind, at, text, x, y}`. **Automatic** on shots whose claims are tradition / contested / estimate (`stamps: off` in the episode to switch off, `stamp: off` on a shot) |
 Plus the older set-pieces in `reelmaker/pieces.py` (timeline, bars, height, workers, …). When a sentence
 needs a scene that doesn't exist, ask the editing chat (or write one in `scenes.py` to the same standard).
+
+## ON HOLD (owner, Dec 12): revisit only if quality improves. Proposal: where an animated beat earns its place
+**Do not use animated beats (`piece: legend`) in any reel.** The standard is the approved second versions of 0056 and 0060 (rules #8 and #9): real photos, paintings and tagged stand-ins, one per story beat. The legend code and samples are kept on branch `claude/legend-looks` and `render/editing-legendbeat`, not on main.
+Owner, Dec 12: not a whole animated reel; at most a short animated part inside a normal photo-led reel.
+Sample: `render/editing-legendbeat` (0060 with ~4 s of paper-cut animation on "she asked Yama … Yama refused").
+
+**Use an animated beat only when all three hold:**
+1. The sentence is a moment **no camera saw and no credible picture shows**: a legend's action (a plea, a refusal, a
+   transformation), an event before photography (a storm toppling the old Bodhi tree, a tower being carved
+   downward), or a hidden process (how a pillar hangs, how water fills a stepwell).
+2. There is **no real photo, painting or tagged stand-in** that shows it. A real old painting beats animation
+   (e.g. the c. 1800 Pahari Yama painting).
+3. It **moves the story** (an action happens), not decoration.
+
+**How much:** max **one** animated beat per reel, **≤ 4-5 s** (about 10 % of the runtime), one look across the
+channel (paper-cut, unless the owner picks shadow puppet). It enters and leaves on words, like every visual.
+
+**Never:**
+- in the hook (frame 0 is the poster and must be a real photo) or the closing question;
+- in place of a photo that exists, or for facts, numbers and places (those are maps, counters, rings);
+- deities' faces or real people: figures are silhouettes only; a deity is shown through its real idol photo;
+- without the LEGEND / TRADITION stamp when the beat is a legend;
+- as a whole reel, or two story beats in a row.
+
+**Where it fits in our usual reels (examples):** legend turns (Karni Mata asks Yama; why a god left a temple),
+lost moments (a temple carved top-down, a storm in 1876, a river changing course), mechanisms (a hanging pillar,
+a musical pillar's resonance) — when no diagram or photo already does the job.
 
 ## Samples to compare
 `render/editing-v2` (test builds: no masters, no previews, nothing on main): **0053 Lepakshi** (with a callout on

@@ -196,12 +196,12 @@ def world_signals(source: str, cands: list[dict], today: date, cfg: dict | None 
     """Big non-niche pages that are spiking (checked one by one, at most WORLD_CHECKS). Pages whose description
     is political, military or criminal are dropped (owner rules)."""
     out = []
-    bad = (cfg or {}).get("world_exclude_descriptions", [])
+    bad = (cfg or {}).get("world_exclude_descriptions", []) + (cfg or {}).get("world_skip_descriptions", [])
     for a in cands[:WORLD_CHECKS]:
         sp = spike(a["article"], today, a.get("project") or "en.wikipedia")
         if sp and sp[1] >= WORLD_SPIKE:
             desc = describe(a["article"], a.get("project") or "en.wikipedia")
-            if any(has(desc, k) for k in bad) or recently_died(desc, today):
+            if any(has(desc, k) for k in bad) or recently_died(desc, today) or re.search(r"wikimedia|ويكيميديا|विकिमीडिया|main page", desc, re.I):
                 continue
             out.append({"description": desc, "source": source, "topic": "world:" + a["article"].replace("_", " ")[:80], "article": a["article"],
                         "project": a.get("project"), "rank": a.get("rank"), "views": a["views"], "ratio": round(sp[1], 1),
@@ -284,7 +284,7 @@ def gtrends(cfg: dict) -> list[dict]:
                             "news": news[:1], "level": lvl})
             elif excluded(text, cfg):   # kept (as `quiet`) so a wiki spike on the same name is dropped too
                 out.append({"source": "gtrends", "geo": geo, "query": title, "level": "quiet", "excluded": True})
-            elif tr >= WORLD_GT_MIN:
+            elif tr >= WORLD_GT_MIN and not any(has(title, k) for k in cfg.get("world_skip_queries", [])):
                 out.append({"source": "gtrends", "geo": geo, "topic": "world:" + title[:80], "query": title, "traffic": tr,
                             "news": news[:1], "level": "hot", "world": True})
     return out

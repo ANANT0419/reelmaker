@@ -1,5 +1,8 @@
 # Pipeline tick reports (newest first)
 
+- 2026-12-13 12:05Z · Idle, 14 scheduled ahead. FYI for the editing/Instagram chats: Instagram skips 0056 and 0060 every run ("no reviewed master"): `master-0056/0060` releases are gone (404) and the YAMLs changed after the last build (owner fixes, swap). They need a review build on a render/* branch (or the next YouTube post renders them) before Instagram can post them. Other ready reels post normally (0027 went up 07:37Z).
+- 2026-12-13 03:05Z · Idle. The trend special's photo scout (`render/trend-longest-night`, 0062/0063) has sat queued since 02:23Z: the Mac is off in its daily 02:55–03:20Z window (and was probably asleep before). It should start by itself after 03:20Z; I left it alone (trend chat's batch).
+- 2026-12-12 18:05Z · All batches ready, 16 reels scheduled on YouTube. Not my area, FYI: Instagram posting keeps failing (4 runs in 6 h; at 17:08Z 0060 was refused by Meta on every attempt, "byte upload 400 ProcessingFailedError"). The Instagram chat's skip rule (20 h) should handle it; **NEEDS OWNER** only if it keeps repeating.
 - 2026-12-11 11:40Z · Per the owner (Pro plan): ticks now every 3 h on Sonnet and no longer research or write scripts; when the buffer is low they ask the research chat (batch 7 is already with it). docs/14 "One tick" step 3 and the docs/13 row updated.
 - 2026-12-10 22:05Z · Batch 6 complete: all 6 ready (0054 last). 18 reels scheduled ahead (cap 20), so no new batch this tick; research resumes when the buffer drops.
 - 2026-12-10 21:05Z · 0050, 0051, 0052, 0053, 0055 ready (they post automatically). 0054 rebuilding: no free photo of shaven pilgrims exists (the search keeps finding Tirumala butterflies), so its hook now shows the temple's gold dome.

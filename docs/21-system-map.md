@@ -28,7 +28,8 @@ The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status
 ## Chats (owners)
 | Key | Session |
 |---|---|
-| lead | session_01JivD5232a2FZqUmyd8fBtv |
+| lead | session_01JivD521T4iUPFR8dJW49Zw |
+| research | session_01JivD56MrG6GMb3vTWgwFwh |
 | ticks | session_01JivD544Cp1m92G9icir1rU |
 | dashboard | session_01JivD552c6qHttsbPjSakM7 |
 | instagram | session_01JivD56La7cLyn61TxRX5jw |
@@ -76,20 +77,18 @@ The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status
 | `mod.scout` | wf.render-check | episodes/*.yaml photos_wanted | review/&lt;id&gt;/photos/ | mod.sources, mod.photos | wf.render-check | photo candidates | build |
 | `mod.sources` | imported |  |  | mod.commons, svc.wikimedia, svc.openverse, svc.unsplash | mod.photos, mod.scout | scouting beyond Commons | build |
 | `mod.photos` | imported |  | photo cache | mod.commons, mod.sources, svc.wikimedia, svc.unsplash | mod.cover, mod.produce, mod.scout, wf.covers-set | every build | build |
-| `mod.commons` | imported |  |  | svc.wikimedia | mod.build, mod.photos, mod.sources | photos | build |
+| `mod.commons` | imported |  |  | svc.wikimedia | mod.photos, mod.sources | photos | build |
 | `mod.review` | wf.render-check | out/ | review/&lt;id&gt;/sheet.jpg |  | wf.render-check | contact sheets the tick checks | build |
 | `mod.compose` | mod.produce | style/stylesheet.yaml, reelmaker/templates | out/&lt;id&gt;/upload.mp4 | mod.pieces, mod.scenes, mod.edit | mod.produce | rendering (render code: editing chat only) | editing |
 | `mod.pieces` | imported |  |  |  | mod.compose | set-pieces | editing |
 | `mod.scenes` | imported |  |  |  | mod.compose | animated scenes | editing |
 | `mod.edit` | imported |  |  |  | mod.compose, mod.score | cuts and mix | editing |
 | `mod.narrate` | imported | models/ | voice + word times | mod.voice | mod.produce | voice | lead |
-| `mod.voice` | imported | models/ (Kokoro) |  |  | mod.build, mod.narrate | voice | lead |
+| `mod.voice` | imported | models/ (Kokoro) |  |  | mod.narrate | voice | lead |
 | `mod.score` | imported |  | music + sfx | mod.edit | mod.produce | music | lead |
 | `mod.maptiles` | imported | EOX tiles |  |  | mod.produce | map shots | lead |
 | `mod.dots` | CLI (ticks, research) | research/anchors.yaml | stdout |  |  | research leads | ticks |
 | `mod.audit` | wf.audit | config/system-map.yaml, Actions runs, branches, releases, status/* | status/audit.json | mod.clock, mod.posting, mod.cleanup, mod.notify | wf.audit | the audit | auditor |
-| `mod.build` | nothing (v0 CLI, README only) | episodes/*.yaml | out/ | mod.render, mod.voice, mod.commons |  | nothing | lead |
-| `mod.render` | only mod.build (v0 ffmpeg Ken Burns) |  |  |  | mod.build | nothing | lead |
 
 ## Files, branches, releases, secrets
 | Part | Trigger | Reads | Writes | Needs | Affects | If it fails | Owner |
@@ -114,9 +113,9 @@ The daily audit (`reelmaker/audit.py`, `.github/workflows/audit.yml` → `status
 |---|---|---|---|---|---|---|---|
 | `dash.control-room` | owner opens anant0419.github.io/reelmaker-studio | status/*, episodes/, config/pipeline.json, Actions runs | config/pipeline.json, episodes/settings/&lt;id&gt;.json, topics/requests.yaml, status/cleanup-approved.json | svc.github, status.watchdog, status.stats, status.audit |  | owner steers blind | dashboard |
 | `mac.runner` | self-hosted runner anants-macbook-air, label reelmaker-mac |  | ~/Desktop/reelmaker |  | wf.render-check | builds when builder=mac (offline daily 08:25-08:50 IST) | build |
-| `claude.ticks` | scheduled task 'reelmaker pipeline tick' trig_01JXyzphdzn9u46RBhGo9KxP (hourly :05) | docs/14-continuous.md | status/tick.json, episodes/, render/* | svc.github | status.tick | no new batches; clock loop backstop | ticks |
-| `claude.trend-watch` | scheduled task 'Trend watch check-in' trig_016MATm4cpDYyVnRUHzKsGYK (07:17 13:17 19:17 01:17 IST) | status/trends.json | status/reports/trends.md | status.trends |  | trends not raised to the owner | trends |
-| `claude.editing-checkin` | scheduled task trig_01By2QPM1gHvz9zDg2SboNCi (every 3 h :21; delete itself after batch 7 builds) | docs/14-continuous.md | render/<batch7> |  |  | batch 7 stays held | editing |
+| `claude.ticks` | scheduled task 'reelmaker pipeline tick' trig_01JXyzphdzn9u46RBhGo9KxP (every 3 h at :05, Sonnet) | docs/14-continuous.md | status/tick.json, episodes/, render/* | svc.github | status.tick | no new batches; clock loop backstop | ticks |
+| `claude.trend-watch` | scheduled task 'Trend watch check-in' trig_016MATm4cpDYyVnRUHzKsGYK (07:47 and 19:47 IST) | status/trends.json | status/reports/trends.md | status.trends |  | trends not raised to the owner | trends |
+| `claude.research` | chat (Opus, high effort); briefs from the lead, trend chat and ticks | docs/09-research-method.md, research/, topics/requests.yaml | episodes/*.yaml, render/&lt;batch&gt; branches | claude.trend-watch | data.episodes | no new scripts; the buffer drains | research |
 | `claude.xmas-reminder` | one-shot trig_01XzQNxtv4HNxH38Uw58jvL1 at 2026-12-17 04:30Z |  |  |  |  | Christmas batch question | trends |
 
 ## Outside services

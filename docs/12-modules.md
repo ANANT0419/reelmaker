@@ -14,7 +14,7 @@ rewritten without touching the others as long as it reads and writes the same fi
 | 5 | **Voice** | Narration and exact word times | `reelmaker/voice.py`, `reelmaker/narrate.py`, `models/` | `shots.say`, voice, speed | `work/<id>/voice.wav`, `timeline.json` | 6, 7 |
 | 6 | **Visuals** | Templates and set-pieces as HyperFrames HTML | `reelmaker/compose.py`, `reelmaker/pieces.py`, `reelmaker/templates/reel.css`, `style/stylesheet.yaml`, `assets/fonts` | YAML, timeline, images | composition | 8 |
 | 7 | **Sound** | Original music bed, SFX, final mix | `reelmaker/score.py` | timeline, `hits` | `work/<id>/mix.wav` | 8 |
-| 8 | **Render** | HyperFrames → 60 fps video, mux | `reelmaker/compose.py` (`render`), `reelmaker/build.py`, `reelmaker/produce.py` | composition, mix | `out/<id>/upload.mp4` | 9, 10 |
+| 8 | **Render** | HyperFrames → 60 fps video, mux | `reelmaker/compose.py` (`render`), `reelmaker/produce.py` | composition, mix | `out/<id>/upload.mp4` | 9, 10 |
 | 9 | **Review** | Contact sheets, preview, owner sign-off | `reelmaker/review.py`, `.github/workflows/render-check.yml`, `review/`, `previews` branch, `~/Desktop/reelmaker` | the render | sheets, preview, `checks:` ticked | 10 |
 | 10 | **Masters** | Render once, post the reviewed file | `reelmaker/master.py`, releases `master-<id>` | `upload.mp4`, fingerprint | release asset | 11 |
 | 11 | **Posting** | Queue, schedule, upload | `reelmaker/posting.py`, `reelmaker/upload.py`, `.github/workflows/produce.yml`, `episodes/settings/` | ready episodes, settings | YouTube (later Instagram) | – |
@@ -22,7 +22,7 @@ rewritten without touching the others as long as it reads and writes the same fi
 | 13 | **Runners** | Where work runs | Mac runner (`docs/11-mac-runner.md`), GitHub-hosted for posting | – | – | 8, 9, 10 |
 | 14 | **Instagram text** | Captions and hooks for IG | `.claude/skills/ig-*`, `templates/instagram/` | episode | drafts | – |
 
-Legacy: `reelmaker/render.py` (v0 ffmpeg Ken Burns) is superseded by module 6/8; keep until nothing imports it.
+Legacy v0 code (`build.py`, `render.py`: ffmpeg Ken Burns) was removed on Dec 11 (audit cleanup, owner + lead OK).
 
 ## Rules for upgrades
 - **Render once (owner rule, Dec 9):** a saved master is posted as is. Its fingerprint covers only the

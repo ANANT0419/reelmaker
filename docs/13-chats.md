@@ -26,7 +26,7 @@ Prompt to start a new lead chat: "continue reelmaker as lead: read docs/22-lead-
 The lead chat does not do module work. When the owner brings a task there, the lead's first move is to name the module chat that owns it (or start one), send it the brief, and tell the owner to continue there. The lead only takes demands, decides, wires chats together and relays updates.
 
 ## Current chats (Dec 10)
-- **Lead**: this one (session_01JivD5232a2FZqUmyd8fBtv): decisions, fixes, wiring.
+- **Lead**: this one (session_01JivD521T4iUPFR8dJW49Zw; lead #2 since Dec 11, replaced session_01JivD5232a2FZqUmyd8fBtv): decisions, fixes, wiring.
 - **Reelmaker: pipeline ticks (24/7)** (session_01JivD544Cp1m92G9icir1rU): every 3 h (Sonnet, owner Dec 11): heartbeat, clock, builds to ready, ledger; asks the research chat for new batches instead of researching. Fed by the scheduled task.
 - **Reelmaker: Mission Control dashboard** (session_01JivD552c6qHttsbPjSakM7): replaces the old Studio; mockups first.
 - **Reelmaker: Instagram** (session_01JivD56La7cLyn61TxRX5jw): Instagram Reels posting at the slot times; owner does the Meta login.
@@ -37,15 +37,17 @@ The lead chat does not do module work. When the owner brings a task there, the l
 - **Reelmaker: on-time scheduler** (session_01JivD56631Ck8hwcmwVc6h8): GitHub cron, the clock backstop, external exact-time triggers (docs/17-scheduler.md).
 - **Reelmaker: thumbnails & CTR** (session_01JivD553frCEzutubfUwwBn): Shorts/Reels covers, first frame, CTR study (docs/18-thumbnails.md, mailbox thumbnails.md).
 - **Reelmaker: editing & motion** (session_01JivD55ceiegPUhV6DVoiaN): editing level (study of @LENSGRAPHER Shorts), camera moves, transitions, more visuals per photo (docs/19-editing.md, mailbox editing.md).
-- **Reelmaker: breakout study** (session_01JivD54iuzLX6yuCWTkPiF8): why Shorts channels explode; scored checklist for every aspect of a Short (docs/20-breakout.md, mailbox breakout.md).
+- **Reelmaker: breakout study** (session_01JivD54iuzLX6yuCWTkPiF8; done Dec 11, no check-ins): why Shorts channels explode; scored checklist for every aspect of a Short (docs/20-breakout.md, mailbox breakout.md).
 - **Reelmaker: system auditor** (session_01JivD54s8M3L2S4ytGzx36z): dependency map (docs/21-system-map.md, config/system-map.yaml), daily audit (status/audit.json): consistency, watchdog-of-watchdog, expiries, recurring failures, cleanup proposals (deleted only after owner approval). Main 'System health' section of the dashboard. Mailbox auditor.md.
+- **Reelmaker: shower thoughts** (session_01JivD55Bh3jHPNYKzRDKiBx): started by the breakout chat; on hold by the owner (Dec 11). Mailbox showerthoughts.md.
+- **Reelmaker: frame study (Mac)** (session_01JivD521zJaasArXHeWugdZ): frame study of 6 hit Shorts on the owner's Mac; done; reports via status/reports/breakout.md (can't message).
 - **Reelmaker: research & scripts** (session_01JivD56MrG6GMb3vTWgwFwh, Opus, high effort): all research, scripts, cover lines, per-sentence visuals and photo scouting for batches and trend specials; the tick and the trend chat hand work to it (owner, Dec 11). Mailbox research.md.
 
 Model balance (owner, Dec 11, Pro plan): Opus for research, studies and the lead; Sonnet (set by the owner) for the tick (every 3 h), scheduler, dashboard and build runner; trend check-ins 2 a day; finished studies stop their check-ins; recurring checks run as GitHub workflows, not Claude.
 New chats: start them in the cloud with the repo selected.
 
 ## Reporting back to the lead chat (every branch chat)
-Branch chats report results to the lead chat (session_01JivD5232a2FZqUmyd8fBtv) with send_message. A new cloud chat is blocked from that at first ("elevated_session_untrusted_device"). Found by the dashboard chat, Dec 10:
+Branch chats report results to the lead chat (session_01JivD521T4iUPFR8dJW49Zw) with send_message. A new cloud chat is blocked from that at first ("elevated_session_untrusted_device"). Found by the dashboard chat, Dec 10:
 1. Early on, try `send_message` to the lead, e.g. "started: <job>".
 2. If refused, call `confirm_repository_trust` with the `content_digest` the refusal names. The owner gets a card in the Claude app and taps allow. There may be two cards in a row: "trust what's attached" (repository_trust_required; its digest can come from `list_computer_folders`), then "reach my other sessions". Retry the send after each.
 3. Never call `request_computer_folder` in a branch chat: a session that asks for a computer can no longer reach other sessions. Attaching a new repo clears the approval, so ask again after that.

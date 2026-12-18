@@ -231,47 +231,71 @@ def ig_blocked(r: dict) -> bool:
     return (r.get("error") or {}).get("error_subcode") == 5258005
 
 
-def ig_upload(video: Path, caption: str, cover_url: str | None = None) -> str:
+class IGRefused(RuntimeError):
+    """Meta refused this file on every attempt (the account itself is fine): skip this reel, post another."""
+
+
+def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=None) -> str:
+    """Post a Reel. Tries, in order, until one works (each on a fresh container), and logs which:
+    1) the video with our cover (cover_url); 2) the video with no cover (Instagram's own; 0039 posted only this way);
+    3) a conservative re-encode (reencode(video) -> Path, from instagram.py) with our cover; 4) the re-encode, no cover.
+    Meta's rupload answers some files with a bare non-retriable "ProcessingFailedError" (0041 on Dec 10 with no
+    cover; 0039 on Dec 11 only with a cover; 0060 on Dec 12 with any cover). Raises IGRefused if all fail."""
     tok = env("IG_TOKEN")
     pre = requests.get(f"{IG_API}/{ig_user_id() if os.environ.get('IG_USER_ID') else 'me'}", timeout=30,
                        params={"fields": "id", "access_token": tok}).json()
     if ig_blocked(pre):
         sys.exit(BLOCKED)
     uid = ig_user_id()
-    # 1) container with resumable upload: no public URL needed for the video
+    tries = []
+    if cover_url:
+        tries.append(("our cover", False, {"cover_url": cover_url}))
+    tries.append(("no cover", False, {}))
+    if reencode:
+        if cover_url:
+            tries.append(("re-encoded, our cover", True, {"cover_url": cover_url}))
+        tries.append(("re-encoded, no cover", True, {}))
+    errors, safe = [], None
+    for label, re_enc, extra in tries:
+        vid = video
+        if re_enc:
+            safe = safe or reencode(video)
+            vid = safe
+        err, cid = _ig_try(uid, tok, vid, caption, extra)
+        if err:
+            print(f"Instagram attempt ({label}) failed: {err}", flush=True)
+            errors.append(f"{label}: {err[:120]}")
+            continue
+        p = requests.post(f"{IG_API}/{uid}/media_publish", timeout=60, data={"creation_id": cid, "access_token": tok}).json()
+        if "id" not in p:
+            sys.exit(f"Instagram publish failed: {p}")
+        print(f"Instagram: posted ({label})")
+        return p["id"]
+    raise IGRefused("every attempt failed: " + " | ".join(errors))
+
+
+def _ig_try(uid: str, tok: str, video: Path, caption: str, extra: dict) -> tuple[str | None, str | None]:
+    """One container + byte upload + processing. extra: cover_url (our cover, reelmaker/cover.py, docs/18) or
+    thumb_offset (ms into the video). Returns (error, container id)."""
     form = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-            "share_to_feed": "true", "access_token": tok}
-    if cover_url:   # our designed cover (reelmaker/cover.py, docs/18); without it Instagram uses the first frame
-        form["cover_url"] = cover_url
+            "share_to_feed": "true", "access_token": tok, **extra}
     c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
-    if "id" not in c and cover_url:   # never lose a post over the cover: retry with Instagram's own
-        print(f"Instagram: container with cover_url failed ({c.get('error', c)}); retrying without it")
-        form.pop("cover_url")
-        c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
     if "id" not in c:
-        sys.exit(f"Instagram container failed: {c}")
+        return f"container: {c.get('error', c)}", None
     cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{IG_VER}/{c['id']}"
-    # 2) send the bytes
     data = video.read_bytes()
     u = requests.post(uri, data=data, timeout=1800, headers={
         "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
     if u.status_code >= 300:
-        sys.exit(f"Instagram byte upload failed: {u.status_code} {u.text[:300]}")
-    # 3) wait for processing
+        return f"byte upload {u.status_code} {u.text[:200]}", None
     for _ in range(90):
-        s = requests.get(f"{IG_API}/{cid}", timeout=30, params={"fields": "status_code,status", "access_token": tok}).json()
-        if s.get("status_code") == "FINISHED":
-            break
-        if s.get("status_code") in ("ERROR", "EXPIRED"):
-            sys.exit(f"Instagram processing failed: {s}")
+        st = requests.get(f"{IG_API}/{cid}", timeout=30, params={"fields": "status_code,status", "access_token": tok}).json()
+        if st.get("status_code") == "FINISHED":
+            return None, cid
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            return f"processing: {st}", None
         time.sleep(10)
-    else:
-        sys.exit("Instagram processing timed out")
-    # 4) publish
-    p = requests.post(f"{IG_API}/{uid}/media_publish", timeout=60, data={"creation_id": cid, "access_token": tok}).json()
-    if "id" not in p:
-        sys.exit(f"Instagram publish failed: {p}")
-    return p["id"]
+    return "processing timed out", None
 
 
 # ---------- main ----------
@@ -308,6 +332,81 @@ def yt_schedule(ids: list[str]) -> None:
         log["youtube"] = yt
         log_path.write_text(json.dumps(log, indent=1))
         print(f"{i}: goes public at {got} (UTC)")
+
+
+def yt_special(ids: list[str]) -> None:
+    """Move already-uploaded private videos to the special_at time in their episode YAML (a special slot, outside
+    the regular three). Refuses a time that is under 20 min away, taken, or near a regular slot."""
+    from datetime import datetime, timezone
+    tok = yt_token()
+    hdr = {"Authorization": f"Bearer {tok}"}
+    for i in ids:
+        ep = next(iter(sorted((ROOT / "episodes").glob(f"{i}-*.yaml"))), None)
+        at = posting.special_at(ep) if ep else None
+        if not (ep and posting.is_special(ep) and at):
+            print(f"{i}: episode needs special: true and special_at, skipped"); continue
+        log_path = ROOT / "episodes" / "uploads" / f"{i}.json"
+        log = json.loads(log_path.read_text()) if log_path.exists() else {}
+        yt = log.get("youtube") or {}
+        if not yt.get("id"):
+            print(f"{i}: no YouTube upload recorded, skipped"); continue
+        want = (at if isinstance(at, datetime) else datetime.fromisoformat(str(at).replace("Z", "+00:00"))).astimezone(timezone.utc)
+        others = [t for t in posting.scheduled_times(special=None) if t != (datetime.fromisoformat(
+            yt["publish_at"].replace("Z", "+00:00")) if yt.get("publish_at") else None)]
+        if (want - datetime.now(timezone.utc)).total_seconds() < 20 * 60 or want in others or posting.near_regular(want):
+            print(f"{i}: {at} is too soon, taken or next to a regular slot, skipped"); continue
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                         params={"part": "status", "id": yt["id"]}).json()
+        if not r.get("items"):
+            print(f"{i}: video {yt['id']} not visible to this login, skipped"); continue
+        st = r["items"][0]["status"]
+        if st.get("privacyStatus") != "private":
+            print(f"{i}: already {st.get('privacyStatus')}, left alone"); continue
+        keep = {k: st[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        stamp = want.strftime("%Y-%m-%dT%H:%M:%SZ")
+        u = requests.put("https://www.googleapis.com/youtube/v3/videos?part=status", headers=hdr, timeout=30,
+                         json={"id": yt["id"], "status": {**keep, "privacyStatus": "private", "publishAt": stamp}})
+        got = u.json().get("status", {}).get("publishAt") if u.ok else None
+        if not got:
+            print(f"{i}: YouTube refused or dropped the time: {u.status_code} {u.text[:300]}"); continue
+        yt.update(publish_at=got, special=True)
+        log["youtube"] = yt
+        log_path.write_text(json.dumps(log, indent=1))
+        print(f"{i}: moved to special slot, public at {got} (UTC)")
+
+
+def yt_delete(ids: list[str]) -> None:
+    """Delete a still-private upload so the episode can be uploaded again from a fixed master (owner-approved
+    swaps only). Public videos are never deleted. Clears the upload log and the published mark, so the next
+    produce run uploads the episode again; the old id is kept in episodes/uploads/replaced.txt."""
+    tok = yt_token()
+    hdr = {"Authorization": f"Bearer {tok}"}
+    pub = ROOT / "episodes" / "published.json"
+    for i in ids:
+        log_path = ROOT / "episodes" / "uploads" / f"{i}.json"
+        log = json.loads(log_path.read_text()) if log_path.exists() else {}
+        yt = log.get("youtube") or {}
+        if not yt.get("id"):
+            print(f"{i}: no YouTube upload recorded, skipped"); continue
+        if log.get("instagram") or log.get("instagram_id"):
+            print(f"{i}: already on Instagram, skipped (swap it there by hand)"); continue
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                         params={"part": "status", "id": yt["id"]}).json()
+        if not r.get("items"):
+            print(f"{i}: video {yt['id']} not visible to this login, skipped"); continue
+        if r["items"][0]["status"].get("privacyStatus") != "private":
+            print(f"{i}: {yt['id']} is not private, never deleted"); continue
+        d = requests.delete("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30, params={"id": yt["id"]})
+        if d.status_code != 204:
+            print(f"{i}: YouTube refused the delete: {d.status_code} {d.text[:300]}"); continue
+        with open(ROOT / "episodes" / "uploads" / "replaced.txt", "a") as f:
+            f.write(f"{i} {yt['id']} deleted {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}\n")
+        log_path.unlink()
+        if pub.exists():
+            done = [x for x in json.loads(pub.read_text()) if x != i]
+            pub.write_text(json.dumps(sorted(done), indent=1) + "\n")
+        print(f"{i}: deleted {yt['id']}; ready to upload again")
 
 
 def yt_unschedule(ids: list[str]) -> None:
@@ -351,6 +450,10 @@ def main() -> None:
         return ig_refresh()
     if len(sys.argv) > 1 and sys.argv[1] == "check-instagram":
         return ig_check()
+    if len(sys.argv) > 1 and sys.argv[1] == "delete":
+        return yt_delete(sys.argv[2:])
+    if len(sys.argv) > 1 and sys.argv[1] == "special":
+        return yt_special(sys.argv[2:])
     if len(sys.argv) > 1 and sys.argv[1] == "schedule":
         return yt_schedule(sys.argv[2:])
     ap = argparse.ArgumentParser()

@@ -1,0 +1,593 @@
+{
+ "at": "2026-12-18T03:47:47Z",
+ "window": {
+  "startDate": "2026-11-20",
+  "endDate": "2026-12-18"
+ },
+ "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
+ "by_source": [
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "creatorContentType": "shorts",
+   "views": 30579,
+   "estimatedMinutesWatched": 4808
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "creatorContentType": "shorts",
+   "views": 827,
+   "estimatedMinutesWatched": 104
+  },
+  {
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "creatorContentType": "shorts",
+   "views": 475,
+   "estimatedMinutesWatched": 85
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "creatorContentType": "shorts",
+   "views": 175,
+   "estimatedMinutesWatched": 21
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "shorts",
+   "views": 136,
+   "estimatedMinutesWatched": 16
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "creatorContentType": "videoOnDemand",
+   "views": 93,
+   "estimatedMinutesWatched": 50
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "creatorContentType": "shorts",
+   "views": 62,
+   "estimatedMinutesWatched": 18
+  },
+  {
+   "insightTrafficSourceType": "NOTIFICATION",
+   "creatorContentType": "shorts",
+   "views": 24,
+   "estimatedMinutesWatched": 5
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "creatorContentType": "videoOnDemand",
+   "views": 18,
+   "estimatedMinutesWatched": 16
+  },
+  {
+   "insightTrafficSourceType": "PLAYLIST",
+   "creatorContentType": "videoOnDemand",
+   "views": 11,
+   "estimatedMinutesWatched": 3
+  },
+  {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "creatorContentType": "videoOnDemand",
+   "views": 10,
+   "estimatedMinutesWatched": 10
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "creatorContentType": "shorts",
+   "views": 4,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "creatorContentType": "videoOnDemand",
+   "views": 2,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "creatorContentType": "shorts",
+   "views": 2,
+   "estimatedMinutesWatched": 0
+  }
+ ],
+ "by_day": [
+  {
+   "day": "2026-11-20",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-21",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 1
+  },
+  {
+   "day": "2026-11-22",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-23",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 1
+  },
+  {
+   "day": "2026-11-24",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-11-24",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-25",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-26",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-27",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1
+  },
+  {
+   "day": "2026-11-27",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 2
+  },
+  {
+   "day": "2026-11-28",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-11-29",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-02",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 1
+  },
+  {
+   "day": "2026-12-03",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-12-04",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-06",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-06",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 2
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 1
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 8
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 26
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 160
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 159
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 5
+  },
+  {
+   "day": "2026-12-09",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 10547
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 92
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 31
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 183
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 3
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 115
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 2
+  },
+  {
+   "day": "2026-12-10",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 7352
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 81
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 15
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 130
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 3
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 62
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 44
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 9
+  },
+  {
+   "day": "2026-12-11",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 3964
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 32
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 6
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 127
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 59
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 11
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 6
+  },
+  {
+   "day": "2026-12-12",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 4233
+  },
+  {
+   "day": "2026-12-13",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-13",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 17
+  },
+  {
+   "day": "2026-12-13",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 1
+  },
+  {
+   "day": "2026-12-13",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 100
+  },
+  {
+   "day": "2026-12-13",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 9
+  },
+  {
+   "day": "2026-12-13",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 4
+  },
+  {
+   "day": "2026-12-13",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 1524
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 1
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 23
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 38
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 65
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 1
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 42
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 1
+  },
+  {
+   "day": "2026-12-14",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 1930
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 2
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 10
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 36
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 62
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 29
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 3
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 1
+  },
+  {
+   "day": "2026-12-15",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 1029
+  }
+ ],
+ "search_terms": [
+  {
+   "insightTrafficSourceDetail": "hampi temple",
+   "views": 8
+  },
+  {
+   "insightTrafficSourceDetail": "national emblem",
+   "views": 7
+  },
+  {
+   "insightTrafficSourceDetail": "ellora caves",
+   "views": 6
+  },
+  {
+   "insightTrafficSourceDetail": "thailand king",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "angel",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "japan hot springs",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "mammoth sound",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "raul death gta 6",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "aditi chavan",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "egypt pyramids",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "pyramids of egypt",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "thai king",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "ajanta caves in india",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "amsterdam for kids",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "barry guts and blackpowder",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "borobudur temple",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "dhirubhai ambani edit",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "doomsday movie trailer",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "f1 hans zimmer",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "gst updates latest",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "hampi",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "hazara rama temple",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "jawai leopard safari",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "kira lee telling owen she's pregnant",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "mikee pbb now",
+   "views": 2
+  }
+ ]
+}

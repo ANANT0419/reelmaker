@@ -162,6 +162,22 @@ def then_now_html(vid, vs, dur, at, v, imgs):
     return L, J
 
 
+def marks_html(vid, vs, dur, at, marks):
+    """Rings that land on details of a photo, each on its word. marks: [{x, y, label, at, r}]
+    (x, y = screen fractions 0-1, r = ring radius px). Same look as the then-vs-now rings."""
+    L, J = [], []
+    for k, m in enumerate(marks):
+        r = m.get("r", 90)
+        tm = at(m["at"], vs + 0.6 + 0.7 * k) - 0.1 if m.get("at") else vs + 0.6 + 0.7 * k
+        L.append(f'<div class="tn-mark" id="{vid}k{k}" style="left:{m["x"] * 1080 - r:.0f}px;top:{m["y"] * 1920 - r:.0f}px;'
+                 f'width:{2 * r}px;height:{2 * r}px"><i></i><span style="top:{2 * r + 16}px;left:{r - 200}px">'
+                 f'{html.escape(m.get("label", ""))}</span></div>')
+        J += [f'tl.fromTo("#{vid}k{k} i",{{opacity:0,scale:2.2}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"}},{tm:.3f});',
+              f'tl.fromTo("#{vid}k{k} span",{{opacity:0,y:12}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{tm + 0.2:.3f});',
+              f'tl.to("#{vid}k{k} i",{{keyframes:{{scale:[1,1.1,1]}},duration:0.6,repeat:1,ease:"sine.inOut"}},{tm + 0.5:.3f});']
+    return L, J
+
+
 STAMPS = {"fact": ("FACT", "#3DDC84"), "tradition": ("TRADITION", "#E9B44C"), "contested": ("CONTESTED?", "#E8322B"),
           "legend": ("LEGEND", "#B98CFF"), "estimate": ("≈ ESTIMATE", "#6FC3FF")}
 
@@ -196,7 +212,7 @@ def auto_stamp(ep, sh):
     return None
 
 
-def visuals_html(sid, i, sh, s0, s1, at, imgs):
+def visuals_html(sid, i, sh, s0, s1, at, imgs, imeta=None):
     """A visual for every sentence (owner, Dec 11; docs/19-editing.md). `visuals:` is a list of
     {at: WORD (omit for the shot start), image: key | split: [top, bottom] | piece: scene name,
      tag: "ILLUSTRATIVE · ...", grade: firelight, top: {kicker, head, color}, labels: [..]}.
@@ -211,7 +227,18 @@ def visuals_html(sid, i, sh, s0, s1, at, imgs):
         dur = ve - vs
         vid = f"{sid}v{k}"
         inner = []
-        if v.get("image"):
+        m = (imeta or {}).get(v.get("image"), {})
+        as_print = v.get("print", bool(m) and m.get("h", 9999) < 1100)   # small photo: a framed print, not mush
+        if v.get("image") and as_print:
+            a = m.get("aspect", 0.75)
+            mh = v.get("print_h", 1000)                 # max height; keep labels and stamps off the picture
+            cy = v.get("print_y", 860 if mh >= 1000 else 380 + mh / 2)
+            w = min(900, mh * a); h = w / a
+            inner.append(f'<div class="bgw"><div class="bg bgblur" style="background-image:url({imgs[v["image"]]})"></div></div>'
+                         f'<div class="print" id="{vid}pr" style="width:{w:.0f}px;height:{h:.0f}px;left:{540 - w / 2:.0f}px;top:{cy - h / 2:.0f}px">'
+                         f'<div class="pimg" style="background-image:url({imgs[v["image"]]})"></div></div>')
+            js.append(f'tl.fromTo("#{vid}pr",{{scale:0.96,rotation:-3}},{{scale:1.03,rotation:-1,duration:{dur + 0.4:.3f},ease:"sine.inOut"}},{vs:.3f});')
+        elif v.get("image"):
             inner.append(f'<div class="bgw"><div class="bg" id="{vid}bg" style="background-image:url({imgs[v["image"]]})"></div></div>'
                          '<div class="grade"></div>')
             js.append(f'tl.fromTo("#{vid}bg",{{scale:1.05}},{{scale:{1.05 + 0.018 * dur:.3f},duration:{dur + 0.4:.3f},ease:"none"}},{vs:.3f});')
@@ -237,6 +264,9 @@ def visuals_html(sid, i, sh, s0, s1, at, imgs):
             inner += L; js += J
         if v.get("then_now"):
             L, J = then_now_html(vid, vs, dur, at, v, imgs)
+            inner += L; js += J
+        elif v.get("marks"):                  # rings + labels on details of a photo ("look closely…")
+            L, J = marks_html(vid, vs, dur, at, v["marks"])
             inner += L; js += J
         if v.get("stamp"):
             L, J = truth_stamp(vid + "st", vs, dur, at, v["stamp"])
@@ -635,7 +665,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 layers += L; js += J
         late = []                       # per-visual headlines, stacked above the shot's own
         if sh.get("visuals"):
-            L, J, late = visuals_html(sid, i, sh, s0, s1, at, imgs)
+            L, J, late = visuals_html(sid, i, sh, s0, s1, at, imgs, imeta)
             layers += L; js += J
         if sh.get("tag"):
             layers.append(f'<div class="illus">{html.escape(sh["tag"])}</div>')
@@ -692,7 +722,7 @@ def build(ep_path: Path, draft: bool) -> tuple[Path, Path]:
                 js.append(f'tl.fromTo("#{sid}loop",{{opacity:0}},{{opacity:1,duration:0.45,ease:"power2.in"}},{s1 - 0.5:.3f});')
         clips.append(clip(s0, d, 0, f'<div class="stage" id="{sid}stage">' + "".join(layers) + '</div>', cls="shot", style=f"z-index:{i + 1}"))
 
-    subj_words = SUBJECT_WORDS | {w.upper() for w in ep.get("subject_words", [])}
+    subj_words = SUBJECT_WORDS | {str(w).upper() for w in ep.get("subject_words", [])}
     # --- captions ---
     cap_html = []
     sentence_caps = ep.get("captions", "sentence") == "sentence"   # owner OK Dec 11

@@ -1,5 +1,0 @@
-flag: File:Flag of Cambodia (16-9).png
-gallery: File:The outer gallery bas-relifs - Angkor Wat (6201893667).jpg
-lanka: File:Angkor Wat-West-Galerie-Lanka-28-2007-gje.jpg
-rama: File:Angkor Wat-West-Galerie-Lanka-22-2007-gje.jpg
-temple: File:Sunrise at Angkor Wat Cambodia.jpg

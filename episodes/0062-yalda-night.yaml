@@ -1,0 +1,128 @@
+# Episode 0062: Yalda Night: on the longest night Iranians stay up past midnight with red fruit and Hafez's poems (trend special: longest night, 1/2; calendar special via trend chat, Dec 13)
+# follow-up idea (double-down): Nowruz's 'Chaharshanbe Suri' fire-jumping (March) or why Hafez's tomb in Shiraz is a place of pilgrimage
+id: "0062"
+slug: yalda-night
+status: ready   # research chat 2026-12-13
+special: true   # trend special (docs/16-trends.md): longest night, Dec 21
+special_at: "2026-12-21T05:00:00Z"   # 10:30 IST Dec 21 (trend chat)
+upload_title: "Why Do Iranians Stay Up All Night?"   # title test: question
+voice: am_michael
+speed: 1.16
+subject_words: [YALDA, LONGEST, NIGHT, POMEGRANATES, WATERMELON, HAFEZ, POEMS, UNESCO]
+hashtags: ["#Yalda", "#Iran", "#WinterSolstice", "#Shorts"]
+cover: {text: "Up all night. *Why*?", image: table, kicker: "YALDA · IRAN", color: subject}
+description: |
+  Why do Iranians stay up all night on December 21? It's Yalda (or Chella) Night, the longest night of the year. Families gather around fruit, nuts and poetry until well past midnight; the table is red with pomegranates and watermelon. In old Iranian belief the longest, darkest night was unlucky, and the customs began as a way to stay safe through it (tradition). A favourite pastime is fal-e Hafez: make a wish, open the poems of Hafez, the 14th-century poet of Shiraz, at random, and read your answer. Tradition says not more than three times, or the poet gets cross.
+  In 2022 UNESCO listed Yalda/Chilla as intangible heritage shared by Iran and Afghanistan.
+
+  What would you ask Hafez? Part of our longest-night series.
+
+photos_wanted:
+  table: {q: "Yalda night table pomegranate watermelon", need: "a Yalda Night table: pomegranates, watermelon, nuts, candles, ideally the book of Hafez, bright and close"}
+  family: {q: "Yalda night family home gathering", need: "an Iranian family or friends sitting together at home on Yalda Night, at night, around fruit and candles (a real Yalda photo, not a market or an exhibition)"}
+  candles: {q: "Persian candle night gathering korsi", need: "ILLUSTRATIVE: a candle-lit night gathering or a korsi (low heated table) in Iran"}
+  pomegranate: {q: "Granato por la Jalda-nokto", need: "pomegranates for Yalda, cut open, deep red, close"}
+  watermelon: {q: "watermelon Yalda", need: "watermelon cut for Yalda night, red, close"}
+  hafez: {q: "Divan of Hafez Yalda", need: "the book of Hafez's poems (Divan) open, on a Yalda table or close"}
+  tomb: {q: "Tomb of Hafez Shiraz", need: "the tomb of Hafez in Shiraz (Hafezieh), the pavilion"}
+  reader: {q: "Persian Lady recites Hafez Poems in Yalda Night", need: "a person reading Hafez on Yalda Night (File:Persian Lady recites Hafez Poems in Yalda Night.jpg)"}
+
+photos:
+  table: "File:L04vb2pizbcs.jpg"
+  fruits: "File:Fruits used in yalda at 2017.jpg"
+  candles: "met:448461"
+  reader: "File:Persian Lady recites Hafez Poems in Yalda Night.jpg"
+  pomegranate: "File:انار دانه شده در شب یلدا ، ازنا ۱۳۹۷.jpg"
+  watermelon: "unsplash:802n4MChUYk"
+  tomb: "File:Mausoleo de Hafez, Shiraz, Irán, 2016-09-24, DD 15.jpg"
+  hafez: "File:Manuscrits de la Bibliothèque nationale et universitaire de Strasbourg. Manuscrits persans. Divan de Hafiz - btv1b10224689t (060 of 175).jpg"
+  hafez2: "File:Manuscrits de la Bibliothèque nationale et universitaire de Strasbourg. Manuscrits persans. Divan de Hafiz - btv1b10224689t (159 of 175).jpg"
+  hands: "unsplash:EtRhJD54BQY"
+  family: "unsplash:6OmQvl4PefE"
+
+claims:
+  - {id: c1, status: fact, text: "Yalda (Chella) Night is celebrated on the winter solstice, the longest night of the year (around 21 December); families gather to eat and read poetry, especially Hafez, until well after midnight.", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://ich.unesco.org/en/RL/yalda-chella-01877", "https://en.icro.ir/Customs/Yalda"]}
+  - {id: c2, status: fact, text: "Fruits and nuts are eaten; pomegranates and watermelons are the typical Yalda foods (UNESCO: red fruits such as pomegranates and watermelons, to symbolize warmth).", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://ich.unesco.org/en/RL/yalda-chella-01877"]}
+  - {id: c3, status: tradition, text: "The longest, darkest night was held to be inauspicious (Zoroastrian tradition, per Wikipedia citing Encyclopaedia Iranica); people stay awake to ward off its ill omen (ICRO).", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://en.icro.ir/Customs/Yalda"]}
+  - {id: c4, status: tradition, text: "It is believed that eating watermelon on Chella night keeps you healthy in the summer heat.", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://surfiran.com/mag/yalda-night/"]}
+  - {id: c5, status: fact, text: "A favourite pastime is fal-e Hafez, divination by opening the Divan of Hafez (14th-century poet of Shiraz) at random; tradition says not more than three times, or the poet may get angry (the three-times rule: Wikipedia citing Iranica only).", sources: ["https://en.wikipedia.org/wiki/Yalda_Night", "https://en.icro.ir/Customs/Yalda", "https://en.wikipedia.org/wiki/Hafez"]}
+  - {id: c6, status: fact, text: "UNESCO inscribed 'Yaldā/Chilla' on the Representative List of the Intangible Cultural Heritage in 2022, shared by Iran and Afghanistan.", sources: ["https://ich.unesco.org/en/RL/yalda-chella-01877", "https://en.wikipedia.org/wiki/Yalda_Night"]}
+  - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Tehran 35.6892 N, 51.3890 E; Kabul 34.5553 N, 69.2075 E.", sources: ["https://en.wikipedia.org/wiki/Tehran", "https://en.wikipedia.org/wiki/Kabul"]}
+checks: []   # 2026-12-13 sheet checked frame by frame (research chat): real Yalda table in frame 1, stamps in free space and on the belief lines only, painting and reader whole, Kabul pin on time. Family at the korsi is a tagged stand-in (no free real Yalda family photo found). researched 2026-12-13 (research chat). Read: Wikipedia, UNESCO ICH 01877; ICRO and surfiran via search summaries; Encyclopaedia Iranica and Tehran Times blocked from the cloud. The 'three times' aside and the watermelon belief are labelled tradition. Not said: the popular 'birth of Mithra' link (Encyclopaedia Iranica rejects it; no reliable source for it).
+
+shots:
+  - id: hook
+    say: "On the year's longest night, Iranians stay up past midnight."
+    claims: [c1]
+    template: photo
+    image: table
+    top: {kicker: "IRAN · DEC 21", head: "UP ALL NIGHT", color: subject}
+    hits: [{at: MIDNIGHT, fx: thud}]
+    visuals:
+      - {image: table}
+  - id: what
+    say: "It's called Yalda. Families gather around fruit and poetry."
+    claims: [c1]
+    template: photo
+    image: family
+    top: {kicker: "THE LONGEST NIGHT", head: "YALDA", color: sacred}
+    visuals:
+      - {image: family, tag: "ILLUSTRATIVE"}
+      - {at: FRUIT, image: fruits, top: {kicker: "FRUIT AND", head: "POETRY", color: sacred}}
+  - id: why
+    say: "In old Persian belief, the darkest night was unlucky. So you stayed together, and stayed awake, to keep evil away."
+    claims: [c3]
+    template: photo
+    image: candles
+    top: {kicker: "THE OLD BELIEF", head: "AN UNLUCKY NIGHT", color: pivot}
+    stamp: {kind: tradition, x: 0.5, y: 0.9}   # below the caption, clear of the painting's tag and the reader
+    visuals:
+      - {image: candles, print: true, print_h: 800, tag: "ILLUSTRATIVE · PERSIAN PAINTING, 1670s"}
+      - {at: STAYED, image: reader, print: true, print_h: 800, top: {kicker: "SO YOU", head: "STAY TOGETHER", color: subject}}
+  - id: red
+    say: "The table is red: pomegranates and watermelon. Eat watermelon tonight, they say, and you'll stay healthy all summer."
+    claims: [c2, c4]
+    template: photo
+    image: pomegranate
+    top: {kicker: "ON THE TABLE", head: "RED", color: subject}
+    stamp: {kind: tradition, at: EAT}   # the belief is the watermelon line, not the pomegranates
+    visuals:
+      - {image: pomegranate}
+      - {at: EAT, image: watermelon, top: {kicker: "WATERMELON TONIGHT", head: "HEALTHY ALL SUMMER", color: pivot}}
+  - id: rehook
+    say: "But the best part is a fortune told by a dead poet."
+    claims: [c5]
+    template: photo
+    image: tomb
+    top: {kicker: "THE BEST PART", head: "A FORTUNE", color: pivot}
+    hits: [{at: POET, fx: boom}]
+    visuals:
+      - {image: tomb, tag: "THE TOMB OF HAFEZ, SHIRAZ"}
+  - id: fal
+    say: "You make a wish, open the poems of Hafez at random, and read your answer. Just don't ask more than three times, or the poet gets annoyed."
+    claims: [c5]
+    template: photo
+    image: hafez
+    top: {kicker: "FAL-E HAFEZ", head: "OPEN AT RANDOM", color: sacred}
+    visuals:
+      - {image: hafez}
+      - {at: ANSWER, image: hafez2, top: {kicker: "HAFEZ, 1300s", head: "YOUR ANSWER", color: sacred}}
+      - {at: THREE, image: hands, tag: "ILLUSTRATIVE", top: {kicker: "NOT MORE THAN", head: "THREE TIMES", color: pivot}}
+  - id: unesco
+    say: "In 2022, UNESCO listed Yalda as heritage shared by Iran and Afghanistan."
+    claims: [c6, g1]
+    template: photo
+    image: table
+    top: {kicker: "UNESCO · 2022", head: "IRAN + AFGHANISTAN", color: emph}
+    visuals:
+      - {piece: site_map, style: night, place_at: LISTED,
+         pins: [{name: "TEHRAN", lat: 35.6892, lon: 51.3890, ring: 40}, {name: "KABUL", lat: 34.5553, lon: 69.2075, ring: 34}]}
+  - id: question
+    say: "So, what would you ask Hafez? Tell me below."
+    claims: [c5]
+    template: end_question
+    image: table
+    top: {kicker: "YOUR WISH?", head: "ASK HAFEZ", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: table}

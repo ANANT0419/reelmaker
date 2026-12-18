@@ -143,3 +143,12 @@ def test_recent_death_in_description_is_dropped():
     assert not trends.recently_died("Roman emperor (63 BC–14 AD)", d)
     assert not trends.recently_died("English naturalist (1809–1882)", d)
     assert not trends.recently_died("2026 Indian film by Laxman Utekar", d)
+
+
+def test_everyday_searches_are_not_world_trends(monkeypatch):
+    from reelmaker import trends
+    rss = ("<rss><item><title>मौसम</title><ht:approx_traffic>500,000+</ht:approx_traffic></item>"
+           "<item><title>comet lemmon</title><ht:approx_traffic>200,000+</ht:approx_traffic></item></rss>").encode()
+    monkeypatch.setattr(trends, "get", lambda url, tries=4, ua=None: rss)
+    out = trends.gtrends(trends.load_input())
+    assert {s.get("topic") for s in out} == {"world:comet lemmon"}

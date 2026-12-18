@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T11:14:31Z",
+ "at": "2026-12-18T08:25:55Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -9,7 +9,98 @@
  "countries": [
   [
    "IN",
-   526
+   12892
+  ],
+  [
+   "US",
+   11242
+  ],
+  [
+   "GB",
+   704
+  ],
+  [
+   "PH",
+   651
+  ],
+  [
+   "CA",
+   615
+  ],
+  [
+   "ID",
+   452
+  ],
+  [
+   "AU",
+   450
+  ],
+  [
+   "MY",
+   421
+  ],
+  [
+   "DE",
+   399
+  ],
+  [
+   "SG",
+   261
+  ]
+ ],
+ "channel": {
+  "viewCount": 42890,
+  "subscriberCount": 136,
+  "videoCount": 62
+ },
+ "channel_days": [
+  [
+   "2026-12-04",
+   1
+  ],
+  [
+   "2026-12-05",
+   0
+  ],
+  [
+   "2026-12-06",
+   2
+  ],
+  [
+   "2026-12-07",
+   0
+  ],
+  [
+   "2026-12-08",
+   0
+  ],
+  [
+   "2026-12-09",
+   10907
+  ],
+  [
+   "2026-12-10",
+   7779
+  ],
+  [
+   "2026-12-11",
+   4308
+  ],
+  [
+   "2026-12-12",
+   4476
+  ],
+  [
+   "2026-12-13",
+   1655
+  ],
+  [
+   "2026-12-14",
+   2101
+  ],
+  [
+   "2026-12-15",
+   1172
   ]
  ],
  "videos": [
@@ -22,9 +113,50 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1396,
-   "likeCount": 42,
-   "commentCount": 0
+   "viewCount": 1538,
+   "likeCount": 44,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 9,
+    "YT_CHANNEL": 8,
+    "YT_SEARCH": 30,
+    "YT_OTHER_PAGE": 22,
+    "SHORTS": 1465
+   },
+   "analytics": {
+    "views": 1534,
+    "estimatedMinutesWatched": 404,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 67.83,
+    "likes": 44,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      720
+     ],
+     [
+      "US",
+      233
+     ],
+     [
+      "PH",
+      62
+     ],
+     [
+      "GB",
+      47
+     ],
+     [
+      "AU",
+      44
+     ]
+    ]
+   }
   },
   {
    "episode": "0003",
@@ -35,9 +167,37 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 320,
-   "likeCount": 4,
-   "commentCount": 0
+   "viewCount": 323,
+   "likeCount": 6,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 0,
+    "SHORTS": 312
+   },
+   "analytics": {
+    "views": 323,
+    "estimatedMinutesWatched": 88,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 66.89,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      146
+     ],
+     [
+      "IN",
+      94
+     ]
+    ]
+   }
   },
   {
    "episode": "0004",
@@ -48,9 +208,51 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1585,
-   "likeCount": 32,
-   "commentCount": 0
+   "viewCount": 1711,
+   "likeCount": 34,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 35,
+    "RELATED_VIDEO": 2,
+    "YT_OTHER_PAGE": 32,
+    "SHORTS": 1627
+   },
+   "analytics": {
+    "views": 1706,
+    "estimatedMinutesWatched": 354,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 52.019999999999996,
+    "likes": 34,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      927
+     ],
+     [
+      "US",
+      248
+     ],
+     [
+      "PH",
+      66
+     ],
+     [
+      "ID",
+      38
+     ],
+     [
+      "GB",
+      35
+     ]
+    ]
+   }
   },
   {
    "episode": "0005",
@@ -61,9 +263,49 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1238,
-   "likeCount": 28,
-   "commentCount": 0
+   "viewCount": 1292,
+   "likeCount": 29,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 27,
+    "YT_OTHER_PAGE": 7,
+    "SHORTS": 1257
+   },
+   "analytics": {
+    "views": 1292,
+    "estimatedMinutesWatched": 236,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 67.12,
+    "likes": 29,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      598
+     ],
+     [
+      "IN",
+      142
+     ],
+     [
+      "PH",
+      84
+     ],
+     [
+      "CA",
+      50
+     ],
+     [
+      "GB",
+      28
+     ]
+    ]
+   }
   },
   {
    "episode": "0008",
@@ -74,9 +316,50 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1417,
-   "likeCount": 11,
-   "commentCount": 0
+   "viewCount": 1431,
+   "likeCount": 12,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 28,
+    "YT_OTHER_PAGE": 37,
+    "NOTIFICATION": 2,
+    "SHORTS": 1359
+   },
+   "analytics": {
+    "views": 1427,
+    "estimatedMinutesWatched": 210,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 65.92,
+    "likes": 12,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      835
+     ],
+     [
+      "IN",
+      89
+     ],
+     [
+      "CA",
+      49
+     ],
+     [
+      "DE",
+      27
+     ],
+     [
+      "NL",
+      20
+     ]
+    ]
+   }
   },
   {
    "episode": "0009",
@@ -87,9 +370,26 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2,
-   "likeCount": 1,
-   "commentCount": 0
+   "viewCount": 3,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1,
+    "NOTIFICATION": 1,
+    "SHORTS": 1
+   },
+   "analytics": {
+    "views": 3,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 48.74,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0010",
@@ -100,9 +400,41 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 1033,
-   "likeCount": 17,
-   "commentCount": 0
+   "viewCount": 1041,
+   "likeCount": 18,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 32,
+    "YT_OTHER_PAGE": 7,
+    "NOTIFICATION": 2,
+    "SHORTS": 999
+   },
+   "analytics": {
+    "views": 1040,
+    "estimatedMinutesWatched": 109,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 73.11,
+    "likes": 18,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      546
+     ],
+     [
+      "IN",
+      136
+     ],
+     [
+      "PH",
+      53
+     ]
+    ]
+   }
   },
   {
    "episode": "0011",
@@ -113,9 +445,26 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 4,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1,
+    "NOTIFICATION": 1,
+    "SHORTS": 2
+   },
+   "analytics": {
+    "views": 4,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 39.62,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0012",
@@ -126,22 +475,88 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 1035,
-   "likeCount": 12,
-   "commentCount": 0
+   "viewCount": 1049,
+   "likeCount": 16,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 31,
+    "YT_OTHER_PAGE": 16,
+    "NOTIFICATION": 2,
+    "SHORTS": 996
+   },
+   "analytics": {
+    "views": 1047,
+    "estimatedMinutesWatched": 160,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 79.61,
+    "likes": 15,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      804
+     ],
+     [
+      "IN",
+      103
+     ]
+    ]
+   }
   },
   {
    "episode": "0013",
    "video": "nqrWxQRnuac",
    "url": "https://youtube.com/shorts/nqrWxQRnuac",
    "title": "The World's Biggest Hindu Temple Isn't in India #Shorts",
-   "published": "2026-12-09T16:19:35Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T07:30:00Z",
+   "published": "2026-12-12T07:30:28Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 935,
+   "likeCount": 27,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 44,
+    "YT_OTHER_PAGE": 13,
+    "SHORTS": 873
+   },
+   "analytics": {
+    "views": 935,
+    "estimatedMinutesWatched": 96,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 59.27,
+    "likes": 27,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      551
+     ],
+     [
+      "US",
+      121
+     ],
+     [
+      "AU",
+      26
+     ],
+     [
+      "GB",
+      13
+     ]
+    ]
+   }
   },
   {
    "episode": "0014",
@@ -152,9 +567,46 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 972,
-   "likeCount": 23,
-   "commentCount": 0
+   "viewCount": 998,
+   "likeCount": 25,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 6,
+    "YT_OTHER_PAGE": 11,
+    "SHORTS": 975
+   },
+   "analytics": {
+    "views": 994,
+    "estimatedMinutesWatched": 146,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 69.14,
+    "likes": 25,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      567
+     ],
+     [
+      "IN",
+      140
+     ],
+     [
+      "AU",
+      21
+     ],
+     [
+      "GB",
+      20
+     ]
+    ]
+   }
   },
   {
    "episode": "0015",
@@ -165,9 +617,38 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 992,
-   "likeCount": 21,
-   "commentCount": 0
+   "viewCount": 1005,
+   "likeCount": 23,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 12,
+    "YT_OTHER_PAGE": 17,
+    "SHORTS": 969
+   },
+   "analytics": {
+    "views": 1005,
+    "estimatedMinutesWatched": 105,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 60.63000000000001,
+    "likes": 23,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      431
+     ],
+     [
+      "IN",
+      318
+     ]
+    ]
+   }
   },
   {
    "episode": "0016",
@@ -178,9 +659,38 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1001,
-   "likeCount": 23,
-   "commentCount": 0
+   "viewCount": 1004,
+   "likeCount": 25,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 17,
+    "YT_OTHER_PAGE": 13,
+    "SHORTS": 971
+   },
+   "analytics": {
+    "views": 1004,
+    "estimatedMinutesWatched": 127,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 57.330000000000005,
+    "likes": 25,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      554
+     ],
+     [
+      "IN",
+      274
+     ]
+    ]
+   }
   },
   {
    "episode": "0017",
@@ -191,9 +701,50 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1312,
-   "likeCount": 32,
-   "commentCount": 0
+   "viewCount": 1393,
+   "likeCount": 35,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 1,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 11,
+    "YT_OTHER_PAGE": 17,
+    "SHORTS": 1357
+   },
+   "analytics": {
+    "views": 1391,
+    "estimatedMinutesWatched": 218,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 71.39,
+    "likes": 35,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      844
+     ],
+     [
+      "IN",
+      91
+     ],
+     [
+      "CA",
+      29
+     ],
+     [
+      "GB",
+      28
+     ],
+     [
+      "DE",
+      16
+     ]
+    ]
+   }
   },
   {
    "episode": "0018",
@@ -204,9 +755,24 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 1,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SHORTS": 1
+   },
+   "analytics": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0019",
@@ -217,9 +783,25 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 1,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 2,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1,
+    "SHORTS": 1
+   },
+   "analytics": {
+    "views": 2,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0020",
@@ -230,9 +812,25 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT23S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 2,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1,
+    "SHORTS": 1
+   },
+   "analytics": {
+    "views": 2,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0021",
@@ -243,9 +841,25 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 5,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 2,
+    "SHORTS": 2
+   },
+   "analytics": {
+    "views": 4,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 111.20000000000002,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0022",
@@ -256,9 +870,25 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT20S",
-   "viewCount": 1,
-   "likeCount": 1,
-   "commentCount": 0
+   "viewCount": 4,
+   "likeCount": 3,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 1,
+    "SHORTS": 2
+   },
+   "analytics": {
+    "views": 3,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0023",
@@ -269,9 +899,46 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1007,
-   "likeCount": 18,
-   "commentCount": 0
+   "viewCount": 1077,
+   "likeCount": 19,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 32,
+    "YT_OTHER_PAGE": 11,
+    "SHORTS": 1007
+   },
+   "analytics": {
+    "views": 1057,
+    "estimatedMinutesWatched": 163,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 69.92,
+    "likes": 19,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 2,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      732
+     ],
+     [
+      "IN",
+      33
+     ],
+     [
+      "ID",
+      28
+     ],
+     [
+      "PH",
+      22
+     ]
+    ]
+   }
   },
   {
    "episode": "0024",
@@ -282,22 +949,85 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 893,
-   "likeCount": 22,
-   "commentCount": 0
+   "viewCount": 1023,
+   "likeCount": 28,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 37,
+    "YT_OTHER_PAGE": 12,
+    "NOTIFICATION": 2,
+    "SHORTS": 964
+   },
+   "analytics": {
+    "views": 1020,
+    "estimatedMinutesWatched": 148,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 76.16,
+    "likes": 28,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      439
+     ],
+     [
+      "US",
+      401
+     ]
+    ]
+   }
   },
   {
    "episode": "0025",
    "video": "C_Qhq3MhiNI",
    "url": "https://youtube.com/shorts/C_Qhq3MhiNI",
    "title": "This City Was 'As Large As Rome'. Then It Vanished #Shorts",
-   "published": "2026-12-10T04:07:58Z",
-   "privacy": "private",
-   "publish_at": "2026-12-11T13:30:00Z",
+   "published": "2026-12-11T13:30:02Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 650,
+   "likeCount": 10,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 12,
+    "YT_OTHER_PAGE": 7,
+    "SHORTS": 628
+   },
+   "analytics": {
+    "views": 650,
+    "estimatedMinutesWatched": 58,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 53.949999999999996,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      343
+     ],
+     [
+      "US",
+      72
+     ],
+     [
+      "GB",
+      0
+     ]
+    ]
+   }
   },
   {
    "episode": "0026",
@@ -308,100 +1038,345 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 476,
-   "likeCount": 5,
-   "commentCount": 1
+   "viewCount": 580,
+   "likeCount": 7,
+   "commentCount": 1,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 8,
+    "YT_OTHER_PAGE": 10,
+    "SHORTS": 555
+   },
+   "analytics": {
+    "views": 579,
+    "estimatedMinutesWatched": 54,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 54.56999999999999,
+    "likes": 7,
+    "comments": 1,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      377
+     ]
+    ]
+   }
   },
   {
    "episode": "0027",
    "video": "cnAbNzqpf3g",
    "url": "https://youtube.com/shorts/cnAbNzqpf3g",
    "title": "India's National Emblem Is a 2,200-Year-Old Sculpture #Shorts",
-   "published": "2026-12-10T04:09:08Z",
-   "privacy": "private",
-   "publish_at": "2026-12-11T13:30:00Z",
+   "published": "2026-12-11T13:30:31Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 2350,
+   "likeCount": 71,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 13,
+    "YT_CHANNEL": 7,
+    "YT_SEARCH": 101,
+    "YT_OTHER_PAGE": 45,
+    "NOTIFICATION": 4,
+    "SHORTS": 2160
+   },
+   "analytics": {
+    "views": 2331,
+    "estimatedMinutesWatched": 428,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 76.76,
+    "likes": 70,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      1749
+     ],
+     [
+      "US",
+      246
+     ],
+     [
+      "GB",
+      26
+     ],
+     [
+      "CA",
+      22
+     ],
+     [
+      "MY",
+      21
+     ]
+    ]
+   }
   },
   {
    "episode": "0028",
    "video": "yJOfN8AEPLY",
    "url": "https://youtube.com/shorts/yJOfN8AEPLY",
    "title": "A Tsunami Uncovered Ancient Carvings on This Beach #Shorts",
-   "published": "2026-12-10T05:08:04Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T13:30:00Z",
+   "published": "2026-12-12T13:30:10Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 7,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 4,
+    "NOTIFICATION": 1
+   },
+   "analytics": {
+    "views": 7,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 6,
+    "averageViewPercentage": 24.75,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   }
   },
   {
    "episode": "0029",
    "video": "pTBASzOl0EM",
    "url": "https://youtube.com/shorts/pTBASzOl0EM",
    "title": "This Kitchen Feeds Up to 100,000 People a Day, Free #Shorts",
-   "published": "2026-12-10T10:06:56Z",
-   "privacy": "private",
-   "publish_at": "2026-12-15T02:30:00Z",
+   "published": "2026-12-15T02:30:29Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 977,
+   "likeCount": 40,
+   "commentCount": 1,
+   "sources": {
+    "NO_LINK_OTHER": 1,
+    "SUBSCRIBER": 6,
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 12,
+    "YT_OTHER_PAGE": 20,
+    "EXT_URL": 2,
+    "SHORTS": 857
+   },
+   "analytics": {
+    "views": 911,
+    "estimatedMinutesWatched": 92,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 59.589999999999996,
+    "likes": 36,
+    "comments": 1,
+    "shares": 1,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      352
+     ],
+     [
+      "US",
+      300
+     ],
+     [
+      "GB",
+      38
+     ],
+     [
+      "CA",
+      34
+     ]
+    ]
+   }
   },
   {
    "episode": "0030",
    "video": "0-GHGPCbsmc",
    "url": "https://youtube.com/shorts/0-GHGPCbsmc",
    "title": "1,444 Carved Pillars, and They Say No Two Match #Shorts",
-   "published": "2026-12-10T05:09:15Z",
-   "privacy": "private",
-   "publish_at": "2026-12-13T02:30:00Z",
+   "published": "2026-12-13T02:30:33Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 851,
+   "likeCount": 18,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 22,
+    "YT_OTHER_PAGE": 5,
+    "SHORTS": 812
+   },
+   "analytics": {
+    "views": 847,
+    "estimatedMinutesWatched": 80,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 63.53,
+    "likes": 17,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      367
+     ],
+     [
+      "US",
+      235
+     ],
+     [
+      "GB",
+      0
+     ]
+    ]
+   }
   },
   {
    "episode": "0031",
    "video": "FdbgU3sI3cQ",
    "url": "https://youtube.com/shorts/FdbgU3sI3cQ",
    "title": "This Giant Wooden Hall Is the Smaller Version #Shorts",
-   "published": "2026-12-10T09:32:29Z",
-   "privacy": "private",
-   "publish_at": "2026-12-14T02:30:00Z",
+   "published": "2026-12-14T02:30:16Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 336,
+   "likeCount": 8,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 2,
+    "YT_OTHER_PAGE": 6,
+    "SHORTS": 320
+   },
+   "analytics": {
+    "views": 335,
+    "estimatedMinutesWatched": 63,
+    "averageViewDuration": 35,
+    "averageViewPercentage": 135.93,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      159
+     ],
+     [
+      "IN",
+      25
+     ]
+    ]
+   }
   },
   {
    "episode": "0032",
    "video": "lRMZpUgLl9k",
    "url": "https://youtube.com/shorts/lRMZpUgLl9k",
    "title": "The Top of This Pagoda Holds Thousands of Diamonds #Shorts",
-   "published": "2026-12-10T09:35:23Z",
-   "privacy": "private",
-   "publish_at": "2026-12-14T07:30:00Z",
+   "published": "2026-12-14T07:30:26Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 613,
+   "likeCount": 18,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 10,
+    "YT_OTHER_PAGE": 24,
+    "SHORTS": 563
+   },
+   "analytics": {
+    "views": 605,
+    "estimatedMinutesWatched": 68,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 52.98,
+    "likes": 17,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      175
+     ],
+     [
+      "US",
+      136
+     ],
+     [
+      "GB",
+      37
+     ]
+    ]
+   }
   },
   {
    "episode": "0033",
    "video": "AoQCiaxqJnA",
    "url": "https://youtube.com/shorts/AoQCiaxqJnA",
    "title": "The Word 'Juggernaut' Comes From a Hindu God's Chariot #Shorts",
-   "published": "2026-12-10T09:36:36Z",
-   "privacy": "private",
-   "publish_at": "2026-12-14T13:30:00Z",
+   "published": "2026-12-14T13:30:24Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 879,
+   "likeCount": 45,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 16,
+    "YT_OTHER_PAGE": 11,
+    "NOTIFICATION": 1,
+    "SHORTS": 817
+   },
+   "analytics": {
+    "views": 853,
+    "estimatedMinutesWatched": 134,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 58.85,
+    "likes": 41,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      693
+     ],
+     [
+      "US",
+      46
+     ]
+    ]
+   }
   },
   {
    "episode": "0034",
@@ -412,48 +1387,171 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 257,
-   "likeCount": 12,
-   "commentCount": 0
+   "viewCount": 1745,
+   "likeCount": 48,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 22,
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 25,
+    "YT_OTHER_PAGE": 23,
+    "EXT_URL": 58,
+    "NOTIFICATION": 1,
+    "SHORTS": 1594
+   },
+   "analytics": {
+    "views": 1729,
+    "estimatedMinutesWatched": 368,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 79.47,
+    "likes": 47,
+    "comments": 0,
+    "shares": 8,
+    "subscribersGained": 2,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      984
+     ],
+     [
+      "US",
+      252
+     ],
+     [
+      "GB",
+      35
+     ],
+     [
+      "MY",
+      28
+     ],
+     [
+      "AU",
+      18
+     ]
+    ]
+   }
   },
   {
    "episode": "0035",
    "video": "4rrV7xLDLuU",
    "url": "https://youtube.com/shorts/4rrV7xLDLuU",
    "title": "This Plain Once Had Over 10,000 Temples #Shorts",
-   "published": "2026-12-10T05:10:21Z",
-   "privacy": "private",
-   "publish_at": "2026-12-13T07:30:00Z",
+   "published": "2026-12-13T07:30:12Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 481,
+   "likeCount": 11,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 20,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 448
+   },
+   "analytics": {
+    "views": 471,
+    "estimatedMinutesWatched": 35,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 52.39,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      126
+     ],
+     [
+      "US",
+      114
+     ]
+    ]
+   }
   },
   {
    "episode": "0036",
    "video": "NLvKJjl55FA",
    "url": "https://youtube.com/shorts/NLvKJjl55FA",
    "title": "Monks Reached These Monasteries in a Net on a Rope #Shorts",
-   "published": "2026-12-10T04:11:24Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T02:30:00Z",
+   "published": "2026-12-12T02:30:23Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 434,
+   "likeCount": 8,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 8,
+    "YT_OTHER_PAGE": 6,
+    "NOTIFICATION": 1,
+    "SHORTS": 414
+   },
+   "analytics": {
+    "views": 433,
+    "estimatedMinutesWatched": 33,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 57.550000000000004,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      163
+     ],
+     [
+      "GR",
+      0
+     ]
+    ]
+   }
   },
   {
    "episode": "0037",
    "video": "PxG2rsTA1qI",
    "url": "https://youtube.com/shorts/PxG2rsTA1qI",
    "title": "People Shot at This Urn Looking for Treasure #Shorts",
-   "published": "2026-12-10T05:11:28Z",
-   "privacy": "private",
-   "publish_at": "2026-12-13T13:30:00Z",
+   "published": "2026-12-13T13:30:14Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 216,
+   "likeCount": 5,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 4,
+    "SHORTS": 210
+   },
+   "analytics": {
+    "views": 216,
+    "estimatedMinutesWatched": 18,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 53.07999999999999,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      83
+     ]
+    ]
+   }
   },
   {
    "episode": "0038",
@@ -464,9 +1562,38 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 171,
-   "likeCount": 5,
-   "commentCount": 0
+   "viewCount": 509,
+   "likeCount": 17,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 7,
+    "YT_SEARCH": 17,
+    "YT_OTHER_PAGE": 6,
+    "SHORTS": 467
+   },
+   "analytics": {
+    "views": 499,
+    "estimatedMinutesWatched": 78,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 58.08,
+    "likes": 17,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      194
+     ],
+     [
+      "IN",
+      140
+     ]
+    ]
+   }
   },
   {
    "episode": "0039",
@@ -477,9 +1604,39 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 1,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 713,
+   "likeCount": 30,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 5,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 23,
+    "YT_OTHER_PAGE": 9,
+    "NOTIFICATION": 4,
+    "SHORTS": 664
+   },
+   "analytics": {
+    "views": 708,
+    "estimatedMinutesWatched": 106,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 55.31,
+    "likes": 30,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      457
+     ],
+     [
+      "US",
+      97
+     ]
+    ]
+   }
   },
   {
    "episode": "0040",
@@ -490,9 +1647,49 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1073,
-   "likeCount": 13,
-   "commentCount": 1
+   "viewCount": 1220,
+   "likeCount": 16,
+   "commentCount": 1,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 39,
+    "YT_OTHER_PAGE": 20,
+    "SHORTS": 1144
+   },
+   "analytics": {
+    "views": 1207,
+    "estimatedMinutesWatched": 163,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 67.43,
+    "likes": 16,
+    "comments": 1,
+    "shares": 3,
+    "subscribersGained": 1,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      367
+     ],
+     [
+      "IN",
+      314
+     ],
+     [
+      "DE",
+      53
+     ],
+     [
+      "GB",
+      43
+     ],
+     [
+      "TH",
+      29
+     ]
+    ]
+   }
   },
   {
    "episode": "0041",
@@ -503,48 +1700,94 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 1923,
-   "likeCount": 54,
-   "commentCount": 0
+   "viewCount": 2427,
+   "likeCount": 62,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 81,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 103,
+    "YT_OTHER_PAGE": 29,
+    "EXT_URL": 2,
+    "NOTIFICATION": 1,
+    "SHORTS": 2161
+   },
+   "analytics": {
+    "views": 2379,
+    "estimatedMinutesWatched": 462,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 69.27,
+    "likes": 62,
+    "comments": 0,
+    "shares": 4,
+    "subscribersGained": 2,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      1592
+     ],
+     [
+      "US",
+      480
+     ],
+     [
+      "MY",
+      32
+     ],
+     [
+      "CA",
+      21
+     ],
+     [
+      "AU",
+      17
+     ]
+    ]
+   }
   },
   {
    "episode": "0042",
    "video": "-34iq2i7eK0",
    "url": "https://youtube.com/shorts/-34iq2i7eK0",
    "title": "The World's Largest Hindu Temple Has a Town Inside It #Shorts",
-   "published": "2026-12-10T09:43:36Z",
-   "privacy": "private",
-   "publish_at": "2026-12-17T05:00:00Z",
+   "published": "2026-12-17T05:00:22Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 1377,
+   "likeCount": 40,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0043",
    "video": "h4yApwgbuuM",
    "url": "https://youtube.com/shorts/h4yApwgbuuM",
    "title": "This Temple Tower Waited Centuries to Be Finished. It Was Done in 1987 #Shorts",
-   "published": "2026-12-11T02:33:21Z",
-   "privacy": "private",
-   "publish_at": "2026-12-17T10:30:00Z",
+   "published": "2026-12-17T10:30:10Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 997,
+   "likeCount": 30,
+   "commentCount": 2,
+   "sources": {}
   },
   {
    "episode": "0044",
    "video": "ZP5npIYgFRc",
    "url": "https://youtube.com/shorts/ZP5npIYgFRc",
    "title": "The Temple Door That Opens Once a Year #Shorts",
-   "published": "2026-12-10T14:42:27Z",
-   "privacy": "private",
-   "publish_at": "2026-12-18T05:00:00Z",
+   "published": "2026-12-18T05:00:31Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 57,
+   "likeCount": 5,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0045",
@@ -616,75 +1859,319 @@
    "video": "DuIrnwA3rNU",
    "url": "https://youtube.com/shorts/DuIrnwA3rNU",
    "title": "Why Does Jagannath Get a New Body Every 12-19 Years? #Shorts",
-   "published": "2026-12-10T21:07:51Z",
-   "privacy": "private",
-   "publish_at": "2026-12-15T07:30:00Z",
+   "published": "2026-12-15T07:30:13Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 86,
+   "likeCount": 5,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 1,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS": 48
+   },
+   "analytics": {
+    "views": 62,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 50.9,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      50
+     ]
+    ]
+   }
   },
   {
    "episode": "0051",
    "video": "m0lF4C42vsE",
    "url": "https://youtube.com/shorts/m0lF4C42vsE",
    "title": "Why Does This Village Have No Front Doors? #Shorts",
-   "published": "2026-12-10T21:08:57Z",
-   "privacy": "private",
-   "publish_at": "2026-12-15T13:30:00Z",
+   "published": "2026-12-15T13:30:00Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT19S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 49,
+   "likeCount": 3,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 1,
+    "YT_OTHER_PAGE": 5,
+    "NOTIFICATION": 1,
+    "SHORTS": 31
+   },
+   "analytics": {
+    "views": 41,
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 91,
+    "averageViewPercentage": 481.67999999999995,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      0
+     ]
+    ]
+   }
   },
   {
    "episode": "0052",
    "video": "R_dXavvJxMc",
    "url": "https://youtube.com/shorts/R_dXavvJxMc",
    "title": "Why Is This Temple Tower Built From 'Floating' Bricks? #Shorts",
-   "published": "2026-12-10T21:10:12Z",
-   "privacy": "private",
-   "publish_at": "2026-12-16T02:30:00Z",
+   "published": "2026-12-16T02:30:07Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 208,
+   "likeCount": 3,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 1,
+    "YT_OTHER_PAGE": 3,
+    "SHORTS": 70
+   },
+   "analytics": {
+    "views": 78,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 37.46,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "US",
+      37
+     ]
+    ]
+   }
   },
   {
    "episode": "0053",
    "video": "8qhxXcd7lQU",
    "url": "https://youtube.com/shorts/8qhxXcd7lQU",
    "title": "Does This Temple Pillar Really Hang in the Air? #Shorts",
-   "published": "2026-12-10T21:11:44Z",
-   "privacy": "private",
-   "publish_at": "2026-12-16T07:30:00Z",
+   "published": "2026-12-16T07:30:16Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 709,
+   "likeCount": 19,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SHORTS": 12
+   },
+   "analytics": {
+    "views": 12,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 11,
+    "averageViewPercentage": 56.93,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": []
+   }
   },
   {
    "episode": "0054",
    "video": "-ROTeRS0uJ4",
    "url": "https://youtube.com/shorts/-ROTeRS0uJ4",
    "title": "Why Do Lakhs Shave Their Heads at This Temple? #Shorts",
-   "published": "2026-12-10T22:06:46Z",
-   "privacy": "private",
-   "publish_at": "2026-12-17T02:30:00Z",
+   "published": "2026-12-17T02:30:27Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 483,
+   "likeCount": 12,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0055",
    "video": "orQruLkxLEE",
    "url": "https://youtube.com/shorts/orQruLkxLEE",
    "title": "How Do These Stone Pillars Play Music? #Shorts",
-   "published": "2026-12-10T21:12:49Z",
-   "privacy": "private",
-   "publish_at": "2026-12-16T13:30:00Z",
+   "published": "2026-12-16T13:30:18Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT21S",
+   "viewCount": 203,
+   "likeCount": 9,
+   "commentCount": 0,
+   "sources": {}
+  },
+  {
+   "episode": "0056",
+   "video": "yvQxAbBPpGQ",
+   "url": "https://youtube.com/shorts/yvQxAbBPpGQ",
+   "title": "Where Does Kedarnath's God Go Every Winter? #Shorts",
+   "published": "2026-12-13T05:00:25Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT44S",
+   "viewCount": 143,
+   "likeCount": 11,
+   "commentCount": 1,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 3,
+    "SHORTS": 128
+   },
+   "analytics": {
+    "views": 140,
+    "estimatedMinutesWatched": 28,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 55.85,
+    "likes": 11,
+    "comments": 1,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      98
+     ]
+    ]
+   }
+  },
+  {
+   "episode": "0057",
+   "video": "u9fYJHKulyM",
+   "url": "https://youtube.com/shorts/u9fYJHKulyM",
+   "title": "Why Do Millions of Pilgrims Wear Black for 41 Days? #Shorts",
+   "published": "2026-12-17T13:30:05Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT45S",
+   "viewCount": 111,
+   "likeCount": 10,
+   "commentCount": 0,
+   "sources": {}
+  },
+  {
+   "episode": "0058",
+   "video": "GgCHjVgciGs",
+   "url": "https://youtube.com/shorts/GgCHjVgciGs",
+   "title": "Which Temple Is on Tamil Nadu's Emblem? #Shorts",
+   "published": "2026-12-18T02:30:19Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT42S",
+   "viewCount": 10,
+   "likeCount": 0,
+   "commentCount": 0,
+   "sources": {}
+  },
+  {
+   "episode": "0059",
+   "video": "uqTpjODUlSs",
+   "url": "https://youtube.com/shorts/uqTpjODUlSs",
+   "title": "What Did the Buddha's Temple Look Like in 1880? #Shorts",
+   "published": "2026-12-18T07:30:23Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT39S",
+   "viewCount": 4,
+   "likeCount": 0,
+   "commentCount": 0,
+   "sources": {}
+  },
+  {
+   "episode": "0060",
+   "video": "7jJVd3pgiV8",
+   "url": "https://youtube.com/shorts/7jJVd3pgiV8",
+   "title": "Why Does This Temple Protect 20,000 Rats? #Shorts",
+   "published": "2026-12-12T10:30:22Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT44S",
+   "viewCount": 423,
+   "likeCount": 7,
+   "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 21,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS": 392
+   },
+   "analytics": {
+    "views": 421,
+    "estimatedMinutesWatched": 48,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 51.76,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      112
+     ],
+     [
+      "PH",
+      64
+     ],
+     [
+      "US",
+      46
+     ]
+    ]
+   }
+  },
+  {
+   "episode": "0062",
+   "video": "WZOxD2oOMzA",
+   "url": "https://youtube.com/shorts/WZOxD2oOMzA",
+   "title": "Why Do Iranians Stay Up All Night? #Shorts",
+   "published": "2026-12-13T04:46:45Z",
+   "privacy": "private",
+   "publish_at": "2026-12-21T05:00:00Z",
+   "duration": "PT41S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0063",
+   "video": "g1KAnG72vNs",
+   "url": "https://youtube.com/shorts/g1KAnG72vNs",
+   "title": "This Chinese Tower Was Built to Measure Shadows #Shorts",
+   "published": "2026-12-13T04:42:01Z",
+   "privacy": "private",
+   "publish_at": "2026-12-21T10:30:00Z",
+   "duration": "PT43S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0

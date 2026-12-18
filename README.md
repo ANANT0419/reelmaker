@@ -14,8 +14,7 @@ topic → research + claim ledger (Claude) → episodes/NNNN.yaml
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 ./scripts/get-models.sh                 # Kokoro voice model, ~350 MB, one time
-python -m reelmaker.build episodes/0001-kailasa-ellora.yaml
-# optional: --music assets/music/track.mp3  (ducked under the voice)
+python -m reelmaker.produce episodes/0050-*.yaml   # build one reel (photos, voice, music, render) into out/<id>/
 ```
 This needs ffmpeg and the Inter font (`fonts-inter` on Debian/Ubuntu).
 

@@ -1,0 +1,127 @@
+# Episode 0063: The Gaocheng observatory (Dengfeng, China, 1270s) was built to measure the noon shadow; its solstice shadow fixed the year at 365 d 5 h 49 m, ~300 years before Europe; Dongzhi tangyuan (trend special: longest night, 2/2; calendar special via trend chat, Dec 13)
+# follow-up idea (double-down): Yi Xing's line of gnomons from Mongolia to Vietnam (8th c.) that measured the Earth
+id: "0063"
+slug: gaocheng-shadow
+status: ready   # research chat 2026-12-13
+special: true   # trend special (docs/16-trends.md): longest night / Dongzhi, Dec 21-22
+special_at: "2026-12-21T10:30:00Z"   # 16:00 IST Dec 21 (trend chat)
+upload_title: "This Chinese Tower Was Built to Measure Shadows"   # title test: statement
+voice: am_michael
+speed: 1.16
+subject_words: [TOWER, SHADOW, GAOCHENG, RULER, SOLSTICE, GUO, SHOUJING, YEAR, DONGZHI, TANGYUAN]
+hashtags: ["#Dongzhi", "#WinterSolstice", "#China", "#Shorts"]
+cover: {text: "Built to measure a *shadow*", image: tower, kicker: "GAOCHENG · CHINA", color: subject}
+description: |
+  This Chinese tower was built to measure shadows. The Gaocheng observatory near Dengfeng, Henan, was built in the 1270s, early in the Yuan dynasty, by the astronomer Guo Shoujing (sources give 1276 or 1279). A bar between the two rooms on top casts the noon sun's shadow onto a long stone ruler laid out to the north (the shigui, about 30 m). At the winter solstice the noon shadow is at its longest, reaching almost the end of the ruler. From such measurements Guo's Shoushi calendar (1281) fixed the year at 365 days 5 hours 49 minutes, practically the value of today's Gregorian calendar, about 300 years before Europe adopted it in 1582. Part of UNESCO's 'Historic Monuments of Dengfeng' (2010).
+  In China the solstice is still a festival, Dongzhi, when families eat sweet rice balls, tangyuan.
+
+  What does your family eat on the longest night? Part of our longest-night series.
+
+photos_wanted:
+  tower: {q: "Gaocheng Observatory", need: "the Gaocheng (Dengfeng) observatory tower, whole, with its two small rooms on top, high resolution"}
+  ruler: {q: "Gaocheng Observatory shigui stone ruler", need: "the long stone ruler (shigui) running north from the Gaocheng tower, ideally seen along its length"}
+  top: {q: "Dengfeng observatory tower top", need: "the top of the Gaocheng tower: the two small rooms and the gap between them where the bar sat"}
+  guo: {q: "Guo Shoujing statue", need: "a statue or portrait of the astronomer Guo Shoujing (label it as a statue)"}
+  bull: {q: "Inter gravissimas 1582", need: "the 1582 papal bull Inter gravissimas that introduced the Gregorian calendar (document photo)"}
+  tangyuan: {q: "tangyuan Dongzhi", need: "a bowl of tangyuan (sweet glutinous rice balls), close, warm light"}
+
+photos:
+  tower: "File:Dengfeng Observatory.jpg"
+  top: "File:1276 AD Yuan Dynasty Gaocheng Astronomical Observatory, Dengfeng, China 01.jpg"
+  ruler: "File:20250608 Gaocheng Observatory 02.jpg"
+  tower2: "File:20250608 Gaocheng Observatory 03.jpg"
+  guo: "File:Guo shoujing sculpture huitong temple beijing 2011 03 13.jpg"
+  bull: "File:Inter-grav.jpg"
+  tangyuan: "File:Transparent tangyuan (glutinous rice balls, 汤圆) - Flickr - GeorgeTan^4 - Thanks for your support.jpg"
+  bowl: "File:圓仔.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "The Gaocheng (Dengfeng) observatory in Henan was built in the early Yuan dynasty (1276 per Wikipedia; 1279 per NASA) by astronomer Guo Shoujing; it was designed to predict the time of the solstice.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/gaocheng.htm"]}
+  - {id: c2, status: fact, text: "A horizontal bar between the two cabinets on top casts the noon shadow on the shigui, a stone ruler running north (31.19 m per Wikipedia; NASA: a 93-ft, ~28 m, stone sundial).", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/gaocheng.htm"]}
+  - {id: c3, status: fact, text: "At the winter solstice the noon shadow is longest; at Gaocheng it nearly reaches the end of the shigui.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://en.wikipedia.org/wiki/Gnomon"]}
+  - {id: c4, status: fact, text: "Guo Shoujing's Shoushi calendar (1281) set the tropical year at 365 d 5 h 49 m 20 s (365.2425 days), in accord with the Gregorian value, obtained about 300 years before Europe.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/gaocheng.htm", "https://en.wikipedia.org/wiki/Guo_Shoujing"]}
+  - {id: c5, status: fact, text: "The Gregorian calendar was introduced in 1582 by the papal bull Inter gravissimas.", sources: ["https://en.wikipedia.org/wiki/Gregorian_calendar", "https://en.wikipedia.org/wiki/Inter_gravissimas"]}
+  - {id: c6, status: fact, text: "Dongzhi, the winter-solstice festival, is a time for families to eat together; tangyuan (glutinous rice balls) symbolize reunion.", sources: ["https://en.wikipedia.org/wiki/Dongzhi", "https://en.wikipedia.org/wiki/Tangyuan"]}
+  - {id: c7, status: fact, text: "The observatory is part of the UNESCO World Heritage Site 'Historic Monuments of Dengfeng in The Centre of Heaven and Earth' (2010).", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://whc.unesco.org/en/list/1305"]}
+  - {id: g1, status: fact, text: "Coordinates (Wikipedia infoboxes): Gaocheng observatory 34.4028 N, 113.1408 E; Beijing 39.9042 N, 116.4074 E.", sources: ["https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory", "https://en.wikipedia.org/wiki/Beijing"]}
+checks: []   # 2026-12-13 sheet checked frame by frame (research chat): tower + ruler in frame 1, map pins in time, statue and 1582 bull whole with tags, tangyuan close. Dropped an unclear "winter dinner" stand-in. researched 2026-12-13 (research chat). Read: Wikipedia (Gaocheng, Guo Shoujing, Dongzhi, Tangyuan), NASA Sun-Earth Day page. UNESCO WHC and Britannica blocked from the cloud. Build year said as 'the 1270s' (sources differ); ruler 'about thirty metres' (28-31 m).
+
+shots:
+  - id: hook
+    say: "This tower was built to measure a shadow."
+    claims: [c1]
+    template: photo
+    image: tower
+    top: {kicker: "CHINA · 1270s", head: "A SHADOW", color: subject}
+    hits: [{at: SHADOW, fx: thud}]
+    visuals:
+      - {image: tower}
+  - id: where
+    say: "It's the Gaocheng observatory in central China, from the twelve seventies."
+    claims: [c1, c7, g1]
+    template: photo
+    image: tower
+    top: {kicker: "DENGFENG · 1270s", head: "GAOCHENG", color: sacred}
+    visuals:
+      - {piece: site_map, style: land, place_at: GAOCHENG,
+         pins: [{name: "BEIJING", lat: 39.9042, lon: 116.4074, ring: 30, small: true}, {name: "GAOCHENG", lat: 34.4028, lon: 113.1408, ring: 40}]}
+  - id: how
+    say: "A bar between the two rooms on top casts the noon shadow onto a stone ruler, about thirty metres long."
+    claims: [c2]
+    template: photo
+    image: ruler
+    top: {kicker: "THE NOON SHADOW", head: "A 30-METRE RULER", color: emph}
+    visuals:
+      - {image: top, top: {kicker: "BETWEEN THE ROOMS", head: "A BAR", color: emph}}
+      - {at: RULER, image: ruler, top: {kicker: "THE NOON SHADOW", head: "A 30-METRE RULER", color: emph}}
+  - id: solstice
+    say: "At the winter solstice, that shadow is at its longest, reaching almost the end of the ruler."
+    claims: [c3]
+    template: photo
+    image: tower
+    top: {kicker: "WINTER SOLSTICE", head: "LONGEST SHADOW", color: pivot}
+    hits: [{at: LONGEST, fx: boom}]
+    visuals:
+      - {image: tower}
+  - id: rehook
+    say: "And measuring that shadow fixed the length of the year."
+    claims: [c4]
+    template: photo
+    image: tower2
+    top: {kicker: "FROM ONE SHADOW", head: "THE YEAR", color: pivot}
+    visuals:
+      - {image: tower2}
+  - id: year
+    say: "Astronomer Guo Shoujing got three hundred sixty-five days, five hours and forty-nine minutes."
+    claims: [c4]
+    template: photo
+    image: guo
+    top: {kicker: "GUO SHOUJING · 1281", head: "365 D 5 H 49 M", color: subject}
+    visuals:
+      - {image: guo, print: true, print_h: 800, tag: "A STATUE OF GUO SHOUJING, BEIJING"}
+  - id: europe
+    say: "That's today's calendar year, about three hundred years before Europe adopted it."
+    claims: [c4, c5]
+    template: photo
+    image: bull
+    top: {kicker: "EUROPE · 1582", head: "300 YEARS LATER", color: emph}
+    visuals:
+      - {image: bull, print: true, print_h: 800, tag: "THE 1582 PAPAL BULL: THE GREGORIAN CALENDAR"}
+  - id: dongzhi
+    say: "In China the solstice is still a festival, Dongzhi, when families share sweet rice balls called tangyuan."
+    claims: [c6]
+    template: photo
+    image: tangyuan
+    top: {kicker: "DONGZHI", head: "TANGYUAN", color: sacred}
+    visuals:
+      - {image: tangyuan}
+      - {at: SWEET, image: bowl}
+  - id: question
+    say: "What does your family eat on the longest night? Tell me below."
+    claims: [c6]
+    template: end_question
+    image: bowl
+    top: {kicker: "THE LONGEST NIGHT", head: "WHAT DO YOU EAT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: bowl}
