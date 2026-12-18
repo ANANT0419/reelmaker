@@ -1,7 +1,8 @@
 {
  "ok": false,
  "problems": [
-  "Only 0 reels queued (want 4+) and nothing is building."
+  "Only 0 reels queued (want 4+) and nothing is building.",
+  "Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 0052 0043 0053 0055 0044 0054 0045 0057 ready, nothing posted. See the latest 'instagram' run in the Actions tab."
  ],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/15"
 }
