@@ -512,9 +512,9 @@ def news(cfg: dict, now: datetime) -> list[dict]:
                 continue
             tp = topic_of(ti, cfg, label=ti)
             if tp:
-                link = (re.search(r"(?s)<link>(.*?)</link>", it) or [None, ""])[1].strip()
+                link = re.sub(r"<!\[CDATA\[|\]\]>", "", (re.search(r"(?s)<link>(.*?)</link>", it) or [None, ""])[1]).strip()
                 out.append({"source": "news", "feed": name, "topic": tp, "title": ti[:140], "url": link,
-                            "hours": round((now - t).total_seconds() / 3600), "level": "rising"})
+                            "hours": max(0, round((now - t).total_seconds() / 3600)), "level": "rising"})
     by: dict[str, list] = {}
     for s_ in out:
         if s_.get("topic"):
