@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T08:02:25Z",
+ "at": "2026-12-19T11:55:42Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -50,8 +50,8 @@
  ],
  "channel": {
   "viewCount": 44190,
-  "subscriberCount": 138,
-  "videoCount": 64
+  "subscriberCount": 139,
+  "videoCount": 65
  },
  "channel_days": [
   [
@@ -900,7 +900,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1090,
+   "viewCount": 1091,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1213,7 +1213,7 @@
    "publish_at": null,
    "duration": "PT24S",
    "viewCount": 852,
-   "likeCount": 18,
+   "likeCount": 19,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1301,7 +1301,7 @@
    "publish_at": null,
    "duration": "PT31S",
    "viewCount": 628,
-   "likeCount": 19,
+   "likeCount": 20,
    "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1703,7 +1703,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2437,
+   "viewCount": 2438,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1760,8 +1760,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1624,
-   "likeCount": 42,
+   "viewCount": 1636,
+   "likeCount": 43,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1802,7 +1802,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 1027,
+   "viewCount": 1028,
    "likeCount": 30,
    "commentCount": 2,
    "sources": {}
@@ -1816,8 +1816,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 386,
-   "likeCount": 15,
+   "viewCount": 460,
+   "likeCount": 16,
    "commentCount": 0,
    "sources": {}
   },
@@ -1830,7 +1830,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 80,
+   "viewCount": 86,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1844,8 +1844,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 197,
-   "likeCount": 11,
+   "viewCount": 236,
+   "likeCount": 10,
    "commentCount": 0,
    "sources": {}
   },
@@ -1854,13 +1854,14 @@
    "video": "au6v1LFoQmo",
    "url": "https://youtube.com/shorts/au6v1LFoQmo",
    "title": "Stonehenge Was Built for Winter Too #Shorts",
-   "published": "2026-12-11T02:34:34Z",
-   "privacy": "private",
-   "publish_at": "2026-12-19T10:30:00Z",
+   "published": "2026-12-19T10:30:02Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT29S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0048",
@@ -2015,7 +2016,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 717,
+   "viewCount": 720,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -2057,7 +2058,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 526,
+   "viewCount": 529,
    "likeCount": 13,
    "commentCount": 0,
    "sources": {
@@ -2173,7 +2174,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 227,
+   "viewCount": 225,
    "likeCount": 13,
    "commentCount": 0,
    "sources": {}
@@ -2187,7 +2188,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 154,
+   "viewCount": 160,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
@@ -2201,7 +2202,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT39S",
-   "viewCount": 116,
+   "viewCount": 126,
    "likeCount": 9,
    "commentCount": 0,
    "sources": {}
