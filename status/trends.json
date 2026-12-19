@@ -1,12 +1,12 @@
 {
- "at": "2026-12-19T02:23:58Z",
+ "at": "2026-12-19T03:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "christmas-history",
-  "world:Ah Meng",
-  "world:Anna's Archive"
+  "world:TamilRockers",
+  "world:XXX (Kendrick Lamar song)"
  ],
  "topics": [
   {
@@ -19,9 +19,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 16,
-     "views": 99511,
-     "day": "2026-12-17",
+     "rank": 20,
+     "views": 82770,
+     "day": "2026-12-18",
      "level": "hot"
     },
     {
@@ -29,9 +29,9 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 4,
-     "views": 75700,
-     "day": "2026-12-17",
+     "rank": 9,
+     "views": 59200,
+     "day": "2026-12-18",
      "level": "hot"
     }
    ]
@@ -61,7 +61,7 @@
      "topic": "christmas-history",
      "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
-     "hours": 16,
+     "hours": 17,
      "level": "hot"
     },
     {
@@ -70,7 +70,7 @@
      "topic": "christmas-history",
      "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece]]>",
-     "hours": 2,
+     "hours": 3,
      "level": "hot"
     },
     {
@@ -79,7 +79,7 @@
      "topic": "christmas-history",
      "title": "Central Railway to run 40 winter special train services for Christmas and New Year",
      "url": "<![CDATA[https://www.thehindu.com/news/national/maharashtra/central-railway-to-run-40-winter-special-train-services-for-christmas-and-new-year/article71832512.ece]]>",
-     "hours": 2,
+     "hours": 3,
      "level": "hot"
     },
     {
@@ -134,40 +134,40 @@
    ]
   },
   {
-   "topic": "world:Ah Meng",
-   "name": "Ah Meng",
+   "topic": "world:TamilRockers",
+   "name": "TamilRockers",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Female Sumatran orangutan (1960–2008)",
-     "source": "wikitop",
-     "topic": "world:Ah Meng",
-     "article": "Ah_Meng",
-     "project": null,
-     "rank": 10,
-     "views": 171958,
-     "ratio": 5373.7,
+     "description": "BitTorrent website",
+     "source": "wikitop_in",
+     "topic": "world:TamilRockers",
+     "article": "TamilRockers",
+     "project": "en.wikipedia",
+     "rank": 4,
+     "views": 84100,
+     "ratio": 38.2,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "world:Anna's Archive",
-   "name": "Anna's Archive",
+   "topic": "world:XXX (Kendrick Lamar song)",
+   "name": "XXX (Kendrick Lamar song)",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Shadow library search engine",
-     "source": "wikitop",
-     "topic": "world:Anna's Archive",
-     "article": "Anna's_Archive",
-     "project": null,
+     "description": "2017 song by Kendrick Lamar featuring U2",
+     "source": "wikitop_in",
+     "topic": "world:XXX (Kendrick Lamar song)",
+     "article": "XXX_(Kendrick_Lamar_song)",
+     "project": "en.wikipedia",
      "rank": 7,
-     "views": 229018,
-     "ratio": 5.8,
+     "views": 60200,
+     "ratio": 24.1,
      "level": "hot",
      "world": true
     }
@@ -185,7 +185,7 @@
      "topic": "archaeology-news",
      "title": "Residential Cesspit Excavated in Pompeii",
      "url": "https://archaeology.org/news/2026/12/18/residential-cesspit-excavated-in-pompeii/",
-     "hours": 7,
+     "hours": 8,
      "level": "rising"
     },
     {
@@ -194,7 +194,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists Revisit Roman Amphitheater in France",
      "url": "https://archaeology.org/news/2026/12/18/archaeologists-revisit-roman-amphitheater-in-france/",
-     "hours": 8,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -379,7 +379,7 @@
      "topic": "niche:541 graduands receive degrees during 73rd Graduation Day of A.M. Jain College",
      "title": "541 graduands receive degrees during 73rd Graduation Day of A.M. Jain College",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/541-graduands-receive-degrees-during-73rd-graduation-day-of-am-jain-college/article71831670.ece]]>",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     }
    ]
@@ -396,7 +396,7 @@
      "topic": "niche:Ancient Romans may have loved this mysterious plant into extinction",
      "title": "Ancient Romans may have loved this mysterious plant into extinction",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -529,9 +529,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 4474,
-     "median30": 2107,
-     "ratio": 2.1,
+     "yesterday": 5155,
+     "median30": 2125,
+     "ratio": 2.4,
      "level": "rising"
     }
    ]
@@ -875,6 +875,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
