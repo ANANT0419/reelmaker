@@ -1,10 +1,11 @@
 {
- "at": "2026-12-19T13:23:47Z",
+ "at": "2026-12-19T17:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "archaeology-news",
+  "christmas-history",
   "world:TamilRockers",
   "world:XXX (Kendrick Lamar song)"
  ],
@@ -48,7 +49,7 @@
      "topic": "archaeology-news",
      "title": "Residential Cesspit Excavated in Pompeii",
      "url": "https://archaeology.org/news/2026/12/18/residential-cesspit-excavated-in-pompeii/",
-     "hours": 18,
+     "hours": 22,
      "level": "hot"
     },
     {
@@ -57,7 +58,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists Revisit Roman Amphitheater in France",
      "url": "https://archaeology.org/news/2026/12/18/archaeologists-revisit-roman-amphitheater-in-france/",
-     "hours": 19,
+     "hours": 23,
      "level": "hot"
     },
     {
@@ -65,18 +66,90 @@
      "feed": "thehindu-culture",
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece]]>",
-     "hours": -3,
+     "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
+     "hours": 1,
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 5,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "deferred",
+     "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "josh brolin",
+     "traffic": 20000,
+     "news": [
+      "The Dune Movies Were Improved by One Big Change. Part Three Abandons It Completely."
+     ],
      "level": "hot"
     },
     {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "archaeology-news",
-     "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
-     "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece]]>",
-     "hours": -3,
-     "level": "hot"
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "later",
+     "topic": "christmas-history",
+     "item": "All I want for Christmas is",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -159,87 +232,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 5,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "deferred",
-     "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "christina haack",
-     "traffic": 100,
-     "news": [
-      "Christina Haack’s sunny bikini photo sparks heated debate over California cost of living"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "later",
-     "topic": "christmas-history",
-     "item": "All I want for Christmas is",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -370,18 +362,69 @@
    ]
   },
   {
-   "topic": "niche:Join the World Heritage Volunteers 2027 Campaign - Working on the Future",
-   "name": "Join the World Heritage Volunteers 2027 Campaign - Working on the Future",
+   "topic": "niche:Christian community honours Vedic scholar, poet and educationists at pre-Xmas ce",
+   "name": "Christian community honours Vedic scholar, poet and educationists at pre-Xmas ce",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "unesco-whc",
-     "topic": "niche:Join the World Heritage Volunteers 2027 Campaign - Working on the Future",
-     "title": "Join the World Heritage Volunteers 2027 Campaign - Working on the Future",
-     "url": "https://whc.unesco.org/en/news/2946",
-     "hours": 22,
+     "feed": "thehindu-national",
+     "topic": "niche:Christian community honours Vedic scholar, poet and educationists at pre-Xmas ce",
+     "title": "Christian community honours Vedic scholar, poet and educationists at pre-Xmas celebrations",
+     "url": "https://www.thehindu.com/news/national/telangana/christian-community-honours-vedic-scholar-poet-and-educationists-at-pre-xmas-celebrations/article71834922.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:From tribal recipes to traditional healing, Keralam’s heritage festival offers a",
+   "name": "From tribal recipes to traditional healing, Keralam’s heritage festival offers a",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:From tribal recipes to traditional healing, Keralam’s heritage festival offers a",
+     "title": "From tribal recipes to traditional healing, Keralam’s heritage festival offers a glimpse of indigenous life",
+     "url": "https://www.thehindu.com/news/national/kerala/from-tribal-recipes-to-traditional-healing-keralams-heritage-festival-offers-a-glimpse-of-indigenous-life/article71835546.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Punalur bypass Phase I alignment cleared, to feature pilgrim footpath",
+   "name": "Punalur bypass Phase I alignment cleared, to feature pilgrim footpath",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Punalur bypass Phase I alignment cleared, to feature pilgrim footpath",
+     "title": "Punalur bypass Phase I alignment cleared, to feature pilgrim footpath",
+     "url": "https://www.thehindu.com/news/national/kerala/punalur-bypass-phase-i-alignment-cleared-to-feature-pilgrim-footpath/article71834972.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Sabarimala authorities step up preparations for Thanka Anki procession, manage p",
+   "name": "Sabarimala authorities step up preparations for Thanka Anki procession, manage p",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Sabarimala authorities step up preparations for Thanka Anki procession, manage p",
+     "title": "Sabarimala authorities step up preparations for Thanka Anki procession, manage pilgrim rush",
+     "url": "https://www.thehindu.com/news/national/kerala/sabarimala-authorities-step-up-preparations-for-thanka-anki-procession-manage-pilgrim-rush/article71835840.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -558,14 +601,12 @@
      "level": "rising"
     },
     {
-     "source": "gtrends",
-     "geo": "IN",
+     "source": "news",
+     "feed": "thehindu-national",
      "topic": "vaikuntha-ekadashi",
-     "query": "ekadashi december 2026 date and time",
-     "traffic": 200,
-     "news": [
-      "Vaikuntha Ekadashi festivities at ISKCON Bangalore to include special rituals and live streaming"
-     ],
+     "title": "Teppotsavam in Bhadrachalam on eve of Mukkoti Ekadasi",
+     "url": "https://www.thehindu.com/news/national/telangana/teppotsavam-in-bhadrachalam-on-eve-of-mukkoti-ekadasi/article71836009.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
