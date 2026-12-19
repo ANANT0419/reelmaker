@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T19:43:55Z",
+ "at": "2026-12-19T02:24:16Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -9,35 +9,35 @@
  "countries": [
   [
    "IN",
-   12892
+   13809
   ],
   [
    "US",
-   11242
+   11418
   ],
   [
    "GB",
    704
   ],
   [
+   "CA",
+   659
+  ],
+  [
    "PH",
    651
   ],
   [
-   "CA",
-   615
+   "AU",
+   489
+  ],
+  [
+   "MY",
+   455
   ],
   [
    "ID",
    452
-  ],
-  [
-   "AU",
-   450
-  ],
-  [
-   "MY",
-   421
   ],
   [
    "DE",
@@ -45,19 +45,15 @@
   ],
   [
    "SG",
-   261
+   280
   ]
  ],
  "channel": {
   "viewCount": 43519,
-  "subscriberCount": 137,
+  "subscriberCount": 138,
   "videoCount": 63
  },
  "channel_days": [
-  [
-   "2026-12-04",
-   1
-  ],
   [
    "2026-12-05",
    0
@@ -101,6 +97,10 @@
   [
    "2026-12-15",
    1172
+  ],
+  [
+   "2026-12-16",
+   1573
   ]
  ],
  "videos": [
@@ -122,13 +122,13 @@
     "YT_CHANNEL": 8,
     "YT_SEARCH": 30,
     "YT_OTHER_PAGE": 22,
-    "SHORTS": 1465
+    "SHORTS": 1468
    },
    "analytics": {
-    "views": 1534,
-    "estimatedMinutesWatched": 404,
+    "views": 1537,
+    "estimatedMinutesWatched": 406,
     "averageViewDuration": 31,
-    "averageViewPercentage": 67.83,
+    "averageViewPercentage": 67.85,
     "likes": 44,
     "comments": 0,
     "shares": 1,
@@ -218,13 +218,13 @@
     "YT_SEARCH": 35,
     "RELATED_VIDEO": 2,
     "YT_OTHER_PAGE": 32,
-    "SHORTS": 1627
+    "SHORTS": 1630
    },
    "analytics": {
-    "views": 1706,
+    "views": 1709,
     "estimatedMinutesWatched": 354,
     "averageViewDuration": 20,
-    "averageViewPercentage": 52.019999999999996,
+    "averageViewPercentage": 51.97999999999999,
     "likes": 34,
     "comments": 0,
     "shares": 0,
@@ -322,16 +322,16 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 1,
-    "YT_SEARCH": 28,
+    "YT_SEARCH": 31,
     "YT_OTHER_PAGE": 37,
     "NOTIFICATION": 2,
     "SHORTS": 1359
    },
    "analytics": {
-    "views": 1427,
+    "views": 1430,
     "estimatedMinutesWatched": 210,
     "averageViewDuration": 15,
-    "averageViewPercentage": 65.92,
+    "averageViewPercentage": 65.88,
     "likes": 12,
     "comments": 0,
     "shares": 0,
@@ -405,13 +405,13 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_SEARCH": 32,
+    "YT_SEARCH": 33,
     "YT_OTHER_PAGE": 7,
     "NOTIFICATION": 2,
     "SHORTS": 999
    },
    "analytics": {
-    "views": 1040,
+    "views": 1041,
     "estimatedMinutesWatched": 109,
     "averageViewDuration": 15,
     "averageViewPercentage": 73.11,
@@ -480,18 +480,18 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 2,
-    "YT_SEARCH": 31,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 32,
     "YT_OTHER_PAGE": 16,
     "NOTIFICATION": 2,
     "SHORTS": 996
    },
    "analytics": {
-    "views": 1047,
+    "views": 1049,
     "estimatedMinutesWatched": 160,
     "averageViewDuration": 18,
-    "averageViewPercentage": 79.61,
-    "likes": 15,
+    "averageViewPercentage": 79.57,
+    "likes": 16,
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
@@ -574,12 +574,12 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 1,
     "YT_CHANNEL": 1,
-    "YT_SEARCH": 6,
+    "YT_SEARCH": 7,
     "YT_OTHER_PAGE": 11,
     "SHORTS": 975
    },
    "analytics": {
-    "views": 994,
+    "views": 995,
     "estimatedMinutesWatched": 146,
     "averageViewDuration": 16,
     "averageViewPercentage": 69.14,
@@ -846,11 +846,11 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_SEARCH": 2,
+    "YT_SEARCH": 3,
     "SHORTS": 2
    },
    "analytics": {
-    "views": 4,
+    "views": 5,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 27,
     "averageViewPercentage": 111.20000000000002,
@@ -876,10 +876,11 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 1,
+    "YT_SEARCH": 1,
     "SHORTS": 2
    },
    "analytics": {
-    "views": 3,
+    "views": 4,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 0,
     "averageViewPercentage": 0,
@@ -899,22 +900,22 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1087,
+   "viewCount": 1088,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 4,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 32,
+    "YT_SEARCH": 34,
     "YT_OTHER_PAGE": 11,
-    "SHORTS": 1007
+    "SHORTS": 1013
    },
    "analytics": {
-    "views": 1057,
-    "estimatedMinutesWatched": 163,
+    "views": 1065,
+    "estimatedMinutesWatched": 164,
     "averageViewDuration": 18,
-    "averageViewPercentage": 69.92,
+    "averageViewPercentage": 69.87,
     "likes": 19,
     "comments": 0,
     "shares": 0,
@@ -956,13 +957,13 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 4,
     "YT_CHANNEL": 1,
-    "YT_SEARCH": 37,
+    "YT_SEARCH": 38,
     "YT_OTHER_PAGE": 12,
     "NOTIFICATION": 2,
     "SHORTS": 964
    },
    "analytics": {
-    "views": 1020,
+    "views": 1021,
     "estimatedMinutesWatched": 148,
     "averageViewDuration": 19,
     "averageViewPercentage": 76.16,
@@ -1075,24 +1076,24 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2354,
+   "viewCount": 2357,
    "likeCount": 71,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 13,
     "YT_CHANNEL": 7,
-    "YT_SEARCH": 101,
+    "YT_SEARCH": 105,
     "YT_OTHER_PAGE": 45,
     "NOTIFICATION": 4,
-    "SHORTS": 2160
+    "SHORTS": 2164
    },
    "analytics": {
-    "views": 2331,
-    "estimatedMinutesWatched": 428,
+    "views": 2338,
+    "estimatedMinutesWatched": 429,
     "averageViewDuration": 20,
-    "averageViewPercentage": 76.76,
-    "likes": 70,
+    "averageViewPercentage": 76.65,
+    "likes": 71,
     "comments": 0,
     "shares": 0,
     "subscribersGained": 1,
@@ -1160,32 +1161,32 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 979,
+   "viewCount": 980,
    "likeCount": 40,
    "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 1,
-    "SUBSCRIBER": 6,
+    "SUBSCRIBER": 8,
     "YT_CHANNEL": 5,
-    "YT_SEARCH": 12,
-    "YT_OTHER_PAGE": 20,
-    "EXT_URL": 2,
-    "SHORTS": 857
+    "YT_SEARCH": 14,
+    "YT_OTHER_PAGE": 22,
+    "EXT_URL": 4,
+    "SHORTS": 922
    },
    "analytics": {
-    "views": 911,
-    "estimatedMinutesWatched": 92,
+    "views": 976,
+    "estimatedMinutesWatched": 100,
     "averageViewDuration": 16,
-    "averageViewPercentage": 59.589999999999996,
-    "likes": 36,
+    "averageViewPercentage": 59.82999999999999,
+    "likes": 39,
     "comments": 1,
     "shares": 1,
-    "subscribersGained": 1,
+    "subscribersGained": 2,
     "subscribersLost": 0,
     "countries": [
      [
       "IN",
-      352
+      390
      ],
      [
       "US",
@@ -1220,14 +1221,14 @@
     "YT_CHANNEL": 5,
     "YT_SEARCH": 22,
     "YT_OTHER_PAGE": 5,
-    "SHORTS": 812
+    "SHORTS": 814
    },
    "analytics": {
-    "views": 847,
-    "estimatedMinutesWatched": 80,
+    "views": 849,
+    "estimatedMinutesWatched": 81,
     "averageViewDuration": 15,
-    "averageViewPercentage": 63.53,
-    "likes": 17,
+    "averageViewPercentage": 63.800000000000004,
+    "likes": 18,
     "comments": 0,
     "shares": 1,
     "subscribersGained": 0,
@@ -1269,7 +1270,7 @@
     "SHORTS": 320
    },
    "analytics": {
-    "views": 335,
+    "views": 334,
     "estimatedMinutesWatched": 63,
     "averageViewDuration": 35,
     "averageViewPercentage": 134.81,
@@ -1305,12 +1306,12 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 4,
-    "YT_SEARCH": 10,
+    "YT_SEARCH": 11,
     "YT_OTHER_PAGE": 24,
     "SHORTS": 563
    },
    "analytics": {
-    "views": 605,
+    "views": 602,
     "estimatedMinutesWatched": 68,
     "averageViewDuration": 16,
     "averageViewPercentage": 52.98,
@@ -1352,16 +1353,16 @@
     "SUBSCRIBER": 2,
     "YT_CHANNEL": 3,
     "YT_SEARCH": 16,
-    "YT_OTHER_PAGE": 11,
+    "YT_OTHER_PAGE": 12,
     "NOTIFICATION": 1,
-    "SHORTS": 817
+    "SHORTS": 839
    },
    "analytics": {
-    "views": 853,
-    "estimatedMinutesWatched": 134,
+    "views": 873,
+    "estimatedMinutesWatched": 136,
     "averageViewDuration": 17,
-    "averageViewPercentage": 58.85,
-    "likes": 41,
+    "averageViewPercentage": 58.32000000000001,
+    "likes": 45,
     "comments": 0,
     "shares": 1,
     "subscribersGained": 0,
@@ -1387,7 +1388,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1745,
+   "viewCount": 1747,
    "likeCount": 48,
    "commentCount": 0,
    "sources": {
@@ -1396,16 +1397,17 @@
     "YT_CHANNEL": 5,
     "YT_SEARCH": 25,
     "YT_OTHER_PAGE": 23,
-    "EXT_URL": 58,
+    "EXT_URL": 59,
     "NOTIFICATION": 1,
-    "SHORTS": 1594
+    "SHORTS": 1597,
+    "HASHTAGS": 2
    },
    "analytics": {
-    "views": 1729,
-    "estimatedMinutesWatched": 368,
+    "views": 1734,
+    "estimatedMinutesWatched": 370,
     "averageViewDuration": 22,
-    "averageViewPercentage": 79.47,
-    "likes": 47,
+    "averageViewPercentage": 79.56,
+    "likes": 48,
     "comments": 0,
     "shares": 8,
     "subscribersGained": 2,
@@ -1448,16 +1450,17 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
     "YT_CHANNEL": 2,
-    "YT_SEARCH": 20,
+    "YT_SEARCH": 24,
     "YT_OTHER_PAGE": 1,
-    "SHORTS": 448
+    "SHORTS": 449
    },
    "analytics": {
-    "views": 471,
-    "estimatedMinutesWatched": 35,
+    "views": 478,
+    "estimatedMinutesWatched": 36,
     "averageViewDuration": 13,
-    "averageViewPercentage": 52.629999999999995,
+    "averageViewPercentage": 54.339999999999996,
     "likes": 11,
     "comments": 0,
     "shares": 0,
@@ -1484,19 +1487,19 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 440,
+   "viewCount": 447,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 4,
-    "YT_SEARCH": 8,
+    "YT_SEARCH": 9,
     "YT_OTHER_PAGE": 6,
     "NOTIFICATION": 1,
     "SHORTS": 414
    },
    "analytics": {
-    "views": 433,
+    "views": 434,
     "estimatedMinutesWatched": 33,
     "averageViewDuration": 14,
     "averageViewPercentage": 57.550000000000004,
@@ -1569,15 +1572,15 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 2,
     "YT_CHANNEL": 7,
-    "YT_SEARCH": 17,
+    "YT_SEARCH": 22,
     "YT_OTHER_PAGE": 6,
-    "SHORTS": 467
+    "SHORTS": 470
    },
    "analytics": {
-    "views": 499,
-    "estimatedMinutesWatched": 78,
+    "views": 507,
+    "estimatedMinutesWatched": 79,
     "averageViewDuration": 16,
-    "averageViewPercentage": 58.08,
+    "averageViewPercentage": 57.86,
     "likes": 17,
     "comments": 0,
     "shares": 1,
@@ -1611,13 +1614,13 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 5,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 23,
+    "YT_SEARCH": 25,
     "YT_OTHER_PAGE": 9,
     "NOTIFICATION": 4,
     "SHORTS": 664
    },
    "analytics": {
-    "views": 708,
+    "views": 710,
     "estimatedMinutesWatched": 106,
     "averageViewDuration": 19,
     "averageViewPercentage": 55.31,
@@ -1653,15 +1656,15 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 4,
-    "YT_SEARCH": 39,
+    "YT_SEARCH": 41,
     "YT_OTHER_PAGE": 20,
-    "SHORTS": 1144
+    "SHORTS": 1150
    },
    "analytics": {
-    "views": 1207,
-    "estimatedMinutesWatched": 163,
+    "views": 1215,
+    "estimatedMinutesWatched": 164,
     "averageViewDuration": 17,
-    "averageViewPercentage": 67.44,
+    "averageViewPercentage": 67.38,
     "likes": 16,
     "comments": 1,
     "shares": 3,
@@ -1700,24 +1703,25 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2436,
+   "viewCount": 2437,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 81,
+    "SUBSCRIBER": 82,
     "YT_CHANNEL": 1,
-    "YT_SEARCH": 103,
+    "YT_SEARCH": 116,
     "YT_OTHER_PAGE": 29,
     "EXT_URL": 2,
+    "PLAYLIST": 1,
     "NOTIFICATION": 1,
-    "SHORTS": 2161
+    "SHORTS": 2180
    },
    "analytics": {
-    "views": 2379,
-    "estimatedMinutesWatched": 462,
+    "views": 2412,
+    "estimatedMinutesWatched": 467,
     "averageViewDuration": 22,
-    "averageViewPercentage": 69.27,
+    "averageViewPercentage": 69.06,
     "likes": 62,
     "comments": 0,
     "shares": 4,
@@ -1726,7 +1730,7 @@
     "countries": [
      [
       "IN",
-      1592
+      1622
      ],
      [
       "US",
@@ -1756,10 +1760,38 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1548,
-   "likeCount": 41,
+   "viewCount": 1578,
+   "likeCount": 42,
    "commentCount": 0,
-   "sources": {}
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 14,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 267
+   },
+   "analytics": {
+    "views": 284,
+    "estimatedMinutesWatched": 32,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 53.06000000000001,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      147
+     ],
+     [
+      "US",
+      46
+     ]
+    ]
+   }
   },
   {
    "episode": "0043",
@@ -1770,7 +1802,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 1018,
+   "viewCount": 1022,
    "likeCount": 30,
    "commentCount": 2,
    "sources": {}
@@ -1784,8 +1816,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 289,
-   "likeCount": 13,
+   "viewCount": 339,
+   "likeCount": 14,
    "commentCount": 0,
    "sources": {}
   },
@@ -1798,7 +1830,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 32,
+   "viewCount": 60,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -1870,16 +1902,16 @@
    "sources": {
     "NO_LINK_OTHER": 1,
     "SUBSCRIBER": 2,
-    "YT_CHANNEL": 4,
-    "YT_SEARCH": 5,
-    "YT_OTHER_PAGE": 2,
-    "SHORTS": 48
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 9,
+    "YT_OTHER_PAGE": 3,
+    "SHORTS": 64
    },
    "analytics": {
-    "views": 62,
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 50.9,
+    "views": 84,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 43.69,
     "likes": 5,
     "comments": 0,
     "shares": 0,
@@ -1907,17 +1939,17 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 3,
+    "YT_CHANNEL": 4,
     "YT_SEARCH": 1,
     "YT_OTHER_PAGE": 5,
     "NOTIFICATION": 1,
-    "SHORTS": 31
+    "SHORTS": 37
    },
    "analytics": {
-    "views": 41,
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 91,
-    "averageViewPercentage": 481.67999999999995,
+    "views": 48,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 62,
+    "averageViewPercentage": 327.13,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -1945,18 +1977,18 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 2,
-    "YT_CHANNEL": 2,
-    "YT_SEARCH": 1,
-    "YT_OTHER_PAGE": 3,
-    "SHORTS": 70
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 4,
+    "SHORTS": 177
    },
    "analytics": {
-    "views": 78,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 12,
-    "averageViewPercentage": 37.46,
-    "likes": 2,
+    "views": 192,
+    "estimatedMinutesWatched": 21,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 44.35,
+    "likes": 3,
     "comments": 0,
     "shares": 1,
     "subscribersGained": 0,
@@ -1964,7 +1996,11 @@
     "countries": [
      [
       "US",
-      37
+      57
+     ],
+     [
+      "IN",
+      56
      ]
     ]
    }
@@ -1983,19 +2019,32 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SHORTS": 12
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 15,
+    "YT_OTHER_PAGE": 5,
+    "SHORTS": 530
    },
    "analytics": {
-    "views": 12,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 56.93,
-    "likes": 0,
+    "views": 557,
+    "estimatedMinutesWatched": 51,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 61.15999999999999,
+    "likes": 16,
     "comments": 0,
     "shares": 0,
     "subscribersGained": 0,
     "subscribersLost": 0,
-    "countries": []
+    "countries": [
+     [
+      "IN",
+      341
+     ],
+     [
+      "US",
+      62
+     ]
+    ]
    }
   },
   {
@@ -2007,10 +2056,38 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 518,
+   "viewCount": 524,
    "likeCount": 13,
    "commentCount": 0,
-   "sources": {}
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 9,
+    "YT_OTHER_PAGE": 7,
+    "SHORTS": 232
+   },
+   "analytics": {
+    "views": 251,
+    "estimatedMinutesWatched": 24,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 42.03,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      156
+     ],
+     [
+      "CA",
+      40
+     ]
+    ]
+   }
   },
   {
    "episode": "0055",
@@ -2024,7 +2101,30 @@
    "viewCount": 210,
    "likeCount": 9,
    "commentCount": 0,
-   "sources": {}
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 7,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 134
+   },
+   "analytics": {
+    "views": 144,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 63.12,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0,
+    "countries": [
+     [
+      "IN",
+      74
+     ]
+    ]
+   }
   },
   {
    "episode": "0056",
@@ -2040,13 +2140,13 @@
    "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 4,
-    "YT_SEARCH": 5,
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 7,
     "YT_OTHER_PAGE": 3,
     "SHORTS": 128
    },
    "analytics": {
-    "views": 140,
+    "views": 143,
     "estimatedMinutesWatched": 28,
     "averageViewDuration": 24,
     "averageViewPercentage": 55.85,
@@ -2072,7 +2172,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 190,
+   "viewCount": 209,
    "likeCount": 13,
    "commentCount": 0,
    "sources": {}
@@ -2086,7 +2186,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 124,
+   "viewCount": 138,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
@@ -2100,7 +2200,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT39S",
-   "viewCount": 85,
+   "viewCount": 104,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -2121,12 +2221,12 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 3,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 21,
+    "YT_SEARCH": 23,
     "YT_OTHER_PAGE": 2,
     "SHORTS": 392
    },
    "analytics": {
-    "views": 421,
+    "views": 423,
     "estimatedMinutesWatched": 48,
     "averageViewDuration": 22,
     "averageViewPercentage": 51.76,
