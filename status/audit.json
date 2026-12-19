@@ -1,18 +1,18 @@
 {
- "at": "2026-12-19T03:47:58Z",
+ "at": "2026-12-19T09:39:26Z",
  "state": "warn",
- "summary": "Everything runs; 9 warnings and 25 cleanup proposals to look at.",
- "score": 64,
+ "summary": "Everything runs; 8 warnings and 27 cleanup proposals to look at.",
+ "score": 68,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50439428284"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50471495871"
   },
   "wf.produce": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50432332898"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50465846601"
   },
   "wf.render-check": {
    "health": "ok",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "instagram.yml failed 4 times in 7 days (branches: main); last 2026-12-12T17:07Z https://github.com/ANANT0419/reelmaker/actions/runs/49001766",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50381806595"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50460764305"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -36,23 +36,23 @@
   },
   "wf.watchdog": {
    "health": "warn",
-   "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 005",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50438943208"
+   "note": "Watchdog: Only 0 reels queued (want 4+) and nothing is building.",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50466482609"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50437302229"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50470396746"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50431304656"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50462886909"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50433134699"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50466572211"
   },
   "wf.schedule-public": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50439597341"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50471827039"
   },
   "mod.produce": {
    "health": "ok",
@@ -411,6 +411,16 @@
    "approved": false
   },
   {
+   "id": "branch:claude/legend-looks",
+   "what": "delete branch claude/legend-looks",
+   "why": "no commit for 7 days (1 commits not on main); needs the lead chat's OK",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": "lead",
+   "size_mb": null,
+   "approved": false
+  },
+  {
    "id": "branch:claude/marks",
    "what": "delete branch claude/marks",
    "why": "fully merged into main (no commits of its own)",
@@ -463,10 +473,20 @@
   {
    "id": "branch:render/cloud-test",
    "what": "delete branch render/cloud-test",
-   "why": "no commit for 8 days (2 commits not on main); needs the build chat's OK",
+   "why": "no commit for 9 days (2 commits not on main); needs the build chat's OK",
    "risk": "low",
    "owner": "build",
    "needs_ok": "build",
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/editing-legendbeat",
+   "what": "delete branch render/editing-legendbeat",
+   "why": "no commit for 7 days (3 commits not on main); needs the editing chat's OK",
+   "risk": "low",
+   "owner": "editing",
+   "needs_ok": "editing",
    "size_mb": null,
    "approved": false
   },
@@ -513,7 +533,7 @@
   {
    "id": "branch:render/scout1",
    "what": "delete branch render/scout1",
-   "why": "no commit for 9 days (6 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 10 days (6 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -583,7 +603,7 @@
   {
    "id": "branch:render/trend-ramayana",
    "what": "delete branch render/trend-ramayana",
-   "why": "no commit for 8 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 9 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -593,7 +613,7 @@
   {
    "id": "branch:render/trend-solstice",
    "what": "delete branch render/trend-solstice",
-   "why": "no commit for 8 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 9 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -603,7 +623,7 @@
   {
    "id": "branch:render/trend-vaikuntha",
    "what": "delete branch render/trend-vaikuntha",
-   "why": "no commit for 8 days (21 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 9 days (21 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -622,12 +642,12 @@
   },
   {
    "id": "previews:posted",
-   "what": "delete 22 preview videos",
-   "why": "22 preview videos of reels already on every platform; needs the dashboard chat's OK",
+   "what": "delete 23 preview videos",
+   "why": "23 preview videos of reels already on every platform; needs the dashboard chat's OK",
    "risk": "med",
    "owner": "dashboard",
    "needs_ok": "dashboard",
-   "size_mb": 63.9,
+   "size_mb": 66.5,
    "approved": true
   }
  ],
@@ -692,13 +712,6 @@
    "node": "wf.watchdog"
   },
   {
-   "id": "meta.wd-problem.1",
-   "area": "meta",
-   "level": "warn",
-   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 0052 0043 0053 0055 0044 0054 0045 0057 ready, nothing posted. See the latest 'instagram' run in the Actions tab.",
-   "node": "wf.watchdog"
-  },
-  {
    "id": "rec.instagram.yml",
    "area": "recurring",
    "level": "warn",
@@ -709,7 +722,7 @@
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "9 masters kept for reels not yet on every platform.",
+   "text": "8 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -799,26 +812,26 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 396,
-  "github_min": 1191,
+  "runs": 398,
+  "github_min": 1193,
   "mac_min": 0,
   "by_workflow_min": {
-   "clock.yml": 1132,
-   "trends.yml": 20,
-   "watchdog.yml": 12,
+   "clock.yml": 1131,
+   "trends.yml": 21,
+   "watchdog.yml": 13,
    "instagram.yml": 11,
    "stats.yml": 6,
    "covers-set.yml": 5,
    "produce.yml": 2,
-   "traffic.yml": 1,
-   "audit.yml": 1
+   "audit.yml": 2,
+   "traffic.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
   "youtube_uploads_24h": 0,
-  "instagram_posts_24h": 0,
+  "instagram_posts_24h": 1,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
-   "used": 3,
+   "used": 2,
    "total": 100
   }
  },
@@ -857,7 +870,7 @@
   ],
   [
    "2026-12-19",
-   400369
+   400430
   ]
  ]
 }
