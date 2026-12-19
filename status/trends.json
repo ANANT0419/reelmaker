@@ -1,11 +1,10 @@
 {
- "at": "2026-12-19T12:23:47Z",
+ "at": "2026-12-19T13:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "archaeology-news",
-  "vaikuntha-ekadashi",
   "world:TamilRockers",
   "world:XXX (Kendrick Lamar song)"
  ],
@@ -49,7 +48,7 @@
      "topic": "archaeology-news",
      "title": "Residential Cesspit Excavated in Pompeii",
      "url": "https://archaeology.org/news/2026/12/18/residential-cesspit-excavated-in-pompeii/",
-     "hours": 17,
+     "hours": 18,
      "level": "hot"
     },
     {
@@ -58,7 +57,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists Revisit Roman Amphitheater in France",
      "url": "https://archaeology.org/news/2026/12/18/archaeologists-revisit-roman-amphitheater-in-france/",
-     "hours": 18,
+     "hours": 19,
      "level": "hot"
     },
     {
@@ -67,7 +66,7 @@
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece]]>",
-     "hours": -4,
+     "hours": -3,
      "level": "hot"
     },
     {
@@ -76,145 +75,7 @@
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece]]>",
-     "hours": -4,
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 748,
-     "median30": 111,
-     "ratio": 6.7,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "சொர்க்கவாசல் திறப்பு அன்று வெறும் 20 ரூபாய்க்கு இந்த ரகசியப் பொருளை வாங்கி விடுங்கள்🕉️🔥#yt #trend",
-     "url": "https://youtube.com/shorts/MUj_JVx1sAk",
-     "channel": "Pothunalam",
-     "views": 1608747,
-     "hours": 21,
-     "views_per_hour": 75219,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ஸ்ரீரங்கம் வைகுண்ட ஏகாதசி 2026 🔥 மூடிய சொர்க்கவாசல் திறக்கும் நேரம்! | டிசம்பர் 20 அதிகாலை 5:15 AM 🙏",
-     "url": "https://youtube.com/shorts/G9IX-Py06u4",
-     "channel": "AK Civil Tech 3D",
-     "views": 299682,
-     "hours": 47,
-     "views_per_hour": 6391,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "✨சொர்க்கவாசல் பின் பெருமாள் அருளால் ராஜயோகம் அடிக்கப் போகும் அந்த 3 ராசிகள்! 💰🌟 #astro #rasi #yt",
-     "url": "https://youtube.com/shorts/j52MU5sFEZI",
-     "channel": "Pothunalam",
-     "views": 247385,
-     "hours": 45,
-     "views_per_hour": 5450,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Beautiful Small Vaikunta Ekadashi Rangoli Designs 🙏 | Simple & Cute Muggulu #Shorts",
-     "url": "https://youtube.com/shorts/_ElsFexVvAs",
-     "channel": "The curious daily mix",
-     "views": 413335,
-     "hours": 36,
-     "views_per_hour": 11626,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "20-12-2026 வைகுண்ட ஏகாதசி சொல்ல வேண்டிய 12 போற்றிகள்! ✨ Vaikunta Ekadasi 🕉️homam & pooja service",
-     "url": "https://youtube.com/shorts/NJYPSf6NtIU",
-     "channel": "𝐇𝐎𝐌𝐀𝐌 & 𝐏𝐎𝐎𝐉𝐀 𝐒𝐄𝐑𝐕𝐈𝐂𝐄",
-     "views": 196365,
-     "hours": 22,
-     "views_per_hour": 8983,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Tirupati Vaikunta Ekadasi 2026 | வைகுண்ட ஏகாதசி-திருப்பதியில் 92% நேரம் இலவச தரிசன பக்தர்களுக்கு",
-     "url": "https://youtube.com/shorts/GGdbuRLvujc",
-     "channel": "News18 Tamil Nadu",
-     "views": 163832,
-     "hours": 11,
-     "views_per_hour": 14257,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறக்கும் நாள் மற்றும் நேரம்🕉️🔱 #vaikunthaekadashi #shorts",
-     "url": "https://youtube.com/shorts/8xsC5SZ9xaE",
-     "channel": "Murugan பக்தி",
-     "views": 411804,
-     "hours": 45,
-     "views_per_hour": 9073,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ద్వార దర్శనం టోకెన్ల అప్‌డేట్ #shorts #tirumala #vaikunthadwaram",
-     "url": "https://youtube.com/shorts/HncoPc0x-2Q",
-     "channel": "A Routine Guy",
-     "views": 308311,
-     "hours": 34,
-     "views_per_hour": 8971,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "திருப்பதி சொர்க்கவாசல் திறப்பு நேரம் நாள் 2026🔱✨ #vaikundaekadasi2026 #sorgavasal #tirumala #shorts",
-     "url": "https://youtube.com/shorts/CtzWR_wzgUI",
-     "channel": "Murugan யுகம்",
-     "views": 271397,
-     "hours": 47,
-     "views_per_hour": 5727,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வருஷத்துக்கே 1 முறை வரும் வைகுண்ட ஏகதேசி கூட இந்த 1 தப்பை பண்ணிடாதீங்க🕉️✨#shorts #perumal #views #yt",
-     "url": "https://youtube.com/shorts/O5Sn4WuboUg",
-     "channel": "Pothunalam",
-     "views": 201218,
-     "hours": 27,
-     "views_per_hour": 7345,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Latest Small Vaikunta Ekadashi Special Rangoli Designs 🙏 | Easy & Simple Muggulu #Shorts",
-     "url": "https://youtube.com/shorts/dm96KwIz82I",
-     "channel": "The curious daily mix",
-     "views": 228255,
-     "hours": 35,
-     "views_per_hour": 6447,
+     "hours": -3,
      "level": "hot"
     }
    ]
@@ -324,10 +185,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "kate middleton",
+     "query": "christina haack",
      "traffic": 100,
      "news": [
-      "Cameras Catch Kate Middleton in Gorgeous Blue Velvet and Pearls"
+      "Christina Haack’s sunny bikini photo sparks heated debate over California cost of living"
      ],
      "level": "rising"
     },
@@ -520,26 +381,7 @@
      "topic": "niche:Join the World Heritage Volunteers 2027 Campaign - Working on the Future",
      "title": "Join the World Heritage Volunteers 2027 Campaign - Working on the Future",
      "url": "https://whc.unesco.org/en/news/2946",
-     "hours": 21,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:కె. ఎస్. రామారావు",
-   "name": "కె. ఎస్. రామారావు",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:కె. ఎస్. రామారావు",
-     "query": "కె. ఎస్. రామారావు",
-     "traffic": 500,
-     "news": [
-      "KS Ramarao: టాలీవుడ్‌ నిర్మాత ఇంటిపై దాడి.."
-     ],
+     "hours": 22,
      "level": "rising"
     }
    ]
@@ -697,6 +539,34 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 748,
+     "median30": 111,
+     "ratio": 6.7,
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "vaikuntha-ekadashi",
+     "query": "ekadashi december 2026 date and time",
+     "traffic": 200,
+     "news": [
+      "Vaikuntha Ekadashi festivities at ISKCON Bangalore to include special rituals and live streaming"
+     ],
+     "level": "rising"
     }
    ]
   },
