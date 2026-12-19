@@ -1,9 +1,11 @@
 {
- "at": "2026-12-19T05:23:46Z",
+ "at": "2026-12-19T06:23:46Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "archaeology-news",
+  "vaikuntha-ekadashi",
   "world:TamilRockers",
   "world:XXX (Kendrick Lamar song)"
  ],
@@ -31,6 +33,190 @@
      "rank": 9,
      "views": 59200,
      "day": "2026-12-18",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "archaeology.org",
+     "topic": "archaeology-news",
+     "title": "Residential Cesspit Excavated in Pompeii",
+     "url": "https://archaeology.org/news/2026/12/18/residential-cesspit-excavated-in-pompeii/",
+     "hours": 11,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "archaeology.org",
+     "topic": "archaeology-news",
+     "title": "Archaeologists Revisit Roman Amphitheater in France",
+     "url": "https://archaeology.org/news/2026/12/18/archaeologists-revisit-roman-amphitheater-in-france/",
+     "hours": 12,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "archaeology-news",
+     "title": "Maoist arms, explosives dump unearthed in Karregutta-Tadapala forest area",
+     "url": "<![CDATA[https://www.thehindu.com/news/national/telangana/maoist-arms-explosives-dump-unearthed-in-karregutta-tadapala-forest-area/article71832517.ece]]>",
+     "hours": -5,
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 403,
+     "median30": 110,
+     "ratio": 3.7,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ஸ்ரீரங்கம் வைகுண்ட ஏகாதசி 2026 🔥 மூடிய சொர்க்கவாசல் திறக்கும் நேரம்! | டிசம்பர் 20 அதிகாலை 5:15 AM 🙏",
+     "url": "https://youtube.com/shorts/G9IX-Py06u4",
+     "channel": "AK Civil Tech 3D",
+     "views": 284487,
+     "hours": 41,
+     "views_per_hour": 6957,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta dwara darshanam 2026 dates #vaikuntadwaradarshan #vaikuntaekadashi #tirumala #trending",
+     "url": "https://youtube.com/shorts/wAGKds8yhHU",
+     "channel": "Samhi Diaries",
+     "views": 245873,
+     "hours": 46,
+     "views_per_hour": 5364,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "17 December 2026",
+     "url": "https://youtube.com/shorts/Q_gCi5rddT8",
+     "channel": "Mathi's world / மதி'ஸ் வேர்ல்ட்",
+     "views": 276730,
+     "hours": 42,
+     "views_per_hour": 6641,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Beautiful Small Vaikunta Ekadashi Rangoli Designs 🙏 | Simple & Cute Muggulu #Shorts",
+     "url": "https://youtube.com/shorts/_ElsFexVvAs",
+     "channel": "The curious daily mix",
+     "views": 368399,
+     "hours": 30,
+     "views_per_hour": 12466,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta Dwara Darshan 2026 |వైకుంఠ ద్వార దర్శనంకు తిరుమల వెళ్లే భక్తులకు ఇది తప్పనిసరి | Mahaanews",
+     "url": "https://youtube.com/shorts/p2vIjFzagCY",
+     "channel": "Mahaa News",
+     "views": 211120,
+     "hours": 19,
+     "views_per_hour": 11233,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறக்கும் நாள் மற்றும் நேரம்🕉️🔱 #vaikunthaekadashi #shorts",
+     "url": "https://youtube.com/shorts/8xsC5SZ9xaE",
+     "channel": "Murugan பக்தி",
+     "views": 403937,
+     "hours": 39,
+     "views_per_hour": 10255,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ద్వార దర్శనం టోకెన్ల అప్‌డేట్ #shorts #tirumala #vaikunthadwaram",
+     "url": "https://youtube.com/shorts/HncoPc0x-2Q",
+     "channel": "A Routine Guy",
+     "views": 304695,
+     "hours": 28,
+     "views_per_hour": 10741,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "திருப்பதி சொர்க்கவாசல் திறப்பு நேரம் நாள் 2026🔱✨ #vaikundaekadasi2026 #sorgavasal #tirumala #shorts",
+     "url": "https://youtube.com/shorts/CtzWR_wzgUI",
+     "channel": "Murugan யுகம்",
+     "views": 267230,
+     "hours": 41,
+     "views_per_hour": 6457,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வருஷத்துக்கே 1 முறை வரும் வைகுண்ட ஏகதேசி கூட இந்த 1 தப்பை பண்ணிடாதீங்க🕉️✨#shorts #perumal #views #yt",
+     "url": "https://youtube.com/shorts/O5Sn4WuboUg",
+     "channel": "Pothunalam",
+     "views": 145280,
+     "hours": 21,
+     "views_per_hour": 6790,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "20-12-2026 வைகுண்ட ஏகாதசி சொல்ல வேண்டிய 12 போற்றிகள்! ✨ Vaikunta Ekadasi 🕉️homam & pooja service",
+     "url": "https://youtube.com/shorts/NJYPSf6NtIU",
+     "channel": "𝐇𝐎𝐌𝐀𝐌 & 𝐏𝐎𝐎𝐉𝐀 𝐒𝐄𝐑𝐕𝐈𝐂𝐄",
+     "views": 118400,
+     "hours": 16,
+     "views_per_hour": 7466,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "சொர்க்கவாசல் திறப்பு அன்று வெறும் 20 ரூபாய்க்கு இந்த ரகசியப் பொருளை வாங்கி விடுங்கள்🕉️🔥#yt #trend",
+     "url": "https://youtube.com/shorts/MUj_JVx1sAk",
+     "channel": "Pothunalam",
+     "views": 828387,
+     "hours": 15,
+     "views_per_hour": 53837,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Latest Small Vaikunta Ekadashi Special Rangoli Designs 🙏 | Easy & Simple Muggulu #Shorts",
+     "url": "https://youtube.com/shorts/dm96KwIz82I",
+     "channel": "The curious daily mix",
+     "views": 193853,
+     "hours": 29,
+     "views_per_hour": 6592,
      "level": "hot"
     }
    ]
@@ -72,32 +258,6 @@
      "ratio": 24.1,
      "level": "hot",
      "world": true
-    }
-   ]
-  },
-  {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "archaeology.org",
-     "topic": "archaeology-news",
-     "title": "Residential Cesspit Excavated in Pompeii",
-     "url": "https://archaeology.org/news/2026/12/18/residential-cesspit-excavated-in-pompeii/",
-     "hours": 10,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "archaeology.org",
-     "topic": "archaeology-news",
-     "title": "Archaeologists Revisit Roman Amphitheater in France",
-     "url": "https://archaeology.org/news/2026/12/18/archaeologists-revisit-roman-amphitheater-in-france/",
-     "hours": 11,
-     "level": "rising"
     }
    ]
   },
@@ -168,7 +328,7 @@
      "topic": "christmas-history",
      "title": "Christmas 2026: Festive cakes, bakes and holiday treats in Visakhapatnam",
      "url": "<![CDATA[https://www.thehindu.com/news/cities/Visakhapatnam/christmas-2026-festive-cakes-bakes-and-holiday-treats-in-visakhapatnam/article71825656.ece]]>",
-     "hours": 19,
+     "hours": 20,
      "level": "rising"
     },
     {
@@ -177,7 +337,7 @@
      "topic": "christmas-history",
      "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
      "url": "<![CDATA[https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece]]>",
-     "hours": 5,
+     "hours": -5,
      "level": "rising"
     },
     {
@@ -369,7 +529,7 @@
      "topic": "niche:541 graduands receive degrees during 73rd Graduation Day of A.M. Jain College",
      "title": "541 graduands receive degrees during 73rd Graduation Day of A.M. Jain College",
      "url": "<![CDATA[https://www.thehindu.com/news/national/tamil-nadu/541-graduands-receive-degrees-during-73rd-graduation-day-of-am-jain-college/article71831670.ece]]>",
-     "hours": 4,
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -386,7 +546,26 @@
      "topic": "niche:Ancient Romans may have loved this mysterious plant into extinction",
      "title": "Ancient Romans may have loved this mysterious plant into extinction",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-     "hours": 17,
+     "hours": 18,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:smiths",
+   "name": "smiths",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:smiths",
+     "query": "smiths",
+     "traffic": 200,
+     "news": [
+      "Trump administration claims Jack Smith needs DOJ permission to publish book"
+     ],
      "level": "rising"
     }
    ]
@@ -519,9 +698,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 5155,
-     "median30": 2125,
-     "ratio": 2.4,
+     "yesterday": 4474,
+     "median30": 2107,
+     "ratio": 2.1,
      "level": "rising"
     }
    ]
@@ -544,23 +723,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 748,
-     "median30": 111,
-     "ratio": 6.7,
-     "level": "rising"
     }
    ]
   },
