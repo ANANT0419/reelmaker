@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T02:24:16Z",
+ "at": "2026-12-19T06:16:19Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 43519,
+  "viewCount": 44190,
   "subscriberCount": 138,
-  "videoCount": 63
+  "videoCount": 64
  },
  "channel_days": [
   [
@@ -701,7 +701,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1393,
+   "viewCount": 1394,
    "likeCount": 35,
    "commentCount": 0,
    "sources": {
@@ -900,7 +900,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1088,
+   "viewCount": 1090,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1165,13 +1165,13 @@
    "likeCount": 40,
    "commentCount": 1,
    "sources": {
-    "NO_LINK_OTHER": 1,
+    "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 8,
     "YT_CHANNEL": 5,
-    "YT_SEARCH": 14,
-    "YT_OTHER_PAGE": 22,
+    "YT_SEARCH": 15,
+    "YT_OTHER_PAGE": 21,
     "EXT_URL": 4,
-    "SHORTS": 922
+    "SHORTS": 921
    },
    "analytics": {
     "views": 976,
@@ -1300,9 +1300,9 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 619,
+   "viewCount": 628,
    "likeCount": 19,
-   "commentCount": 0,
+   "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 4,
@@ -1399,7 +1399,7 @@
     "YT_OTHER_PAGE": 23,
     "EXT_URL": 59,
     "NOTIFICATION": 1,
-    "SHORTS": 1597,
+    "SHORTS": 1596,
     "HASHTAGS": 2
    },
    "analytics": {
@@ -1650,7 +1650,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1221,
+   "viewCount": 1222,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1658,7 +1658,7 @@
     "YT_CHANNEL": 4,
     "YT_SEARCH": 41,
     "YT_OTHER_PAGE": 20,
-    "SHORTS": 1150
+    "SHORTS": 1148
    },
    "analytics": {
     "views": 1215,
@@ -1760,7 +1760,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1578,
+   "viewCount": 1601,
    "likeCount": 42,
    "commentCount": 0,
    "sources": {
@@ -1802,7 +1802,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 1022,
+   "viewCount": 1025,
    "likeCount": 30,
    "commentCount": 2,
    "sources": {}
@@ -1816,7 +1816,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 339,
+   "viewCount": 363,
    "likeCount": 14,
    "commentCount": 0,
    "sources": {}
@@ -1830,8 +1830,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 60,
-   "likeCount": 2,
+   "viewCount": 73,
+   "likeCount": 3,
    "commentCount": 0,
    "sources": {}
   },
@@ -1840,13 +1840,14 @@
    "video": "0M_axTznGtE",
    "url": "https://youtube.com/shorts/0M_axTznGtE",
    "title": "This Tomb Is Older Than the Pyramids, and Lights Up Once a Year #Shorts",
-   "published": "2026-12-10T14:43:45Z",
-   "privacy": "private",
-   "publish_at": "2026-12-19T05:00:00Z",
+   "published": "2026-12-19T05:00:15Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 97,
+   "likeCount": 4,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0047",
@@ -1900,12 +1901,12 @@
    "likeCount": 5,
    "commentCount": 0,
    "sources": {
-    "NO_LINK_OTHER": 1,
+    "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 2,
     "YT_CHANNEL": 5,
     "YT_SEARCH": 9,
     "YT_OTHER_PAGE": 3,
-    "SHORTS": 64
+    "SHORTS": 65
    },
    "analytics": {
     "views": 84,
@@ -1943,7 +1944,7 @@
     "YT_SEARCH": 1,
     "YT_OTHER_PAGE": 5,
     "NOTIFICATION": 1,
-    "SHORTS": 37
+    "SHORTS": 36
    },
    "analytics": {
     "views": 48,
@@ -1980,7 +1981,7 @@
     "SUBSCRIBER": 3,
     "YT_CHANNEL": 3,
     "YT_SEARCH": 5,
-    "YT_OTHER_PAGE": 4,
+    "YT_OTHER_PAGE": 3,
     "SHORTS": 177
    },
    "analytics": {
@@ -2014,7 +2015,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 715,
+   "viewCount": 717,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -2023,7 +2024,7 @@
     "YT_CHANNEL": 3,
     "YT_SEARCH": 15,
     "YT_OTHER_PAGE": 5,
-    "SHORTS": 530
+    "SHORTS": 529
    },
    "analytics": {
     "views": 557,
@@ -2056,7 +2057,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 524,
+   "viewCount": 526,
    "likeCount": 13,
    "commentCount": 0,
    "sources": {
@@ -2172,7 +2173,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 209,
+   "viewCount": 221,
    "likeCount": 13,
    "commentCount": 0,
    "sources": {}
@@ -2186,7 +2187,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 138,
+   "viewCount": 148,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
@@ -2200,8 +2201,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT39S",
-   "viewCount": 104,
-   "likeCount": 5,
+   "viewCount": 111,
+   "likeCount": 6,
    "commentCount": 0,
    "sources": {}
   },
