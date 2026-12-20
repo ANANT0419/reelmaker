@@ -1,11 +1,10 @@
 {
- "at": "2026-12-20T12:23:47Z",
+ "at": "2026-12-20T13:27:21Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Bigg Boss (Tamil TV series) season 10",
   "world:Going postal"
  ],
@@ -28,6 +27,15 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": true,
      "level": "planned"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Traffic restrictions likely around Necklace Rotary for Christmas feast on December 21",
+     "url": "https://www.thehindu.com/news/national/telangana/traffic-restrictions-likely-around-necklace-rotary-for-christmas-feast-on-december-21/article71837715.ece",
+     "hours": 0,
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -101,213 +109,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 3335,
-     "median30": 112,
-     "ratio": 29.6,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Thousands of devotees pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-of-devotees-pass-through-vaikunta-dwaram-at-tirumala-on-vaikunta-ekadasi/article71837791.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Devotees throng Srirangam temple on the occasion of ‘Vaikunta Ekadasi’",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/devotees-throng-srirangam-temple-on-the-occasion-of-vaikunta-ekadasi/article71837540.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "‘Vaikunta Ekadasi’ draws huge turnout of devotees at Srirangam temple",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/vaikunta-ekadasi-draws-huge-turnout-of-devotees-at-srirangam-temple/article70452174.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Devotees throng Vizianagaram temples for Uttara Dwara darshan on Mukkoti Ekadasi",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotees-throng-vizianagaram-temples-for-uttara-dwara-darshan-on-mukkoti-ekadasi/article71837530.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🔴LIVE: திருச்சி ஸ்ரீரங்கம் அரங்கநாதர் திருக்கோயில் வைகுண்ட ஏகாதசி பெருவிழா -  சொர்க்கவாசல் திறப்பு.!",
-     "url": "https://youtube.com/shorts/h8bM-YxoNAk",
-     "channel": "JOTHI TV",
-     "views": 1355914,
-     "hours": 17,
-     "views_per_hour": 78047,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి స్పెషల్ తిరుమల లైవ్ దర్శనం | Vaikunta Ekadasi Special Tirumala Live Darshan Telugu",
-     "url": "https://youtube.com/shorts/78EQrUZSChI",
-     "channel": "Telugu Bhakti 24x7",
-     "views": 1095885,
-     "hours": 23,
-     "views_per_hour": 47941,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🔴LIVE : తిరుమలలో తెరుచుకున్న వైకుంఠ ద్వారం | Tirumala Vaikunta Dwara Darshan | Live From Thirumala",
-     "url": "https://youtube.com/shorts/NjfMUAeqRZI",
-     "channel": "SumanTV Spiritual Life",
-     "views": 1125214,
-     "hours": 21,
-     "views_per_hour": 52949,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి రోజు వైకుంఠ ద్వార లైవ్ దర్శనం | Vaikunta Ekadashi | Vaikunta Dwara Live Darshanam",
-     "url": "https://youtube.com/shorts/ZBxc5qs2g1s",
-     "channel": "E Swara",
-     "views": 987824,
-     "hours": 23,
-     "views_per_hour": 42180,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Why No Rice on Vaikunta Ekadasi? 🙏 (Do These 3 Things Before 8:14 PM)",
-     "url": "https://youtube.com/shorts/AEHqdB4eUBo",
-     "channel": "Kaalam Decode",
-     "views": 1669233,
-     "hours": 26,
-     "views_per_hour": 64461,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ஏகாதசி அன்று இதைச் செய்யாதீர்கள்! செய்ய வேண்டியவை என்ன? | Vaikunta Ekadasi",
-     "url": "https://youtube.com/shorts/usWwUPcvY9E",
-     "channel": "Guru | குரு",
-     "views": 500048,
-     "hours": 29,
-     "views_per_hour": 17510,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "LIVE : ವೈಕುಂಠ ಏಕಾದಶಿಯಂದು ತಿರುಮಲ ಶ್ರೀನಿವಾಸನ ದಿವ್ಯ ದರ್ಶನ | Tirumala Live Darshanam | Vaikunta Ekadashi",
-     "url": "https://youtube.com/shorts/7HD9TfEvKqo",
-     "channel": "Kannada Bhakti Tv - ಭಕ್ತಿ ಟಿವಿ",
-     "views": 484450,
-     "hours": 23,
-     "views_per_hour": 21421,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Special rush at Vaikunta Ekadasi #ekadashi #govinda #sunday #shorts #viral #youtubeshorts #ytshorts",
-     "url": "https://youtube.com/shorts/b-cnxmkheHE",
-     "channel": "Weekendvibes_365",
-     "views": 465213,
-     "hours": 33,
-     "views_per_hour": 14091,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🔴LIVE | வைகுண்ட ஏகாதசி சொர்க்கவாசல் திறப்பு | Sri Vaikuntha Ekadashi 2026 | vaikunta ekadasi live",
-     "url": "https://youtube.com/shorts/X3Z17XmcLGo",
-     "channel": "IDHAYAM TV",
-     "views": 365086,
-     "hours": 24,
-     "views_per_hour": 15212,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadashi decoration 2026 in Tirumala #tirumala",
-     "url": "https://youtube.com/shorts/aax6OBY-89k",
-     "channel": "RAMESH VLOGS ( TIRUMALA UPDATES)",
-     "views": 374678,
-     "hours": 30,
-     "views_per_hour": 12623,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Tirupati Vaikunta Ekadasi 2026 | வைகுண்ட ஏகாதசி-திருப்பதியில் 92% நேரம் இலவச தரிசன பக்தர்களுக்கு",
-     "url": "https://youtube.com/shorts/GGdbuRLvujc",
-     "channel": "News18 Tamil Nadu",
-     "views": 278050,
-     "hours": 35,
-     "views_per_hour": 7834,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "20-12-2026 வைகுண்ட ஏகாதசி சொல்ல வேண்டிய 12 போற்றிகள்! ✨ Vaikunta Ekadasi 🕉️homam & pooja service",
-     "url": "https://youtube.com/shorts/NJYPSf6NtIU",
-     "channel": "𝐇𝐎𝐌𝐀𝐌 & 𝐏𝐎𝐎𝐉𝐀 𝐒𝐄𝐑𝐕𝐈𝐂𝐄",
-     "views": 262854,
-     "hours": 46,
-     "views_per_hour": 5732,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி அன்று இந்த தப்பை செஞ்சீங்கனா கடன் மேல் கடன் வரும்| Vaikunta Ekadasi 2026#shorts #yt",
-     "url": "https://youtube.com/shorts/6dywIyvWz2o",
-     "channel": "Murugan Dharisanam",
-     "views": 688229,
-     "hours": 30,
-     "views_per_hour": 22586,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் | Vaikunta Ekadasi 2026#Shorts#Tirupati#viral",
-     "url": "https://youtube.com/shorts/SVItrUC_kNw",
-     "channel": "Today successful sunrise ",
-     "views": 340972,
-     "hours": 34,
-     "views_per_hour": 10114,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Bigg Boss (Tamil TV series) season 10",
    "name": "Bigg Boss (Tamil TV series) season 10",
    "state": "hot",
@@ -359,7 +160,7 @@
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
      "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
-     "hours": 20,
+     "hours": 21,
      "level": "rising"
     }
    ]
@@ -533,6 +334,23 @@
    ]
   },
   {
+   "topic": "niche:Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebra",
+   "name": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebra",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebra",
+     "title": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebrations",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/fort-catholic-girls-school-holds-jubilee-marathon-as-part-of-175th-year-celebrations/article71837813.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:Government faces flak as thousands of Sabarimala pilgrims stranded in traffic gr",
    "name": "Government faces flak as thousands of Sabarimala pilgrims stranded in traffic gr",
    "state": "watch",
@@ -550,18 +368,48 @@
    ]
   },
   {
-   "topic": "niche:Seven-day rituals to conclude Karthika Masa Shiva Deeksha begin at Srisailam tem",
-   "name": "Seven-day rituals to conclude Karthika Masa Shiva Deeksha begin at Srisailam tem",
+   "topic": "niche:Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
+   "name": "Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Seven-day rituals to conclude Karthika Masa Shiva Deeksha begin at Srisailam tem",
-     "title": "Seven-day rituals to conclude Karthika Masa Shiva Deeksha begin at Srisailam temple",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-day-rituals-to-conclude-karthika-masa-shiva-deeksha-begin-at-srisailam-temple/article71837543.ece",
+     "topic": "niche:Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
+     "title": "Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
+     "url": "https://www.thehindu.com/news/national/telangana/uttara-dwara-darshanam-draws-thousands-to-bhadrachalam-temple/article71838108.ece",
      "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:sunderland vs palace",
+   "name": "sunderland vs palace",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:sunderland vs palace",
+     "query": "sunderland vs palace",
+     "traffic": 500,
+     "news": [
+      "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:sunderland vs palace",
+     "query": "sunderland vs palace",
+     "traffic": 200,
+     "news": [
+      "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland"
+     ],
      "level": "rising"
     }
    ]
@@ -706,6 +554,32 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 3335,
+     "median30": 112,
+     "ratio": 29.6,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Thousands of devotees pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-of-devotees-pass-through-vaikunta-dwaram-at-tirumala-on-vaikunta-ekadasi/article71837791.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
@@ -1010,8 +884,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
