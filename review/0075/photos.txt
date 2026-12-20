@@ -1,0 +1,5 @@
+build: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg
+fair: File:Georges Garen embrasement tour Eiffel.jpg
+radio: File:Antenne tour Eiffel 1914.jpg
+top: File:Top of the Eiffel Tower, Paris.jpg
+tower: eiffel tower under blue sky during daytime
