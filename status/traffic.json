@@ -1,58 +1,58 @@
 {
- "at": "2026-12-19T09:38:57Z",
+ "at": "2026-12-20T03:47:46Z",
  "window": {
-  "startDate": "2026-11-21",
-  "endDate": "2026-12-19"
+  "startDate": "2026-11-22",
+  "endDate": "2026-12-20"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 31971,
-   "estimatedMinutesWatched": 4951
+   "views": 34679,
+   "estimatedMinutesWatched": 5312
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 933,
-   "estimatedMinutesWatched": 113
+   "views": 1082,
+   "estimatedMinutesWatched": 124
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 491,
-   "estimatedMinutesWatched": 86
+   "views": 520,
+   "estimatedMinutesWatched": 89
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 188,
-   "estimatedMinutesWatched": 22
+   "views": 205,
+   "estimatedMinutesWatched": 25
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 149,
-   "estimatedMinutesWatched": 17
+   "views": 160,
+   "estimatedMinutesWatched": 18
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "videoOnDemand",
-   "views": 94,
+   "views": 95,
    "estimatedMinutesWatched": 50
   },
   {
    "insightTrafficSourceType": "EXT_URL",
    "creatorContentType": "shorts",
-   "views": 65,
-   "estimatedMinutesWatched": 19
+   "views": 66,
+   "estimatedMinutesWatched": 20
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 24,
-   "estimatedMinutesWatched": 5
+   "views": 27,
+   "estimatedMinutesWatched": 6
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -69,8 +69,8 @@
   {
    "insightTrafficSourceType": "PLAYLIST",
    "creatorContentType": "videoOnDemand",
-   "views": 10,
-   "estimatedMinutesWatched": 3
+   "views": 9,
+   "estimatedMinutesWatched": 2
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
@@ -104,11 +104,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-21",
-   "insightTrafficSourceType": "PLAYLIST",
-   "views": 1
-  },
   {
    "day": "2026-11-22",
    "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -538,15 +533,55 @@
    "day": "2026-12-16",
    "insightTrafficSourceType": "HASHTAGS",
    "views": 2
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 18
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 11
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 149
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 29
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 1
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 3
+  },
+  {
+   "day": "2026-12-17",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 2708
   }
  ],
  "search_terms": [
   {
-   "insightTrafficSourceDetail": "hampi temple",
-   "views": 9
+   "insightTrafficSourceDetail": "national emblem",
+   "views": 12
   },
   {
-   "insightTrafficSourceDetail": "national emblem",
+   "insightTrafficSourceDetail": "hampi temple",
    "views": 9
   },
   {
@@ -554,8 +589,16 @@
    "views": 8
   },
   {
+   "insightTrafficSourceDetail": "tonsure temple",
+   "views": 8
+  },
+  {
    "insightTrafficSourceDetail": "ellora caves",
    "views": 6
+  },
+  {
+   "insightTrafficSourceDetail": "long hair headshave latest new temple",
+   "views": 5
   },
   {
    "insightTrafficSourceDetail": "nishiyama onsen keiunkan",
@@ -563,6 +606,10 @@
   },
   {
    "insightTrafficSourceDetail": "thailand king",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "tonsure",
    "views": 5
   },
   {
@@ -578,6 +625,10 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "national emblem of india",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "raul death gta 6",
    "views": 4
   },
@@ -586,7 +637,19 @@
    "views": 3
   },
   {
+   "insightTrafficSourceDetail": "ashok stambh",
+   "views": 3
+  },
+  {
    "insightTrafficSourceDetail": "egypt pyramids",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "headshave indian women new temple",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "headshave temple",
    "views": 3
   },
   {
@@ -610,35 +673,7 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "ashok stambh",
-   "views": 2
-  },
-  {
    "insightTrafficSourceDetail": "barry guts and blackpowder",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "borobudur temple",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "dhirubhai ambani edit",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "doomsday movie trailer",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "f1 hans zimmer",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "gst updates latest",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "hampi",
    "views": 2
   }
  ]
