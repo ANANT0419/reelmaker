@@ -1,11 +1,37 @@
-photos still to pick for 9911-melt-all-ice: scouting candidates
-/home/runner/work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
+episode: 9911-melt-all-ice.yaml
+  photo howrah: Paras Verma · Unsplash License
+  photo golghar: Sumitsurai · CC BY-SA 4.0
+  photo gateway: Monaal Garg · Unsplash License
+→ reelmaker.narrate episodes/9911-melt-all-ice.yaml
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/home/runner/work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-candidates: /home/runner/work/reelmaker/reelmaker/review/9911/photos
+[0;93m2026-12-20 12:19:45.592206117 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+     hook:  0.12– 5.53s  17 words
+      ice:  5.53–10.95s  14 words
+   mumbai: 10.95–14.17s  9 words
+   bengal: 14.17–17.60s  10 words
+    patna: 17.60–23.39s  14 words
+  golghar: 23.39–26.59s  9 words
+   howrah: 26.59–30.07s  11 words
+  gateway: 30.07–33.20s  10 words
+      dry: 33.20–38.38s  14 words
+ question: 38.38–40.87s  5 words
+total 40.9s, 113 words, 2.76 words/s
+→ reelmaker.score episodes/9911-melt-all-ice.yaml
+mix: /home/runner/work/reelmaker/reelmaker/work/9911/mix.wav
+→ reelmaker.drain episodes/9911-melt-all-ice.yaml
+  (no data from ETOPO_2022_v1_15s - skipped)
+    0.0s / 40.9s
+    5.0s / 40.9s
+   10.0s / 40.9s
+   15.0s / 40.9s
+   20.0s / 40.9s
+   25.0s / 40.9s
+   30.0s / 40.9s
+   35.0s / 40.9s
+   40.0s / 40.9s
+final: /home/runner/work/reelmaker/reelmaker/out/9911-melt-all-ice/final.mp4
+video: /home/runner/work/reelmaker/reelmaker/out/9911-melt-all-ice/upload.mp4
+gateway · a group of boats that are sitting in the water · Unsplash License
+golghar · File:Golghar - Patna (2).jpg · CC BY-SA 4.0
+howrah · The howrah bridge stands beautifully in the dusk · Unsplash License
+review: /home/runner/work/reelmaker/reelmaker/review/9911
