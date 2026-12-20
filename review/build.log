@@ -1,18 +1,26 @@
 episode: 9912-howrah-water-test.yaml
 → reelmaker.narrate episodes/9912-howrah-water-test.yaml
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[0;93m2026-12-20 11:24:43.978704538 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-20 11:41:46.595524964 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
       map:  0.12– 4.78s  15 words
    howrah:  4.78–10.40s  15 words
 total 10.4s, 30 words, 2.88 words/s
 → reelmaker.score episodes/9912-howrah-water-test.yaml
 mix: /home/runner/work/reelmaker/reelmaker/work/9912/mix.wav
 → reelmaker.drain episodes/9912-howrah-water-test.yaml
-  (no data from ETOPO_2022_v1_15s - skipped)
-    0.0s / 10.4s
-    5.0s / 10.4s
-   10.0s / 10.4s
-final: /home/runner/work/reelmaker/reelmaker/out/9912-howrah-water-test/final.mp4
-video: /home/runner/work/reelmaker/reelmaker/out/9912-howrah-water-test/upload.mp4
-howrah · The howrah bridge stands beautifully in the dusk · Unsplash License
-review: /home/runner/work/reelmaker/reelmaker/review/9912
+  (no data from etopo180 - skipped)
+ETOPO1 base relief is required (NOAA ERDDAP unreachable)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/produce.py", line 154, in <module>
+    video = produce(path)
+            ^^^^^^^^^^^^^
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/produce.py", line 121, in produce
+    run("reelmaker.drain" if is_map else "reelmaker.compose", str(ep_path), *([] if is_map else ["--render"]))
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/produce.py", line 27, in run
+    subprocess.run([sys.executable, "-m", *args], cwd=ROOT, check=True)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-m', 'reelmaker.drain', 'episodes/9912-howrah-water-test.yaml']' returned non-zero exit status 1.
+FAILED: 9912-howrah-water-test
