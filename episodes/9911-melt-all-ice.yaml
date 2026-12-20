@@ -1,0 +1,64 @@
+id: "9911"
+slug: melt-all-ice
+status: draft            # owner picked (Dec 20); test builds on render/maps-howrah until the owner says yes
+voice: am_michael
+speed: 1.12
+subject_words: [ANTARCTICA, GREENLAND, MUMBAI, KOLKATA, PATNA, GOLGHAR, HOWRAH, GATEWAY, DELHI, BENGALURU]
+upload_title: "What if all the ice melted? India at +65 m"
+description: "Melt every ice sheet on Earth and the sea rises about 65 m. Here is what that does to India, drawn from NOAA elevation data."
+photos:
+  howrah: "unsplash:KucspYX1Ft0"      # side view across the Hooghly (test 9912)
+photos_wanted:
+  golghar: {q: "Golghar Patna", need: "the Golghar granary in Patna, whole, seen from the ground with its base and surroundings, daylight, high resolution"}
+  gateway: {q: "Gateway of India", need: "the Gateway of India in Mumbai seen from the harbour side with the sea in front of it, whole arch, daylight, high resolution"}
+format: map
+map:
+  box: [-28, 40, 42, 118]
+  closeups:
+    mumbai: [17.5, 21.0, 69.8, 73.8]
+    bengal: [20.5, 27.5, 84.0, 92.5]
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [21.0, 80.0, 2600, 0], level: 1, at: INDIA, head: ["MELT ALL THE ICE", "WHAT HAPPENS TO INDIA?"], head_at: MELT,
+           clip: {url: "https://images-assets.nasa.gov/video/GSFC_20181108_PIG_m13110_Iceberg/GSFC_20181108_PIG_m13110_Iceberg~large.mp4",
+                  start: 0.6, until: MELT, focus_x: 0.3, credit: "NASA · Pine Island Glacier iceberg, Antarctica, 2018"},
+           labels: [[INDIA, 22.5, 78.5], [ARABIAN SEA, 15.0, 66.0], [BAY OF BENGAL, 16.0, 88.0]]}
+    ice: {view: [22.0, 80.5, 3000, 22, 8], level: 8, at: SEVEN, head: ["+65 M", "IF ALL THE ICE MELTED"], head_at: SEVEN,
+          labels: [[INDIA, 22.5, 78.5]]}
+    mumbai: {view: [19.1, 72.9, 260, 36, 14], level: 15, at: FIFTEEN, head: ["+15 M", "MUMBAI GOES UNDER"], head_at: MUMBAI,
+             labels: [[MUMBAI, 19.08, 72.88, u]]}
+    bengal: {view: [22.6, 88.6, 700, 38, 12], level: 20, at: TWENTY, head: ["+20 M", "THE DELTA IS SEA"], head_at: KOLKATA,
+             labels: [[KOLKATA, 22.57, 88.36, u], [SUNDARBANS, 21.9, 89.2]]}
+    patna: {view: [23.6, 86.4, 1300, 46, 10], level: 65, at: SIXTY, head: ["+65 M", "THE SEA AT PATNA"], head_at: PATNA,
+            labels: [[PATNA, 25.59, 85.14, u]], lines: [[[[21.65, 88.1], [25.59, 85.14]], "485 KM", ALMOST]]}
+    golghar: {view: [23.6, 86.4, 1300, 46, 10], level: 65, at: null,
+              drown: {photo: golghar, base: 0.85, top: 0.35, x: 0.5, height_m: 29, water_m: 12, today: "GROUND TODAY", name: "GOLGHAR, PATNA"}}
+    howrah: {view: [22.6, 88.6, 700, 38, 12], level: 65, at: null,
+             drown: {photo: howrah, fit: width, zoom: 1.0, focus_x: 0.5, base_y: 1180, base: 0.79, top: 0.53, x: 0.23, height_m: 82, water_m: 65, name: "HOWRAH BRIDGE, KOLKATA"}}
+    gateway: {view: [19.1, 72.9, 400, 36, 14], level: 65, at: null,
+              drown: {photo: gateway, base: 0.8, top: 0.3, x: 0.5, height_m: 29, water_m: 65, submerge: true, name: "GATEWAY OF INDIA, MUMBAI"}}
+    dry: {view: [20.5, 79.5, 2800, 0], level: 65, at: null, head: ["STILL DRY", "DELHI AND BENGALURU"], head_at: DELHI,
+          labels: [[DELHI, 28.61, 77.21], [BENGALURU, 12.97, 77.59]], pins: [[28.61, 77.21], [12.97, 77.59]]}
+    question: {view: [21.0, 80.0, 3100, 0], level: 65, at: null, head: ["WHERE WOULD", "YOU MOVE?"], head_at: WHERE}
+claims:
+  - {id: c0, status: fact, text: "On 29 Oct 2018 a large iceberg (B-46) broke away from Pine Island Glacier, Antarctica; NASA Operation IceBridge filmed it on 7 Nov 2018.", sources: ["https://images.nasa.gov/details/GSFC_20181108_PIG_m13110_Iceberg"]}
+  - {id: c1, status: fact, text: "If the entire Antarctic Ice Sheet melted, sea level would rise about 58 m; the Greenland Ice Sheet holds about 7.4 m.", sources: ["https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"]}
+  - {id: c2, status: estimate, text: "Mumbai's elevation is about 14 m, so a 15 m rise would put most of the city under water (ignoring defences, land rebound and tides).", sources: ["https://en.wikipedia.org/wiki/Mumbai", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c3, status: estimate, text: "Kolkata is about 9 m above sea level and the Sundarbans delta lies near sea level; a 20 m rise floods both.", sources: ["https://en.wikipedia.org/wiki/Kolkata", "https://en.wikipedia.org/wiki/Sundarbans"]}
+  - {id: c4, status: estimate, text: "Patna is about 53 m above sea level and about 485 km from today's coast; with the sea 65 m higher the Bay of Bengal reaches it up the Ganga plain (NOAA ETOPO1, connected flooding).", sources: ["https://en.wikipedia.org/wiki/Patna", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c5, status: estimate, text: "Golghar is about 29 m tall and stands at Patna's ground level (~53 m), so a 65 m sea would put about 12 m of water around it.", sources: ["https://en.wikipedia.org/wiki/Golghar", "https://en.wikipedia.org/wiki/Patna"]}
+  - {id: c6, status: estimate, text: "Howrah Bridge's towers rise about 82 m above the Hooghly; with the sea 65 m higher only their top ~17 m would stay above water.", sources: ["https://en.wikipedia.org/wiki/Howrah_Bridge"]}
+  - {id: c7, status: estimate, text: "The Gateway of India is 26 m tall and stands on Mumbai's waterfront, a few metres above the sea; a 65 m sea would cover its top by more than 20 m.", sources: ["https://en.wikipedia.org/wiki/Gateway_of_India"]}
+  - {id: c8, status: fact, text: "Delhi is about 200-250 m above sea level; Bengaluru about 900 m (NOAA ETOPO1 ~905 m at the city centre).", sources: ["https://en.wikipedia.org/wiki/Delhi", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c9, status: fact, text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Water in the photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+shots:
+  - {id: hook, say: "This is Antarctica, breaking apart. Now let's melt all of it, and see what's left of India.", claims: [c0, c9]}
+  - {id: ice, say: "Antarctica alone would raise the sea fifty-eight metres. Greenland adds about seven more.", claims: [c1]}
+  - {id: mumbai, say: "At fifteen metres, most of Mumbai is under water.", claims: [c2]}
+  - {id: bengal, say: "At twenty, Kolkata and the whole Sundarbans delta are sea.", claims: [c3]}
+  - {id: patna, say: "At sixty-five, the Bay of Bengal reaches Patna, almost five hundred kilometres inland.", claims: [c4]}
+  - {id: golghar, say: "Patna's Golghar would stand in twelve metres of water.", claims: [c5]}
+  - {id: howrah, say: "In Kolkata, only the tops of Howrah Bridge would stick out.", claims: [c6]}
+  - {id: gateway, say: "And the Gateway of India? More than twenty metres under.", claims: [c7]}
+  - {id: dry, say: "But Delhi, two hundred metres up, stays dry. So does Bengaluru, at nine hundred.", claims: [c8]}
+  - {id: question, say: "So, where would you move?", claims: [c9]}
