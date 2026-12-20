@@ -70,7 +70,7 @@ shots:
     top: {kicker: "WHY?", head: "NO STATUE YET", color: pivot}
     hits: [{at: EXIST, fx: boom}]
     visuals:
-      - {image: torch}
+      - {image: torch, print: true, print_h: 680}
   - id: pub
     say: "The arm was there to drum up interest, and money."
     claims: [c1]
@@ -95,4 +95,4 @@ shots:
     top: {kicker: "IN A PARK", head: "WOULD YOU CLIMB?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: torch}
+      - {image: torch, print: true, print_h: 680}

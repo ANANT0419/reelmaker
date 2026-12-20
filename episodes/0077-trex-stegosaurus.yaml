@@ -38,7 +38,7 @@ checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Stegosauru
 
 shots:
   - id: hook
-    say: "T. rex lived closer to you than to Stegosaurus."
+    say: "T-rex lived closer to you than to Stegosaurus."
     claims: [c3]
     template: photo
     image: trex
@@ -52,20 +52,22 @@ shots:
     template: photo
     image: steg
     top: {kicker: "STEGOSAURUS", head: "~150 MILLION YEARS", color: sacred}
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
     visuals:
       - {image: steg}
       - {at: MILLION, image: rock, top: {kicker: "JURASSIC ROCK", head: "155-145 MILLION", color: sacred}}
   - id: trex
-    say: "T. rex showed up much later, about sixty-eight million years ago, right at the very end."
+    say: "T-rex showed up much later, about sixty-eight million years ago, right at the very end."
     claims: [c2]
     template: photo
     image: trex
     top: {kicker: "TYRANNOSAURUS", head: "~68 MILLION YEARS", color: emph}
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
     visuals:
-      - {image: skull}
+      - {image: skull, print: true, print_h: 680}
       - {at: SIXTY, image: hell, top: {kicker: "CRETACEOUS ROCK", head: "68-66 MILLION", color: emph}}
   - id: gap
-    say: "So more time passed between those two dinosaurs than between T. rex and you."
+    say: "So more time passed between those two dinosaurs than between T-rex and you."
     claims: [c3]
     template: photo
     image: trex

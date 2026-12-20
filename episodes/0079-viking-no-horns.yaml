@@ -44,7 +44,7 @@ shots:
     top: {kicker: "VIKING AGE", head: "NO HORNS", color: subject}
     hits: [{at: HORNS, fx: thud}]
     visuals:
-      - {image: helmet}
+      - {image: helmet, print: true, print_h: 680}
   - id: found
     say: "It was dug up on a Norwegian farm in nineteen forty-three."
     claims: [c1]
@@ -76,6 +76,7 @@ shots:
     template: photo
     image: doepler
     top: {kicker: "WAGNER · 1876", head: "COSTUME HORNS", color: subject}
+    stamp: {kind: contested, x: 0.5, y: 0.9}   # below the caption, off the subject
     visuals:
       - {image: doepler, print: true, print_h: 800, tag: "DOEPLER'S DESIGN, 1876"}
   - id: stuck
@@ -84,8 +85,9 @@ shots:
     template: photo
     image: helmet
     top: {kicker: "THE MYTH", head: "IT STUCK", color: emph}
+    stamp: {kind: contested, x: 0.5, y: 0.9}   # below the caption, off the subject
     visuals:
-      - {image: helmet, tag: "THE REAL ONE: NO HORNS"}
+      - {image: helmet, print: true, print_h: 680, tag: "THE REAL ONE: NO HORNS"}
   - id: question
     say: "What other history myth should I bust? Tell me below."
     claims: [c2]

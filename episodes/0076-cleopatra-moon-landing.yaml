@@ -47,7 +47,7 @@ shots:
     top: {kicker: "TIME SCALE", head: "CLOSER TO US", color: subject}
     hits: [{at: PYRAMIDS, fx: thud}]
     visuals:
-      - {image: bust}
+      - {image: bust, print: true, print_h: 680}
   - id: pyramid
     say: "The Great Pyramid went up around twenty-six hundred BC."
     claims: [c1]
@@ -63,7 +63,7 @@ shots:
     image: coin
     top: {kicker: "CLEOPATRA DIES", head: "30 BC", color: emph}
     visuals:
-      - {image: coin}
+      - {image: coin, print: true, print_h: 680}
   - id: moon
     say: "The Moon landing came about two thousand years after her."
     claims: [c3, c4]
@@ -72,7 +72,7 @@ shots:
     top: {kicker: "APOLLO 11 · 1969", head: "2,000 YEARS LATER", color: subject}
     hits: [{at: MOON, fx: boom}]
     visuals:
-      - {image: moon}
+      - {image: moon, print: true, print_h: 680}
   - id: math
     say: "Twenty-five hundred years one way. Two thousand the other."
     claims: [c4]
@@ -98,4 +98,4 @@ shots:
     top: {kicker: "TIME IS WEIRD", head: "YOUR FACT?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: bust}
+      - {image: bust, print: true, print_h: 680}

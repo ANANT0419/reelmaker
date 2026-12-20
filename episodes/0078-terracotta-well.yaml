@@ -59,7 +59,7 @@ shots:
     image: face
     top: {kicker: "QIN SHI HUANG", head: "210 BC", color: emph}
     visuals:
-      - {image: face}
+      - {image: face, print: true, print_h: 680}
   - id: count
     say: "The pits hold more than eight thousand soldiers, plus horses and chariots."
     claims: [c3]
@@ -93,5 +93,6 @@ shots:
     image: pit
     top: {kicker: "STILL BURIED", head: "DIG IT UP?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
     visuals:
-      - {image: face}
+      - {image: face, print: true, print_h: 680}
