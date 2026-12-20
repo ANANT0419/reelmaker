@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Why February is the shortest month
 id: "0068"
 slug: year-started-march
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): New Year
 special_at: "2026-12-30T05:00:00Z"   # trend chat
 upload_title: "The Year Used to Start in March"   # statement
@@ -24,14 +24,19 @@ photos_wanted:
   spain: {q: "Numantia ruins", need: "the ruins of Numantia, Spain (the Iberian war of the 150s-130s BC)"}
   london: {q: "London 18th century painting Canaletto", need: "an 18th-century painting of London (public domain, e.g. Canaletto)"}
 
-photos: {}
+photos:
+  fasti: 'File:Fasti Antiates Maiores (14786905184).jpg'
+  forum: 'unsplash:NIp6D8-g-FA'
+  janus: 'File:FR Carskie Siolo, Galeria Camerona, 2013.08.10, fot. I. Nowicka (14) corr.jpg'
+  spain: 'File:NUMANCIA 1 - panoramio.jpg'
+  london: 'File:Canaletto - Westminster Bridge, with the Lord Mayor''s Procession on the Thames - Google Art Project.jpg'
 
 claims:
   - {id: c1, status: fact, text: "The early Roman calendar had ten months, beginning in spring with March; the names September to December (7th-10th) are a relic of that order.", sources: ["https://en.wikipedia.org/wiki/Roman_calendar", "https://en.wikipedia.org/wiki/September"]}
   - {id: c2, status: fact, text: "January (Ianuarius) is named after Janus, god of beginnings and transitions; Numa is traditionally credited with adding January and February.", sources: ["https://en.wikipedia.org/wiki/January", "https://en.wikipedia.org/wiki/Janus"]}
   - {id: c3, status: fact, text: "Consuls entered office on 15 March until 153 BC, then on 1 January; the change was made to send a consul to Hispania quickly after disasters in the Lusitanian War.", sources: ["https://en.wikipedia.org/wiki/January"]}
   - {id: c4, status: fact, text: "By the 18th century the English legal year had for centuries begun on 25 March (Lady Day); the Calendar (New Style) Act 1750 made 1 January the start from 1752.", sources: ["https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman calendar, January, Calendar (New Style) Act 1750. The ten-month calendar is attested only in later sources (Wikipedia notes this); said plainly as 'once'.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman calendar, January, Calendar (New Style) Act 1750. The ten-month calendar is attested only in later sources (Wikipedia notes this); said plainly as 'once'. Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
 
 shots:
   - id: hook
@@ -42,7 +47,7 @@ shots:
     top: {kicker: "ANCIENT ROME", head: "MARCH 1", color: subject}
     hits: [{at: JANUARY, fx: thud}]
     visuals:
-      - {image: fasti, print: true, print_h: 800}
+      - {image: fasti, print: true, print_h: 800, tag: "A ROMAN CALENDAR (FASTI ANTIATES)"}
   - id: months
     say: "That's why September, October, November and December mean seven, eight, nine and ten."
     claims: [c1]
@@ -58,7 +63,7 @@ shots:
     image: janus
     top: {kicker: "JANUARY", head: "JANUS", color: sacred}
     visuals:
-      - {image: janus}
+      - {image: janus, print: true, print_h: 680}
   - id: rehook
     say: "And it became New Year because of a war."
     claims: [c3]
@@ -84,13 +89,13 @@ shots:
     image: london
     top: {kicker: "ENGLAND", head: "MARCH 25 → 1752", color: emph}
     visuals:
-      - {image: london, print: true, print_h: 800}
+      - {image: london, print: true, print_h: 800, tag: "CANALETTO, LONDON, 1747"}
   - id: question
     say: "Would you rather start the year in spring? Tell me below."
     claims: [c1]
     template: end_question
-    image: janus
+    image: forum
     top: {kicker: "HAPPY NEW YEAR", head: "SPRING OR JANUARY?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: janus}
+      - {image: forum}

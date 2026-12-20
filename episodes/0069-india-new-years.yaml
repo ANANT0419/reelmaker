@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Why Kerala also has a second New Year in August (1 Chingam)
 id: "0069"
 slug: india-new-years
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): New Year
 special_at: "2026-12-30T10:30:00Z"   # trend chat
 upload_title: "India Celebrates New Year More Than 20 Times"   # statement
@@ -10,7 +10,7 @@ voice: am_michael
 speed: 1.16
 subject_words: [INDIA, NEW, YEAR, VAISAKHI, VISHU, PUTHANDU, BIHU, BOISHAKH, UGADI, GUDI, PADWA, DIWALI, GUJARAT]
 hashtags: ["#NewYear", "#India", "#Festivals", "#Shorts"]
-cover: {text: "*20+* New Year's Days", image: vaisakhi, kicker: "INDIA", color: subject}
+cover: {text: "*20+* New Year's Days", image: kani, kicker: "INDIA", color: subject}
 description: |
   India has more than twenty New Year's Days. Many regions keep their own calendars. In mid-April the solar New Years arrive together: Vaisakhi in Punjab, Vishu in Kerala, Puthandu in Tamil Nadu, Bohag Bihu in Assam and Pohela Boishakh in Bengal. Lunar calendars bring Ugadi (Andhra Pradesh, Telangana, Karnataka) and Gudi Padwa (Maharashtra) in March or April, and Gujarat's New Year falls right after Diwali, in October or November.
   Why so many? Some calendars follow the Sun, others the Moon.
@@ -18,6 +18,7 @@ description: |
   Which New Year do you celebrate?
 
 photos_wanted:
+  kani: {q: "Vishu kani", need: "a Vishu kani tray"}
   vaisakhi: {q: "Vaisakhi celebration Punjab", need: "Vaisakhi celebrations in Punjab (bhangra, crowds or the Golden Temple at Vaisakhi), bright"}
   vishu: {q: "Vishu kani", need: "a Vishu kani arrangement (Kerala): golden konna flowers, fruit, lamp"}
   bihu: {q: "Bohag Bihu dance Assam", need: "Bihu dancers in Assam"}
@@ -26,7 +27,15 @@ photos_wanted:
   ugadi: {q: "Ugadi pachadi", need: "Ugadi festival: ugadi pachadi or a decorated doorway"}
   diwali: {q: "Diwali lamps diyas", need: "rows of Diwali oil lamps (diyas)"}
 
-photos: {}
+photos:
+  vaisakhi: 'File:Kothe-da-mela.jpg'
+  kani: 'File:Vishu Kani foods.jpg'
+  vishu: 'File:Vishu Kani in thiruvananthapuram.jpg'
+  bihu: 'File:Bihu on Wheels - Rhythms of Assam on a Rural Ride.jpg'
+  boishakh: 'unsplash:Bu9-CWTm2LQ'
+  ugadi: 'File:A Happy Ugadi puja tray Telugu Hindu New Year Vaisakhi.jpg'
+  gudi: 'openverse:584e29ab-e213-4755-b7ff-04c7eb3c9640'
+  diwali: 'unsplash:SKkvHiX_p6U'
 
 claims:
   - {id: c1, status: estimate, text: "Wikipedia's list of Indian New Year's days has about 30 regional new years; 'more than twenty' is a safe count.", sources: ["https://en.wikipedia.org/wiki/Indian_New_Year%27s_days"]}
@@ -34,18 +43,18 @@ claims:
   - {id: c3, status: fact, text: "Lunar new years in March/April: Ugadi (Andhra Pradesh, Telangana, Karnataka) and Gudi Padwa (Maharashtra, Goa).", sources: ["https://en.wikipedia.org/wiki/Ugadi", "https://en.wikipedia.org/wiki/Gudi_Padwa"]}
   - {id: c4, status: fact, text: "In Gujarat the new year (Nutan Varsh / Bestu Varas) is celebrated in Kartik, right after Diwali (Oct/Nov).", sources: ["https://en.wikipedia.org/wiki/Indian_New_Year%27s_days", "https://en.wikipedia.org/wiki/Bestu_Varas"]}
   - {id: c5, status: fact, text: "Indian new years follow solar or lunar (lunisolar) calendars.", sources: ["https://en.wikipedia.org/wiki/Indian_New_Year%27s_days"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Indian New Year's days (list table, ~30 rows), Vishu, Puthandu, Ugadi, Gudi Padwa, Vaisakhi, Pohela Boishakh, Bestu Varas. Not said: 'more than any country' (no source).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Indian New Year's days (list table, ~30 rows), Vishu, Puthandu, Ugadi, Gudi Padwa, Vaisakhi, Pohela Boishakh, Bestu Varas. Not said: 'more than any country' (no source). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
 
 shots:
   - id: hook
     say: "India has more than twenty New Year's Days."
     claims: [c1]
     template: photo
-    image: vaisakhi
+    image: kani
     top: {kicker: "INDIA", head: "20+ NEW YEARS", color: subject}
     hits: [{at: TWENTY, fx: thud}]
     visuals:
-      - {image: vaisakhi}
+      - {image: kani}
   - id: april
     say: "In mid-April alone, there's Vaisakhi in Punjab, Vishu in Kerala, Puthandu in Tamil Nadu, Bihu in Assam and Boishakh in Bengal."
     claims: [c2]
@@ -53,7 +62,7 @@ shots:
     image: vishu
     top: {kicker: "MID-APRIL", head: "5 NEW YEARS", color: sacred}
     visuals:
-      - {image: vaisakhi}
+      - {image: vaisakhi, tag: "A VAISAKHI FAIR"}
       - {at: VISHU, image: vishu, top: {kicker: "KERALA", head: "VISHU", color: sacred}}
       - {at: BIHU, image: bihu, top: {kicker: "ASSAM", head: "BIHU", color: sacred}}
       - {at: BOISHAKH, image: boishakh, top: {kicker: "BENGAL", head: "BOISHAKH", color: sacred}}
@@ -64,7 +73,7 @@ shots:
     image: gudi
     top: {kicker: "SPRING", head: "UGADI · GUDI PADWA", color: emph}
     visuals:
-      - {image: ugadi}
+      - {image: ugadi, print: true, print_h: 680}
       - {at: GUDI, image: gudi}
   - id: gujarat
     say: "And Gujarat's New Year comes right after Diwali."
