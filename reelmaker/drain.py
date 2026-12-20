@@ -7,15 +7,18 @@ drops on a live counter; the camera flies between places and tilts to an oblique
 overlays sit on top (counter, headline, labels, drawn lines, sentence captions). Voice and music come from
 the usual narrate.py / score.py (work/<id>/timeline.json, mix.wav).
 
-CPU only: each frame casts one ray per pixel onto the ground plane (pinhole camera), samples elevation and a
-precomputed hillshade, colours land / newly exposed sea floor / water by the current sea level. 4 workers.
-Sample config: PLAN below (Drain the sea around India). Facts and sources live in the episode's claims.
+CPU only: each frame casts one ray per pixel (pinhole camera); flat views hit the ground plane, tilted views
+ray-march the exaggerated heightfield (true 3D). Land is NASA Blue Marble imagery re-lit by a hillshade; newly
+exposed sea floor and water are coloured by the current sea level. Close-up boxes add ETOPO 2022 15" relief,
+360 px/deg imagery and an imagery-derived coastline. Icons: plug + whirlpool, oil rig, walkers. 4 workers.
+Config: the episode's `map:` block (format: map). Facts and sources live in the episode's claims.
 """
 from __future__ import annotations
 
 import argparse
 import json
 import math
+import shutil
 import subprocess
 import sys
 from multiprocessing import Pool
@@ -28,46 +31,99 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1080, 1920
 F = (W / 2) / math.tan(math.radians(20))           # focal length (40 deg horizontal field of view)
-DATA = ROOT / "work" / "data" / "etopo1-india.npz"
-ERDDAP = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.nc?"
-          "altitude%5B(-28):1:(40)%5D%5B(42):1:(118)%5D")
-# Optional sharper layers (research/editing/maps/fetch_data.py): NASA Blue Marble NG imagery for land
-# (base 120 px/deg + 360 px/deg close-up windows) and NOAA ETOPO 2022 15" relief windows for close-ups.
-IMAGERY = {"india": ((-28, 40, 42, 118), 120), "palk": ((8.0, 11.2, 78.2, 81.2), 360),
-           "mumbai": ((17.5, 21.0, 69.8, 73.8), 360)}
-RELIEF22 = ("palk", "mumbai", "ridge", "trench")
+DATA_DIR = ROOT / "work" / "data"
+ETOPO1 = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.nc?"
+          "altitude%5B({s}):1:({n})%5D%5B({w}):1:({e})%5D")
+ETOPO22 = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?"
+           "z%5B({s}):1:({n})%5D%5B({w}):1:({e})%5D")
+GIBS = ("https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1"
+        "&LAYERS=BlueMarble_NextGeneration&SRS=EPSG:4326&BBOX={w},{s},{e},{n}&WIDTH={W}&HEIGHT={H}&FORMAT=image/jpeg")
 
-# ---------- the sample's plan: per shot, the camera view and the sea level ----------
-# view = (lat, lon, width_km, tilt_deg[, relief]); level = target sea level (m) reached on the word `at`.
-# relief = vertical exaggeration of the true-3D terrain (0 = flat map, shaded only).
-PLAN = {
-    "hook": {"view": (13.0, 80.5, 3300, 0), "level": -5, "at": "TIME", "plug": (5.5, 84.5),
-             "labels": [("INDIA", 21.0, 78.5), ("SRI LANKA", 7.6, 80.7), ("ARABIAN SEA", 14.0, 65.5), ("BAY OF BENGAL", 15.0, 88.5)],
-             "head": ("DRAIN THE SEA", "AROUND INDIA")},
-    "palk": {"view": (9.4, 79.6, 360, 38, 14), "level": -35, "at": "DRY", "walkers": "DRY",
-             "labels": [("RAMESWARAM", 9.29, 79.31, "u"), ("SRI LANKA", 8.6, 80.3), ("PALK STRAIT", 10.0, 79.75)],
-             "lines": [([(9.19, 79.42), (9.08, 79.62), (9.08, 79.75), (9.1, 79.88)], "WALK", "DRY")],
-             "head": ("35 M DOWN", "WALK TO SRI LANKA"), "head_at": "WALK"},
-    "mumbai": {"view": (19.2, 71.6, 520, 34, 12), "level": -75, "rig": (19.4, 71.33), "at": "SEVENTYFIVE",
-               "labels": [("MUMBAI", 19.08, 72.88, "r"), ("MUMBAI HIGH", 19.4, 71.33)],
-               "lines": [([(19.08, 72.88), (19.4, 71.33)], "160 KM", "HUNDRED")],
-               "head": ("OIL RIGS", "ON DRY GROUND"), "head_at": "DRY"},
-    "iceage": {"view": (12.5, 79.5, 3000, 0), "level": -125, "at": "TWENTYFIVE",
-               "labels": [("INDIA", 20.0, 78.0), ("SRI LANKA", 7.6, 80.7)],
-               "head": ("21,000 YEARS AGO", "THE LAST ICE AGE"), "head_at": "ICE"},
-    "ridge": {"view": (6.0, 73.2, 1500, 52, 20), "level": -2000, "at": "KILOMETRES",
-              "labels": [("LAKSHADWEEP", 10.6, 72.6), ("MALDIVES", 3.6, 73.4)],
-              "head": ("UNDERWATER", "MOUNTAIN RANGE"), "head_at": "MOUNTAIN"},
-    "ninety": {"view": (0.0, 89.0, 3300, 24, 14), "level": -4000, "at": "KILOMETRES",
-               "lines": [([(10.0, 89.6), (4.0, 89.5), (-2.0, 89.0), (-8.0, 88.5), (-13.5, 88.3)], "NINETYEAST RIDGE", "NINETYEAST")],
-               "head": ("5,000 KM", "NINETYEAST RIDGE"), "head_at": "FIVE"},
-    "trench": {"view": (-9.0, 105.5, 1100, 50, 12), "level": -6500, "at": "SEVEN",
-               "labels": [("JAVA", -7.3, 108.5), ("JAVA TRENCH", -10.6, 106.5)],
-               "head": ("7,290 M", "DEEPEST POINT OF THE INDIAN OCEAN"), "head_at": "SITS"},
-    "question": {"view": (5.0, 84.0, 4200, 0), "level": -6500, "at": None,
-                 "head": ("WHICH WOULD YOU", "WALK TO FIRST?"), "head_at": "WHICH",
-                 "labels": [("SRI LANKA", 7.6, 80.7), ("MALDIVES", 3.6, 73.4), ("JAVA TRENCH", -10.6, 106.5)]},
-}
+# The episode's `map:` block (see docs/19-editing.md, "Map reels"): data box, close-up boxes, counter text and,
+# per shot, view [lat, lon, width_km, tilt_deg, relief], sea level `level` reached on the word `at`, labels,
+# lines, head/head_at and icons (plug, rig, walkers). relief = vertical exaggeration of true-3D terrain (0 = flat).
+CFG = {}
+
+
+def key(box):
+    return "_".join(f"{v:g}" for v in box)
+
+
+def configure(ep):
+    m = ep["map"]
+    CFG["box"] = tuple(m["box"])
+    CFG["closeups"] = {k: tuple(v) for k, v in (m.get("closeups") or {}).items()}
+    CFG["counter"] = m.get("counter", "SEA LEVEL {v} M")
+    shots = {}
+    for sid, sp in m["shots"].items():
+        sp = dict(sp)
+        sp["view"] = tuple(sp["view"])
+        for k in ("plug", "rig"):
+            if sp.get(k):
+                sp[k] = tuple(sp[k])
+        shots[sid] = sp
+    CFG["shots"] = shots
+
+
+def fetch(url, timeout=600):
+    for i in range(4):
+        r = subprocess.run(["curl", "-s", "--fail", "--max-time", str(timeout), url], capture_output=True)
+        if r.returncode == 0 and len(r.stdout) > 1000:
+            return r.stdout
+    return None
+
+
+def ensure_data():
+    """Download what the episode's map needs into work/data/ (cached; public-domain NOAA relief, NASA imagery).
+    Close-up layers are optional: if a server is down the map falls back to the base data."""
+    import io
+    from scipy.io import netcdf_file
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    s, n, w, e = CFG["box"]
+
+    def relief(path, url, var):
+        if path.exists():
+            return True
+        raw = fetch(url.format(s=bs, n=bn, w=bw, e=be))
+        if raw is None:
+            print("  (no data from", url.split("/griddap/")[1].split(".nc")[0], "- skipped)", flush=True)
+            return False
+        nc = path.with_suffix(".nc"); nc.write_bytes(raw)
+        f = netcdf_file(str(nc), "r", mmap=False)
+        np.savez_compressed(path, z=f.variables[var].data.astype(np.int16),
+                            lat=f.variables["latitude"].data, lon=f.variables["longitude"].data)
+        nc.unlink()
+        return True
+
+    def imagery(path, box, ppd, tile):
+        if path.exists():
+            return
+        s_, n_, w_, e_ = box
+        Wt, Ht = int((e_ - w_) * ppd), int((n_ - s_) * ppd)
+        img = np.zeros((Ht, Wt, 3), np.uint8)
+        xs = np.linspace(0, Wt, tile + 1).astype(int); ys = np.linspace(0, Ht, tile + 1).astype(int)
+        for i in range(tile):
+            for j in range(tile):
+                x0, x1, y0, y1 = xs[j], xs[j + 1], ys[i], ys[i + 1]
+                raw = fetch(GIBS.format(w=w_ + x0 / ppd, e=w_ + x1 / ppd, n=n_ - y0 / ppd, s=n_ - y1 / ppd,
+                                        W=x1 - x0, H=y1 - y0), 300)
+                if raw is None:
+                    print("  (imagery unavailable - colour ramps instead)", flush=True)
+                    return
+                img[y0:y1, x0:x1] = np.asarray(Image.open(io.BytesIO(raw)).convert("RGB"))
+        np.save(path, img)   # row 0 = north
+
+    bs, bn, bw, be = s, n, w, e
+    if not relief(DATA_DIR / f"etopo1-{key(CFG['box'])}.npz", ETOPO1, "altitude"):
+        raise SystemExit("ETOPO1 base relief is required (NOAA ERDDAP unreachable)")
+    tile = max(2, int(math.ceil(max(e - w, n - s) * 120 / 1200)))
+    imagery(DATA_DIR / f"bmng-{key(CFG['box'])}.npy", CFG["box"], 120, tile)
+    for name, b in CFG["closeups"].items():
+        bs, bn, bw, be = b
+        relief(DATA_DIR / f"etopo22-{key(b)}.npz", ETOPO22, "z")
+        imagery(DATA_DIR / f"bmng-{key(b)}.npy", b, 360, max(1, int(math.ceil(max(b[3] - b[2], b[1] - b[0]) * 360 / 1200))))
+
+
 FLY = 1.3          # seconds to fly from one view to the next
 
 
@@ -92,15 +148,7 @@ def hillshade(z, lat, cell_m, exag):
 
 
 def load_grid():
-    if not DATA.exists():
-        DATA.parent.mkdir(parents=True, exist_ok=True)
-        nc = DATA.with_suffix(".nc")
-        subprocess.run(["curl", "-s", "--max-time", "600", "-o", str(nc), ERDDAP], check=True)
-        from scipy.io import netcdf_file
-        f = netcdf_file(str(nc), "r", mmap=False)
-        np.savez_compressed(DATA, z=f.variables["altitude"].data.astype(np.int16),
-                            lat=f.variables["latitude"].data, lon=f.variables["longitude"].data)
-    d = np.load(DATA)
+    d = np.load(DATA_DIR / f"etopo1-{key(CFG['box'])}.npz")
     z = d["z"].astype(np.float32)
     lat, lon = d["lat"], d["lon"]
     # hillshade (sun from the north-west), 12x vertical exaggeration
@@ -133,8 +181,9 @@ def load_layers():
     """Imagery and 15" relief windows, if fetched (else the map falls back to colour ramps / ETOPO1)."""
     from scipy.ndimage import gaussian_filter
     img, rel = [], []
-    for name, ((s, n, w, e), ppd) in IMAGERY.items():
-        p = DATA.parent / f"bmng-{name}.npy"
+    boxes = [(CFG["box"], 120)] + [(b, 360) for b in CFG["closeups"].values()]
+    for (s, n, w, e), ppd in boxes:
+        p = DATA_DIR / f"bmng-{key((s, n, w, e))}.npy"
         if p.exists():
             a = np.load(p)                                   # row 0 = north edge
             L = Layer(a, n - 0.5 / ppd, w + 0.5 / ppd, -1.0 / ppd, 1.0 / ppd)
@@ -147,8 +196,8 @@ def load_layers():
                 land = binary_opening(binary_closing(median_filter(land, 3), iterations=2), iterations=1)
                 L.land = land.astype(np.float32)
             img.append(L)
-    for name in RELIEF22:
-        p = DATA.parent / f"etopo22-{name}.npz"
+    for b in CFG["closeups"].values():
+        p = DATA_DIR / f"etopo22-{key(b)}.npz"
         if p.exists():
             d = np.load(p)
             z = d["z"].astype(np.float32)
@@ -446,7 +495,7 @@ def build_track(tl):
     shots = []
     prev_view, prev_level = None, 0.0
     for s in tl["shots"]:
-        p = PLAN[s["id"]]
+        p = CFG["shots"][s["id"]]
         t_at = word_time(s["words"], p.get("at"), s["end"] - 0.3)
         shots.append({**p, "id": s["id"], "s0": s["start"], "s1": s["end"], "words": s["words"],
                       "t_level": t_at, "from_level": prev_level, "from_view": prev_view or p["view"],
@@ -642,7 +691,7 @@ def overlay(img, shots, sh, view, level, t, pages):
     fcap = font("Montserrat-VF.ttf", 58, "Bold")
     # counter (always on)
     lvl = int(round(level))
-    txt = f"SEA LEVEL {'-' if lvl < 0 else ''}{abs(lvl):,} M"
+    txt = CFG["counter"].format(v=f"{'-' if lvl < 0 else '+' if lvl > 0 else ''}{abs(lvl):,}")
     text_c(d, (W / 2, 150), txt, fc, (255, 255, 255), 7)
     # headline: pops on its word
     if sh.get("head") and t >= sh["t_head"]:
@@ -720,6 +769,8 @@ def main():
     ap.add_argument("--still", type=float, nargs="*", help="write PNG stills at these times instead of a video")
     a = ap.parse_args()
     ep = yaml.safe_load(a.episode.read_text())
+    configure(ep)
+    ensure_data()
     work = ROOT / "work" / ep["id"]
     tl = json.loads((work / "timeline.json").read_text())
     shots = build_track(tl)
@@ -753,6 +804,7 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(work / "mix.wav"), "-map", "0:v",
                     "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
                     str(final)], check=True)
+    shutil.copyfile(final, out / "upload.mp4")      # what produce.py posts
     print("final:", final)
 
 

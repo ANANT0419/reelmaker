@@ -156,6 +156,43 @@ channel (paper-cut, unless the owner picks shadow puppet). It enters and leaves 
 lost moments (a temple carved top-down, a storm in 1876, a river changing course), mechanisms (a hanging pillar,
 a musical pillar's resonance) — when no diagram or photo already does the job.
 
+## Map reels (`format: map`, owner said yes to the sample, Dec 20)
+
+One continuous camera over real relief, no cuts: the sea drains (or rises) on a live counter while the camera flies
+between places, tilts into true 3D, and our overlays name what appears. Built by `reelmaker/drain.py`;
+`python -m reelmaker.produce EPISODE.yaml` routes `format: map` episodes there instead of HyperFrames (narration,
+music and captions are unchanged). CPU, about 35 min for 40 s at 60 fps on 4 cores. Render map reels locally or
+on the GitHub runner, not the Mac queue.
+
+Data (public domain, fetched and cached in `work/data/` on first build): NOAA ETOPO1 relief for the whole box,
+NASA Blue Marble imagery for land (GIBS), and inside each close-up box NOAA ETOPO 2022 15" relief and 360 px/deg
+imagery (a coastline mask is taken from that imagery). If a close-up server is down, the build falls back to the base data.
+
+```yaml
+format: map
+map:
+  box: [-28, 40, 42, 118]            # south, north, west, east: everything the camera will see
+  closeups: {palk: [8.0, 11.2, 78.2, 81.2]}   # sharper data where the camera goes close (a few degrees)
+  counter: "SEA LEVEL {v} M"         # {v} = the live level, signed
+  shots:                             # one entry per narrated shot id
+    palk: {view: [9.4, 79.6, 360, 38, 14], level: -35, at: DRY,
+           labels: [[RAMESWARAM, 9.29, 79.31, u], [SRI LANKA, 8.6, 80.3]],
+           lines: [[[[9.19, 79.42], [9.1, 79.88]], WALK, DRY]],
+           head: ["35 M DOWN", "WALK TO SRI LANKA"], head_at: WALK, walkers: DRY}
+```
+
+- `view`: [lat, lon, width of view in km, tilt in degrees (0 = straight down), relief]. relief is the vertical
+  exaggeration of the 3D terrain (0 = flat; 10-20 for tilted close-ups; above ~20 the sea floor looks spiky).
+- `level`: the sea level (m) this shot reaches, on the word `at` (negative drains, positive floods).
+- `labels`: [name, lat, lon, side?]: side `u` = above the point, `r` = to its right.
+- `lines`: [[points], label, word]: drawn on from that word; a 2-point line gets its label under the middle.
+- `head` / `head_at`: the yellow headline and its subline, popping on that word.
+- Icons: `plug: [lat, lon]` (pulled out with a whirlpool, for the hook), `rig: [lat, lon]` (oil rig),
+  `walkers: WORD` (three people walk the first line from that word).
+- Checks before a build: `python -m reelmaker.drain EP.yaml --still 3 10 20` writes PNG stills to `out/`.
+  Keep labels clear of the counter and headline (top 420 px) and the caption (y 1400-1600).
+- Facts as always: every number on screen is a claim with a source; the depths come from the data itself (cite NOAA).
+
 ## Samples to compare
 `render/editing-v2` (test builds: no masters, no previews, nothing on main): **0053 Lepakshi** (with a callout on
 the gap under the pillar) and **0047 Stonehenge** (automatic focus only, no hand-placed marks). Old versions
