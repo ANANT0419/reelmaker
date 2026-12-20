@@ -734,8 +734,36 @@ def load_photo(d):
         ox = int((sw - W) * d.get("focus_x", 0.5)); oy = int((sh_ - H) * d.get("focus_y", 0.5))
         canvas = np.asarray(im.resize((sw, sh_), Image.LANCZOS).crop((ox, oy, ox + W, oy + H))).astype(np.float32)
         floor = H
+    grid(d, canvas, sh_, oy, sw, ox)
     return {"img": canvas, "base": d["base"] * sh_ - oy, "top": d["top"] * sh_ - oy,
             "x": d.get("x", 0.5) * sw - ox, "floor": floor}
+
+
+def grid(d, canvas, sh_, oy, sw, ox):
+    """review/<id>/drown-<photo>.jpg: the bare photo with a grid in photo fractions (x and y, every 0.05) and
+    the current base/top marks, so `base`, `top` and `x` can be read off exactly. Pure review material."""
+    try:
+        im = Image.fromarray(np.clip(canvas, 0, 255).astype(np.uint8)); dr = ImageDraw.Draw(im)
+        f = font("Montserrat-VF.ttf", 22, "Bold")
+        for k in range(0, 21):
+            fy = k / 20; y = fy * sh_ - oy
+            if 0 <= y < H:
+                dr.line([(0, y), (W, y)], fill=(255, 255, 0) if k % 2 == 0 else (255, 255, 255), width=1)
+                dr.text((4, y), f"{fy:.2f}", font=f, fill=(255, 255, 0), stroke_width=2, stroke_fill=(0, 0, 0))
+            fx = k / 20; x = fx * sw - ox
+            if 0 <= x < W:
+                dr.line([(x, 0), (x, H)], fill=(0, 255, 255), width=1)
+                dr.text((x + 2, 40), f"{fx:.2f}", font=f, fill=(0, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
+        for key, col in (("base", (255, 60, 60)), ("top", (60, 255, 60))):
+            y = d[key] * sh_ - oy
+            dr.line([(0, y), (W, y)], fill=col, width=3)
+            dr.text((W - 10, y - 30), f"{key} {d[key]}", font=f, fill=col, anchor="ra", stroke_width=2, stroke_fill=(0, 0, 0))
+        x = d.get("x", 0.5) * sw - ox
+        dr.line([(x, 0), (x, H)], fill=(255, 60, 255), width=3)
+        out = ROOT / "review" / CFG["id"]; out.mkdir(parents=True, exist_ok=True)
+        im.save(out / f"drown-{Path(str(d['photo'])).stem}.jpg", quality=88)
+    except Exception as e:   # never fail a build over review material
+        print("  (grid skipped:", e, ")")
 
 
 def drown_state(sh, t):
