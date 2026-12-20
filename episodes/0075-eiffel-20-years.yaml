@@ -2,7 +2,7 @@
 # follow-up idea (double-down): The 300 artists who signed a protest against the tower in 1887
 id: "0075"
 slug: eiffel-20-years
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "The Eiffel Tower Was Supposed to Come Down After 20 Years"   # statement
 voice: am_michael
 speed: 1.16
@@ -22,13 +22,18 @@ photos_wanted:
   top: {q: "Eiffel Tower top antenna", need: "the top of the Eiffel Tower with its antennas, close"}
   radio: {q: "Eiffel Tower wireless telegraphy station 1910", need: "an old photo of the radio / wireless telegraphy station at the Eiffel Tower (c. 1900-1914)"}
 
-photos: {}
+photos:
+  build: "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg"
+  fair: "File:Georges Garen embrasement tour Eiffel.jpg"
+  tower: "unsplash:FJYS6vuf39k"
+  top: "File:Top of the Eiffel Tower, Paris.jpg"
+  radio: "File:Antenne tour Eiffel 1914.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Eiffel's company designed and built the tower from 1887 to 1889 as the centrepiece of the 1889 Exposition Universelle; it was originally commissioned as a temporary structure.", sources: ["https://en.wikipedia.org/wiki/Eiffel_Tower"]}
   - {id: c2, status: fact, text: "Eiffel was to receive the income from the tower for 20 years; it was slated for dismantling in 1909, when ownership would revert to the City of Paris.", sources: ["https://en.wikipedia.org/wiki/Eiffel_Tower"]}
   - {id: c3, status: fact, text: "It was spared because of its usefulness for science and technology, specifically radio telegraphy; from 1910 the Paris Observatory sent the time to sea daily through the tower within a radius of 5,000 km.", sources: ["https://en.wikipedia.org/wiki/Eiffel_Tower"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Eiffel Tower.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Eiffel Tower. Sheet checked frame by frame 2026-12-20 (research chat): photos match each line, no label over a face or the subject, captions clear.
 
 shots:
   - id: hook
@@ -55,7 +60,7 @@ shots:
     image: tower
     top: {kicker: "THE DEAL", head: "20 YEARS", color: emph}
     visuals:
-      - {image: fair, print: true, print_h: 800}
+      - {image: fair, print: true, print_h: 800, tag: "WORLD'S FAIR, 1889"}
   - id: rehook
     say: "So what saved it? Radio."
     claims: [c3]
@@ -72,7 +77,7 @@ shots:
     image: radio
     top: {kicker: "FROM 1910", head: "TIME SIGNALS", color: subject}
     visuals:
-      - {image: radio, print: true, print_h: 800}
+      - {image: radio, print: true, print_h: 800, tag: "THE RADIO ANTENNA, 1914"}
   - id: question
     say: "Would Paris be the same without it? Tell me below."
     claims: [c2]

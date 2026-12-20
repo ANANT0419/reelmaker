@@ -2,7 +2,7 @@
 # follow-up idea (double-down): The Antikythera wreck's bronze 'Youth' and the 2022 dives
 id: "0073"
 slug: antikythera-computer
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "Divers Found a 2,000-Year-Old Computer in a Shipwreck"   # statement
 voice: am_michael
 speed: 1.16
@@ -20,16 +20,23 @@ photos_wanted:
   island: {q: "Antikythera island", need: "the Greek island of Antikythera from the sea or above"}
   gears: {q: "Antikythera mechanism reconstruction gears", need: "a modern working reconstruction of the Antikythera mechanism showing its gears"}
   museum: {q: "Antikythera mechanism National Archaeological Museum Athens display", need: "the Antikythera mechanism fragments on display in the Athens museum"}
-  divers: {q: "Antikythera wreck sponge divers 1901", need: "an old (1900-01) photo of the sponge divers or the salvage at Antikythera"}
+  lump: {q: "Antikythera mechanism fragment A", need: "fragment A close"}
+  scans: {q: "Antikythera CT scan gears", need: "CT scan figure"}
 
-photos: {}
+photos:
+  fragment: "File:Antikythera-mekanismen.JPG"
+  lump: "File:Antikythera Mechanissem w.jpg"
+  museum: "File:Antikythera Mechanism (NAMA) 2017.jpg"
+  island: "File:Antikythera island seen from ferry from Kissamos.jpg"
+  gears: "File:Antikythera mechanism clockface, 1st-2nd century BC, Greece (model).jpg"
+  scans: "File:41598 2021 84310 Fig4 HTML.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Sponge divers from Symi discovered the Antikythera wreck in 1900 and recovered artefacts in 1900-01; the mechanism was among the wreckage retrieved in 1901; in 1902 a gear was noticed in it.", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism", "https://en.wikipedia.org/wiki/Antikythera_wreck"]}
   - {id: c2, status: estimate, text: "Built in the 2nd century BC (dates proposed range from c. 205 BC to c. 87 BC).", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
   - {id: c3, status: fact, text: "It is the oldest known analogue computer; scans suggest 35 meshing bronze gears, 30 still visible; it followed the Sun and Moon through the zodiac and predicted eclipses.", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
   - {id: c4, status: fact, text: "Machines of similar complexity did not appear again for around 1,500 years (14th-century astronomical clocks).", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Antikythera mechanism, Antikythera wreck.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Antikythera mechanism, Antikythera wreck. Sheet checked frame by frame 2026-12-20 (research chat): photos match each line, no label over a face or the subject, captions clear.
 
 shots:
   - id: hook
@@ -48,17 +55,17 @@ shots:
     image: island
     top: {kicker: "1901", head: "A LUMP OF BRONZE", color: sacred}
     visuals:
-      - {image: divers, print: true, print_h: 800}
+      - {image: lump}
       - {at: ISLAND, image: island, top: {kicker: "OFF THE ISLAND", head: "ANTIKYTHERA", color: sacred}}
   - id: gear
     say: "A year later, someone spotted a gear inside."
     claims: [c1]
     template: photo
-    image: fragment
+    image: lump
     top: {kicker: "1902", head: "A GEAR", color: pivot}
     hits: [{at: GEAR, fx: boom}]
     visuals:
-      - {image: museum}
+      - {image: lump}
   - id: scan
     say: "Scans now show about thirty bronze gears."
     claims: [c3]
@@ -66,7 +73,7 @@ shots:
     image: gears
     top: {kicker: "X-RAY SCANS", head: "30 GEARS", color: emph}
     visuals:
-      - {image: fragment}
+      - {image: scans, print: true, print_h: 800, tag: "CT SCANS (FREETH ET AL., 2021)"}
   - id: what
     say: "Turn a handle, and it showed the Sun, the Moon, and when eclipses would come."
     claims: [c3]
