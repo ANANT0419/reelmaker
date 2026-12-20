@@ -54,6 +54,7 @@ def configure(ep):
     CFG["box"] = tuple(m["box"])
     CFG["closeups"] = {k: tuple(v) for k, v in (m.get("closeups") or {}).items()}
     CFG["counter"] = m.get("counter", "SEA LEVEL {v} M")
+    CFG["id"] = ep["id"]
     shots = {}
     for sid, sp in m["shots"].items():
         sp = dict(sp)
@@ -273,6 +274,12 @@ def init_worker():
     G["img"], G["rel"] = load_layers()
     v, u = np.mgrid[0:H, 0:W].astype(np.float32)
     G["u"], G["v"] = u - W / 2 + 0.5, H / 2 - v - 0.5
+    G["Yg"], G["Xg"] = v, u
+    from scipy.ndimage import gaussian_filter
+    rng = np.random.default_rng(7)
+    nz = gaussian_filter(rng.standard_normal((512, 512)), 5, mode="wrap") + 0.5 * gaussian_filter(rng.standard_normal((512, 512)), 2, mode="wrap")
+    G["noise"] = (nz / np.abs(nz).max()).astype(np.float32)
+    G["photos"] = {sp["drown"]["photo"]: load_photo(sp["drown"]) for sp in CFG["shots"].values() if sp.get("drown")}
 
 
 def sample(lat, lon, want_img=True):
@@ -681,9 +688,108 @@ def icons(im, sh, view, level, t):
                 stamp(im, person(t * 10 + j * 2.1), 54, (x, y - 6), 1.0, ease(f * 6))
 
 
-def overlay(img, shots, sh, view, level, t, pages):
+# ---------- drowned-landmark cutaway (owner, Dec 20: "show how real life would look if it drowned") ----------
+# A shot with `drown:` cuts from the map to a real photo of the place; water rises from today's waterline to
+# the true height (scaled from the structure's known height), drawn in code: reflection, ripples, foam line.
+# Tagged ILLUSTRATIVE; the depth is a sourced claim. Keys: photo (name in `photos:`), at (word, default shot
+# start), base / top (y of today's waterline and of the structure's top, as fractions of the photo height),
+# x (structure x, fraction), height_m, water_m (rise above `base`), focus_x / focus_y (crop centre), name.
+def photo_path(name):
+    p = Path(name)
+    return p if p.exists() else ROOT / "work" / CFG["id"] / "img" / f"{name}.jpg"
+
+
+def load_photo(d):
+    im = Image.open(photo_path(d["photo"])).convert("RGB")
+    w, h = im.size
+    s = max(W / w, H / h)
+    sw, sh_ = int(round(w * s)), int(round(h * s))
+    ox = (sw - W) * d.get("focus_x", 0.5); oy = (sh_ - H) * d.get("focus_y", 0.5)
+    im = im.resize((sw, sh_), Image.LANCZOS).crop((int(ox), int(oy), int(ox) + W, int(oy) + H))
+    tr = lambda fy: fy * sh_ - int(oy)
+    return {"img": np.asarray(im).astype(np.float32), "base": tr(d["base"]), "top": tr(d["top"]),
+            "x": d.get("x", 0.5) * sw - int(ox)}
+
+
+def drown_state(sh, t):
+    d = sh["drown"]
+    t0 = word_time(sh["words"], d.get("at"), sh["s0"])
+    return d, t0
+
+
+def drown_frame(sh, t):
+    d, t0 = drown_state(sh, t)
+    P = G["photos"][d["photo"]]
+    u = t - t0
+    target = P["base"] - d["water_m"] / d["height_m"] * (P["base"] - P["top"])
+    rise = ease((u - 0.4) / 2.6)
+    yw = P["base"] + (target - P["base"]) * rise
+    X = np.arange(W, dtype=np.float32)
+    ywx = yw + 5 * np.sin(X * 0.017 + u * 2.1) + 2.5 * np.sin(X * 0.051 - u * 3.3)
+    img = P["img"].copy()
+    Y = G["Yg"]; Xg = G["Xg"]
+    under = Y > ywx[None, :]
+    if under.any():
+        yy, xx = np.nonzero(under)
+        dd = yy - ywx[xx]                                  # depth below the surface, px (= nearer the camera)
+        N = G["noise"]; n = N.shape[0]
+        sc = 1 + dd / 140.0                                # ripples grow towards the camera (perspective)
+        from scipy.ndimage import map_coordinates
+        fx = xx / (7.0 * sc) + u * 6
+        fy = dd / (1.6 * sc) + u * 22
+        n1 = map_coordinates(N, [fy, fx], order=1, mode="grid-wrap")
+        n2 = map_coordinates(N, [fy + n / 3, fx + n / 2], order=1, mode="grid-wrap")
+        nx = map_coordinates(N, [fy, fx + 1.5], order=1, mode="grid-wrap")
+        amp = 1.5 + dd * 0.028
+        sx = np.clip(xx + amp * n1 * 2.2, 0, W - 1).astype(np.int32)
+        sy = np.clip(2 * ywx[xx] - yy + amp * n2 * 0.8, 0, H - 1).astype(np.int32)
+        refl = P["img"][sy, sx]
+        k = (0.55 * np.exp(-dd / 320.0) + 0.12)[:, None]   # more mirror near the far surface, murkier near camera
+        murk = np.array([40, 70, 76], np.float32) * (1 - np.clip(dd / 1100, 0, 0.4))[:, None]
+        col = refl * k * np.array([0.8, 0.9, 0.95], np.float32) + murk * (1 - k)
+        # light on ripple crests (slope of the noise), stronger where the reflection is bright
+        crest = np.clip(n1 - nx, 0, None)
+        bright = refl.mean(-1) / 255.0
+        col += (np.clip(crest * 14 - 0.35, 0, 1) * (35 + 90 * bright) * np.exp(-dd / 600.0))[:, None]
+        # foam at the waterline
+        foam = np.clip(1 - dd / 6.0, 0, 1)[:, None] * 0.5
+        col = col * (1 - foam) + 235 * foam
+        img[yy, xx] = col
+    return np.clip(img, 0, 255).astype(np.uint8), {"yw": yw, "base": P["base"], "x": P["x"], "rise": rise,
+                                                   "target": target, "d": d, "u": u}
+
+
+def drown_overlay(im, info, level):
+    d = ImageDraw.Draw(im)
+    if info["rise"] > 0.02:
+        # today's waterline (dashed) and a depth arrow to the new surface
+        y0, y1, x = info["base"], info["yw"], min(W - 120, max(120, info["x"] + 230))
+        for x0 in range(30, W - 30, 46):
+            d.line([(x0, y0), (x0 + 24, y0)], fill=(0, 0, 0), width=7)
+            d.line([(x0, y0), (x0 + 24, y0)], fill=(255, 255, 255), width=3)
+        text_c(d, (40, y0 + 34), "TODAY", font("Montserrat-VF.ttf", 30, "ExtraBold"), (255, 255, 255), 5, "lm")
+        if y0 - y1 > 60:
+            d.line([(x, y0 - 6), (x, y1 + 14)], fill=(0, 0, 0), width=14)
+            d.line([(x, y0 - 6), (x, y1 + 14)], fill=(255, 210, 63), width=8)
+            d.polygon([(x - 20, y1 + 30), (x + 20, y1 + 30), (x, y1 + 2)], fill=(255, 210, 63), outline=(0, 0, 0))
+            m = int(round(info["d"]["water_m"] * info["rise"]))
+            text_c(d, (x + 30, (y0 + y1) / 2), f"+{m} M", font("BebasNeue-Regular.ttf", 84), (255, 210, 63), 7, "lm")
+    if info["d"].get("name"):
+        text_c(d, (W / 2, 440), info["d"]["name"], font("Montserrat-VF.ttf", 40, "ExtraBold"), (255, 255, 255), 6)
+    # tag: the water is drawn, the photo is real
+    f = font("Montserrat-VF.ttf", 26, "ExtraBold")
+    tag = "ILLUSTRATIVE · WATER DRAWN TO SCALE"
+    tw = d.textlength(tag, font=f)
+    d.rounded_rectangle([W / 2 - tw / 2 - 18, 1290, W / 2 + tw / 2 + 18, 1336], 10, fill=(0, 0, 0))
+    d.text((W / 2, 1313), tag, font=f, fill=(255, 255, 255), anchor="mm")
+
+
+def overlay(img, shots, sh, view, level, t, pages, cut=None):
     im = Image.fromarray(img)
-    icons(im, sh, view, level, t)
+    if cut:
+        drown_overlay(im, cut, level)
+    else:
+        icons(im, sh, view, level, t)
     d = ImageDraw.Draw(im)
     fc = font("BebasNeue-Regular.ttf", 96)
     fk = font("Montserrat-VF.ttf", 34, "ExtraBold")
@@ -694,14 +800,14 @@ def overlay(img, shots, sh, view, level, t, pages):
     txt = CFG["counter"].format(v=f"{'-' if lvl < 0 else '+' if lvl > 0 else ''}{abs(lvl):,}")
     text_c(d, (W / 2, 150), txt, fc, (255, 255, 255), 7)
     # headline: pops on its word
-    if sh.get("head") and t >= sh["t_head"]:
+    if sh.get("head") and t >= sh["t_head"] and not cut:
         k = ease((t - sh["t_head"]) / 0.35)
         big = font("BebasNeue-Regular.ttf", int(118 * (0.7 + 0.3 * k)) if len(sh["head"][0]) < 18 else int(92 * (0.7 + 0.3 * k)))
         text_c(d, (W / 2, 268), sh["head"][0], big, (255, 210, 63), 8)
         small = font("Montserrat-VF.ttf", 40 if len(sh["head"][1]) < 24 else 32, "ExtraBold")
         text_c(d, (W / 2, 352), sh["head"][1], small, (255, 255, 255), 5)
     # labels (fade in at shot start + fly), pins, lines (draw on)
-    la = ease((t - sh["s0"] - FLY * 0.8) / 0.4)
+    la = 0 if cut else ease((t - sh["s0"] - FLY * 0.8) / 0.4)
     if la > 0:
         for name, lat, lon, *side in sh.get("labels", []):
             p = to_screen(view, lat, lon, ground_h(view, level, lat, lon))
@@ -713,7 +819,7 @@ def overlay(img, shots, sh, view, level, t, pages):
             if p:
                 r = 16
                 d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=(255, 59, 141), outline=(255, 255, 255), width=5)
-    for pts, label, at_w in sh.get("lines", []):
+    for pts, label, at_w in ([] if cut else sh.get("lines", [])):
         ta = word_time(sh["words"], at_w, sh["s0"] + FLY + 0.2) - 0.1
         k = ease((t - ta) / 0.9)
         if k <= 0:
@@ -758,6 +864,14 @@ def frame(args):
     i, fps, shots, pages = args
     t = i / fps
     sh, view, level = state_at(shots, t)
+    if sh.get("drown"):
+        d, t0 = drown_state(sh, t)
+        if t >= t0:
+            img, info = drown_frame(sh, t)
+            k = ease((t - t0) / 0.3)                       # quick dissolve from the map
+            if k < 1:
+                img = (render_map(view, level) * (1 - k) + img * k).astype(np.uint8)
+            return overlay(img, shots, sh, view, level, t, pages, cut=info).tobytes()
     return overlay(render_map(view, level), shots, sh, view, level, t, pages).tobytes()
 
 
