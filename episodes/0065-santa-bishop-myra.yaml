@@ -26,7 +26,16 @@ photos_wanted:
   bari: {q: "Basilica di San Nicola Bari", need: "the Basilica of San Nicola in Bari, Italy, front"}
   santa: {q: "Thomas Nast Santa Claus", need: "an early American Santa Claus drawing, public domain (Thomas Nast, 1860s-1880s)"}
 
-photos: {}
+photos:
+  icon: "File:St. Nicholas icon Gregoriou monastery.jpg"
+  icon2: "File:Saint Nicholas icon, Lebanon (14th Century).jpg"
+  church: "File:St. Nicholas Church, Demre 5406.jpg"
+  church2: "File:St. Nicholas Church, Demre 5421.jpg"
+  myra: "File:The rock tombs of ancient Myra, carved into the cliffs of Demre, Turkey.jpg"
+  gold: "File:Bicci di Lorenzo - Scene from the Legend of St. Nicholas - 2010.41 - Indianapolis Museum of Art.jpg"
+  bari: 'File:"Die Basilika San Nicola ist auch heute noch ein bedeutendes Pilgerziel" 01.jpg'
+  tomb: 'File:"Die Basilika San Nicola ist auch heute noch ein bedeutendes Pilgerziel" 39.jpg'
+  santa: "File:Merry Old Santa Claus by Thomas Nast.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Saint Nicholas of Myra was an early Christian bishop of Myra in Lycia (modern Demre, Antalya, Turkey); his legendary secret gift-giving gave rise to the folklore of Santa Claus through Sinterklaas.", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas", "https://en.wikipedia.org/wiki/Santa_Claus"]}
@@ -71,7 +80,7 @@ shots:
     top: {kicker: "1087", head: "STOLEN BONES", color: pivot}
     hits: [{at: STOLEN, fx: boom}]
     visuals:
-      - {image: church}
+      - {image: church2, tag: "ST NICHOLAS CHURCH, DEMRE"}
   - id: bari
     say: "Merchants from Bari took them to Italy, where they still lie."
     claims: [c4]
@@ -80,6 +89,7 @@ shots:
     top: {kicker: "BARI · ITALY", head: "STILL THERE", color: emph}
     visuals:
       - {image: bari}
+      - {at: LIE, image: tomb, tag: "HIS TOMB, BARI"}
   - id: ny
     say: "Dutch settlers carried Sinterklaas to New York, and the name became Santa Claus."
     claims: [c5]
@@ -96,4 +106,4 @@ shots:
     top: {kicker: "MERRY CHRISTMAS", head: "DID YOU KNOW?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: icon, print: true, print_h: 800}
+      - {image: icon2, print: true, print_h: 800}

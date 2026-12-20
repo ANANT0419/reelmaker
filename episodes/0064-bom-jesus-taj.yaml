@@ -25,7 +25,14 @@ photos_wanted:
   casket: {q: "Tomb of St Francis Xavier Bom Jesus silver casket", need: "the silver casket / tomb of St Francis Xavier in the Basilica of Bom Jesus"}
   oldgoa: {q: "Old Goa churches", need: "Old Goa's churches from a distance or above, showing more than one church"}
 
-photos: {}
+photos:
+  front: "File:Facade of the Basilica of Bom Jesus (Goa) (1).jpg"
+  side: "File:Side Elevation of Basilica of Bom Jesus.jpg"
+  taj: "File:El Taj Mahal-Agra India0023.JPG"
+  inside: "File:Details on the altar of the Basilica of Bom Jesus.JPG"
+  casket: "File:Casket of Saint Francis Xavier.jpg"
+  casket2: "File:Mortal Remains of St. Francis Xavier.jpg"
+  oldgoa: "File:Churches in Old Goa in 2024 26.jpg"   # Se Cathedral, Old Goa (same UNESCO site)
 
 claims:
   - {id: c1, status: fact, text: "The Basilica of Bom Jesus, Old Goa: construction began 1594; consecrated May 1605 by Archbishop Aleixo de Menezes.", sources: ["https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"]}
@@ -53,7 +60,7 @@ shots:
     image: front
     top: {kicker: "BASILICA OF BOM JESUS", head: "1605", color: sacred}
     visuals:
-      - {image: inside}
+      - {image: side}
   - id: taj
     say: "Work on the Taj Mahal didn't even start until sixteen thirty-two."
     claims: [c2]
@@ -78,7 +85,7 @@ shots:
     image: casket
     top: {kicker: "FRANCIS XAVIER", head: "A SILVER CASKET", color: sacred}
     visuals:
-      - {image: casket}
+      - {image: casket2}
       - {at: BROUGHT, image: inside, top: {kicker: "ABOUT ONCE", head: "EVERY 10 YEARS", color: emph}}
   - id: unesco
     say: "Since nineteen eighty-six, it's part of a UNESCO World Heritage Site."
@@ -87,7 +94,7 @@ shots:
     image: oldgoa
     top: {kicker: "UNESCO · 1986", head: "WORLD HERITAGE", color: emph}
     visuals:
-      - {image: oldgoa}
+      - {image: oldgoa, tag: "SE CATHEDRAL, OLD GOA"}
   - id: question
     say: "Have you been inside? Tell me below."
     claims: [c1]

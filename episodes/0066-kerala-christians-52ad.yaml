@@ -21,11 +21,17 @@ photos_wanted:
   plates: {q: "Quilon Syrian copper plates", need: "the Kollam (Quilon) Syrian copper plates of 849 AD (the plates themselves, close)"}
   church: {q: "Kodungallur Mar Thoma Church", need: "the Mar Thoma church at Kodungallur (Azhikode), Kerala, where tradition says Thomas landed"}
   palayur: {q: "Palayur Church", need: "the Palayur church, Thrissur, Kerala (one of the seven churches of the tradition)"}
-  coast: {q: "Kodungallur Periyar river mouth", need: "the Kerala coast or river mouth near Kodungallur / Muziris (Pattanam)"}
   thomas: {q: "Saint Thomas apostle painting", need: "an old painting of Thomas the Apostle (public domain)"}
   witness: {q: "Tharisapalli plates signatures Kufic Pahlavi Hebrew", need: "the copper plate page with the witness signatures in Arabic, Pahlavi and Hebrew scripts"}
 
-photos: {}
+photos:
+  plates: "File:Quilon Syrian copper plates (849 CE) plates 1 and 4.jpg"
+  replica: "File:Quilon Syrian copper plates replica, Kerala Jews Historical Museum at Paravur Jewish Synagogue, Kodungallur.jpg"
+  witness: "File:Quilon Syrian copper plates (849 AD) PLATE 6.jpg"   # W. Morley's 1843 drawing of the witness plate
+  church: "File:Mar Thoma Church, Kodungalloor.jpg"
+  churchin: "File:Mar Thoma Syro-Malabar Church at Azhikode in Kodungallur 15.jpg"
+  thomas: "File:Saint Thomas MET DP168803.jpg"
+  palayur: "File:Palayoor St. Thomas Syro-Malabar Church.jpg"
 
 claims:
   - {id: c1, status: tradition, text: "According to tradition, Thomas the Apostle came to Muziris on the Kerala coast (present-day Pattanam, near Kodungallur) in 52 AD and founded seven churches.", sources: ["https://en.wikipedia.org/wiki/Saint_Thomas_Christians", "https://en.wikipedia.org/wiki/Muziris"]}
@@ -52,8 +58,8 @@ shots:
     top: {kicker: "THE TRADITION", head: "SAINT THOMAS", color: sacred}
     visuals:
       - {image: thomas, print: true, print_h: 800}
-      - {at: MUZIRIS, image: coast, top: {kicker: "MUZIRIS", head: "AN OLD PORT", color: sacred}}
-      - {at: SEVEN, image: palayur, top: {kicker: "TRADITION", head: "7 CHURCHES", color: sacred}}
+      - {at: MUZIRIS, image: churchin, top: {kicker: "MUZIRIS · KODUNGALLUR", head: "AN OLD PORT", color: sacred}}
+      - {at: SEVEN, image: palayur, tag: "PALAYUR CHURCH, ONE OF THE SEVEN", top: {kicker: "TRADITION", head: "7 CHURCHES", color: sacred}}
   - id: rehook
     say: "But the hardest proof is written on copper."
     claims: [c3]
@@ -62,7 +68,7 @@ shots:
     top: {kicker: "THE PROOF", head: "ON COPPER", color: pivot}
     hits: [{at: COPPER, fx: boom}]
     visuals:
-      - {image: plates}
+      - {image: replica, tag: "A REPLICA, KODUNGALLUR"}
   - id: plates
     say: "In eight forty-nine, a local chief gave rights to a church at Kollam, on copper plates."
     claims: [c3]
@@ -78,7 +84,7 @@ shots:
     image: witness
     top: {kicker: "SIGNED IN", head: "3 SCRIPTS", color: subject}
     visuals:
-      - {image: witness, top: {kicker: "ARABIC · PERSIAN", head: "HEBREW", color: subject}}
+      - {image: witness, print: true, print_h: 800, tag: "THE WITNESS PLATE (DRAWING, 1843)", top: {kicker: "ARABIC · PERSIAN", head: "HEBREW", color: subject}}
   - id: question
     say: "Did you know Christianity reached India this early? Tell me below."
     claims: [c1]

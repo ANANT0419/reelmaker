@@ -25,7 +25,13 @@ photos_wanted:
   grotto: {q: "Grotto of the Nativity silver star", need: "the silver star in the Grotto of the Nativity under the church"}
   magi: {q: "Magi mosaic Persian dress Byzantine", need: "an early mosaic of the Three Magi in Persian dress, e.g. Sant'Apollinare Nuovo, Ravenna (ILLUSTRATIVE: not the lost Bethlehem one)"}
 
-photos: {}
+photos:
+  door: "File:Bethlehem-04-Church of the Nativity.jpg"
+  facade: "File:Church of the Nativity in Bethlehem.jpg"
+  nave: "File:Nave in the Church of the Nativity.jpg"
+  aisle: "File:Aisle in the Church of the Nativity.jpg"
+  grotto: "File:Bethlehem BW 2010-09-21 14-27-28.JPG"
+  magi: "File:Magi (1).jpg"   # Sant'Apollinare Nuovo, Ravenna, c. 565 (stand-in: the Bethlehem mosaic is lost)
 
 claims:
   - {id: c1, status: fact, text: "The basilica is entered through a very low door called the Door of Humility; in the Ottoman period the main entrance was walled up into this small door, to prevent people entering with horses and cattle; visitors must bend down to go through.", sources: ["https://en.wikipedia.org/wiki/Church_of_the_Nativity"]}
@@ -60,7 +66,7 @@ shots:
     image: grotto
     top: {kicker: "CHURCH OF THE NATIVITY", head: "BETHLEHEM", color: sacred}
     visuals:
-      - {image: nave}
+      - {image: aisle}
       - {at: CAVE, image: grotto, top: {kicker: "THE GROTTO", head: "BELOW THE CHURCH", color: sacred}}
   - id: age
     say: "The church you walk into is about fifteen hundred years old."
@@ -80,7 +86,7 @@ shots:
     hits: [{at: SPARED, fx: boom}]
     visuals:
       - {image: facade}
-      - {at: LEGEND, image: magi, print: true, print_h: 800, tag: "ILLUSTRATIVE · MAGI MOSAIC, RAVENNA"}
+      - {at: LEGEND, image: magi, print: true, print_h: 800, tag: "ILLUSTRATIVE · MAGI MOSAIC, RAVENNA, c. 565"}
   - id: question
     say: "Would you bow to get in? Tell me below."
     claims: [c1]
