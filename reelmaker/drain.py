@@ -36,7 +36,7 @@ ETOPO1 = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.nc?"
           "altitude%5B({s}):1:({n})%5D%5B({w}):1:({e})%5D")
 ETOPO22 = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?"
            "z%5B({s}):1:({n})%5D%5B({w}):1:({e})%5D")
-MIRRORS = ("coastwatch.pfeg.noaa.gov", "upwell.pfeg.noaa.gov")
+MIRRORS = ("coastwatch.pfeg.noaa.gov", "erddap.marine.ie", "upwell.pfeg.noaa.gov")   # same ETOPO1 data
 GIBS = ("https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1"
         "&LAYERS=BlueMarble_NextGeneration&SRS=EPSG:4326&BBOX={w},{s},{e},{n}&WIDTH={W}&HEIGHT={H}&FORMAT=image/jpeg")
 
