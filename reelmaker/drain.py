@@ -31,34 +31,40 @@ F = (W / 2) / math.tan(math.radians(20))           # focal length (40 deg horizo
 DATA = ROOT / "work" / "data" / "etopo1-india.npz"
 ERDDAP = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.nc?"
           "altitude%5B(-28):1:(40)%5D%5B(42):1:(118)%5D")
+# Optional sharper layers (research/editing/maps/fetch_data.py): NASA Blue Marble NG imagery for land
+# (base 120 px/deg + 360 px/deg close-up windows) and NOAA ETOPO 2022 15" relief windows for close-ups.
+IMAGERY = {"india": ((-28, 40, 42, 118), 120), "palk": ((8.0, 11.2, 78.2, 81.2), 360),
+           "mumbai": ((17.5, 21.0, 69.8, 73.8), 360)}
+RELIEF22 = ("palk", "mumbai", "ridge", "trench")
 
 # ---------- the sample's plan: per shot, the camera view and the sea level ----------
-# view = (lat, lon, width_km, tilt_deg); level = target sea level (m) reached on the word `at`.
+# view = (lat, lon, width_km, tilt_deg[, relief]); level = target sea level (m) reached on the word `at`.
+# relief = vertical exaggeration of the true-3D terrain (0 = flat map, shaded only).
 PLAN = {
-    "hook": {"view": (15.5, 80.5, 3300, 0), "level": -5, "at": "TIME",
+    "hook": {"view": (13.0, 80.5, 3300, 0), "level": -5, "at": "TIME", "plug": (5.5, 84.5),
              "labels": [("INDIA", 21.0, 78.5), ("SRI LANKA", 7.6, 80.7), ("ARABIAN SEA", 14.0, 65.5), ("BAY OF BENGAL", 15.0, 88.5)],
              "head": ("DRAIN THE SEA", "AROUND INDIA")},
-    "palk": {"view": (9.4, 79.6, 360, 38), "level": -35, "at": "DRY",
-             "labels": [("RAMESWARAM", 9.29, 79.31), ("SRI LANKA", 8.6, 80.3), ("PALK STRAIT", 10.0, 79.75)],
-             "lines": [([(9.19, 79.42), (9.08, 79.62), (9.08, 79.75), (9.1, 79.88)], "WALK", "WALK")],
+    "palk": {"view": (9.4, 79.6, 360, 38, 14), "level": -35, "at": "DRY", "walkers": "DRY",
+             "labels": [("RAMESWARAM", 9.29, 79.31, "u"), ("SRI LANKA", 8.6, 80.3), ("PALK STRAIT", 10.0, 79.75)],
+             "lines": [([(9.19, 79.42), (9.08, 79.62), (9.08, 79.75), (9.1, 79.88)], "WALK", "DRY")],
              "head": ("35 M DOWN", "WALK TO SRI LANKA"), "head_at": "WALK"},
-    "mumbai": {"view": (19.2, 71.6, 520, 34), "level": -75, "at": "SEVENTYFIVE",
-               "labels": [("MUMBAI", 19.08, 72.88), ("MUMBAI HIGH", 19.4, 71.33)],
+    "mumbai": {"view": (19.2, 71.6, 520, 34, 12), "level": -75, "rig": (19.4, 71.33), "at": "SEVENTYFIVE",
+               "labels": [("MUMBAI", 19.08, 72.88, "r"), ("MUMBAI HIGH", 19.4, 71.33)],
                "lines": [([(19.08, 72.88), (19.4, 71.33)], "160 KM", "HUNDRED")],
-               "pins": [(19.4, 71.33)], "head": ("OIL RIGS", "ON DRY GROUND"), "head_at": "DRY"},
+               "head": ("OIL RIGS", "ON DRY GROUND"), "head_at": "DRY"},
     "iceage": {"view": (12.5, 79.5, 3000, 0), "level": -125, "at": "TWENTYFIVE",
                "labels": [("INDIA", 20.0, 78.0), ("SRI LANKA", 7.6, 80.7)],
                "head": ("21,000 YEARS AGO", "THE LAST ICE AGE"), "head_at": "ICE"},
-    "ridge": {"view": (6.0, 73.2, 1500, 52), "level": -2000, "at": "KILOMETRES",
+    "ridge": {"view": (6.0, 73.2, 1500, 52, 20), "level": -2000, "at": "KILOMETRES",
               "labels": [("LAKSHADWEEP", 10.6, 72.6), ("MALDIVES", 3.6, 73.4)],
               "head": ("UNDERWATER", "MOUNTAIN RANGE"), "head_at": "MOUNTAIN"},
-    "ninety": {"view": (0.0, 89.0, 3300, 24), "level": -4000, "at": "KILOMETRES",
+    "ninety": {"view": (0.0, 89.0, 3300, 24, 14), "level": -4000, "at": "KILOMETRES",
                "lines": [([(10.0, 89.6), (4.0, 89.5), (-2.0, 89.0), (-8.0, 88.5), (-13.5, 88.3)], "NINETYEAST RIDGE", "NINETYEAST")],
                "head": ("5,000 KM", "NINETYEAST RIDGE"), "head_at": "FIVE"},
-    "trench": {"view": (-9.0, 105.5, 1100, 50), "level": -6500, "at": "SEVEN",
+    "trench": {"view": (-9.0, 105.5, 1100, 50, 12), "level": -6500, "at": "SEVEN",
                "labels": [("JAVA", -7.3, 108.5), ("JAVA TRENCH", -10.6, 106.5)],
                "head": ("7,290 M", "DEEPEST POINT OF THE INDIAN OCEAN"), "head_at": "SITS"},
-    "question": {"view": (8.0, 84.0, 4600, 0), "level": -6500, "at": None,
+    "question": {"view": (5.0, 84.0, 4200, 0), "level": -6500, "at": None,
                  "head": ("WHICH WOULD YOU", "WALK TO FIRST?"), "head_at": "WHICH",
                  "labels": [("SRI LANKA", 7.6, 80.7), ("MALDIVES", 3.6, 73.4), ("JAVA TRENCH", -10.6, 106.5)]},
 }
@@ -71,6 +77,20 @@ def norm(w):
 
 
 # ---------- data ----------
+def hillshade(z, lat, cell_m, exag):
+    dy = cell_m
+    dx = cell_m * np.cos(np.radians(lat))[:, None]
+    gy, gx = np.gradient(z * exag)
+    gx = gx / dx; gy = gy / dy
+    if lat[1] < lat[0]:
+        gy = -gy
+    az, alt = math.radians(315), math.radians(40)
+    slope = np.arctan(np.hypot(gx, gy))
+    aspect = np.arctan2(-gx, gy)
+    shade = np.sin(alt) * np.cos(slope) + np.cos(alt) * np.sin(slope) * np.cos(az - aspect)
+    return np.clip(shade, 0, 1).astype(np.float32)
+
+
 def load_grid():
     if not DATA.exists():
         DATA.parent.mkdir(parents=True, exist_ok=True)
@@ -84,20 +104,63 @@ def load_grid():
     z = d["z"].astype(np.float32)
     lat, lon = d["lat"], d["lon"]
     # hillshade (sun from the north-west), 12x vertical exaggeration
-    dy = 1852.0
-    dx = 1852.0 * np.cos(np.radians(lat))[:, None]
-    gy, gx = np.gradient(z * 12.0)
-    gx = gx / dx; gy = gy / dy
-    az, alt = math.radians(315), math.radians(40)
-    slope = np.arctan(np.hypot(gx, gy))
-    aspect = np.arctan2(-gx, gy)
-    shade = np.sin(alt) * np.cos(slope) + np.cos(alt) * np.sin(slope) * np.cos(az - aspect)
-    return z, np.clip(shade, 0, 1).astype(np.float32), float(lat[0]), float(lon[0]), float(lat[1] - lat[0]), float(lon[1] - lon[0])
+    return z, hillshade(z, lat, 1852.0, 12.0), float(lat[0]), float(lon[0]), float(lat[1] - lat[0]), float(lon[1] - lon[0])
+
+
+class Layer:
+    """A lat/lon raster window: elevation (+ hillshade) or imagery."""
+
+    def __init__(self, arr, lat0, lon0, dlat, dlon, shade=None):
+        self.a, self.shade, self.land = arr, shade, None
+        self.lat0, self.lon0, self.dlat, self.dlon = lat0, lon0, dlat, dlon
+        n, m = arr.shape[:2]
+        la = [lat0, lat0 + dlat * (n - 1)]; lo = [lon0, lon0 + dlon * (m - 1)]
+        self.box = (min(la), max(la), min(lo), max(lo))
+
+    def overlaps(self, lat, lon):
+        s, n, w, e = self.box
+        return lat.max() > s and lat.min() < n and lon.max() > w and lon.min() < e
+
+    def inside(self, lat, lon, pad=0.0):
+        s, n, w, e = self.box
+        return (lat > s + pad) & (lat < n - pad) & (lon > w + pad) & (lon < e - pad)
+
+    def rc(self, lat, lon):
+        return (lat - self.lat0) / self.dlat, (lon - self.lon0) / self.dlon
+
+
+def load_layers():
+    """Imagery and 15" relief windows, if fetched (else the map falls back to colour ramps / ETOPO1)."""
+    from scipy.ndimage import gaussian_filter
+    img, rel = [], []
+    for name, ((s, n, w, e), ppd) in IMAGERY.items():
+        p = DATA.parent / f"bmng-{name}.npy"
+        if p.exists():
+            a = np.load(p)                                   # row 0 = north edge
+            L = Layer(a, n - 0.5 / ppd, w + 0.5 / ppd, -1.0 / ppd, 1.0 / ppd)
+            if ppd >= 300:
+                # close-up window: a crisp land mask from the imagery itself (land is redder than blue sea),
+                # used to sharpen the 1' coastline
+                from scipy.ndimage import binary_closing, binary_opening, median_filter
+                ai = a.astype(np.int16)
+                land = (ai[..., 0] > ai[..., 2] + 4) & (ai.sum(-1) > 70)
+                land = binary_opening(binary_closing(median_filter(land, 3), iterations=2), iterations=1)
+                L.land = land.astype(np.float32)
+            img.append(L)
+    for name in RELIEF22:
+        p = DATA.parent / f"etopo22-{name}.npz"
+        if p.exists():
+            d = np.load(p)
+            z = d["z"].astype(np.float32)
+            lat, lon = d["lat"], d["lon"]
+            sh = gaussian_filter(hillshade(z, lat, 463.0, 7.0), 0.6)
+            rel.append(Layer(z, float(lat[0]), float(lon[0]), float(lat[1] - lat[0]), float(lon[1] - lon[0]), sh))
+    return img, rel
 
 
 # ---------- camera ----------
 def camera(view):
-    lat0, lon0, width, tilt = view
+    lat0, lon0, width, tilt = view[:4]
     t = math.radians(tilt)
     hgt = (width / 2) / math.tan(math.radians(20))
     C = np.array([0.0, -hgt * math.sin(t), hgt * math.cos(t)])
@@ -107,9 +170,23 @@ def camera(view):
     return lat0, lon0, C, Fw, R, U
 
 
-def to_screen(view, lat, lon):
+def relief_of(view):
+    return view[4] if len(view) > 4 else 0.0
+
+
+def ground_h(view, level, lat, lon):
+    """Height (km, exaggerated) of the visible surface (land, exposed floor or water) at a point."""
+    E = relief_of(view)
+    if E <= 0 or "z" not in G:
+        return 0.0
+    r = int(round((lat - G["lat0"]) / G["dlat"])); c = int(round((lon - G["lon0"]) / G["dlon"]))
+    z = G["z"][min(max(r, 0), G["z"].shape[0] - 1), min(max(c, 0), G["z"].shape[1] - 1)]
+    return max(float(z), level) * E / 1000.0
+
+
+def to_screen(view, lat, lon, h=0.0):
     lat0, lon0, C, Fw, R, U = camera(view)
-    P = np.array([(lon - lon0) * 111.32 * math.cos(math.radians(lat0)), (lat - lat0) * 111.2, 0.0]) - C
+    P = np.array([(lon - lon0) * 111.32 * math.cos(math.radians(lat0)), (lat - lat0) * 111.2, h]) - C
     zc = P @ Fw
     if zc <= 1e-6:
         return None
@@ -141,31 +218,143 @@ G = {}
 
 
 def init_worker():
+    if "z" in G:          # loaded in the parent before fork (copy-on-write)
+        return
     G["z"], G["shade"], G["lat0"], G["lon0"], G["dlat"], G["dlon"] = load_grid()
+    G["img"], G["rel"] = load_layers()
     v, u = np.mgrid[0:H, 0:W].astype(np.float32)
     G["u"], G["v"] = u - W / 2 + 0.5, H / 2 - v - 0.5
 
 
-def render_map(view, level):
+def sample(lat, lon, want_img=True):
+    """Elevation, hillshade and (optional) imagery at lat/lon arrays; sharper windows override the base."""
     from scipy.ndimage import map_coordinates
+    row = (lat - G["lat0"]) / G["dlat"]; col = (lon - G["lon0"]) / G["dlon"]
+    z = map_coordinates(G["z"], [row, col], order=1, mode="nearest")
+    sh = map_coordinates(G["shade"], [row, col], order=1, mode="nearest")
+    for L in G["rel"]:
+        if L.overlaps(lat, lon):
+            m = L.inside(lat, lon)
+            if m.any():
+                r, c = L.rc(lat[m], lon[m])
+                # feather the window edge into the base so there is no seam
+                s, n, w, e = L.box
+                f = np.clip(np.minimum.reduce([lat[m] - s, n - lat[m], lon[m] - w, e - lon[m]]) / 0.25, 0, 1)
+                z[m] = z[m] * (1 - f) + map_coordinates(L.a, [r, c], order=1, mode="nearest") * f
+                sh[m] = sh[m] * (1 - f) + map_coordinates(L.shade, [r, c], order=1, mode="nearest") * f
+    for L in G["img"]:
+        if getattr(L, "land", None) is not None and L.overlaps(lat, lon):
+            m = L.inside(lat, lon, pad=0.05)
+            if m.any():
+                r, c = L.rc(lat[m], lon[m])
+                isl = map_coordinates(L.land, [r, c], order=1, mode="nearest") > 0.5
+                zz = z[m]
+                coast = (zz > -8) & (zz < 25)        # only near the 1' coastline (muddy gulfs read as land)
+                zz = np.where(coast, np.where(isl, np.maximum(zz, 3.0), np.minimum(zz, -1.0)), zz)
+                z[m] = zz
+    rgb = None
+    if want_img and G["img"]:
+        rgb = np.zeros(lat.shape + (3,), np.float32)
+        for L in G["img"]:
+            if L.overlaps(lat, lon):
+                m = L.inside(lat, lon) if L is not G["img"][0] else np.ones(lat.shape, bool)
+                if m.any():
+                    r, c = L.rc(lat[m], lon[m])
+                    rgb[m] = np.stack([map_coordinates(L.a[..., k], [r, c], order=1, mode="nearest") for k in range(3)], -1)
+    return z, sh, rgb
+
+
+def march(C, d, E, level, t_far):
+    """First hit of rays C + t d with the exaggerated heightfield max(z, level) (km). Returns t (nan = sky)."""
+    z, (dlat, dlon, lat0, lon0) = G["z"], (G["dlat"], G["dlon"], G["lat0"], G["lon0"])
+    kx = 111.32 * math.cos(math.radians(G["vlat"])); ky = 111.2
+    zmax = float(G["zmax"]); zmin = min(float(G["zmin"]), level)
+    hmax, hmin = max(zmax, level) * E / 1000, zmin * E / 1000
+    dz = d[..., 2]
+    t0 = np.maximum((hmax - C[2]) / dz, 0)
+    t1 = np.minimum((hmin - C[2]) / dz, t_far)
+
+    def h_at(t, idx, order=0):
+        x = C[0] + t * d[..., 0].ravel()[idx]; y = C[1] + t * d[..., 1].ravel()[idx]
+        r = (G["vlat"] + y / ky - lat0) / dlat; c = (G["vlon"] + x / kx - lon0) / dlon
+        if order == 0:
+            hz = z[np.clip(np.rint(r).astype(np.int32), 0, z.shape[0] - 1), np.clip(np.rint(c).astype(np.int32), 0, z.shape[1] - 1)]
+        else:
+            from scipy.ndimage import map_coordinates
+            hz = map_coordinates(z, [r, c], order=1, mode="nearest")
+        return np.maximum(hz, level) * E / 1000
+
+    n = dz.size
+    out = np.full(n, np.nan, np.float32)
+    idx = np.arange(n)
+    a = t0.ravel().copy(); b = t1.ravel().copy()
+    ok = b > a
+    idx, a, b = idx[ok], a[ok], b[ok]
+    steps = 56
+    prev = a.copy()
+    for k in range(1, steps + 1):
+        if idx.size == 0:
+            break
+        # denser steps near the camera, coarser far away
+        f = (k / steps) ** 1.6
+        t = a + (b - a) * f
+        rz = C[2] + t * dz.ravel()[idx]
+        hit = rz <= h_at(t, idx)
+        if hit.any():
+            lo, hi, ii = prev[hit], t[hit], idx[hit]
+            for _ in range(6):
+                mid = (lo + hi) / 2
+                below = C[2] + mid * dz.ravel()[ii] <= h_at(mid, ii, 1)
+                hi = np.where(below, mid, hi); lo = np.where(below, lo, mid)
+            out[ii] = hi
+            keep = ~hit
+            idx, a, b, t = idx[keep], a[keep], b[keep], t[keep]
+        prev = t
+    return out.reshape(dz.shape)
+
+
+def render_map(view, level):
     lat0, lon0, C, Fw, R, U = camera(view)
+    E = relief_of(view)
     d = Fw[None, None, :] * F + R[None, None, :] * G["u"][..., None] + U[None, None, :] * G["v"][..., None]
     dz = d[..., 2]
-    hit = dz < -1e-6
-    tt = np.where(hit, -C[2] / np.where(hit, dz, -1), 0)
+    if E > 0.5:
+        G["vlat"], G["vlon"] = lat0, lon0
+        if "zmax" not in G:
+            G["zmax"], G["zmin"] = G["z"].max(), G["z"].min()
+        t_far = view[2] * 6 / F            # d is scaled by F, so t is in units of F
+        # coarse pass at quarter resolution, then refine per pixel inside the neighbourhood's range
+        from scipy.ndimage import maximum_filter, minimum_filter
+        dc = d[2::4, 2::4]
+        tc = march(C, dc, E, level, t_far)
+        tc_lo = np.where(np.isnan(tc), np.inf, tc); tc_hi = np.where(np.isnan(tc), t_far, tc)
+        lo = minimum_filter(tc_lo, 3); hi = maximum_filter(tc_hi, 3)
+        lo = np.repeat(np.repeat(lo, 4, 0), 4, 1)[:H, :W]; hi = np.repeat(np.repeat(hi, 4, 0), 4, 1)[:H, :W]
+        lo = np.where(np.isinf(lo), t_far, lo)
+        # refine: march between lo*0.98 and hi*1.02 (rays whose whole neighbourhood is sky stay sky)
+        tt = march_range(C, d, E, level, lo * 0.97, np.minimum(hi * 1.03, t_far))
+        hit = ~np.isnan(tt)
+        tt = np.where(hit, tt, 0)
+    else:
+        hit = dz < -1e-6
+        tt = np.where(hit, -C[2] / np.where(hit, dz, -1), 0)
     gx = C[0] + tt * d[..., 0]
     gy = C[1] + tt * d[..., 1]
     lat = lat0 + gy / 111.2
     lon = lon0 + gx / (111.32 * math.cos(math.radians(lat0)))
-    row = (lat - G["lat0"]) / G["dlat"]
-    col = (lon - G["lon0"]) / G["dlon"]
-    z = map_coordinates(G["z"], [row, col], order=1, mode="nearest")
-    sh = map_coordinates(G["shade"], [row, col], order=1, mode="nearest")
+    z, sh, rgb = sample(lat, lon)
     land = z > 0
     water = z <= level
     exposed = ~land & ~water
     img = np.zeros((H, W, 3), np.float32)
-    img[land] = ramp(z[land], LAND) * (0.45 + 0.75 * sh[land, None])
+    if rgb is not None:
+        # satellite colour for land, lifted a little and re-lit by the relief
+        lr = rgb[land]
+        lum = lr.mean(-1, keepdims=True)
+        lr = np.clip(lum + (lr - lum) * 1.25, 0, 255) * 1.18
+        img[land] = lr * (0.55 + 0.6 * sh[land, None])
+    else:
+        img[land] = ramp(z[land], LAND) * (0.45 + 0.75 * sh[land, None])
     img[exposed] = ramp(z[exposed], FLOOR) * (0.5 + 0.7 * sh[exposed, None])
     depth = level - z[water]
     wc = ramp(depth, WATER) * (0.82 + 0.3 * sh[water, None])
@@ -174,18 +363,66 @@ def render_map(view, level):
     # haze towards the horizon, sky above it
     dist = np.hypot(gx - C[0], gy - C[1])
     near = view[2] * 0.9
-    fog = np.clip((dist - near) / (near * 3.5), 0, 0.75)[..., None]
+    fog = np.clip((dist - near) / (near * 3.5), 0, 0.75)
+    s_, n_ = sorted((G["lat0"], G["lat0"] + G["dlat"] * (G["z"].shape[0] - 1)))
+    w_, e_ = sorted((G["lon0"], G["lon0"] + G["dlon"] * (G["z"].shape[1] - 1)))
+    edge = np.minimum.reduce([lat - s_, n_ - lat, lon - w_, e_ - lon])
+    fog = np.maximum(fog, np.clip(1 - edge / 2.5, 0, 1))[..., None]
     sky_col = np.array([205, 228, 245], np.float32)
     img = img * (1 - fog) + sky_col * fog
     if not hit.all():
         tsky = np.clip((G["v"] - 0) / (H / 2), 0, 1)[..., None]
-        sky = np.array([120, 175, 230], np.float32) * tsky + np.array([215, 236, 250], np.float32) * (1 - tsky)
+        sky = np.array([120, 175, 230], np.float32) * tsky + np.array([205, 228, 245], np.float32) * (1 - tsky)
         img[~hit] = sky[~hit]
     # vignette
     yy, xx = np.ogrid[0:H, 0:W]
     vig = 1 - 0.35 * (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.7)) ** 2)
     img *= np.clip(vig, 0.55, 1)[..., None]
     return np.clip(img, 0, 255).astype(np.uint8)
+
+
+def march_range(C, d, E, level, lo, hi):
+    """Per-pixel march inside [lo, hi] (refinement pass)."""
+    z, (dlat, dlon, lat0, lon0) = G["z"], (G["dlat"], G["dlon"], G["lat0"], G["lon0"])
+    kx = 111.32 * math.cos(math.radians(G["vlat"])); ky = 111.2
+    from scipy.ndimage import map_coordinates
+    dx, dy, dz = d[..., 0].ravel(), d[..., 1].ravel(), d[..., 2].ravel()
+
+    def h_at(t, ii, order):
+        r = (G["vlat"] + (C[1] + t * dy[ii]) / ky - lat0) / dlat
+        c = (G["vlon"] + (C[0] + t * dx[ii]) / kx - lon0) / dlon
+        if order == 0:
+            hz = z[np.clip(np.rint(r).astype(np.int32), 0, z.shape[0] - 1), np.clip(np.rint(c).astype(np.int32), 0, z.shape[1] - 1)]
+        else:
+            hz = map_coordinates(z, [r, c], order=1, mode="nearest")
+        return np.maximum(hz, level) * E / 1000
+
+    a, b = lo.ravel().astype(np.float64), hi.ravel().astype(np.float64)
+    out = np.full(a.size, np.nan, np.float32)
+    idx = np.nonzero(b > a)[0]
+    a, b = a[idx], b[idx]
+    # if the ray already starts under the surface at lo, it hits at lo
+    under = C[2] + a * dz[idx] <= h_at(a, idx, 0)
+    out[idx[under]] = a[under]
+    idx, a, b = idx[~under], a[~under], b[~under]
+    prev = a.copy()
+    n = 12
+    for k in range(1, n + 1):
+        if idx.size == 0:
+            break
+        t = a + (b - a) * (k / n)
+        hit = C[2] + t * dz[idx] <= h_at(t, idx, 0)
+        if hit.any():
+            lo_, hi_, ii = prev[hit], t[hit], idx[hit]
+            for _ in range(5):
+                mid = (lo_ + hi_) / 2
+                below = C[2] + mid * dz[ii] <= h_at(mid, ii, 1)
+                hi_ = np.where(below, mid, hi_); lo_ = np.where(below, lo_, mid)
+            out[ii] = hi_
+            keep = ~hit
+            idx, a, b, t = idx[keep], a[keep], b[keep], t[keep]
+        prev = t
+    return out.reshape(lo.shape)
 
 
 # ---------- timing ----------
@@ -229,7 +466,8 @@ def state_at(shots, t):
     wdt = math.exp(math.log(a[2]) + (math.log(b[2]) - math.log(a[2])) * k) * (1 + 0.55 * math.sin(math.pi * k) * (a != b))
     tilt = a[3] + (b[3] - a[3]) * k
     push = 1 - 0.06 * ease((t - sh["s0"] - FLY) / max(0.5, sh["s1"] - sh["s0"] - FLY))
-    view = (lat, lon, wdt * push, tilt)
+    rel = relief_of(a) + (relief_of(b) - relief_of(a)) * k
+    view = (lat, lon, wdt * push, tilt, rel)
     # sea level: from the previous level to the target, reached on the target word
     t0 = sh["s0"] + (FLY * 0.6 if sh["from_view"] is not sh["view"] else 0.4)
     x = (t - t0) / max(0.4, sh["t_level"] - t0)
@@ -260,8 +498,143 @@ def sentence_pages(words):
     return sp(words)
 
 
+SOURCE_LINE = "Relief: NOAA ETOPO1 / ETOPO 2022 · Imagery: NASA Blue Marble"
+
+
+def dense(pts, n=12):
+    """Subdivide a polyline so it drapes over the 3D surface."""
+    out = [pts[0]]
+    for (a1, b1), (a2, b2) in zip(pts, pts[1:]):
+        out += [(a1 + (a2 - a1) * k / n, b1 + (b2 - b1) * k / n) for k in range(1, n + 1)]
+    return out
+
+
+def path_point(sp, f):
+    seg = [math.dist(sp[i], sp[i + 1]) for i in range(len(sp) - 1)]
+    goal, acc = sum(seg) * min(max(f, 0), 1), 0.0
+    for i, L in enumerate(seg):
+        if acc + L >= goal and L > 0:
+            k = (goal - acc) / L
+            ang = math.atan2(sp[i + 1][1] - sp[i][1], sp[i + 1][0] - sp[i][0])
+            return (sp[i][0] + (sp[i + 1][0] - sp[i][0]) * k, sp[i][1] + (sp[i + 1][1] - sp[i][1]) * k), ang
+        acc += L
+    return sp[-1], 0.0
+
+
+def stamp(im, draw_fn, size, anchor, scale=1.0, alpha=1.0):
+    """Draw an icon at 2x on its own small canvas (anti-aliased), then composite it at `anchor` (bottom-centre)."""
+    if scale <= 0.02 or alpha <= 0.02:
+        return
+    S = int(size * 2)
+    c = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    draw_fn(ImageDraw.Draw(c), S)
+    k = max(1, int(size * scale))
+    c = c.resize((k, k), Image.LANCZOS)
+    if alpha < 1:
+        a = c.getchannel("A").point(lambda v: int(v * alpha)); c.putalpha(a)
+    x, y = int(anchor[0] - k / 2), int(anchor[1] - k)
+    im.alpha_composite(c, (x, y)) if im.mode == "RGBA" else im.paste(c, (x, y), c)
+
+
+def draw_plug(d, S):
+    cx = S / 2
+    # ring + stem
+    d.ellipse([cx - S * .13, S * .08, cx + S * .13, S * .34], outline=(0, 0, 0), width=int(S * .07))
+    d.ellipse([cx - S * .13, S * .08, cx + S * .13, S * .34], outline=(205, 210, 218), width=int(S * .04))
+    d.rectangle([cx - S * .04, S * .3, cx + S * .04, S * .46], fill=(205, 210, 218), outline=(0, 0, 0), width=int(S * .02))
+    # rubber stopper (trapezoid)
+    poly = [(cx - S * .36, S * .44), (cx + S * .36, S * .44), (cx + S * .27, S * .9), (cx - S * .27, S * .9)]
+    d.polygon(poly, fill=(40, 40, 46), outline=(0, 0, 0), width=int(S * .035))
+    d.line([(cx - S * .3, S * .53), (cx + S * .3, S * .53)], fill=(95, 95, 105), width=int(S * .035))
+
+
+def draw_rig(d, S):
+    blk, yel, gry = (0, 0, 0), (255, 210, 63), (225, 228, 232)
+    w = int(S * .025)
+    # legs
+    for x in (.3, .42, .58, .7):
+        d.line([(S * x, S * .62), (S * (x + (x - .5) * .25), S * .98)], fill=blk, width=w * 3)
+        d.line([(S * x, S * .62), (S * (x + (x - .5) * .25), S * .98)], fill=gry, width=w)
+    d.line([(S * .27, S * .82), (S * .73, S * .82)], fill=blk, width=w * 3); d.line([(S * .27, S * .82), (S * .73, S * .82)], fill=gry, width=w)
+    # deck
+    d.rectangle([S * .18, S * .55, S * .82, S * .64], fill=yel, outline=blk, width=w * 2)
+    d.rectangle([S * .22, S * .45, S * .46, S * .55], fill=(255, 255, 255), outline=blk, width=w * 2)
+    # derrick
+    tower = [(S * .52, S * .55), (S * .62, S * .08), (S * .72, S * .55)]
+    d.line(tower, fill=blk, width=w * 3); d.line(tower, fill=gry, width=w)
+    for y in (.2, .32, .44):
+        dx = (.55 - y) / .47 * .1
+        d.line([(S * (.62 - dx), S * y), (S * (.62 + dx), S * y)], fill=blk, width=w * 2)
+    # flare boom + flame
+    d.line([(S * .82, S * .58), (S * .95, S * .4)], fill=blk, width=w * 2)
+    d.ellipse([S * .91, S * .27, S * .99, S * .4], fill=(255, 140, 40), outline=blk, width=w)
+
+
+def person(phase):
+    def fn(d, S):
+        blk, wh = (0, 0, 0), (255, 255, 255)
+        cx = S / 2
+        sw = math.sin(phase) * S * .14
+        lines = [((cx, S * .32), (cx, S * .62)),                       # body
+                 ((cx, S * .62), (cx + sw, S * .95)), ((cx, S * .62), (cx - sw, S * .95)),   # legs
+                 ((cx, S * .38), (cx - sw * .8, S * .58)), ((cx, S * .38), (cx + sw * .8, S * .58))]  # arms
+        for a, b in lines:
+            d.line([a, b], fill=blk, width=int(S * .16))
+        d.ellipse([cx - S * .12, S * .04, cx + S * .12, S * .28], fill=blk)
+        for a, b in lines:
+            d.line([a, b], fill=wh, width=int(S * .08))
+        d.ellipse([cx - S * .085, S * .075, cx + S * .085, S * .245], fill=wh)
+    return fn
+
+
+def icons(im, sh, view, level, t):
+    u = t - sh["s0"]
+    d = ImageDraw.Draw(im)
+    if sh.get("plug"):
+        lat, lon = sh["plug"]
+        p = to_screen(view, lat, lon)
+        if p:
+            lift = ease((u - 0.5) / 1.3)
+            # whirlpool: rotating arcs that tighten as the plug comes out
+            for i in range(4):
+                r = 38 + i * 30
+                a0 = (u * 260 + i * 70) % 360
+                box = [p[0] - r, p[1] - r * .45, p[0] + r, p[1] + r * .45]
+                d.arc(box, a0, a0 + 200, fill=(0, 40, 80), width=9)
+                d.arc(box, a0, a0 + 200, fill=(235, 250, 255), width=5)
+            y = p[1] - 340 * lift
+            # chain up out of frame
+            for k in range(0, 40):
+                cy = y - 70 - k * 26
+                if cy < -30:
+                    break
+                d.ellipse([p[0] - 8, cy - 14, p[0] + 8, cy + 14], outline=(0, 0, 0), width=6)
+                d.ellipse([p[0] - 8, cy - 14, p[0] + 8, cy + 14], outline=(205, 210, 218), width=3)
+            stamp(im, draw_plug, 130, (p[0], y + 30), 1.0, 1.0 - ease((u - 2.6) / 0.8))
+    if sh.get("rig"):
+        lat, lon = sh["rig"]
+        p = to_screen(view, lat, lon, ground_h(view, level, lat, lon))
+        k = ease((u - FLY * 0.8) / 0.45)
+        if p and k > 0:
+            stamp(im, draw_rig, 170, (p[0], p[1] + 8), 0.6 + 0.4 * k, k)
+    if sh.get("walkers"):
+        ta = word_time(sh["words"], sh["walkers"], sh["s0"] + FLY + 0.2)
+        for pts, _, at_w in sh.get("lines", []):
+            sp = [to_screen(view, a, b, ground_h(view, level, a, b)) for a, b in dense(pts)]
+            sp = [q for q in sp if q]
+            if len(sp) < 2:
+                continue
+            for j in range(3):
+                f = (t - ta - 0.6 - j * 0.28) / 1.5
+                if f <= 0:
+                    continue
+                (x, y), _ = path_point(sp, f)
+                stamp(im, person(t * 10 + j * 2.1), 54, (x, y - 6), 1.0, ease(f * 6))
+
+
 def overlay(img, shots, sh, view, level, t, pages):
     im = Image.fromarray(img)
+    icons(im, sh, view, level, t)
     d = ImageDraw.Draw(im)
     fc = font("BebasNeue-Regular.ttf", 96)
     fk = font("Montserrat-VF.ttf", 34, "ExtraBold")
@@ -281,13 +654,13 @@ def overlay(img, shots, sh, view, level, t, pages):
     # labels (fade in at shot start + fly), pins, lines (draw on)
     la = ease((t - sh["s0"] - FLY * 0.8) / 0.4)
     if la > 0:
-        for name, lat, lon in sh.get("labels", []):
-            p = to_screen(view, lat, lon)
+        for name, lat, lon, *side in sh.get("labels", []):
+            p = to_screen(view, lat, lon, ground_h(view, level, lat, lon))
             if p and 60 < p[0] < W - 60 and 420 < p[1] < 1320:
                 g = int(255 * la)
-                text_c(d, (p[0], p[1] - (44 if sh.get("pins") else 0)), name, fl, (g, g, g), 5)
+                text_c(d, (p[0], p[1] - 70) if side == ["u"] else (p[0] + 26, p[1]) if side else (p[0], p[1] - (44 if sh.get("pins") else 0) - (190 if sh.get("rig") and name == "MUMBAI HIGH" else 0)), name, fl, (g, g, g), 5, "lm" if side == ["r"] else "mm")
         for lat, lon in sh.get("pins", []):
-            p = to_screen(view, lat, lon)
+            p = to_screen(view, lat, lon, ground_h(view, level, lat, lon))
             if p:
                 r = 16
                 d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=(255, 59, 141), outline=(255, 255, 255), width=5)
@@ -296,7 +669,7 @@ def overlay(img, shots, sh, view, level, t, pages):
         k = ease((t - ta) / 0.9)
         if k <= 0:
             continue
-        sp = [to_screen(view, a, b) for a, b in pts]
+        sp = [to_screen(view, a, b, ground_h(view, level, a, b)) for a, b in dense(pts)]
         sp = [p for p in sp if p]
         if len(sp) < 2:
             continue
@@ -311,7 +684,7 @@ def overlay(img, shots, sh, view, level, t, pages):
         d.line(draw, fill=(0, 0, 0), width=17, joint="curve")
         d.line(draw, fill=(255, 59, 141), width=11, joint="curve")
         if k > 0.95 and label and label not in ("WALK", "NINETYEAST RIDGE"):
-            m = sp[len(sp) // 2] if len(sp) > 2 else ((sp[0][0] + sp[-1][0]) / 2, (sp[0][1] + sp[-1][1]) / 2 + 70)
+            m = sp[len(sp) // 2] if len(pts) > 2 else ((sp[0][0] + sp[-1][0]) / 2, (sp[0][1] + sp[-1][1]) / 2 + 70)
             text_c(d, m, label, font("BebasNeue-Regular.ttf", 84), (255, 255, 255), 7)
     # caption: one sentence
     for ps, pe, txt in pages:
@@ -327,7 +700,7 @@ def overlay(img, shots, sh, view, level, t, pages):
                 text_c(d, (W / 2, 1450 + i * 72), ln, fcap, (255, 255, 255), 6)
             break
     # source line
-    d.text((W - 40, H - 60), "Relief: NOAA ETOPO1", font=font("Montserrat-VF.ttf", 24, "SemiBold"), fill=(230, 230, 230),
+    d.text((W - 40, H - 60), SOURCE_LINE, font=font("Montserrat-VF.ttf", 24, "SemiBold"), fill=(230, 230, 230),
            anchor="rm", stroke_width=3, stroke_fill=(0, 0, 0))
     return np.asarray(im)
 
@@ -369,6 +742,7 @@ def main():
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(a.fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
                            "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
+    init_worker()
     with Pool(4, initializer=init_worker) as pool:
         for k, buf in enumerate(pool.imap(frame, [(i, a.fps, shots, pages) for i in range(n)], chunksize=4)):
             ff.stdin.write(buf)
