@@ -1,3 +1,10 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# batch 9 (owner new genres, research chat). Scouting first.
+0072-roman-concrete-heals
+0073-antikythera-computer
+0074-liberty-arm-park
+0075-eiffel-20-years
+0076-cleopatra-moon-landing
+0077-trex-stegosaurus
+0078-terracotta-well
+0079-viking-no-horns
