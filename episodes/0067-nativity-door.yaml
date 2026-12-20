@@ -2,7 +2,7 @@
 # follow-up idea (double-down): the silver star in the Grotto of the Nativity and the 1847 theft that helped start the Crimean War
 id: "0067"
 slug: nativity-door
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): Christmas
 special_at: "2026-12-25T10:30:00Z"   # 16:00 IST Dec 25 (trend chat)
 upload_title: "To Enter Bethlehem's Oldest Church, You Must Bow"   # statement
@@ -39,7 +39,7 @@ claims:
   - {id: c3, status: fact, text: "Constantine's basilica was dedicated on 31 May 339; after a fire (possibly 529) a new basilica was built under Justinian (completed c. 565), essentially the building that stands today; it is the oldest major church in the Holy Land.", sources: ["https://en.wikipedia.org/wiki/Church_of_the_Nativity"]}
   - {id: c4, status: tradition, text: "In 614 the Persians under Khosrau II conquered Jerusalem but did not destroy the church; according to legend, their commander was moved by a depiction over the entrance of the Three Magi in the garb of Persian priests.", sources: ["https://en.wikipedia.org/wiki/Church_of_the_Nativity"]}
   - {id: c5, status: fact, text: "UNESCO inscribed the Birthplace of Jesus: Church of the Nativity and the Pilgrimage Route, Bethlehem, in 2012.", sources: ["https://whc.unesco.org/en/list/1433/", "https://en.wikipedia.org/wiki/Church_of_the_Nativity"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Church of the Nativity (door: citing Bacci). The trend brief asked to verify when the door was lowered: Ottoman period (after 1516), so the script says 'centuries ago' and the description 'Ottoman period'. The Magi legend is labelled tradition and the mosaic shown is a stand-in (ILLUSTRATIVE).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Church of the Nativity (door: citing Bacci). The trend brief asked to verify when the door was lowered: Ottoman period (after 1516), so the script says 'centuries ago' and the description 'Ottoman period'. The Magi legend is labelled tradition and the mosaic shown is a stand-in (ILLUSTRATIVE). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
 
 shots:
   - id: hook

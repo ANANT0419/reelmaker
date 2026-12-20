@@ -2,7 +2,7 @@
 # follow-up idea (double-down): how Coca-Cola did NOT invent Santa's red suit (Nast drawings, 1860s-80s)
 id: "0065"
 slug: santa-bishop-myra
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): Christmas
 special_at: "2026-12-24T10:30:00Z"   # 16:00 IST Dec 24 (trend chat)
 upload_title: "Santa Claus Was a Real Bishop From Turkey"   # statement
@@ -43,7 +43,7 @@ claims:
   - {id: c3, status: tradition, text: "Legend: he dropped a sack of gold coins through the window of a poor man's house on three nights so each of his three daughters could have a dowry.", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas"]}
   - {id: c4, status: fact, text: "In 1087 merchants from Bari removed the major bones of Nicholas from his sarcophagus in Myra without authorisation and brought them to Bari, where they remain (Basilica di San Nicola).", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas", "https://en.wikipedia.org/wiki/Basilica_of_Saint_Nicholas,_Bari"]}
   - {id: c5, status: fact, text: "Dutch settlers brought Sinterklaas to New Amsterdam (New York); 'Santa Claus' appears in the US press in 1773 and in Washington Irving's History of New York (1809); Clement Clarke Moore's poem (1823) shaped the modern figure.", sources: ["https://en.wikipedia.org/wiki/Santa_Claus"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Saint Nicholas, Santa Claus. The gold story is labelled tradition; his dates are traditional (estimate).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Saint Nicholas, Santa Claus. The gold story is labelled tradition; his dates are traditional (estimate). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
 
 shots:
   - id: hook
