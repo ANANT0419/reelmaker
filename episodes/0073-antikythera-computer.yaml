@@ -2,7 +2,7 @@
 # follow-up idea (double-down): The Antikythera wreck's bronze 'Youth' and the 2022 dives
 id: "0073"
 slug: antikythera-computer
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "Divers Found a 2,000-Year-Old Computer in a Shipwreck"   # statement
 voice: am_michael
 speed: 1.16
@@ -36,7 +36,7 @@ claims:
   - {id: c2, status: estimate, text: "Built in the 2nd century BC (dates proposed range from c. 205 BC to c. 87 BC).", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
   - {id: c3, status: fact, text: "It is the oldest known analogue computer; scans suggest 35 meshing bronze gears, 30 still visible; it followed the Sun and Moon through the zodiac and predicted eclipses.", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
   - {id: c4, status: fact, text: "Machines of similar complexity did not appear again for around 1,500 years (14th-century astronomical clocks).", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Antikythera mechanism, Antikythera wreck.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Antikythera mechanism, Antikythera wreck. Sheet checked frame by frame 2026-12-20 (research chat): photos match each line, no label over a face or the subject, captions clear.
 
 shots:
   - id: hook

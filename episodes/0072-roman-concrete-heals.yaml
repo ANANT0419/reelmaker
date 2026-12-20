@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Why Roman harbour concrete gets stronger in seawater
 id: "0072"
 slug: roman-concrete-heals
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "Roman Concrete Can Heal Its Own Cracks"   # statement
 voice: am_michael
 speed: 1.16
@@ -34,7 +34,7 @@ claims:
   - {id: c1, status: fact, text: "The Pantheon in Rome was completed under Hadrian and probably dedicated c. 126 AD; its dome is the world's largest unreinforced concrete dome.", sources: ["https://en.wikipedia.org/wiki/Pantheon,_Rome", "https://en.wikipedia.org/wiki/Roman_concrete"]}
   - {id: c2, status: fact, text: "Research in 2023 (MIT; Seymour et al., Science Advances) showed lime clasts in Roman concrete allow it to self-repair cracks: water entering a crack dissolves calcium from the clasts, which recrystallises as calcium carbonate and fills the crack.", sources: ["https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106", "https://en.wikipedia.org/wiki/Roman_concrete"]}
   - {id: c3, status: fact, text: "In MIT's test, cracked samples of hot-mixed, lime-clast concrete healed within two weeks and water stopped flowing through them; control samples without the clasts did not heal.", sources: ["https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman concrete, Pantheon; MIT News (Jan 2023) via Wikipedia's citation. Not said: that this alone explains every Roman building's survival.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman concrete, Pantheon; MIT News (Jan 2023) via Wikipedia's citation. Not said: that this alone explains every Roman building's survival. Sheet checked frame by frame 2026-12-20 (research chat): photos match each line, no label over a face or the subject, captions clear.
 
 shots:
   - id: hook
