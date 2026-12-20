@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:02:41Z",
+ "at": "2026-12-20T12:16:29Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -1650,7 +1650,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1230,
+   "viewCount": 1229,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1810,7 +1810,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 1047,
+   "viewCount": 1050,
    "likeCount": 32,
    "commentCount": 2,
    "sources": {
@@ -1889,7 +1889,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 91,
+   "viewCount": 89,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1931,7 +1931,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 5,
+   "viewCount": 4,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -2395,6 +2395,19 @@
    "privacy": "private",
    "publish_at": "2026-12-21T10:30:00Z",
    "duration": "PT43S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0064",
+   "video": "VccvpVAe3xw",
+   "url": "https://youtube.com/shorts/VccvpVAe3xw",
+   "title": "This Goa Church Is Older Than the Taj Mahal #Shorts",
+   "published": "2026-12-20T12:13:33Z",
+   "privacy": "private",
+   "publish_at": "2026-12-24T05:00:00Z",
+   "duration": "PT28S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
