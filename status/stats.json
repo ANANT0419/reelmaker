@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T02:24:05Z",
+ "at": "2026-12-20T06:16:17Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 44749,
+  "viewCount": 45010,
   "subscriberCount": 140,
-  "videoCount": 65
+  "videoCount": 66
  },
  "channel_days": [
   [
@@ -1345,7 +1345,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 883,
+   "viewCount": 885,
    "likeCount": 46,
    "commentCount": 0,
    "sources": {
@@ -1487,7 +1487,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 451,
+   "viewCount": 452,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {
@@ -1650,7 +1650,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1225,
+   "viewCount": 1226,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1760,7 +1760,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1690,
+   "viewCount": 1692,
    "likeCount": 43,
    "commentCount": 0,
    "sources": {
@@ -1857,7 +1857,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 596,
+   "viewCount": 598,
    "likeCount": 20,
    "commentCount": 0,
    "sources": {
@@ -1927,13 +1927,14 @@
    "video": "e9ggjq3ZF-c",
    "url": "https://youtube.com/shorts/e9ggjq3ZF-c",
    "title": "Karnak Temple Points at the Winter Sunrise #Shorts",
-   "published": "2026-12-10T10:17:12Z",
-   "privacy": "private",
-   "publish_at": "2026-12-20T05:00:00Z",
+   "published": "2026-12-20T05:00:38Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT31S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0049",
