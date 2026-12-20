@@ -1,5 +1,5 @@
 # episodes to build on render/* branches (one per line)
-# batch 9 (owner new genres, research chat). Scouting first.
+# batch 9 (owner new genres, research chat). Photos picked; building.
 0072-roman-concrete-heals
 0073-antikythera-computer
 0074-liberty-arm-park

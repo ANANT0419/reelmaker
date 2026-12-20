@@ -22,7 +22,13 @@ photos_wanted:
   wall: {q: "Roman concrete wall opus caementicium", need: "a close-up of an ancient Roman concrete wall (opus caementicium)"}
   crack: {q: "crack in concrete wall close up", need: "ILLUSTRATIVE: a crack in a concrete wall, close"}
 
-photos: {}
+photos:
+  dome: "unsplash:udys_60W3YI"
+  front: "unsplash:ocV9Yu-7SOs"
+  wall: "File:OpusCaementiciumViaAppiaAntica.jpg"
+  clast: "File:Museo Foro Caesaragusta - Cloaca del foro 07.JPG"
+  baia: "File:Baia-Tempio di Mercurio.jpg"
+  crack: "unsplash:Rqqh0DH_3js"
 
 claims:
   - {id: c1, status: fact, text: "The Pantheon in Rome was completed under Hadrian and probably dedicated c. 126 AD; its dome is the world's largest unreinforced concrete dome.", sources: ["https://en.wikipedia.org/wiki/Pantheon,_Rome", "https://en.wikipedia.org/wiki/Roman_concrete"]}
@@ -56,15 +62,15 @@ shots:
     top: {kicker: "THE SECRET", head: "IT HEALS ITSELF", color: pivot}
     hits: [{at: HEALS, fx: boom}]
     visuals:
-      - {image: wall}
+      - {image: wall, tag: "ROMAN CONCRETE, VIA APPIA"}
   - id: lime
-    say: "In twenty twenty-three, MIT scientists looked at these little white lumps of lime."
+    say: "In twenty twenty-three, MIT scientists found the key: little white lumps of lime in the mix."
     claims: [c2]
     template: photo
     image: clast
     top: {kicker: "MIT · 2023", head: "LUMPS OF LIME", color: sacred}
     visuals:
-      - {image: clast}
+      - {image: clast, tag: "ROMAN CONCRETE, ZARAGOZA"}
   - id: seal
     say: "When a crack lets water in, the lime dissolves and seals it shut."
     claims: [c2]
@@ -73,15 +79,15 @@ shots:
     top: {kicker: "WATER GETS IN", head: "THE CRACK SEALS", color: emph}
     visuals:
       - {image: crack, tag: "ILLUSTRATIVE"}
-      - {at: SEALS, image: clast}
+      - {at: SEALS, image: wall}
   - id: test
     say: "In their test, cracked samples healed within two weeks."
     claims: [c3]
     template: photo
-    image: clast
+    image: baia
     top: {kicker: "THE TEST", head: "HEALED IN 2 WEEKS", color: subject}
     visuals:
-      - {image: wall}
+      - {image: baia, tag: "ROMAN CONCRETE DOME, BAIAE"}
   - id: question
     say: "Should we build like the Romans again? Tell me below."
     claims: [c2]

@@ -22,7 +22,12 @@ photos_wanted:
   hell: {q: "Hell Creek Formation", need: "the Hell Creek Formation badlands (where T. rex is found), Montana"}
   skull: {q: "Tyrannosaurus skull", need: "a T. rex skull close up"}
 
-photos: {}
+photos:
+  trex: "File:FMNH SUE Trex.jpg"
+  skull: "File:Sue TRex Skull Full Frontal.JPG"
+  steg: "File:HMNS Stegosaurus.jpg"
+  rock: "File:Morrison Formation near Arches.jpg"
+  hell: "File:Hell Creek.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "Stegosaurus fossils are found in Kimmeridgian to Tithonian strata, 155 to 145 million years ago.", sources: ["https://en.wikipedia.org/wiki/Stegosaurus"]}

@@ -22,7 +22,13 @@ photos_wanted:
   colosseum: {q: "Colosseum Rome", need: "the Colosseum in Rome, whole, daylight"}
   giza: {q: "Giza pyramid complex aerial", need: "the Giza pyramids together, wide"}
 
-photos: {}
+photos:
+  bust: "File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+  coin: "File:Cleopatra VII tetradrachm Ascalon mint.jpg"
+  moon: "File:A Man on the Moon, AS11-40-5903 (cropped).jpg"
+  pyramid: "File:Great Pyramid of Giza - Pyramid of Khufu.jpg"
+  colosseum: "File:Colosseo 2020.jpg"
+  giza: "File:Pyramids of the Giza Necropolis.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The Great Pyramid was constructed around 2600 BC; most recent estimates date it between 2700 and 2500 BC.", sources: ["https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"]}

@@ -22,7 +22,13 @@ photos_wanted:
   torch: {q: "Statue of Liberty torch close", need: "the Statue of Liberty's torch and raised arm today, close"}
   park: {q: "Madison Square Park", need: "Madison Square Park in Manhattan today"}
 
-photos: {}
+photos:
+  arm: "File:ArmAndTorchStatueOfLibertyMadisonSquareParkNewYork1876to1882 2.jpg"
+  park: "File:Seward statue in Madison Square Park (00284).jpg"
+  fair: 'File:Collossal hand and torch. Bartholdi''s statue of "Liberty.", from Robert N. Dennis collection of stereoscopic views.jpg'
+  fair2: 'File:Collossal hand and torch. Bartholdi''s statue of "Liberty.", by Centennial Photographic Co..jpg'
+  statue: "unsplash:laEpam61WVA"
+  torch: "File:Statue of Liberty Close.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Bartholdi completed the head and the torch-bearing arm before the statue was fully designed; these pieces were exhibited for publicity.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty"]}
@@ -72,7 +78,7 @@ shots:
     image: arm
     top: {kicker: "A PUBLICITY STUNT", head: "INTEREST + MONEY", color: emph}
     visuals:
-      - {image: fair, print: true, print_h: 800}
+      - {image: fair2, print: true, print_h: 800}
   - id: done
     say: "The whole statue went up in the harbor in eighteen eighty-six."
     claims: [c3]

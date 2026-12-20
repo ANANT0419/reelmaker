@@ -18,11 +18,14 @@ description: |
 photos_wanted:
   pit: {q: "Terracotta Army Pit 1", need: "the rows of terracotta soldiers in Pit 1, Xi'an, wide, sharp"}
   face: {q: "Terracotta warrior face close up", need: "one terracotta warrior's face close up (a statue, not a person)"}
-  field: {q: "Lintong Xi'an countryside", need: "farm fields near Lintong / the Terracotta Army museum area, Xi'an"}
   dig: {q: "Terracotta Army excavation", need: "an excavation in progress in the Terracotta Army pits (broken figures in the earth)"}
   horses: {q: "Terracotta Army chariot horses", need: "terracotta chariot horses in the pits"}
 
-photos: {}
+photos:
+  pit: "File:51714-Terracota-Army.jpg"
+  dig: "File:2015-09-22-081415 - Terrakotta-Armee, Grosse Halle.jpg"
+  face: "File:I was impressed with the life-like expression (35300697030).jpg"
+  horses: "File:51900-Terracota-Army.jpg"
 
 claims:
   - {id: c1, status: fact, text: "The Terracotta Army was discovered on 29 March 1974 by a group of farmers (Yang Zhifa, his five brothers and neighbour Wang Puzhi) digging a well in Lintong County, outside Xi'an.", sources: ["https://en.wikipedia.org/wiki/Terracotta_Army", "https://en.wikipedia.org/wiki/Yang_Zhifa"]}
@@ -45,7 +48,7 @@ shots:
     say: "It was March nineteen seventy-four, near Xi'an in China."
     claims: [c1]
     template: photo
-    image: field
+    image: dig
     top: {kicker: "MARCH 29, 1974", head: "XI'AN, CHINA", color: sacred}
     visuals:
       - {image: dig}
