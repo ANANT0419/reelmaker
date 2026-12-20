@@ -2,7 +2,7 @@
 # follow-up idea (double-down): how Coca-Cola did NOT invent Santa's red suit (Nast drawings, 1860s-80s)
 id: "0065"
 slug: santa-bishop-myra
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): Christmas
 special_at: "2026-12-24T10:30:00Z"   # 16:00 IST Dec 24 (trend chat)
 upload_title: "Santa Claus Was a Real Bishop From Turkey"   # statement
@@ -26,7 +26,16 @@ photos_wanted:
   bari: {q: "Basilica di San Nicola Bari", need: "the Basilica of San Nicola in Bari, Italy, front"}
   santa: {q: "Thomas Nast Santa Claus", need: "an early American Santa Claus drawing, public domain (Thomas Nast, 1860s-1880s)"}
 
-photos: {}
+photos:
+  icon: "File:St. Nicholas icon Gregoriou monastery.jpg"
+  icon2: "File:Saint Nicholas icon, Lebanon (14th Century).jpg"
+  church: "File:St. Nicholas Church, Demre 5406.jpg"
+  church2: "File:St. Nicholas Church, Demre 5421.jpg"
+  myra: "File:The rock tombs of ancient Myra, carved into the cliffs of Demre, Turkey.jpg"
+  gold: "File:Bicci di Lorenzo - Scene from the Legend of St. Nicholas - 2010.41 - Indianapolis Museum of Art.jpg"
+  bari: 'File:"Die Basilika San Nicola ist auch heute noch ein bedeutendes Pilgerziel" 01.jpg'
+  tomb: 'File:"Die Basilika San Nicola ist auch heute noch ein bedeutendes Pilgerziel" 39.jpg'
+  santa: "File:Merry Old Santa Claus by Thomas Nast.jpg"
 
 claims:
   - {id: c1, status: fact, text: "Saint Nicholas of Myra was an early Christian bishop of Myra in Lycia (modern Demre, Antalya, Turkey); his legendary secret gift-giving gave rise to the folklore of Santa Claus through Sinterklaas.", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas", "https://en.wikipedia.org/wiki/Santa_Claus"]}
@@ -34,7 +43,7 @@ claims:
   - {id: c3, status: tradition, text: "Legend: he dropped a sack of gold coins through the window of a poor man's house on three nights so each of his three daughters could have a dowry.", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas"]}
   - {id: c4, status: fact, text: "In 1087 merchants from Bari removed the major bones of Nicholas from his sarcophagus in Myra without authorisation and brought them to Bari, where they remain (Basilica di San Nicola).", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas", "https://en.wikipedia.org/wiki/Basilica_of_Saint_Nicholas,_Bari"]}
   - {id: c5, status: fact, text: "Dutch settlers brought Sinterklaas to New Amsterdam (New York); 'Santa Claus' appears in the US press in 1773 and in Washington Irving's History of New York (1809); Clement Clarke Moore's poem (1823) shaped the modern figure.", sources: ["https://en.wikipedia.org/wiki/Santa_Claus"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Saint Nicholas, Santa Claus. The gold story is labelled tradition; his dates are traditional (estimate).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Saint Nicholas, Santa Claus. The gold story is labelled tradition; his dates are traditional (estimate). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
 
 shots:
   - id: hook
@@ -71,7 +80,7 @@ shots:
     top: {kicker: "1087", head: "STOLEN BONES", color: pivot}
     hits: [{at: STOLEN, fx: boom}]
     visuals:
-      - {image: church}
+      - {image: church2, tag: "ST NICHOLAS CHURCH, DEMRE"}
   - id: bari
     say: "Merchants from Bari took them to Italy, where they still lie."
     claims: [c4]
@@ -80,12 +89,13 @@ shots:
     top: {kicker: "BARI · ITALY", head: "STILL THERE", color: emph}
     visuals:
       - {image: bari}
+      - {at: STILL, image: tomb, tag: "HIS TOMB, BARI"}
   - id: ny
     say: "Dutch settlers carried Sinterklaas to New York, and the name became Santa Claus."
     claims: [c5]
     template: photo
     image: santa
-    top: {kicker: "NEW YORK · 1800s", head: "SINTERKLAAS → SANTA", color: subject}
+    top: {kicker: "FROM SINTERKLAAS", head: "TO SANTA", color: subject}   # one line, clear of the picture
     visuals:
       - {image: santa, print: true, print_h: 800}
   - id: question
@@ -96,4 +106,4 @@ shots:
     top: {kicker: "MERRY CHRISTMAS", head: "DID YOU KNOW?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: icon, print: true, print_h: 800}
+      - {image: icon2, print: true, print_h: 800}
