@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T08:20:22Z",
+ "at": "2026-12-20T12:02:41Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 45010,
   "subscriberCount": 140,
-  "videoCount": 66
+  "videoCount": 67
  },
  "channel_days": [
   [
@@ -1174,10 +1174,10 @@
     "SHORTS": 924
    },
    "analytics": {
-    "views": 979,
+    "views": 977,
     "estimatedMinutesWatched": 100,
     "averageViewDuration": 16,
-    "averageViewPercentage": 59.78,
+    "averageViewPercentage": 59.650000000000006,
     "likes": 40,
     "comments": 1,
     "shares": 1,
@@ -1361,7 +1361,7 @@
     "views": 881,
     "estimatedMinutesWatched": 137,
     "averageViewDuration": 17,
-    "averageViewPercentage": 58.46,
+    "averageViewPercentage": 58.379999999999995,
     "likes": 45,
     "comments": 0,
     "shares": 1,
@@ -1403,7 +1403,7 @@
     "HASHTAGS": 2
    },
    "analytics": {
-    "views": 1746,
+    "views": 1745,
     "estimatedMinutesWatched": 373,
     "averageViewDuration": 22,
     "averageViewPercentage": 79.65,
@@ -1487,7 +1487,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 452,
+   "viewCount": 454,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {
@@ -1650,7 +1650,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1229,
+   "viewCount": 1230,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1661,7 +1661,7 @@
     "SHORTS": 1149
    },
    "analytics": {
-    "views": 1222,
+    "views": 1220,
     "estimatedMinutesWatched": 164,
     "averageViewDuration": 17,
     "averageViewPercentage": 67.38,
@@ -1760,7 +1760,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1701,
+   "viewCount": 1718,
    "likeCount": 43,
    "commentCount": 0,
    "sources": {
@@ -1810,8 +1810,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 1044,
-   "likeCount": 31,
+   "viewCount": 1047,
+   "likeCount": 32,
    "commentCount": 2,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1857,7 +1857,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 608,
+   "viewCount": 629,
    "likeCount": 20,
    "commentCount": 0,
    "sources": {
@@ -1889,7 +1889,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 89,
+   "viewCount": 91,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1931,7 +1931,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 4,
+   "viewCount": 5,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -1941,13 +1941,14 @@
    "video": "tRidezLvpo4",
    "url": "https://youtube.com/shorts/tRidezLvpo4",
    "title": "13 Towers in the Desert That Tell the Date #Shorts",
-   "published": "2026-12-10T10:18:20Z",
-   "privacy": "private",
-   "publish_at": "2026-12-20T10:30:00Z",
+   "published": "2026-12-20T10:30:02Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT30S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0050",
@@ -2008,7 +2009,7 @@
     "SHORTS": 37
    },
    "analytics": {
-    "views": 50,
+    "views": 49,
     "estimatedMinutesWatched": 12,
     "averageViewDuration": 53,
     "averageViewPercentage": 283.33,
@@ -2047,7 +2048,7 @@
     "SHORTS": 193
    },
    "analytics": {
-    "views": 209,
+    "views": 208,
     "estimatedMinutesWatched": 23,
     "averageViewDuration": 15,
     "averageViewPercentage": 45.83,
@@ -2089,7 +2090,7 @@
     "SHORTS": 677
    },
    "analytics": {
-    "views": 713,
+    "views": 712,
     "estimatedMinutesWatched": 67,
     "averageViewDuration": 12,
     "averageViewPercentage": 61.23,
@@ -2119,7 +2120,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 536,
+   "viewCount": 538,
    "likeCount": 13,
    "commentCount": 0,
    "sources": {
