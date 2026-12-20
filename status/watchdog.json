@@ -1,7 +1,5 @@
 {
- "ok": false,
- "problems": [
-  "Only 0 reels queued (want 4+) and nothing is building."
- ],
+ "ok": true,
+ "problems": [],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/15"
 }
