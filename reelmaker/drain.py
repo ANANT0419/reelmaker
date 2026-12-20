@@ -36,6 +36,7 @@ ETOPO1 = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.nc?"
           "altitude%5B({s}):1:({n})%5D%5B({w}):1:({e})%5D")
 ETOPO22 = ("https://coastwatch.pfeg.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?"
            "z%5B({s}):1:({n})%5D%5B({w}):1:({e})%5D")
+MIRRORS = ("coastwatch.pfeg.noaa.gov", "upwell.pfeg.noaa.gov")
 GIBS = ("https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1"
         "&LAYERS=BlueMarble_NextGeneration&SRS=EPSG:4326&BBOX={w},{s},{e},{n}&WIDTH={W}&HEIGHT={H}&FORMAT=image/jpeg")
 
@@ -67,7 +68,7 @@ def configure(ep):
 
 
 def fetch(url, timeout=600):
-    for i in range(4):
+    for i in range(2):
         r = subprocess.run(["curl", "-s", "--fail", "--max-time", str(timeout), url], capture_output=True)
         if r.returncode == 0 and len(r.stdout) > 1000:
             return r.stdout
@@ -85,7 +86,11 @@ def ensure_data():
     def relief(path, url, var):
         if path.exists():
             return True
-        raw = fetch(url.format(s=bs, n=bn, w=bw, e=be))
+        raw = None
+        for host in MIRRORS:                          # coastwatch, then its twin (either can be down for hours)
+            raw = fetch(url.replace("coastwatch.pfeg.noaa.gov", host).format(s=bs, n=bn, w=bw, e=be), 300)
+            if raw is not None:
+                break
         if raw is None:
             print("  (no data from", url.split("/griddap/")[1].split(".nc")[0], "- skipped)", flush=True)
             return False
