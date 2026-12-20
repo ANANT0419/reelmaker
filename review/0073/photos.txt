@@ -1,0 +1,6 @@
+fragment: File:Antikythera-mekanismen.JPG
+gears: File:Antikythera mechanism clockface, 1st-2nd century BC, Greece (model).jpg
+island: File:Antikythera island seen from ferry from Kissamos.jpg
+lump: File:Antikythera Mechanissem w.jpg
+museum: File:Antikythera Mechanism (NAMA) 2017.jpg
+scans: File:41598 2021 84310 Fig4 HTML.jpg
