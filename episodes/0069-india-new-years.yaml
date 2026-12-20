@@ -73,7 +73,7 @@ shots:
     image: gudi
     top: {kicker: "SPRING", head: "UGADI · GUDI PADWA", color: emph}
     visuals:
-      - {image: ugadi}
+      - {image: ugadi, print: true, print_h: 680}
       - {at: GUDI, image: gudi}
   - id: gujarat
     say: "And Gujarat's New Year comes right after Diwali."

@@ -86,7 +86,7 @@ shots:
     claims: [c4]
     template: photo
     image: london
-    top: {kicker: "STILL TODAY", head: "TAX YEAR ENDS APRIL 5", color: subject}
+    top: {kicker: "UK TAX YEAR ENDS", head: "APRIL 5", color: subject}   # one line, off the card
     visuals:
       - {image: calendar, print: true, print_h: 800}
   - id: question
@@ -97,4 +97,4 @@ shots:
     top: {kicker: "HAPPY NEW YEAR", head: "11 DAYS BACK?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: bull, print: true, print_h: 800}
+      - {image: bull, print: true, print_h: 680}

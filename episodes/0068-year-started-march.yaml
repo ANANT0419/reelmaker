@@ -94,8 +94,8 @@ shots:
     say: "Would you rather start the year in spring? Tell me below."
     claims: [c1]
     template: end_question
-    image: janus
+    image: forum
     top: {kicker: "HAPPY NEW YEAR", head: "SPRING OR JANUARY?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: janus, print: true, print_h: 680}
+      - {image: forum}
