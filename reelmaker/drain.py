@@ -153,7 +153,7 @@ def load_layers():
             d = np.load(p)
             z = d["z"].astype(np.float32)
             lat, lon = d["lat"], d["lon"]
-            sh = gaussian_filter(hillshade(z, lat, 463.0, 7.0), 0.6)
+            sh = gaussian_filter(hillshade(z, lat, 463.0, 5.0), 1.0)
             rel.append(Layer(z, float(lat[0]), float(lon[0]), float(lat[1] - lat[0]), float(lon[1] - lon[0]), sh))
     return img, rel
 
