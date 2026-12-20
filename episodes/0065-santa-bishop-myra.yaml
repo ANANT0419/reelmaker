@@ -89,13 +89,13 @@ shots:
     top: {kicker: "BARI · ITALY", head: "STILL THERE", color: emph}
     visuals:
       - {image: bari}
-      - {at: LIE, image: tomb, tag: "HIS TOMB, BARI"}
+      - {at: STILL, image: tomb, tag: "HIS TOMB, BARI"}
   - id: ny
     say: "Dutch settlers carried Sinterklaas to New York, and the name became Santa Claus."
     claims: [c5]
     template: photo
     image: santa
-    top: {kicker: "NEW YORK · 1800s", head: "SINTERKLAAS → SANTA", color: subject}
+    top: {kicker: "FROM SINTERKLAAS", head: "TO SANTA", color: subject}   # one line, clear of the picture
     visuals:
       - {image: santa, print: true, print_h: 800}
   - id: question

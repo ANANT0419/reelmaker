@@ -50,7 +50,7 @@ shots:
     top: {kicker: "BETHLEHEM", head: "BOW TO ENTER", color: subject}
     hits: [{at: BOW, fx: thud}]
     visuals:
-      - {image: door}
+      - {image: door, print: true, print_h: 680}
   - id: door
     say: "Its door was walled down centuries ago, to stop people riding in on horses."
     claims: [c1]
@@ -65,6 +65,7 @@ shots:
     template: photo
     image: grotto
     top: {kicker: "CHURCH OF THE NATIVITY", head: "BETHLEHEM", color: sacred}
+    stamp: {kind: tradition, x: 0.5, y: 0.9}   # below the caption, off the star and the tag
     visuals:
       - {image: aisle}
       - {at: CAVE, image: grotto, top: {kicker: "THE GROTTO", head: "BELOW THE CHURCH", color: sacred}}
@@ -84,6 +85,7 @@ shots:
     image: magi
     top: {kicker: "614 AD", head: "SPARED", color: pivot}
     hits: [{at: SPARED, fx: boom}]
+    stamp: {kind: tradition, x: 0.5, y: 0.9}   # below the caption, clear of the mosaic's tag
     visuals:
       - {image: facade}
       - {at: LEGEND, image: magi, print: true, print_h: 800, tag: "ILLUSTRATIVE · MAGI MOSAIC, RAVENNA, c. 565"}
@@ -95,4 +97,4 @@ shots:
     top: {kicker: "MERRY CHRISTMAS", head: "WOULD YOU BOW?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: door}
+      - {image: door, print: true, print_h: 680}

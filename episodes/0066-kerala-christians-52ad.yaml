@@ -59,7 +59,7 @@ shots:
     visuals:
       - {image: thomas, print: true, print_h: 800}
       - {at: MUZIRIS, image: churchin, top: {kicker: "MUZIRIS · KODUNGALLUR", head: "AN OLD PORT", color: sacred}}
-      - {at: SEVEN, image: palayur, tag: "PALAYUR CHURCH, ONE OF THE SEVEN", top: {kicker: "TRADITION", head: "7 CHURCHES", color: sacred}}
+      - {at: SEVEN, image: palayur, tag: "PALAYUR CHURCH", top: {kicker: "TRADITION", head: "7 CHURCHES", color: sacred}}
   - id: rehook
     say: "But the hardest proof is written on copper."
     claims: [c3]
