@@ -1,5 +1,5 @@
 # episodes to build on render/* branches (one per line)
-# trend special: New Year (research chat). Scouting first.
+# trend special: New Year (research chat). Scouting first (after the Christmas rebuild: deadline order).
 0068-year-started-march
 0069-india-new-years
 0070-akitu-4000-years
