@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Oxford University is older than the Aztec Empire
 id: "0076"
 slug: cleopatra-moon-landing
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "Cleopatra Lived Closer to the Moon Landing Than to the Pyramids"   # statement
 voice: am_michael
 speed: 1.16
@@ -22,7 +22,13 @@ photos_wanted:
   colosseum: {q: "Colosseum Rome", need: "the Colosseum in Rome, whole, daylight"}
   giza: {q: "Giza pyramid complex aerial", need: "the Giza pyramids together, wide"}
 
-photos: {}
+photos:
+  bust: "File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+  coin: "File:Cleopatra VII tetradrachm Ascalon mint.jpg"
+  moon: "File:A Man on the Moon, AS11-40-5903 (cropped).jpg"
+  pyramid: "File:Great Pyramid of Giza - Pyramid of Khufu.jpg"
+  colosseum: "File:Colosseo 2020.jpg"
+  giza: "File:Pyramids of the Giza Necropolis.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "The Great Pyramid was constructed around 2600 BC; most recent estimates date it between 2700 and 2500 BC.", sources: ["https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"]}
@@ -30,7 +36,7 @@ claims:
   - {id: c3, status: fact, text: "Apollo 11 landed on the Moon on 20 July 1969.", sources: ["https://en.wikipedia.org/wiki/Apollo_11"]}
   - {id: c4, status: fact, text: "Arithmetic: pyramid to Cleopatra ≈ 2,470-2,670 years (whichever estimate); Cleopatra to Apollo 11 = 1,998 years. The comparison holds across the whole range of pyramid dates.", sources: ["https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza", "https://en.wikipedia.org/wiki/Cleopatra"]}
   - {id: c5, status: fact, text: "The Colosseum was completed in AD 80 (~1,946 years ago); the Great Pyramid was ~2,470-2,670 years old when Cleopatra died, so older to her than the Colosseum is to us.", sources: ["https://en.wikipedia.org/wiki/Colosseum", "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Great Pyramid of Giza, Cleopatra. The pyramid date is an estimate (stamp).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Great Pyramid of Giza, Cleopatra. The pyramid date is an estimate (stamp). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
 
 shots:
   - id: hook
@@ -41,7 +47,7 @@ shots:
     top: {kicker: "TIME SCALE", head: "CLOSER TO US", color: subject}
     hits: [{at: PYRAMIDS, fx: thud}]
     visuals:
-      - {image: bust}
+      - {image: bust, print: true, print_h: 680}
   - id: pyramid
     say: "The Great Pyramid went up around twenty-six hundred BC."
     claims: [c1]
@@ -57,7 +63,7 @@ shots:
     image: coin
     top: {kicker: "CLEOPATRA DIES", head: "30 BC", color: emph}
     visuals:
-      - {image: coin}
+      - {image: coin, print: true, print_h: 680}
   - id: moon
     say: "The Moon landing came about two thousand years after her."
     claims: [c3, c4]
@@ -66,7 +72,7 @@ shots:
     top: {kicker: "APOLLO 11 · 1969", head: "2,000 YEARS LATER", color: subject}
     hits: [{at: MOON, fx: boom}]
     visuals:
-      - {image: moon}
+      - {image: moon, print: true, print_h: 680}
   - id: math
     say: "Twenty-five hundred years one way. Two thousand the other."
     claims: [c4]
@@ -92,4 +98,4 @@ shots:
     top: {kicker: "TIME IS WEIRD", head: "YOUR FACT?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: bust}
+      - {image: bust, print: true, print_h: 680}

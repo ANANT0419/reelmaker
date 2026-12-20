@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Sharks are older than trees
 id: "0077"
 slug: trex-stegosaurus
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "T. rex Lived Closer to You Than to Stegosaurus"   # statement
 voice: am_michael
 speed: 1.16
@@ -22,18 +22,23 @@ photos_wanted:
   hell: {q: "Hell Creek Formation", need: "the Hell Creek Formation badlands (where T. rex is found), Montana"}
   skull: {q: "Tyrannosaurus skull", need: "a T. rex skull close up"}
 
-photos: {}
+photos:
+  trex: "File:FMNH SUE Trex.jpg"
+  skull: "File:Sue TRex Skull Full Frontal.JPG"
+  steg: "File:HMNS Stegosaurus.jpg"
+  rock: "File:Morrison Formation near Arches.jpg"
+  hell: "File:Hell Creek.jpg"
 
 claims:
   - {id: c1, status: estimate, text: "Stegosaurus fossils are found in Kimmeridgian to Tithonian strata, 155 to 145 million years ago.", sources: ["https://en.wikipedia.org/wiki/Stegosaurus"]}
   - {id: c2, status: estimate, text: "Tyrannosaurus fossils come from the late Maastrichtian, 69.4 to 66 million years ago.", sources: ["https://en.wikipedia.org/wiki/Tyrannosaurus"]}
   - {id: c3, status: fact, text: "Arithmetic: the gap between the youngest Stegosaurus (145 Ma) and the oldest T. rex (69.4 Ma) is ~75 million years, more than the 66-69 million years from T. rex to today.", sources: ["https://en.wikipedia.org/wiki/Stegosaurus", "https://en.wikipedia.org/wiki/Tyrannosaurus"]}
   - {id: c4, status: estimate, text: "Dinosaurs appeared in the Triassic (fossils from 231-230 million years ago) and non-avian dinosaurs died out 66 million years ago: over 160 million years.", sources: ["https://en.wikipedia.org/wiki/Dinosaur"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Stegosaurus, Tyrannosaurus, Dinosaur.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Stegosaurus, Tyrannosaurus, Dinosaur. Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
 
 shots:
   - id: hook
-    say: "T. rex lived closer to you than to Stegosaurus."
+    say: "T-rex lived closer to you than to Stegosaurus."
     claims: [c3]
     template: photo
     image: trex
@@ -47,20 +52,22 @@ shots:
     template: photo
     image: steg
     top: {kicker: "STEGOSAURUS", head: "~150 MILLION YEARS", color: sacred}
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
     visuals:
       - {image: steg}
       - {at: MILLION, image: rock, top: {kicker: "JURASSIC ROCK", head: "155-145 MILLION", color: sacred}}
   - id: trex
-    say: "T. rex showed up much later, about sixty-eight million years ago, right at the very end."
+    say: "T-rex showed up much later, about sixty-eight million years ago, right at the very end."
     claims: [c2]
     template: photo
     image: trex
     top: {kicker: "TYRANNOSAURUS", head: "~68 MILLION YEARS", color: emph}
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
     visuals:
-      - {image: skull}
+      - {image: skull, print: true, print_h: 680}
       - {at: SIXTY, image: hell, top: {kicker: "CRETACEOUS ROCK", head: "68-66 MILLION", color: emph}}
   - id: gap
-    say: "So more time passed between those two dinosaurs than between T. rex and you."
+    say: "So more time passed between those two dinosaurs than between T-rex and you."
     claims: [c3]
     template: photo
     image: trex
