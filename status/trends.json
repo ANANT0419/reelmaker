@@ -1,9 +1,10 @@
 {
- "at": "2026-12-20T17:23:48Z",
+ "at": "2026-12-20T18:23:46Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Bigg Boss (Tamil TV series) season 10",
   "world:Going postal"
  ],
@@ -31,6 +32,206 @@
      "rank": 7,
      "views": 59900,
      "day": "2026-12-19",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 3335,
+     "median30": 112,
+     "ratio": 29.6,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
+     "url": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Why No Rice on Vaikunta Ekadasi? 🙏 (Do These 3 Things Before 8:14 PM)",
+     "url": "https://youtube.com/shorts/AEHqdB4eUBo",
+     "channel": "Kaalam Decode",
+     "views": 1954073,
+     "hours": 32,
+     "views_per_hour": 61265,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి స్పెషల్ తిరుమల లైవ్ దర్శనం | Vaikunta Ekadasi Special Tirumala Live Darshan Telugu",
+     "url": "https://youtube.com/shorts/78EQrUZSChI",
+     "channel": "Telugu Bhakti 24x7",
+     "views": 1374483,
+     "hours": 29,
+     "views_per_hour": 47628,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి రోజు వైకుంఠ ద్వార లైవ్ దర్శనం | Vaikunta Ekadashi | Vaikunta Dwara Live Darshanam",
+     "url": "https://youtube.com/shorts/ZBxc5qs2g1s",
+     "channel": "E Swara",
+     "views": 1424480,
+     "hours": 29,
+     "views_per_hour": 48421,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ఈరోజే ముక్కోటి ఏకాదశి (20 Dec) 🙏 ఉత్తర ద్వారం ఎందుకు? | Vaikunta Ekadasi 2026 Telugu #shorts",
+     "url": "https://youtube.com/shorts/ECb47tkOE4s",
+     "channel": "HarivilluPix",
+     "views": 854625,
+     "hours": 42,
+     "views_per_hour": 20279,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "LIVE : ವೈಕುಂಠ ಏಕಾದಶಿಯಂದು ತಿರುಮಲ ಶ್ರೀನಿವಾಸನ ದಿವ್ಯ ದರ್ಶನ | Tirumala Live Darshanam | Vaikunta Ekadashi",
+     "url": "https://youtube.com/shorts/7HD9TfEvKqo",
+     "channel": "Kannada Bhakti Tv - ಭಕ್ತಿ ಟಿವಿ",
+     "views": 673813,
+     "hours": 29,
+     "views_per_hour": 23547,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ஏகாதசி அன்று இதைச் செய்யாதீர்கள்! செய்ய வேண்டியவை என்ன? | Vaikunta Ekadasi",
+     "url": "https://youtube.com/shorts/usWwUPcvY9E",
+     "channel": "Guru | குரு",
+     "views": 548251,
+     "hours": 35,
+     "views_per_hour": 15865,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Special rush at Vaikunta Ekadasi #ekadashi #govinda #sunday #shorts #viral #youtubeshorts #ytshorts",
+     "url": "https://youtube.com/shorts/b-cnxmkheHE",
+     "channel": "Weekendvibes_365",
+     "views": 509130,
+     "hours": 39,
+     "views_per_hour": 13050,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta Ekadashi decoration 2026 in Tirumala #tirumala",
+     "url": "https://youtube.com/shorts/aax6OBY-89k",
+     "channel": "RAMESH VLOGS ( TIRUMALA UPDATES)",
+     "views": 410264,
+     "hours": 36,
+     "views_per_hour": 11498,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ஏகாதசி அன்னைக்கு ஏன் சோறு கூடாது? 😱 முரன் அசுரன் ரகசியம் | Ekadasi Story Tamil #Shorts",
+     "url": "https://youtube.com/shorts/MAP07PTWos4",
+     "channel": "Mythology Tamizha",
+     "views": 349210,
+     "hours": 30,
+     "views_per_hour": 11682,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "vaikunta Ekadashi 2026 #viral #explore #viralshorts #vaikunthaekadashi #2026 #ytshorts #goviral #fyp",
+     "url": "https://youtube.com/shorts/FumQY77OQc4",
+     "channel": "Poorni Diaries ",
+     "views": 388859,
+     "hours": 26,
+     "views_per_hour": 15158,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta ekadasi decoration in tirumala ..🚩 . . . . #balaji #vishnu #tirumala #god",
+     "url": "https://youtube.com/shorts/WZP4VNlVreo",
+     "channel": "Cherry's World",
+     "views": 313616,
+     "hours": 34,
+     "views_per_hour": 9165,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Tirupati Vaikunta Ekadasi 2026 | வைகுண்ட ஏகாதசி-திருப்பதியில் 92% நேரம் இலவச தரிசன பக்தர்களுக்கு",
+     "url": "https://youtube.com/shorts/GGdbuRLvujc",
+     "channel": "News18 Tamil Nadu",
+     "views": 285528,
+     "hours": 41,
+     "views_per_hour": 6882,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி அன்று இந்த தப்பை செஞ்சீங்கனா கடன் மேல் கடன் வரும்| Vaikunta Ekadasi 2026#shorts #yt",
+     "url": "https://youtube.com/shorts/6dywIyvWz2o",
+     "channel": "Murugan Dharisanam",
+     "views": 722116,
+     "hours": 36,
+     "views_per_hour": 19800,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Srirangam | VaikuntaEkadasi | நீண்ட நாள்கனவு இப்போ நினைவாகியிருக்கு",
+     "url": "https://youtube.com/shorts/iQ7f3vWgnpw",
+     "channel": "NewsTamil 24X7",
+     "views": 545171,
+     "hours": 15,
+     "views_per_hour": 35425,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் | Vaikunta Ekadasi 2026#Shorts#Tirupati#viral",
+     "url": "https://youtube.com/shorts/SVItrUC_kNw",
+     "channel": "Today successful sunrise ",
+     "views": 341535,
+     "hours": 40,
+     "views_per_hour": 8600,
      "level": "hot"
     }
    ]
@@ -135,15 +336,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "done",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "DDMA to issue safety guidelines ahead of Christmas-New Year celebrations in Ernakulam",
-     "url": "https://www.thehindu.com/news/national/kerala/ddma-to-issue-safety-guidelines-ahead-of-christmas-new-year-celebrations-in-ernakulam/article71838330.ece",
-     "hours": 0,
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -316,6 +508,23 @@
    ]
   },
   {
+   "topic": "niche:Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinay",
+   "name": "Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinay",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinay",
+     "title": "Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinayamu released",
+     "url": "https://www.thehindu.com/news/cities/chennai/book-with-translation-of-melattur-bhagavatha-melas-dance-drama-parvathi-parinayamu-released/article71838886.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebra",
    "name": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebra",
    "state": "watch",
@@ -350,18 +559,20 @@
    ]
   },
   {
-   "topic": "niche:Seventh Visakha Organic Mela 2026 from December 25",
-   "name": "Seventh Visakha Organic Mela 2026 from December 25",
+   "topic": "niche:ys jagan",
+   "name": "ys jagan",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Seventh Visakha Organic Mela 2026 from December 25",
-     "title": "Seventh Visakha Organic Mela 2026 from December 25",
-     "url": "https://www.thehindu.com/news/cities/Visakhapatnam/seventh-visakha-organic-mela-2026-from-december-25/article71838005.ece",
-     "hours": 0,
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:ys jagan",
+     "query": "ys jagan",
+     "traffic": 100,
+     "news": [
+      "YSRCP questions removal of Hanuman statue at Rangampeta in East Godavari"
+     ],
      "level": "rising"
     }
    ]
@@ -506,41 +717,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 3335,
-     "median30": 112,
-     "ratio": 29.6,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Devotees throng temples across Hyderabad on Vaikunta Ekadasi",
-     "url": "https://www.thehindu.com/news/cities/Hyderabad/devotees-throng-temples-across-hyderabad-on-vaikunta-ekadasi/article71838553.ece",
-     "hours": 0,
-     "level": "rising"
     }
    ]
   },
