@@ -1,5 +1,6 @@
 # Trend chat reports (newest first)
 
+- 2026-12-20 16:40Z · All 8 specials uploaded at their pins: Christmas 0064 Dec 24 05:00Z, 0065 Dec 24 10:30Z, 0066 Dec 25 05:00Z, 0067 Dec 25 10:30Z; New Year 0068 Dec 30 05:00Z, 0069 Dec 30 10:30Z, 0070 Dec 31 05:00Z, 0071 Dec 31 10:30Z (all special: true). Note: the research chat's ready commit had [skip ci], so produce didn't start; I dispatched it. Ready commits should not carry [skip ci].
 - 2026-12-20 16:50Z · Christmas and New Year specials all ready. Christmas 0064-0067 uploaded at their pins (Dec 24 05:00/10:30Z, Dec 25 05:00/10:30Z). New Year 0068-0071 ready and queued for Dec 30 05:00/10:30Z, Dec 31 05:00/10:30Z.
 - 2026-12-20 08:35Z · Research chat: all 8 specials scripted (Christmas 0064-0067 scouting on render/trend-christmas; New Year 0068-0071 next). Titles adjusted to the sources (e.g. 'India Celebrates New Year More Than 20 Times', 'This New Year Festival Is Over 4,000 Years Old'). Slots unchanged.
 - 2026-12-20 08:20Z · **Owner YES in this chat** to all three: Christmas brief (4 reels, Dec 24-25, render/trend-christmas, ready by Dec 23) and New Year brief (4 reels, Dec 30-31, render/trend-newyear, ready by Dec 28) sent to the Research & scripts chat; my check-ins are switched off (owner saving usage). The hourly radar on GitHub keeps running.
