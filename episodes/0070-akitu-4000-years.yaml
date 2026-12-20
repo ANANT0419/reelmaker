@@ -25,7 +25,13 @@ photos_wanted:
   barley: {q: "barley field", need: "a barley field, green, close"}
   assyrian: {q: "Akitu Assyrian new year celebration", need: "a modern Assyrian New Year (Akitu) celebration"}
 
-photos: {}
+photos:
+  tablet: 'File:Terracotta tablet listing the year formulae of king Shulgi. Ur III period. From Iraq. Ancient Orient Museum, Istanbul.jpg'
+  ziggurat: 'File:Ancient ziggurat at Ali Air Base Iraq 2005.jpg'
+  gate: 'File:Pergamon Museum Berlin 2007xx.jpg'
+  king: 'File:F0182 Louvre Code Hammourabi Bas-relief Sb8 rwk.jpg'
+  barley: 'File:Barley in Slovenia.jpg'
+  assyrian: 'File:Assyrians celebrating Assyrian New Year (Akitu) year 6769 (April 1st 2019) in Nohadra (Duhok) 23.jpg'
 
 claims:
   - {id: c1, status: estimate, text: "The New Year festival (akitu) is attested in Mesopotamia from the late 3rd millennium BCE (Ur III documents at Ur, Nippur, Umma); i.e. over 4,000 years ago.", sources: ["https://archeologie.culture.gouv.fr/en/glossary/new-year-festival", "https://archiv.ub.uni-heidelberg.de/propylaeumdok/6618/1/Sallaberger_Mesopotamia_2004.pdf", "https://www.worldhistory.org/article/2185/festivals-in-ancient-mesopotamia/"]}
@@ -43,7 +49,7 @@ shots:
     top: {kicker: "ANCIENT IRAQ", head: "4,000 YEARS AGO", color: subject}
     hits: [{at: AGO, fx: thud}]
     visuals:
-      - {image: tablet}
+      - {image: tablet, print: true, print_h: 680, tag: "UR III TABLET, c. 2050 BC"}
   - id: akitu
     say: "In ancient Iraq, it was called Akitu, and it came in spring, when barley was sown."
     claims: [c1, c2]
@@ -51,7 +57,7 @@ shots:
     image: ziggurat
     top: {kicker: "MESOPOTAMIA", head: "AKITU", color: sacred}
     visuals:
-      - {image: ziggurat}
+      - {image: ziggurat, tag: "THE ZIGGURAT OF UR"}
       - {at: BARLEY, image: barley, top: {kicker: "IN SPRING", head: "BARLEY SOWING", color: sacred}}
   - id: tablets
     say: "Clay tablets from cities like Ur and Nippur record it."
@@ -60,7 +66,7 @@ shots:
     image: tablet
     top: {kicker: "UR · NIPPUR", head: "ON CLAY TABLETS", color: emph}
     visuals:
-      - {image: tablet}
+      - {image: tablet, print: true, print_h: 680, tag: "UR III TABLET, c. 2050 BC"}
   - id: rehook
     say: "In Babylon, the high priest slapped the king."
     claims: [c3]
@@ -69,7 +75,7 @@ shots:
     top: {kicker: "BABYLON", head: "SLAP THE KING", color: pivot}
     hits: [{at: SLAPPED, fx: boom}]
     visuals:
-      - {image: gate}
+      - {image: gate, tag: "ISHTAR GATE OF BABYLON (BERLIN)"}
   - id: tears
     say: "If the king cried, it was a good sign for the year ahead."
     claims: [c3]
@@ -77,7 +83,7 @@ shots:
     image: king
     top: {kicker: "IF HE CRIED", head: "A GOOD YEAR", color: emph}
     visuals:
-      - {image: king, print: true, print_h: 800}
+      - {image: king, print: true, print_h: 800, tag: "A BABYLONIAN KING (HAMMURABI)"}
   - id: today
     say: "Assyrians still celebrate their New Year every April."
     claims: [c4]
@@ -85,7 +91,7 @@ shots:
     image: assyrian
     top: {kicker: "TODAY", head: "STILL CELEBRATED", color: subject}
     visuals:
-      - {image: assyrian}
+      - {image: assyrian, print: true, print_h: 680, tag: "AKITU, DUHOK, 2019"}
   - id: question
     say: "What's your New Year ritual? Tell me below."
     claims: [c1]
@@ -94,4 +100,4 @@ shots:
     top: {kicker: "HAPPY NEW YEAR", head: "YOUR RITUAL?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: gate}
+      - {image: gate, tag: "ISHTAR GATE OF BABYLON (BERLIN)"}

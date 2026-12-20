@@ -25,7 +25,11 @@ photos_wanted:
   sun: {q: "sunrise equinox", need: "a sunrise on the horizon (ILLUSTRATIVE for the seasons)"}
 
 photos:
-  bull: "File:Inter-grav.jpg"
+  bull: 'File:Inter-grav.jpg'
+  gregory: 'File:Gregory XIII.jpg'
+  calendar: 'File:Reforma Gregoriana del Calendario Juliano.jpg'
+  london: 'File:William Hogarth 028.jpg'
+  sun: 'File:Equinox Sunrise at Bamburgh.jpg'
 
 claims:
   - {id: c1, status: fact, text: "Gregorian calendar: instituted by the bull Inter gravissimas (24 February 1582) of Pope Gregory XIII; Thursday 4 October 1582 (Julian) was followed by Friday 15 October 1582; the weekday cycle was not affected.", sources: ["https://en.wikipedia.org/wiki/Gregorian_calendar"]}
@@ -76,7 +80,7 @@ shots:
     top: {kicker: "BRITAIN · 1752", head: "11 DAYS GONE", color: pivot}
     hits: [{at: ELEVEN, fx: boom}]
     visuals:
-      - {image: london, print: true, print_h: 800}
+      - {image: london, print: true, print_h: 800, tag: "HOGARTH, 1755"}
   - id: tax
     say: "That's why the UK tax year still ends on April fifth."
     claims: [c4]
