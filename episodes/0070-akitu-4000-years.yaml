@@ -1,0 +1,97 @@
+# Episode 0070: Akitu, Mesopotamia's spring New Year, attested from the late 3rd millennium BC; in Babylon the high priest slapped the king, and his tears were a good omen; Assyrians still mark it in April (trend special: New Year (brief from trend chat Dec 20); genre: New Year 3/4)
+# follow-up idea (double-down): Nowruz: the 3,000-year-old Persian New Year at the spring equinox
+id: "0070"
+slug: akitu-4000-years
+status: draft   # research chat 2026-12-20
+special: true   # trend special (docs/16-trends.md): New Year
+special_at: "2026-12-31T05:00:00Z"   # trend chat
+upload_title: "This New Year Festival Is Over 4,000 Years Old"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [AKITU, BABYLON, KING, SLAP, PRIEST, BARLEY, MESOPOTAMIA, IRAQ, ASSYRIANS]
+hashtags: ["#NewYear", "#Babylon", "#AncientHistory", "#Shorts"]
+cover: {text: "New Year, *4,000* years ago", image: gate, kicker: "BABYLON", color: subject}
+description: |
+  People celebrated New Year more than 4,000 years ago. Akitu, the spring New Year festival of ancient Mesopotamia (today's Iraq), is recorded from the late 3rd millennium BC, at cities such as Ur and Nippur. It marked the sowing of barley at the start of the month of Nisan.
+  In Babylon's version, the high priest struck the king to humble him; if the king wept, it was a good omen for the year. Assyrian communities still celebrate the New Year, Kha b'Nisan, on April 1.
+
+  What's your New Year ritual?
+
+photos_wanted:
+  gate: {q: "Ishtar Gate Pergamon", need: "the Ishtar Gate of Babylon (Pergamon Museum reconstruction), blue glazed bricks"}
+  tablet: {q: "cuneiform tablet Ur III", need: "a cuneiform clay tablet from Ur or Nippur (Ur III period)"}
+  ziggurat: {q: "Ziggurat of Ur", need: "the Great Ziggurat of Ur, Iraq"}
+  king: {q: "Babylonian king relief", need: "an ancient relief of a Babylonian or Assyrian king (e.g. Hammurabi stele top, or Nabu-apla-iddina tablet)"}
+  barley: {q: "barley field", need: "a barley field, green, close"}
+  assyrian: {q: "Akitu Assyrian new year celebration", need: "a modern Assyrian New Year (Akitu) celebration"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: estimate, text: "The New Year festival (akitu) is attested in Mesopotamia from the late 3rd millennium BCE (Ur III documents at Ur, Nippur, Umma); i.e. over 4,000 years ago.", sources: ["https://archeologie.culture.gouv.fr/en/glossary/new-year-festival", "https://archiv.ub.uni-heidelberg.de/propylaeumdok/6618/1/Sallaberger_Mesopotamia_2004.pdf", "https://www.worldhistory.org/article/2185/festivals-in-ancient-mesopotamia/"]}
+  - {id: c2, status: fact, text: "Akitu was a spring New Year festival on the first of Nisan celebrating the sowing of barley.", sources: ["https://en.wikipedia.org/wiki/Akitu"]}
+  - {id: c3, status: fact, text: "In the Babylonian festival the high priest slapped the king to induce humility; the king's tears were seen as a good omen for the coming year.", sources: ["https://en.wikipedia.org/wiki/Akitu"]}
+  - {id: c4, status: fact, text: "Assyrian communities celebrate the New Year (Kha b'Nisan) around April 1.", sources: ["https://en.wikipedia.org/wiki/Akitu", "https://en.wikipedia.org/wiki/New_Year"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Akitu, New Year; search summaries of the French culture ministry glossary, Sallaberger 2004 and World History Encyclopedia for the age (Wikipedia gives none). 'Oldest' not claimed in the title; 'over 4,000 years' labelled estimate. The trend brief's '4,000 years' holds only as 'recorded from the late 3rd millennium BC'.
+
+shots:
+  - id: hook
+    say: "People celebrated New Year over four thousand years ago."
+    claims: [c1]
+    template: photo
+    image: tablet
+    top: {kicker: "ANCIENT IRAQ", head: "4,000 YEARS AGO", color: subject}
+    hits: [{at: AGO, fx: thud}]
+    visuals:
+      - {image: tablet}
+  - id: akitu
+    say: "In ancient Iraq, it was called Akitu, and it came in spring, when barley was sown."
+    claims: [c1, c2]
+    template: photo
+    image: ziggurat
+    top: {kicker: "MESOPOTAMIA", head: "AKITU", color: sacred}
+    visuals:
+      - {image: ziggurat}
+      - {at: BARLEY, image: barley, top: {kicker: "IN SPRING", head: "BARLEY SOWING", color: sacred}}
+  - id: tablets
+    say: "Clay tablets from cities like Ur and Nippur record it."
+    claims: [c1]
+    template: photo
+    image: tablet
+    top: {kicker: "UR · NIPPUR", head: "ON CLAY TABLETS", color: emph}
+    visuals:
+      - {image: tablet}
+  - id: rehook
+    say: "In Babylon, the high priest slapped the king."
+    claims: [c3]
+    template: photo
+    image: gate
+    top: {kicker: "BABYLON", head: "SLAP THE KING", color: pivot}
+    hits: [{at: SLAPPED, fx: boom}]
+    visuals:
+      - {image: gate}
+  - id: tears
+    say: "If the king cried, it was a good sign for the year ahead."
+    claims: [c3]
+    template: photo
+    image: king
+    top: {kicker: "IF HE CRIED", head: "A GOOD YEAR", color: emph}
+    visuals:
+      - {image: king, print: true, print_h: 800}
+  - id: today
+    say: "Assyrians still celebrate their New Year every April."
+    claims: [c4]
+    template: photo
+    image: assyrian
+    top: {kicker: "TODAY", head: "STILL CELEBRATED", color: subject}
+    visuals:
+      - {image: assyrian}
+  - id: question
+    say: "What's your New Year ritual? Tell me below."
+    claims: [c1]
+    template: end_question
+    image: gate
+    top: {kicker: "HAPPY NEW YEAR", head: "YOUR RITUAL?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: gate}

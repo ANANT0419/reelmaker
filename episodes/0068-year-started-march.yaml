@@ -1,0 +1,96 @@
+# Episode 0068: Rome's year once began in March (hence SEPTember = 7th month); January 1 from 153 BC because of a war; England kept 25 March until 1752 (trend special: New Year (brief from trend chat Dec 20); genre: New Year 1/4)
+# follow-up idea (double-down): Why February is the shortest month
+id: "0068"
+slug: year-started-march
+status: draft   # research chat 2026-12-20
+special: true   # trend special (docs/16-trends.md): New Year
+special_at: "2026-12-30T05:00:00Z"   # trend chat
+upload_title: "The Year Used to Start in March"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [MARCH, JANUARY, JANUS, SEPTEMBER, DECEMBER, ROME, CONSULS, 1752]
+hashtags: ["#NewYear", "#History", "#Calendar", "#Shorts"]
+cover: {text: "The year began in *March*", image: janus, kicker: "ANCIENT ROME", color: subject}
+description: |
+  Rome's year once started in March, not January. The oldest Roman calendar had ten months beginning in spring with March, which is why September, October, November and December are named for seven, eight, nine and ten. January, named after Janus, the two-faced god of beginnings, was added later.
+  January 1 became the start of the Roman year in 153 BC, when the new consuls took office early to rush help to Spain during the Lusitanian War. England, though, kept starting its legal year on 25 March until 1752.
+
+  Would you rather start the year in spring?
+
+photos_wanted:
+  janus: {q: "Janus bust two faces", need: "an ancient two-faced Janus bust or coin (real artefact)"}
+  fasti: {q: "Fasti Antiates Maiores", need: "the painted Roman calendar Fasti Antiates Maiores (fragments), or another ancient Roman calendar inscription"}
+  forum: {q: "Roman Forum", need: "the Roman Forum, wide"}
+  spain: {q: "Numantia ruins", need: "the ruins of Numantia, Spain (the Iberian war of the 150s-130s BC)"}
+  london: {q: "London 18th century painting Canaletto", need: "an 18th-century painting of London (public domain, e.g. Canaletto)"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "The early Roman calendar had ten months, beginning in spring with March; the names September to December (7th-10th) are a relic of that order.", sources: ["https://en.wikipedia.org/wiki/Roman_calendar", "https://en.wikipedia.org/wiki/September"]}
+  - {id: c2, status: fact, text: "January (Ianuarius) is named after Janus, god of beginnings and transitions; Numa is traditionally credited with adding January and February.", sources: ["https://en.wikipedia.org/wiki/January", "https://en.wikipedia.org/wiki/Janus"]}
+  - {id: c3, status: fact, text: "Consuls entered office on 15 March until 153 BC, then on 1 January; the change was made to send a consul to Hispania quickly after disasters in the Lusitanian War.", sources: ["https://en.wikipedia.org/wiki/January"]}
+  - {id: c4, status: fact, text: "By the 18th century the English legal year had for centuries begun on 25 March (Lady Day); the Calendar (New Style) Act 1750 made 1 January the start from 1752.", sources: ["https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman calendar, January, Calendar (New Style) Act 1750. The ten-month calendar is attested only in later sources (Wikipedia notes this); said plainly as 'once'.
+
+shots:
+  - id: hook
+    say: "Rome's year once started in March, not January."
+    claims: [c1]
+    template: photo
+    image: fasti
+    top: {kicker: "ANCIENT ROME", head: "MARCH 1", color: subject}
+    hits: [{at: JANUARY, fx: thud}]
+    visuals:
+      - {image: fasti, print: true, print_h: 800}
+  - id: months
+    say: "That's why September, October, November and December mean seven, eight, nine and ten."
+    claims: [c1]
+    template: photo
+    image: fasti
+    top: {kicker: "SEPTEM · OCTO · NOVEM · DECEM", head: "7 · 8 · 9 · 10", color: emph}
+    visuals:
+      - {image: forum}
+  - id: janus
+    say: "January came later, named after Janus, the two-faced god of beginnings."
+    claims: [c2]
+    template: photo
+    image: janus
+    top: {kicker: "JANUARY", head: "JANUS", color: sacred}
+    visuals:
+      - {image: janus}
+  - id: rehook
+    say: "And it became New Year because of a war."
+    claims: [c3]
+    template: photo
+    image: spain
+    top: {kicker: "WHY JANUARY 1?", head: "A WAR", color: pivot}
+    hits: [{at: WAR, fx: boom}]
+    visuals:
+      - {image: spain}
+  - id: war
+    say: "In one fifty-three BC, Rome's new consuls started on January first, to rush an army to Spain."
+    claims: [c3]
+    template: photo
+    image: spain
+    top: {kicker: "153 BC", head: "JANUARY 1", color: subject}
+    visuals:
+      - {image: spain}
+      - {at: CONSULS, image: forum, top: {kicker: "NEW CONSULS", head: "JANUARY 1", color: subject}}
+  - id: england
+    say: "England still started its year in March until seventeen fifty-two."
+    claims: [c4]
+    template: photo
+    image: london
+    top: {kicker: "ENGLAND", head: "MARCH 25 → 1752", color: emph}
+    visuals:
+      - {image: london, print: true, print_h: 800}
+  - id: question
+    say: "Would you rather start the year in spring? Tell me below."
+    claims: [c1]
+    template: end_question
+    image: janus
+    top: {kicker: "HAPPY NEW YEAR", head: "SPRING OR JANUARY?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: janus}

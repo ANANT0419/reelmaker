@@ -1,0 +1,96 @@
+# Episode 0071: Gregorian reform: Thursday 4 October 1582 was followed by Friday 15 October; Britain switched in 1752, dropping 11 days, which is why the UK tax year ends on 5 April (trend special: New Year (brief from trend chat Dec 20); genre: New Year 4/4)
+# follow-up idea (double-down): Russia's 'October Revolution' happened in November
+id: "0071"
+slug: calendar-skipped-days
+status: draft   # research chat 2026-12-20
+special: true   # trend special (docs/16-trends.md): New Year
+special_at: "2026-12-31T10:30:00Z"   # trend chat
+upload_title: "The Calendar Once Skipped 10 Days"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [1582, OCTOBER, DAYS, GREGORY, BRITAIN, 1752, TAX, APRIL]
+hashtags: ["#NewYear", "#Calendar", "#History", "#Shorts"]
+cover: {text: "*10 days* vanished", image: bull, kicker: "OCTOBER 1582", color: subject}
+description: |
+  In 1582, ten days vanished from the calendar. Pope Gregory XIII's reform (the papal bull Inter gravissimas) fixed the Julian calendar's drift against the seasons: Thursday 4 October 1582 was followed directly by Friday 15 October. The weekdays didn't skip.
+  Britain and its colonies waited until 1752, by which time they had to drop eleven days. That is why the UK tax year still ends on 5 April: eleven days after the old quarter day of 25 March.
+
+  Would you want those 11 days back?
+
+photos_wanted:
+  bull: {q: "Inter gravissimas", need: "the first page of the 1582 papal bull (File:Inter-grav.jpg)"}
+  gregory: {q: "Pope Gregory XIII portrait", need: "a portrait of Pope Gregory XIII (Lavinia Fontana or similar), public domain"}
+  calendar: {q: "1582 calendar October Gregorian", need: "an old printed calendar page from 1582-83 showing the new calendar"}
+  london: {q: "London 1750s painting", need: "a 1750s painting of London, public domain (e.g. Canaletto)"}
+  sun: {q: "sunrise equinox", need: "a sunrise on the horizon (ILLUSTRATIVE for the seasons)"}
+
+photos:
+  bull: "File:Inter-grav.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "Gregorian calendar: instituted by the bull Inter gravissimas (24 February 1582) of Pope Gregory XIII; Thursday 4 October 1582 (Julian) was followed by Friday 15 October 1582; the weekday cycle was not affected.", sources: ["https://en.wikipedia.org/wiki/Gregorian_calendar"]}
+  - {id: c2, status: fact, text: "The reform corrected the drift of the Julian calendar against the seasons (the date of Easter had moved away from the vernal equinox).", sources: ["https://en.wikipedia.org/wiki/Gregorian_calendar", "https://en.wikipedia.org/wiki/Roman_calendar"]}
+  - {id: c3, status: fact, text: "Britain's Calendar (New Style) Act 1750 elided eleven days from September 1752.", sources: ["https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"]}
+  - {id: c4, status: fact, text: "The UK personal tax year ends on 5 April, eleven days on from the original quarter day of 25 March (Lady Day).", sources: ["https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Gregorian calendar, Calendar (New Style) Act 1750. Not said: the 'give us our eleven days' riots (doubtful).
+
+shots:
+  - id: hook
+    say: "In fifteen eighty-two, ten days vanished from the calendar."
+    claims: [c1]
+    template: photo
+    image: bull
+    top: {kicker: "OCTOBER 1582", head: "10 DAYS GONE", color: subject}
+    hits: [{at: VANISHED, fx: thud}]
+    visuals:
+      - {image: bull, print: true, print_h: 800}
+  - id: skip
+    say: "Thursday, October fourth, was followed by Friday, October fifteenth."
+    claims: [c1]
+    template: photo
+    image: calendar
+    top: {kicker: "THURSDAY 4 → FRIDAY 15", head: "OCTOBER 1582", color: emph}
+    visuals:
+      - {image: calendar, print: true, print_h: 800}
+  - id: bed
+    say: "In Rome, people went to bed on the fourth and woke up on the fifteenth."
+    claims: [c1]
+    template: photo
+    image: calendar
+    top: {kicker: "OVERNIGHT", head: "4TH → 15TH", color: pivot}
+    visuals:
+      - {image: sun, tag: "ILLUSTRATIVE"}
+  - id: why
+    say: "Pope Gregory's fix: the old calendar had drifted against the seasons."
+    claims: [c2]
+    template: photo
+    image: gregory
+    top: {kicker: "POPE GREGORY XIII", head: "A DRIFTING YEAR", color: sacred}
+    visuals:
+      - {image: gregory, print: true, print_h: 800}
+  - id: rehook
+    say: "Britain waited until seventeen fifty-two, and had to drop eleven days."
+    claims: [c3]
+    template: photo
+    image: london
+    top: {kicker: "BRITAIN · 1752", head: "11 DAYS GONE", color: pivot}
+    hits: [{at: ELEVEN, fx: boom}]
+    visuals:
+      - {image: london, print: true, print_h: 800}
+  - id: tax
+    say: "That's why the UK tax year still ends on April fifth."
+    claims: [c4]
+    template: photo
+    image: london
+    top: {kicker: "STILL TODAY", head: "TAX YEAR ENDS APRIL 5", color: subject}
+    visuals:
+      - {image: calendar, print: true, print_h: 800}
+  - id: question
+    say: "Would you want those eleven days back? Tell me below."
+    claims: [c3]
+    template: end_question
+    image: bull
+    top: {kicker: "HAPPY NEW YEAR", head: "11 DAYS BACK?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: bull, print: true, print_h: 800}
