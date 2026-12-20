@@ -21,7 +21,7 @@ map:
           labels: [[KOLKATA, 22.57, 88.36, u]]}
     howrah: {view: [22.6, 88.6, 600, 38, 12], level: 65, at: null,
              # tower top / river line read from the scout thumbnail; towers ~82 m above the river
-             drown: {photo: howrah, fit: width, zoom: 1.15, focus_x: 0.85, base_y: 1180, base: 0.79, top: 0.34, x: 0.89, height_m: 82, water_m: 65, name: "HOWRAH BRIDGE, KOLKATA"}}
+             drown: {photo: howrah, fit: width, zoom: 1.0, focus_x: 0.5, base_y: 1180, base: 0.79, top: 0.34, x: 0.89, height_m: 82, water_m: 65, name: "HOWRAH BRIDGE, KOLKATA"}}
 claims:
   - {id: c1, status: fact, text: "If the entire Antarctic Ice Sheet melted, sea level would rise about 58 m; the Greenland Ice Sheet holds about 7.4 m.", sources: ["https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"]}
   - {id: c2, status: estimate, text: "Howrah Bridge's towers rise about 82 m above the Hooghly; with the sea 65 m higher only their top ~17 m would stay above water.", sources: ["https://en.wikipedia.org/wiki/Howrah_Bridge"]}
