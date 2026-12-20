@@ -1,6 +1,7 @@
 {
- "at": "2026-12-20T07:23:48Z",
+ "at": "2026-12-20T08:23:55Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
@@ -8,6 +9,69 @@
   "world:Going postal"
  ],
  "topics": [
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "fire",
+   "why": "planned: festival/date ahead with high demand last year",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 4,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": true,
+     "level": "planned"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "later",
+     "topic": "christmas-history",
+     "item": "All I want for Christmas is",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
+    }
+   ]
+  },
   {
    "topic": "niche:Ramayana (2026 film)",
    "name": "Ramayana (2026 film)",
@@ -87,7 +151,7 @@
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
      "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
-     "hours": 15,
+     "hours": 16,
      "level": "rising"
     }
    ]
@@ -131,69 +195,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 4,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "deferred",
-     "level": "watch"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "later",
-     "topic": "christmas-history",
-     "item": "All I want for Christmas is",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -318,7 +319,7 @@
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
-     "status": "stored",
+     "status": true,
      "level": "watch"
     }
    ]
@@ -336,6 +337,25 @@
      "title": "Seven-day rituals to conclude Karthika Masa Shiva Deeksha begin at Srisailam temple",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-day-rituals-to-conclude-karthika-masa-shiva-deeksha-begin-at-srisailam-temple/article71837543.ece",
      "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:ક્રિકેટ",
+   "name": "ક્રિકેટ",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:ક્રિકેટ",
+     "query": "ક્રિકેટ",
+     "traffic": 500,
+     "news": [
+      "પ્રધાનમંત્રીએ આ સપ્તાહે થયેલા ત્રણ વેપાર કરારોથી આર્થિક વિકાસ અને યુવાનો માટે વિશાળ તકો પર પ્રકાશ પાડ્યો"
+     ],
      "level": "rising"
     }
    ]
@@ -819,8 +839,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
