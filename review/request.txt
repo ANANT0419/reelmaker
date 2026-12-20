@@ -1,3 +1,6 @@
 # episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# trend special: Christmas (research chat). Scouting first.
+0064-bom-jesus-taj
+0065-santa-bishop-myra
+0066-kerala-christians-52ad
+0067-nativity-door
