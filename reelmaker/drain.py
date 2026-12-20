@@ -54,7 +54,8 @@ def configure(ep):
     m = ep["map"]
     CFG["box"] = tuple(m["box"])
     CFG["closeups"] = {k: tuple(v) for k, v in (m.get("closeups") or {}).items()}
-    CFG["counter"] = m.get("counter", "SEA LEVEL {v} M")
+    CFG["counter"] = m.get("counter", "SEA LEVEL {v} M")   # null / false = no counter (journey reels)
+    CFG["counter_plain"] = m.get("counter_plain", False)   # true: no thousands comma (years)
     CFG["id"] = ep["id"]
     shots = {}
     for sid, sp in m["shots"].items():
@@ -515,15 +516,43 @@ def word_time(words, key, default):
 def build_track(tl):
     """Per shot: start/end, view, level ramp and overlay timings."""
     shots = []
-    prev_view, prev_level = None, 0.0
+    prev_view, prev_level, prev_count = None, 0.0, None
     for s in tl["shots"]:
         p = CFG["shots"][s["id"]]
         t_at = word_time(s["words"], p.get("at"), s["end"] - 0.3)
-        shots.append({**p, "id": s["id"], "s0": s["start"], "s1": s["end"], "words": s["words"],
-                      "t_level": t_at, "from_level": prev_level, "from_view": prev_view or p["view"],
-                      "t_head": word_time(s["words"], p.get("head_at"), s["start"] + 0.4)})
-        prev_view, prev_level = p["view"], p["level"]
+        level = p.get("level", prev_level)               # journey reels leave the sea alone
+        count = p.get("count", prev_count)
+        sh = {**p, "id": s["id"], "s0": s["start"], "s1": s["end"], "words": s["words"], "level": level,
+              "t_level": t_at, "from_level": prev_level, "from_view": prev_view or p["view"],
+              "count": count, "from_count": prev_count if prev_count is not None else count,
+              "t_count": word_time(s["words"], p.get("count_at", p.get("at")), s["end"] - 0.3),
+              "t_head": word_time(s["words"], p.get("head_at"), s["start"] + 0.4)}
+        if p.get("route"):
+            r = p["route"]
+            t0 = word_time(s["words"], r.get("at"), s["start"] + FLY * 0.8)
+            sh["t_route"] = t0
+            sh["d_route"] = r.get("dur") or max(0.8, s["end"] - 0.35 - t0)
+            sh["route_pts"] = dense([tuple(q) for q in r["pts"]], 16)
+        shots.append(sh)
+        prev_view, prev_level, prev_count = p["view"], level, count
     return shots
+
+
+def count_at(sh, t):
+    """The counter's number when the map counts something other than sea level (years, km, people...)."""
+    a, b = sh.get("from_count"), sh.get("count")
+    if b is None:
+        return None
+    if a is None or a == b:
+        return b
+    t0 = sh["s0"] + (FLY * 0.6 if sh["from_view"] is not sh["view"] else 0.4)
+    return a + (b - a) * ease((t - t0) / max(0.4, sh["t_count"] - t0))
+
+
+def route_frac(sh, t):
+    if not sh.get("route"):
+        return None
+    return ease((t - sh["t_route"]) / sh["d_route"])
 
 
 def state_at(shots, t):
@@ -538,6 +567,11 @@ def state_at(shots, t):
     tilt = a[3] + (b[3] - a[3]) * k
     push = 1 - 0.06 * ease((t - sh["s0"] - FLY) / max(0.5, sh["s1"] - sh["s0"] - FLY))
     rel = relief_of(a) + (relief_of(b) - relief_of(a)) * k
+    f = route_frac(sh, t)
+    if f is not None and sh["route"].get("follow") and f > 0:
+        (hl, ho), _ = path_point(sh["route_pts"], f)       # lat/lon of the head (path_point works on any 2-D list)
+        wgt = ease((t - sh["t_route"]) / 0.8) * sh["route"].get("follow", 1.0)
+        lat, lon = lat + (hl - lat) * wgt, lon + (ho - lon) * wgt
     view = (lat, lon, wdt * push, tilt, rel)
     # sea level: from the previous level to the target, reached on the target word
     t0 = sh["s0"] + (FLY * 0.6 if sh["from_view"] is not sh["view"] else 0.4)
@@ -658,7 +692,128 @@ def person(phase):
     return fn
 
 
+# ---------- journeys (holiday map reels, Dec 20): a route that draws on with a moving icon ----------
+# route: {pts: [[lat, lon], ...], at: WORD, dur: s, icon: plane|ship|walker|dot, color: "#FFD23F", dashed: bool,
+#         arc: km (lift the line like a flight path), follow: 0..1 (camera tracks the head),
+#         stops: [[NAME, lat, lon], ...] (pin + label pop when the line reaches them), label: "6,000 KM"}
+def draw_plane(d, S):
+    blk, wh = (0, 0, 0), (255, 255, 255)
+    body = [(S * .12, S * .5), (S * .3, S * .44), (S * .86, S * .44), (S * .95, S * .5), (S * .86, S * .56), (S * .3, S * .56)]
+    wing = [(S * .45, S * .47), (S * .62, S * .47), (S * .42, S * .12), (S * .35, S * .12)]
+    wing2 = [(S * .45, S * .53), (S * .62, S * .53), (S * .42, S * .88), (S * .35, S * .88)]
+    tail = [(S * .14, S * .49), (S * .24, S * .49), (S * .16, S * .3), (S * .11, S * .3)]
+    tail2 = [(S * .14, S * .51), (S * .24, S * .51), (S * .16, S * .7), (S * .11, S * .7)]
+    for poly in (wing, wing2, tail, tail2, body):
+        d.polygon(poly, fill=wh, outline=blk, width=max(2, int(S * .03)))
+
+
+def draw_ship(d, S):
+    blk = (0, 0, 0)
+    d.polygon([(S * .1, S * .55), (S * .9, S * .55), (S * .75, S * .75), (S * .22, S * .75)], fill=(160, 40, 40), outline=blk, width=int(S * .03))
+    d.rectangle([S * .3, S * .38, S * .62, S * .55], fill=(255, 255, 255), outline=blk, width=int(S * .03))
+    d.rectangle([S * .48, S * .22, S * .56, S * .38], fill=(255, 210, 63), outline=blk, width=int(S * .025))
+
+
+def draw_dot(d, S):
+    d.ellipse([S * .3, S * .3, S * .7, S * .7], fill=(255, 210, 63), outline=(0, 0, 0), width=int(S * .06))
+
+
+def stamp_rot(im, draw_fn, size, centre, angle_deg, alpha=1.0):
+    S = int(size * 2)
+    c = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    draw_fn(ImageDraw.Draw(c), S)
+    c = c.rotate(angle_deg, resample=Image.BICUBIC).resize((size, size), Image.LANCZOS)
+    if alpha < 1:
+        c.putalpha(c.getchannel("A").point(lambda v: int(v * alpha)))
+    im.paste(c, (int(centre[0] - size / 2), int(centre[1] - size / 2)), c)
+
+
+def draw_route(im, sh, view, level, t):
+    f = route_frac(sh, t)
+    if not f or f <= 0:
+        return
+    r = sh["route"]
+    pts = sh["route_pts"]
+    seg = [math.dist(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
+    tot = sum(seg) or 1.0
+    acc, cum = 0.0, [0.0]
+    for L in seg:
+        acc += L; cum.append(acc / tot)
+    arc = r.get("arc", 0)
+    def scr(i):
+        la, lo = pts[i]
+        return to_screen(view, la, lo, ground_h(view, level, la, lo) + arc * math.sin(math.pi * cum[i]))
+    sp = []
+    for i in range(len(pts)):
+        if cum[i] > f:
+            # interpolate the head between i-1 and i
+            k = (f - cum[i - 1]) / max(1e-9, cum[i] - cum[i - 1])
+            la = pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * k
+            lo = pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * k
+            q = to_screen(view, la, lo, ground_h(view, level, la, lo) + arc * math.sin(math.pi * f))
+            if q:
+                sp.append(q)
+            break
+        q = scr(i)
+        if q:
+            sp.append(q)
+    d = ImageDraw.Draw(im)
+    col = hexs(r.get("color", "#FFD23F"))[0]
+    if len(sp) >= 2:
+        if r.get("dashed"):                               # even dashes along the screen length: 26 px on, 18 off
+            pos, on = 0.0, []
+            for a_, b_ in zip(sp, sp[1:]):
+                L = math.dist(a_, b_)
+                k0 = 0.0
+                while k0 < L:
+                    ph = (pos + k0) % 44
+                    step = min(L - k0, (26 - ph) if ph < 26 else (44 - ph))
+                    if ph < 26:
+                        on.append(((a_[0] + (b_[0] - a_[0]) * k0 / L, a_[1] + (b_[1] - a_[1]) * k0 / L),
+                                   (a_[0] + (b_[0] - a_[0]) * (k0 + step) / L, a_[1] + (b_[1] - a_[1]) * (k0 + step) / L)))
+                    k0 += max(step, 0.5)
+                pos += L
+            for a_, b_ in on:
+                d.line([a_, b_], fill=(0, 0, 0), width=15)
+            for a_, b_ in on:
+                d.line([a_, b_], fill=col, width=9)
+        else:
+            d.line(sp, fill=(0, 0, 0), width=15, joint="curve")
+            d.line(sp, fill=col, width=9, joint="curve")
+    # stops: pin + label once the line reaches them
+    fl = font("Montserrat-VF.ttf", 36, "ExtraBold")
+    for name, la, lo, *side in r.get("stops", []):
+        j = min(range(len(pts)), key=lambda i: (pts[i][0] - la) ** 2 + (pts[i][1] - lo) ** 2)
+        k = ease((f - cum[j] + 0.05) / 0.06) if f >= cum[j] - 0.05 else 0   # pops as the line arrives
+        if k <= 0:
+            continue
+        q = to_screen(view, la, lo, ground_h(view, level, la, lo) + arc * math.sin(math.pi * cum[j]))
+        if not q:
+            continue
+        rr = 10 + 6 * k
+        d.ellipse([q[0] - rr, q[1] - rr, q[0] + rr, q[1] + rr], fill=(255, 59, 141), outline=(255, 255, 255), width=4)
+        g = int(255 * k)
+        text_c(d, (q[0] + 26, q[1]) if side == ["r"] else (q[0] - 26, q[1]) if side == ["l"] else (q[0], q[1] - 46),
+               name, fl, (g, g, g), 5, "lm" if side == ["r"] else "rm" if side == ["l"] else "mm")
+    # the moving icon at the head
+    if sp:
+        head = sp[-1]
+        prev = sp[-2] if len(sp) >= 2 else head
+        ang = -math.degrees(math.atan2(head[1] - prev[1], head[0] - prev[0]))
+        icon = r.get("icon", "dot")
+        if icon == "walker":
+            stamp(im, person(t * 10), 60, (head[0], head[1] + 6))
+        else:
+            fn = {"plane": draw_plane, "ship": draw_ship, "dot": draw_dot}.get(icon, draw_dot)
+            stamp_rot(im, fn, 110 if icon != "dot" else 46, head, ang if icon == "plane" else 0)
+    if r.get("label") and f >= 0.98 and len(sp) >= 2:
+        m = sp[len(sp) // 2]
+        text_c(d, (m[0], m[1] + 70), r["label"], font("BebasNeue-Regular.ttf", 84), (255, 255, 255), 7)
+
+
+
 def icons(im, sh, view, level, t):
+    draw_route(im, sh, view, level, t)
     u = t - sh["s0"]
     d = ImageDraw.Draw(im)
     if sh.get("plug"):
@@ -921,9 +1076,14 @@ def overlay(img, shots, sh, view, level, t, pages, cut=None):
     fl = font("Montserrat-VF.ttf", 36, "ExtraBold")
     fcap = font("Montserrat-VF.ttf", 58, "Bold")
     # counter (always on)
-    lvl = int(round(level))
-    txt = CFG["counter"].format(v=f"{'-' if lvl < 0 else '+' if lvl > 0 else ''}{abs(lvl):,}")
-    if not (cut and cut.get("clip")):
+    cnt = count_at(sh, t)
+    if cnt is not None:                                    # counting something else: years, km, people...
+        v = int(round(cnt))
+        txt = CFG["counter"].format(v=str(v) if CFG.get("counter_plain") else f"{v:,}") if CFG["counter"] else ""
+    else:
+        lvl = int(round(level))
+        txt = CFG["counter"].format(v=f"{'-' if lvl < 0 else '+' if lvl > 0 else ''}{abs(lvl):,}") if CFG["counter"] else ""
+    if txt and not (cut and cut.get("clip")):
         text_c(d, (W / 2, 150), txt, fc, (255, 255, 255), 7)
     # headline: pops on its word
     if sh.get("head") and t >= sh["t_head"] and not cut:

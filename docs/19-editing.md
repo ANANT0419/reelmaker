@@ -196,6 +196,14 @@ map:
   structure's known `height_m` (from `base` to `top`). `submerge: true` when it goes fully under (underwater view).
   Tagged ILLUSTRATIVE; the depth is an estimate claim. Every build writes `review/<id>/drown-<photo>.jpg`, a grid
   in photo fractions, to read `base`/`top`/`x` off exactly. Example: episodes/0080-melt-all-ice.yaml.
+- No counter / other counters (journey reels): `counter: null` hides it; a shot `count: 1911` (with `count_at: WORD`)
+  makes the counter show that number instead of the sea level, eased from the previous shot's count
+  (`counter: "YEAR {v}"`, `counter_plain: true` for years without a thousands comma). Shots without `level` keep
+  the sea where it is.
+- Journey: `route: {pts: [[lat, lon], ...], at: WORD, dur: s, icon: plane|ship|walker|dot, arc: km, follow: 0-1,
+  dashed: true, color: "#FFD23F", stops: [[NAME, lat, lon, r|l?], ...], label: "1,300 KM"}` draws the line on from
+  the word with the icon at its head (planes turn with the path), pops each stop as the line reaches it, and
+  `follow` lets the camera track the head. Lines over sea need points over sea (add waypoints round coasts).
 - Checks before a build: `python -m reelmaker.drain EP.yaml --still 3 10 20` writes PNG stills to `out/`.
   Keep labels clear of the counter and headline (top 420 px) and the caption (y 1400-1600).
 - Facts as always: every number on screen is a claim with a source; the depths come from the data itself (cite NOAA).
