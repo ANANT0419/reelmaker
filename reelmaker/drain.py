@@ -705,15 +705,37 @@ def photo_path(name):
 
 
 def load_photo(d):
+    """The photo on a 1080x1920 canvas. fit "cover" (default) fills the frame; fit "width" shows the whole
+    photo across the frame (wide landmarks), today's waterline at `base_y` px, sky extended above and the
+    river continued below as drawn water."""
+    from scipy.ndimage import gaussian_filter
     im = Image.open(photo_path(d["photo"])).convert("RGB")
     w, h = im.size
-    s = max(W / w, H / h)
-    sw, sh_ = int(round(w * s)), int(round(h * s))
-    ox = (sw - W) * d.get("focus_x", 0.5); oy = (sh_ - H) * d.get("focus_y", 0.5)
-    im = im.resize((sw, sh_), Image.LANCZOS).crop((int(ox), int(oy), int(ox) + W, int(oy) + H))
-    tr = lambda fy: fy * sh_ - int(oy)
-    return {"img": np.asarray(im).astype(np.float32), "base": tr(d["base"]), "top": tr(d["top"]),
-            "x": d.get("x", 0.5) * sw - int(ox)}
+    if d.get("fit") == "width":
+        s = W / w * d.get("zoom", 1.0)
+        sw, sh_ = int(round(w * s)), int(round(h * s))
+        ox = int((sw - W) * d.get("focus_x", 0.5))
+        oy = int(d["base"] * sh_ - d.get("base_y", 1150))
+        a = np.asarray(im.resize((sw, sh_), Image.LANCZOS)).astype(np.float32)[:, ox:ox + W]
+        canvas = np.zeros((H, W, 3), np.float32)
+        y0, y1 = max(0, -oy), min(H, sh_ - oy)
+        canvas[y0:y1] = a[y0 + oy:y1 + oy]
+        if y0 > 0:                                    # sky above: a smooth gradient from the photo's top edge
+            strip = gaussian_filter(a[:20].mean(0), (W / 3, 0), mode="nearest")
+            g = np.linspace(0.82, 1.0, y0, dtype=np.float32)[:, None, None]
+            canvas[:y0] = strip[None] * g
+            f = min(90, y1 - y0)                      # feather the seam into the photo
+            k = np.linspace(0, 1, f, dtype=np.float32)[:, None, None]
+            canvas[y0:y0 + f] = canvas[y0:y0 + f] * k + strip[None] * (1 - k)
+        floor = y1
+    else:
+        s = max(W / w, H / h)
+        sw, sh_ = int(round(w * s)), int(round(h * s))
+        ox = int((sw - W) * d.get("focus_x", 0.5)); oy = int((sh_ - H) * d.get("focus_y", 0.5))
+        canvas = np.asarray(im.resize((sw, sh_), Image.LANCZOS).crop((ox, oy, ox + W, oy + H))).astype(np.float32)
+        floor = H
+    return {"img": canvas, "base": d["base"] * sh_ - oy, "top": d["top"] * sh_ - oy,
+            "x": d.get("x", 0.5) * sw - ox, "floor": floor}
 
 
 def drown_state(sh, t):
@@ -733,10 +755,10 @@ def drown_frame(sh, t):
     ywx = yw + 5 * np.sin(X * 0.017 + u * 2.1) + 2.5 * np.sin(X * 0.051 - u * 3.3)
     img = P["img"].copy()
     Y = G["Yg"]; Xg = G["Xg"]
-    under = Y > ywx[None, :]
+    under = (Y > ywx[None, :]) | (Y >= P["floor"])
     if under.any():
         yy, xx = np.nonzero(under)
-        dd = yy - ywx[xx]                                  # depth below the surface, px (= nearer the camera)
+        dd = np.maximum(yy - ywx[xx], 0)                   # depth below the surface, px (= nearer the camera)
         N = G["noise"]; n = N.shape[0]
         sc = 1 + dd / 140.0                                # ripples grow towards the camera (perspective)
         from scipy.ndimage import map_coordinates
@@ -755,7 +777,7 @@ def drown_frame(sh, t):
         # light on ripple crests (slope of the noise), stronger where the reflection is bright
         crest = np.clip(n1 - nx, 0, None)
         bright = refl.mean(-1) / 255.0
-        col += (np.clip(crest * 14 - 0.35, 0, 1) * (35 + 90 * bright) * np.exp(-dd / 600.0))[:, None]
+        col += (np.clip(crest * 6 - 0.45, 0, 1) * (15 + 35 * bright) * np.exp(-dd / 600.0))[:, None]
         # foam at the waterline
         foam = np.clip(1 - dd / 6.0, 0, 1)[:, None] * 0.5
         col = col * (1 - foam) + 235 * foam
@@ -778,7 +800,9 @@ def drown_overlay(im, info, level):
             d.line([(x, y0 - 6), (x, y1 + 14)], fill=(255, 210, 63), width=8)
             d.polygon([(x - 20, y1 + 30), (x + 20, y1 + 30), (x, y1 + 2)], fill=(255, 210, 63), outline=(0, 0, 0))
             m = int(round(info["d"]["water_m"] * info["rise"]))
-            text_c(d, (x + 30, (y0 + y1) / 2), f"+{m} M", font("BebasNeue-Regular.ttf", 84), (255, 210, 63), 7, "lm")
+            left = x > W - 260
+            text_c(d, (x - 30 if left else x + 30, (y0 + y1) / 2), f"+{m} M", font("BebasNeue-Regular.ttf", 84),
+                   (255, 210, 63), 7, "rm" if left else "lm")
     if info["d"].get("name"):
         text_c(d, (W / 2, 440), info["d"]["name"], font("Montserrat-VF.ttf", 40, "ExtraBold"), (255, 255, 255), 6)
     # tag: the water is drawn, the photo is real
