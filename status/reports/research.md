@@ -1,5 +1,6 @@
 # Research & scripts chat: reports (newest first)
 
+- 2026-12-20 09:10Z · Owner OK'd the 8 next-batch titles (in chat). Christmas special scripted (trend brief): 0064 Bom Jesus older than the Taj, 0065 Santa was a bishop from Turkey, 0066 India's oldest Christians date their faith to 52 AD (tradition; proof: 849 copper plates signed in Arabic, Persian, Hebrew), 0067 bow to enter Bethlehem's church. 25-29 s each, statement titles. Scouting on `render/trend-christmas`; ready by Dec 23. Next: script the 8-title batch while Christmas builds, then New Year (ready by Dec 28).
 - 2026-12-20 08:30Z · **Next regular batch (owner's new genres, via lead): proposed titles. NEEDS OWNER: OK titles** (or swap any) before I script. All statement titles, ~25-35 s, one visible wonder in frame 1, real photos only:
   1. *Roman Concrete Can Heal Its Own Cracks* (ancient tech): lime lumps in the mix seal cracks when water gets in; MIT tested it in 2023 (Science Advances). Frame 1: the Pantheon's 1,900-year-old unreinforced dome.
   2. *Divers Found a 2,000-Year-Old Computer in a Shipwreck* (ancient tech + lost and found): the Antikythera mechanism, sponge divers 1900-01, gears that predicted eclipses. Frame 1: the corroded gear fragment.

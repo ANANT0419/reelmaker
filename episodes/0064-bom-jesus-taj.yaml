@@ -1,0 +1,99 @@
+# Episode 0064: Goa's Basilica of Bom Jesus was finished (1605) before work on the Taj Mahal began (1632); Francis Xavier's silver casket (trend special: Christmas, 1/4; brief from trend chat Dec 20)
+# follow-up idea (double-down): Se Cathedral, Old Goa (one of Asia's largest churches) or Goa's 'Golden Bell'
+id: "0064"
+slug: bom-jesus-taj
+status: draft   # research chat 2026-12-20
+special: true   # trend special (docs/16-trends.md): Christmas
+special_at: "2026-12-24T05:00:00Z"   # 10:30 IST Dec 24 (trend chat)
+upload_title: "This Goa Church Is Older Than the Taj Mahal"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [GOA, BOM, JESUS, TAJ, MAHAL, XAVIER, SILVER, UNESCO]
+hashtags: ["#Goa", "#Christmas", "#TajMahal", "#Shorts"]
+cover: {text: "Older than the *Taj Mahal*", image: front, kicker: "OLD GOA · 1605", color: subject}
+description: |
+  This church in India is older than the Taj Mahal. The Basilica of Bom Jesus in Old Goa, the former capital of Portuguese India, was begun in 1594 and consecrated in May 1605. Work on the Taj Mahal in Agra began in 1632.
+  Inside lies Saint Francis Xavier, the Jesuit missionary who died in 1552 off the coast of China. His body rests in a glass container inside a silver casket made by Goan silversmiths in 1636-37, and it is brought down for public viewing about once every ten years.
+  The basilica is part of the "Churches and Convents of Goa", a UNESCO World Heritage Site since 1986.
+
+  Have you been inside? Part of our Christmas series.
+
+photos_wanted:
+  front: {q: "Basilica of Bom Jesus Goa facade", need: "the red laterite front of the Basilica of Bom Jesus, Old Goa, whole, daylight, portrait-friendly"}
+  taj: {q: "Taj Mahal", need: "the Taj Mahal, front view, clear sky"}
+  inside: {q: "Basilica of Bom Jesus interior altar", need: "inside the Basilica of Bom Jesus: the gilded main altar"}
+  casket: {q: "Tomb of St Francis Xavier Bom Jesus silver casket", need: "the silver casket / tomb of St Francis Xavier in the Basilica of Bom Jesus"}
+  oldgoa: {q: "Old Goa churches", need: "Old Goa's churches from a distance or above, showing more than one church"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "The Basilica of Bom Jesus, Old Goa: construction began 1594; consecrated May 1605 by Archbishop Aleixo de Menezes.", sources: ["https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"]}
+  - {id: c2, status: fact, text: "The Taj Mahal was commissioned in 1631; construction started in 1632; the mausoleum was completed in 1648 and the complex in 1653.", sources: ["https://en.wikipedia.org/wiki/Taj_Mahal"]}
+  - {id: c3, status: fact, text: "St Francis Xavier died on 3 December 1552 on Shangchuan Island, China; his body rests in the Basilica of Bom Jesus, in a glass container encased in a silver casket made by Goan silversmiths in 1636-1637.", sources: ["https://en.wikipedia.org/wiki/Francis_Xavier", "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"]}
+  - {id: c4, status: fact, text: "The body is brought down for public exposition about once every ten years.", sources: ["https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"]}
+  - {id: c5, status: fact, text: "The Churches and Convents of Goa, including Bom Jesus, were inscribed as a UNESCO World Heritage Site in 1986.", sources: ["https://whc.unesco.org/en/list/234/", "https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Basilica of Bom Jesus, Taj Mahal, Francis Xavier, Churches and convents of Goa. Not said: 'incorrupt' body (a belief; not needed).
+
+shots:
+  - id: hook
+    say: "This Indian church is older than the Taj Mahal."
+    claims: [c1, c2]
+    template: photo
+    image: front
+    top: {kicker: "OLD GOA · INDIA", head: "OLDER THAN THE TAJ", color: subject}
+    hits: [{at: TAJ, fx: thud}]
+    visuals:
+      - {image: front}
+      - {at: TAJ, split: [front, taj], labels: ["BOM JESUS · 1605", "TAJ MAHAL · 1632"]}
+  - id: when
+    say: "The Basilica of Bom Jesus in Goa was finished in sixteen oh five."
+    claims: [c1]
+    template: photo
+    image: front
+    top: {kicker: "BASILICA OF BOM JESUS", head: "1605", color: sacred}
+    visuals:
+      - {image: inside}
+  - id: taj
+    say: "Work on the Taj Mahal didn't even start until sixteen thirty-two."
+    claims: [c2]
+    template: photo
+    image: taj
+    top: {kicker: "TAJ MAHAL · AGRA", head: "STARTED 1632", color: emph}
+    visuals:
+      - {image: taj}
+  - id: rehook
+    say: "And inside lies a saint who died in fifteen fifty-two."
+    claims: [c3]
+    template: photo
+    image: casket
+    top: {kicker: "INSIDE", head: "A SAINT'S TOMB", color: pivot}
+    hits: [{at: SAINT, fx: boom}]
+    visuals:
+      - {image: casket}
+  - id: xavier
+    say: "Saint Francis Xavier rests in a silver casket, brought down for the public about once every ten years."
+    claims: [c3, c4]
+    template: photo
+    image: casket
+    top: {kicker: "FRANCIS XAVIER", head: "A SILVER CASKET", color: sacred}
+    visuals:
+      - {image: casket}
+      - {at: BROUGHT, image: inside, top: {kicker: "ABOUT ONCE", head: "EVERY 10 YEARS", color: emph}}
+  - id: unesco
+    say: "Since nineteen eighty-six, it's part of a UNESCO World Heritage Site."
+    claims: [c5]
+    template: photo
+    image: oldgoa
+    top: {kicker: "UNESCO · 1986", head: "WORLD HERITAGE", color: emph}
+    visuals:
+      - {image: oldgoa}
+  - id: question
+    say: "Have you been inside? Tell me below."
+    claims: [c1]
+    template: end_question
+    image: front
+    top: {kicker: "MERRY CHRISTMAS", head: "BEEN INSIDE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: front}
