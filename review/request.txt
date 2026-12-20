@@ -1,4 +1,6 @@
-0068
-0069
-0070
-0071
+# episodes to build on render/* branches (one per line)
+# trend special: New Year (research chat). Scouting first.
+0068-year-started-march
+0069-india-new-years
+0070-akitu-4000-years
+0071-calendar-skipped-days
