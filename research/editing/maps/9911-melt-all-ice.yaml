@@ -1,0 +1,47 @@
+id: "9911"
+slug: melt-all-ice-sample
+status: draft            # map sample (owner picked the idea, Dec 20); not in episodes/, not in the live queue
+voice: am_michael
+speed: 1.12
+subject_words: [INDIA, MUMBAI, KOLKATA, PATNA, KARACHI, SURAT, KUTCH, DELHI, BENGALURU, ANTARCTICA, GREENLAND]
+format: map
+map:
+  box: [-28, 40, 42, 118]
+  closeups:
+    mumbai: [17.5, 21.0, 69.8, 73.8]
+    bengal: [20.5, 27.5, 84.0, 92.5]
+    gujarat: [20.0, 25.5, 66.5, 73.5]
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [21.0, 80.0, 2600, 0], level: 1, at: INDIA, head: ["MELT ALL THE ICE", "WHAT HAPPENS TO INDIA?"], head_at: MELT,
+           labels: [[INDIA, 22.5, 78.5], [ARABIAN SEA, 15.0, 66.0], [BAY OF BENGAL, 16.0, 88.0]]}
+    ice: {view: [22.0, 80.5, 3000, 22, 8], level: 8, at: SEVEN, head: ["+65 M", "IF ALL THE ICE MELTED"], head_at: SEVEN,
+          labels: [[INDIA, 22.5, 78.5]]}
+    mumbai: {view: [19.1, 72.9, 260, 36, 14], level: 15, at: FIFTEEN, head: ["+15 M", "MUMBAI GOES UNDER"], head_at: MUMBAI,
+             labels: [[MUMBAI, 19.08, 72.88, u]]}
+    bengal: {view: [22.6, 88.6, 700, 38, 12], level: 20, at: TWENTY, head: ["+20 M", "THE DELTA IS SEA"], head_at: KOLKATA,
+             labels: [[KOLKATA, 22.57, 88.36, u], [SUNDARBANS, 21.9, 89.2]]}
+    patna: {view: [23.6, 86.4, 1300, 46, 10], level: 65, at: SIXTY, head: ["+65 M", "THE SEA AT PATNA"], head_at: PATNA,
+            labels: [[PATNA, 25.59, 85.14, u]], lines: [[[[21.65, 88.1], [25.59, 85.14]], "485 KM", ALMOST]]}
+    west: {view: [23.0, 70.0, 1000, 38, 10], level: 65, at: null, head: ["+65 M", "KUTCH IS OPEN SEA"], head_at: RANN,
+           labels: [[KARACHI, 24.86, 67.0, u], [SURAT, 21.17, 72.83, r], [RANN OF KUTCH, 23.9, 70.2]]}
+    dry: {view: [20.5, 79.5, 2800, 0], level: 65, at: null, head: ["STILL DRY", "DELHI AND BENGALURU"], head_at: DELHI,
+          labels: [[DELHI, 28.61, 77.21], [BENGALURU, 12.97, 77.59]], pins: [[28.61, 77.21], [12.97, 77.59]]}
+    question: {view: [21.0, 80.0, 3100, 0], level: 65, at: null, head: ["WHERE WOULD", "YOU MOVE?"], head_at: WHERE}
+claims:
+  - {id: c1, status: fact, text: "If the entire Antarctic Ice Sheet melted, sea level would rise about 58 m; the Greenland Ice Sheet holds about 7.4 m.", sources: ["https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"]}
+  - {id: c2, status: estimate, text: "Mumbai's elevation is about 14 m, so a 15 m rise would put most of the city under water (ignoring defences, land rebound and tides).", sources: ["https://en.wikipedia.org/wiki/Mumbai", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c3, status: estimate, text: "Kolkata is about 9 m above sea level and the Sundarbans delta lies near sea level; a 20 m rise floods both.", sources: ["https://en.wikipedia.org/wiki/Kolkata", "https://en.wikipedia.org/wiki/Sundarbans", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c4, status: estimate, text: "Patna is about 53 m above sea level and about 485 km from today's coast; with the sea 65 m higher the Bay of Bengal reaches it up the Ganga plain (NOAA ETOPO1, connected flooding).", sources: ["https://en.wikipedia.org/wiki/Patna", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c5, status: estimate, text: "Karachi and Surat lie about 10-15 m above sea level and the Rann of Kutch is a low salt flat; all are below a 65 m higher sea (NOAA ETOPO1).", sources: ["https://en.wikipedia.org/wiki/Rann_of_Kutch", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c6, status: fact, text: "Delhi is about 200-250 m above sea level; Bengaluru about 900 m (NOAA ETOPO1 ~905 m at the city centre).", sources: ["https://en.wikipedia.org/wiki/Delhi", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: c7, status: fact, text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+shots:
+  - {id: hook, say: "Let's melt all the ice on Earth, and see what's left of India.", claims: [c7]}
+  - {id: ice, say: "Antarctica alone would raise the sea fifty-eight metres. Greenland adds about seven more.", claims: [c1]}
+  - {id: mumbai, say: "At fifteen metres, most of Mumbai is under water.", claims: [c2]}
+  - {id: bengal, say: "At twenty, Kolkata and the whole Sundarbans delta are sea.", claims: [c3]}
+  - {id: patna, say: "Keep going. At sixty-five, the Bay of Bengal reaches Patna, almost five hundred kilometres inland.", claims: [c4]}
+  - {id: west, say: "Karachi and Surat are gone too, and the Rann of Kutch is open sea.", claims: [c5]}
+  - {id: dry, say: "But Delhi, two hundred metres up, stays dry. So does Bengaluru, at nine hundred.", claims: [c6]}
+  - {id: question, say: "So, where would you move?", claims: [c7]}
