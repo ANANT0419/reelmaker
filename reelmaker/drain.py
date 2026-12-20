@@ -119,6 +119,16 @@ def ensure_data():
                 img[y0:y1, x0:x1] = np.asarray(Image.open(io.BytesIO(raw)).convert("RGB"))
         np.save(path, img)   # row 0 = north
 
+    for sp in CFG["shots"].values():                  # video clips (e.g. NASA footage, public domain)
+        c = sp.get("clip")
+        if c and c.get("url"):
+            dst = clip_path(c)
+            if not dst.exists():
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                raw = fetch(c["url"], 600)
+                if raw is None:
+                    raise SystemExit(f"clip unavailable: {c['url']}")
+                dst.write_bytes(raw)
     bs, bn, bw, be = s, n, w, e
     if not relief(DATA_DIR / f"etopo1-{key(CFG['box'])}.npz", ETOPO1, "altitude"):
         raise SystemExit("ETOPO1 base relief is required (NOAA ERDDAP unreachable)")
@@ -693,6 +703,39 @@ def icons(im, sh, view, level, t):
                 stamp(im, person(t * 10 + j * 2.1), 54, (x, y - 6), 1.0, ease(f * 6))
 
 
+# ---------- video clip opener (owner, Dec 20: "a quick transition of ice melting") ----------
+# `clip: {url | file, start, until (word), focus_x, credit}`: real footage from the shot start until the word,
+# cropped to portrait, then a quick dissolve into the map. Credit shown as a small tag.
+def clip_path(c):
+    if c.get("file"):
+        return Path(c["file"])
+    return DATA_DIR / "clips" / Path(c["url"].split("?")[0]).name
+
+
+def clip_end(sh):
+    return word_time(sh["words"], sh["clip"].get("until"), sh["s0"] + 2.5) - 0.05
+
+
+def clip_frame(sh, t):
+    c = sh["clip"]
+    src = c.get("start", 0.0) + max(0.0, t - sh["s0"]) * c.get("speed", 1.0)
+    fx = c.get("focus_x", 0.5)
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{src:.3f}", "-i", str(clip_path(c)), "-frames:v", "1",
+                        "-vf", f"scale=-2:{H},crop={W}:{H}:(iw-{W})*{fx}:0", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                       capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.uint8).reshape(H, W, 3)
+
+
+def clip_overlay(im, c):
+    d = ImageDraw.Draw(im)
+    f = font("Montserrat-VF.ttf", 26, "ExtraBold")
+    tag = c.get("credit", "")
+    if tag:
+        tw = d.textlength(tag, font=f)
+        d.rounded_rectangle([W / 2 - tw / 2 - 18, 1290, W / 2 + tw / 2 + 18, 1336], 10, fill=(0, 0, 0))
+        d.text((W / 2, 1313), tag, font=f, fill=(255, 255, 255), anchor="mm")
+
+
 # ---------- drowned-landmark cutaway (owner, Dec 20: "show how real life would look if it drowned") ----------
 # A shot with `drown:` cuts from the map to a real photo of the place; water rises from today's waterline to
 # the true height (scaled from the structure's known height), drawn in code: reflection, ripples, foam line.
@@ -777,7 +820,7 @@ def drown_frame(sh, t):
     P = G["photos"][d["photo"]]
     u = t - t0
     target = P["base"] - d["water_m"] / d["height_m"] * (P["base"] - P["top"])
-    rise = ease((u - 0.4) / 2.6)
+    rise = ease((u - 0.3) / (2.0 if d.get("submerge") else 2.6))
     yw = P["base"] + (target - P["base"]) * rise
     X = np.arange(W, dtype=np.float32)
     ywx = yw + 5 * np.sin(X * 0.017 + u * 2.1) + 2.5 * np.sin(X * 0.051 - u * 3.3)
@@ -810,6 +853,28 @@ def drown_frame(sh, t):
         foam = np.clip(1 - dd / 6.0, 0, 1)[:, None] * 0.5
         col = col * (1 - foam) + 235 * foam
         img[yy, xx] = col
+    if d.get("submerge"):
+        k = float(np.clip((80 - yw) / 260.0, 0, 1))
+        if k > 0:
+            from scipy.ndimage import map_coordinates
+            if "uw" not in P:
+                from scipy.ndimage import gaussian_filter
+                src = P["img"].copy()
+                if P["floor"] < H:                         # below the photo: the photo's bottom rows, mirrored
+                    n_ = H - P["floor"]
+                    src[P["floor"]:] = src[max(0, P["floor"] - n_):P["floor"]][::-1][:n_]
+                b = gaussian_filter(src, (6, 6, 0))
+                P["uw"] = b * np.array([0.38, 0.62, 0.66], np.float32) + np.array([8, 34, 44], np.float32)
+            N = G["noise"]
+            Yf, Xf = G["Yg"], G["Xg"]
+            wob = map_coordinates(N, [Yf / 9 + u * 9, Xf / 9], order=1, mode="grid-wrap")
+            sx = np.clip(Xf + wob * 6, 0, W - 1).astype(np.int32)
+            uw = P["uw"][Yf.astype(np.int32), sx]
+            ca = map_coordinates(N, [Yf / 11 - u * 7, Xf / 11 + u * 2], order=1, mode="grid-wrap")
+            caust = np.clip(1 - np.abs(ca) * 3.2, 0, 1) ** 2 * np.exp(-Yf / 700.0) * 26
+            depth = np.clip(Yf / H, 0, 1)[..., None]
+            uw = uw * (1 - 0.35 * depth) + caust[..., None] * np.array([0.8, 1.0, 1.0], np.float32)
+            img = img * (1 - k) + uw * k
     return np.clip(img, 0, 255).astype(np.uint8), {"yw": yw, "base": P["base"], "x": P["x"], "rise": rise,
                                                    "target": target, "d": d, "u": u}
 
@@ -822,7 +887,8 @@ def drown_overlay(im, info, level):
         for x0 in range(30, W - 30, 46):
             d.line([(x0, y0), (x0 + 24, y0)], fill=(0, 0, 0), width=7)
             d.line([(x0, y0), (x0 + 24, y0)], fill=(255, 255, 255), width=3)
-        text_c(d, (40, y0 + 34), "TODAY", font("Montserrat-VF.ttf", 30, "ExtraBold"), (255, 255, 255), 5, "lm")
+        text_c(d, (40, y0 + 34), info["d"].get("today", "TODAY"), font("Montserrat-VF.ttf", 30, "ExtraBold"), (255, 255, 255), 5, "lm")
+        y1 = max(y1, 470)
         if y0 - y1 > 60:
             d.line([(x, y0 - 6), (x, y1 + 14)], fill=(0, 0, 0), width=14)
             d.line([(x, y0 - 6), (x, y1 + 14)], fill=(255, 210, 63), width=8)
@@ -843,7 +909,9 @@ def drown_overlay(im, info, level):
 
 def overlay(img, shots, sh, view, level, t, pages, cut=None):
     im = Image.fromarray(img)
-    if cut:
+    if cut and cut.get("clip"):
+        clip_overlay(im, cut["clip"])
+    elif cut:
         drown_overlay(im, cut, level)
     else:
         icons(im, sh, view, level, t)
@@ -855,7 +923,8 @@ def overlay(img, shots, sh, view, level, t, pages, cut=None):
     # counter (always on)
     lvl = int(round(level))
     txt = CFG["counter"].format(v=f"{'-' if lvl < 0 else '+' if lvl > 0 else ''}{abs(lvl):,}")
-    text_c(d, (W / 2, 150), txt, fc, (255, 255, 255), 7)
+    if not (cut and cut.get("clip")):
+        text_c(d, (W / 2, 150), txt, fc, (255, 255, 255), 7)
     # headline: pops on its word
     if sh.get("head") and t >= sh["t_head"] and not cut:
         k = ease((t - sh["t_head"]) / 0.35)
@@ -912,8 +981,9 @@ def overlay(img, shots, sh, view, level, t, pages, cut=None):
                 text_c(d, (W / 2, 1450 + i * 72), ln, fcap, (255, 255, 255), 6)
             break
     # source line
-    d.text((W - 40, H - 60), SOURCE_LINE, font=font("Montserrat-VF.ttf", 24, "SemiBold"), fill=(230, 230, 230),
-           anchor="rm", stroke_width=3, stroke_fill=(0, 0, 0))
+    if not (cut and cut.get("clip")):
+        d.text((W - 40, H - 60), SOURCE_LINE, font=font("Montserrat-VF.ttf", 24, "SemiBold"), fill=(230, 230, 230),
+               anchor="rm", stroke_width=3, stroke_fill=(0, 0, 0))
     return np.asarray(im)
 
 
@@ -921,6 +991,14 @@ def frame(args):
     i, fps, shots, pages = args
     t = i / fps
     sh, view, level = state_at(shots, t)
+    if sh.get("clip"):
+        te = clip_end(sh)
+        if t < te + 0.3:
+            img = clip_frame(sh, min(t, te))
+            if t > te:                                     # quick dissolve into the map
+                k = ease((t - te) / 0.3)
+                img = (img * (1 - k) + render_map(view, level) * k).astype(np.uint8)
+            return overlay(img, shots, sh, view, level, t, pages, cut={"clip": sh["clip"]}).tobytes()
     if sh.get("drown"):
         d, t0 = drown_state(sh, t)
         if t >= t0:

@@ -8,6 +8,8 @@ upload_title: "What if all the ice melted? India at +65 m"
 description: "Melt every ice sheet on Earth and the sea rises about 65 m. Here is what that does to India, drawn from NOAA elevation data."
 photos:
   howrah: "unsplash:KucspYX1Ft0"      # side view across the Hooghly (test 9912)
+  golghar: "File:Golghar - Patna (2).jpg"   # scout pick #1: whole dome with its base
+  gateway: "unsplash:yfXgoFroysY"          # scout pick #4: from the harbour, sea in front
 photos_wanted:
   golghar: {q: "Golghar Patna", need: "the Golghar granary in Patna, whole, seen from the ground with its base and surroundings, daylight, high resolution"}
   gateway: {q: "Gateway of India", need: "the Gateway of India in Mumbai seen from the harbour side with the sea in front of it, whole arch, daylight, high resolution"}
@@ -32,11 +34,11 @@ map:
     patna: {view: [23.6, 86.4, 1300, 46, 10], level: 65, at: SIXTY, head: ["+65 M", "THE SEA AT PATNA"], head_at: PATNA,
             labels: [[PATNA, 25.59, 85.14, u]], lines: [[[[21.65, 88.1], [25.59, 85.14]], "485 KM", ALMOST]]}
     golghar: {view: [23.6, 86.4, 1300, 46, 10], level: 65, at: null,
-              drown: {photo: golghar, base: 0.85, top: 0.35, x: 0.5, height_m: 29, water_m: 12, today: "GROUND TODAY", name: "GOLGHAR, PATNA"}}
+              drown: {photo: golghar, fit: width, zoom: 1.0, focus_x: 0.5, base_y: 1250, base: 0.83, top: 0.19, x: 0.48, height_m: 29, water_m: 12, today: "GROUND TODAY", name: "GOLGHAR, PATNA"}}
     howrah: {view: [22.6, 88.6, 700, 38, 12], level: 65, at: null,
              drown: {photo: howrah, fit: width, zoom: 1.0, focus_x: 0.5, base_y: 1180, base: 0.79, top: 0.53, x: 0.23, height_m: 82, water_m: 65, name: "HOWRAH BRIDGE, KOLKATA"}}
     gateway: {view: [19.1, 72.9, 400, 36, 14], level: 65, at: null,
-              drown: {photo: gateway, base: 0.8, top: 0.3, x: 0.5, height_m: 29, water_m: 65, submerge: true, name: "GATEWAY OF INDIA, MUMBAI"}}
+              drown: {photo: gateway, fit: width, zoom: 1.25, focus_x: 0.5, base_y: 1250, base: 0.87, top: 0.13, x: 0.5, height_m: 29, water_m: 65, submerge: true, today: "SEA TODAY", name: "GATEWAY OF INDIA, MUMBAI"}}
     dry: {view: [20.5, 79.5, 2800, 0], level: 65, at: null, head: ["STILL DRY", "DELHI AND BENGALURU"], head_at: DELHI,
           labels: [[DELHI, 28.61, 77.21], [BENGALURU, 12.97, 77.59]], pins: [[28.61, 77.21], [12.97, 77.59]]}
     question: {view: [21.0, 80.0, 3100, 0], level: 65, at: null, head: ["WHERE WOULD", "YOU MOVE?"], head_at: WHERE}
