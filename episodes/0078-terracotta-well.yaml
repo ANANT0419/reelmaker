@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Why archaeologists still haven't opened the first emperor's tomb
 id: "0078"
 slug: terracotta-well
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "Farmers Digging a Well Found an Army of Clay Soldiers"   # statement
 voice: am_michael
 speed: 1.16
@@ -32,7 +32,7 @@ claims:
   - {id: c2, status: fact, text: "It depicts the armies of Qin Shi Huang, the first emperor of China, and was buried with him in 210-209 BC to protect him in his afterlife.", sources: ["https://en.wikipedia.org/wiki/Terracotta_Army"]}
   - {id: c3, status: estimate, text: "Estimates from 2007: the three pits hold more than 8,000 soldiers, 130 chariots with 520 horses and 150 cavalry horses, the majority still in situ.", sources: ["https://en.wikipedia.org/wiki/Terracotta_Army"]}
   - {id: c4, status: fact, text: "They were digging the well during a drought to water their crops; Yang Zhifa was later hired by the museum and for many years signed books in its souvenir shop.", sources: ["https://en.wikipedia.org/wiki/Yang_Zhifa"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Terracotta Army. 'Hit pieces of terracotta' is in the description only (from news coverage cited on Wikipedia); the script says 'found'. Yang Zhifa is not shown (no labels over faces; no free photo).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Terracotta Army. 'Hit pieces of terracotta' is in the description only (from news coverage cited on Wikipedia); the script says 'found'. Yang Zhifa is not shown (no labels over faces; no free photo). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
 
 shots:
   - id: hook

@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Oxford University is older than the Aztec Empire
 id: "0076"
 slug: cleopatra-moon-landing
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "Cleopatra Lived Closer to the Moon Landing Than to the Pyramids"   # statement
 voice: am_michael
 speed: 1.16
@@ -36,7 +36,7 @@ claims:
   - {id: c3, status: fact, text: "Apollo 11 landed on the Moon on 20 July 1969.", sources: ["https://en.wikipedia.org/wiki/Apollo_11"]}
   - {id: c4, status: fact, text: "Arithmetic: pyramid to Cleopatra ≈ 2,470-2,670 years (whichever estimate); Cleopatra to Apollo 11 = 1,998 years. The comparison holds across the whole range of pyramid dates.", sources: ["https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza", "https://en.wikipedia.org/wiki/Cleopatra"]}
   - {id: c5, status: fact, text: "The Colosseum was completed in AD 80 (~1,946 years ago); the Great Pyramid was ~2,470-2,670 years old when Cleopatra died, so older to her than the Colosseum is to us.", sources: ["https://en.wikipedia.org/wiki/Colosseum", "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Great Pyramid of Giza, Cleopatra. The pyramid date is an estimate (stamp).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Great Pyramid of Giza, Cleopatra. The pyramid date is an estimate (stamp). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
 
 shots:
   - id: hook

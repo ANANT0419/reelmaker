@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Lady Liberty's head on show in Paris, 1878
 id: "0074"
 slug: liberty-arm-park
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "The Statue of Liberty's Arm Stood Alone in a Park for 6 Years"   # statement
 voice: am_michael
 speed: 1.16
@@ -34,7 +34,7 @@ claims:
   - {id: c1, status: fact, text: "Bartholdi completed the head and the torch-bearing arm before the statue was fully designed; these pieces were exhibited for publicity.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty"]}
   - {id: c2, status: fact, text: "The torch-bearing arm was displayed at the Centennial Exposition in Philadelphia in 1876, and in Madison Square Park in Manhattan from 1876 to 1882; visitors climbed to the torch's balcony.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty", "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park"]}
   - {id: c3, status: fact, text: "The statue was dedicated on October 28, 1886.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Statue of Liberty.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Statue of Liberty. Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
 
 shots:
   - id: hook

@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Vikings were cleaner than you think (combs, tweezers, Saturday baths)
 id: "0079"
 slug: viking-no-horns
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 upload_title: "Vikings Never Wore Horned Helmets"   # statement
 voice: am_michael
 speed: 1.16
@@ -33,7 +33,7 @@ claims:
   - {id: c2, status: fact, text: "There is no evidence that Vikings wore horned helmets; the horned costume element first appeared in the 19th century.", sources: ["https://en.wikipedia.org/wiki/Vikings", "https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour"]}
   - {id: c3, status: fact, text: "Carl Emil Doepler designed the costumes for Wagner's Der Ring des Nibelungen at Bayreuth in 1876, including horned and winged helmets.", sources: ["https://en.wikipedia.org/wiki/Carl_Emil_Doepler"]}
   - {id: c4, status: contested, text: "Doepler's 1876 costumes are widely credited with starting the idea that Vikings wore horned helmets (one origin among 19th-century Romantic imagery).", sources: ["https://en.wikipedia.org/wiki/Carl_Emil_Doepler", "https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Gjermundbu helmet, Vikings, Viking Age arms and armour, Carl Emil Doepler, Horned helmet. Not said: that nobody in the Viking world ever owned a horned headdress (ritual use is possible; Bronze Age horned helmets exist).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Gjermundbu helmet, Vikings, Viking Age arms and armour, Carl Emil Doepler, Horned helmet. Not said: that nobody in the Viking world ever owned a horned headdress (ritual use is possible; Bronze Age horned helmets exist). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
 
 shots:
   - id: hook
