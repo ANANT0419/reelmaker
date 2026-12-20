@@ -12,7 +12,7 @@ photos_wanted:
   howrah: {q: "Howrah Bridge", need: "Howrah Bridge seen from the side across the Hooghly river, a whole tower from the water line to its top, daylight, high resolution"}
 format: map
 map:
-  box: [-28, 40, 42, 118]
+  box: [17, 30, 80, 97]
   closeups:
     bengal: [20.5, 27.5, 84.0, 92.5]
   counter: "SEA LEVEL {v} M"

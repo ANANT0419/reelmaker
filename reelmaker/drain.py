@@ -88,7 +88,7 @@ def ensure_data():
             return True
         raw = None
         for host in MIRRORS:                          # coastwatch, then its twin (either can be down for hours)
-            raw = fetch(url.replace("coastwatch.pfeg.noaa.gov", host).format(s=bs, n=bn, w=bw, e=be), 300)
+            raw = fetch(url.replace("coastwatch.pfeg.noaa.gov", host).format(s=bs, n=bn, w=bw, e=be), 900)
             if raw is not None:
                 break
         if raw is None:
