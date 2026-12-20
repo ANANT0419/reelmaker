@@ -1,30 +1,16 @@
 episode: 9912-howrah-water-test.yaml
+  photo howrah: Paras Verma · Unsplash License
 → reelmaker.narrate episodes/9912-howrah-water-test.yaml
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[0;93m2026-12-20 10:53:25.403110145 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-20 11:02:19.646891487 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
       map:  0.12– 4.78s  15 words
    howrah:  4.78–10.40s  15 words
 total 10.4s, 30 words, 2.88 words/s
 → reelmaker.score episodes/9912-howrah-water-test.yaml
 mix: /home/runner/work/reelmaker/reelmaker/work/9912/mix.wav
 → reelmaker.drain episodes/9912-howrah-water-test.yaml
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/reelmaker/reelmaker/reelmaker/drain.py", line 931, in <module>
-    main()
-  File "/home/runner/work/reelmaker/reelmaker/reelmaker/drain.py", line 915, in main
-    init_worker()
-  File "/home/runner/work/reelmaker/reelmaker/reelmaker/drain.py", line 287, in init_worker
-    G["photos"] = {sp["drown"]["photo"]: load_photo(sp["drown"]) for sp in CFG["shots"].values() if sp.get("drown")}
-                                         ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/reelmaker/reelmaker/reelmaker/drain.py", line 708, in load_photo
-    im = Image.open(photo_path(d["photo"])).convert("RGB")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py", line 3654, in open
-    fp = builtins.open(filename, "rb")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/reelmaker/reelmaker/work/9912/img/howrah.jpg'
+  (no data from etopo180 - skipped)
+ETOPO1 base relief is required (NOAA ERDDAP unreachable)
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
   File "<frozen runpy>", line 88, in _run_code
