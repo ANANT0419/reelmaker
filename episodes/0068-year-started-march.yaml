@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Why February is the shortest month
 id: "0068"
 slug: year-started-march
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): New Year
 special_at: "2026-12-30T05:00:00Z"   # trend chat
 upload_title: "The Year Used to Start in March"   # statement
@@ -36,7 +36,7 @@ claims:
   - {id: c2, status: fact, text: "January (Ianuarius) is named after Janus, god of beginnings and transitions; Numa is traditionally credited with adding January and February.", sources: ["https://en.wikipedia.org/wiki/January", "https://en.wikipedia.org/wiki/Janus"]}
   - {id: c3, status: fact, text: "Consuls entered office on 15 March until 153 BC, then on 1 January; the change was made to send a consul to Hispania quickly after disasters in the Lusitanian War.", sources: ["https://en.wikipedia.org/wiki/January"]}
   - {id: c4, status: fact, text: "By the 18th century the English legal year had for centuries begun on 25 March (Lady Day); the Calendar (New Style) Act 1750 made 1 January the start from 1752.", sources: ["https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman calendar, January, Calendar (New Style) Act 1750. The ten-month calendar is attested only in later sources (Wikipedia notes this); said plainly as 'once'.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman calendar, January, Calendar (New Style) Act 1750. The ten-month calendar is attested only in later sources (Wikipedia notes this); said plainly as 'once'. Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
 
 shots:
   - id: hook

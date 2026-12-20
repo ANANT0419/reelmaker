@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Russia's 'October Revolution' happened in November
 id: "0071"
 slug: calendar-skipped-days
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): New Year
 special_at: "2026-12-31T10:30:00Z"   # trend chat
 upload_title: "The Calendar Once Skipped 10 Days"   # statement
@@ -36,7 +36,7 @@ claims:
   - {id: c2, status: fact, text: "The reform corrected the drift of the Julian calendar against the seasons (the date of Easter had moved away from the vernal equinox).", sources: ["https://en.wikipedia.org/wiki/Gregorian_calendar", "https://en.wikipedia.org/wiki/Roman_calendar"]}
   - {id: c3, status: fact, text: "Britain's Calendar (New Style) Act 1750 elided eleven days from September 1752.", sources: ["https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"]}
   - {id: c4, status: fact, text: "The UK personal tax year ends on 5 April, eleven days on from the original quarter day of 25 March (Lady Day).", sources: ["https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Gregorian calendar, Calendar (New Style) Act 1750. Not said: the 'give us our eleven days' riots (doubtful).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Gregorian calendar, Calendar (New Style) Act 1750. Not said: the 'give us our eleven days' riots (doubtful). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
 
 shots:
   - id: hook
