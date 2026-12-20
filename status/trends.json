@@ -1,7 +1,6 @@
 {
- "at": "2026-12-20T13:27:21Z",
+ "at": "2026-12-20T17:23:48Z",
  "fire": [
-  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
@@ -9,78 +8,6 @@
   "world:Going postal"
  ],
  "topics": [
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "fire",
-   "why": "planned: festival/date ahead with high demand last year",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 4,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": true,
-     "level": "planned"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Traffic restrictions likely around Necklace Rotary for Christmas feast on December 21",
-     "url": "https://www.thehindu.com/news/national/telangana/traffic-restrictions-likely-around-necklace-rotary-for-christmas-feast-on-december-21/article71837715.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "later",
-     "topic": "christmas-history",
-     "item": "All I want for Christmas is",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
-    }
-   ]
-  },
   {
    "topic": "niche:Ramayana (2026 film)",
    "name": "Ramayana (2026 film)",
@@ -149,23 +76,6 @@
    ]
   },
   {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "archaeology-news",
-     "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
-     "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
-     "hours": 21,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "arudra",
    "name": "Arudra Darshan (Chidambaram)",
    "state": "watch",
@@ -204,6 +114,78 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 4,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "DDMA to issue safety guidelines ahead of Christmas-New Year celebrations in Ernakulam",
+     "url": "https://www.thehindu.com/news/national/kerala/ddma-to-issue-safety-guidelines-ahead-of-christmas-new-year-celebrations-in-ernakulam/article71838330.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "later",
+     "topic": "christmas-history",
+     "item": "All I want for Christmas is",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -328,7 +310,7 @@
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
-     "status": true,
+     "status": "done",
      "level": "watch"
     }
    ]
@@ -351,65 +333,35 @@
    ]
   },
   {
-   "topic": "niche:Government faces flak as thousands of Sabarimala pilgrims stranded in traffic gr",
-   "name": "Government faces flak as thousands of Sabarimala pilgrims stranded in traffic gr",
+   "topic": "niche:Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+   "name": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Government faces flak as thousands of Sabarimala pilgrims stranded in traffic gr",
-     "title": "Government faces flak as thousands of Sabarimala pilgrims stranded in traffic gridlock",
-     "url": "https://www.thehindu.com/news/national/kerala/tdb-scrambles-to-clear-massive-traffic-jams-and-queues-at-sabarimala/article71837522.ece",
+     "topic": "niche:Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+     "title": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/rock-walk-at-golconda-fort-highlights-hyderabads-geological-heritage/article71838646.ece",
      "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
-   "name": "Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
+   "topic": "niche:Seventh Visakha Organic Mela 2026 from December 25",
+   "name": "Seventh Visakha Organic Mela 2026 from December 25",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
-     "title": "Uttara Dwara Darshanam draws thousands to Bhadrachalam temple",
-     "url": "https://www.thehindu.com/news/national/telangana/uttara-dwara-darshanam-draws-thousands-to-bhadrachalam-temple/article71838108.ece",
+     "topic": "niche:Seventh Visakha Organic Mela 2026 from December 25",
+     "title": "Seventh Visakha Organic Mela 2026 from December 25",
+     "url": "https://www.thehindu.com/news/cities/Visakhapatnam/seventh-visakha-organic-mela-2026-from-december-25/article71838005.ece",
      "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:sunderland vs palace",
-   "name": "sunderland vs palace",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:sunderland vs palace",
-     "query": "sunderland vs palace",
-     "traffic": 500,
-     "news": [
-      "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:sunderland vs palace",
-     "query": "sunderland vs palace",
-     "traffic": 200,
-     "news": [
-      "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland"
-     ],
      "level": "rising"
     }
    ]
@@ -576,8 +528,17 @@
      "source": "news",
      "feed": "thehindu-national",
      "topic": "vaikuntha-ekadashi",
-     "title": "Thousands of devotees pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-of-devotees-pass-through-vaikunta-dwaram-at-tirumala-on-vaikunta-ekadasi/article71837791.ece",
+     "title": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Devotees throng temples across Hyderabad on Vaikunta Ekadasi",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/devotees-throng-temples-across-hyderabad-on-vaikunta-ekadasi/article71838553.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -884,6 +845,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
