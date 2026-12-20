@@ -1,0 +1,23 @@
+id: "9910"
+slug: drain-india-sample
+status: draft
+voice: am_michael
+speed: 1.12
+subject_words: [INDIA, SRI, LANKA, MUMBAI, MALDIVES, LAKSHADWEEP, NINETYEAST, JAVA]
+claims:
+  - {id: c1, status: fact, text: "The Palk Strait is at most about 35 m deep; when sea level was about 120 m lower in the last glacial period it was dry land joining India and Sri Lanka.", sources: ["https://en.wikipedia.org/wiki/Adam%27s_Bridge"]}
+  - {id: c2, status: fact, text: "Mumbai High is an offshore oilfield about 160 km off Mumbai in about 75 m of water.", sources: ["https://en.wikipedia.org/wiki/Mumbai_High_Field"]}
+  - {id: c3, status: fact, text: "At the Last Glacial Maximum, about 21,000 years ago, sea level was about 125 m lower than today.", sources: ["https://en.wikipedia.org/wiki/Last_Glacial_Maximum"]}
+  - {id: c4, status: fact, text: "The Chagos-Lakshadweep Ridge is a volcanic ridge carrying the Lakshadweep, Maldives and Chagos islands.", sources: ["https://en.wikipedia.org/wiki/Chagos%E2%80%93Laccadive_Ridge"]}
+  - {id: c5, status: fact, text: "The Ninetyeast Ridge is about 5,000 km long.", sources: ["https://en.wikipedia.org/wiki/Ninety_East_Ridge"]}
+  - {id: c6, status: fact, text: "The Sunda (Java) Trench reaches 7,290 m, the deepest point of the Indian Ocean.", sources: ["https://en.wikipedia.org/wiki/Sunda_Trench"]}
+  - {id: c7, status: fact, text: "Depths shown are ETOPO1 (NOAA) elevation data.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+shots:
+  - {id: hook, say: "Let's drain the sea around India, a few metres at a time.", claims: [c7], template: photo}
+  - {id: palk, say: "At thirty-five metres, the whole Palk Strait is dry. You could walk to Sri Lanka.", claims: [c1], template: photo}
+  - {id: mumbai, say: "At seventy-five, the oil rigs of Mumbai High, a hundred and sixty kilometres out at sea, stand on dry ground.", claims: [c2], template: photo}
+  - {id: iceage, say: "At a hundred and twenty-five, this is the last Ice Age, twenty-one thousand years ago.", claims: [c3], template: photo}
+  - {id: ridge, say: "Keep going. At two kilometres, the Maldives and Lakshadweep turn out to be the tops of an underwater mountain range.", claims: [c4], template: photo}
+  - {id: ninety, say: "At four kilometres, the Ninetyeast Ridge appears, five thousand kilometres long.", claims: [c5], template: photo}
+  - {id: trench, say: "And the last water sits in the Java Trench, over seven kilometres down.", claims: [c6], template: photo}
+  - {id: question, say: "Which would you walk to first?", claims: [c7], template: photo}
