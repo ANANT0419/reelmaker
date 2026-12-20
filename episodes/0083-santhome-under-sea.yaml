@@ -1,0 +1,45 @@
+# Episode 0083: Chennai's Santhome Basilica (over the traditional tomb of St Thomas) under a 65 m sea if all ice melted (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
+id: "0083"
+slug: santhome-under-sea
+status: draft   # research chat 2026-12-20
+special: true
+special_at: "2026-12-25T00:30:00Z"   # 06:00 IST Dec 25 (extra Christmas special)
+voice: am_michael
+speed: 1.12
+hashtags: ["#Christmas", "#Chennai", "#SeaLevel", "#Shorts"]
+cover: {text: "Santhome *under the sea*", image: "santhome", kicker: "IF ALL THE ICE MELTED", color: "subject"}
+subject_words: ["CHENNAI", "THOMAS", "SANTHOME", "BASILICA", "AIRPORT"]
+upload_title: "If All the Ice Melted, Santhome Would Be Under the Sea"
+description: "Tradition says the apostle Thomas is buried in Chennai, under Santhome Basilica (built 1523, rebuilt 1896). Melt all the ice on Earth and the sea rises about 65 m. Drawn from NOAA elevation data."
+photos:
+  santhome: "File:Santhome_Basilica.jpg"
+photos_wanted:
+  santhome: {q: "Santhome Basilica Chennai", need: "Santhome Basilica, Chennai, whole, from the street with its base, daylight"}
+format: map
+map:
+  box: [8, 18, 75, 85]
+  closeups: {chennai: [12.75, 13.3, 79.95, 80.4]}
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [13.0, 80.1, 150, 0], level: 0, at: null, head: ["CHENNAI", "AN APOSTLE'S TOMB?"], head_at: "BURIED", labels: [["SANTHOME", 13.0334, 80.2778, "u"]]}
+    church: {view: [13.03, 80.2, 60, 30, 6], level: 0, at: null, head: ["SANTHOME BASILICA", "1523 · REBUILT 1896"], head_at: "SANTHOME", labels: [["SANTHOME", 13.0334, 80.2778, "u"], ["BAY OF BENGAL", 13.02, 80.32]]}
+    ten: {view: [13.03, 80.2, 60, 30, 6], level: 10, at: "TEN", head: ["+10 M", "AT THE DOOR"], head_at: "DOOR", labels: [["SANTHOME", 13.0334, 80.2778, "u"]]}
+    melt: {view: [13.0, 80.0, 150, 35, 8], level: 65, at: "SIXTY", head: ["+65 M", "ALL THE ICE MELTED"], head_at: "MELT"}
+    city: {view: [13.0, 80.15, 80, 40, 8], level: 65, at: null, head: ["CHENNAI", "ALMOST ALL UNDER"], head_at: "ALMOST", labels: [["AIRPORT", 12.99, 80.17, "u"], ["SANTHOME", 13.0334, 80.2778, "u"]]}
+    drown: {view: [13.03, 80.2, 60, 30, 6], level: 65, at: null, drown: {photo: "santhome", fit: "width", zoom: 1.0, focus_x: 0.5, base_y: 1250, base: 0.895, top: 0.04, x: 0.45, height_m: 41, water_m: 56, submerge: true, today: "GROUND TODAY", name: "SANTHOME BASILICA, CHENNAI"}}
+    question: {view: [13.0, 80.0, 250, 0], level: 65, at: null, head: ["BEEN TO", "SANTHOME?"], head_at: "BEEN"}
+claims:
+  - {id: "c1", status: "tradition", text: "By tradition, the apostle Thomas is buried in Mylapore, Chennai, where the Portuguese built Santhome church over the tomb in 1523; rebuilt in neo-Gothic style in 1896.", sources: ["https://en.wikipedia.org/wiki/St._Thomas_Cathedral_Basilica,_Chennai"]}
+  - {id: "c2", status: "fact", text: "Melting all of Earth's land ice would raise sea level by about 65-70 m (Antarctica ~58 m, Greenland ~7.4 m).", sources: ["https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"]}
+  - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data about 99% of the land around central Chennai (12.7-13.35 N, 79.95-80.35 E), including the airport, lies below +65 m and connected to the sea.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "c4", status: "estimate", text: "The basilica is 41 m tall and stands about 9 m above sea level (ETOPO 2022), so a 10 m rise reaches it and a 65 m sea would put its top about 15 m under water.", sources: ["https://en.wikipedia.org/wiki/St._Thomas_Cathedral_Basilica,_Chennai", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+shots:
+  - {id: "hook", say: "Tradition says an apostle is buried in Chennai.", claims: ["c1", "cd"]}
+  - {id: "church", say: "Santhome Basilica stands over the tomb, a short walk from the sea.", claims: ["c1"]}
+  - {id: "ten", say: "Raise the sea just ten metres, and the waves reach its door.", claims: ["c4"]}
+  - {id: "melt", say: "Now melt all the ice on Earth. The sea rises sixty-five metres.", claims: ["c2"]}
+  - {id: "city", say: "Almost all of Chennai goes under, airport and all.", claims: ["c3"]}
+  - {id: "drown", say: "And the basilica's forty-one metre spire? About fifteen metres under the sea.", claims: ["c4"]}
+  - {id: "question", say: "Have you been to Santhome for Christmas?", claims: ["c1"]}

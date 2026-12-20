@@ -1,0 +1,46 @@
+# Episode 0081: Australia's Christmas Island is the flat top of an underwater mountain >4.5 km high; drain the ocean to see it (and the Java Trench) (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
+id: "0081"
+slug: christmas-island-mountain
+status: draft   # research chat 2026-12-20
+special: true
+special_at: "2026-12-24T00:30:00Z"   # 06:00 IST Dec 24 (extra Christmas special)
+voice: am_michael
+speed: 1.12
+hashtags: ["#Christmas", "#ChristmasIsland", "#Ocean", "#Shorts"]
+cover: {text: "Christmas Island is a *mountain*", image: "cove", kicker: "DRAIN THE OCEAN", color: "subject"}
+subject_words: ["CHRISTMAS", "AUSTRALIA", "MOUNTAIN", "FUJI", "JAVA", "TRENCH"]
+upload_title: "Christmas Island Is the Top of a Hidden Mountain"
+description: "Christmas Island was named on Christmas Day, 1643. Its highest point is just 361 m, but it is the flat top of an underwater mountain more than 4,500 m high. Drained here with NOAA sea-floor data, plus the Java Trench next door."
+photos:
+  cove: "File:Flying Fish Cove at Christmas Island.jpg"
+photos_wanted:
+  cove: {q: "Flying Fish Cove, Christmas Island", need: "Flying Fish Cove, Christmas Island (cover photo)"}
+format: map
+map:
+  box: [-14, -6, 101, 110]
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [-10.45, 105.65, 60, 0], level: 0, at: null, head: ["CHRISTMAS ISLAND", "NAMED ON CHRISTMAS DAY, 1643"], head_at: "CHRISTMAS"}
+    where: {view: [-9.2, 106.0, 700, 0], level: 0, at: null, head: ["AUSTRALIA", "IN THE INDIAN OCEAN"], head_at: "AUSTRALIAN", labels: [["CHRISTMAS ISLAND", -10.45, 105.65, "u"], ["JAVA", -7.3, 108.5], ["INDIAN OCEAN", -12.6, 104.0]]}
+    top: {view: [-10.45, 105.65, 45, 30, 0], level: 0, at: null, head: ["361 M", "ITS HIGHEST POINT"], head_at: "THREE"}
+    rehook: {view: [-10.45, 105.65, 80, 40, 5], level: -1000, at: "DRAIN", head: ["DRAIN THE OCEAN", "AROUND THE ISLAND"], head_at: "DRAIN"}
+    cone: {view: [-10.45, 105.65, 90, 50, 5], level: -2500, at: "TWO", head: ["-2,500 M", "A STEEP CONE"], head_at: "TWO"}
+    mountain: {view: [-10.45, 105.65, 120, 55, 5], level: -5000, at: "FIVE", head: ["A HIDDEN MOUNTAIN", "TALLER THAN MOUNT FUJI"], head_at: "TALLER"}
+    trench: {view: [-9.8, 105.9, 420, 45, 3], level: -6600, at: "SEVEN", head: ["JAVA TRENCH", "OVER 7 KM DOWN"], head_at: "JAVA", labels: [["JAVA TRENCH", -9.27, 106.2], ["CHRISTMAS ISLAND", -10.45, 105.65, "u"]]}
+    question: {view: [-10.0, 105.9, 650, 0], level: -6600, at: null, head: ["DID YOU KNOW?", "A MOUNTAINTOP"], head_at: "MOUNTAINTOP"}
+claims:
+  - {id: "c1", status: "fact", text: "Christmas Island (Australian external territory, Indian Ocean, south of Java) was named by Captain William Mynors of the Royal Mary, who sailed past on Christmas Day 1643.", sources: ["https://en.wikipedia.org/wiki/Christmas_Island"]}
+  - {id: "c2", status: "fact", text: "The island's highest point is Murray Hill, 361 m; the island is the flat summit of an underwater mountain more than 4,500 m high.", sources: ["https://en.wikipedia.org/wiki/Christmas_Island"]}
+  - {id: "c3", status: "fact", text: "Mount Fuji is 3,776 m high.", sources: ["https://en.wikipedia.org/wiki/Mount_Fuji"]}
+  - {id: "c4", status: "estimate", text: "NOAA ETOPO1 puts the sea floor around the island at about 5,000 m and the deepest point of the Java (Sunda) Trench in this box at about 7,160 m.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model", "https://en.wikipedia.org/wiki/Sunda_Trench"]}
+  - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+shots:
+  - {id: "hook", say: "This island was named on Christmas Day, sixteen forty-three.", claims: ["c1", "cd"]}
+  - {id: "where", say: "It's Australian, and it sits in the Indian Ocean, south of Java.", claims: ["c1"]}
+  - {id: "top", say: "Its highest point is only three hundred and sixty-one metres.", claims: ["c2"]}
+  - {id: "rehook", say: "Now drain the ocean around it.", claims: ["cd"]}
+  - {id: "cone", say: "Two and a half kilometres down, it's a steep cone.", claims: ["c4"]}
+  - {id: "mountain", say: "At five kilometres, it's a mountain more than four and a half kilometres tall. Taller than Mount Fuji.", claims: ["c2", "c3", "c4"]}
+  - {id: "trench", say: "And just to the north, the Java Trench plunges past seven kilometres.", claims: ["c4"]}
+  - {id: "question", say: "Did you know Christmas Island was a mountaintop?", claims: ["c2"]}

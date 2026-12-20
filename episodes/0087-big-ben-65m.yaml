@@ -1,0 +1,45 @@
+# Episode 0087: London at +65 m (all ice melted): two-thirds of London under; the sea rises over Big Ben's clock faces (55 m up) (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
+id: "0087"
+slug: big-ben-65m
+status: draft   # research chat 2026-12-20
+special: true
+special_at: "2027-01-01T00:30:00Z"   # 06:00 IST Jan 1 (extra New Year special)
+voice: am_michael
+speed: 1.12
+hashtags: ["#NewYear", "#London", "#SeaLevel", "#Shorts"]
+cover: {text: "The sea over *Big Ben's clock*", image: "bigben", kicker: "IF ALL THE ICE MELTED", color: "subject"}
+subject_words: ["BIG", "BEN", "LONDON", "THAMES", "CLOCK", "HAMPSTEAD"]
+upload_title: "If All the Ice Melted, the Sea Would Cover Big Ben's Clock"
+description: "Big Ben's clock faces are 55 m above the ground, and London rings in every New Year with its chimes. Melt all the ice on Earth and the sea rises about 65 m. Drawn from NOAA elevation data."
+photos:
+  bigben: "File:Palace of Westminster seen from the north bank of the Thames, London.jpg"
+photos_wanted:
+  bigben: {q: "Elizabeth Tower from the Thames", need: "Big Ben (Elizabeth Tower) from across the Thames, whole, with the river"}
+format: map
+map:
+  box: [46.5, 56.5, -6, 6]
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [51.5, -0.1, 120, 30, 6], level: 0, at: null, head: ["55 M", "UP TO THE CLOCK"], head_at: "FIFTY", labels: [["BIG BEN", 51.5007, -0.1246, "u"]]}
+    late: {view: [51.5, -0.1, 120, 0], level: 0, at: null, head: ["NEW YEAR 1963", "9 MINUTES LATE"], head_at: "NINE"}
+    melt: {view: [51.5, 0.2, 160, 35, 6], level: 65, at: "SIXTY", head: ["+65 M", "ALL THE ICE MELTED"], head_at: "MELT"}
+    city: {view: [51.5, -0.1, 90, 40, 6], level: 65, at: null, head: ["LONDON", "TWO-THIRDS UNDER"], head_at: "THIRDS", labels: [["HEATHROW", 51.47, -0.4543, "u"], ["BIG BEN", 51.5007, -0.1246, "u"]]}
+    drown: {view: [51.5, -0.1, 90, 40, 6], level: 65, at: null, drown: {photo: "bigben", fit: "width", zoom: 2.4, focus_x: 0.95, base_y: 1250, base: 0.567, top: 0.25, x: 0.84, height_m: 96, water_m: 62, today: "GROUND TODAY", name: "BIG BEN, LONDON"}}
+    dry: {view: [51.53, -0.14, 50, 35, 6], level: 65, at: null, head: ["STILL DRY", "HAMPSTEAD"], head_at: "HAMPSTEAD", labels: [["HAMPSTEAD", 51.5605, -0.1655, "u"]], pins: [[51.5605, -0.1655]]}
+    question: {view: [51.5, 0.2, 200, 0], level: 65, at: null, head: ["WHO RINGS IN", "THE NEW YEAR?"], head_at: "WHO"}
+claims:
+  - {id: "c1", status: "fact", text: "The centres of Big Ben's (Elizabeth Tower's) clock dials are 180 ft (55 m) above ground; the tower is 316 ft (96 m) high.", sources: ["https://en.wikipedia.org/wiki/Big_Ben"]}
+  - {id: "c5", status: "fact", text: "On New Year's Eve 1962 heavy snow and ice on the hands slowed the clock, so it chimed in 1963 nine minutes late.", sources: ["https://en.wikipedia.org/wiki/Big_Ben"]}
+  - {id: "c2", status: "fact", text: "Melting all of Earth's land ice would raise sea level by about 65-70 m (Antarctica ~58 m, Greenland ~7.4 m).", sources: ["https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"]}
+  - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data about two-thirds (68%) of the land in the London box (51.3-51.7 N, 0.5 W-0.6 E), including Westminster and Heathrow, lies below +65 m and connected to the sea; Hampstead (~87 m) stays dry.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "c4", status: "estimate", text: "Westminster is ~3 m above sea level (ETOPO 2022), so a 65 m sea would stand ~62 m up the tower, above the clock dials (centre 55 m, top ~59 m).", sources: ["https://en.wikipedia.org/wiki/Big_Ben", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+shots:
+  - {id: "hook", say: "Big Ben's clock faces are fifty-five metres up.", claims: ["c1", "cd"]}
+  - {id: "late", say: "In nineteen sixty-two, snow on its hands made it ring in the New Year nine minutes late.", claims: ["c5"]}
+  - {id: "melt", say: "Now melt all the ice on Earth. The sea rises sixty-five metres.", claims: ["c2"]}
+  - {id: "city", say: "About two thirds of London goes under, Heathrow included.", claims: ["c3"]}
+  - {id: "drown", say: "At Westminster, the water would rise over Big Ben's clock.", claims: ["c4"]}
+  - {id: "dry", say: "Up on Hampstead Heath, you'd stay dry.", claims: ["c3"]}
+  - {id: "question", say: "So who would ring in the New Year?", claims: ["c5"]}
