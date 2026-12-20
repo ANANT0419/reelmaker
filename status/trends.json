@@ -1,11 +1,12 @@
 {
- "at": "2026-12-20T04:24:00Z",
+ "at": "2026-12-20T05:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "world:Bigg Boss (Tamil TV series) season 10",
-  "world:Going postal"
+  "world:Going postal",
+  "world:पश्चिमी विक्षोभ"
  ],
  "topics": [
   {
@@ -76,6 +77,26 @@
    ]
   },
   {
+   "topic": "world:पश्चिमी विक्षोभ",
+   "name": "पश्चिमी विक्षोभ",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "world:पश्चिमी विक्षोभ",
+     "query": "पश्चिमी विक्षोभ",
+     "traffic": 200000,
+     "news": [
+      "शीतलहर से कांपा उत्तर प्रदेश, पश्चिमी हवाओं ने बढ़ाई ठंड, मेरठ में सबसे सर्द रात"
+     ],
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
    "topic": "archaeology-news",
    "name": "Archaeology and heritage news",
    "state": "watch",
@@ -87,7 +108,7 @@
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
      "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -152,17 +173,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "deferred",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "डिसेंबर २६",
-     "traffic": 200,
-     "news": [
-      "Aer Lingus: Staff call off strike action over Christmas"
-     ],
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -795,6 +805,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
