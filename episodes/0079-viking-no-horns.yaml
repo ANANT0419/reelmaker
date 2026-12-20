@@ -1,0 +1,93 @@
+# Episode 0079: Vikings didn't wear horned helmets: the best-preserved Viking helmet (Gjermundbu, Norway, found 1943) has none; the horns are widely traced to Carl Emil Doepler's 1876 costumes for Wagner's Ring (batch 9 (owner's new genres, titles OK'd Dec 20); genre: myth corrected)
+# follow-up idea (double-down): Vikings were cleaner than you think (combs, tweezers, Saturday baths)
+id: "0079"
+slug: viking-no-horns
+status: draft   # research chat 2026-12-20
+upload_title: "Vikings Never Wore Horned Helmets"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [VIKINGS, HORNS, HELMET, GJERMUNDBU, WAGNER, OPERA, 1876, NORWAY]
+hashtags: ["#Vikings", "#HistoryMyths", "#History", "#Shorts"]
+cover: {text: "No *horns*. Ever.", image: helmet, kicker: "VIKING MYTH", color: subject}
+description: |
+  The best-preserved Viking helmet ever found has no horns. The Gjermundbu helmet was found on a farm in Ringerike, Norway, in 1943, in a Viking Age burial; it is one of only five known Viking helmets and one of only two that could be reconstructed. There is no evidence that Vikings wore horned helmets in battle.
+  Where did the horns come from? Costume designer Carl Emil Doepler made the costumes for Wagner's opera cycle Der Ring des Nibelungen at Bayreuth in 1876, including horned helmets, and they are widely credited with starting the idea.
+
+  What other history myth should I bust?
+
+photos_wanted:
+  helmet: {q: "Gjermundbu helmet", need: "the Gjermundbu Viking helmet (Museum of Cultural History, Oslo), close, sharp"}
+  farm: {q: "Ringerike Norway farmland", need: "farmland in Ringerike, Norway"}
+  doepler: {q: "Carl Emil Doepler Ring costume design 1876", need: "Carl Emil Doepler's 1876 costume design for Wagner's Ring with a horned helmet (public domain)"}
+  cartoon: {q: "Fantasy Viking horned helmet 1908 illustration", need: "an old (pre-1930) illustration of a 'Viking' with a horned helmet, public domain"}
+  ship: {q: "Oseberg ship", need: "the Oseberg Viking ship in the Oslo museum"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "The Gjermundbu helmet was discovered in 1943 at the Gjermundbu farm near Haugsbygd, Ringerike, Norway, in a Viking Age burial; it is one of only five known Viking helmets and one of only two that could be reconstructed. It has no horns.", sources: ["https://en.wikipedia.org/wiki/Gjermundbu_helmet"]}
+  - {id: c2, status: fact, text: "There is no evidence that Vikings wore horned helmets; the horned costume element first appeared in the 19th century.", sources: ["https://en.wikipedia.org/wiki/Vikings", "https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour"]}
+  - {id: c3, status: fact, text: "Carl Emil Doepler designed the costumes for Wagner's Der Ring des Nibelungen at Bayreuth in 1876, including horned helmets.", sources: ["https://en.wikipedia.org/wiki/Carl_Emil_Doepler"]}
+  - {id: c4, status: contested, text: "Doepler's 1876 costumes are widely credited with starting the idea that Vikings wore horned helmets (one origin among 19th-century Romantic imagery).", sources: ["https://en.wikipedia.org/wiki/Carl_Emil_Doepler", "https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Gjermundbu helmet, Vikings, Viking Age arms and armour, Carl Emil Doepler, Horned helmet. Not said: that nobody in the Viking world ever owned a horned headdress (ritual use is possible; Bronze Age horned helmets exist).
+
+shots:
+  - id: hook
+    say: "The best-kept Viking helmet ever found has no horns."
+    claims: [c1]
+    template: photo
+    image: helmet
+    top: {kicker: "VIKING AGE", head: "NO HORNS", color: subject}
+    hits: [{at: HORNS, fx: thud}]
+    visuals:
+      - {image: helmet}
+  - id: found
+    say: "It was dug up on a Norwegian farm in nineteen forty-three."
+    claims: [c1]
+    template: photo
+    image: farm
+    top: {kicker: "GJERMUNDBU · NORWAY", head: "FOUND 1943", color: sacred}
+    visuals:
+      - {image: farm}
+  - id: none
+    say: "There's no evidence Vikings wore horns in battle at all."
+    claims: [c2]
+    template: photo
+    image: ship
+    top: {kicker: "THE EVIDENCE", head: "NONE", color: emph}
+    visuals:
+      - {image: ship}
+  - id: rehook
+    say: "So where did the horns come from? An opera."
+    claims: [c3]
+    template: photo
+    image: doepler
+    top: {kicker: "THE HORNS?", head: "AN OPERA", color: pivot}
+    hits: [{at: OPERA, fx: boom}]
+    visuals:
+      - {image: helmet}
+  - id: wagner
+    say: "In eighteen seventy-six, a costume designer gave Wagner's singers horned helmets."
+    claims: [c3, c4]
+    template: photo
+    image: doepler
+    top: {kicker: "WAGNER · 1876", head: "COSTUME HORNS", color: subject}
+    visuals:
+      - {image: doepler, print: true, print_h: 800}
+  - id: stuck
+    say: "The look stuck, and it's been on Vikings ever since."
+    claims: [c4]
+    template: photo
+    image: cartoon
+    top: {kicker: "THE MYTH", head: "IT STUCK", color: emph}
+    visuals:
+      - {image: cartoon, print: true, print_h: 800}
+  - id: question
+    say: "What other history myth should I bust? Tell me below."
+    claims: [c2]
+    template: end_question
+    image: helmet
+    top: {kicker: "MYTH BUSTED", head: "NEXT ONE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: helmet}

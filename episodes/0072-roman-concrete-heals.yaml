@@ -1,0 +1,93 @@
+# Episode 0072: Roman concrete heals its own cracks: lime clasts dissolve when water gets in and reseal them (MIT, 2023); the Pantheon's dome (batch 9 (owner's new genres, titles OK'd Dec 20); genre: ancient tech)
+# follow-up idea (double-down): Why Roman harbour concrete gets stronger in seawater
+id: "0072"
+slug: roman-concrete-heals
+status: draft   # research chat 2026-12-20
+upload_title: "Roman Concrete Can Heal Its Own Cracks"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [CONCRETE, ROMAN, PANTHEON, DOME, LIME, MIT, CRACKS, HEAL]
+hashtags: ["#AncientRome", "#Pantheon", "#Engineering", "#Shorts"]
+cover: {text: "Concrete that *heals itself*", image: dome, kicker: "ROME · 1,900 YEARS", color: subject}
+description: |
+  This concrete dome has stood for about 1,900 years. The Pantheon in Rome, completed under Emperor Hadrian around 126 AD, is still the world's largest unreinforced concrete dome: no steel inside.
+  Part of the secret: Roman concrete can repair itself. In 2023 a team at MIT showed that the small white lumps of lime in Roman concrete, long thought to be poor mixing, are a feature. When a crack lets water in, the lime dissolves and recrystallises as calcium carbonate, sealing the crack. In their test, cracked samples made the Roman way healed within two weeks; modern-style samples didn't.
+
+  Should we build like the Romans again?
+
+photos_wanted:
+  dome: {q: "Pantheon Rome dome interior oculus", need: "the inside of the Pantheon dome in Rome with the oculus, looking up, sharp"}
+  front: {q: "Pantheon Rome facade", need: "the Pantheon in Rome from the front, portico and dome"}
+  clast: {q: "Roman concrete lime clast", need: "a close-up of Roman concrete showing white lime lumps (clasts) in the mix"}
+  wall: {q: "Roman concrete wall opus caementicium", need: "a close-up of an ancient Roman concrete wall (opus caementicium)"}
+  crack: {q: "crack in concrete wall close up", need: "ILLUSTRATIVE: a crack in a concrete wall, close"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "The Pantheon in Rome was completed under Hadrian and probably dedicated c. 126 AD; its dome is the world's largest unreinforced concrete dome.", sources: ["https://en.wikipedia.org/wiki/Pantheon,_Rome", "https://en.wikipedia.org/wiki/Roman_concrete"]}
+  - {id: c2, status: fact, text: "Research in 2023 (MIT; Seymour et al., Science Advances) showed lime clasts in Roman concrete allow it to self-repair cracks: water entering a crack dissolves calcium from the clasts, which recrystallises as calcium carbonate and fills the crack.", sources: ["https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106", "https://en.wikipedia.org/wiki/Roman_concrete"]}
+  - {id: c3, status: fact, text: "In MIT's test, cracked samples of hot-mixed, lime-clast concrete healed within two weeks and water stopped flowing through them; control samples without the clasts did not heal.", sources: ["https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Roman concrete, Pantheon; MIT News (Jan 2023) via Wikipedia's citation. Not said: that this alone explains every Roman building's survival.
+
+shots:
+  - id: hook
+    say: "This concrete dome has stood for nineteen hundred years."
+    claims: [c1]
+    template: photo
+    image: dome
+    top: {kicker: "ROME · c. 126 AD", head: "1,900 YEARS", color: subject}
+    hits: [{at: YEARS, fx: thud}]
+    visuals:
+      - {image: dome}
+  - id: steel
+    say: "There's no steel inside. It's still the biggest dome of plain concrete on Earth."
+    claims: [c1]
+    template: photo
+    image: front
+    top: {kicker: "THE PANTHEON", head: "NO STEEL", color: emph}
+    visuals:
+      - {image: front}
+  - id: rehook
+    say: "Part of the secret? Roman concrete heals itself."
+    claims: [c2]
+    template: photo
+    image: wall
+    top: {kicker: "THE SECRET", head: "IT HEALS ITSELF", color: pivot}
+    hits: [{at: HEALS, fx: boom}]
+    visuals:
+      - {image: wall}
+  - id: lime
+    say: "In twenty twenty-three, MIT scientists looked at these little white lumps of lime."
+    claims: [c2]
+    template: photo
+    image: clast
+    top: {kicker: "MIT · 2023", head: "LUMPS OF LIME", color: sacred}
+    visuals:
+      - {image: clast}
+  - id: seal
+    say: "When a crack lets water in, the lime dissolves and seals it shut."
+    claims: [c2]
+    template: photo
+    image: crack
+    top: {kicker: "WATER GETS IN", head: "THE CRACK SEALS", color: emph}
+    visuals:
+      - {image: crack, tag: "ILLUSTRATIVE"}
+      - {at: SEALS, image: clast}
+  - id: test
+    say: "In their test, cracked samples healed within two weeks."
+    claims: [c3]
+    template: photo
+    image: clast
+    top: {kicker: "THE TEST", head: "HEALED IN 2 WEEKS", color: subject}
+    visuals:
+      - {image: wall}
+  - id: question
+    say: "Should we build like the Romans again? Tell me below."
+    claims: [c2]
+    template: end_question
+    image: dome
+    top: {kicker: "BUILD LIKE ROME?", head: "TELL ME", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: dome}

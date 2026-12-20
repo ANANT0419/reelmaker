@@ -1,0 +1,84 @@
+# Episode 0075: The Eiffel Tower was built (1887-89) as a temporary structure for the 1889 World's Fair, slated for dismantling in 1909; radio telegraphy saved it (batch 9 (owner's new genres, titles OK'd Dec 20); genre: then vs now)
+# follow-up idea (double-down): The 300 artists who signed a protest against the tower in 1887
+id: "0075"
+slug: eiffel-20-years
+status: draft   # research chat 2026-12-20
+upload_title: "The Eiffel Tower Was Supposed to Come Down After 20 Years"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [EIFFEL, TOWER, TEMPORARY, 1889, RADIO, PARIS, DOWN, TWENTY]
+hashtags: ["#EiffelTower", "#Paris", "#History", "#Shorts"]
+cover: {text: "Meant to come *down*", image: build, kicker: "PARIS · 1889", color: subject}
+description: |
+  The Eiffel Tower was supposed to come down. Gustave Eiffel's company built it from 1887 to 1889 as the centrepiece of the 1889 World's Fair, as a temporary structure. Eiffel was to receive the tower's income for 20 years, after which it would pass to the City of Paris; it was slated for dismantling in 1909.
+  What saved it was its usefulness for science, above all radio telegraphy. From 1910 the Paris Observatory sent the time to ships at sea through the tower, within a radius of 5,000 km.
+
+  Would Paris be the same without it?
+
+photos_wanted:
+  build: {q: "Eiffel Tower construction 1888", need: "a dated old photo of the Eiffel Tower under construction (1887-89), public domain"}
+  fair: {q: "Exposition Universelle 1889 Eiffel Tower", need: "the Eiffel Tower at the 1889 World's Fair, old photo or print"}
+  tower: {q: "Eiffel Tower", need: "the Eiffel Tower today, whole, portrait"}
+  top: {q: "Eiffel Tower top antenna", need: "the top of the Eiffel Tower with its antennas, close"}
+  radio: {q: "Eiffel Tower wireless telegraphy station 1910", need: "an old photo of the radio / wireless telegraphy station at the Eiffel Tower (c. 1900-1914)"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Eiffel's company designed and built the tower from 1887 to 1889 as the centrepiece of the 1889 Exposition Universelle; it was originally commissioned as a temporary structure.", sources: ["https://en.wikipedia.org/wiki/Eiffel_Tower"]}
+  - {id: c2, status: fact, text: "Eiffel was to receive the income from the tower for 20 years; it was slated for dismantling in 1909, when ownership would revert to the City of Paris.", sources: ["https://en.wikipedia.org/wiki/Eiffel_Tower"]}
+  - {id: c3, status: fact, text: "It was spared because of its usefulness for science and technology, specifically radio telegraphy; from 1910 the Paris Observatory sent the time to sea daily through the tower within a radius of 5,000 km.", sources: ["https://en.wikipedia.org/wiki/Eiffel_Tower"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Eiffel Tower.
+
+shots:
+  - id: hook
+    say: "The Eiffel Tower was supposed to come down."
+    claims: [c1]
+    template: photo
+    image: build
+    top: {kicker: "PARIS · 1889", head: "TEMPORARY", color: subject}
+    hits: [{at: DOWN, fx: thud}]
+    visuals:
+      - {image: build, print: true, print_h: 800}
+  - id: fair
+    say: "It went up for the eighteen eighty-nine World's Fair, as a temporary tower."
+    claims: [c1]
+    template: photo
+    image: fair
+    top: {kicker: "WORLD'S FAIR · 1889", head: "TEMPORARY", color: sacred}
+    visuals:
+      - {then_now: [build, tower], labels: ["1888", "TODAY"], swap_at: TEMPORARY}
+  - id: permit
+    say: "After twenty years, Paris would take it over, and it was due to come down in nineteen oh nine."
+    claims: [c2]
+    template: photo
+    image: tower
+    top: {kicker: "THE DEAL", head: "20 YEARS", color: emph}
+    visuals:
+      - {image: fair, print: true, print_h: 800}
+  - id: rehook
+    say: "So what saved it? Radio."
+    claims: [c3]
+    template: photo
+    image: top
+    top: {kicker: "WHAT SAVED IT?", head: "RADIO", color: pivot}
+    hits: [{at: RADIO, fx: boom}]
+    visuals:
+      - {image: top}
+  - id: time
+    say: "From nineteen ten, it sent time signals to ships at sea, up to five thousand kilometres away."
+    claims: [c3]
+    template: photo
+    image: radio
+    top: {kicker: "FROM 1910", head: "TIME SIGNALS", color: subject}
+    visuals:
+      - {image: radio, print: true, print_h: 800}
+  - id: question
+    say: "Would Paris be the same without it? Tell me below."
+    claims: [c2]
+    template: end_question
+    image: tower
+    top: {kicker: "PARIS WITHOUT IT?", head: "TELL ME", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: tower}

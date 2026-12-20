@@ -1,0 +1,94 @@
+# Episode 0073: The Antikythera mechanism: found by sponge divers in a Roman-era wreck (1900-01), ~30 bronze gears that predicted eclipses; nothing as complex for ~1,500 years (batch 9 (owner's new genres, titles OK'd Dec 20); genre: ancient tech + lost and found)
+# follow-up idea (double-down): The Antikythera wreck's bronze 'Youth' and the 2022 dives
+id: "0073"
+slug: antikythera-computer
+status: draft   # research chat 2026-12-20
+upload_title: "Divers Found a 2,000-Year-Old Computer in a Shipwreck"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [ANTIKYTHERA, GEARS, BRONZE, ECLIPSES, DIVERS, SHIPWRECK, COMPUTER, GREEK]
+hashtags: ["#Antikythera", "#AncientGreece", "#History", "#Shorts"]
+cover: {text: "A *2,000-year-old* computer", image: fragment, kicker: "ANTIKYTHERA · GREECE", color: subject}
+description: |
+  Divers found a 2,000-year-old computer in a shipwreck. In 1900-01 sponge divers working off the Greek island of Antikythera recovered treasures from an ancient wreck, including a corroded lump of bronze. In 1902 a gear was spotted in it.
+  The Antikythera mechanism, built in the 2nd century BC, is the oldest known analogue computer: a hand-cranked model of the sky. Scans show about 30 surviving bronze gears (probably 35 originally). It tracked the Sun and Moon through the zodiac and predicted eclipses. Machines of similar complexity did not appear again for about 1,500 years, with the astronomical clocks of 14th-century Europe.
+
+  How do you think they built it?
+
+photos_wanted:
+  fragment: {q: "Antikythera mechanism fragment A", need: "the main fragment of the Antikythera mechanism with its gear visible, National Archaeological Museum Athens, close, sharp"}
+  island: {q: "Antikythera island", need: "the Greek island of Antikythera from the sea or above"}
+  gears: {q: "Antikythera mechanism reconstruction gears", need: "a modern working reconstruction of the Antikythera mechanism showing its gears"}
+  museum: {q: "Antikythera mechanism National Archaeological Museum Athens display", need: "the Antikythera mechanism fragments on display in the Athens museum"}
+  divers: {q: "Antikythera wreck sponge divers 1901", need: "an old (1900-01) photo of the sponge divers or the salvage at Antikythera"}
+
+photos: {}
+
+claims:
+  - {id: c1, status: fact, text: "Sponge divers from Symi discovered the Antikythera wreck in 1900 and recovered artefacts in 1900-01; the mechanism was among the wreckage retrieved in 1901; in 1902 a gear was noticed in it.", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism", "https://en.wikipedia.org/wiki/Antikythera_wreck"]}
+  - {id: c2, status: estimate, text: "Built in the 2nd century BC (dates proposed range from c. 205 BC to c. 87 BC).", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
+  - {id: c3, status: fact, text: "It is the oldest known analogue computer; scans suggest 35 meshing bronze gears, 30 still visible; it followed the Sun and Moon through the zodiac and predicted eclipses.", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
+  - {id: c4, status: fact, text: "Machines of similar complexity did not appear again for around 1,500 years (14th-century astronomical clocks).", sources: ["https://en.wikipedia.org/wiki/Antikythera_mechanism"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Antikythera mechanism, Antikythera wreck.
+
+shots:
+  - id: hook
+    say: "Divers found a two-thousand-year-old computer in a shipwreck."
+    claims: [c1, c3]
+    template: photo
+    image: fragment
+    top: {kicker: "GREECE · 1901", head: "A COMPUTER?", color: subject}
+    hits: [{at: COMPUTER, fx: thud}]
+    visuals:
+      - {image: fragment}
+  - id: found
+    say: "In nineteen oh one, sponge divers raised this lump of bronze off the island of Antikythera."
+    claims: [c1]
+    template: photo
+    image: island
+    top: {kicker: "1901", head: "A LUMP OF BRONZE", color: sacred}
+    visuals:
+      - {image: divers, print: true, print_h: 800}
+      - {at: ISLAND, image: island, top: {kicker: "OFF THE ISLAND", head: "ANTIKYTHERA", color: sacred}}
+  - id: gear
+    say: "A year later, someone spotted a gear inside."
+    claims: [c1]
+    template: photo
+    image: fragment
+    top: {kicker: "1902", head: "A GEAR", color: pivot}
+    hits: [{at: GEAR, fx: boom}]
+    visuals:
+      - {image: museum}
+  - id: scan
+    say: "Scans now show about thirty bronze gears."
+    claims: [c3]
+    template: photo
+    image: gears
+    top: {kicker: "X-RAY SCANS", head: "30 GEARS", color: emph}
+    visuals:
+      - {image: fragment}
+  - id: what
+    say: "Turn a handle, and it showed the Sun, the Moon, and when eclipses would come."
+    claims: [c3]
+    template: photo
+    image: gears
+    top: {kicker: "IT PREDICTED", head: "ECLIPSES", color: subject}
+    visuals:
+      - {image: gears, tag: "A MODERN RECONSTRUCTION"}
+  - id: rare
+    say: "Nothing this complex turns up again for fifteen hundred years."
+    claims: [c4]
+    template: photo
+    image: museum
+    top: {kicker: "NEXT TIME?", head: "1,500 YEARS LATER", color: pivot}
+    visuals:
+      - {image: museum}
+  - id: question
+    say: "How do you think they built it? Tell me below."
+    claims: [c3]
+    template: end_question
+    image: fragment
+    top: {kicker: "2,000 YEARS OLD", head: "HOW?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: fragment}
