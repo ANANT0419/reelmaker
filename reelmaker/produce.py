@@ -110,9 +110,9 @@ def produce(ep_path: Path) -> Path:
     ep = yaml.safe_load(ep_path.read_text())
     work = ROOT / "work" / ep["id"]
     out = ROOT / "out" / f"{ep['id']}-{ep['slug']}"
-    is_map = ep.get("format") == "map"            # map reels: reelmaker/drain.py (no photos, no HyperFrames)
+    is_map = ep.get("format") == "map"            # map reels: reelmaker/drain.py (photos only for cutaways)
+    fetch_photos(ep)
     if not is_map:
-        fetch_photos(ep)
         build_map(ep)
     if not (work / "timeline.json").exists() or ep_path.stat().st_mtime > (work / "timeline.json").stat().st_mtime:
         run("reelmaker.narrate", str(ep_path))

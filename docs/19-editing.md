@@ -189,6 +189,13 @@ map:
 - `head` / `head_at`: the yellow headline and its subline, popping on that word.
 - Icons: `plug: [lat, lon]` (pulled out with a whirlpool, for the hook), `rig: [lat, lon]` (oil rig),
   `walkers: WORD` (three people walk the first line from that word).
+- Real footage opener: `clip: {url, start, until: WORD, focus_x, credit}` plays from the shot start until the word,
+  cropped to portrait, then dissolves into the map (public-domain footage only, e.g. NASA; credit shown).
+- Drowned landmark: a shot with `drown: {photo, fit: width, base, top, x, height_m, water_m, today, name}` cuts to a
+  real photo (in `photos:`) and raises water from today's line (`base`) to the true height, scaled from the
+  structure's known `height_m` (from `base` to `top`). `submerge: true` when it goes fully under (underwater view).
+  Tagged ILLUSTRATIVE; the depth is an estimate claim. Every build writes `review/<id>/drown-<photo>.jpg`, a grid
+  in photo fractions, to read `base`/`top`/`x` off exactly. Example: episodes/0080-melt-all-ice.yaml.
 - Checks before a build: `python -m reelmaker.drain EP.yaml --still 3 10 20` writes PNG stills to `out/`.
   Keep labels clear of the counter and headline (top 420 px) and the caption (y 1400-1600).
 - Facts as always: every number on screen is a claim with a source; the depths come from the data itself (cite NOAA).
