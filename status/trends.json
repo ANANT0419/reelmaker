@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T01:13:31Z",
+ "at": "2026-12-20T04:24:00Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:TamilRockers",
-  "world:XXX (Kendrick Lamar song)"
+  "world:Bigg Boss (Tamil TV series) season 10",
+  "world:Going postal"
  ],
  "topics": [
   {
@@ -18,9 +18,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 20,
-     "views": 82770,
-     "day": "2026-12-18",
+     "rank": 23,
+     "views": 83540,
+     "day": "2026-12-19",
      "level": "hot"
     },
     {
@@ -28,48 +28,48 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 9,
-     "views": 59200,
-     "day": "2026-12-18",
+     "rank": 7,
+     "views": 59900,
+     "day": "2026-12-19",
      "level": "hot"
     }
    ]
   },
   {
-   "topic": "world:TamilRockers",
-   "name": "TamilRockers",
+   "topic": "world:Bigg Boss (Tamil TV series) season 10",
+   "name": "Bigg Boss (Tamil TV series) season 10",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "BitTorrent website",
+     "description": "Season of television series",
      "source": "wikitop_in",
-     "topic": "world:TamilRockers",
-     "article": "TamilRockers",
+     "topic": "world:Bigg Boss (Tamil TV series) season 10",
+     "article": "Bigg_Boss_(Tamil_TV_series)_season_10",
      "project": "en.wikipedia",
-     "rank": 4,
-     "views": 84100,
-     "ratio": 39.9,
+     "rank": 5,
+     "views": 64900,
+     "ratio": 5.1,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "world:XXX (Kendrick Lamar song)",
-   "name": "XXX (Kendrick Lamar song)",
+   "topic": "world:Going postal",
+   "name": "Going postal",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "2017 song by Kendrick Lamar featuring U2",
-     "source": "wikitop_in",
-     "topic": "world:XXX (Kendrick Lamar song)",
-     "article": "XXX_(Kendrick_Lamar_song)",
-     "project": "en.wikipedia",
-     "rank": 7,
-     "views": 60200,
-     "ratio": 24.3,
+     "description": "Slang for outbursts of anger or violence",
+     "source": "wikitop",
+     "topic": "world:Going postal",
+     "article": "Going_postal",
+     "project": null,
+     "rank": 6,
+     "views": 249437,
+     "ratio": 553.1,
      "level": "hot",
      "world": true
     }
@@ -87,7 +87,7 @@
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
      "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
-     "hours": 9,
+     "hours": 12,
      "level": "rising"
     }
    ]
@@ -155,12 +155,12 @@
     },
     {
      "source": "gtrends",
-     "geo": "US",
+     "geo": "IN",
      "topic": "christmas-history",
-     "query": "seahawks playoff chances",
+     "query": "डिसेंबर २६",
      "traffic": 200,
      "news": [
-      "Why ESPN’s Schrager says Seahawks can make Super Bowl run"
+      "Aer Lingus: Staff call off strike action over Christmas"
      ],
      "level": "rising"
     },
@@ -449,9 +449,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 5155,
-     "median30": 2143,
-     "ratio": 2.4,
+     "yesterday": 7340,
+     "median30": 2144,
+     "ratio": 3.4,
      "level": "rising"
     }
    ]
@@ -487,9 +487,9 @@
      "source": "wiki",
      "topic": "vaikuntha-ekadashi",
      "article": "Vaikuntha_Ekadashi",
-     "yesterday": 748,
+     "yesterday": 3335,
      "median30": 112,
-     "ratio": 6.7,
+     "ratio": 29.6,
      "level": "rising"
     }
    ]
@@ -795,8 +795,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
