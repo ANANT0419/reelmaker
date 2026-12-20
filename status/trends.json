@@ -1,10 +1,9 @@
 {
- "at": "2026-12-20T00:24:04Z",
+ "at": "2026-12-20T01:13:31Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:TamilRockers",
   "world:XXX (Kendrick Lamar song)"
  ],
@@ -32,133 +31,6 @@
      "rank": 9,
      "views": 59200,
      "day": "2026-12-18",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 748,
-     "median30": 112,
-     "ratio": 6.7,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ஏகாதசி அன்று இதைச் செய்யாதீர்கள்! செய்ய வேண்டியவை என்ன? | Vaikunta Ekadasi",
-     "url": "https://youtube.com/shorts/usWwUPcvY9E",
-     "channel": "Guru | குரு",
-     "views": 364245,
-     "hours": 17,
-     "views_per_hour": 21992,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Special rush at Vaikunta Ekadasi #ekadashi #govinda #sunday #shorts #viral #youtubeshorts #ytshorts",
-     "url": "https://youtube.com/shorts/b-cnxmkheHE",
-     "channel": "Weekendvibes_365",
-     "views": 388688,
-     "hours": 21,
-     "views_per_hour": 18492,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Tirupati Vaikunta Ekadasi 2026 | வைகுண்ட ஏகாதசி-திருப்பதியில் 92% நேரம் இலவச தரிசன பக்தர்களுக்கு",
-     "url": "https://youtube.com/shorts/GGdbuRLvujc",
-     "channel": "News18 Tamil Nadu",
-     "views": 254849,
-     "hours": 23,
-     "views_per_hour": 10846,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "20-12-2026 வைகுண்ட ஏகாதசி சொல்ல வேண்டிய 12 போற்றிகள்! ✨ Vaikunta Ekadasi 🕉️homam & pooja service",
-     "url": "https://youtube.com/shorts/NJYPSf6NtIU",
-     "channel": "𝐇𝐎𝐌𝐀𝐌 & 𝐏𝐎𝐎𝐉𝐀 𝐒𝐄𝐑𝐕𝐈𝐂𝐄",
-     "views": 249278,
-     "hours": 34,
-     "views_per_hour": 7361,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "2026 வைகுண்ட ஏகாதசி எப்போது? சொர்க்கவாசல் திறப்பு நாள் | Vaikunta Ekadasi 2026#Shorts#Tirupati#viral",
-     "url": "https://youtube.com/shorts/SVItrUC_kNw",
-     "channel": "Today successful sunrise ",
-     "views": 335572,
-     "hours": 22,
-     "views_per_hour": 15451,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadashi decoration 2026 in Tirumala #tirumala",
-     "url": "https://youtube.com/shorts/aax6OBY-89k",
-     "channel": "RAMESH VLOGS ( TIRUMALA UPDATES)",
-     "views": 200153,
-     "hours": 18,
-     "views_per_hour": 11316,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வருஷத்துக்கே 1 முறை வரும் வைகுண்ட ஏகதேசி கூட இந்த 1 தப்பை பண்ணிடாதீங்க🕉️✨#shorts #perumal #views #yt",
-     "url": "https://youtube.com/shorts/O5Sn4WuboUg",
-     "channel": "Pothunalam",
-     "views": 287270,
-     "hours": 39,
-     "views_per_hour": 7291,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி அன்று இந்த தப்பை செஞ்சீங்கனா கடன் மேல் கடன் வரும்| Vaikunta Ekadasi 2026#shorts #yt",
-     "url": "https://youtube.com/shorts/6dywIyvWz2o",
-     "channel": "Murugan Dharisanam",
-     "views": 582902,
-     "hours": 18,
-     "views_per_hour": 31550,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Latest Small Vaikunta Ekadashi Special Rangoli Designs 🙏 | Easy & Simple Muggulu #Shorts",
-     "url": "https://youtube.com/shorts/dm96KwIz82I",
-     "channel": "The curious daily mix",
-     "views": 315896,
-     "hours": 47,
-     "views_per_hour": 6663,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "மார்கழி ஸ்பெஷல் வைகுண்ட ஏகாதசி கோலம் | Vaikunta Ekadasi Kolam | vaikunda yegathasi kolam",
-     "url": "https://youtube.com/shorts/xxFRMJ-IXcs",
-     "channel": "Kolam with Meenal",
-     "views": 100304,
-     "hours": 16,
-     "views_per_hour": 6117,
      "level": "hot"
     }
    ]
@@ -215,7 +87,7 @@
      "topic": "archaeology-news",
      "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
      "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
-     "hours": 8,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -285,10 +157,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "meghan, duchess of sussex",
-     "traffic": 500,
+     "query": "seahawks playoff chances",
+     "traffic": 200,
      "news": [
-      "Meghan Markle and Prince Harry Are Back in California with Archie and Lilibet for Christmas"
+      "Why ESPN’s Schrager says Seahawks can make Super Bowl run"
      ],
      "level": "rising"
     },
@@ -606,6 +478,23 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 748,
+     "median30": 112,
+     "ratio": 6.7,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "vivekananda",
    "name": "Swami Vivekananda's birthday (National Youth Day)",
    "state": "watch",
@@ -906,6 +795,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
