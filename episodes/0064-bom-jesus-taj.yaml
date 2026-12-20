@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Se Cathedral, Old Goa (one of Asia's largest churches) or Goa's 'Golden Bell'
 id: "0064"
 slug: bom-jesus-taj
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): Christmas
 special_at: "2026-12-24T05:00:00Z"   # 10:30 IST Dec 24 (trend chat)
 upload_title: "This Goa Church Is Older Than the Taj Mahal"   # statement
@@ -40,7 +40,7 @@ claims:
   - {id: c3, status: fact, text: "St Francis Xavier died on 3 December 1552 on Shangchuan Island, China; his body rests in the Basilica of Bom Jesus, in a glass container encased in a silver casket made by Goan silversmiths in 1636-1637.", sources: ["https://en.wikipedia.org/wiki/Francis_Xavier", "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"]}
   - {id: c4, status: fact, text: "The body is brought down for public exposition about once every ten years.", sources: ["https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"]}
   - {id: c5, status: fact, text: "The Churches and Convents of Goa, including Bom Jesus, were inscribed as a UNESCO World Heritage Site in 1986.", sources: ["https://whc.unesco.org/en/list/234/", "https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Basilica of Bom Jesus, Taj Mahal, Francis Xavier, Churches and convents of Goa. Not said: 'incorrupt' body (a belief; not needed).
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Basilica of Bom Jesus, Taj Mahal, Francis Xavier, Churches and convents of Goa. Not said: 'incorrupt' body (a belief; not needed). Sheet checked frame by frame 2026-12-20 (research chat): photos match each line, no label over a face or the subject, captions clear.
 
 shots:
   - id: hook
