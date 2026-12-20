@@ -1,5 +1,6 @@
 # Trend chat reports (newest first)
 
+- 2026-12-20 08:20Z · **Owner YES in this chat** to all three: Christmas brief (4 reels, Dec 24-25, render/trend-christmas, ready by Dec 23) and New Year brief (4 reels, Dec 30-31, render/trend-newyear, ready by Dec 28) sent to the Research & scripts chat; my check-ins are switched off (owner saving usage). The hourly radar on GitHub keeps running.
 - 2026-12-20 08:15Z · Lead relayed an owner YES to Christmas (Dec 24-25) and New Year (Dec 30-31). Not acted on yet: the owner told this chat 'not now' for Christmas and has not answered here since Dec 18; auto mode blocked the last brief on a relayed yes. Asked the owner here. Dec 21 solstice-day reel: not needed (0062 Yalda and 0063 Dongzhi already post Dec 21). Next 4-5 days: Attappady petroglyphs peg (fading), Arudra Darshan Dec 24 (small, 5K/day), nothing else big.
   Briefs ready to send on the owner's yes:
   CHRISTMAS (render/trend-christmas, ready by Dec 23): (1) "Goa's Bom Jesus is older than the Taj Mahal" Dec 24 10:30 IST; (2) "Santa Claus was a bishop from Turkey" Dec 24 16:00; (3) "Kerala's Christians trace their faith to 52 AD" (tradition) Dec 25 10:30; (4) "To enter Bethlehem's oldest church, you must bow" Dec 25 16:00.
