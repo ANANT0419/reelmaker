@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:16:29Z",
+ "at": "2026-12-20T15:16:23Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -1565,7 +1565,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 512,
+   "viewCount": 514,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -1650,7 +1650,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1229,
+   "viewCount": 1230,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1703,7 +1703,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2446,
+   "viewCount": 2447,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1760,7 +1760,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1718,
+   "viewCount": 1725,
    "likeCount": 43,
    "commentCount": 0,
    "sources": {
@@ -1889,7 +1889,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 89,
+   "viewCount": 91,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -1931,7 +1931,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 4,
+   "viewCount": 8,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -1945,8 +1945,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 2,
+   "likeCount": 1,
    "commentCount": 0,
    "sources": {}
   },
@@ -1959,7 +1959,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 89,
+   "viewCount": 91,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {
@@ -2408,6 +2408,84 @@
    "privacy": "private",
    "publish_at": "2026-12-24T05:00:00Z",
    "duration": "PT28S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0065",
+   "video": "69XE_VRUwUg",
+   "url": "https://youtube.com/shorts/69XE_VRUwUg",
+   "title": "Santa Claus Was a Real Bishop From Turkey #Shorts",
+   "published": "2026-12-20T14:34:49Z",
+   "privacy": "private",
+   "publish_at": "2026-12-24T10:30:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0066",
+   "video": "6ceo014BSOE",
+   "url": "https://youtube.com/shorts/6ceo014BSOE",
+   "title": "India's Oldest Christians Date Their Faith to 52 AD #Shorts",
+   "published": "2026-12-20T14:36:38Z",
+   "privacy": "private",
+   "publish_at": "2026-12-25T05:00:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0067",
+   "video": "iRiYJyN8WrY",
+   "url": "https://youtube.com/shorts/iRiYJyN8WrY",
+   "title": "To Enter Bethlehem's Oldest Church, You Must Bow #Shorts",
+   "published": "2026-12-20T14:38:13Z",
+   "privacy": "private",
+   "publish_at": "2026-12-25T10:30:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0072",
+   "video": "bc9sMXiQO84",
+   "url": "https://youtube.com/shorts/bc9sMXiQO84",
+   "title": "Roman Concrete Can Heal Its Own Cracks #Shorts",
+   "published": "2026-12-20T14:39:42Z",
+   "privacy": "private",
+   "publish_at": "2026-12-21T02:30:00Z",
+   "duration": "PT28S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0073",
+   "video": "t9Q3cL86XkI",
+   "url": "https://youtube.com/shorts/t9Q3cL86XkI",
+   "title": "Divers Found a 2,000-Year-Old Computer in a Shipwreck #Shorts",
+   "published": "2026-12-20T14:41:10Z",
+   "privacy": "private",
+   "publish_at": "2026-12-21T07:30:00Z",
+   "duration": "PT25S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0075",
+   "video": "MaNluVuOxMM",
+   "url": "https://youtube.com/shorts/MaNluVuOxMM",
+   "title": "The Eiffel Tower Was Supposed to Come Down After 20 Years #Shorts",
+   "published": "2026-12-20T14:42:39Z",
+   "privacy": "private",
+   "publish_at": "2026-12-21T13:30:00Z",
+   "duration": "PT24S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
