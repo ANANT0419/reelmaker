@@ -2,7 +2,7 @@
 # follow-up idea (double-down): Nowruz: the 3,000-year-old Persian New Year at the spring equinox
 id: "0070"
 slug: akitu-4000-years
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-20
 special: true   # trend special (docs/16-trends.md): New Year
 special_at: "2026-12-31T05:00:00Z"   # trend chat
 upload_title: "This New Year Festival Is Over 4,000 Years Old"   # statement
@@ -38,7 +38,7 @@ claims:
   - {id: c2, status: fact, text: "Akitu was a spring New Year festival on the first of Nisan celebrating the sowing of barley.", sources: ["https://en.wikipedia.org/wiki/Akitu"]}
   - {id: c3, status: fact, text: "In the Babylonian festival the high priest slapped the king to induce humility; the king's tears were seen as a good omen for the coming year.", sources: ["https://en.wikipedia.org/wiki/Akitu"]}
   - {id: c4, status: fact, text: "Assyrian communities celebrate the New Year (Kha b'Nisan) around April 1.", sources: ["https://en.wikipedia.org/wiki/Akitu", "https://en.wikipedia.org/wiki/New_Year"]}
-checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Akitu, New Year; search summaries of the French culture ministry glossary, Sallaberger 2004 and World History Encyclopedia for the age (Wikipedia gives none). 'Oldest' not claimed in the title; 'over 4,000 years' labelled estimate. The trend brief's '4,000 years' holds only as 'recorded from the late 3rd millennium BC'.
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Akitu, New Year; search summaries of the French culture ministry glossary, Sallaberger 2004 and World History Encyclopedia for the age (Wikipedia gives none). 'Oldest' not claimed in the title; 'over 4,000 years' labelled estimate. The trend brief's '4,000 years' holds only as 'recorded from the late 3rd millennium BC'. Sheet checked frame by frame 2026-12-20 (research chat): photos match each line, faces as cards clear of text, stamps in free space.
 
 shots:
   - id: hook
