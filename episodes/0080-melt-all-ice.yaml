@@ -1,7 +1,7 @@
 # Episode 0080: What if all the ice melted? India at +65 m (map reel, format: map; owner OK'd the idea and the v2 test build, Dec 20)
 id: "0080"
 slug: melt-all-ice
-status: draft   # owner approved the map reel (Dec 20, editing chat); flips to ready once master-0080 is built
+status: ready   # owner approved the map reel (Dec 20, editing chat); master-0080 built on the GitHub runner
 voice: am_michael
 speed: 1.12
 hashtags: ["#ClimateChange", "#India", "#SeaLevel", "#Shorts"]
