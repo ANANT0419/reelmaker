@@ -1,7 +1,5 @@
 {
- "ok": false,
- "problems": [
-  "1 build(s) waiting over an hour for the Mac: it is probably off or asleep."
- ],
- "issue": null
+ "ok": true,
+ "problems": [],
+ "issue": "https://github.com/ANANT0419/reelmaker/issues/17"
 }
