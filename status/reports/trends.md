@@ -1,5 +1,6 @@
 # Trend chat reports (newest first)
 
+- 2026-12-20 02:25Z · Check-in: nothing new. Still waiting for the owner: Attappady carvings reel (peg fades in ~1-2 days) and Christmas (Dec 23 now too late; Dec 24 only if the yes comes today, likely 2 reels). New Year enters its window Dec 23.
 - 2026-12-19 14:35Z · Check-in: new Indian news peg: petroglyphs (human figures, animals, symbols) found at Thudukki, Attappady (Kerala), shown to researcher A.D. Manikandan by Panali T.K. of the Kurumba community, who had guarded the rock for years; age unknown (The Hindu, Dec 19). Crowding: open (one Malayalam Short, 7.6K). Proposed to the owner as 1 reel within 24-48 h, tied to Kerala's Edakkal carvings; no free photo of the new carvings, so it would use Edakkal (Commons) plus an ILLUSTRATIVE tag. Christmas still waits for the owner's yes.
 - 2026-12-19 02:25Z · Check-in: nothing new to propose. Christmas (Dec 23-24) still waits for the owner's yes in this chat; research not started. Each day without a yes makes Dec 23 harder; Dec 24 alone is still possible if the yes comes by ~Dec 20.
 - 2026-12-18 14:25Z · Check-in: nothing new to propose (an orangutan, a shadow library, a US official). US cabinet official got through: 'government official' added to the excluded descriptions. Christmas still waits for the owner's yes in this chat. New Year enters its window ~Dec 23.
