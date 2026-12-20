@@ -1,0 +1,43 @@
+id: "9910"
+slug: drain-india-sample
+status: draft
+voice: am_michael
+speed: 1.12
+subject_words: [INDIA, SRI, LANKA, MUMBAI, MALDIVES, LAKSHADWEEP, NINETYEAST, JAVA]
+format: map
+map:
+  box: [-28, 40, 42, 118]          # data area: south, north, west, east (degrees)
+  # close-ups: sharper relief (ETOPO 2022 15") + satellite imagery (360 px/deg) inside these boxes
+  closeups:
+    palk: [8.0, 11.2, 78.2, 81.2]
+    mumbai: [17.5, 21.0, 69.8, 73.8]
+    ridge: [-1.0, 13.0, 68.0, 78.0]
+    trench: [-14.0, -4.0, 100.0, 112.0]
+  counter: "SEA LEVEL {v} M"
+  # per shot: view [lat, lon, width_km, tilt_deg, relief], sea level (m) reached on the word `at`
+  shots:
+    hook: {"view": [13.0, 80.5, 3300, 0], "level": -5, "at": "TIME", "plug": [5.5, 84.5], "labels": [["INDIA", 21.0, 78.5], ["SRI LANKA", 7.6, 80.7], ["ARABIAN SEA", 14.0, 65.5], ["BAY OF BENGAL", 15.0, 88.5]], "head": ["DRAIN THE SEA", "AROUND INDIA"]}
+    palk: {"view": [9.4, 79.6, 360, 38, 14], "level": -35, "at": "DRY", "walkers": "DRY", "labels": [["RAMESWARAM", 9.29, 79.31, "u"], ["SRI LANKA", 8.6, 80.3], ["PALK STRAIT", 10.0, 79.75]], "lines": [[[[9.19, 79.42], [9.08, 79.62], [9.08, 79.75], [9.1, 79.88]], "WALK", "DRY"]], "head": ["35 M DOWN", "WALK TO SRI LANKA"], "head_at": "WALK"}
+    mumbai: {"view": [19.2, 71.6, 520, 34, 12], "level": -75, "rig": [19.4, 71.33], "at": "SEVENTYFIVE", "labels": [["MUMBAI", 19.08, 72.88, "r"], ["MUMBAI HIGH", 19.4, 71.33]], "lines": [[[[19.08, 72.88], [19.4, 71.33]], "160 KM", "HUNDRED"]], "head": ["OIL RIGS", "ON DRY GROUND"], "head_at": "DRY"}
+    iceage: {"view": [12.5, 79.5, 3000, 0], "level": -125, "at": "TWENTYFIVE", "labels": [["INDIA", 20.0, 78.0], ["SRI LANKA", 7.6, 80.7]], "head": ["21,000 YEARS AGO", "THE LAST ICE AGE"], "head_at": "ICE"}
+    ridge: {"view": [6.0, 73.2, 1500, 52, 20], "level": -2000, "at": "KILOMETRES", "labels": [["LAKSHADWEEP", 10.6, 72.6], ["MALDIVES", 3.6, 73.4]], "head": ["UNDERWATER", "MOUNTAIN RANGE"], "head_at": "MOUNTAIN"}
+    ninety: {"view": [0.0, 89.0, 3300, 24, 14], "level": -4000, "at": "KILOMETRES", "lines": [[[[10.0, 89.6], [4.0, 89.5], [-2.0, 89.0], [-8.0, 88.5], [-13.5, 88.3]], "NINETYEAST RIDGE", "NINETYEAST"]], "head": ["5,000 KM", "NINETYEAST RIDGE"], "head_at": "FIVE"}
+    trench: {"view": [-9.0, 105.5, 1100, 50, 12], "level": -6500, "at": "SEVEN", "labels": [["JAVA", -7.3, 108.5], ["JAVA TRENCH", -10.6, 106.5]], "head": ["7,290 M", "DEEPEST POINT OF THE INDIAN OCEAN"], "head_at": "SITS"}
+    question: {"view": [5.0, 84.0, 4200, 0], "level": -6500, "at": null, "head": ["WHICH WOULD YOU", "WALK TO FIRST?"], "head_at": "WHICH", "labels": [["SRI LANKA", 7.6, 80.7], ["MALDIVES", 3.6, 73.4], ["JAVA TRENCH", -10.6, 106.5]]}
+claims:
+  - {id: c1, status: fact, text: "The Palk Strait is at most about 35 m deep; when sea level was about 120 m lower in the last glacial period it was dry land joining India and Sri Lanka.", sources: ["https://en.wikipedia.org/wiki/Adam%27s_Bridge"]}
+  - {id: c2, status: fact, text: "Mumbai High is an offshore oilfield about 160 km off Mumbai in about 75 m of water.", sources: ["https://en.wikipedia.org/wiki/Mumbai_High_Field"]}
+  - {id: c3, status: fact, text: "At the Last Glacial Maximum, about 21,000 years ago, sea level was about 125 m lower than today.", sources: ["https://en.wikipedia.org/wiki/Last_Glacial_Maximum"]}
+  - {id: c4, status: fact, text: "The Chagos-Lakshadweep Ridge is a volcanic ridge carrying the Lakshadweep, Maldives and Chagos islands.", sources: ["https://en.wikipedia.org/wiki/Chagos%E2%80%93Laccadive_Ridge"]}
+  - {id: c5, status: fact, text: "The Ninetyeast Ridge is about 5,000 km long.", sources: ["https://en.wikipedia.org/wiki/Ninety_East_Ridge"]}
+  - {id: c6, status: fact, text: "The Sunda (Java) Trench reaches 7,290 m, the deepest point of the Indian Ocean.", sources: ["https://en.wikipedia.org/wiki/Sunda_Trench"]}
+  - {id: c7, status: fact, text: "Depths shown are NOAA ETOPO1 / ETOPO 2022 elevation data; land imagery is NASA Blue Marble.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+shots:
+  - {id: hook, say: "Let's drain the sea around India, a few metres at a time.", claims: [c7], template: photo}
+  - {id: palk, say: "At thirty-five metres, the whole Palk Strait is dry. You could walk to Sri Lanka.", claims: [c1], template: photo}
+  - {id: mumbai, say: "At seventy-five, the oil rigs of Mumbai High, a hundred and sixty kilometres out at sea, stand on dry ground.", claims: [c2], template: photo}
+  - {id: iceage, say: "At a hundred and twenty-five, this is the last Ice Age, twenty-one thousand years ago.", claims: [c3], template: photo}
+  - {id: ridge, say: "Keep going. At two kilometres, the Maldives and Lakshadweep turn out to be the tops of an underwater mountain range.", claims: [c4], template: photo}
+  - {id: ninety, say: "At four kilometres, the Ninetyeast Ridge appears, five thousand kilometres long.", claims: [c5], template: photo}
+  - {id: trench, say: "And the last water sits in the Java Trench, over seven kilometres down.", claims: [c6], template: photo}
+  - {id: question, say: "Which would you walk to first?", claims: [c7], template: photo}
