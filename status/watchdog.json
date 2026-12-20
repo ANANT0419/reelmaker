@@ -1,5 +1,7 @@
 {
- "ok": true,
- "problems": [],
+ "ok": false,
+ "problems": [
+  "Only 3 reels queued (want 4+) and nothing is building."
+ ],
  "issue": null
 }
