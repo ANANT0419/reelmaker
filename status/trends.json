@@ -1,7 +1,8 @@
 {
- "at": "2026-12-21T16:23:48Z",
+ "at": "2026-12-21T17:23:49Z",
  "fire": [
-  "niche:Ramayana (2026 film)"
+  "niche:Ramayana (2026 film)",
+  "world:Bigg Boss (Hindi TV series) season 20"
  ],
  "hot": [
   "world:Bigg Boss (Tamil TV series) season 10",
@@ -36,6 +37,38 @@
    ]
   },
   {
+   "topic": "world:Bigg Boss (Hindi TV series) season 20",
+   "name": "Bigg Boss (Hindi TV series) season 20",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "description": "Season of television series",
+     "source": "wikitop",
+     "topic": "world:Bigg Boss (Hindi TV series) season 20",
+     "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
+     "project": null,
+     "rank": 4,
+     "views": 622701,
+     "ratio": 18.4,
+     "level": "hot",
+     "world": true
+    },
+    {
+     "description": "Season of television series",
+     "source": "wikitop_in",
+     "topic": "world:Bigg Boss (Hindi TV series) season 20",
+     "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
+     "project": "en.wikipedia",
+     "rank": 1,
+     "views": 506700,
+     "ratio": 18.4,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
    "topic": "world:Bigg Boss (Tamil TV series) season 10",
    "name": "Bigg Boss (Tamil TV series) season 10",
    "state": "hot",
@@ -49,7 +82,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 96900,
-     "ratio": 5.0,
+     "ratio": 7.3,
      "level": "hot",
      "world": true
     }
@@ -93,6 +126,15 @@
      "angle": "Nataraja at Chidambaram and the CERN statue",
      "status": "idea",
      "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "arudra",
+     "article": "Thiruvathira",
+     "yesterday": 120,
+     "median30": 36,
+     "ratio": 3.3,
+     "level": "rising"
     }
    ]
   },
@@ -142,7 +184,7 @@
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     },
     {
@@ -349,18 +391,20 @@
    ]
   },
   {
-   "topic": "niche:Why not Buddhism too, ask members in Karnataka Legislative Council",
-   "name": "Why not Buddhism too, ask members in Karnataka Legislative Council",
+   "topic": "niche:dangal",
+   "name": "dangal",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Why not Buddhism too, ask members in Karnataka Legislative Council",
-     "title": "Why not Buddhism too, ask members in Karnataka Legislative Council",
-     "url": "https://www.thehindu.com/news/national/karnataka/why-not-buddhism-too-ask-members-in-karnataka-legislative-council/article71842132.ece",
-     "hours": 0,
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:dangal",
+     "query": "dangal",
+     "traffic": 200,
+     "news": [
+      "Ramayana Box Office Collection Day 43"
+     ],
      "level": "rising"
     }
    ]
@@ -480,9 +524,18 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 7340,
-     "median30": 2145,
-     "ratio": 3.4,
+     "yesterday": 16214,
+     "median30": 2148,
+     "ratio": 7.6,
+     "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Newgrange",
+     "yesterday": 1058,
+     "median30": 389,
+     "ratio": 2.7,
      "level": "rising"
     }
    ]
@@ -518,9 +571,18 @@
      "source": "wiki",
      "topic": "vaikuntha-ekadashi",
      "article": "Vaikuntha_Ekadashi",
-     "yesterday": 3335,
-     "median30": 113,
-     "ratio": 29.5,
+     "yesterday": 10500,
+     "median30": 117,
+     "ratio": 89.7,
+     "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Ranganathaswamy_Temple,_Srirangam",
+     "yesterday": 1668,
+     "median30": 646,
+     "ratio": 2.6,
      "level": "rising"
     }
    ]
