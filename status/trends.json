@@ -1,10 +1,11 @@
 {
- "at": "2026-12-21T17:23:49Z",
+ "at": "2026-12-21T18:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:Bigg Boss (Hindi TV series) season 20"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Bigg Boss (Tamil TV series) season 10",
   "world:Bigg Boss (Telugu TV series) season 10"
  ],
@@ -65,6 +66,131 @@
      "ratio": 18.4,
      "level": "hot",
      "world": true
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 10500,
+     "median30": 117,
+     "ratio": 89.7,
+     "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Ranganathaswamy_Temple,_Srirangam",
+     "yesterday": 1668,
+     "median30": 646,
+     "ratio": 2.6,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "அந்த ஒரு அற்புத நொடி -திறந்தது சொர்க்கவாசல்! 🙏 | Vaikunta Ekadasi | Sri Rangam",
+     "url": "https://youtube.com/shorts/Ji4hY1H1kE8",
+     "channel": "PuthiyathalaimuraiTV",
+     "views": 982071,
+     "hours": 41,
+     "views_per_hour": 23972,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Srirangam | VaikuntaEkadasi | நீண்ட நாள்கனவு இப்போ நினைவாகியிருக்கு",
+     "url": "https://youtube.com/shorts/iQ7f3vWgnpw",
+     "channel": "NewsTamil 24X7",
+     "views": 778317,
+     "hours": 39,
+     "views_per_hour": 19759,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Tirumala Vaikunta Ekadashi decorations #tirumala #vaikuntaekadashi",
+     "url": "https://youtube.com/shorts/FQdEDpSzecQ",
+     "channel": "RAMESH VLOGS ( TIRUMALA UPDATES)",
+     "views": 688657,
+     "hours": 38,
+     "views_per_hour": 17975,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "🕉️அதிகாலை சொர்க்க வாசல் திறப்பு! பார்த்தாலே கோடி புண்ணியம்🙏🕉️#VaikuntaEkadasi #Shorts#tiruvannamalai",
+     "url": "https://youtube.com/shorts/CIJXik9lHnk",
+     "channel": "Tiruannamalai Official",
+     "views": 608384,
+     "hours": 42,
+     "views_per_hour": 14525,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి ప్రాముఖ్యత 🙏🏻",
+     "url": "https://youtube.com/shorts/8uoVoWF2KU8",
+     "channel": "Sai Sunder",
+     "views": 325585,
+     "hours": 35,
+     "views_per_hour": 9234,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Srirangam Sorgavasal Timings 2026 | சொர்க்கவாசல் திறப்பு நேரம் 21-29 Dec | Vaikunta Ekadasi",
+     "url": "https://youtube.com/shorts/ix79S_Al8wk",
+     "channel": "Aram Arivom",
+     "views": 343247,
+     "hours": 40,
+     "views_per_hour": 8676,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி விரதம்: இதைச் செய்யக் கூடாது! | Vaikunta Ekadasi 2026 | அம்பரீஷன் கதை | KathaSinddhu",
+     "url": "https://youtube.com/shorts/IwkyX-fAj8I",
+     "channel": "KathaSinddhu",
+     "views": 222885,
+     "hours": 41,
+     "views_per_hour": 5420,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "vaikunta ekadasi special in tirupathi#tirupati #tirumala #ttd",
+     "url": "https://youtube.com/shorts/vLVC_J4NEGA",
+     "channel": "Bhakti Vanam",
+     "views": 168857,
+     "hours": 33,
+     "views_per_hour": 5096,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వెంకటేశ్వరస్వామి సామాన్యులకి దూరమా? 🙏🥺 #shorts #tirumala #VaikuntaEkadasi #TTD #shorts",
+     "url": "https://youtube.com/shorts/cZnD-XkklnA",
+     "channel": "Bhargav's View",
+     "views": 205383,
+     "hours": 31,
+     "views_per_hour": 6650,
+     "level": "hot"
     }
    ]
   },
@@ -179,21 +305,45 @@
      "level": "watch"
     },
     {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "অ্যালেন পার্ক",
+     "traffic": 100,
+     "news": [
+      "কুলটির বিপর্যয়ে বাতিল অ্যালেন পার্কের অনুষ্ঠান, বন্ধ থাকবে রাস্তার পাশের ফুড স্টল"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "capitals vs maple leafs",
+     "traffic": 500,
+     "news": [
+      "Capitals to make slight lineup tweak against Maple Leafs in last game before Christmas holiday break"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "market",
+     "traffic": 2000,
+     "news": [
+      "Stock market today: Dow, S&amp;P 500, edge higher in kick off to shortened Christmas trading week"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "news",
      "feed": "livescience",
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 7,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Special train services during Christmas-New Year season",
-     "url": "https://www.thehindu.com/news/national/kerala/special-train-services-during-christmas-new-year-season/article71841700.ece",
-     "hours": 0,
+     "hours": 8,
      "level": "rising"
     },
     {
@@ -374,23 +524,6 @@
    ]
   },
   {
-   "topic": "niche:Krishna Iyer’s constitutional imagination to remain relevant for all time to com",
-   "name": "Krishna Iyer’s constitutional imagination to remain relevant for all time to com",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Krishna Iyer’s constitutional imagination to remain relevant for all time to com",
-     "title": "Krishna Iyer’s constitutional imagination to remain relevant for all time to come, says Justice Nagarathna",
-     "url": "https://www.thehindu.com/news/national/kerala/krishna-iyers-constitutional-imagination-to-remain-relevant-for-all-time-to-come-says-justice-nagarathna/article71841923.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "niche:dangal",
    "name": "dangal",
    "state": "watch",
@@ -558,32 +691,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 10500,
-     "median30": 117,
-     "ratio": 89.7,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Ranganathaswamy_Temple,_Srirangam",
-     "yesterday": 1668,
-     "median30": 646,
-     "ratio": 2.6,
-     "level": "rising"
     }
    ]
   },
