@@ -1,18 +1,18 @@
 {
- "at": "2026-12-21T03:47:49Z",
- "state": "warn",
- "summary": "Everything runs; 10 warnings and 28 cleanup proposals to look at.",
- "score": 60,
+ "at": "2026-12-21T11:13:43Z",
+ "state": "bad",
+ "summary": "1 problem need attention: Claude tick heartbeat is 8.1 h old..",
+ "score": 40,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50723389022"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50787578214"
   },
   "wf.produce": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50715094981"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50781361044"
   },
   "wf.render-check": {
    "health": "warn",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50672632771"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50752827230"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -36,23 +36,23 @@
   },
   "wf.watchdog": {
    "health": "warn",
-   "note": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 005",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50722797192"
+   "note": "Watchdog: The hourly Claude tick has stopped. last Claude tick 7.6 h ago: idle: 8 scheduled ahead; nothing for the tick. Check the session '",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50782534757"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50720838102"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50779678236"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50713941174"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50766114111"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50715988089"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50782695467"
   },
   "wf.schedule-public": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50723584220"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/50788061616"
   },
   "mod.produce": {
    "health": "ok",
@@ -285,8 +285,8 @@
    "url": null
   },
   "claude.ticks": {
-   "health": "ok",
-   "note": "",
+   "health": "bad",
+   "note": "Claude tick heartbeat is 8.1 h old.",
    "url": null
   },
   "claude.trend-watch": {
@@ -413,10 +413,20 @@
   {
    "id": "branch:claude/legend-looks",
    "what": "delete branch claude/legend-looks",
-   "why": "no commit for 8 days (1 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 9 days (1 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:claude/map-journeys",
+   "what": "delete branch claude/map-journeys",
+   "why": "fully merged into main (no commits of its own)",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
    "size_mb": null,
    "approved": false
   },
@@ -453,7 +463,7 @@
   {
    "id": "branch:render/batch3",
    "what": "delete branch render/batch3",
-   "why": "no commit for 11 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 12 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -463,7 +473,7 @@
   {
    "id": "branch:render/batch4",
    "what": "delete branch render/batch4",
-   "why": "no commit for 11 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 12 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -471,9 +481,19 @@
    "approved": false
   },
   {
+   "id": "branch:render/batch9",
+   "what": "delete branch render/batch9",
+   "why": "all its reels (0074 0076 0077 0078 0079) are posted; 9 commits not on main are review sheets/build history",
+   "risk": "low",
+   "owner": "ticks",
+   "needs_ok": null,
+   "size_mb": null,
+   "approved": false
+  },
+  {
    "id": "branch:render/cloud-test",
    "what": "delete branch render/cloud-test",
-   "why": "no commit for 10 days (2 commits not on main); needs the build chat's OK",
+   "why": "no commit for 11 days (2 commits not on main); needs the build chat's OK",
    "risk": "low",
    "owner": "build",
    "needs_ok": "build",
@@ -483,7 +503,7 @@
   {
    "id": "branch:render/editing-legendbeat",
    "what": "delete branch render/editing-legendbeat",
-   "why": "no commit for 8 days (3 commits not on main); needs the editing chat's OK",
+   "why": "no commit for 9 days (3 commits not on main); needs the editing chat's OK",
    "risk": "low",
    "owner": "editing",
    "needs_ok": "editing",
@@ -533,7 +553,7 @@
   {
    "id": "branch:render/scout1",
    "what": "delete branch render/scout1",
-   "why": "no commit for 11 days (6 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 12 days (6 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -543,7 +563,7 @@
   {
    "id": "branch:render/scout2",
    "what": "delete branch render/scout2",
-   "why": "no commit for 11 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 12 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -613,7 +633,7 @@
   {
    "id": "branch:render/trend-ramayana",
    "what": "delete branch render/trend-ramayana",
-   "why": "no commit for 10 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 11 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -623,7 +643,7 @@
   {
    "id": "branch:render/trend-solstice",
    "what": "delete branch render/trend-solstice",
-   "why": "no commit for 10 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 11 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -633,7 +653,7 @@
   {
    "id": "branch:render/trend-vaikuntha",
    "what": "delete branch render/trend-vaikuntha",
-   "why": "no commit for 10 days (21 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 11 days (21 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -651,13 +671,23 @@
    "approved": false
   },
   {
+   "id": "review:0062",
+   "what": "delete review review/0062/",
+   "why": "reel is on every platform; sheets no longer needed",
+   "risk": "low",
+   "owner": "lead",
+   "needs_ok": null,
+   "size_mb": 2.3,
+   "approved": false
+  },
+  {
    "id": "previews:posted",
-   "what": "delete 27 preview videos",
-   "why": "27 preview videos of reels already on every platform; needs the dashboard chat's OK",
+   "what": "delete 28 preview videos",
+   "why": "28 preview videos of reels already on every platform; needs the dashboard chat's OK",
    "risk": "med",
    "owner": "dashboard",
    "needs_ok": "dashboard",
-   "size_mb": 82.0,
+   "size_mb": 85.3,
    "approved": true
   }
  ],
@@ -672,6 +702,13 @@
   }
  ],
  "findings": [
+  {
+   "id": "meta.tick",
+   "area": "meta",
+   "level": "bad",
+   "text": "Claude tick heartbeat is 8.1 h old.",
+   "node": "claude.ticks"
+  },
   {
    "id": "cons.doc-ig15.07-pipeline.md:72",
    "area": "docs",
@@ -732,7 +769,7 @@
    "id": "meta.wd-problem.0",
    "area": "meta",
    "level": "warn",
-   "text": "Watchdog: Instagram missed its 21:30 IST slot: 0024 0025 0034 0060 0027 0036 0056 0028 0030 0035 0037 0031 0032 0033 0029 0050 0051 0042 0052 0043 0053 0055 0044 0054 0045 0057 0059 ready, nothing posted. See the latest 'instagram' run in the Actions",
+   "text": "Watchdog: The hourly Claude tick has stopped. last Claude tick 7.6 h ago: idle: 8 scheduled ahead; nothing for the tick. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'Ho",
    "node": "wf.watchdog"
   },
   {
@@ -746,7 +783,7 @@
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "29 masters kept for reels not yet on every platform.",
+   "text": "28 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -829,16 +866,16 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 447,
-  "github_min": 1867,
-  "mac_min": 236,
+  "runs": 432,
+  "github_min": 1833,
+  "mac_min": 61,
   "by_workflow_min": {
-   "clock.yml": 1252,
-   "render-check.yml": 482,
+   "clock.yml": 1253,
+   "render-check.yml": 445,
    "produce.yml": 48,
-   "trends.yml": 36,
+   "trends.yml": 35,
    "watchdog.yml": 21,
-   "instagram.yml": 14,
+   "instagram.yml": 16,
    "covers-set.yml": 8,
    "stats.yml": 6,
    "audit.yml": 1,
@@ -896,7 +933,7 @@
   ],
   [
    "2026-12-21",
-   502866
+   502940
   ]
  ]
 }
