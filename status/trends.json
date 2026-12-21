@@ -1,9 +1,10 @@
 {
- "at": "2026-12-21T13:23:50Z",
+ "at": "2026-12-21T15:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "christmas-history",
   "world:Bigg Boss (Tamil TV series) season 10",
   "world:Going postal"
  ],
@@ -29,9 +30,117 @@
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
      "rank": 7,
-     "views": 59900,
-     "day": "2026-12-19",
+     "views": 58800,
+     "day": "2026-12-20",
      "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 3,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "s&amp;p 500 index",
+     "traffic": 1000,
+     "news": [
+      "Stocks jump to start holiday week as tech shares continue comeback: Live updates"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "livescience",
+     "topic": "christmas-history",
+     "title": "How did early Christians celebrate Christmas?",
+     "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
+     "hours": 5,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "No holiday on Christmas Eve for Members of Parliament",
+     "url": "https://www.thehindu.com/news/national/no-holiday-on-christmas-eve-for-members-of-parliament/article71841600.ece",
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Varnolsavam to add colour and light to Christmas, New Year celebrations of Keralam’s capital city",
+     "url": "https://www.thehindu.com/news/national/kerala/varnolsavam-to-add-colour-and-light-to-christmas-new-year-celebrations-of-keralams-capital-city/article71841178.ece",
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "later",
+     "topic": "christmas-history",
+     "item": "All I want for Christmas is",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -47,8 +156,8 @@
      "topic": "world:Bigg Boss (Tamil TV series) season 10",
      "article": "Bigg_Boss_(Tamil_TV_series)_season_10",
      "project": "en.wikipedia",
-     "rank": 5,
-     "views": 64900,
+     "rank": 4,
+     "views": 96900,
      "ratio": 5.0,
      "level": "hot",
      "world": true
@@ -114,107 +223,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 3,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "stock split",
-     "traffic": 200,
-     "news": [
-      "Which stocks have dividends and bonus issues next week? | GAIL&apos;s dividend equals 50% of face value | Inshorts"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "steam free games december 21",
-     "traffic": 200,
-     "news": [
-      "Steam Adds 10 More New Free Games, Yours Forever (December 18)"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "livescience",
-     "topic": "christmas-history",
-     "title": "How did early Christians celebrate Christmas?",
-     "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 3,
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "later",
-     "topic": "christmas-history",
-     "item": "All I want for Christmas is",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -341,6 +349,57 @@
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
      "status": "done",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Mysuru palace to host Winter Flower Show from December 23",
+   "name": "Mysuru palace to host Winter Flower Show from December 23",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Mysuru palace to host Winter Flower Show from December 23",
+     "title": "Mysuru palace to host Winter Flower Show from December 23",
+     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-palace-to-host-winter-flower-show-from-december-23/article71842006.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Naidu orders clear guidelines on shifting religious idols",
+   "name": "Naidu orders clear guidelines on shifting religious idols",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Naidu orders clear guidelines on shifting religious idols",
+     "title": "Naidu orders clear guidelines on shifting religious idols",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-orders-clear-guidelines-on-shifting-religious-idols/article71841416.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Orthodox Church plans education conclave to explore setting up private universit",
+   "name": "Orthodox Church plans education conclave to explore setting up private universit",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Orthodox Church plans education conclave to explore setting up private universit",
+     "title": "Orthodox Church plans education conclave to explore setting up private university in Keralam",
+     "url": "https://www.thehindu.com/news/national/kerala/orthodox-church-plans-education-conclave-to-explore-setting-up-private-university-in-keralam/article71841678.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
