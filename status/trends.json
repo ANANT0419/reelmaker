@@ -1,12 +1,11 @@
 {
- "at": "2026-12-21T15:23:47Z",
+ "at": "2026-12-21T16:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "christmas-history",
   "world:Bigg Boss (Tamil TV series) season 10",
-  "world:Going postal"
+  "world:Bigg Boss (Telugu TV series) season 10"
  ],
  "topics": [
   {
@@ -19,9 +18,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 23,
-     "views": 83540,
-     "day": "2026-12-19",
+     "rank": 24,
+     "views": 82309,
+     "day": "2026-12-20",
      "level": "hot"
     },
     {
@@ -37,10 +36,92 @@
    ]
   },
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
+   "topic": "world:Bigg Boss (Tamil TV series) season 10",
+   "name": "Bigg Boss (Tamil TV series) season 10",
    "state": "hot",
    "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Season of television series",
+     "source": "wikitop_in",
+     "topic": "world:Bigg Boss (Tamil TV series) season 10",
+     "article": "Bigg_Boss_(Tamil_TV_series)_season_10",
+     "project": "en.wikipedia",
+     "rank": 4,
+     "views": 96900,
+     "ratio": 5.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Bigg Boss (Telugu TV series) season 10",
+   "name": "Bigg Boss (Telugu TV series) season 10",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Season of television series",
+     "source": "wikitop_in",
+     "topic": "world:Bigg Boss (Telugu TV series) season 10",
+     "article": "Bigg_Boss_(Telugu_TV_series)_season_10",
+     "project": "en.wikipedia",
+     "rank": 9,
+     "views": 42300,
+     "ratio": 15.2,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "arudra",
+     "name": "Arudra Darshan (Chidambaram)",
+     "date": "2026-12-24",
+     "post_on": "2026-12-23",
+     "days_left": 2,
+     "peak_last_year": 5291,
+     "kind": "festival",
+     "angle": "Nataraja at Chidambaram and the CERN statue",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 35,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
    "signals": [
     {
      "source": "calendar",
@@ -56,42 +137,22 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "s&amp;p 500 index",
-     "traffic": 1000,
-     "news": [
-      "Stocks jump to start holiday week as tech shares continue comeback: Live updates"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "news",
      "feed": "livescience",
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 5,
-     "level": "hot"
+     "hours": 6,
+     "level": "rising"
     },
     {
      "source": "news",
      "feed": "thehindu-national",
      "topic": "christmas-history",
-     "title": "No holiday on Christmas Eve for Members of Parliament",
-     "url": "https://www.thehindu.com/news/national/no-holiday-on-christmas-eve-for-members-of-parliament/article71841600.ece",
+     "title": "Special train services during Christmas-New Year season",
+     "url": "https://www.thehindu.com/news/national/kerala/special-train-services-during-christmas-new-year-season/article71841700.ece",
      "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Varnolsavam to add colour and light to Christmas, New Year celebrations of Keralam’s capital city",
-     "url": "https://www.thehindu.com/news/national/kerala/varnolsavam-to-add-colour-and-light-to-christmas-new-year-celebrations-of-keralams-capital-city/article71841178.ece",
-     "hours": 0,
-     "level": "hot"
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -141,88 +202,6 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "world:Bigg Boss (Tamil TV series) season 10",
-   "name": "Bigg Boss (Tamil TV series) season 10",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Season of television series",
-     "source": "wikitop_in",
-     "topic": "world:Bigg Boss (Tamil TV series) season 10",
-     "article": "Bigg_Boss_(Tamil_TV_series)_season_10",
-     "project": "en.wikipedia",
-     "rank": 4,
-     "views": 96900,
-     "ratio": 5.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Going postal",
-   "name": "Going postal",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Slang for outbursts of anger or violence",
-     "source": "wikitop",
-     "topic": "world:Going postal",
-     "article": "Going_postal",
-     "project": null,
-     "rank": 6,
-     "views": 249437,
-     "ratio": 551.9,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "arudra",
-     "name": "Arudra Darshan (Chidambaram)",
-     "date": "2026-12-24",
-     "post_on": "2026-12-23",
-     "days_left": 2,
-     "peak_last_year": 5291,
-     "kind": "festival",
-     "angle": "Nataraja at Chidambaram and the CERN statue",
-     "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 35,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
     }
    ]
   },
@@ -353,68 +332,34 @@
    ]
   },
   {
-   "topic": "niche:Mysuru palace to host Winter Flower Show from December 23",
-   "name": "Mysuru palace to host Winter Flower Show from December 23",
+   "topic": "niche:Krishna Iyer’s constitutional imagination to remain relevant for all time to com",
+   "name": "Krishna Iyer’s constitutional imagination to remain relevant for all time to com",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Mysuru palace to host Winter Flower Show from December 23",
-     "title": "Mysuru palace to host Winter Flower Show from December 23",
-     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-palace-to-host-winter-flower-show-from-december-23/article71842006.ece",
+     "topic": "niche:Krishna Iyer’s constitutional imagination to remain relevant for all time to com",
+     "title": "Krishna Iyer’s constitutional imagination to remain relevant for all time to come, says Justice Nagarathna",
+     "url": "https://www.thehindu.com/news/national/kerala/krishna-iyers-constitutional-imagination-to-remain-relevant-for-all-time-to-come-says-justice-nagarathna/article71841923.ece",
      "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Naidu orders clear guidelines on shifting religious idols",
-   "name": "Naidu orders clear guidelines on shifting religious idols",
+   "topic": "niche:Why not Buddhism too, ask members in Karnataka Legislative Council",
+   "name": "Why not Buddhism too, ask members in Karnataka Legislative Council",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Naidu orders clear guidelines on shifting religious idols",
-     "title": "Naidu orders clear guidelines on shifting religious idols",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-orders-clear-guidelines-on-shifting-religious-idols/article71841416.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Orthodox Church plans education conclave to explore setting up private universit",
-   "name": "Orthodox Church plans education conclave to explore setting up private universit",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Orthodox Church plans education conclave to explore setting up private universit",
-     "title": "Orthodox Church plans education conclave to explore setting up private university in Keralam",
-     "url": "https://www.thehindu.com/news/national/kerala/orthodox-church-plans-education-conclave-to-explore-setting-up-private-university-in-keralam/article71841678.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
-   "name": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
-     "title": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna water since 1996",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-has-never-received-its-full-annual-quota-of-12-tmc-ft-of-krishna-water-since-1996/article71840709.ece",
+     "topic": "niche:Why not Buddhism too, ask members in Karnataka Legislative Council",
+     "title": "Why not Buddhism too, ask members in Karnataka Legislative Council",
+     "url": "https://www.thehindu.com/news/national/karnataka/why-not-buddhism-too-ask-members-in-karnataka-legislative-council/article71842132.ece",
      "hours": 0,
      "level": "rising"
     }
