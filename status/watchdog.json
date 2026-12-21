@@ -1,7 +1,7 @@
 {
  "ok": false,
  "problems": [
-  "The hourly Claude tick has stopped. last Claude tick 13.6 h ago: idle: 8 scheduled ahead; nothing for the tick. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How the tick is wired')."
+  "The hourly Claude tick has stopped. last Claude tick 14.6 h ago: idle: 8 scheduled ahead; nothing for the tick. Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task 'reelmaker pipeline tick' (docs/14-continuous.md, 'How the tick is wired')."
  ],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/21"
 }
