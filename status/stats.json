@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:16:18Z",
+ "at": "2026-12-21T14:59:39Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 45247,
   "subscriberCount": 140,
-  "videoCount": 71
+  "videoCount": 72
  },
  "channel_days": [
   [
@@ -113,7 +113,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT46S",
-   "viewCount": 1538,
+   "viewCount": 1539,
    "likeCount": 44,
    "commentCount": 0,
    "sources": {
@@ -208,7 +208,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT40S",
-   "viewCount": 1712,
+   "viewCount": 1713,
    "likeCount": 34,
    "commentCount": 0,
    "sources": {
@@ -702,7 +702,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1395,
+   "viewCount": 1396,
    "likeCount": 35,
    "commentCount": 0,
    "sources": {
@@ -1132,7 +1132,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 7,
+   "viewCount": 8,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {
@@ -1213,7 +1213,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 860,
+   "viewCount": 861,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1301,7 +1301,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 630,
+   "viewCount": 631,
    "likeCount": 20,
    "commentCount": 1,
    "sources": {
@@ -1346,7 +1346,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 885,
+   "viewCount": 887,
    "likeCount": 46,
    "commentCount": 0,
    "sources": {
@@ -1651,7 +1651,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 1230,
+   "viewCount": 1231,
    "likeCount": 16,
    "commentCount": 1,
    "sources": {
@@ -1858,7 +1858,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 673,
+   "viewCount": 676,
    "likeCount": 21,
    "commentCount": 0,
    "sources": {
@@ -2171,7 +2171,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 543,
+   "viewCount": 542,
    "likeCount": 14,
    "commentCount": 0,
    "sources": {
@@ -2486,7 +2486,7 @@
    "privacy": "private",
    "publish_at": "2026-12-24T10:30:00Z",
    "duration": "PT27S",
-   "viewCount": 1,
+   "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
   },
@@ -2538,7 +2538,7 @@
    "privacy": "private",
    "publish_at": "2026-12-30T10:30:00Z",
    "duration": "PT25S",
-   "viewCount": 0,
+   "viewCount": 1,
    "likeCount": 0,
    "commentCount": 0
   },
@@ -2551,7 +2551,7 @@
    "privacy": "private",
    "publish_at": "2026-12-31T05:00:00Z",
    "duration": "PT23S",
-   "viewCount": 0,
+   "viewCount": 1,
    "likeCount": 0,
    "commentCount": 0
   },
@@ -2577,7 +2577,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 184,
+   "viewCount": 185,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {}
@@ -2614,13 +2614,14 @@
    "video": "MaNluVuOxMM",
    "url": "https://youtube.com/shorts/MaNluVuOxMM",
    "title": "The Eiffel Tower Was Supposed to Come Down After 20 Years #Shorts",
-   "published": "2026-12-20T14:42:39Z",
-   "privacy": "private",
-   "publish_at": "2026-12-21T13:30:00Z",
+   "published": "2026-12-21T13:30:34Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 0,
+   "viewCount": 1,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0076",
@@ -2670,7 +2671,7 @@
    "privacy": "private",
    "publish_at": "2026-12-23T07:30:00Z",
    "duration": "PT25S",
-   "viewCount": 0,
+   "viewCount": 1,
    "likeCount": 0,
    "commentCount": 0
   },
@@ -2683,7 +2684,7 @@
    "privacy": "private",
    "publish_at": "2026-12-23T13:30:00Z",
    "duration": "PT41S",
-   "viewCount": 0,
+   "viewCount": 1,
    "likeCount": 0,
    "commentCount": 0
   }
