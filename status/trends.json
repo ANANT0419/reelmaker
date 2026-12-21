@@ -1,10 +1,9 @@
 {
- "at": "2026-12-21T12:23:47Z",
+ "at": "2026-12-21T13:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Bigg Boss (Tamil TV series) season 10",
   "world:Going postal"
  ],
@@ -32,111 +31,6 @@
      "rank": 7,
      "views": 59900,
      "day": "2026-12-19",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 3335,
-     "median30": 113,
-     "ratio": 29.5,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "அந்த ஒரு அற்புத நொடி -திறந்தது சொர்க்கவாசல்! 🙏 | Vaikunta Ekadasi | Sri Rangam",
-     "url": "https://youtube.com/shorts/Ji4hY1H1kE8",
-     "channel": "PuthiyathalaimuraiTV",
-     "views": 969346,
-     "hours": 35,
-     "views_per_hour": 27721,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "గోవింద గోవింద 🙏| Vaikunta Ekadasi Special | Telugu Ghibli Animation",
-     "url": "https://youtube.com/shorts/Y9BWfkiNY6o",
-     "channel": "Nidanam",
-     "views": 640044,
-     "hours": 47,
-     "views_per_hour": 13651,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Sorgavasal | ஸ்ரீரங்கம் சொர்க்கவாசல் திறப்பு சிறப்பு என்ன? | Trichy Srirangam | Vaikunta Ekadasi",
-     "url": "https://youtube.com/shorts/hB7voAUPBfM",
-     "channel": "NewsTamil 24X7",
-     "views": 314737,
-     "hours": 35,
-     "views_per_hour": 8906,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🕉️வைகுண்ட ஏகாதசி சொர்க்க வாசல் திறப்பு! மெய்சிலிர்க்கும் தரிசனம்🙏🔥#VaikuntaEkadasi #Shorts#tirupati",
-     "url": "https://youtube.com/shorts/xn0X868XHWA",
-     "channel": "Tiruannamalai Official",
-     "views": 311301,
-     "hours": 45,
-     "views_per_hour": 6935,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Srirangam Sorgavasal Timings 2026 | சொர்க்கவாசல் திறப்பு நேரம் 21-29 Dec | Vaikunta Ekadasi",
-     "url": "https://youtube.com/shorts/ix79S_Al8wk",
-     "channel": "Aram Arivom",
-     "views": 338236,
-     "hours": 34,
-     "views_per_hour": 10078,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "வைகுண்ட ஏகாதசி விரதம்: இதைச் செய்யக் கூடாது! | Vaikunta Ekadasi 2026 | அம்பரீஷன் கதை | KathaSinddhu",
-     "url": "https://youtube.com/shorts/IwkyX-fAj8I",
-     "channel": "KathaSinddhu",
-     "views": 220194,
-     "hours": 35,
-     "views_per_hour": 6270,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "vaikunta ekadasi special in tirupathi#tirupati #tirumala #ttd",
-     "url": "https://youtube.com/shorts/vLVC_J4NEGA",
-     "channel": "Bhakti Vanam",
-     "views": 159708,
-     "hours": 27,
-     "views_per_hour": 5886,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "అందరికీ Vaikunta Ekadasi శుభాకాంక్షలు 😍 #viral #shorts",
-     "url": "https://youtube.com/shorts/V_j2cJiqxzI",
-     "channel": "Bandari Poojitha Official",
-     "views": 149276,
-     "hours": 27,
-     "views_per_hour": 5454,
      "level": "hot"
     }
    ]
@@ -243,12 +137,34 @@
      "level": "watch"
     },
     {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "stock split",
+     "traffic": 200,
+     "news": [
+      "Which stocks have dividends and bonus issues next week? | GAIL&apos;s dividend equals 50% of face value | Inshorts"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "steam free games december 21",
+     "traffic": 200,
+     "news": [
+      "Steam Adds 10 More New Free Games, Yours Forever (December 18)"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "news",
      "feed": "livescience",
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     },
     {
@@ -585,6 +501,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 3335,
+     "median30": 113,
+     "ratio": 29.5,
+     "level": "rising"
     }
    ]
   },
