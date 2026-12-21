@@ -1,11 +1,12 @@
 {
- "at": "2026-12-21T01:23:45Z",
+ "at": "2026-12-21T05:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "world:Bigg Boss (Tamil TV series) season 10",
-  "world:Going postal"
+  "world:Going postal",
+  "world:vikings nfl standings"
  ],
  "topics": [
   {
@@ -76,6 +77,26 @@
    ]
   },
   {
+   "topic": "world:vikings nfl standings",
+   "name": "vikings nfl standings",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "world:vikings nfl standings",
+     "query": "vikings nfl standings",
+     "traffic": 200000,
+     "news": [
+      "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game"
+     ],
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
    "topic": "arudra",
    "name": "Arudra Darshan (Chidambaram)",
    "state": "watch",
@@ -137,25 +158,12 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
+     "source": "news",
+     "feed": "thehindu-national",
      "topic": "christmas-history",
-     "query": "zooey deschanel",
-     "traffic": 500,
-     "news": [
-      "Inside Jonathan Scott and Zooey Deschanel&apos;s Festive L.A. Home"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "italia ricci",
-     "traffic": 500,
-     "news": [
-      "General Hospital’s Jonathan Bennett on Bringing Queer Romance to Hallmark’s Christmas Movies (Excl)"
-     ],
+     "title": "Kochi Water Metro steps up services for Christmas–New Year rush",
+     "url": "https://www.thehindu.com/news/national/kerala/kochi-water-metro-steps-up-services-for-christmasnew-year-rush/article71839121.ece",
+     "hours": 4,
      "level": "rising"
     },
     {
@@ -347,7 +355,7 @@
      "topic": "niche:Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinay",
      "title": "Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinayamu released",
      "url": "https://www.thehindu.com/news/cities/chennai/book-with-translation-of-melattur-bhagavatha-melas-dance-drama-parvathi-parinayamu-released/article71838886.ece",
-     "hours": 2,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -364,24 +372,43 @@
      "topic": "niche:Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebra",
      "title": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebrations",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/fort-catholic-girls-school-holds-jubilee-marathon-as-part-of-175th-year-celebrations/article71837813.ece",
-     "hours": 2,
+     "hours": 6,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
-   "name": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+   "topic": "niche:Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi",
+   "name": "Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
-     "title": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
-     "url": "https://www.thehindu.com/news/cities/Hyderabad/rock-walk-at-golconda-fort-highlights-hyderabads-geological-heritage/article71838646.ece",
+     "topic": "niche:Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi",
+     "title": "Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi beachfront",
+     "url": "https://www.thehindu.com/news/national/kerala/tourism-stakeholders-flag-delay-in-renovating-chinese-fishing-nets-on-fort-kochi-beachfront/article71838638.ece",
      "hours": 4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:sagar defence engineering",
+   "name": "sagar defence engineering",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:sagar defence engineering",
+     "query": "sagar defence engineering",
+     "traffic": 200,
+     "news": [
+      "Sagar Defence IPO: 23 fund managers’ personal bets turn into multi-crore windfalls"
+     ],
      "level": "rising"
     }
    ]
@@ -550,7 +577,7 @@
      "topic": "vaikuntha-ekadashi",
      "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
      "url": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
-     "hours": 2,
+     "hours": 6,
      "level": "rising"
     },
     {
@@ -559,7 +586,7 @@
      "topic": "vaikuntha-ekadashi",
      "title": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
-     "hours": 4,
+     "hours": 8,
      "level": "rising"
     }
    ]
