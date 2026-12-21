@@ -1,46 +1,46 @@
 {
- "at": "2026-12-20T09:45:06Z",
+ "at": "2026-12-21T03:47:52Z",
  "window": {
-  "startDate": "2026-11-22",
-  "endDate": "2026-12-20"
+  "startDate": "2026-11-23",
+  "endDate": "2026-12-21"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 34679,
-   "estimatedMinutesWatched": 5312
+   "views": 35917,
+   "estimatedMinutesWatched": 5479
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 1082,
-   "estimatedMinutesWatched": 124
+   "views": 1208,
+   "estimatedMinutesWatched": 138
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 520,
-   "estimatedMinutesWatched": 89
+   "views": 530,
+   "estimatedMinutesWatched": 90
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 205,
-   "estimatedMinutesWatched": 25
+   "views": 252,
+   "estimatedMinutesWatched": 32
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 160,
-   "estimatedMinutesWatched": 18
+   "views": 163,
+   "estimatedMinutesWatched": 19
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "videoOnDemand",
-   "views": 95,
-   "estimatedMinutesWatched": 50
+   "views": 94,
+   "estimatedMinutesWatched": 40
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -57,8 +57,8 @@
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "videoOnDemand",
-   "views": 19,
-   "estimatedMinutesWatched": 16
+   "views": 18,
+   "estimatedMinutesWatched": 15
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -69,7 +69,7 @@
   {
    "insightTrafficSourceType": "PLAYLIST",
    "creatorContentType": "videoOnDemand",
-   "views": 9,
+   "views": 8,
    "estimatedMinutesWatched": 2
   },
   {
@@ -104,26 +104,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-22",
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 0
-  },
-  {
-   "day": "2026-11-22",
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 1
-  },
-  {
-   "day": "2026-11-22",
-   "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 1
-  },
-  {
-   "day": "2026-11-22",
-   "insightTrafficSourceType": "PLAYLIST",
-   "views": 1
-  },
   {
    "day": "2026-11-23",
    "insightTrafficSourceType": "YT_SEARCH",
@@ -573,23 +553,53 @@
    "day": "2026-12-17",
    "insightTrafficSourceType": "SHORTS",
    "views": 2708
+  },
+  {
+   "day": "2026-12-18",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-18",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 47
+  },
+  {
+   "day": "2026-12-18",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 3
+  },
+  {
+   "day": "2026-12-18",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 126
+  },
+  {
+   "day": "2026-12-18",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 10
+  },
+  {
+   "day": "2026-12-18",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 1238
   }
  ],
  "search_terms": [
   {
    "insightTrafficSourceDetail": "national emblem",
-   "views": 12
+   "views": 13
   },
   {
    "insightTrafficSourceDetail": "hampi temple",
    "views": 9
   },
   {
-   "insightTrafficSourceDetail": "hazara rama temple",
-   "views": 8
+   "insightTrafficSourceDetail": "tonsure temple",
+   "views": 9
   },
   {
-   "insightTrafficSourceDetail": "tonsure temple",
+   "insightTrafficSourceDetail": "hazara rama temple",
    "views": 8
   },
   {
@@ -598,7 +608,7 @@
   },
   {
    "insightTrafficSourceDetail": "long hair headshave latest new temple",
-   "views": 5
+   "views": 6
   },
   {
    "insightTrafficSourceDetail": "nishiyama onsen keiunkan",
