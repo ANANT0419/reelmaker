@@ -1,9 +1,10 @@
 {
- "at": "2026-12-20T19:23:46Z",
+ "at": "2026-12-21T00:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Bigg Boss (Tamil TV series) season 10",
   "world:Going postal"
  ],
@@ -36,6 +37,206 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 3335,
+     "median30": 113,
+     "ratio": 29.5,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
+     "url": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
+     "hours": 1,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
+     "hours": 3,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Why No Rice on Vaikunta Ekadasi? 🙏 (Do These 3 Things Before 8:14 PM)",
+     "url": "https://youtube.com/shorts/AEHqdB4eUBo",
+     "channel": "Kaalam Decode",
+     "views": 1999493,
+     "hours": 38,
+     "views_per_hour": 52765,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి రోజు వైకుంఠ ద్వార లైవ్ దర్శనం | Vaikunta Ekadashi | Vaikunta Dwara Live Darshanam",
+     "url": "https://youtube.com/shorts/ZBxc5qs2g1s",
+     "channel": "E Swara",
+     "views": 1595944,
+     "hours": 35,
+     "views_per_hour": 45060,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి స్పెషల్ తిరుమల లైవ్ దర్శనం | Vaikunta Ekadasi Special Tirumala Live Darshan Telugu",
+     "url": "https://youtube.com/shorts/78EQrUZSChI",
+     "channel": "Telugu Bhakti 24x7",
+     "views": 1466659,
+     "hours": 35,
+     "views_per_hour": 42075,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "அந்த ஒரு அற்புத நொடி -திறந்தது சொர்க்கவாசல்! 🙏 | Vaikunta Ekadasi | Sri Rangam",
+     "url": "https://youtube.com/shorts/Ji4hY1H1kE8",
+     "channel": "PuthiyathalaimuraiTV",
+     "views": 932606,
+     "hours": 23,
+     "views_per_hour": 40606,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikuntha ekadashi ❤️‍🔥🫶😱 #thirupathidasari #tirupatibalaji #hampitemple4k",
+     "url": "https://youtube.com/shorts/_t-RBypC_ZI",
+     "channel": "Rohit Captures",
+     "views": 927123,
+     "hours": 22,
+     "views_per_hour": 42040,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "LIVE : ವೈಕುಂಠ ಏಕಾದಶಿಯಂದು ತಿರುಮಲ ಶ್ರೀನಿವಾಸನ ದಿವ್ಯ ದರ್ಶನ | Tirumala Live Darshanam | Vaikunta Ekadashi",
+     "url": "https://youtube.com/shorts/7HD9TfEvKqo",
+     "channel": "Kannada Bhakti Tv - ಭಕ್ತಿ ಟಿವಿ",
+     "views": 762867,
+     "hours": 35,
+     "views_per_hour": 22039,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ஏகாதசி அன்று இதைச் செய்யாதீர்கள்! செய்ய வேண்டியவை என்ன? | Vaikunta Ekadasi",
+     "url": "https://youtube.com/shorts/usWwUPcvY9E",
+     "channel": "Guru | குரு",
+     "views": 574043,
+     "hours": 41,
+     "views_per_hour": 14154,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Special rush at Vaikunta Ekadasi #ekadashi #govinda #sunday #shorts #viral #youtubeshorts #ytshorts",
+     "url": "https://youtube.com/shorts/b-cnxmkheHE",
+     "channel": "Weekendvibes_365",
+     "views": 531907,
+     "hours": 45,
+     "views_per_hour": 11817,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta Ekadashi decoration 2026 in Tirumala #tirumala",
+     "url": "https://youtube.com/shorts/aax6OBY-89k",
+     "channel": "RAMESH VLOGS ( TIRUMALA UPDATES)",
+     "views": 444999,
+     "hours": 42,
+     "views_per_hour": 10676,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "గోవింద గోవింద 🙏| Vaikunta Ekadasi Special | Telugu Ghibli Animation",
+     "url": "https://youtube.com/shorts/Y9BWfkiNY6o",
+     "channel": "Nidanam",
+     "views": 340007,
+     "hours": 35,
+     "views_per_hour": 9746,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ஏகாதசி அன்னைக்கு ஏன் சோறு கூடாது? 😱 முரன் அசுரன் ரகசியம் | Ekadasi Story Tamil #Shorts",
+     "url": "https://youtube.com/shorts/MAP07PTWos4",
+     "channel": "Mythology Tamizha",
+     "views": 368228,
+     "hours": 36,
+     "views_per_hour": 10259,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி அன்று இந்த தப்பை செஞ்சீங்கனா கடன் மேல் கடன் வரும்| Vaikunta Ekadasi 2026#shorts #yt",
+     "url": "https://youtube.com/shorts/6dywIyvWz2o",
+     "channel": "Murugan Dharisanam",
+     "views": 736426,
+     "hours": 42,
+     "views_per_hour": 17340,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Tirupati Vaikunta Ekadasi 2026 | வைகுண்ட ஏகாதசி-திருப்பதியில் 92% நேரம் இலவச தரிசன பக்தர்களுக்கு",
+     "url": "https://youtube.com/shorts/GGdbuRLvujc",
+     "channel": "News18 Tamil Nadu",
+     "views": 288891,
+     "hours": 47,
+     "views_per_hour": 6083,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta ekadasi decoration in tirumala ..🚩 . . . . #balaji #vishnu #tirumala #god",
+     "url": "https://youtube.com/shorts/WZP4VNlVreo",
+     "channel": "Cherry's World",
+     "views": 319785,
+     "hours": 40,
+     "views_per_hour": 7951,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "வைகுண்ட ஏகாதசி டிசம்பர் 20ஆம் தேதி Sunday 🌼 பேரணாம்பட்டு அடுத்த குடிப்பள்ளி பெருமாள் கோயில் #shorts",
+     "url": "https://youtube.com/shorts/Oks15DNMr60",
+     "channel": "AMBUR RAJESH",
+     "views": 349481,
+     "hours": 40,
+     "views_per_hour": 8630,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Bigg Boss (Tamil TV series) season 10",
    "name": "Bigg Boss (Tamil TV series) season 10",
    "state": "hot",
@@ -49,7 +250,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 64900,
-     "ratio": 5.1,
+     "ratio": 5.0,
      "level": "hot",
      "world": true
     }
@@ -69,7 +270,7 @@
      "project": null,
      "rank": 6,
      "views": 249437,
-     "ratio": 553.1,
+     "ratio": 551.9,
      "level": "hot",
      "world": true
     }
@@ -87,7 +288,7 @@
      "name": "Arudra Darshan (Chidambaram)",
      "date": "2026-12-24",
      "post_on": "2026-12-23",
-     "days_left": 3,
+     "days_left": 2,
      "peak_last_year": 5291,
      "kind": "festival",
      "angle": "Nataraja at Chidambaram and the CERN statue",
@@ -108,7 +309,7 @@
      "name": "Burns Night (Scotland)",
      "date": "2027-01-25",
      "post_on": "2027-01-25",
-     "days_left": 36,
+     "days_left": 35,
      "peak_last_year": 30323,
      "kind": "festival",
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
@@ -129,7 +330,7 @@
      "name": "Christmas",
      "date": "2026-12-25",
      "post_on": "2026-12-24",
-     "days_left": 4,
+     "days_left": 3,
      "peak_last_year": 94674,
      "kind": "festival",
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
@@ -148,6 +349,13 @@
      "via": "virlo",
      "topic": "christmas-history",
      "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
      "level": "rising"
     },
     {
@@ -192,7 +400,7 @@
      "name": "Dongzhi (Chinese winter solstice festival)",
      "date": "2026-12-22",
      "post_on": "2026-12-21",
-     "days_left": 1,
+     "days_left": 0,
      "peak_last_year": 20819,
      "kind": "festival",
      "angle": "the gnomon at Dengfeng that measured the solstice for 700 years (UNESCO)",
@@ -213,7 +421,7 @@
      "name": "Apollo 8 'Earthrise' photo (Dec 24, 1968)",
      "date": "2026-12-24",
      "post_on": "2026-12-24",
-     "days_left": 4,
+     "days_left": 3,
      "peak_last_year": 1407,
      "kind": "anniversary",
      "angle": "the photo taken by accident on the fourth orbit",
@@ -234,7 +442,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 26,
+     "days_left": 25,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -255,7 +463,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 20,
+     "days_left": 19,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -276,7 +484,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 24,
+     "days_left": 23,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -297,7 +505,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 11,
+     "days_left": 10,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -318,7 +526,7 @@
      "topic": "niche:Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinay",
      "title": "Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinayamu released",
      "url": "https://www.thehindu.com/news/cities/chennai/book-with-translation-of-melattur-bhagavatha-melas-dance-drama-parvathi-parinayamu-released/article71838886.ece",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -335,7 +543,7 @@
      "topic": "niche:Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebra",
      "title": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebrations",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/fort-catholic-girls-school-holds-jubilee-marathon-as-part-of-175th-year-celebrations/article71837813.ece",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -352,7 +560,7 @@
      "topic": "niche:Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
      "title": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
      "url": "https://www.thehindu.com/news/cities/Hyderabad/rock-walk-at-golconda-fort-highlights-hyderabads-geological-heritage/article71838646.ece",
-     "hours": 0,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -369,7 +577,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 17,
+     "days_left": 16,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -390,7 +598,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 14,
+     "days_left": 13,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -411,7 +619,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 14,
+     "days_left": 13,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -432,7 +640,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 36,
+     "days_left": 35,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -453,7 +661,7 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 25,
+     "days_left": 24,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
@@ -473,7 +681,7 @@
      "topic": "solstice",
      "article": "Winter_solstice",
      "yesterday": 7340,
-     "median30": 2144,
+     "median30": 2145,
      "ratio": 3.4,
      "level": "rising"
     }
@@ -491,47 +699,12 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 32,
+     "days_left": 31,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 3335,
-     "median30": 112,
-     "ratio": 29.6,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
-     "url": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
-     "hours": 0,
-     "level": "rising"
     }
    ]
   },
@@ -547,7 +720,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 23,
+     "days_left": 22,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -568,7 +741,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 26,
+     "days_left": 25,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -589,7 +762,7 @@
      "name": "Yalda Night (Iran)",
      "date": "2026-12-21",
      "post_on": "2026-12-21",
-     "days_left": 1,
+     "days_left": 0,
      "peak_last_year": 28159,
      "kind": "festival",
      "angle": "Persian longest-night poetry night; ties to our solstice batch",
@@ -604,38 +777,53 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-20T00:24:04Z",
+   "fetched": "2026-12-21T00:23:44Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Hot Cocoa Swing",
      "by": "Peaceful Reveries",
-     "n": 117
+     "n": 76
     },
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 73
+     "n": 68
     },
     {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 53
+     "name": "Margaret (feat. Bleachers)",
+     "by": "Lana Del Rey",
+     "n": 61
     },
     {
-     "name": "Aura Farming",
-     "by": "Mustafa Saboori",
-     "n": 52
+     "name": "Avengers: Doomsday Theme",
+     "by": "Vagda Music",
+     "n": 60
     },
     {
      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
      "by": "JADE, Lara Raj",
-     "n": 49
+     "n": 57
+    },
+    {
+     "name": "Tuu",
+     "by": "Harrdy Sandhu, MixSingh",
+     "n": 57
+    },
+    {
+     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
+     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 56
     },
     {
      "name": "Snowman",
      "by": "Sia",
-     "n": 47
+     "n": 49
+    },
+    {
+     "name": "Aura Farming",
+     "by": "Mustafa Saboori",
+     "n": 44
     },
     {
      "name": "EL CONTROL (Ultra Slowed)",
@@ -643,49 +831,34 @@
      "n": 44
     },
     {
-     "name": "Tuu",
-     "by": "Harrdy Sandhu, MixSingh",
-     "n": 40
-    },
-    {
-     "name": "All I Want for Christmas Is You",
-     "by": "Mariah Carey",
-     "n": 37
-    },
-    {
-     "name": "SHINE YOUR LIGHT",
-     "by": "JVKE, Forrest Frank",
-     "n": 36
-    },
-    {
-     "name": "lost in the fire (instrumental)",
-     "by": "no/vox, Piano Covers Tazzy, Tazzy",
-     "n": 35
-    },
-    {
-     "name": "Margaret (feat. Bleachers)",
-     "by": "Lana Del Rey",
-     "n": 34
-    },
-    {
-     "name": "Avengers: Doomsday Theme",
-     "by": "Vagda Music",
-     "n": 34
+     "name": "two faced",
+     "by": "purc",
+     "n": 43
     },
     {
      "name": "Dilruba Dilnasheen",
      "by": "Rito Riba, Siddhant kaushal",
-     "n": 34
+     "n": 43
     },
     {
-     "name": "two faced",
-     "by": "purc",
-     "n": 33
+     "name": "All I Want for Christmas Is You",
+     "by": "Mariah Carey",
+     "n": 38
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 37
+    },
+    {
+     "name": "lost in the fire (instrumental)",
+     "by": "no/vox, Piano Covers Tazzy, Tazzy",
+     "n": 37
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-20T00:24:04Z",
+   "fetched": "2026-12-21T00:23:44Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -703,7 +876,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-20T00:24:04Z",
+   "fetched": "2026-12-21T00:23:44Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -712,7 +885,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-20T00:24:04Z",
+   "fetched": "2026-12-21T00:23:44Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -758,7 +931,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-20T00:24:04Z",
+   "fetched": "2026-12-21T00:23:44Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -803,7 +976,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-20T00:24:04Z",
+   "fetched": "2026-12-21T00:23:44Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
