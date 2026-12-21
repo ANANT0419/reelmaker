@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T06:16:21Z",
+ "at": "2026-12-21T09:05:48Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 45247,
   "subscriberCount": 140,
-  "videoCount": 69
+  "videoCount": 70
  },
  "channel_days": [
   [
@@ -1389,7 +1389,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1766,
+   "viewCount": 1767,
    "likeCount": 48,
    "commentCount": 0,
    "sources": {
@@ -1761,7 +1761,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1748,
+   "viewCount": 1749,
    "likeCount": 44,
    "commentCount": 0,
    "sources": {
@@ -1858,7 +1858,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 668,
+   "viewCount": 671,
    "likeCount": 21,
    "commentCount": 0,
    "sources": {
@@ -1982,7 +1982,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 14,
+   "viewCount": 15,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -1996,8 +1996,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 3,
-   "likeCount": 1,
+   "viewCount": 7,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -2213,7 +2213,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 212,
+   "viewCount": 216,
    "likeCount": 10,
    "commentCount": 0,
    "sources": {
@@ -2445,8 +2445,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT41S",
-   "viewCount": 4,
-   "likeCount": 1,
+   "viewCount": 26,
+   "likeCount": 3,
    "commentCount": 0,
    "sources": {}
   },
@@ -2586,13 +2586,14 @@
    "video": "t9Q3cL86XkI",
    "url": "https://youtube.com/shorts/t9Q3cL86XkI",
    "title": "Divers Found a 2,000-Year-Old Computer in a Shipwreck #Shorts",
-   "published": "2026-12-20T14:41:10Z",
-   "privacy": "private",
-   "publish_at": "2026-12-21T07:30:00Z",
+   "published": "2026-12-21T07:30:24Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 6,
+   "likeCount": 1,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0074",
