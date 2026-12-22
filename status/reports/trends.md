@@ -1,5 +1,6 @@
 # Trend chat reports (newest first)
 
+- 2026-12-22 06:30Z · Tracker updated to the owner's rules (lead relay): English/US first (Hindi channels weigh half, kept as a topic source); each run lists 12 numbered candidates in status/competitors.md; the trend chat writes titles and angles in status/shortlist.md. Today's shortlist: 7 picks (Thai kings named Rama; Hampi musical pillars; Africa tearing in two; zero via Baghdad; Saraswati from space; Santa's milk and cookies, Dec 24 only; Draupadi's vow). **NEEDS OWNER**: pick by number; nothing is scripted without a pick.
 - 2026-12-22 06:15Z · Competitor tracker built (lead relay of an owner yes): config/competitors.yaml (39 channels; 4 handles not found: TED-Ed, Kings_and_Generals, PraveenMohan, IndiaInPixels, owner can fix), reelmaker/competitors.py, competitors.yml (daily 06:11 IST + on demand, ~3 API units a channel, no search, no Claude). First run: 87 new Shorts from 35 channels; report in status/competitors.md. **NEEDS OWNER**: top 5 'come right beside them' ideas:
   1. **Thailand's king is called 'Rama X'** (Hustle Shivam, 98x its median, 55K views in 18 h). Our Ramakien reel (0040) is the same family: a fast follow, "Every Thai king since 1782 is named Rama".
   2. **Hampi** (pv_explores, 91x): Hampi is hot; follow our 0041 with the musical pillars or the stone chariot.
