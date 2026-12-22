@@ -1,6 +1,0 @@
-baia: File:Baia-Tempio di Mercurio.jpg
-clast: File:Museo Foro Caesaragusta - Cloaca del foro 07.JPG
-crack: a crack in the concrete with a red fire hydrant
-dome: a light shines in the center of a dome
-front: The pantheon building with a clear blue sky
-wall: File:OpusCaementiciumViaAppiaAntica.jpg
