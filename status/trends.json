@@ -1,12 +1,10 @@
 {
- "at": "2026-12-22T08:23:50Z",
+ "at": "2026-12-22T10:23:52Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [
-  "christmas-history"
- ],
+ "hot": [],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -54,9 +52,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Newgrange",
-     "yesterday": 5123,
-     "median30": 393,
-     "ratio": 13.0,
+     "yesterday": 1058,
+     "median30": 389,
+     "ratio": 2.7,
      "level": "rising"
     },
     {
@@ -71,10 +69,61 @@
    ]
   },
   {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "arudra",
+     "name": "Arudra Darshan (Chidambaram)",
+     "date": "2026-12-24",
+     "post_on": "2026-12-23",
+     "days_left": 1,
+     "peak_last_year": 5291,
+     "kind": "festival",
+     "angle": "Nataraja at Chidambaram and the CERN statue",
+     "status": "idea",
+     "level": "watch"
+    },
+    {
+     "source": "wiki",
+     "topic": "arudra",
+     "article": "Thiruvathira",
+     "yesterday": 120,
+     "median30": 38,
+     "ratio": 3.2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 34,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
+   "state": "watch",
+   "why": "rising or upcoming",
    "signals": [
     {
      "source": "calendar",
@@ -90,13 +139,26 @@
      "level": "watch"
     },
     {
-     "source": "news",
-     "feed": "livescience",
+     "source": "gtrends",
+     "geo": "US",
      "topic": "christmas-history",
-     "title": "How did early Christians celebrate Christmas?",
-     "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 22,
-     "level": "hot"
+     "query": "tucson weather",
+     "traffic": 1000,
+     "news": [
+      "WHAT TO EXPECT: Winter storm set to bring wind, mountain snow and the coldest air of the season to Arizona"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "moon",
+     "traffic": 500,
+     "news": [
+      "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know"
+     ],
+     "level": "rising"
     },
     {
      "source": "news",
@@ -105,16 +167,7 @@
      "title": "NHRC Full Commission sets aside order on children’s participation in Christmas celebrations",
      "url": "https://www.thehindu.com/news/national/nhrc-full-commission-sets-aside-order-on-childrens-participation-in-christmas-celebrations/article71844183.ece",
      "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Inside Goa’s vaddos: How food and Christmas keep communities together",
-     "url": "https://www.thehindu.com/life-and-style/inside-goas-vaddos-how-food-and-christmas-keep-communities-together/article71840445.ece",
-     "hours": 0,
-     "level": "hot"
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -157,57 +210,6 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "arudra",
-     "name": "Arudra Darshan (Chidambaram)",
-     "date": "2026-12-24",
-     "post_on": "2026-12-23",
-     "days_left": 1,
-     "peak_last_year": 5291,
-     "kind": "festival",
-     "angle": "Nataraja at Chidambaram and the CERN statue",
-     "status": "idea",
-     "level": "watch"
-    },
-    {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 155,
-     "median30": 38,
-     "ratio": 4.0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 34,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
     }
    ]
   },
@@ -370,7 +372,7 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 13,
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -388,25 +390,6 @@
      "title": "Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregularities, admission of ineligible candidates",
      "url": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-syndicate-calls-for-judicial-probe-into-alleged-exam-irregularities-admission-of-ineligible-candidates/article71844167.ece",
      "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:jonny bairstow",
-   "name": "jonny bairstow",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:jonny bairstow",
-     "query": "jonny bairstow",
-     "traffic": 500,
-     "news": [
-      "PSL stars ready for replacement in IPL Names like Hasranga Bairstow in the church"
-     ],
      "level": "rising"
     }
    ]
@@ -547,9 +530,18 @@
      "source": "wiki",
      "topic": "vaikuntha-ekadashi",
      "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 124,
-     "ratio": 10.8,
+     "yesterday": 10500,
+     "median30": 113,
+     "ratio": 92.9,
+     "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Ranganathaswamy_Temple,_Srirangam",
+     "yesterday": 1668,
+     "median30": 647,
+     "ratio": 2.6,
      "level": "rising"
     }
    ]
