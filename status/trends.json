@@ -1,10 +1,12 @@
 {
- "at": "2026-12-22T04:23:49Z",
+ "at": "2026-12-22T06:24:05Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [],
+ "hot": [
+  "vaikuntha-ekadashi"
+ ],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -64,6 +66,67 @@
      "rank": 27,
      "views": 69518,
      "day": "2026-12-21",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 1330,
+     "median30": 124,
+     "ratio": 10.8,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta Ekadashi Special Kolam🌸🙏. #shorts #vaikuntaekadashi #margazhikolam #minivlog #ekadashi #new",
+     "url": "https://youtube.com/shorts/EB671yF-AgM",
+     "channel": "Himani Iyer",
+     "views": 1561883,
+     "hours": 42,
+     "views_per_hour": 37371,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Happy Vaikuntha Ekadashi 🙏🪷 Om Namo Narayanaya! ❤️ #Shorts",
+     "url": "https://youtube.com/shorts/XUEagFRXYRI",
+     "channel": "Manoj Gudla",
+     "views": 1465686,
+     "hours": 45,
+     "views_per_hour": 32880,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "వైకుంఠ ఏకాదశి ప్రాముఖ్యత 🙏🏻",
+     "url": "https://youtube.com/shorts/8uoVoWF2KU8",
+     "channel": "Sai Sunder",
+     "views": 340112,
+     "hours": 47,
+     "views_per_hour": 7196,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
+     "url": "https://youtube.com/shorts/TALqMzGkDr0",
+     "channel": "A2B Tamizha",
+     "views": 218657,
+     "hours": 16,
+     "views_per_hour": 13833,
      "level": "hot"
     }
    ]
@@ -142,10 +205,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "robert eggers",
+     "query": "phoenix weather",
      "traffic": 500,
      "news": [
-      "‘Werwulf’ Yule Log and New Promo Promise Nothing Will Be Bright This Christmas"
+      "Cold front to sweep across Arizona, bringing a sharp temperature drop"
      ],
      "level": "rising"
     },
@@ -155,7 +218,16 @@
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 18,
+     "hours": 20,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Inside Goa’s vaddos: How food and Christmas keep communities together",
+     "url": "https://www.thehindu.com/life-and-style/inside-goas-vaddos-how-food-and-christmas-keep-communities-together/article71840445.ece",
+     "hours": 0,
      "level": "rising"
     },
     {
@@ -361,7 +433,7 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 9,
+     "hours": 11,
      "level": "rising"
     }
    ]
@@ -523,34 +595,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 124,
-     "ratio": 10.8,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "vaikuntha-ekadashi",
-     "query": "ttd",
-     "traffic": 2000,
-     "news": [
-      "Thousands of devotees pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi"
-     ],
-     "level": "rising"
     }
    ]
   },
@@ -834,8 +878,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
