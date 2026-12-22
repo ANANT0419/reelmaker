@@ -1,7 +1,7 @@
 # Episode 0083: Chennai's Santhome Basilica (over the traditional tomb of St Thomas) under a 65 m sea if all ice melted (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
 id: "0083"
 slug: santhome-under-sea
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-22
 special: true
 special_at: "2026-12-25T00:30:00Z"   # 06:00 IST Dec 25 (extra Christmas special)
 voice: am_michael
@@ -34,7 +34,7 @@ claims:
   - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data about 99% of the land around central Chennai (12.7-13.35 N, 79.95-80.35 E), including the airport, lies below +65 m and connected to the sea.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
   - {id: "c4", status: "estimate", text: "The basilica is 41 m tall and stands about 9 m above sea level (ETOPO 2022), so a 10 m rise reaches it and a 65 m sea would put its top about 15 m under water.", sources: ["https://en.wikipedia.org/wiki/St._Thomas_Cathedral_Basilica,_Chennai", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
   - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
-checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
 shots:
   - {id: "hook", say: "Tradition says an apostle is buried in Chennai.", claims: ["c1", "cd"]}
   - {id: "church", say: "Santhome Basilica stands over the tomb, a short walk from the sea.", claims: ["c1"]}
