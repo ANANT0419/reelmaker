@@ -56,7 +56,7 @@ shots:
     claims: [c2]
     template: photo
     image: ghaggar
-    top: {kicker: "NORTH-WEST INDIA", head: "THE GHAGGAR TODAY", color: sacred}
+    top: {kicker: "NORTH-WEST INDIA", head: "THE GHAGGAR", color: sacred}
     visuals:
       - {image: ghaggar, print: true, print_h: 800, tag: "THE GHAGGAR AT PANCHKULA"}
   - id: channel
@@ -73,7 +73,7 @@ shots:
     claims: [c3]
     template: photo
     image: city
-    top: {kicker: "2600-1900 BC", head: "HUNDREDS OF TOWNS", color: emph}
+    top: {kicker: "2600-1900 BC", head: "ANCIENT TOWNS", color: emph}
     hits: [{at: HUNDREDS, fx: boom}]
     visuals:
       - {image: city, print: true, print_h: 800, tag: "KALIBANGAN, RAJASTHAN"}
@@ -114,7 +114,7 @@ shots:
       - {image: city}
   - id: question
     say: "Should we still call it the Saraswati? Tell me below."
-    claims: [c5]
+    claims: [c4]   # the debate itself is stamped on the saraswati shot
     template: end_question
     image: thar
     top: {kicker: "LOST RIVER", head: "SARASWATI?", color: sacred}
