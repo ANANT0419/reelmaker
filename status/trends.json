@@ -1,10 +1,12 @@
 {
- "at": "2026-12-22T14:24:05Z",
+ "at": "2026-12-22T18:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [],
+ "hot": [
+  "vaikuntha-ekadashi"
+ ],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -64,6 +66,67 @@
      "rank": 27,
      "views": 69518,
      "day": "2026-12-21",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 1330,
+     "median30": 124,
+     "ratio": 10.8,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Hero Rajendra Prasad Surprises Devotees by Having Annadanam at Tirumala on Vaikunta Ekadasi!🙏🥰 |APA",
+     "url": "https://youtube.com/shorts/ggT8k4Ek1QM",
+     "channel": "Always Political Adda",
+     "views": 924663,
+     "hours": 37,
+     "views_per_hour": 25287,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
+     "url": "https://youtube.com/shorts/TALqMzGkDr0",
+     "channel": "A2B Tamizha",
+     "views": 299859,
+     "hours": 28,
+     "views_per_hour": 10785,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
+     "url": "https://youtube.com/shorts/aVcsqutM5q0",
+     "channel": "Anmo Studios",
+     "views": 116031,
+     "hours": 12,
+     "views_per_hour": 9754,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
+     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
+     "channel": "Hyd Festives",
+     "views": 232522,
+     "hours": 11,
+     "views_per_hour": 20722,
      "level": "hot"
     }
    ]
@@ -142,10 +205,21 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "kate middleton",
-     "traffic": 2000,
+     "query": "alabama a&amp;m vs nc state",
+     "traffic": 500,
      "news": [
-      "William drags Christmas tree as family laugh in festive photos"
+      "Alabama A&amp;M vs NC State Prediction, Picks &amp; Odds | 22 Dec 2026"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "lucy guo",
+     "traffic": 500,
+     "news": [
+      "Billionaire Lucy Guo is paying for strangers&apos; Christmas wishes, from rent money to Botox"
      ],
      "level": "rising"
     },
@@ -352,40 +426,23 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 19,
+     "hours": 23,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
-   "name": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+   "topic": "niche:Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pil",
+   "name": "Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pil",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
-     "title": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
-     "url": "https://www.thehindu.com/news/cities/Delhi/comprehensive-sop-being-prepared-for-all-heritage-sites-in-delhi-centre-to-sc/article71845142.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Linking women’s reservation to delimitation will only reinforce male dominance, ",
-   "name": "Linking women’s reservation to delimitation will only reinforce male dominance, ",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Linking women’s reservation to delimitation will only reinforce male dominance, ",
-     "title": "Linking women’s reservation to delimitation will only reinforce male dominance, says Krishna Byre Gowda",
-     "url": "https://www.thehindu.com/news/national/karnataka/linking-womens-reservation-to-delimitation-will-only-reinforce-male-dominance-says-krishna-byre-gowda/article71844861.ece",
+     "topic": "niche:Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pil",
+     "title": "Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pilgrims",
+     "url": "https://www.thehindu.com/news/national/kerala/forest-dept-opposes-kumily-panchayat-move-to-give-facilities-for-sabarimala-pilgrims/article71845294.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -514,23 +571,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 124,
-     "ratio": 10.8,
-     "level": "rising"
     }
    ]
   },
@@ -814,6 +854,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
