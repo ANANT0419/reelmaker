@@ -100,6 +100,17 @@ prior or on that day would be a hit." So the radar is no longer temple-only:
   (status/shortlist.md); a competitor video is topic inspiration only: our own research, script, title and visuals,
   never their footage, wording, music or sequence (copyright).
 
+## Daily picks (owner, Dec 22; replaces batches)
+1. **GitHub, daily 06:11 IST, no Claude:** `competitors.yml` runs the tracker and writes `status/competitors.md`
+   with a numbered shortlist of 12 competitor breakouts (English/US channels first, Hindi at half weight), each with
+   its numbers and a 'post by' date (4 days after the competitor posted).
+2. **Owner picks 2-4 numbers a day** (to the trend chat, or in the dashboard once it has a box for it).
+3. **Trend chat (Claude, only on a pick):** writes our own title and angle for each pick (status/shortlist.md),
+   checks the slot and sends the brief to the Research & scripts chat with the competitor links and posting window.
+   Competitor videos are topic inspiration only: own research, script, title and visuals.
+4. Research & scripts chat builds; specials post at their pinned slots.
+Claude reads the shortlist only when the owner asks, so the daily cost is zero until a pick.
+
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
 - A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.
 - In Schedule/Production, mark reels with `youtube.special` (upload log) or `special: true` (YAML) as **Special**, and leave them out of the regular projection: the "likely slots" model in `studio/index.html` uses every scheduled reel's time; it should use only non-special ones (same rule as `posting.next_slot`).
