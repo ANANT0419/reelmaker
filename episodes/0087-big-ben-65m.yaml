@@ -1,7 +1,7 @@
 # Episode 0087: London at +65 m (all ice melted): two-thirds of London under; the sea rises over Big Ben's clock faces (55 m up) (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
 id: "0087"
 slug: big-ben-65m
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-22: rebuild sheet checked frame by frame
 special: true
 special_at: "2027-01-01T00:30:00Z"   # 06:00 IST Jan 1 (extra New Year special)
 voice: am_michael
@@ -25,7 +25,7 @@ map:
     melt: {view: [51.5, 0.2, 160, 35, 6], level: 65, at: "SIXTY", head: ["+65 M", "ALL THE ICE MELTED"], head_at: "MELT"}
     city: {view: [51.5, -0.1, 90, 40, 6], level: 65, at: null, head: ["LONDON", "TWO-THIRDS UNDER"], head_at: "THIRDS", labels: [["HEATHROW", 51.47, -0.4543, "u"], ["BIG BEN", 51.5007, -0.1246, "u"]]}
     drown: {view: [51.5, -0.1, 90, 40, 6], level: 65, at: null, drown: {photo: "bigben", fit: "width", zoom: 2.4, focus_x: 0.95, base_y: 1250, base: 0.567, top: 0.25, x: 0.84, height_m: 96, water_m: 62, today: "GROUND TODAY", name: "BIG BEN, LONDON"}}
-    dry: {view: [51.53, -0.14, 50, 35, 6], level: 65, at: null, head: ["STILL DRY", "HAMPSTEAD"], head_at: "HAMPSTEAD", labels: [["HAMPSTEAD", 51.5605, -0.1655, "u"]], pins: [[51.5605, -0.1655]]}
+    dry: {view: [51.53, -0.14, 50, 35, 6], level: 65, at: null, head: ["STILL DRY", "HAMPSTEAD"], head_at: "HAMPSTEAD", pins: [[51.5605, -0.1655]]}
     question: {view: [51.5, 0.2, 200, 0], level: 65, at: null, head: ["WHO RINGS IN", "THE NEW YEAR?"], head_at: "WHO"}
 claims:
   - {id: "c1", status: "fact", text: "The centres of Big Ben's (Elizabeth Tower's) clock dials are 180 ft (55 m) above ground; the tower is 316 ft (96 m) high.", sources: ["https://en.wikipedia.org/wiki/Big_Ben"]}
@@ -34,7 +34,7 @@ claims:
   - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data about two-thirds (68%) of the land in the London box (51.3-51.7 N, 0.5 W-0.6 E), including Westminster and Heathrow, lies below +65 m and connected to the sea; Hampstead (~87 m) stays dry.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
   - {id: "c4", status: "estimate", text: "Westminster is ~3 m above sea level (ETOPO 2022), so a 65 m sea would stand ~62 m up the tower, above the clock dials (centre 55 m, top ~59 m).", sources: ["https://en.wikipedia.org/wiki/Big_Ben", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
   - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
-checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+checks: []   # sheet render/holiday-map-4 checked 2026-12-22 (Hampstead label removed). researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
 shots:
   - {id: "hook", say: "Big Ben's clock faces are fifty-five metres up.", claims: ["c1", "cd"]}
   - {id: "late", say: "In nineteen sixty-two, snow on its hands made it ring in the New Year nine minutes late.", claims: ["c5"]}
