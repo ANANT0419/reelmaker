@@ -1,0 +1,22 @@
+# Start the night render: one tap releases every Mac job held by night mode (config mac_render: night,
+# reelmaker/night.py): the day's picked reels' builds, Blender scenes, ... They run in the order they were held.
+# From the dashboard ("Start night render"), the Actions tab, or the lead chat when the owner says "render now".
+# The clock's check step also runs it (only=expired, where=github) for held jobs that would miss their time.
+name: night-render
+run-name: "${{ inputs.only == 'expired' && 'night render - late jobs to GitHub' || 'night render' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      only: {description: "all = every held job; expired = only those past their deadline", default: "all"}
+      where: {description: "blank = the Mac; github = GitHub's cloud", default: ""}
+permissions: {actions: write, contents: write}
+concurrency: {group: night-render, cancel-in-progress: false}
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, sparse-checkout: "reelmaker\nconfig", sparse-checkout-cone-mode: false}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 -m reelmaker.night release "${{ inputs.only || 'all' }}" "${{ inputs.where }}" | tee -a "$GITHUB_STEP_SUMMARY"
