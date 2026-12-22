@@ -1,7 +1,7 @@
 # Episode 0090: Leaving milk and cookies for Santa spread in the US in the 1930s (the Great Depression story is folk history); feeding the gift-bringer is older: Dutch children leave hay and carrots for Sinterklaas's horse, and some link it to Odin's Sleipnir (trend special, owner pick Dec 22)
 id: "0090"
 slug: santa-cookies-1930s
-status: draft   # research chat 2026-12-22
+status: ready   # research chat 2026-12-22: sheet checked frame by frame
 special: true   # trend special (docs/16-trends.md): Christmas
 special_at: "2026-12-23T20:00:00Z"   # 01:30 IST Dec 24 = afternoon Dec 23 in the US (trend chat)
 upload_title: "Cookies for Santa Took Off in the 1930s"   # statement
@@ -36,7 +36,7 @@ claims:
   - {id: c3, status: fact, text: "The custom of leaving cookies and milk for Santa has left little written trail to trace through history.", sources: ["https://www.npr.org/sections/thesalt/2015/12/22/459382720/how-did-santa-get-hooked-on-cookies-and-milk"]}
   - {id: c4, status: fact, text: "In the Netherlands and Belgium children put out a shoe with a carrot or some hay 'for Sinterklaas' horse' before 5 or 6 December.", sources: ["https://en.wikipedia.org/wiki/Sinterklaas"]}
   - {id: c5, status: contested, text: "Some folklorists link the midwinter gift-bringer to Odin, who rode the eight-legged horse Sleipnir; this influence is a theory.", sources: ["https://en.wikipedia.org/wiki/Santa_Claus", "https://en.wikipedia.org/wiki/Sleipnir"]}
-checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Christmas cookie, Santa Claus, Sinterklaas, Sleipnir; History.com; NPR. Own script; competitor Short used for the topic only. Not used: '1870 first mention' (single unverified source).
+checks: []   # sheet render/trend-picks-2 checked 2026-12-22. researched 2026-12-22 (research chat). Read: Wikipedia Christmas cookie, Santa Claus, Sinterklaas, Sleipnir; History.com; NPR. Own script; competitor Short used for the topic only. Not used: '1870 first mention' (single unverified source).
 
 shots:
   - id: hook
