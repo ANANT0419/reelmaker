@@ -1,14 +1,15 @@
 # Competitor / trend tracker (reelmaker/competitors.py, .github/workflows/competitors.yml, docs/16-trends.md).
 # Big Shorts channels in our genres. Owner: add or remove freely. Each entry is a YouTube @handle (without @)
 # or a channel id (UC...). Handles the API can't find are listed in status/competitors.md under "not found":
-# fix the spelling there. Genre is free text, used only to group the report.
+# fix the spelling there. Genre is free text. lang: hi marks Hindi channels: kept only as a source of topics
+# (owner, Dec 22: we make reels in English for a US/English audience first), so they weigh less in the shortlist.
 channels:
   # facts / explainers
   - {handle: zackdfilms, genre: facts}
   - {handle: TheInfographicsShow, genre: facts}
-  - {handle: FactTechz, genre: facts-hindi}
-  - {handle: UGPOCKET, genre: facts-hindi}
-  - {handle: OGPOCKET, genre: facts-hindi}
+  - {handle: FactTechz, genre: facts-hindi, lang: hi}
+  - {handle: UGPOCKET, genre: facts-hindi, lang: hi}
+  - {handle: OGPOCKET, genre: facts-hindi, lang: hi}
   - {handle: MrAmazingFacts, genre: facts}
   - {handle: Kurzgesagt, genre: science}
   - {handle: veritasium, genre: science-history}
@@ -43,8 +44,8 @@ channels:
   # mythology / epics
   - {handle: MythologyExplained, genre: mythology}
   - {handle: Mythstories, genre: mythology}
-  - {handle: SanatanGyaan, genre: mythology-hindi}
+  - {handle: SanatanGyaan, genre: mythology-hindi, lang: hi}
   # India history / Hindi
   - {handle: IndiaInPixels, genre: india-data}
-  - {handle: DesiHistory, genre: india-history}
-  - {handle: HustleShivam, genre: india-facts}
+  - {handle: DesiHistory, genre: india-history, lang: hi}
+  - {handle: HustleShivam, genre: india-facts, lang: hi}

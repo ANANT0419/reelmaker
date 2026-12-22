@@ -22,6 +22,7 @@ CONFIG = ROOT / "config" / "competitors.yaml"
 OUT_JSON = ROOT / "status" / "competitors.json"
 OUT_MD = ROOT / "status" / "competitors.md"
 DAYS, SHORT_S, BREAKOUT_X = 7, 180, 3.0
+HINDI_WEIGHT, SHORTLIST = 0.5, 12   # owner, Dec 22: English/US first; Hindi channels only feed topics
 STOP = set("""a an the of to in on at for and or is are was were be been it its this that these those with from by as
 why how what who when where which did does do you your i we our my me he she they them his her their not no yes
 can will would could should into out up down over under about than then so but if just only most more very all any
@@ -81,7 +82,7 @@ def run(now: datetime | None = None) -> dict:
         med = statistics.median([s["vph"] for s in shorts]) if shorts else 0
         new = [s for s in shorts if s["hours"] <= DAYS * 24]
         for s in new:
-            s.update(channel=ch["snippet"]["title"], handle=c["handle"], genre=c.get("genre", ""),
+            s.update(channel=ch["snippet"]["title"], handle=c["handle"], genre=c.get("genre", ""), lang=c.get("lang", "en"),
                      x_median=round(s["vph"] / med, 1) if med else None, excluded=excluded(s["title"], trend_cfg))
         week += new
         chans.append({"handle": c["handle"], "name": ch["snippet"]["title"], "genre": c.get("genre", ""),
@@ -96,7 +97,11 @@ def run(now: datetime | None = None) -> dict:
     breakouts = sorted((s for s in week if (s["x_median"] or 0) >= BREAKOUT_X and not s["excluded"]),
                        key=lambda s: -(s["x_median"] or 0))[:25]
     top = sorted((s for s in week if not s["excluded"]), key=lambda s: -s["vph"])[:25]
-    return {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "channels": chans, "not_found": missing,
+    def score(s):   # how far it beat its own channel, then raw speed; Hindi channels count half
+        return ((s["x_median"] or 0) + s["vph"] / 20_000) * (HINDI_WEIGHT if s.get("lang") == "hi" else 1)
+    shortlist = sorted((s for s in week if not s["excluded"] and ((s["x_median"] or 0) >= BREAKOUT_X or s["vph"] >= 20_000)),
+                       key=lambda s: -score(s))[:SHORTLIST]
+    return {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "channels": chans, "not_found": missing, "shortlist": shortlist,
             "breakouts": breakouts, "top_vph": top, "clusters": clusters, "new_shorts_7d": len(week),
             "_about": "reelmaker/competitors.py: big channels' Shorts of the last 7 days; breakout = views/hour "
                       f">= {BREAKOUT_X}x the channel's median over its last 50 uploads (a rough bar: newer videos "
@@ -108,6 +113,14 @@ def markdown(r: dict) -> str:
         return f"# Competitor tracker\n\nNot run: {r['error']}\n"
     L = [f"# Competitor tracker ({r['at']})", "",
          f"{len(r['channels'])} channels, {r['new_shorts_7d']} new Shorts in 7 days. Data: status/competitors.json.", "",
+         "## Shortlist: pick by number (the owner picks; only picked ones are scripted)",
+         "English for a US/English audience first; Hindi channels count half. The trend chat adds our title and angle in",
+         "status/shortlist.md; post within 48 h of the breakout while the topic is hot.", ""]
+    for n, s in enumerate(r.get("shortlist", []), 1):
+        L.append(f"{n}. **{s['title']}** ({s['channel']}, {s['genre']}{', Hindi' if s.get('lang') == 'hi' else ''}): "
+                 f"{s['views']:,} views in {s['hours']} h, {s['vph']:,.0f}/h"
+                 + (f", {s['x_median']}x its median" if s.get('x_median') else "") + f" · {s['url']}")
+    L += ["",
          "## Breakouts (views/hour vs the channel's own median)"]
     L += [f"- **{s['x_median']}x** {s['channel']}: [{s['title']}]({s['url']}) · {s['views']:,} views in {s['hours']} h"
           for s in r["breakouts"][:12]] or ["- none this week"]
