@@ -96,6 +96,9 @@ prior or on that day would be a hit." So the radar is no longer temple-only:
   ~3 units a channel, no search, no Claude). Output `status/competitors.json` + `status/competitors.md`: each channel's
   Shorts of the last 7 days, breakouts (views/hour vs the channel's median of its last 50 uploads; rough), and words
   3+ channels used this week. The trend chat reads it with the radar and proposes 'come right beside them' reels.
+  Owner rules (Dec 22): English for a US/English audience first; the owner picks from a numbered shortlist
+  (status/shortlist.md); a competitor video is topic inspiration only: our own research, script, title and visuals,
+  never their footage, wording, music or sequence (copyright).
 
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
 - A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.

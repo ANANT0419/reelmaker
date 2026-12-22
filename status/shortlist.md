@@ -1,5 +1,6 @@
 # Reel shortlist from the competitor tracker (2026-12-22)
 
+**Owner picked 1, 2, 5, 6 (Dec 22)**; sent to the Research & scripts chat with the slots below. Owner rule: competitor Shorts are topic inspiration only; our own research, script, title and visuals, nothing copied.
 Owner picks by number; only picked ones go to the Research & scripts chat. English, US/English audience first.
 Source data: status/competitors.md (run 2026-12-22 06:2xZ). "x median" = views/hour vs that channel's usual.
 
