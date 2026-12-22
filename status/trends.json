@@ -1,12 +1,10 @@
 {
- "at": "2026-12-22T03:23:46Z",
+ "at": "2026-12-22T04:23:49Z",
  "fire": [
-  "niche:Ramayana (2026 film)"
+  "niche:Ramayana (2026 film)",
+  "solstice"
  ],
- "hot": [
-  "solstice",
-  "world:Bigg Boss (Hindi TV series) season 20"
- ],
+ "hot": [],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -38,25 +36,25 @@
   {
    "topic": "solstice",
    "name": "Winter solstice",
-   "state": "hot",
-   "why": "1 hot sources",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
      "source": "wiki",
      "topic": "solstice",
      "article": "Winter_solstice",
-     "yesterday": 16214,
-     "median30": 2150,
-     "ratio": 7.5,
-     "level": "rising"
+     "yesterday": 69518,
+     "median30": 2321,
+     "ratio": 30.0,
+     "level": "hot"
     },
     {
      "source": "wiki",
      "topic": "solstice",
      "article": "Newgrange",
-     "yesterday": 1058,
-     "median30": 389,
-     "ratio": 2.7,
+     "yesterday": 5123,
+     "median30": 393,
+     "ratio": 13.0,
      "level": "rising"
     },
     {
@@ -67,26 +65,6 @@
      "views": 69518,
      "day": "2026-12-21",
      "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "world:Bigg Boss (Hindi TV series) season 20",
-   "name": "Bigg Boss (Hindi TV series) season 20",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Season of television series",
-     "source": "wikitop_in",
-     "topic": "world:Bigg Boss (Hindi TV series) season 20",
-     "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
-     "project": "en.wikipedia",
-     "rank": 7,
-     "views": 46100,
-     "ratio": 18.1,
-     "level": "hot",
-     "world": true
     }
    ]
   },
@@ -113,9 +91,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 120,
+     "yesterday": 155,
      "median30": 38,
-     "ratio": 3.2,
+     "ratio": 4.0,
      "level": "rising"
     }
    ]
@@ -164,10 +142,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "shaq",
-     "traffic": 200,
+     "query": "robert eggers",
+     "traffic": 500,
      "news": [
-      "Shaquille O’Neal surprises more than 500 Georgia students with Christmas gifts"
+      "‘Werwulf’ Yule Log and New Promo Promise Nothing Will Be Bright This Christmas"
      ],
      "level": "rising"
     },
@@ -177,7 +155,7 @@
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 17,
+     "hours": 18,
      "level": "rising"
     },
     {
@@ -383,7 +361,7 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 8,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -558,18 +536,20 @@
      "source": "wiki",
      "topic": "vaikuntha-ekadashi",
      "article": "Vaikuntha_Ekadashi",
-     "yesterday": 10500,
-     "median30": 113,
-     "ratio": 92.9,
+     "yesterday": 1330,
+     "median30": 124,
+     "ratio": 10.8,
      "level": "rising"
     },
     {
-     "source": "wiki",
+     "source": "gtrends",
+     "geo": "IN",
      "topic": "vaikuntha-ekadashi",
-     "article": "Ranganathaswamy_Temple,_Srirangam",
-     "yesterday": 1668,
-     "median30": 647,
-     "ratio": 2.6,
+     "query": "ttd",
+     "traffic": 2000,
+     "news": [
+      "Thousands of devotees pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi"
+     ],
      "level": "rising"
     }
    ]
