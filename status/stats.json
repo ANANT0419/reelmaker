@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T06:16:30Z",
+ "at": "2026-12-22T09:06:59Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 45543,
+  "viewCount": 45650,
   "subscriberCount": 140,
-  "videoCount": 73
+  "videoCount": 74
  },
  "channel_days": [
   [
@@ -1077,7 +1077,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2362,
+   "viewCount": 2363,
    "likeCount": 71,
    "commentCount": 0,
    "sources": {
@@ -1347,7 +1347,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 887,
+   "viewCount": 890,
    "likeCount": 46,
    "commentCount": 0,
    "sources": {
@@ -1390,7 +1390,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1770,
+   "viewCount": 1772,
    "likeCount": 48,
    "commentCount": 0,
    "sources": {
@@ -1609,7 +1609,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 713,
+   "viewCount": 715,
    "likeCount": 30,
    "commentCount": 0,
    "sources": {
@@ -1705,7 +1705,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2458,
+   "viewCount": 2459,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -1762,7 +1762,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1762,
+   "viewCount": 1764,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1859,7 +1859,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 687,
+   "viewCount": 688,
    "likeCount": 21,
    "commentCount": 0,
    "sources": {
@@ -1972,7 +1972,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 4,
+   "viewCount": 5,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {
@@ -2120,7 +2120,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT34S",
-   "viewCount": 215,
+   "viewCount": 216,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {
@@ -2205,7 +2205,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 550,
+   "viewCount": 551,
    "likeCount": 14,
    "commentCount": 0,
    "sources": {
@@ -2247,7 +2247,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 216,
+   "viewCount": 217,
    "likeCount": 10,
    "commentCount": 0,
    "sources": {
@@ -2359,7 +2359,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 170,
+   "viewCount": 172,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {
@@ -2480,8 +2480,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT41S",
-   "viewCount": 39,
-   "likeCount": 3,
+   "viewCount": 40,
+   "likeCount": 4,
    "commentCount": 0,
    "sources": {}
   },
@@ -2495,7 +2495,7 @@
    "publish_at": null,
    "duration": "PT43S",
    "viewCount": 12,
-   "likeCount": 2,
+   "likeCount": 3,
    "commentCount": 0,
    "sources": {}
   },
@@ -2612,7 +2612,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 183,
+   "viewCount": 184,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {}
@@ -2626,8 +2626,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 30,
-   "likeCount": 1,
+   "viewCount": 31,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -2640,8 +2640,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 13,
-   "likeCount": 1,
+   "viewCount": 16,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -2655,7 +2655,7 @@
    "publish_at": null,
    "duration": "PT24S",
    "viewCount": 22,
-   "likeCount": 1,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -2664,13 +2664,14 @@
    "video": "S7mPKvyHZqE",
    "url": "https://youtube.com/shorts/S7mPKvyHZqE",
    "title": "Cleopatra Lived Closer to the Moon Landing Than to the Pyramids #Shorts",
-   "published": "2026-12-20T15:49:52Z",
-   "privacy": "private",
-   "publish_at": "2026-12-22T07:30:00Z",
+   "published": "2026-12-22T07:30:33Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 4,
+   "likeCount": 1,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0077",
@@ -2733,6 +2734,149 @@
    "privacy": "private",
    "publish_at": "2026-12-24T00:30:00Z",
    "duration": "PT30S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0082",
+   "video": "dQ9XYBj7-5o",
+   "url": "https://youtube.com/shorts/dQ9XYBj7-5o",
+   "title": "Drain 30 Metres and Santa Could Walk to Sweden #Shorts",
+   "published": "2026-12-22T06:16:52Z",
+   "privacy": "private",
+   "publish_at": "2026-12-24T16:00:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0083",
+   "video": "cQZaAsiqmR0",
+   "url": "https://youtube.com/shorts/cQZaAsiqmR0",
+   "title": "If All the Ice Melted, Santhome Would Be Under the Sea #Shorts",
+   "published": "2026-12-22T06:18:38Z",
+   "privacy": "private",
+   "publish_at": "2026-12-25T00:30:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0084",
+   "video": "LRv2g_DRdi0",
+   "url": "https://youtube.com/shorts/LRv2g_DRdi0",
+   "title": "If All the Ice Melted, Kerala's Coast Would Move 38 km Inland #Shorts",
+   "published": "2026-12-22T06:19:57Z",
+   "privacy": "private",
+   "publish_at": "2026-12-25T16:00:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0085",
+   "video": "l6vrpLztMoU",
+   "url": "https://youtube.com/shorts/l6vrpLztMoU",
+   "title": "The First New Year's Midnight Lands on a Hidden Mountain #Shorts",
+   "published": "2026-12-22T06:21:09Z",
+   "privacy": "private",
+   "publish_at": "2026-12-31T00:30:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0086",
+   "video": "Xzh8_xRLdAQ",
+   "url": "https://youtube.com/shorts/Xzh8_xRLdAQ",
+   "title": "If All the Ice Melted, the Sea Would Reach the Sydney Opera House Roof #Shorts",
+   "published": "2026-12-22T06:23:13Z",
+   "privacy": "private",
+   "publish_at": "2026-12-31T16:00:00Z",
+   "duration": "PT27S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0087",
+   "video": "d5la9WMTCEE",
+   "url": "https://youtube.com/shorts/d5la9WMTCEE",
+   "title": "If All the Ice Melted, the Sea Would Cover Big Ben's Clock #Shorts",
+   "published": "2026-12-22T06:40:52Z",
+   "privacy": "private",
+   "publish_at": "2027-01-01T00:30:00Z",
+   "duration": "PT25S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0088",
+   "video": "qScuheP3qnk",
+   "url": "https://youtube.com/shorts/qScuheP3qnk",
+   "title": "If All the Ice Melted, Times Square Would Be 50 Metres Under #Shorts",
+   "published": "2026-12-22T06:24:35Z",
+   "privacy": "private",
+   "publish_at": "2026-12-30T16:00:00Z",
+   "duration": "PT26S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0089",
+   "video": "mcR23Cs1ohk",
+   "url": "https://youtube.com/shorts/mcR23Cs1ohk",
+   "title": "Every Thai King Since 1782 Has Been Called Rama #Shorts",
+   "published": "2026-12-22T06:30:22Z",
+   "privacy": "private",
+   "publish_at": "2026-12-23T10:30:00Z",
+   "duration": "PT37S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0090",
+   "video": "BhPeTYhamCI",
+   "url": "https://youtube.com/shorts/BhPeTYhamCI",
+   "title": "Cookies for Santa Took Off in the 1930s #Shorts",
+   "published": "2026-12-22T07:03:24Z",
+   "privacy": "private",
+   "publish_at": "2026-12-23T20:00:00Z",
+   "duration": "PT35S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0091",
+   "video": "XAS7WCwsy7Y",
+   "url": "https://youtube.com/shorts/XAS7WCwsy7Y",
+   "title": "Hampi's Stone Pillars Play Music When You Tap Them #Shorts",
+   "published": "2026-12-22T07:05:23Z",
+   "privacy": "private",
+   "publish_at": "2026-12-26T05:00:00Z",
+   "duration": "PT35S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0092",
+   "video": "5YgrV9beNyQ",
+   "url": "https://youtube.com/shorts/5YgrV9beNyQ",
+   "title": "Satellites Found a Lost River Under India's Desert #Shorts",
+   "published": "2026-12-22T07:19:39Z",
+   "privacy": "private",
+   "publish_at": "2026-12-26T10:30:00Z",
+   "duration": "PT33S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
