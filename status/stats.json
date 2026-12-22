@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:53:27Z",
+ "at": "2026-12-22T15:16:38Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,7 +49,7 @@
   ]
  ],
  "channel": {
-  "viewCount": 45650,
+  "viewCount": 45743,
   "subscriberCount": 140,
   "videoCount": 75
  },
@@ -1762,7 +1762,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1764,
+   "viewCount": 1762,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1859,7 +1859,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 689,
+   "viewCount": 692,
    "likeCount": 21,
    "commentCount": 0,
    "sources": {
@@ -1897,7 +1897,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 94,
+   "viewCount": 95,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {
@@ -2626,7 +2626,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 33,
+   "viewCount": 37,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -2654,7 +2654,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 27,
+   "viewCount": 32,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -2682,8 +2682,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 5,
-   "likeCount": 2,
+   "viewCount": 24,
+   "likeCount": 4,
    "commentCount": 0,
    "sources": {}
   },
