@@ -1,7 +1,8 @@
 """Pipeline health check, run hourly by .github/workflows/watchdog.yml.
 
 Problems it looks for:
-  - the hourly Claude tick has not written status/tick.json for `watchdog_stale_hours` (config/pipeline.json)
+  - the hourly Claude tick has not written status/tick.json for `watchdog_stale_hours` (config/pipeline.json);
+    skipped while `claude_tick` is false there
   - render-check runs queued for over an hour (the owner's Mac is off or asleep; only when builder is mac)
   - produce (upload) runs that failed in the last 6 hours
   - scheduler (docs/17-scheduler.md): the clock.yml loop is not running, a scheduled
@@ -82,19 +83,22 @@ def main() -> int:
     cfg = posting.config()
     problems, notes = [], []
 
-    hb = ROOT / "status" / "tick.json"
-    try:
-        beat = json.loads(hb.read_text())
-        age = NOW - ts(beat["at"])
-        line = f"last Claude tick {age.total_seconds() / 3600:.1f} h ago: {beat.get('summary', '')}"
-        if age > timedelta(hours=float(cfg.get("watchdog_stale_hours", 3))):
-            problems.append("The hourly Claude tick has stopped. " + line +
-                            ". Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task "
-                            "'reelmaker pipeline tick' (docs/14-continuous.md, 'How the tick is wired').")
-        else:
-            notes.append(line)
-    except (OSError, ValueError, KeyError):
-        problems.append("status/tick.json is missing or unreadable: the Claude tick is not reporting.")
+    if not cfg.get("claude_tick", True):   # switched off on purpose (config/pipeline.json)
+        notes.append("Claude tick switched off (claude_tick in config/pipeline.json)")
+    else:
+        hb = ROOT / "status" / "tick.json"
+        try:
+            beat = json.loads(hb.read_text())
+            age = NOW - ts(beat["at"])
+            line = f"last Claude tick {age.total_seconds() / 3600:.1f} h ago: {beat.get('summary', '')}"
+            if age > timedelta(hours=float(cfg.get("watchdog_stale_hours", 3))):
+                problems.append("The hourly Claude tick has stopped. " + line +
+                                ". Check the session 'Reelmaker: pipeline ticks (24/7)' and the scheduled task "
+                                "'reelmaker pipeline tick' (docs/14-continuous.md, 'How the tick is wired').")
+            else:
+                notes.append(line)
+        except (OSError, ValueError, KeyError):
+            problems.append("status/tick.json is missing or unreadable: the Claude tick is not reporting.")
 
     # Scheduler (docs/17-scheduler.md): the self-renewing clock.yml loop dispatches each scheduled workflow
     # ~30 s after its cron time; GitHub cron and the Claude tick are backups.

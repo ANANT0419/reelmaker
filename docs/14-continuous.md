@@ -55,6 +55,8 @@ Trend specials run beside the regular batches: episodes with `special: true`, bu
 | Batch 9, new genres (owner OK'd titles Dec 20) | `render/batch9` | 0072 Roman concrete, 0073 Antikythera, 0074 Liberty arm, 0075 Eiffel 20 yrs, 0076 Cleopatra/Moon, 0077 T. rex/Stegosaurus, 0078 Terracotta well, 0079 Viking horns | docs/23 genres | **ready 2026-12-20** (all 8; research chat) |
 
 ## How the tick is wired (fixed Dec 10)
+**Switched off since 2026-12-21 04:04Z; owner confirmed Dec 22: keep it off** (idle ticks cost usage). `claude_tick: false` in `config/pipeline.json` stops the watchdog and audit alerting about its old heartbeat. To turn it back on: enable the scheduled task and set `claude_tick` to true. While off, each chat checks its own builds, and nobody asks for a new batch automatically.
+
 The scheduled task "reelmaker pipeline tick" (`trig_01JXyzphdzn9u46RBhGo9KxP`, hourly at :05) sends "tick" into one standing session, "Reelmaker: pipeline ticks (24/7)" (`session_01JivD544Cp1m92G9icir1rU`), which has the repo attached. Do **not** set it up as "new session on each fire": those sessions start without repo access and fail in 30 s (that is what failed every hour on the night of Dec 9; the old task `trig_01HPh95U3KXK9aPNmyVLzwdn` is disabled). If the standing session is ever archived, create a new one with the repo as its source and point a new task at it.
 
 ## Settings the owner/dashboard can change

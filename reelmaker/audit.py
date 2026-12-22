@@ -182,7 +182,7 @@ def meta() -> None:
     try:
         beat = json.loads(read("status/tick.json"))
         age = NOW - ts(beat["at"])
-        if age > timedelta(hours=float(posting.config().get("watchdog_stale_hours", 3))):
+        if posting.config().get("claude_tick", True) and age > timedelta(hours=float(posting.config().get("watchdog_stale_hours", 3))):
             add("meta.tick", "meta", "bad", f"Claude tick heartbeat is {age.total_seconds() / 3600:.1f} h old.", "claude.ticks")
     except (ValueError, KeyError):
         add("meta.tick", "meta", "bad", "status/tick.json missing or unreadable.", "claude.ticks")
