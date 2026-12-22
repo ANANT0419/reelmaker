@@ -20,8 +20,12 @@ photos_wanted:
   ruins: {q: "Vittala temple Hampi ranga mandapa", need: "the pillared hall (maha mandapa) of the Vitthala temple, Hampi, wide view"}
   hall: {q: "Hampi Vitthala temple sabha mandapa", need: "the community hall (sabha mandapa) of the Vitthala temple"}
   old: {q: "Vitthala temple 1856 photo", need: "1856 photo of the Garuda shrine and mandapa of the Vitthala temple"}
+  pillars2: {q: "Vitthala temple musical hall pillars", need: "inside the musical hall of the Vitthala temple, Hampi"}
   chariot: {q: "Hampi stone chariot", need: "the stone chariot (Garuda shrine) in front of the Vitthala temple"}
 photos:
+  pillars: "File:Hampi (50541845642).jpg"
+  pillars2: "File:15th-16th century Vaishnavism Vitthala temple musical hall hollow pillars as solfege svara columns, Hampi Hindu monuments Karnataka.jpg"
+  ruins: "File:Hampi - Vittala Temple - Prayer Hall.jpg"
   hall: "File:Hampi, India, Community hall (sabha mandapa) of Vijaya Vitthala Temple.jpg"
   old: "File:Garuda Temple, Maha Mandapa and Eastern Gopura, Vitthala Temple Complex 1856 photo.jpg"
   chariot: "File:Vittala Temple - Garuda Stone Chariot - Rupesh Sarkar - 24.jpg"
@@ -50,7 +54,7 @@ shots:
     claims: [c1]
     template: photo
     image: chariot
-    top: {kicker: "KARNATAKA, 1500s", head: "THE VITTHALA TEMPLE", color: sacred}
+    top: {kicker: "KARNATAKA, 1500s", head: "VITTHALA TEMPLE", color: sacred}
     visuals:
       - {image: chariot}
       - {at: CAPITAL, image: hall}
@@ -59,17 +63,17 @@ shots:
     claims: [c2]
     template: photo
     image: ruins
-    top: {kicker: "THE GREAT HALL", head: "56 MUSICAL PILLARS", color: subject}
+    top: {kicker: "THE GREAT HALL", head: "56 PILLARS", color: subject}
     hits: [{at: RING, fx: boom}]
     visuals:
       - {image: ruins}
-      - {at: RING, image: pillars, print: true, print_h: 800}
+      - {at: RING, image: pillars2, print: true, print_h: 800, tag: "THE MUSICAL HALL"}
   - id: sounds
     say: "Some sound like a temple bell. Some like a drum."
     claims: [c3]
     template: photo
     image: pillars
-    top: {kicker: "DIFFERENT NOTES", head: "BELL, DRUM, STRINGS", color: emph}
+    top: {kicker: "DIFFERENT NOTES", head: "BELL OR DRUM", color: emph}
     visuals:
       - {image: pillars, print: true, print_h: 800}
   - id: british
@@ -85,11 +89,11 @@ shots:
     say: "In two thousand eight, scientists checked with ultrasound. The pillars are solid granite."
     claims: [c5]
     template: photo
-    image: pillars
+    image: pillars2
     top: {kicker: "THE SCIENCE, 2008", head: "SOLID GRANITE", color: subject}
     hits: [{at: SOLID, fx: thud}]
     visuals:
-      - {image: pillars}
+      - {image: pillars2}
   - id: why
     say: "The stone itself bends and rings, like the bar of a xylophone."
     claims: [c5]
@@ -111,7 +115,7 @@ shots:
     claims: [c2]
     template: end_question
     image: pillars
-    top: {kicker: "HAMPI", head: "WOULD YOU LISTEN?", color: sacred}
+    top: {kicker: "HAMPI", head: "HEAR THEM?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
       - {image: pillars}
