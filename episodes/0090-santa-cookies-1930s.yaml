@@ -23,6 +23,8 @@ photos_wanted:
   stone: {q: "Tjängvide image stone Sleipnir", need: "the Tjängvide image stone showing the eight-legged horse"}
   tray: {q: "Christmas cookies", need: "Christmas cookies"}
 photos:
+  cookies: "unsplash:5TD-3pEhHM4"   # Anne-Sophie Benoit, Unsplash
+  depression: "unsplash:R3pI9_hP1UQ"   # NYPL via Unsplash, 1930s family at home
   dutch: "File:Kinderen zetten hun schoen bij de kachel met voer voor t paard, Bestanddeelnr 056-0285.jpg"
   odin: "File:Odin riding Sleipnir.jpg"
   stone: "File:Tjängvide bildsten - Historiska museet - 108203 HST - 14081 (cropped).jpg"
