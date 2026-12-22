@@ -1,7 +1,7 @@
 # Episode 0088: New York at +65 m (all ice melted): Times Square ~50 m under; the sea swallows Liberty's pedestal; her head and torch stay above (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
 id: "0088"
 slug: liberty-65m
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-22
 special: true
 special_at: "2026-12-30T16:00:00Z"   # 21:30 IST Dec 30 (extra New Year special)
 voice: am_michael
@@ -34,7 +34,7 @@ claims:
   - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data Times Square is ~17 m above sea level, so a 20 m rise floods it and a 65 m sea would put it ~48 m under; about 90% of Manhattan's land lies below +65 m.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
   - {id: "c4", status: "estimate", text: "Liberty Island is a few metres above the water; with the sea 65 m higher the pedestal (47 m with foundation) would be under and the water would reach about a third of the way up the 46 m statue.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
   - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
-checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
 shots:
   - {id: "hook", say: "Lady Liberty stands ninety-three metres, ground to torch.", claims: ["c1", "cd"]}
   - {id: "ball", say: "Across the harbour, Times Square drops the New Year ball.", claims: ["c5"]}
