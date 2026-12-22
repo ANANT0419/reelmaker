@@ -1,0 +1,50 @@
+# Competitor / trend tracker (reelmaker/competitors.py, .github/workflows/competitors.yml, docs/16-trends.md).
+# Big Shorts channels in our genres. Owner: add or remove freely. Each entry is a YouTube @handle (without @)
+# or a channel id (UC...). Handles the API can't find are listed in status/competitors.md under "not found":
+# fix the spelling there. Genre is free text, used only to group the report.
+channels:
+  # facts / explainers
+  - {handle: zackdfilms, genre: facts}
+  - {handle: TheInfographicsShow, genre: facts}
+  - {handle: FactTechz, genre: facts-hindi}
+  - {handle: UGPOCKET, genre: facts-hindi}
+  - {handle: OGPOCKET, genre: facts-hindi}
+  - {handle: MrAmazingFacts, genre: facts}
+  - {handle: Kurzgesagt, genre: science}
+  - {handle: veritasium, genre: science-history}
+  - {handle: Vsauce, genre: science}
+  - {handle: TED-Ed, genre: explainers}
+  # history
+  - {handle: StoriesUnarchived, genre: india-history}
+  - {handle: letslivehistory, genre: history}
+  - {handle: HistoryMatters, genre: history}
+  - {handle: SimpleHistory, genre: history}
+  - {handle: WeirdHistory, genre: history}
+  - {handle: Kings_and_Generals, genre: history}
+  - {handle: OverSimplified, genre: history}
+  - {handle: historyhit, genre: history}
+  - {handle: HistoryScope, genre: history}
+  # mysteries / ancient tech / archaeology
+  - {handle: pv_explores, genre: ancient-india}
+  - {handle: ItihasaSoul, genre: ancient-india}
+  - {handle: PraveenMohan, genre: ancient-india}
+  - {handle: ProjectShivoham, genre: ancient-india}
+  - {handle: AncientArchitects, genre: ancient-tech}
+  - {handle: UnchartedX, genre: ancient-tech}
+  - {handle: WorldHistoryEncyclopedia, genre: history}
+  - {handle: BrightInsight, genre: mysteries}
+  - {handle: Nexpo, genre: mysteries}
+  # maps / geography what-ifs
+  - {handle: RealLifeLore, genre: maps}
+  - {handle: MapMen, genre: maps}
+  - {handle: GeographyNow, genre: maps}
+  - {handle: Wendoverproductions, genre: maps}
+  - {handle: polymatter, genre: maps}
+  # mythology / epics
+  - {handle: MythologyExplained, genre: mythology}
+  - {handle: Mythstories, genre: mythology}
+  - {handle: SanatanGyaan, genre: mythology-hindi}
+  # India history / Hindi
+  - {handle: IndiaInPixels, genre: india-data}
+  - {handle: DesiHistory, genre: india-history}
+  - {handle: HustleShivam, genre: india-facts}

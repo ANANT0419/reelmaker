@@ -152,3 +152,11 @@ def test_everyday_searches_are_not_world_trends(monkeypatch):
     monkeypatch.setattr(trends, "get", lambda url, tries=4, ua=None: rss)
     out = trends.gtrends(trends.load_input())
     assert {s.get("topic") for s in out} == {"world:comet lemmon"}
+
+
+def test_competitor_helpers():
+    from reelmaker import competitors as c
+    assert c._dur("PT59S") == 59 and c._dur("PT2M5S") == 125 and c._dur("PT1H") == 3600
+    assert c.words("Why Was This Temple Built Upside Down? #shorts") == {"temple", "built", "upside"}
+    md = c.markdown({"at": "x", "channels": [], "new_shorts_7d": 0, "breakouts": [], "top_vph": [], "clusters": [], "not_found": ["a"]})
+    assert "Not found" in md
