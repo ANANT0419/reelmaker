@@ -1,0 +1,109 @@
+# Episode 0090: Leaving milk and cookies for Santa spread in the US in the 1930s (the Great Depression story is folk history); feeding the gift-bringer is older: Dutch children leave hay and carrots for Sinterklaas's horse, and some link it to Odin's Sleipnir (trend special, owner pick Dec 22)
+id: "0090"
+slug: santa-cookies-1930s
+status: draft   # research chat 2026-12-22
+special: true   # trend special (docs/16-trends.md): Christmas
+special_at: "2026-12-23T20:00:00Z"   # 01:30 IST Dec 24 = afternoon Dec 23 in the US (trend chat)
+upload_title: "Cookies for Santa Took Off in the 1930s"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [SANTA, COOKIES, MILK, DEPRESSION, SINTERKLAAS, ODIN, SLEIPNIR, CARROTS]
+hashtags: ["#Christmas", "#Santa", "#History", "#Shorts"]
+cover: {text: "Santa's cookies began in the *1930s*", image: cookies, kicker: "CHRISTMAS EVE", color: subject}
+description: |
+  Kids in the US and Canada have left cookies and milk for Santa since the 1930s. The popular story says Depression-era parents used it to teach children to share and be grateful; it is a nice story, but the custom left little written trace, so treat it as folk history.
+  Feeding the gift-bringer is older: Dutch children leave hay and carrots in their shoes for Sinterklaas's horse, and some folklorists link the midwinter gift-bringer to Odin and his eight-legged horse Sleipnir.
+
+  What do you leave out for Santa?
+photos_wanted:
+  cookies: {q: "milk and cookies for Santa", need: "a plate of cookies and a glass of milk left out for Santa on Christmas Eve, cosy, no people"}
+  depression: {q: "Great Depression family 1930s Farm Security Administration", need: "a real 1930s Great Depression photo of an American family at home (public domain, e.g. FSA/Library of Congress)"}
+  dutch: {q: "Sinterklaas schoen zetten", need: "Dutch children putting out their shoe for Sinterklaas"}
+  odin: {q: "Odin riding Sleipnir manuscript", need: "Odin on his eight-legged horse Sleipnir, old manuscript illustration"}
+  stone: {q: "Tjängvide image stone Sleipnir", need: "the Tjängvide image stone showing the eight-legged horse"}
+  tray: {q: "Christmas cookies", need: "Christmas cookies"}
+photos:
+  dutch: "File:Kinderen zetten hun schoen bij de kachel met voer voor t paard, Bestanddeelnr 056-0285.jpg"
+  odin: "File:Odin riding Sleipnir.jpg"
+  stone: "File:Tjängvide bildsten - Historiska museet - 108203 HST - 14081 (cropped).jpg"
+  tray: "File:Christmas-cookies.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "In Canada and the United States, children have left cookies and milk for Santa Claus on Christmas Eve since the 1930s.", sources: ["https://en.wikipedia.org/wiki/Christmas_cookie", "https://www.history.com/articles/dont-forget-santas-cookies-and-milk-the-history-of-a-popular-christmas-tradition"]}
+  - {id: c2, status: tradition, text: "The popular explanation is that during the Great Depression parents used the custom to teach children generosity and gratitude; this is folk history, not documented.", sources: ["https://www.history.com/articles/dont-forget-santas-cookies-and-milk-the-history-of-a-popular-christmas-tradition"]}
+  - {id: c3, status: fact, text: "The custom of leaving cookies and milk for Santa has left little written trail to trace through history.", sources: ["https://www.npr.org/sections/thesalt/2015/12/22/459382720/how-did-santa-get-hooked-on-cookies-and-milk"]}
+  - {id: c4, status: fact, text: "In the Netherlands and Belgium children put out a shoe with a carrot or some hay 'for Sinterklaas' horse' before 5 or 6 December.", sources: ["https://en.wikipedia.org/wiki/Sinterklaas"]}
+  - {id: c5, status: contested, text: "Some folklorists link the midwinter gift-bringer to Odin, who rode the eight-legged horse Sleipnir; this influence is a theory.", sources: ["https://en.wikipedia.org/wiki/Santa_Claus", "https://en.wikipedia.org/wiki/Sleipnir"]}
+checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Christmas cookie, Santa Claus, Sinterklaas, Sleipnir; History.com; NPR. Own script; competitor Short used for the topic only. Not used: '1870 first mention' (single unverified source).
+
+shots:
+  - id: hook
+    say: "Kids have left cookies for Santa since the nineteen thirties."
+    claims: [c1]
+    template: photo
+    image: cookies
+    top: {kicker: "CHRISTMAS EVE", head: "SINCE THE 1930s", color: subject}
+    hits: [{at: COOKIES, fx: thud}]
+    visuals:
+      - {image: cookies}
+  - id: story
+    say: "That's the Great Depression. The popular story says parents used it to teach kids to share, even with little to spare."
+    claims: [c2]
+    template: photo
+    image: depression
+    top: {kicker: "THE GREAT DEPRESSION", head: "LEARN TO SHARE", color: sacred}
+    stamp: {kind: tradition, x: 0.5, y: 0.9}   # folk history, below the caption
+    visuals:
+      - {image: depression, print: true, print_h: 680, tag: "ILLUSTRATIVE · A FAMILY IN THE 1930s"}
+  - id: trail
+    say: "But the custom left almost no paper trail, so nobody really knows who started it."
+    claims: [c3]
+    template: photo
+    image: tray
+    top: {kicker: "THE PROBLEM", head: "NO PAPER TRAIL", color: pivot}
+    hits: [{at: TRAIL, fx: boom}]
+    visuals:
+      - {image: tray, print: true, print_h: 680}
+  - id: older
+    say: "Feeding the gift-bringer is much older, though."
+    claims: [c4, c5]
+    template: photo
+    image: dutch
+    top: {kicker: "OLDER ROOTS", head: "FEED THE GIFT-BRINGER", color: subject}
+    visuals:
+      - {image: dutch, print: true, print_h: 680}
+  - id: dutch
+    say: "Dutch children still leave carrots and hay in their shoes for Sinterklaas's horse."
+    claims: [c4]
+    template: photo
+    image: dutch
+    top: {kicker: "THE NETHERLANDS", head: "HAY FOR THE HORSE", color: sacred}
+    visuals:
+      - {image: dutch, print: true, print_h: 680, tag: "DUTCH CHILDREN, SINTERKLAAS EVE"}
+  - id: odin
+    say: "Some folklorists link that to Odin, who rode an eight-legged horse, Sleipnir, through the winter sky."
+    claims: [c5]
+    template: photo
+    image: odin
+    top: {kicker: "NORSE MYTH", head: "SLEIPNIR", color: emph}
+    stamp: {kind: contested, x: 0.5, y: 0.9}
+    visuals:
+      - {image: odin, print: true, print_h: 680, tag: "ODIN ON SLEIPNIR, 18TH-CENTURY ICELANDIC MANUSCRIPT"}
+      - {at: SLEIPNIR, image: stone, print: true, print_h: 680, tag: "AN EIGHT-LEGGED HORSE, GOTLAND STONE, VIKING AGE"}
+  - id: twist
+    say: "So the cookies may be new. A snack for the ride is not."
+    claims: [c1, c4]
+    template: photo
+    image: cookies
+    top: {kicker: "THE SNACK", head: "AN OLD IDEA", color: pivot}
+    visuals:
+      - {image: cookies}
+  - id: question
+    say: "What do you leave out for Santa? Tell me below."
+    claims: [c1]
+    template: end_question
+    image: cookies
+    top: {kicker: "MERRY CHRISTMAS", head: "WHAT DO YOU LEAVE?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: cookies}
