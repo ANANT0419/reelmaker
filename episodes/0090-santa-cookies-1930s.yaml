@@ -68,10 +68,10 @@ shots:
       - {image: tray, print: true, print_h: 680}
   - id: older
     say: "Feeding the gift-bringer is much older, though."
-    claims: [c4, c5]
+    claims: [c4]
     template: photo
     image: dutch
-    top: {kicker: "OLDER ROOTS", head: "FEED THE GIFT-BRINGER", color: subject}
+    top: {kicker: "OLDER ROOTS", head: "MUCH OLDER", color: subject}
     visuals:
       - {image: dutch, print: true, print_h: 680}
   - id: dutch
@@ -105,7 +105,7 @@ shots:
     claims: [c1]
     template: end_question
     image: cookies
-    top: {kicker: "MERRY CHRISTMAS", head: "WHAT DO YOU LEAVE?", color: sacred}
+    top: {kicker: "MERRY CHRISTMAS", head: "YOUR PLATE?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
       - {image: cookies}
