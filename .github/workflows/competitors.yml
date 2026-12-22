@@ -2,7 +2,7 @@
 # breakouts and shared topics -> status/competitors.json + status/competitors.md. Daily and on demand. No Claude usage.
 name: competitors
 on:
-  schedule: [{cron: "41 0 * * *"}]   # 06:11 IST
+  # schedule paused (owner, Dec 22: pick one niche first). Restore: schedule: [{cron: "41 0 * * *"}]   # 06:11 IST
   workflow_dispatch:
 permissions:
   contents: write
