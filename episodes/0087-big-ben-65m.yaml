@@ -25,7 +25,7 @@ map:
     melt: {view: [51.5, 0.2, 160, 35, 6], level: 65, at: "SIXTY", head: ["+65 M", "ALL THE ICE MELTED"], head_at: "MELT"}
     city: {view: [51.5, -0.1, 90, 40, 6], level: 65, at: null, head: ["LONDON", "TWO-THIRDS UNDER"], head_at: "THIRDS", labels: [["HEATHROW", 51.47, -0.4543, "u"], ["BIG BEN", 51.5007, -0.1246, "u"]]}
     drown: {view: [51.5, -0.1, 90, 40, 6], level: 65, at: null, drown: {photo: "bigben", fit: "width", zoom: 2.4, focus_x: 0.95, base_y: 1250, base: 0.567, top: 0.25, x: 0.84, height_m: 96, water_m: 62, today: "GROUND TODAY", name: "BIG BEN, LONDON"}}
-    dry: {view: [51.53, -0.14, 50, 35, 6], level: 65, at: null, head: ["STILL DRY", "HAMPSTEAD"], head_at: "HAMPSTEAD", labels: [["HAMPSTEAD", 51.5605, -0.1655, "u"]], pins: [[51.5605, -0.1655]]}
+    dry: {view: [51.53, -0.14, 50, 35, 6], level: 65, at: null, head: ["STILL DRY", "HAMPSTEAD"], head_at: "HAMPSTEAD", pins: [[51.5605, -0.1655]]}
     question: {view: [51.5, 0.2, 200, 0], level: 65, at: null, head: ["WHO RINGS IN", "THE NEW YEAR?"], head_at: "WHO"}
 claims:
   - {id: "c1", status: "fact", text: "The centres of Big Ben's (Elizabeth Tower's) clock dials are 180 ft (55 m) above ground; the tower is 316 ft (96 m) high.", sources: ["https://en.wikipedia.org/wiki/Big_Ben"]}
