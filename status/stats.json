@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T02:24:38Z",
+ "at": "2026-12-22T06:16:30Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 45543,
   "subscriberCount": 140,
-  "videoCount": 72
+  "videoCount": 73
  },
  "channel_days": [
   [
@@ -1213,7 +1213,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 863,
+   "viewCount": 864,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1401,7 +1401,7 @@
     "YT_OTHER_PAGE": 23,
     "EXT_URL": 59,
     "NOTIFICATION": 1,
-    "SHORTS": 1622,
+    "SHORTS": 1621,
     "HASHTAGS": 2
    },
    "analytics": {
@@ -1717,7 +1717,7 @@
     "EXT_URL": 2,
     "PLAYLIST": 1,
     "NOTIFICATION": 1,
-    "SHORTS": 2196
+    "SHORTS": 2195
    },
    "analytics": {
     "views": 2447,
@@ -1762,7 +1762,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1760,
+   "viewCount": 1762,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1771,7 +1771,7 @@
     "YT_CHANNEL": 3,
     "YT_SEARCH": 95,
     "YT_OTHER_PAGE": 9,
-    "SHORTS": 1553
+    "SHORTS": 1552
    },
    "analytics": {
     "views": 1719,
@@ -1859,16 +1859,16 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 681,
+   "viewCount": 687,
    "likeCount": 21,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 37,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 52,
+    "YT_SEARCH": 55,
     "YT_OTHER_PAGE": 6,
-    "SHORTS": 532
+    "SHORTS": 529
    },
    "analytics": {
     "views": 630,
@@ -1943,7 +1943,7 @@
     "YT_CHANNEL": 2,
     "YT_SEARCH": 3,
     "YT_OTHER_PAGE": 3,
-    "SHORTS": 234
+    "SHORTS": 220
    },
    "analytics": {
     "views": 244,
@@ -2205,7 +2205,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 549,
+   "viewCount": 550,
    "likeCount": 14,
    "commentCount": 0,
    "sources": {
@@ -2327,10 +2327,10 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 2,
-    "YT_SEARCH": 4,
+    "YT_SEARCH": 5,
     "YT_OTHER_PAGE": 1,
     "NOTIFICATION": 2,
-    "SHORTS": 231
+    "SHORTS": 229
    },
    "analytics": {
     "views": 240,
@@ -2360,7 +2360,7 @@
    "publish_at": null,
    "duration": "PT42S",
    "viewCount": 170,
-   "likeCount": 5,
+   "likeCount": 6,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -2495,7 +2495,7 @@
    "publish_at": null,
    "duration": "PT43S",
    "viewCount": 12,
-   "likeCount": 1,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -2626,7 +2626,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 29,
+   "viewCount": 30,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -2636,13 +2636,14 @@
    "video": "kXboozuc-sg",
    "url": "https://youtube.com/shorts/kXboozuc-sg",
    "title": "The Statue of Liberty's Arm Stood Alone in a Park for 6 Years #Shorts",
-   "published": "2026-12-20T15:48:21Z",
-   "privacy": "private",
-   "publish_at": "2026-12-22T02:30:00Z",
+   "published": "2026-12-22T02:30:00Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 13,
+   "likeCount": 1,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0075",
@@ -2654,7 +2655,7 @@
    "publish_at": null,
    "duration": "PT24S",
    "viewCount": 22,
-   "likeCount": 0,
+   "likeCount": 1,
    "commentCount": 0,
    "sources": {}
   },
@@ -2720,6 +2721,19 @@
    "publish_at": "2026-12-23T13:30:00Z",
    "duration": "PT41S",
    "viewCount": 1,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0081",
+   "video": "5b0HoGYqHm4",
+   "url": "https://youtube.com/shorts/5b0HoGYqHm4",
+   "title": "Christmas Island Is the Top of a Hidden Mountain #Shorts",
+   "published": "2026-12-22T06:15:07Z",
+   "privacy": "private",
+   "publish_at": "2026-12-24T00:30:00Z",
+   "duration": "PT30S",
+   "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
   }
