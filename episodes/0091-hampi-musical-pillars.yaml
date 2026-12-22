@@ -1,7 +1,7 @@
 # Episode 0091: The Vitthala temple at Hampi has stone pillars that ring with musical notes when tapped; a 2008 acoustic study found they are solid granite, ringing by flexural vibration; the "British cut one open" story is folklore (trend special, owner pick Dec 22)
 id: "0091"
 slug: hampi-musical-pillars
-status: draft   # research chat 2026-12-22
+status: ready   # research chat 2026-12-22: sheet checked frame by frame
 special: true   # trend special (docs/16-trends.md)
 special_at: "2026-12-26T05:00:00Z"   # 10:30 IST Dec 26 (trend chat)
 upload_title: "Hampi's Stone Pillars Play Music When You Tap Them"   # statement
@@ -37,7 +37,7 @@ claims:
   - {id: c4, status: tradition, text: "A popular story says the British cut open a pillar to find what made it sing; it appears only in popular and tourism accounts and is folklore.", sources: ["https://www.incredibleindia.gov.in/en/karnataka/hampi/vitthala-temple-complex"]}
   - {id: c5, status: fact, text: "A 2008 study (A. Kumar et al., J. Acoust. Soc. Am. 124, 911) used ultrasound and impact-echo tests and found the columns are solid granite shafts; the sound comes from flexural (bending) vibration, as in a xylophone bar.", sources: ["https://physicstoday.aip.org/news/musical-pillars-made-of-solid-granite"]}
   - {id: c6, status: fact, text: "Vijayanagara was sacked after the battle of 1565 and left in ruins; the Vitthala temple's construction stopped.", sources: ["https://en.wikipedia.org/wiki/Hampi"]}
-checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Hampi; Physics Today (Kumar et al. 2008); Incredible India (Ministry of Tourism). Own script; competitor Short used for the topic only. 'British cut one open': no primary record found, labelled folklore.
+checks: []   # sheet render/trend-picks-3 checked 2026-12-22. researched 2026-12-22 (research chat). Read: Wikipedia Hampi; Physics Today (Kumar et al. 2008); Incredible India (Ministry of Tourism). Own script; competitor Short used for the topic only. 'British cut one open': no primary record found, labelled folklore.
 
 shots:
   - id: hook
