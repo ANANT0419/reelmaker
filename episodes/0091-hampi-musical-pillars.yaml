@@ -1,0 +1,117 @@
+# Episode 0091: The Vitthala temple at Hampi has stone pillars that ring with musical notes when tapped; a 2008 acoustic study found they are solid granite, ringing by flexural vibration; the "British cut one open" story is folklore (trend special, owner pick Dec 22)
+id: "0091"
+slug: hampi-musical-pillars
+status: draft   # research chat 2026-12-22
+special: true   # trend special (docs/16-trends.md)
+special_at: "2026-12-26T05:00:00Z"   # 10:30 IST Dec 26 (trend chat)
+upload_title: "Hampi's Stone Pillars Play Music When You Tap Them"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [HAMPI, VITTHALA, PILLARS, MUSIC, NOTES, BRITISH, GRANITE, SOLID, XYLOPHONE]
+hashtags: ["#Hampi", "#India", "#History", "#Shorts"]
+cover: {text: "These stone pillars *play music*", image: pillars, kicker: "HAMPI, INDIA", color: subject}
+description: |
+  The great hall of the Vitthala temple at Hampi, in Karnataka, India, has carved stone pillars that ring with musical notes when they are struck. The temple dates from the 1500s, when Hampi was Vijayanagara, an empire's capital.
+  A popular story says the British cut a pillar open to find the secret. That is folklore. In 2008 Indian scientists tested the pillars with ultrasound and found them solid granite: the stone bends and rings, like the bar of a xylophone.
+
+  Would you want to hear them? Tell me below.
+photos_wanted:
+  pillars: {q: "Vitthala temple Hampi musical pillars", need: "close view of the carved musical pillars (clusters of thin stone columns) in the Vitthala temple, Hampi"}
+  ruins: {q: "Vittala temple Hampi ranga mandapa", need: "the pillared hall (maha mandapa) of the Vitthala temple, Hampi, wide view"}
+  hall: {q: "Hampi Vitthala temple sabha mandapa", need: "the community hall (sabha mandapa) of the Vitthala temple"}
+  old: {q: "Vitthala temple 1856 photo", need: "1856 photo of the Garuda shrine and mandapa of the Vitthala temple"}
+  chariot: {q: "Hampi stone chariot", need: "the stone chariot (Garuda shrine) in front of the Vitthala temple"}
+photos:
+  hall: "File:Hampi, India, Community hall (sabha mandapa) of Vijaya Vitthala Temple.jpg"
+  old: "File:Garuda Temple, Maha Mandapa and Eastern Gopura, Vitthala Temple Complex 1856 photo.jpg"
+  chariot: "File:Vittala Temple - Garuda Stone Chariot - Rupesh Sarkar - 24.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "The Vitthala temple at Hampi (Vijayanagara, Karnataka) dates to the early-to-mid 16th century and is dedicated to Vitthala, a form of Krishna; a Garuda shrine shaped like a stone chariot stands in front of it.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://www.incredibleindia.gov.in/en/karnataka/hampi/vitthala-temple-complex"]}
+  - {id: c2, status: fact, text: "The temple's mandapa has 56 carved stone pillars (beams) that produce musical sounds when struck, often called the SaReGaMa pillars.", sources: ["https://en.wikipedia.org/wiki/Hampi", "https://www.incredibleindia.gov.in/en/karnataka/hampi/vitthala-temple-complex"]}
+  - {id: c3, status: fact, text: "Struck columns give different sounds; some resemble a bell (ghanta), a drum (mridanga) or a veena.", sources: ["https://physicstoday.aip.org/news/musical-pillars-made-of-solid-granite"]}
+  - {id: c4, status: tradition, text: "A popular story says the British cut open a pillar to find what made it sing; it appears only in popular and tourism accounts and is folklore.", sources: ["https://www.incredibleindia.gov.in/en/karnataka/hampi/vitthala-temple-complex"]}
+  - {id: c5, status: fact, text: "A 2008 study (A. Kumar et al., J. Acoust. Soc. Am. 124, 911) used ultrasound and impact-echo tests and found the columns are solid granite shafts; the sound comes from flexural (bending) vibration, as in a xylophone bar.", sources: ["https://physicstoday.aip.org/news/musical-pillars-made-of-solid-granite"]}
+  - {id: c6, status: fact, text: "Vijayanagara was sacked after the battle of 1565 and left in ruins; the Vitthala temple's construction stopped.", sources: ["https://en.wikipedia.org/wiki/Hampi"]}
+checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Hampi; Physics Today (Kumar et al. 2008); Incredible India (Ministry of Tourism). Own script; competitor Short used for the topic only. 'British cut one open': no primary record found, labelled folklore.
+
+shots:
+  - id: hook
+    say: "Tap these stone pillars, and they play notes."
+    claims: [c2]
+    template: photo
+    image: pillars
+    top: {kicker: "HAMPI, INDIA", head: "PILLARS THAT SING", color: subject}
+    hits: [{at: NOTES, fx: thud}]
+    visuals:
+      - {image: pillars}
+  - id: temple
+    say: "This is the Vitthala temple at Hampi, built in the fifteen hundreds for an empire's capital."
+    claims: [c1]
+    template: photo
+    image: chariot
+    top: {kicker: "KARNATAKA, 1500s", head: "THE VITTHALA TEMPLE", color: sacred}
+    visuals:
+      - {image: chariot}
+      - {at: CAPITAL, image: hall}
+  - id: count
+    say: "Its great hall has fifty-six carved pillars that ring when you strike them."
+    claims: [c2]
+    template: photo
+    image: ruins
+    top: {kicker: "THE GREAT HALL", head: "56 MUSICAL PILLARS", color: subject}
+    hits: [{at: RING, fx: boom}]
+    visuals:
+      - {image: ruins}
+      - {at: RING, image: pillars, print: true, print_h: 800}
+  - id: sounds
+    say: "Some sound like a temple bell. Some like a drum."
+    claims: [c3]
+    template: photo
+    image: pillars
+    top: {kicker: "DIFFERENT NOTES", head: "BELL, DRUM, STRINGS", color: emph}
+    visuals:
+      - {image: pillars, print: true, print_h: 800}
+  - id: british
+    say: "A popular story says the British cut one open to find the secret inside."
+    claims: [c4]
+    template: photo
+    image: old
+    top: {kicker: "THE STORY", head: "CUT ONE OPEN?", color: pivot}
+    stamp: {kind: tradition, x: 0.5, y: 0.9}   # folklore, below the caption
+    visuals:
+      - {image: old, print: true, print_h: 800, tag: "THE TEMPLE IN 1856"}
+  - id: science
+    say: "In two thousand eight, scientists checked with ultrasound. The pillars are solid granite."
+    claims: [c5]
+    template: photo
+    image: pillars
+    top: {kicker: "THE SCIENCE, 2008", head: "SOLID GRANITE", color: subject}
+    hits: [{at: SOLID, fx: thud}]
+    visuals:
+      - {image: pillars}
+  - id: why
+    say: "The stone itself bends and rings, like the bar of a xylophone."
+    claims: [c5]
+    template: photo
+    image: hall
+    top: {kicker: "THE SECRET", head: "LIKE A XYLOPHONE", color: emph}
+    visuals:
+      - {image: hall}
+  - id: survived
+    say: "The city was sacked in fifteen sixty-five. The pillars still sing."
+    claims: [c6, c2]
+    template: photo
+    image: ruins
+    top: {kicker: "AFTER 1565", head: "STILL SINGING", color: pivot}
+    visuals:
+      - {image: ruins}
+  - id: question
+    say: "Would you want to hear them? Tell me below."
+    claims: [c2]
+    template: end_question
+    image: pillars
+    top: {kicker: "HAMPI", head: "WOULD YOU LISTEN?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: pillars}
