@@ -1,7 +1,7 @@
 # Episode 0092: Satellite images show a wide dry river course (palaeochannel) along the seasonal Ghaggar-Hakra into the Thar Desert, lined with hundreds of Indus Civilisation sites; many identify it with the Rigveda's Saraswati (contested); a 2017 study dated the sand and found the Himalayan Sutlej had left it about 8,000 years ago, before the cities were built (trend special, owner pick Dec 22)
 id: "0092"
 slug: lost-river-saraswati
-status: draft   # research chat 2026-12-22
+status: ready   # research chat 2026-12-22: sheet checked frame by frame
 special: true   # trend special (docs/16-trends.md)
 special_at: "2026-12-26T10:30:00Z"   # 16:00 IST Dec 26 (trend chat)
 upload_title: "Satellites Found a Lost River Under India's Desert"   # statement
@@ -39,7 +39,7 @@ claims:
   - {id: c4, status: fact, text: "The Saraswati is a deified river of the Rigveda, praised as a great river in all books but the fourth; it is also a goddess.", sources: ["https://en.wikipedia.org/wiki/Saraswati_River"]}
   - {id: c5, status: contested, text: "Identifying the Ghaggar-Hakra with the Rigvedic Saraswati is debated: proposed since the 19th century, but the river had largely dried up by Vedic times.", sources: ["https://en.wikipedia.org/wiki/Ghaggar-Hakra_River", "https://en.wikipedia.org/wiki/Saraswati_River"]}
   - {id: c6, status: fact, text: "Singh et al. (2017, Nature Communications 8:1617) dated the channel sands and found the Sutlej had left this course shortly after about 8,000 years ago, well before the Indus cities; the settlements grew along the abandoned valley, which the monsoon still fed.", sources: ["https://www.imperial.ac.uk/news/183368/scientists-show-himalayan-river-system-influenced/", "https://www.gla.ac.uk/research/az/suerc/news/headline_561782_en.html", "https://dro.dur.ac.uk/22810"]}
-checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Ghaggar-Hakra, Saraswati River; Imperial College and Glasgow releases on Singh et al. 2017. Own script; competitor Short used for the topic only. Identification with Saraswati marked contested.
+checks: []   # sheet render/trend-picks-4 checked 2026-12-22. researched 2026-12-22 (research chat). Read: Wikipedia Ghaggar-Hakra, Saraswati River; Imperial College and Glasgow releases on Singh et al. 2017. Own script; competitor Short used for the topic only. Identification with Saraswati marked contested.
 
 shots:
   - id: hook
