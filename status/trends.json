@@ -1,11 +1,10 @@
 {
- "at": "2026-12-22T00:23:44Z",
+ "at": "2026-12-22T01:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:Bigg Boss (Hindi TV series) season 20"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Bigg Boss (Tamil TV series) season 10",
   "world:Bigg Boss (Telugu TV series) season 10"
  ],
@@ -66,131 +65,6 @@
      "ratio": 18.1,
      "level": "hot",
      "world": true
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 10500,
-     "median30": 113,
-     "ratio": 92.9,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Ranganathaswamy_Temple,_Srirangam",
-     "yesterday": 1668,
-     "median30": 647,
-     "ratio": 2.6,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "அந்த ஒரு அற்புத நொடி -திறந்தது சொர்க்கவாசல்! 🙏 | Vaikunta Ekadasi | Sri Rangam",
-     "url": "https://youtube.com/shorts/Ji4hY1H1kE8",
-     "channel": "PuthiyathalaimuraiTV",
-     "views": 983567,
-     "hours": 47,
-     "views_per_hour": 20942,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Srirangam | VaikuntaEkadasi | நீண்ட நாள்கனவு இப்போ நினைவாகியிருக்கு",
-     "url": "https://youtube.com/shorts/iQ7f3vWgnpw",
-     "channel": "NewsTamil 24X7",
-     "views": 784187,
-     "hours": 45,
-     "views_per_hour": 17277,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🕉️அதிகாலை சொர்க்க வாசல் திறப்பு! பார்த்தாலே கோடி புண்ணியம்🙏🕉️#VaikuntaEkadasi #Shorts#tiruvannamalai",
-     "url": "https://youtube.com/shorts/CIJXik9lHnk",
-     "channel": "Tiruannamalai Official",
-     "views": 612635,
-     "hours": 48,
-     "views_per_hour": 12794,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి ప్రాముఖ్యత 🙏🏻",
-     "url": "https://youtube.com/shorts/8uoVoWF2KU8",
-     "channel": "Sai Sunder",
-     "views": 334916,
-     "hours": 41,
-     "views_per_hour": 8118,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Sorgavasal | ஸ்ரீரங்கம் சொர்க்கவாசல் திறப்பு சிறப்பு என்ன? | Trichy Srirangam | Vaikunta Ekadasi",
-     "url": "https://youtube.com/shorts/hB7voAUPBfM",
-     "channel": "NewsTamil 24X7",
-     "views": 316251,
-     "hours": 47,
-     "views_per_hour": 6681,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "అరుణాచలం వెళ్లడం భక్తా? మోజా? |  mukkoti ekadasi pooja vidhanam",
-     "url": "https://youtube.com/shorts/BFNoXSxjJPc",
-     "channel": "Mahabaratham",
-     "views": 326622,
-     "hours": 47,
-     "views_per_hour": 6922,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Srirangam Sorgavasal Timings 2026 | சொர்க்கவாசல் திறப்பு நேரம் 21-29 Dec | Vaikunta Ekadasi",
-     "url": "https://youtube.com/shorts/ix79S_Al8wk",
-     "channel": "Aram Arivom",
-     "views": 344169,
-     "hours": 46,
-     "views_per_hour": 7554,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
-     "url": "https://youtube.com/shorts/TALqMzGkDr0",
-     "channel": "A2B Tamizha",
-     "views": 197979,
-     "hours": 10,
-     "views_per_hour": 20199,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వెంకటేశ్వరస్వామి సామాన్యులకి దూరమా? 🙏🥺 #shorts #tirumala #VaikuntaEkadasi #TTD #shorts",
-     "url": "https://youtube.com/shorts/cZnD-XkklnA",
-     "channel": "Bhargav's View",
-     "views": 207313,
-     "hours": 37,
-     "views_per_hour": 5620,
-     "level": "hot"
     }
    ]
   },
@@ -305,34 +179,12 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "epl",
-     "traffic": 1000,
-     "news": [
-      "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "christmas movies on netflix",
-     "traffic": 200,
-     "news": [
-      "The 45 Best Christmas Movies Streaming on Netflix"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "news",
      "feed": "livescience",
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     },
     {
@@ -538,7 +390,7 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -555,7 +407,7 @@
      "topic": "niche:Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
      "title": "Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
      "url": "https://www.thehindu.com/news/national/west-bengal/gangasagar-mela-wb-govt-to-consult-saints-on-sale-of-meat/article71841723.ece",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -709,6 +561,32 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 10500,
+     "median30": 113,
+     "ratio": 92.9,
+     "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Ranganathaswamy_Temple,_Srirangam",
+     "yesterday": 1668,
+     "median30": 647,
+     "ratio": 2.6,
+     "level": "rising"
     }
    ]
   },
