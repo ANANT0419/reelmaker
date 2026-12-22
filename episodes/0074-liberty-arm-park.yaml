@@ -1,0 +1,98 @@
+# Episode 0074: The Statue of Liberty's torch arm was shown in Philadelphia (1876) and stood in Madison Square Park, New York, 1876-82, years before the statue was finished (1886) (batch 9 (owner's new genres, titles OK'd Dec 20); genre: then vs now)
+# follow-up idea (double-down): Lady Liberty's head on show in Paris, 1878
+id: "0074"
+slug: liberty-arm-park
+status: ready   # research chat 2026-12-20
+upload_title: "The Statue of Liberty's Arm Stood Alone in a Park for 6 Years"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [LIBERTY, ARM, TORCH, PARK, MADISON, SQUARE, PHILADELPHIA, 1886]
+hashtags: ["#StatueOfLiberty", "#NewYork", "#History", "#Shorts"]
+cover: {text: "Liberty's arm, *alone*", image: arm, kicker: "NEW YORK · 1876-82", color: subject}
+description: |
+  The Statue of Liberty's arm once stood alone in a park. The sculptor, Frédéric Auguste Bartholdi, finished the head and the torch-bearing arm before the whole statue was even designed, and they went on show for publicity. The arm was displayed at the Centennial Exposition in Philadelphia in 1876, where visitors climbed up to the torch's balcony, and then in Madison Square Park in Manhattan from 1876 to 1882.
+  The statue itself was dedicated in New York Harbor on October 28, 1886.
+
+  Would you have climbed it?
+
+photos_wanted:
+  arm: {q: "Statue of Liberty arm Madison Square Park 1876", need: "the dated old photo of the Statue of Liberty's torch arm standing in Madison Square Park (public domain)"}
+  fair: {q: "Statue of Liberty arm Centennial Exposition 1876 Philadelphia", need: "the torch arm on show at the 1876 Centennial Exposition in Philadelphia (old photo or print)"}
+  statue: {q: "Statue of Liberty", need: "the Statue of Liberty today, whole, clear sky, portrait"}
+  torch: {q: "Statue of Liberty torch close", need: "the Statue of Liberty's torch and raised arm today, close"}
+  park: {q: "Madison Square Park", need: "Madison Square Park in Manhattan today"}
+
+photos:
+  arm: "File:ArmAndTorchStatueOfLibertyMadisonSquareParkNewYork1876to1882 2.jpg"
+  park: "File:Seward statue in Madison Square Park (00284).jpg"
+  fair: 'File:Collossal hand and torch. Bartholdi''s statue of "Liberty.", from Robert N. Dennis collection of stereoscopic views.jpg'
+  fair2: 'File:Collossal hand and torch. Bartholdi''s statue of "Liberty.", by Centennial Photographic Co..jpg'
+  statue: "unsplash:laEpam61WVA"
+  torch: "File:Statue of Liberty Close.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "Bartholdi completed the head and the torch-bearing arm before the statue was fully designed; these pieces were exhibited for publicity.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty"]}
+  - {id: c2, status: fact, text: "The torch-bearing arm was displayed at the Centennial Exposition in Philadelphia in 1876, and in Madison Square Park in Manhattan from 1876 to 1882; visitors climbed to the torch's balcony.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty", "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park"]}
+  - {id: c3, status: fact, text: "The statue was dedicated on October 28, 1886.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Statue of Liberty. Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
+
+shots:
+  - id: hook
+    say: "Lady Liberty's arm once stood alone in a park."
+    claims: [c2]
+    template: photo
+    image: arm
+    top: {kicker: "NEW YORK · 1876-82", head: "JUST THE ARM", color: subject}
+    hits: [{at: ALONE, fx: thud}]
+    visuals:
+      - {image: arm, print: true, print_h: 800}
+  - id: where
+    say: "From eighteen seventy-six to eighteen eighty-two, it stood in Madison Square Park, New York."
+    claims: [c2]
+    template: photo
+    image: park
+    top: {kicker: "MADISON SQUARE PARK", head: "6 YEARS", color: sacred}
+    visuals:
+      - {then_now: [arm, park], labels: ["1876-82", "TODAY"], swap_at: NEW}
+  - id: fair
+    say: "Before that, it was shown at a world's fair in Philadelphia, and people climbed up to the torch."
+    claims: [c2]
+    template: photo
+    image: fair
+    top: {kicker: "PHILADELPHIA · 1876", head: "CLIMB THE TORCH", color: emph}
+    visuals:
+      - {image: fair, print: true, print_h: 800}
+  - id: rehook
+    say: "Why? The rest of the statue didn't exist yet."
+    claims: [c1]
+    template: photo
+    image: torch
+    top: {kicker: "WHY?", head: "NO STATUE YET", color: pivot}
+    hits: [{at: EXIST, fx: boom}]
+    visuals:
+      - {image: torch, print: true, print_h: 680}
+  - id: pub
+    say: "The arm was there to drum up interest, and money."
+    claims: [c1]
+    template: photo
+    image: arm
+    top: {kicker: "A PUBLICITY STUNT", head: "INTEREST + MONEY", color: emph}
+    visuals:
+      - {image: fair2, print: true, print_h: 800}
+  - id: done
+    say: "The whole statue went up in the harbor in eighteen eighty-six."
+    claims: [c3]
+    template: photo
+    image: statue
+    top: {kicker: "OCTOBER 28, 1886", head: "FINALLY WHOLE", color: subject}
+    visuals:
+      - {then_now: [arm, statue], labels: ["1876", "1886 → TODAY"], swap_at: STATUE}
+  - id: question
+    say: "Would you have climbed it? Tell me below."
+    claims: [c2]
+    template: end_question
+    image: torch
+    top: {kicker: "IN A PARK", head: "WOULD YOU CLIMB?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: torch, print: true, print_h: 680}

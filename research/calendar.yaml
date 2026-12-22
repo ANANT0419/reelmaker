@@ -34,9 +34,9 @@ entries:
      wiki: Thiruvathirai, peak_last_year: 5291, question: "Why is there a Nataraja statue at CERN?", angle: "Nataraja at Chidambaram and the CERN statue", status: idea, date_note: "peak from the Dec 10 study (Arudra Darshan page views)"}
   - {id: christmas-history, name: "Christmas", date: 2026-12-25, post_on: 2026-12-24, kind: festival, region: world,
      wiki: Christmas, peak_last_year: 94674, angle: "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     status: deferred, date_note: "owner: plan it but do not build yet (Dec 11)"}
+     status: done, date_note: "owner: plan it but do not build yet (Dec 11)"}
   - {id: new-year, name: "New Year's Day", date: 2027-01-01, post_on: 2026-12-31, kind: festival, region: world,
-     wiki: New_Year's_Day, peak_last_year: 225008, angle: "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)", status: stored}
+     wiki: New_Year's_Day, peak_last_year: 225008, angle: "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)", status: done}
   - {id: quadrantids, name: "Quadrantid meteor shower peak", date: 2027-01-03, post_on: 2027-01-03, kind: astronomy, region: world,
      wiki: Quadrantids, peak_last_year: 1453, angle: "named after a constellation that no longer exists (Quadrans Muralis)", status: idea}
   - {id: perihelion, name: "Earth at perihelion (closest to the Sun)", date: 2027-01-03, post_on: 2027-01-03, kind: astronomy, region: world,

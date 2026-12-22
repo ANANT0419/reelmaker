@@ -156,6 +156,93 @@ channel (paper-cut, unless the owner picks shadow puppet). It enters and leaves 
 lost moments (a temple carved top-down, a storm in 1876, a river changing course), mechanisms (a hanging pillar,
 a musical pillar's resonance) — when no diagram or photo already does the job.
 
+## Map reels (`format: map`; owner said yes to the sample and to merging, Dec 20)
+
+One continuous camera over real relief, no cuts: the sea drains (or rises) on a live counter while the camera flies
+between places, tilts into true 3D, and our overlays name what appears. Built by `reelmaker/drain.py`;
+`python -m reelmaker.produce EPISODE.yaml` routes `format: map` episodes there instead of HyperFrames (narration,
+music and captions are unchanged). CPU, about 35 min for 40 s at 60 fps on 4 cores. Render map reels locally or
+on the GitHub runner, not the Mac queue.
+
+Data (public domain, fetched and cached in `work/data/` on first build): NOAA ETOPO1 relief for the whole box,
+NASA Blue Marble imagery for land (GIBS), and inside each close-up box NOAA ETOPO 2022 15" relief and 360 px/deg
+imagery (a coastline mask is taken from that imagery). If a close-up server is down, the build falls back to the base data.
+
+```yaml
+format: map
+map:
+  box: [-28, 40, 42, 118]            # south, north, west, east: everything the camera will see
+  closeups: {palk: [8.0, 11.2, 78.2, 81.2]}   # sharper data where the camera goes close (a few degrees)
+  counter: "SEA LEVEL {v} M"         # {v} = the live level, signed
+  shots:                             # one entry per narrated shot id
+    palk: {view: [9.4, 79.6, 360, 38, 14], level: -35, at: DRY,
+           labels: [[RAMESWARAM, 9.29, 79.31, u], [SRI LANKA, 8.6, 80.3]],
+           lines: [[[[9.19, 79.42], [9.1, 79.88]], WALK, DRY]],
+           head: ["35 M DOWN", "WALK TO SRI LANKA"], head_at: WALK, walkers: DRY}
+```
+
+- `view`: [lat, lon, width of view in km, tilt in degrees (0 = straight down), relief]. relief is the vertical
+  exaggeration of the 3D terrain (0 = flat; 10-20 for tilted close-ups; above ~20 the sea floor looks spiky).
+- `level`: the sea level (m) this shot reaches, on the word `at` (negative drains, positive floods).
+- `labels`: [name, lat, lon, side?]: side `u` = above the point, `r` = to its right.
+- `lines`: [[points], label, word]: drawn on from that word; a 2-point line gets its label under the middle.
+- `head` / `head_at`: the yellow headline and its subline, popping on that word.
+- Icons: `plug: [lat, lon]` (pulled out with a whirlpool, for the hook), `rig: [lat, lon]` (oil rig),
+  `walkers: WORD` (three people walk the first line from that word).
+- Real footage opener: `clip: {url, start, until: WORD, focus_x, credit}` plays from the shot start until the word,
+  cropped to portrait, then dissolves into the map (public-domain footage only, e.g. NASA; credit shown).
+- Drowned landmark: a shot with `drown: {photo, fit: width, base, top, x, height_m, water_m, today, name}` cuts to a
+  real photo (in `photos:`) and raises water from today's line (`base`) to the true height, scaled from the
+  structure's known `height_m` (from `base` to `top`). `submerge: true` when it goes fully under (underwater view).
+  Tagged ILLUSTRATIVE; the depth is an estimate claim. Every build writes `review/<id>/drown-<photo>.jpg`, a grid
+  in photo fractions, to read `base`/`top`/`x` off exactly. Example: episodes/0080-melt-all-ice.yaml.
+- No counter / other counters (journey reels): `counter: null` hides it; a shot `count: 1911` (with `count_at: WORD`)
+  makes the counter show that number instead of the sea level, eased from the previous shot's count
+  (`counter: "YEAR {v}"`, `counter_plain: true` for years without a thousands comma). Shots without `level` keep
+  the sea where it is.
+- Journey: `route: {pts: [[lat, lon], ...], at: WORD, dur: s, icon: plane|ship|walker|dot, arc: km, follow: 0-1,
+  dashed: true, color: "#FFD23F", stops: [[NAME, lat, lon, r|l?], ...], label: "1,300 KM"}` draws the line on from
+  the word with the icon at its head (planes turn with the path), pops each stop as the line reaches it, and
+  `follow` lets the camera track the head. Lines over sea need points over sea (add waypoints round coasts).
+- Checks before a build: `python -m reelmaker.drain EP.yaml --still 3 10 20` writes PNG stills to `out/`.
+  Keep labels clear of the counter and headline (top 420 px) and the caption (y 1400-1600).
+- Facts as always: every number on screen is a claim with a source; the depths come from the data itself (cite NOAA).
+
+## Handover for the next editing chat (Dec 22)
+
+Read this first, then `status/reports/editing.md` (newest first) and `research/editing/refs/` (owner's references).
+
+**Where things stand**
+- Live standard (on main): photo reels with a visual for every sentence (THE RULE above), sentence captions, music
+  pulse, truth stamps, then/now, scenes (scenes.py). Animated legend beats: ON HOLD.
+- Map reels (`format: map`, reelmaker/drain.py, section "Map reels" above): relief + NASA imagery, sea counter,
+  3D tilt, icons, `clip:` NASA footage opener, `drown:` real photo with water at true scale (+ underwater),
+  `route:` journeys, other counters. **0080 Melt all the ice** is mastered and queued (owner: "Its good, post").
+  Renders on the GitHub runner (~1 min per second of video), never the Mac queue.
+- **Owner's new bar (Dec 22): Zack D. Films** ("we need to reach the same level, that should be our minimum"):
+  full 3D, a new moving shot every 2-4 words, characters acting a mini story with a twist, numbers inside the
+  scene, tiny centred captions, bright clean colour. Notes: research/editing/refs/zackd/.
+- Blender study (branch `claude/blender-test`, research/editing/blender/README.md): a 12 s prop-only scene
+  (Roman concrete heals itself) works but is clearly below Zack. Cloud CPU: 7 s/frame at 540x960 (21 h per 45 s
+  reel at 1080p60). Owner chose **the Mac**: Blender 5.3.1 is installed there; `blender-mac-test.yml` renders
+  on pushes to `blender/**` branches via the self-hosted runner (label reelmaker-mac). Mac timing: see the
+  report line of Dec 22.
+- Characters: MakeHuman MPFB2 (CC0) works headless: `character.py` builds a rigged, skinned, dressed human
+  (assets: MPFB extension from extensions.blender.org + makehuman_system_assets_cc0.zip). Rigs accept Mixamo/CMU
+  motion; Mixamo needs the owner's Adobe login on the Mac; CMU's site was down. Without mocap: pose-to-pose
+  keyframes (Zack's shots are ~1 s each).
+
+**Next (owner-approved direction)**: one ~15 s test at Zack's level, rendered on the Mac: "If the sea dropped
+35 m, you could walk to Sri Lanka" (facts in research/editing/maps/9910-drain-india.yaml: Adam's Bridge, Ice Age):
+a man at Rameswaram, the sea drains, he walks onto the seabed, "48 KM" in the scene, Sri Lanka on the horizon,
+twist: 21,000 years ago it really was dry. Build the .blend in the cloud (Blender 5.3.1 Linux, MPFB), keep
+render-time downloads to CC0 data, render on the Mac, finish with finish.py (captions + narration).
+
+**Rules that bite**: no `request_computer_folder`; Claude must not download and run software on the Mac (the
+owner installs tools); candidates are `# test` builds, never over a master; nothing into the live pipeline
+without the owner's yes; don't commit third-party videos; facts sourced (fact/estimate/contested) for every
+number on screen; usage is tight: keep chats short, report in status/reports/editing.md with NEEDS OWNER.
+
 ## Samples to compare
 `render/editing-v2` (test builds: no masters, no previews, nothing on main): **0053 Lepakshi** (with a callout on
 the gap under the pillar) and **0047 Stonehenge** (automatic focus only, no hand-placed marks). Old versions

@@ -1,0 +1,109 @@
+# Episode 0065: Santa Claus began as Saint Nicholas, a 4th-century bishop of Myra (Demre, Turkey); his bones were taken to Bari in 1087; Sinterklaas became Santa Claus in New York (trend special: Christmas, 2/4; brief from trend chat Dec 20)
+# follow-up idea (double-down): how Coca-Cola did NOT invent Santa's red suit (Nast drawings, 1860s-80s)
+id: "0065"
+slug: santa-bishop-myra
+status: ready   # research chat 2026-12-20
+special: true   # trend special (docs/16-trends.md): Christmas
+special_at: "2026-12-24T10:30:00Z"   # 16:00 IST Dec 24 (trend chat)
+upload_title: "Santa Claus Was a Real Bishop From Turkey"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [SANTA, CLAUS, NICHOLAS, BISHOP, TURKEY, MYRA, BARI, GOLD, SINTERKLAAS]
+hashtags: ["#SantaClaus", "#SaintNicholas", "#Christmas", "#Shorts"]
+cover: {text: "Santa was a *real* bishop", image: icon, kicker: "MYRA · TURKEY", color: subject}
+description: |
+  Santa Claus was a real bishop in what is now Turkey. Saint Nicholas was bishop of Myra, near today's Demre in Antalya province, in the 4th century (by tradition c. 270-343). The best-known story about him: he secretly dropped bags of gold through a window at night so three poor sisters could marry (legend).
+  In 1087 merchants from Bari, Italy, removed most of his bones from his tomb in Myra and took them home, where they still lie in the Basilica di San Nicola.
+  Dutch settlers brought "Sinterklaas" to New Amsterdam, today's New York, and by the early 1800s the name had become Santa Claus (Washington Irving, 1809; Clement Clarke Moore's poem, 1823).
+
+  Did you know Santa was real? Part of our Christmas series.
+
+photos_wanted:
+  icon: {q: "Saint Nicholas icon", need: "an old icon or painting of Saint Nicholas as a bishop (real artwork, public domain)"}
+  church: {q: "St. Nicholas Church Demre", need: "the Church of Saint Nicholas at Demre (ancient Myra), Antalya, Turkey"}
+  myra: {q: "Myra Lycia rock tombs", need: "the ancient Lycian rock-cut tombs at Myra, Demre"}
+  gold: {q: "Saint Nicholas dowry three daughters painting", need: "an old painting of Saint Nicholas throwing gold through the window for three sisters (e.g. Gentile da Fabriano or Fra Angelico)"}
+  bari: {q: "Basilica di San Nicola Bari", need: "the Basilica of San Nicola in Bari, Italy, front"}
+  santa: {q: "Thomas Nast Santa Claus", need: "an early American Santa Claus drawing, public domain (Thomas Nast, 1860s-1880s)"}
+
+photos:
+  icon: "File:St. Nicholas icon Gregoriou monastery.jpg"
+  icon2: "File:Saint Nicholas icon, Lebanon (14th Century).jpg"
+  church: "File:St. Nicholas Church, Demre 5406.jpg"
+  church2: "File:St. Nicholas Church, Demre 5421.jpg"
+  myra: "File:The rock tombs of ancient Myra, carved into the cliffs of Demre, Turkey.jpg"
+  gold: "File:Bicci di Lorenzo - Scene from the Legend of St. Nicholas - 2010.41 - Indianapolis Museum of Art.jpg"
+  bari: 'File:"Die Basilika San Nicola ist auch heute noch ein bedeutendes Pilgerziel" 01.jpg'
+  tomb: 'File:"Die Basilika San Nicola ist auch heute noch ein bedeutendes Pilgerziel" 39.jpg'
+  santa: "File:Merry Old Santa Claus by Thomas Nast.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "Saint Nicholas of Myra was an early Christian bishop of Myra in Lycia (modern Demre, Antalya, Turkey); his legendary secret gift-giving gave rise to the folklore of Santa Claus through Sinterklaas.", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas", "https://en.wikipedia.org/wiki/Santa_Claus"]}
+  - {id: c2, status: estimate, text: "Traditional dates c. 270 - 6 December 343 (4th century).", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas"]}
+  - {id: c3, status: tradition, text: "Legend: he dropped a sack of gold coins through the window of a poor man's house on three nights so each of his three daughters could have a dowry.", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas"]}
+  - {id: c4, status: fact, text: "In 1087 merchants from Bari removed the major bones of Nicholas from his sarcophagus in Myra without authorisation and brought them to Bari, where they remain (Basilica di San Nicola).", sources: ["https://en.wikipedia.org/wiki/Saint_Nicholas", "https://en.wikipedia.org/wiki/Basilica_of_Saint_Nicholas,_Bari"]}
+  - {id: c5, status: fact, text: "Dutch settlers brought Sinterklaas to New Amsterdam (New York); 'Santa Claus' appears in the US press in 1773 and in Washington Irving's History of New York (1809); Clement Clarke Moore's poem (1823) shaped the modern figure.", sources: ["https://en.wikipedia.org/wiki/Santa_Claus"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Saint Nicholas, Santa Claus. The gold story is labelled tradition; his dates are traditional (estimate). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
+
+shots:
+  - id: hook
+    say: "Santa Claus was a real bishop in Turkey."
+    claims: [c1]
+    template: photo
+    image: icon
+    top: {kicker: "THE REAL SANTA", head: "A BISHOP", color: subject}
+    hits: [{at: BISHOP, fx: thud}]
+    visuals:
+      - {image: icon, print: true, print_h: 800}
+  - id: who
+    say: "Saint Nicholas led the church in Myra, today's Demre, in the three hundreds."
+    claims: [c1, c2]
+    template: photo
+    image: church
+    top: {kicker: "MYRA · 300s AD", head: "SAINT NICHOLAS", color: sacred}
+    visuals:
+      - {image: church}
+      - {at: DEMRE, image: myra, top: {kicker: "TODAY", head: "DEMRE, TURKEY", color: sacred}}
+  - id: gold
+    say: "The story goes he dropped gold through a window at night, so three poor sisters could marry."
+    claims: [c3]
+    template: photo
+    image: gold
+    top: {kicker: "THE STORY", head: "SECRET GOLD", color: pivot}
+    visuals:
+      - {image: gold, print: true, print_h: 800}
+  - id: rehook
+    say: "Then in ten eighty-seven, his bones were stolen."
+    claims: [c4]
+    template: photo
+    image: bari
+    top: {kicker: "1087", head: "STOLEN BONES", color: pivot}
+    hits: [{at: STOLEN, fx: boom}]
+    visuals:
+      - {image: church2, tag: "ST NICHOLAS CHURCH, DEMRE"}
+  - id: bari
+    say: "Merchants from Bari took them to Italy, where they still lie."
+    claims: [c4]
+    template: photo
+    image: bari
+    top: {kicker: "BARI · ITALY", head: "STILL THERE", color: emph}
+    visuals:
+      - {image: bari}
+      - {at: STILL, image: tomb, tag: "HIS TOMB, BARI"}
+  - id: ny
+    say: "Dutch settlers carried Sinterklaas to New York, and the name became Santa Claus."
+    claims: [c5]
+    template: photo
+    image: santa
+    top: {kicker: "FROM SINTERKLAAS", head: "TO SANTA", color: subject}   # one line, clear of the picture
+    visuals:
+      - {image: santa, print: true, print_h: 800}
+  - id: question
+    say: "Did you know Santa was real? Tell me below."
+    claims: [c1]
+    template: end_question
+    image: icon
+    top: {kicker: "MERRY CHRISTMAS", head: "DID YOU KNOW?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: icon2, print: true, print_h: 800}

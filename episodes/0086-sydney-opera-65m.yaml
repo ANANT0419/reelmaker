@@ -1,0 +1,46 @@
+# Episode 0086: Sydney at +65 m (all ice melted): the sea stops 2 m short of the Opera House's 67 m roof; half of Sydney's land under; the bridge arch (134 m) stays above (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
+id: "0086"
+slug: sydney-opera-65m
+status: ready   # research chat 2026-12-22
+special: true
+special_at: "2026-12-31T16:00:00Z"   # 21:30 IST Dec 31 (extra New Year special)
+voice: am_michael
+speed: 1.12
+hashtags: ["#NewYear", "#Sydney", "#SeaLevel", "#Shorts"]
+cover: {text: "The sea at the Opera House *roof*", image: "opera", kicker: "IF ALL THE ICE MELTED", color: "subject"}
+subject_words: ["SYDNEY", "OPERA", "HARBOUR", "BRIDGE", "BONDI", "PARRAMATTA"]
+upload_title: "If All the Ice Melted, the Sea Would Reach the Sydney Opera House Roof"
+description: "The Sydney Opera House's highest roof is 67 m above sea level. Melt all the ice on Earth and the sea rises about 65 m: two metres to spare. Drawn from NOAA elevation data."
+photos:
+  opera: "File:Sydney opera house side view.jpg"
+photos_wanted:
+  opera: {q: "Sydney Opera House from the water", need: "the Sydney Opera House seen from the harbour, whole, with the waterline, daylight"}
+format: map
+map:
+  box: [-39, -29, 146, 156]
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [-33.85, 151.15, 90, 30, 6], level: 0, at: null, head: ["67 M", "THE OPERA HOUSE ROOF"], head_at: "SIXTY", labels: [["OPERA HOUSE", -33.8568, 151.2153, "u"], ["HARBOUR BRIDGE", -33.8523, 151.2108, "u"]]}
+    nye: {view: [-33.85, 151.1, 150, 0], level: 0, at: null, head: ["NEW YEAR'S EVE", "ONE OF THE FIRST"], head_at: "FIRST"}
+    melt: {view: [-33.9, 151.0, 120, 35, 8], level: 65, at: "SIXTY", head: ["+65 M", "ALL THE ICE MELTED"], head_at: "MELT"}
+    city: {view: [-33.86, 151.1, 80, 40, 8], level: 65, at: null, head: ["SYDNEY", "HALF UNDER"], head_at: "HALF", labels: [["BONDI", -33.8915, 151.2767, "u"], ["PARRAMATTA", -33.815, 151.0011, "u"], ["OPERA HOUSE", -33.8568, 151.2153, "u"]]}
+    drown: {view: [-33.855, 151.2, 40, 35, 6], level: 65, at: null, drown: {photo: "opera", fit: "width", zoom: 1.6, focus_x: 0.5, base_y: 1250, base: 0.615, top: 0.18, x: 0.5, height_m: 67, water_m: 65, today: "SEA TODAY", name: "SYDNEY OPERA HOUSE"}}
+    bridge: {view: [-33.855, 151.2, 40, 35, 6], level: 65, at: null, head: ["134 M", "THE BRIDGE STAYS ABOVE"], head_at: "ARCH", labels: [["HARBOUR BRIDGE", -33.8523, 151.2108, "u"]]}
+    question: {view: [-33.85, 151.1, 150, 0], level: 65, at: null, head: ["FIREWORKS", "STILL ON?"], head_at: "FIREWORKS"}
+claims:
+  - {id: "c1", status: "fact", text: "The Sydney Opera House's highest roof point is 67 m above sea level.", sources: ["https://en.wikipedia.org/wiki/Sydney_Opera_House"]}
+  - {id: "c5", status: "fact", text: "Sydney (UTC+11 in summer) is one of the first major cities to reach midnight on New Year's Eve.", sources: ["https://en.wikipedia.org/wiki/New_Year%27s_Eve", "https://en.wikipedia.org/wiki/Sydney_New_Year%27s_Eve"]}
+  - {id: "c2", status: "fact", text: "Melting all of Earth's land ice would raise sea level by about 65-70 m (Antarctica ~58 m, Greenland ~7.4 m).", sources: ["https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"]}
+  - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data about 55% of the land in the Sydney box (33.6-34.1 S, 150.9-151.4 E), including the CBD, Bondi and Parramatta, lies below +65 m and connected to the sea.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "c4", status: "estimate", text: "With the sea 65 m higher, only the top ~2 m of the Opera House's 67 m roof would stay above water.", sources: ["https://en.wikipedia.org/wiki/Sydney_Opera_House"]}
+  - {id: "c6", status: "fact", text: "The Sydney Harbour Bridge measures 134 m from the top of its arch to water level.", sources: ["https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"]}
+  - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
+shots:
+  - {id: "hook", say: "The Sydney Opera House roof tops out at sixty-seven metres.", claims: ["c1", "cd"]}
+  - {id: "nye", say: "And Sydney is one of the first big cities to ring in the New Year.", claims: ["c5"]}
+  - {id: "melt", say: "Now melt all the ice on Earth. The sea rises sixty-five metres.", claims: ["c2"]}
+  - {id: "city", say: "Half of Sydney's land goes under, from Bondi to Parramatta.", claims: ["c3"]}
+  - {id: "drown", say: "At the Opera House, the sea stops just two metres below the top.", claims: ["c4"]}
+  - {id: "bridge", say: "Only the Harbour Bridge's arch, one hundred and thirty-four metres up, stands clear.", claims: ["c6"]}
+  - {id: "question", say: "Would the fireworks still go on?", claims: ["c5"]}

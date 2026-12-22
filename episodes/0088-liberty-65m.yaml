@@ -1,0 +1,45 @@
+# Episode 0088: New York at +65 m (all ice melted): Times Square ~50 m under; the sea swallows Liberty's pedestal; her head and torch stay above (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
+id: "0088"
+slug: liberty-65m
+status: ready   # research chat 2026-12-22
+special: true
+special_at: "2026-12-30T16:00:00Z"   # 21:30 IST Dec 30 (extra New Year special)
+voice: am_michael
+speed: 1.12
+hashtags: ["#NewYear", "#NewYork", "#SeaLevel", "#Shorts"]
+cover: {text: "Times Square *50 m under*", image: "liberty", kicker: "IF ALL THE ICE MELTED", color: "subject"}
+subject_words: ["LIBERTY", "TIMES", "SQUARE", "MANHATTAN", "TORCH", "BALL"]
+upload_title: "If All the Ice Melted, Times Square Would Be 50 Metres Under"
+description: "Times Square drops the New Year ball across the harbour from the Statue of Liberty, which stands 93 m from ground to torch. Melt all the ice on Earth and the sea rises about 65 m. Drawn from NOAA elevation data."
+photos:
+  liberty: "File:Statue of Liberty, NY.jpg"
+photos_wanted:
+  liberty: {q: "Statue of Liberty from the water", need: "the Statue of Liberty and its pedestal seen from the water, whole, with the waterline"}
+format: map
+map:
+  box: [36, 45.5, -80, -68]
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [40.7, -74.0, 100, 30, 6], level: 0, at: null, head: ["93 M", "GROUND TO TORCH"], head_at: "NINETY", labels: [["STATUE OF LIBERTY", 40.6892, -74.0445, "u"]]}
+    ball: {view: [40.73, -74.0, 50, 30, 6], level: 0, at: null, head: ["TIMES SQUARE", "THE BALL DROP"], head_at: "BALL", labels: [["TIMES SQUARE", 40.758, -73.9855, "u"], ["LIBERTY", 40.6892, -74.0445, "u"]]}
+    twenty: {view: [40.75, -73.98, 50, 40, 6], level: 20, at: "TWENTY", head: ["+20 M", "TIMES SQUARE UNDER"], head_at: "UNDER", labels: [["TIMES SQUARE", 40.758, -73.9855, "u"]]}
+    melt: {view: [40.7, -73.9, 150, 35, 6], level: 65, at: "SIXTY", head: ["+65 M", "ALL THE ICE MELTED"], head_at: "MELT"}
+    manhattan: {view: [40.75, -73.98, 50, 40, 6], level: 65, at: null, head: ["TIMES SQUARE", "~50 M UNDER"], head_at: "FIFTY", labels: [["TIMES SQUARE", 40.758, -73.9855, "u"]]}
+    drown: {view: [40.75, -73.98, 50, 40, 6], level: 65, at: null, drown: {photo: "liberty", fit: "width", zoom: 1.6, focus_x: 0.5, base_y: 1300, base: 0.915, top: 0.09, x: 0.5, height_m: 95, water_m: 65, today: "SEA TODAY", name: "STATUE OF LIBERTY"}}
+    question: {view: [40.7, -73.9, 180, 0], level: 65, at: null, head: ["WHERE WOULD", "THE BALL DROP?"], head_at: "WHERE"}
+claims:
+  - {id: "c1", status: "fact", text: "The Statue of Liberty is 305 ft 1 in (93 m) from ground to torch; the copper statue itself is 151 ft (46 m).", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty"]}
+  - {id: "c5", status: "fact", text: "Times Square in Manhattan hosts the New Year's Eve ball drop.", sources: ["https://en.wikipedia.org/wiki/Times_Square_Ball"]}
+  - {id: "c2", status: "fact", text: "Melting all of Earth's land ice would raise sea level by about 65-70 m (Antarctica ~58 m, Greenland ~7.4 m).", sources: ["https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"]}
+  - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data Times Square is ~17 m above sea level, so a 20 m rise floods it and a 65 m sea would put it ~48 m under; about 90% of Manhattan's land lies below +65 m.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "c4", status: "estimate", text: "Liberty Island is a few metres above the water; with the sea 65 m higher the pedestal (47 m with foundation) would be under and the water would reach about a third of the way up the 46 m statue.", sources: ["https://en.wikipedia.org/wiki/Statue_of_Liberty", "https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
+shots:
+  - {id: "hook", say: "Lady Liberty stands ninety-three metres, ground to torch.", claims: ["c1", "cd"]}
+  - {id: "ball", say: "Across the harbour, Times Square drops the New Year ball.", claims: ["c5"]}
+  - {id: "twenty", say: "Raise the sea twenty metres, and Times Square is already under water.", claims: ["c3"]}
+  - {id: "melt", say: "Now melt all the ice on Earth. The sea rises sixty-five metres.", claims: ["c2"]}
+  - {id: "manhattan", say: "Almost all of Manhattan goes under. Times Square, by nearly fifty metres.", claims: ["c3"]}
+  - {id: "drown", say: "The sea would swallow Liberty's pedestal and climb her robes.", claims: ["c4"]}
+  - {id: "question", say: "So where would New York drop the ball?", claims: ["c5"]}

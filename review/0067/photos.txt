@@ -1,0 +1,6 @@
+aisle: File:Aisle in the Church of the Nativity.jpg
+door: File:Bethlehem-04-Church of the Nativity.jpg
+facade: File:Church of the Nativity in Bethlehem.jpg
+grotto: File:Bethlehem BW 2010-09-21 14-27-28.JPG
+magi: File:Magi (1).jpg
+nave: File:Nave in the Church of the Nativity.jpg

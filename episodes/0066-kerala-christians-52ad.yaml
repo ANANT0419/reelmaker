@@ -1,0 +1,96 @@
+# Episode 0066: Kerala's Saint Thomas Christians trace their faith to 52 AD (tradition); the hard evidence: the Kollam (Tarisappalli) copper plates of 849, signed in Arabic, Persian and Hebrew scripts (trend special: Christmas, 3/4; brief from trend chat Dec 20)
+# follow-up idea (double-down): the Paradesi Synagogue, Kochi, and its 18th-century Chinese floor tiles
+id: "0066"
+slug: kerala-christians-52ad
+status: ready   # research chat 2026-12-20
+special: true   # trend special (docs/16-trends.md): Christmas
+special_at: "2026-12-25T05:00:00Z"   # 10:30 IST Dec 25 (trend chat)
+upload_title: "India's Oldest Christians Date Their Faith to 52 AD"   # statement (tradition, said as their belief)
+voice: am_michael
+speed: 1.16
+subject_words: [KERALA, CHRISTIANS, THOMAS, MUZIRIS, KODUNGALLUR, COPPER, PLATES, ARABIC, PERSIAN, HEBREW]
+hashtags: ["#Kerala", "#Christmas", "#StThomas", "#Shorts"]
+cover: {text: "Christians in India since *52 AD*?", image: plates, kicker: "KERALA · INDIA", color: subject}
+description: |
+  India's oldest Christians, the Saint Thomas Christians of Kerala, date their faith to 52 AD. By tradition, the apostle Thomas landed that year at Muziris, an ancient port near today's Kodungallur, and founded seven churches along the coast (tradition; the oldest text linking Thomas to India, the Acts of Thomas, dates from the early 3rd century).
+  The firmest early evidence is written on copper. In 849 AD, the chief of Kollam granted rights to a Christian church there (the Tarisappalli) and its merchant founder, on copper plates now known as the Kollam Syrian copper plates. Their witnesses signed in Arabic (Kufic), Middle Persian (Pahlavi) and Judeo-Persian (in Hebrew script).
+
+  Did you know Christianity reached India this early? Part of our Christmas series.
+
+photos_wanted:
+  plates: {q: "Quilon Syrian copper plates", need: "the Kollam (Quilon) Syrian copper plates of 849 AD (the plates themselves, close)"}
+  church: {q: "Kodungallur Mar Thoma Church", need: "the Mar Thoma church at Kodungallur (Azhikode), Kerala, where tradition says Thomas landed"}
+  palayur: {q: "Palayur Church", need: "the Palayur church, Thrissur, Kerala (one of the seven churches of the tradition)"}
+  thomas: {q: "Saint Thomas apostle painting", need: "an old painting of Thomas the Apostle (public domain)"}
+  witness: {q: "Tharisapalli plates signatures Kufic Pahlavi Hebrew", need: "the copper plate page with the witness signatures in Arabic, Pahlavi and Hebrew scripts"}
+
+photos:
+  plates: "File:Quilon Syrian copper plates (849 CE) plates 1 and 4.jpg"
+  replica: "File:Quilon Syrian copper plates replica, Kerala Jews Historical Museum at Paravur Jewish Synagogue, Kodungallur.jpg"
+  witness: "File:Quilon Syrian copper plates (849 AD) PLATE 6.jpg"   # W. Morley's 1843 drawing of the witness plate
+  church: "File:Mar Thoma Church, Kodungalloor.jpg"
+  churchin: "File:Mar Thoma Syro-Malabar Church at Azhikode in Kodungallur 15.jpg"
+  thomas: "File:Saint Thomas MET DP168803.jpg"
+  palayur: "File:Palayoor St. Thomas Syro-Malabar Church.jpg"
+
+claims:
+  - {id: c1, status: tradition, text: "According to tradition, Thomas the Apostle came to Muziris on the Kerala coast (present-day Pattanam, near Kodungallur) in 52 AD and founded seven churches.", sources: ["https://en.wikipedia.org/wiki/Saint_Thomas_Christians", "https://en.wikipedia.org/wiki/Muziris"]}
+  - {id: c2, status: fact, text: "The earliest known source connecting Thomas to India is the Acts of Thomas, likely written in the early 3rd century.", sources: ["https://en.wikipedia.org/wiki/Saint_Thomas_Christians", "https://en.wikipedia.org/wiki/Acts_of_Thomas"]}
+  - {id: c3, status: fact, text: "The Kollam (Quilon) Syrian copper plates, c. 849 CE: a grant by Ayyan Adikal, chief of Kollam, conferring privileges on the Syrian Christian merchant Maruvan Sapir Iso and the Tarisappalli church; dated to the fifth regnal year of Sthanu Ravi (849/850).", sources: ["https://en.wikipedia.org/wiki/Quilon_Syrian_copper_plates"]}
+  - {id: c4, status: fact, text: "The fifth plate carries witness signatures in Arabic (Kufic script), Middle Persian (Pahlavi script) and Judeo-Persian (Hebrew script).", sources: ["https://en.wikipedia.org/wiki/Quilon_Syrian_copper_plates"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Saint Thomas Christians, Quilon Syrian copper plates. 52 AD and the seven churches are said as tradition ('they date', 'tradition says'). Not said: Thomas's death at Mylapore (another tradition, not needed). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: photos match each line, no label over a face or the subject, stamps in free space.
+
+shots:
+  - id: hook
+    say: "India's oldest Christians date their faith to fifty-two AD."
+    claims: [c1]
+    template: photo
+    image: church
+    top: {kicker: "KERALA · INDIA", head: "SINCE 52 AD?", color: subject}
+    hits: [{at: FAITH, fx: thud}]
+    visuals:
+      - {image: church}
+  - id: tradition
+    say: "Tradition says the apostle Thomas landed at Muziris, an old port in Kerala, and founded seven churches."
+    claims: [c1]
+    template: photo
+    image: thomas
+    top: {kicker: "THE TRADITION", head: "SAINT THOMAS", color: sacred}
+    visuals:
+      - {image: thomas, print: true, print_h: 800}
+      - {at: MUZIRIS, image: churchin, top: {kicker: "MUZIRIS · KODUNGALLUR", head: "AN OLD PORT", color: sacred}}
+      - {at: SEVEN, image: palayur, tag: "PALAYUR CHURCH", top: {kicker: "TRADITION", head: "7 CHURCHES", color: sacred}}
+  - id: rehook
+    say: "But the hardest proof is written on copper."
+    claims: [c3]
+    template: photo
+    image: plates
+    top: {kicker: "THE PROOF", head: "ON COPPER", color: pivot}
+    hits: [{at: COPPER, fx: boom}]
+    visuals:
+      - {image: replica, tag: "A REPLICA, KODUNGALLUR"}
+  - id: plates
+    say: "In eight forty-nine, a local chief gave rights to a church at Kollam, on copper plates."
+    claims: [c3]
+    template: photo
+    image: plates
+    top: {kicker: "KOLLAM · 849 AD", head: "COPPER PLATES", color: emph}
+    visuals:
+      - {image: plates, print: true, print_h: 800}
+  - id: witness
+    say: "The witnesses signed in Arabic, Persian and Hebrew scripts."
+    claims: [c4]
+    template: photo
+    image: witness
+    top: {kicker: "SIGNED IN", head: "3 SCRIPTS", color: subject}
+    visuals:
+      - {image: witness, print: true, print_h: 800, tag: "THE WITNESS PLATE (DRAWING, 1843)", top: {kicker: "ARABIC · PERSIAN", head: "HEBREW", color: subject}}
+  - id: question
+    say: "Did you know Christianity reached India this early? Tell me below."
+    claims: [c1]
+    template: end_question
+    image: church
+    top: {kicker: "MERRY CHRISTMAS", head: "DID YOU KNOW?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: palayur}

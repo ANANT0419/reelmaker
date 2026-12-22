@@ -1,0 +1,6 @@
+bust: File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg
+coin: File:Cleopatra VII tetradrachm Ascalon mint.jpg
+colosseum: File:Colosseo 2020.jpg
+giza: File:Pyramids of the Giza Necropolis.jpg
+moon: File:A Man on the Moon, AS11-40-5903 (cropped).jpg
+pyramid: File:Great Pyramid of Giza - Pyramid of Khufu.jpg

@@ -1,0 +1,98 @@
+# Episode 0078: The Terracotta Army: found 29 March 1974 by farmers digging a well near Xi'an; 8,000+ soldiers (2007 estimate), most still underground (batch 9 (owner's new genres, titles OK'd Dec 20); genre: lost and found)
+# follow-up idea (double-down): Why archaeologists still haven't opened the first emperor's tomb
+id: "0078"
+slug: terracotta-well
+status: ready   # research chat 2026-12-20
+upload_title: "Farmers Digging a Well Found an Army of Clay Soldiers"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [TERRACOTTA, ARMY, WELL, FARMERS, XIAN, SOLDIERS, EMPEROR, 1974]
+hashtags: ["#TerracottaArmy", "#China", "#Archaeology", "#Shorts"]
+cover: {text: "They dug a well. Found an *army*", image: pit, kicker: "XI'AN · 1974", color: subject}
+description: |
+  Farmers digging a well found a buried army. On 29 March 1974, Yang Zhifa, his brothers and a neighbour were digging a well in Lintong, outside Xi'an in China, when they hit pieces of terracotta. Yang Zhifa later worked at the museum for years, signing books for visitors. They had found the Terracotta Army, buried with Qin Shi Huang, the first emperor of China, in 210-209 BC to guard him in the afterlife.
+  Estimates from 2007: the three pits hold more than 8,000 soldiers, 130 chariots with 520 horses and 150 cavalry horses, and most of them are still in the ground.
+
+  Would you dig them all up?
+
+photos_wanted:
+  pit: {q: "Terracotta Army Pit 1", need: "the rows of terracotta soldiers in Pit 1, Xi'an, wide, sharp"}
+  face: {q: "Terracotta warrior face close up", need: "one terracotta warrior's face close up (a statue, not a person)"}
+  dig: {q: "Terracotta Army excavation", need: "an excavation in progress in the Terracotta Army pits (broken figures in the earth)"}
+  horses: {q: "Terracotta Army chariot horses", need: "terracotta chariot horses in the pits"}
+
+photos:
+  pit: "File:51714-Terracota-Army.jpg"
+  dig: "File:2015-09-22-081415 - Terrakotta-Armee, Grosse Halle.jpg"
+  face: "File:I was impressed with the life-like expression (35300697030).jpg"
+  horses: "File:51900-Terracota-Army.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "The Terracotta Army was discovered on 29 March 1974 by a group of farmers (Yang Zhifa, his five brothers and neighbour Wang Puzhi) digging a well in Lintong County, outside Xi'an.", sources: ["https://en.wikipedia.org/wiki/Terracotta_Army", "https://en.wikipedia.org/wiki/Yang_Zhifa"]}
+  - {id: c2, status: fact, text: "It depicts the armies of Qin Shi Huang, the first emperor of China, and was buried with him in 210-209 BC to protect him in his afterlife.", sources: ["https://en.wikipedia.org/wiki/Terracotta_Army"]}
+  - {id: c3, status: estimate, text: "Estimates from 2007: the three pits hold more than 8,000 soldiers, 130 chariots with 520 horses and 150 cavalry horses, the majority still in situ.", sources: ["https://en.wikipedia.org/wiki/Terracotta_Army"]}
+  - {id: c4, status: fact, text: "They were digging the well during a drought to water their crops; Yang Zhifa was later hired by the museum and for many years signed books in its souvenir shop.", sources: ["https://en.wikipedia.org/wiki/Yang_Zhifa"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Terracotta Army. 'Hit pieces of terracotta' is in the description only (from news coverage cited on Wikipedia); the script says 'found'. Yang Zhifa is not shown (no labels over faces; no free photo). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
+
+shots:
+  - id: hook
+    say: "Farmers digging a well found a buried army."
+    claims: [c1]
+    template: photo
+    image: pit
+    top: {kicker: "CHINA · 1974", head: "A BURIED ARMY", color: subject}
+    hits: [{at: ARMY, fx: thud}]
+    visuals:
+      - {image: pit}
+  - id: when
+    say: "It was March nineteen seventy-four, near Xi'an in China."
+    claims: [c1]
+    template: photo
+    image: dig
+    top: {kicker: "MARCH 29, 1974", head: "XI'AN, CHINA", color: sacred}
+    visuals:
+      - {image: dig}
+  - id: who
+    say: "They'd found the army of China's first emperor, buried around two hundred ten BC."
+    claims: [c2]
+    template: photo
+    image: face
+    top: {kicker: "QIN SHI HUANG", head: "210 BC", color: emph}
+    visuals:
+      - {image: face, print: true, print_h: 680}
+  - id: count
+    say: "The pits hold more than eight thousand soldiers, plus horses and chariots."
+    claims: [c3]
+    template: photo
+    image: pit
+    top: {kicker: "IN 3 PITS", head: "8,000+ SOLDIERS", color: subject}
+    visuals:
+      - {image: pit}
+      - {at: HORSES, image: horses, top: {kicker: "PLUS", head: "HORSES + CHARIOTS", color: subject}}
+  - id: rehook
+    say: "And most of them are still underground."
+    claims: [c3]
+    template: photo
+    image: dig
+    top: {kicker: "AND MOST", head: "STILL BURIED", color: pivot}
+    hits: [{at: UNDERGROUND, fx: boom}]
+    visuals:
+      - {image: dig}
+  - id: farmer
+    say: "One of the farmers, Yang Zhifa, later spent years signing books at the museum."
+    claims: [c4]
+    template: photo
+    image: pit
+    top: {kicker: "THE FARMER", head: "YANG ZHIFA", color: emph}
+    visuals:
+      - {image: horses}
+  - id: question
+    say: "Would you dig them all up? Tell me below."
+    claims: [c3]
+    template: end_question
+    image: pit
+    top: {kicker: "STILL BURIED", head: "DIG IT UP?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
+    visuals:
+      - {image: face, print: true, print_h: 680}

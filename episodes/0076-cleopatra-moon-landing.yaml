@@ -1,0 +1,101 @@
+# Episode 0076: Cleopatra (d. 30 BC) lived ~2,500 years after the Great Pyramid (c. 2600 BC) and ~2,000 years before Apollo 11 (1969) (batch 9 (owner's new genres, titles OK'd Dec 20); genre: time-scale)
+# follow-up idea (double-down): Oxford University is older than the Aztec Empire
+id: "0076"
+slug: cleopatra-moon-landing
+status: ready   # research chat 2026-12-20
+upload_title: "Cleopatra Lived Closer to the Moon Landing Than to the Pyramids"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [CLEOPATRA, PYRAMID, MOON, LANDING, 2600, 1969, YEARS]
+hashtags: ["#Cleopatra", "#Pyramids", "#History", "#Shorts"]
+cover: {text: "Closer to the *Moon landing*", image: bust, kicker: "TIME SCALE", color: subject}
+description: |
+  Cleopatra lived closer to us than to the pyramids. The Great Pyramid of Giza was built around 2600 BC (most estimates: 2700-2500 BC). Cleopatra, the last active ruler of Ptolemaic Egypt, died in 30 BC, about 2,500 years later. The Moon landing came in 1969, about 2,000 years after her. To Cleopatra, the pyramids were older than the Colosseum (finished AD 80) is to us.
+
+  What other time fact breaks your brain?
+
+photos_wanted:
+  bust: {q: "Cleopatra bust Altes Museum Berlin", need: "the Berlin bust of Cleopatra VII (Altes Museum), close, public-domain or CC photo"}
+  pyramid: {q: "Great Pyramid of Giza", need: "the Great Pyramid of Giza, whole, clear sky"}
+  moon: {q: "Apollo 11 Aldrin visor", need: "NASA's Apollo 11 photo of Buzz Aldrin on the Moon (public domain)"}
+  coin: {q: "Cleopatra coin", need: "an ancient coin with Cleopatra's portrait"}
+  colosseum: {q: "Colosseum Rome", need: "the Colosseum in Rome, whole, daylight"}
+  giza: {q: "Giza pyramid complex aerial", need: "the Giza pyramids together, wide"}
+
+photos:
+  bust: "File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+  coin: "File:Cleopatra VII tetradrachm Ascalon mint.jpg"
+  moon: "File:A Man on the Moon, AS11-40-5903 (cropped).jpg"
+  pyramid: "File:Great Pyramid of Giza - Pyramid of Khufu.jpg"
+  colosseum: "File:Colosseo 2020.jpg"
+  giza: "File:Pyramids of the Giza Necropolis.jpg"
+
+claims:
+  - {id: c1, status: estimate, text: "The Great Pyramid was constructed around 2600 BC; most recent estimates date it between 2700 and 2500 BC.", sources: ["https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"]}
+  - {id: c2, status: fact, text: "Cleopatra VII died on 10 or 12 August 30 BC.", sources: ["https://en.wikipedia.org/wiki/Cleopatra"]}
+  - {id: c3, status: fact, text: "Apollo 11 landed on the Moon on 20 July 1969.", sources: ["https://en.wikipedia.org/wiki/Apollo_11"]}
+  - {id: c4, status: fact, text: "Arithmetic: pyramid to Cleopatra ≈ 2,470-2,670 years (whichever estimate); Cleopatra to Apollo 11 = 1,998 years. The comparison holds across the whole range of pyramid dates.", sources: ["https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza", "https://en.wikipedia.org/wiki/Cleopatra"]}
+  - {id: c5, status: fact, text: "The Colosseum was completed in AD 80 (~1,946 years ago); the Great Pyramid was ~2,470-2,670 years old when Cleopatra died, so older to her than the Colosseum is to us.", sources: ["https://en.wikipedia.org/wiki/Colosseum", "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Great Pyramid of Giza, Cleopatra. The pyramid date is an estimate (stamp). Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
+
+shots:
+  - id: hook
+    say: "Cleopatra lived closer to us than to the pyramids."
+    claims: [c4]
+    template: photo
+    image: bust
+    top: {kicker: "TIME SCALE", head: "CLOSER TO US", color: subject}
+    hits: [{at: PYRAMIDS, fx: thud}]
+    visuals:
+      - {image: bust, print: true, print_h: 680}
+  - id: pyramid
+    say: "The Great Pyramid went up around twenty-six hundred BC."
+    claims: [c1]
+    template: photo
+    image: pyramid
+    top: {kicker: "GREAT PYRAMID", head: "c. 2600 BC", color: sacred}
+    visuals:
+      - {image: pyramid}
+  - id: cleo
+    say: "Cleopatra died in thirty BC, about twenty-five hundred years later."
+    claims: [c2, c4]
+    template: photo
+    image: coin
+    top: {kicker: "CLEOPATRA DIES", head: "30 BC", color: emph}
+    visuals:
+      - {image: coin, print: true, print_h: 680}
+  - id: moon
+    say: "The Moon landing came about two thousand years after her."
+    claims: [c3, c4]
+    template: photo
+    image: moon
+    top: {kicker: "APOLLO 11 · 1969", head: "2,000 YEARS LATER", color: subject}
+    hits: [{at: MOON, fx: boom}]
+    visuals:
+      - {image: moon, print: true, print_h: 680}
+  - id: math
+    say: "Twenty-five hundred years one way. Two thousand the other."
+    claims: [c4]
+    template: photo
+    image: bust
+    top: {kicker: "DO THE MATH", head: "2,500 vs 2,000", color: emph}
+    visuals:
+      - {split: [pyramid, moon], labels: ["PYRAMID → HER: ~2,500 YRS", "HER → MOON: ~2,000 YRS"]}
+  - id: rehook
+    say: "To Cleopatra, the pyramids were older than the Colosseum is to us."
+    claims: [c4, c5]
+    template: photo
+    image: giza
+    top: {kicker: "TO HER", head: "OLDER THAN THE COLOSSEUM", color: pivot}
+    visuals:
+      - {image: giza}
+      - {at: COLOSSEUM, image: colosseum, top: {kicker: "COLOSSEUM · AD 80", head: "YOUNGER", color: pivot}}
+  - id: question
+    say: "What other time fact breaks your brain? Tell me below."
+    claims: [c4]
+    template: end_question
+    image: bust
+    top: {kicker: "TIME IS WEIRD", head: "YOUR FACT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: bust, print: true, print_h: 680}

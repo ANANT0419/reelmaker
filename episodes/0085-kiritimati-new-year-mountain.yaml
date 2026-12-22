@@ -1,0 +1,45 @@
+# Episode 0085: Kiritimati (Christmas Island, Kiribati), one of the first inhabited places to see New Year, is the low top of a >3 km undersea mountain (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
+id: "0085"
+slug: kiritimati-new-year-mountain
+status: ready   # research chat 2026-12-22
+special: true
+special_at: "2026-12-31T00:30:00Z"   # 06:00 IST Dec 31 (extra New Year special)
+voice: am_michael
+speed: 1.12
+hashtags: ["#NewYear", "#Kiribati", "#Ocean", "#Shorts"]
+cover: {text: "New Year starts on a *mountain*", image: "atoll", kicker: "DRAIN THE PACIFIC", color: "subject"}
+subject_words: ["KIRITIMATI", "KIRIBATI", "PACIFIC", "MIDNIGHT", "COOK", "MOUNTAIN"]
+upload_title: "The First New Year's Midnight Lands on a Hidden Mountain"
+description: "Kiritimati, in Kiribati, is in the world's furthest-forward time zone (UTC+14), one of the first inhabited places to see New Year. Captain Cook named it Christmas Island on Christmas Eve 1777. Its highest point is about 13 m, but drain the Pacific and it tops a mountain more than 3 km tall (NOAA data)."
+photos:
+  atoll: "File:London, Kiritimati.jpg"
+photos_wanted:
+  atoll: {q: "Kiritimati atoll from the air", need: "Kiritimati atoll from the air (cover photo)"}
+format: map
+map:
+  box: [-3, 7, -162, -152]
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [1.87, -157.4, 90, 0], level: 0, at: null, head: ["KIRITIMATI", "FIRST TO MIDNIGHT"], head_at: "FIRST"}
+    where: {view: [1.87, -157.4, 800, 0], level: 0, at: null, head: ["KIRIBATI", "MID-PACIFIC"], head_at: "KIRIBATI", labels: [["KIRITIMATI", 1.87, -157.4, "u"], ["PACIFIC OCEAN", 4.5, -155.0]]}
+    name: {view: [1.87, -157.4, 80, 0], level: 0, at: null, head: ["\"CHRISTMAS ISLAND\"", "COOK, DEC 24, 1777"], head_at: "CHRISTMAS"}
+    low: {view: [1.87, -157.4, 80, 0], level: 0, at: null, head: ["~13 M", "ITS HIGHEST POINT"], head_at: "THIRTEEN"}
+    rehook: {view: [1.87, -157.4, 150, 40, 2], level: -1000, at: "DRAIN", head: ["DRAIN THE PACIFIC", "AROUND THE ATOLL"], head_at: "DRAIN"}
+    mountain: {view: [1.87, -157.4, 260, 45, 2], level: -3500, at: "THREE", head: ["A HIDDEN RANGE", "OVER 3 KM TALL"], head_at: "MOUNTAIN"}
+    midnight: {view: [1.87, -157.4, 400, 40, 2], level: -4500, at: null, head: ["HAPPY NEW YEAR", "FROM THE MOUNTAINTOP"], head_at: "MOUNTAINTOP"}
+    question: {view: [1.87, -157.4, 600, 0], level: -4500, at: null, head: ["WHERE WILL YOU BE", "AT MIDNIGHT?"], head_at: "WHERE"}
+claims:
+  - {id: "c1", status: "fact", text: "Kiritimati (Kiribati) is in UTC+14, the world's furthest-forward time zone, and is one of the first inhabited places on Earth to see New Year's Day.", sources: ["https://en.wikipedia.org/wiki/Kiritimati"]}
+  - {id: "c2", status: "fact", text: "Captain James Cook visited the atoll on Christmas Eve (24 December) 1777 and named it Christmas Island; its highest point, Joe's Hill, is about 13 m above sea level.", sources: ["https://en.wikipedia.org/wiki/Kiritimati"]}
+  - {id: "c3", status: "estimate", text: "NOAA ETOPO1 puts the sea floor around the atoll at about 3,000-4,700 m deep (median ~3,300 m within ~90 km), so the atoll sits on a rise (part of the Line Islands chain) more than 3 km high.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
+shots:
+  - {id: "hook", say: "The first place to see New Year is Kiritimati.", claims: ["c1", "cd"]}
+  - {id: "where", say: "It's part of Kiribati, in the middle of the Pacific.", claims: ["c1"]}
+  - {id: "name", say: "Captain Cook named it Christmas Island, on Christmas Eve, seventeen seventy-seven.", claims: ["c2"]}
+  - {id: "low", say: "Its highest point is only about thirteen metres.", claims: ["c2"]}
+  - {id: "rehook", say: "Now drain the Pacific.", claims: ["cd"]}
+  - {id: "mountain", say: "Three kilometres down, the island turns out to sit on a hidden mountain range.", claims: ["c3"]}
+  - {id: "midnight", say: "So one of the first midnights of every year lands on a mountaintop.", claims: ["c1", "c3"]}
+  - {id: "question", say: "Where will you be at midnight?", claims: ["c1"]}

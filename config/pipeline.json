@@ -9,9 +9,11 @@
  "buffer_max": 20,
  "paused": false,
  "watchdog_stale_hours": 4,
+ "claude_tick": false,
+ "_about_claude_tick": "false = the hourly Claude tick is switched off on purpose (owner, Dec 22), so the watchdog and audit don't alert about its old heartbeat. Set true when the scheduled task 'reelmaker pipeline tick' is turned back on.",
  "instagram_since": "2026-12-10T00:00:00Z",
  "_about_instagram": "Reels going public on YouTube on/after instagram_since (UTC) also go to Instagram (reelmaker/instagram.py), on Instagram's own slots instagram_slots_ist (IST), at least instagram_delay_hours after YouTube; each slot posts the ready reel with the most YouTube views per hour (owner, Dec 10; docs/15-growth.md §10). null instagram_since = Instagram off. instagram.yml runs only 7 and 67 min after each slot (cron, UTC): change it too if instagram_slots_ist changes.",
- "research_new_batches": true,
+ "research_new_batches": false,
  "_about_research": "true = the hourly tick researches new batches when the buffer is low. Owner, Dec 10: on again; Indian temples only for now, per docs/15-growth.md (Strategy + section 5): 'Why…?' living traditions, then-vs-now old photos, hidden details, ~30% trend-pegged; 35–50 s; question titles. 3 a day.",
  "instagram_slots_ist": [
   "12:00",
@@ -19,7 +21,7 @@
   "21:30"
  ],
  "instagram_delay_hours": 24,
- "builder": "mac",
+ "builder": "github",
  "_about_builder": "Where review builds (render-check: photo scouting and rendering) run. mac = the owner's Mac (self-hosted runner, vars.REVIEW_RUNNER). github = GitHub's own cloud runner (free; the repo is public; no Mac needed, videos reach the owner via the previews branch and the run's artifact). Read from main by each build. docs/07-pipeline.md 'Where builds run'.",
  "ntfy_topic": "reelmaker-aea68c433066",
  "_about_ntfy": "Phone alerts (docs/17-scheduler.md 'Alerts'): install the ntfy app and subscribe to this topic. Late slots, failed Instagram posts and watchdog problems are pushed here. Change the name (and resubscribe) if strangers ever spam it."

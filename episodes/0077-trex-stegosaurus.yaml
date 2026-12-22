@@ -1,0 +1,94 @@
+# Episode 0077: Stegosaurus lived ~155-145 million years ago; T. rex ~68-66 million: more time between them than between T. rex and us (batch 9 (owner's new genres, titles OK'd Dec 20); genre: time-scale)
+# follow-up idea (double-down): Sharks are older than trees
+id: "0077"
+slug: trex-stegosaurus
+status: ready   # research chat 2026-12-20
+upload_title: "T. rex Lived Closer to You Than to Stegosaurus"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [REX, STEGOSAURUS, MILLION, YEARS, DINOSAURS, CLOSER]
+hashtags: ["#Dinosaurs", "#TRex", "#Science", "#Shorts"]
+cover: {text: "T. rex is closer to *you*", image: trex, kicker: "DEEP TIME", color: subject}
+description: |
+  T. rex lived closer to you than to Stegosaurus. Stegosaurus fossils come from rocks 155 to 145 million years old. Tyrannosaurus rex lived about 68 to 66 million years ago, at the very end of the age of dinosaurs. So at least 75 million years separate the last Stegosaurus from the first T. rex, more than the 66 million years between T. rex and you.
+  Dinosaurs ruled for over 160 million years: "dinosaur times" were many different worlds.
+
+  Which dinosaur fact surprised you most?
+
+photos_wanted:
+  trex: {q: "Tyrannosaurus rex skeleton museum", need: "a mounted T. rex skeleton in a museum (e.g. Sue, Field Museum), dramatic angle"}
+  steg: {q: "Stegosaurus skeleton museum", need: "a mounted Stegosaurus skeleton in a museum"}
+  rock: {q: "Morrison Formation", need: "the Morrison Formation rock layers (where Stegosaurus is found), western US"}
+  hell: {q: "Hell Creek Formation", need: "the Hell Creek Formation badlands (where T. rex is found), Montana"}
+  skull: {q: "Tyrannosaurus skull", need: "a T. rex skull close up"}
+
+photos:
+  trex: "File:FMNH SUE Trex.jpg"
+  skull: "File:Sue TRex Skull Full Frontal.JPG"
+  steg: "File:HMNS Stegosaurus.jpg"
+  rock: "File:Morrison Formation near Arches.jpg"
+  hell: "File:Hell Creek.jpg"
+
+claims:
+  - {id: c1, status: estimate, text: "Stegosaurus fossils are found in Kimmeridgian to Tithonian strata, 155 to 145 million years ago.", sources: ["https://en.wikipedia.org/wiki/Stegosaurus"]}
+  - {id: c2, status: estimate, text: "Tyrannosaurus fossils come from the late Maastrichtian, 69.4 to 66 million years ago.", sources: ["https://en.wikipedia.org/wiki/Tyrannosaurus"]}
+  - {id: c3, status: fact, text: "Arithmetic: the gap between the youngest Stegosaurus (145 Ma) and the oldest T. rex (69.4 Ma) is ~75 million years, more than the 66-69 million years from T. rex to today.", sources: ["https://en.wikipedia.org/wiki/Stegosaurus", "https://en.wikipedia.org/wiki/Tyrannosaurus"]}
+  - {id: c4, status: estimate, text: "Dinosaurs appeared in the Triassic (fossils from 231-230 million years ago) and non-avian dinosaurs died out 66 million years ago: over 160 million years.", sources: ["https://en.wikipedia.org/wiki/Dinosaur"]}
+checks: []   # researched 2026-12-20 (research chat). Read: Wikipedia Stegosaurus, Tyrannosaurus, Dinosaur. Sheet checked frame by frame 2026-12-20 (research chat) after layout fixes: faces shown as cards clear of text, stamps in free space, captions clear.
+
+shots:
+  - id: hook
+    say: "T-rex lived closer to you than to Stegosaurus."
+    claims: [c3]
+    template: photo
+    image: trex
+    top: {kicker: "DEEP TIME", head: "CLOSER TO YOU", color: subject}
+    hits: [{at: STEGOSAURUS, fx: thud}]
+    visuals:
+      - {image: trex}
+  - id: steg
+    say: "Stegosaurus lived about a hundred and fifty million years ago, in the Jurassic."
+    claims: [c1]
+    template: photo
+    image: steg
+    top: {kicker: "STEGOSAURUS", head: "~150 MILLION YEARS", color: sacred}
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
+    visuals:
+      - {image: steg}
+      - {at: MILLION, image: rock, top: {kicker: "JURASSIC ROCK", head: "155-145 MILLION", color: sacred}}
+  - id: trex
+    say: "T-rex showed up much later, about sixty-eight million years ago, right at the very end."
+    claims: [c2]
+    template: photo
+    image: trex
+    top: {kicker: "TYRANNOSAURUS", head: "~68 MILLION YEARS", color: emph}
+    stamp: {kind: estimate, x: 0.5, y: 0.9}   # below the caption, off the subject
+    visuals:
+      - {image: skull, print: true, print_h: 680}
+      - {at: SIXTY, image: hell, top: {kicker: "CRETACEOUS ROCK", head: "68-66 MILLION", color: emph}}
+  - id: gap
+    say: "So more time passed between those two dinosaurs than between T-rex and you."
+    claims: [c3]
+    template: photo
+    image: trex
+    top: {kicker: "THE GAP", head: "75 MILLION+", color: pivot}
+    hits: [{at: YOU, fx: boom}]
+    visuals:
+      - {split: [steg, trex], labels: ["155-145 MILLION", "68-66 MILLION"]}
+  - id: rehook
+    say: "Dinosaurs ruled for over a hundred and sixty million years."
+    claims: [c4]
+    template: photo
+    image: steg
+    top: {kicker: "THE AGE OF DINOSAURS", head: "160+ MILLION YEARS", color: subject}
+    visuals:
+      - {image: rock}
+  - id: question
+    say: "Which dinosaur fact surprised you most? Tell me below."
+    claims: [c3]
+    template: end_question
+    image: trex
+    top: {kicker: "DEEP TIME", head: "YOUR PICK?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: trex}

@@ -1,0 +1,46 @@
+# Episode 0082: Santa's Finland: drain ~30 m at the Kvarken and you could walk from Finland to Sweden; the land rises ~1 cm a year and may close the gulf in ~2,000 years (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
+id: "0082"
+slug: santa-finland-walk
+status: ready   # research chat 2026-12-22
+special: true
+special_at: "2026-12-24T16:00:00Z"   # 21:30 IST Dec 24 (extra Christmas special)
+voice: am_michael
+speed: 1.12
+hashtags: ["#Christmas", "#Santa", "#Finland", "#Shorts"]
+cover: {text: "Walk from *Santa's* Finland to Sweden", image: "village", kicker: "DRAIN THE SEA", color: "subject"}
+subject_words: ["SANTA", "FINLAND", "SWEDEN", "KVARKEN", "ARCTIC", "WALK"]
+upload_title: "Drain 30 Metres and Santa Could Walk to Sweden"
+description: "Finland's Santa Claus Village sits on the Arctic Circle in Rovaniemi. At the Kvarken narrows the Gulf of Bothnia is only about 25 m deep, and the land is rising almost a centimetre a year. Drained here with NOAA sea-floor data."
+photos:
+  village: "File:Santa Land Rovaniemi Arctic Circle1.jpg"
+photos_wanted:
+  village: {q: "Santa Claus Village, Rovaniemi, in snow", need: "Santa Claus Village, Rovaniemi, in snow (cover photo)"}
+format: map
+map:
+  box: [57, 71, 12, 34]
+  closeups: {kvarken: [62.8, 64.3, 19.5, 22.5]}
+  counter: "SEA LEVEL {v} M"
+  shots:
+    hook: {view: [66.2, 25.6, 450, 0], level: 0, at: null, head: ["SANTA CLAUS VILLAGE", "ROVANIEMI, FINLAND"], head_at: "SANTA", labels: [["ROVANIEMI", 66.5, 25.73, "r"]], lines: [[[[66.563, 23.0], [66.563, 28.5]], "ARCTIC CIRCLE", "ARCTIC"]]}
+    sea: {view: [63.8, 21.5, 750, 0], level: 0, at: null, head: ["THE GULF OF BOTHNIA", "FINLAND TO SWEDEN"], head_at: "GULF", labels: [["FINLAND", 63.2, 25.5], ["SWEDEN", 64.6, 17.0], ["ROVANIEMI", 66.5, 25.73, "u"]]}
+    narrow: {view: [63.45, 21.0, 160, 35, 12], level: 0, at: null, head: ["~25 M DEEP", "THE KVARKEN"], head_at: "KVARKEN", labels: [["VAASA", 63.1, 21.6, "u"], ["UMEÅ", 63.83, 20.26, "u"]]}
+    drain: {view: [63.45, 21.0, 160, 35, 12], level: -30, at: "THIRTY", head: ["-30 M", "WALK TO SWEDEN"], head_at: "WALK", lines: [[[[63.1, 21.6], [63.83, 20.26]], "WALK", "WALK"]], walkers: "WALK"}
+    rise: {view: [63.45, 21.0, 160, 35, 12], level: -30, at: null, head: ["~1 CM A YEAR", "THE LAND IS RISING"], head_at: "RISING"}
+    future: {view: [63.8, 21.5, 750, 0], level: -30, at: null, head: ["IN ~2,000 YEARS", "A GULF AND A LAKE"], head_at: "THOUSAND", labels: [["A LAKE?", 64.9, 23.0]]}
+    question: {view: [63.8, 21.5, 750, 0], level: -30, at: null, head: ["WALK IT", "OR SLEIGH?"], head_at: "WALK"}
+claims:
+  - {id: "c1", status: "fact", text: "Santa Claus Village is an amusement park in Rovaniemi, Lapland, Finland, on the Arctic Circle; it opened in 1980.", sources: ["https://en.wikipedia.org/wiki/Santa_Claus_Village"]}
+  - {id: "c2", status: "fact", text: "At the Kvarken (between Vaasa, Finland and Umeå, Sweden) the water is only about 25 m deep.", sources: ["https://en.wikipedia.org/wiki/Kvarken"]}
+  - {id: "c3", status: "estimate", text: "In NOAA ETOPO 2022 data the Finnish and Swedish sides join when the sea drops between 25 and 30 m.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+  - {id: "c4", status: "fact", text: "Post-glacial land uplift in the Kvarken is almost 10 mm a year.", sources: ["https://en.wikipedia.org/wiki/Kvarken"]}
+  - {id: "c5", status: "estimate", text: "It is estimated that within about 2,000 years the sea floor here will rise above water, splitting the Gulf of Bothnia into a southern gulf and a northern lake.", sources: ["https://en.wikipedia.org/wiki/Kvarken"]}
+  - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
+shots:
+  - {id: "hook", say: "Finland says Santa lives right on the Arctic Circle.", claims: ["c1", "cd"]}
+  - {id: "sea", say: "To reach Sweden, his reindeer would have to cross the Gulf of Bothnia.", claims: ["c2"]}
+  - {id: "narrow", say: "But at the Kvarken narrows, it's only about twenty-five metres deep.", claims: ["c2"]}
+  - {id: "drain", say: "Drain thirty metres, and you could walk from Finland to Sweden.", claims: ["c3"]}
+  - {id: "rise", say: "And the land here is rising, almost a centimetre a year.", claims: ["c4"]}
+  - {id: "future", say: "In about two thousand years, it may close by itself, and the north becomes a lake.", claims: ["c5"]}
+  - {id: "question", say: "So, walk it, or take the sleigh?", claims: ["c1"]}

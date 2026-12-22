@@ -85,7 +85,7 @@ def write_upload_text(ep_path: Path, ep: dict) -> None:
             m = json.loads(f.read_text())
             cred.append(f"- {m['title'][5:]} by {m['author']}, {m['license']}: {m['page']}")
     srcs = sorted({u.split(" ")[0] for c in ep["claims"] for u in c["sources"]})
-    has_map = any(s["template"] == "map_zoom" for s in ep["shots"])
+    has_map = any(s.get("template") == "map_zoom" for s in ep["shots"])
     dst.write_text(f"""# Upload text for {ep['id']} · {ep['upload_title']}
 
 ## Title
@@ -99,7 +99,7 @@ def write_upload_text(ep_path: Path, ep: dict) -> None:
 ## Credits (paste in description)
 Photos, Wikimedia Commons:
 {chr(10).join(cred)}
-{"Satellite imagery: Sentinel-2 cloudless 2016 © EOX IT Services GmbH (Copernicus data), CC BY 4.0" + chr(10) if has_map else ""}Music and sound: original.
+{"Satellite imagery: Sentinel-2 cloudless 2016 © EOX IT Services GmbH (Copernicus data), CC BY 4.0" + chr(10) if has_map else ""}{"Relief: NOAA ETOPO1 and ETOPO 2022 (public domain). Imagery: NASA Blue Marble Next Generation via NASA GIBS (public domain)." + chr(10) if ep.get("format") == "map" else ""}Music and sound: original.
 
 Sources:
 {chr(10).join('- ' + u for u in srcs)}
@@ -110,13 +110,15 @@ def produce(ep_path: Path) -> Path:
     ep = yaml.safe_load(ep_path.read_text())
     work = ROOT / "work" / ep["id"]
     out = ROOT / "out" / f"{ep['id']}-{ep['slug']}"
+    is_map = ep.get("format") == "map"            # map reels: reelmaker/drain.py (photos only for cutaways)
     fetch_photos(ep)
-    build_map(ep)
+    if not is_map:
+        build_map(ep)
     if not (work / "timeline.json").exists() or ep_path.stat().st_mtime > (work / "timeline.json").stat().st_mtime:
         run("reelmaker.narrate", str(ep_path))
     run("reelmaker.score", str(ep_path))
     if not (out / "upload.mp4").exists() or (out / "upload.mp4").stat().st_mtime < (work / "timeline.json").stat().st_mtime:
-        run("reelmaker.compose", str(ep_path), "--render")
+        run("reelmaker.drain" if is_map else "reelmaker.compose", str(ep_path), *([] if is_map else ["--render"]))
     write_upload_text(ep_path, ep)
     return out / "upload.mp4"
 
