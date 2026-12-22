@@ -91,6 +91,12 @@ prior or on that day would be a hit." So the radar is no longer temple-only:
   Research & scripts chat researches and scripts approved specials (brief: angle, question, dates, sources).
   Check-ins at 07:47 and 19:47 IST.
 
+- **Competitor tracker (Dec 22, owner):** `config/competitors.yaml` (big Shorts channels; owner edits),
+  `reelmaker/competitors.py`, workflow `competitors.yml` (daily + on demand; YouTube Data API channels/playlistItems/videos,
+  ~3 units a channel, no search, no Claude). Output `status/competitors.json` + `status/competitors.md`: each channel's
+  Shorts of the last 7 days, breakouts (views/hour vs the channel's median of its last 50 uploads; rough), and words
+  3+ channels used this week. The trend chat reads it with the radar and proposes 'come right beside them' reels.
+
 ## 4. Dashboard (note for the Mission Control chat; trend chat doesn't edit `studio/`)
 - A **Trends** card reading `status/trends.json`: fire/hot topics with their numbers (`topics[].signals`), the next calendar dates, and the time of the last run.
 - In Schedule/Production, mark reels with `youtube.special` (upload log) or `special: true` (YAML) as **Special**, and leave them out of the regular projection: the "likely slots" model in `studio/index.html` uses every scheduled reel's time; it should use only non-special ones (same rule as `posting.next_slot`).

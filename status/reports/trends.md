@@ -1,5 +1,12 @@
 # Trend chat reports (newest first)
 
+- 2026-12-22 06:15Z · Competitor tracker built (lead relay of an owner yes): config/competitors.yaml (39 channels; 4 handles not found: TED-Ed, Kings_and_Generals, PraveenMohan, IndiaInPixels, owner can fix), reelmaker/competitors.py, competitors.yml (daily 06:11 IST + on demand, ~3 API units a channel, no search, no Claude). First run: 87 new Shorts from 35 channels; report in status/competitors.md. **NEEDS OWNER**: top 5 'come right beside them' ideas:
+  1. **Thailand's king is called 'Rama X'** (Hustle Shivam, 98x its median, 55K views in 18 h). Our Ramakien reel (0040) is the same family: a fast follow, "Every Thai king since 1782 is named Rama".
+  2. **Hampi** (pv_explores, 91x): Hampi is hot; follow our 0041 with the musical pillars or the stone chariot.
+  3. **'Saraswati river found?'** (Project Shivoham, 19x, 11.5K in 67 h): matches our stored Vasant Panchami question 'Did the Saraswati river really exist?'; pull it forward now.
+  4. **Mahabharata moral questions** (ItihasaSoul 'Why Draupadi refused to tie her hair', 24x): the question-people-already-have format; one Draupadi/Karna question reel.
+  5. **Indian maths shaped Europe** (Project Shivoham, 24x, pegged to the India-EU trade deal): zero and the numerals' route via Baghdad (al-Khwarizmi) to Fibonacci.
+  Also confirms Christmas: Zack D. Films' Santa Short is at 232K views/hour; our St Nicholas reel (0065) posts Dec 24.
 - 2026-12-20 16:40Z · All 8 specials uploaded at their pins: Christmas 0064 Dec 24 05:00Z, 0065 Dec 24 10:30Z, 0066 Dec 25 05:00Z, 0067 Dec 25 10:30Z; New Year 0068 Dec 30 05:00Z, 0069 Dec 30 10:30Z, 0070 Dec 31 05:00Z, 0071 Dec 31 10:30Z (all special: true). Note: the research chat's ready commit had [skip ci], so produce didn't start; I dispatched it. Ready commits should not carry [skip ci].
 - 2026-12-20 16:50Z · Christmas and New Year specials all ready. Christmas 0064-0067 uploaded at their pins (Dec 24 05:00/10:30Z, Dec 25 05:00/10:30Z). New Year 0068-0071 ready and queued for Dec 30 05:00/10:30Z, Dec 31 05:00/10:30Z.
 - 2026-12-20 08:35Z · Research chat: all 8 specials scripted (Christmas 0064-0067 scouting on render/trend-christmas; New Year 0068-0071 next). Titles adjusted to the sources (e.g. 'India Celebrates New Year More Than 20 Times', 'This New Year Festival Is Over 4,000 Years Old'). Slots unchanged.
