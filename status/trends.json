@@ -1,13 +1,95 @@
 {
- "at": "2026-12-22T12:23:49Z",
+ "at": "2026-12-22T13:23:50Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [
-  "vaikuntha-ekadashi"
- ],
+ "hot": [],
  "topics": [
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "fire",
+   "why": "extreme signal",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 2,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "weather",
+     "traffic": 200000,
+     "news": [
+      "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans"
+     ],
+     "level": "extreme"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "NHRC full bench sets aside single member order on parental consent for involving Children in Christmas celebrations",
+     "url": "https://www.thehindu.com/news/national/nhrc-full-commission-sets-aside-order-on-childrens-participation-in-christmas-celebrations/article71844183.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "later",
+     "topic": "christmas-history",
+     "item": "All I want for Christmas is",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
+    }
+   ]
+  },
   {
    "topic": "niche:Ramayana (2026 film)",
    "name": "Ramayana (2026 film)",
@@ -67,45 +149,6 @@
      "views": 69518,
      "day": "2026-12-21",
      "level": "hot"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "solstice",
-     "query": "sunrise",
-     "traffic": 500,
-     "news": [
-      "Winter solstice celebrations at Stonehenge draws thousands to stone circle"
-     ],
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 124,
-     "ratio": 10.8,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
-     "url": "https://youtube.com/shorts/TALqMzGkDr0",
-     "channel": "A2B Tamizha",
-     "views": 267471,
-     "hours": 22,
-     "views_per_hour": 12268,
-     "level": "hot"
     }
    ]
   },
@@ -157,78 +200,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 2,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "NHRC Full Commission sets aside order on children’s participation in Christmas celebrations",
-     "url": "https://www.thehindu.com/news/national/nhrc-full-commission-sets-aside-order-on-childrens-participation-in-christmas-celebrations/article71844183.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "later",
-     "topic": "christmas-history",
-     "item": "All I want for Christmas is",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -391,23 +362,23 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 17,
+     "hours": 18,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregulari",
-   "name": "Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregulari",
+   "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+   "name": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregulari",
-     "title": "Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregularities, admission of ineligible candidates",
-     "url": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-syndicate-calls-for-judicial-probe-into-alleged-exam-irregularities-admission-of-ineligible-candidates/article71844167.ece",
+     "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+     "title": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+     "url": "https://www.thehindu.com/news/cities/Delhi/comprehensive-sop-being-prepared-for-all-heritage-sites-in-delhi-centre-to-sc/article71845142.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -536,6 +507,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 1330,
+     "median30": 124,
+     "ratio": 10.8,
+     "level": "rising"
     }
    ]
   },
