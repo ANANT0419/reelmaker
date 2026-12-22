@@ -208,6 +208,41 @@ map:
   Keep labels clear of the counter and headline (top 420 px) and the caption (y 1400-1600).
 - Facts as always: every number on screen is a claim with a source; the depths come from the data itself (cite NOAA).
 
+## Handover for the next editing chat (Dec 22)
+
+Read this first, then `status/reports/editing.md` (newest first) and `research/editing/refs/` (owner's references).
+
+**Where things stand**
+- Live standard (on main): photo reels with a visual for every sentence (THE RULE above), sentence captions, music
+  pulse, truth stamps, then/now, scenes (scenes.py). Animated legend beats: ON HOLD.
+- Map reels (`format: map`, reelmaker/drain.py, section "Map reels" above): relief + NASA imagery, sea counter,
+  3D tilt, icons, `clip:` NASA footage opener, `drown:` real photo with water at true scale (+ underwater),
+  `route:` journeys, other counters. **0080 Melt all the ice** is mastered and queued (owner: "Its good, post").
+  Renders on the GitHub runner (~1 min per second of video), never the Mac queue.
+- **Owner's new bar (Dec 22): Zack D. Films** ("we need to reach the same level, that should be our minimum"):
+  full 3D, a new moving shot every 2-4 words, characters acting a mini story with a twist, numbers inside the
+  scene, tiny centred captions, bright clean colour. Notes: research/editing/refs/zackd/.
+- Blender study (branch `claude/blender-test`, research/editing/blender/README.md): a 12 s prop-only scene
+  (Roman concrete heals itself) works but is clearly below Zack. Cloud CPU: 7 s/frame at 540x960 (21 h per 45 s
+  reel at 1080p60). Owner chose **the Mac**: Blender 5.3.1 is installed there; `blender-mac-test.yml` renders
+  on pushes to `blender/**` branches via the self-hosted runner (label reelmaker-mac). Mac timing: see the
+  report line of Dec 22.
+- Characters: MakeHuman MPFB2 (CC0) works headless: `character.py` builds a rigged, skinned, dressed human
+  (assets: MPFB extension from extensions.blender.org + makehuman_system_assets_cc0.zip). Rigs accept Mixamo/CMU
+  motion; Mixamo needs the owner's Adobe login on the Mac; CMU's site was down. Without mocap: pose-to-pose
+  keyframes (Zack's shots are ~1 s each).
+
+**Next (owner-approved direction)**: one ~15 s test at Zack's level, rendered on the Mac: "If the sea dropped
+35 m, you could walk to Sri Lanka" (facts in research/editing/maps/9910-drain-india.yaml: Adam's Bridge, Ice Age):
+a man at Rameswaram, the sea drains, he walks onto the seabed, "48 KM" in the scene, Sri Lanka on the horizon,
+twist: 21,000 years ago it really was dry. Build the .blend in the cloud (Blender 5.3.1 Linux, MPFB), keep
+render-time downloads to CC0 data, render on the Mac, finish with finish.py (captions + narration).
+
+**Rules that bite**: no `request_computer_folder`; Claude must not download and run software on the Mac (the
+owner installs tools); candidates are `# test` builds, never over a master; nothing into the live pipeline
+without the owner's yes; don't commit third-party videos; facts sourced (fact/estimate/contested) for every
+number on screen; usage is tight: keep chats short, report in status/reports/editing.md with NEEDS OWNER.
+
 ## Samples to compare
 `render/editing-v2` (test builds: no masters, no previews, nothing on main): **0053 Lepakshi** (with a callout on
 the gap under the pillar) and **0047 Stonehenge** (automatic focus only, no hand-placed marks). Old versions
