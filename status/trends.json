@@ -1,12 +1,11 @@
 {
- "at": "2026-12-22T01:23:45Z",
+ "at": "2026-12-22T03:23:46Z",
  "fire": [
-  "niche:Ramayana (2026 film)",
-  "world:Bigg Boss (Hindi TV series) season 20"
+  "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Bigg Boss (Tamil TV series) season 10",
-  "world:Bigg Boss (Telugu TV series) season 10"
+  "solstice",
+  "world:Bigg Boss (Hindi TV series) season 20"
  ],
  "topics": [
   {
@@ -19,9 +18,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 24,
-     "views": 82309,
-     "day": "2026-12-20",
+     "rank": 28,
+     "views": 68028,
+     "day": "2026-12-21",
      "level": "hot"
     },
     {
@@ -29,9 +28,44 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 7,
-     "views": 58800,
-     "day": "2026-12-20",
+     "rank": 6,
+     "views": 47500,
+     "day": "2026-12-21",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "solstice",
+   "name": "Winter solstice",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Winter_solstice",
+     "yesterday": 16214,
+     "median30": 2150,
+     "ratio": 7.5,
+     "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Newgrange",
+     "yesterday": 1058,
+     "median30": 389,
+     "ratio": 2.7,
+     "level": "rising"
+    },
+    {
+     "source": "wikitop",
+     "topic": "solstice",
+     "article": "Winter_solstice",
+     "rank": 27,
+     "views": 69518,
+     "day": "2026-12-21",
      "level": "hot"
     }
    ]
@@ -39,70 +73,18 @@
   {
    "topic": "world:Bigg Boss (Hindi TV series) season 20",
    "name": "Bigg Boss (Hindi TV series) season 20",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "description": "Season of television series",
-     "source": "wikitop",
-     "topic": "world:Bigg Boss (Hindi TV series) season 20",
-     "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
-     "project": null,
-     "rank": 4,
-     "views": 622701,
-     "ratio": 18.1,
-     "level": "hot",
-     "world": true
-    },
-    {
-     "description": "Season of television series",
-     "source": "wikitop_in",
-     "topic": "world:Bigg Boss (Hindi TV series) season 20",
-     "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
-     "project": "en.wikipedia",
-     "rank": 1,
-     "views": 506700,
-     "ratio": 18.1,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Bigg Boss (Tamil TV series) season 10",
-   "name": "Bigg Boss (Tamil TV series) season 10",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
      "description": "Season of television series",
      "source": "wikitop_in",
-     "topic": "world:Bigg Boss (Tamil TV series) season 10",
-     "article": "Bigg_Boss_(Tamil_TV_series)_season_10",
+     "topic": "world:Bigg Boss (Hindi TV series) season 20",
+     "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
      "project": "en.wikipedia",
-     "rank": 4,
-     "views": 96900,
-     "ratio": 7.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Bigg Boss (Telugu TV series) season 10",
-   "name": "Bigg Boss (Telugu TV series) season 10",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Season of television series",
-     "source": "wikitop_in",
-     "topic": "world:Bigg Boss (Telugu TV series) season 10",
-     "article": "Bigg_Boss_(Telugu_TV_series)_season_10",
-     "project": "en.wikipedia",
-     "rank": 9,
-     "views": 42300,
-     "ratio": 15.1,
+     "rank": 7,
+     "views": 46100,
+     "ratio": 18.1,
      "level": "hot",
      "world": true
     }
@@ -179,12 +161,23 @@
      "level": "watch"
     },
     {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "shaq",
+     "traffic": 200,
+     "news": [
+      "Shaquille O’Neal surprises more than 500 Georgia students with Christmas gifts"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "news",
      "feed": "livescience",
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 15,
+     "hours": 17,
      "level": "rising"
     },
     {
@@ -390,7 +383,7 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 6,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -407,7 +400,24 @@
      "topic": "niche:Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
      "title": "Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
      "url": "https://www.thehindu.com/news/national/west-bengal/gangasagar-mela-wb-govt-to-consult-saints-on-sale-of-meat/article71841723.ece",
-     "hours": 1,
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
+   "name": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
+     "title": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna water since 1996",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-has-never-received-its-full-annual-quota-of-12-tmc-ft-of-krishna-water-since-1996/article71840709.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -514,32 +524,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "solstice",
-   "name": "Winter solstice",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 16214,
-     "median30": 2150,
-     "ratio": 7.5,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Newgrange",
-     "yesterday": 1058,
-     "median30": 389,
-     "ratio": 2.7,
-     "level": "rising"
     }
    ]
   },
