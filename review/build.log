@@ -1,13 +1,23 @@
-photos still to pick for 0092-lost-river-saraswati: scouting candidates
-/home/runner/work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/home/runner/work/reelmaker/reelmaker/reelmaker/scout.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(g.getdata())
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-(flickr: skipped, no FLICKR_API_KEY)
-(pexels: skipped, no PEXELS_API_KEY)
-candidates: /home/runner/work/reelmaker/reelmaker/review/0092/photos
+episode: 0092-lost-river-saraswati.yaml
+  photo sat: (NASA satellite) · Public domain
+  photo ghaggar: Maheshkumaryadav (http://www.TastyTouch.co.in) · CC BY 3.0
+  photo thar: Roshanrajverma · CC BY-SA 4.0
+  photo map: Joshua Jonathan · CC BY-SA 4.0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/produce.py", line 154, in <module>
+    video = produce(path)
+            ^^^^^^^^^^^^^
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/produce.py", line 114, in produce
+    fetch_photos(ep)
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/produce.py", line 56, in fetch_photos
+    item = photos.fetch(title, dst)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/photos.py", line 179, in fetch
+    item = commons.by_title(ref)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/reelmaker/reelmaker/reelmaker/commons.py", line 132, in by_title
+    raise ValueError(f"{title}: licence '{lic}' is not on the allowed list")
+ValueError: File:Kalibangan 2 Main street.jpg: licence 'GODL-India' is not on the allowed list
+FAILED: 0092-lost-river-saraswati
