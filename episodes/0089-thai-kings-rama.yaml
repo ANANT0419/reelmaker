@@ -1,0 +1,126 @@
+# Episode 0089: Every Thai king since 1782 is known as "Rama", but none called himself that until Vajiravudh (Rama VI), who styled himself Rama VI in English; the King and I's Mongkut is Rama IV (trend special, owner pick Dec 22; follows 0040)
+# angle differs from 0040 (which told why the king is Rama X and the Ramakien murals): here the numbering's origin and The King and I link
+id: "0089"
+slug: thai-kings-rama
+status: draft   # research chat 2026-12-22
+special: true   # trend special (docs/16-trends.md)
+special_at: "2026-12-23T10:30:00Z"   # 16:00 IST Dec 23 (trend chat)
+upload_title: "Every Thai King Since 1782 Has Been Called Rama"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [RAMA, THAILAND, BANGKOK, MONGKUT, VAJIRAVUDH, RAMAKIEN, CHAKRI, BRITAIN]
+hashtags: ["#Thailand", "#History", "#Rama", "#Shorts"]
+cover: {text: "Every Thai king is *Rama*", image: palace, kicker: "SINCE 1782", color: subject}
+description: |
+  Every king of Thailand's Chakri dynasty, founded in 1782, is known in English as Rama, from Rama I to today's Rama X. But none of the first five used the name. Vajiravudh, the sixth king, who studied in Britain, styled himself Rama VI in English, probably after Europe's habit of numbering its kings, and the name was given to those before him too. King Mongkut, the king of The King and I, is Rama IV.
+  Why Rama? He is the hero of Thailand's national epic, the Ramakien.
+
+  Did you know The King and I was about a King Rama?
+photos_wanted:
+  palace: {q: "Chakri Maha Prasat Grand Palace Bangkok", need: "the Chakri Maha Prasat hall of the Grand Palace, Bangkok, whole, daylight"}
+  rama1: {q: "King Rama I portrait", need: "the royal portrait of King Rama I (Phutthayotfa Chulalok)"}
+  river: {q: "Grand Palace Chao Phraya night", need: "Bangkok's Grand Palace and Wat Phra Kaew seen across the river"}
+  old: {q: "Chakri Maha Prasat 1890", need: "an old (c. 1890) photo of the Chakri Maha Prasat"}
+  mongkut: {q: "King Mongkut daguerreotype", need: "a real 1850s photo of King Mongkut"}
+  vajiravudh: {q: "King Vajiravudh portrait", need: "a photo of King Vajiravudh (Rama VI)"}
+  murals: {q: "Ramakien gallery Wat Phra Kaew", need: "the Ramakien murals in the gallery of Wat Phra Kaew"}
+  rama10: {q: "Vajiralongkorn", need: "a photo of King Vajiralongkorn"}
+photos:
+  palace: "File:Grand Palace Bangkok, Thailand.jpg"
+  rama1: "File:King Rama I of Siam (Yodfa Chulalok) Portrait.jpg"
+  river: "File:0005574 - Wat Phra Kaew 006.jpg"
+  old: "File:Chakri Maha Prasat 1890.jpg"
+  mongkut: "File:King Mongkut and Queen Debsirindra Daguerreotype 1856.png"
+  vajiravudh: "File:King Vajiravudh in Khrui of Barrister c1915.png"
+  murals: "File:Phra Rabiang gallery telling the mythical story Ramakien (รามเกียรติ์).JPG"
+  rama10: "File:HRH_Vajiralongkorn_(Cropped).jpg"
+
+claims:
+  - {id: c1, status: fact, text: "All kings of Thailand's Chakri dynasty, founded in 1782, are referred to in English as King Rama I to Rama X.", sources: ["https://en.wikipedia.org/wiki/Rama_(Kings_of_Thailand)", "https://en.wikipedia.org/wiki/Chakri_dynasty"]}
+  - {id: c2, status: fact, text: "Rama I (Phutthayotfa Chulalok, r. 1782-1809) founded the dynasty in 1782 and established Bangkok (Rattanakosin) as the capital that year.", sources: ["https://en.wikipedia.org/wiki/Bangkok", "https://en.wikipedia.org/wiki/Rama_(Kings_of_Thailand)"]}
+  - {id: c3, status: fact, text: "No Chakri king before Vajiravudh, the sixth, used the name 'Rama' as such; earlier reigns were referred to by number ('the first reign', 'the third reign').", sources: ["https://en.wikipedia.org/wiki/Rama_(Kings_of_Thailand)"]}
+  - {id: c4, status: fact, text: "King Mongkut (Rama IV, r. 1851-1868) is known in the West through the musical The King and I (1951) and its 1956 film.", sources: ["https://en.wikipedia.org/wiki/Mongkut"]}
+  - {id: c5, status: fact, text: "Vajiravudh (Rama VI, r. 1910-1925), Mongkut's grandson, was sent to study in Britain in 1893; he styled himself Phra Ram thi Hok, 'Rama VI', and the English 'Rama' name came to be used for all Chakri kings.", sources: ["https://en.wikipedia.org/wiki/Vajiravudh", "https://en.wikipedia.org/wiki/Rama_(Kings_of_Thailand)"]}
+  - {id: c6, status: contested, text: "It is presumed (not documented) that Vajiravudh was influenced by the European practice of numbering rulers with the same name.", sources: ["https://en.wikipedia.org/wiki/Rama_(Kings_of_Thailand)"]}
+  - {id: c7, status: fact, text: "The Ramakien, Thailand's national epic, is derived from the Ramayana, whose hero is Rama; its murals line the gallery of Wat Phra Kaew.", sources: ["https://en.wikipedia.org/wiki/Ramakien"]}
+  - {id: c8, status: fact, text: "King Vajiralongkorn, on the throne since 2016, is styled Rama X.", sources: ["https://en.wikipedia.org/wiki/Vajiralongkorn"]}
+checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Rama (Kings of Thailand), Chakri dynasty, Vajiravudh, Mongkut, Bangkok, Ramakien. Own script; competitor Short used for the topic only.
+
+shots:
+  - id: hook
+    say: "Every Thai king since seventeen eighty-two is known as Rama."
+    claims: [c1]
+    template: photo
+    image: palace
+    top: {kicker: "THAILAND · SINCE 1782", head: "RAMA I TO RAMA X", color: subject}
+    hits: [{at: RAMA, fx: thud}]
+    visuals:
+      - {image: palace}
+  - id: first
+    say: "That year, King Rama the First founded the dynasty and made Bangkok the capital."
+    claims: [c2]
+    template: photo
+    image: rama1
+    top: {kicker: "1782", head: "RAMA I", color: sacred}
+    visuals:
+      - {image: rama1, print: true, print_h: 680}
+      - {at: BANGKOK, image: river, top: {kicker: "1782", head: "BANGKOK, THE CAPITAL", color: sacred}}
+  - id: never
+    say: "But he never called himself Rama. Neither did the next four kings."
+    claims: [c3]
+    template: photo
+    image: old
+    top: {kicker: "THE TWIST", head: "NOT HIS NAME", color: pivot}
+    hits: [{at: NEVER, fx: boom}]
+    visuals:
+      - {image: old, print: true, print_h: 680, tag: "THE GRAND PALACE, c. 1890"}
+  - id: mongkut
+    say: "One of them, Mongkut, is the king from The King and I."
+    claims: [c4]
+    template: photo
+    image: mongkut
+    top: {kicker: "RAMA IV · 1851-1868", head: "THE KING AND I", color: emph}
+    visuals:
+      - {image: mongkut, print: true, print_h: 680, tag: "KING MONGKUT AND HIS QUEEN, 1856"}
+  - id: sixth
+    say: "The name came from his grandson, Vajiravudh, who studied in Britain."
+    claims: [c5]
+    template: photo
+    image: vajiravudh
+    top: {kicker: "THE SIXTH KING", head: "VAJIRAVUDH", color: subject}
+    visuals:
+      - {image: vajiravudh, print: true, print_h: 680, tag: "VAJIRAVUDH, c. 1915"}
+  - id: styled
+    say: "He styled himself Rama the Sixth, maybe after Europe's numbered kings, and the name stuck to all of them."
+    claims: [c5, c6]
+    template: photo
+    image: palace
+    top: {kicker: "IN ENGLISH", head: "RAMA VI", color: pivot}
+    stamp: {kind: contested, at: MAYBE, x: 0.5, y: 0.9}   # 'presumed', below the caption
+    visuals:
+      - {image: palace}
+  - id: why
+    say: "Why Rama? He's the hero of Thailand's national epic, the Ramakien."
+    claims: [c7]
+    template: photo
+    image: murals
+    top: {kicker: "THE NATIONAL EPIC", head: "THE RAMAKIEN", color: sacred}
+    visuals:
+      - {image: murals}
+  - id: today
+    say: "Today's king, Vajiralongkorn, is Rama the Tenth."
+    claims: [c8]
+    template: photo
+    image: rama10
+    top: {kicker: "SINCE 2016", head: "RAMA X", color: subject}
+    visuals:
+      - {image: rama10, print: true, print_h: 680}
+  - id: question
+    say: "Did you know The King and I was about a King Rama? Tell me below."
+    claims: [c4]
+    template: end_question
+    image: river
+    top: {kicker: "RAMA IV", head: "DID YOU KNOW?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: river}
