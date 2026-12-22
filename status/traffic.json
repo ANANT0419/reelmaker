@@ -1,40 +1,40 @@
 {
- "at": "2026-12-21T11:12:54Z",
+ "at": "2026-12-22T03:47:52Z",
  "window": {
-  "startDate": "2026-11-23",
-  "endDate": "2026-12-21"
+  "startDate": "2026-11-24",
+  "endDate": "2026-12-22"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 35913,
-   "estimatedMinutesWatched": 5479
+   "views": 36179,
+   "estimatedMinutesWatched": 5516
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 1210,
-   "estimatedMinutesWatched": 138
+   "views": 1327,
+   "estimatedMinutesWatched": 152
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 525,
+   "views": 529,
    "estimatedMinutesWatched": 90
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 252,
-   "estimatedMinutesWatched": 32
+   "views": 303,
+   "estimatedMinutesWatched": 38
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 163,
-   "estimatedMinutesWatched": 19
+   "views": 171,
+   "estimatedMinutesWatched": 20
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -51,8 +51,8 @@
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 27,
-   "estimatedMinutesWatched": 6
+   "views": 31,
+   "estimatedMinutesWatched": 7
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -69,13 +69,13 @@
   {
    "insightTrafficSourceType": "PLAYLIST",
    "creatorContentType": "videoOnDemand",
-   "views": 8,
+   "views": 9,
    "estimatedMinutesWatched": 2
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "videoOnDemand",
-   "views": 3,
+   "views": 2,
    "estimatedMinutesWatched": 0
   },
   {
@@ -104,11 +104,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-23",
-   "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1
-  },
   {
    "day": "2026-11-24",
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -583,19 +578,59 @@
    "day": "2026-12-18",
    "insightTrafficSourceType": "SHORTS",
    "views": 1238
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 51
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 8
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 117
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 4
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 1
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 4
+  },
+  {
+   "day": "2026-12-19",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 266
   }
  ],
  "search_terms": [
+  {
+   "insightTrafficSourceDetail": "tonsure temple",
+   "views": 14
+  },
   {
    "insightTrafficSourceDetail": "national emblem",
    "views": 13
   },
   {
    "insightTrafficSourceDetail": "hampi temple",
-   "views": 9
-  },
-  {
-   "insightTrafficSourceDetail": "tonsure temple",
    "views": 9
   },
   {
@@ -624,6 +659,10 @@
   },
   {
    "insightTrafficSourceDetail": "angel",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "headshave temple",
    "views": 4
   },
   {
@@ -659,11 +698,11 @@
    "views": 3
   },
   {
-   "insightTrafficSourceDetail": "headshave temple",
+   "insightTrafficSourceDetail": "pyramids of egypt",
    "views": 3
   },
   {
-   "insightTrafficSourceDetail": "pyramids of egypt",
+   "insightTrafficSourceDetail": "rajagopuram",
    "views": 3
   },
   {
@@ -680,10 +719,6 @@
   },
   {
    "insightTrafficSourceDetail": "amsterdam for kids",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "barry guts and blackpowder",
    "views": 2
   }
  ]
