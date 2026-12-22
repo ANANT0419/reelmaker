@@ -2,7 +2,7 @@
 # angle differs from 0040 (which told why the king is Rama X and the Ramakien murals): here the numbering's origin and The King and I link
 id: "0089"
 slug: thai-kings-rama
-status: draft   # research chat 2026-12-22
+status: ready   # research chat 2026-12-22: sheet checked frame by frame
 special: true   # trend special (docs/16-trends.md)
 special_at: "2026-12-23T10:30:00Z"   # 16:00 IST Dec 23 (trend chat)
 upload_title: "Every Thai King Since 1782 Has Been Called Rama"   # statement
@@ -44,7 +44,7 @@ claims:
   - {id: c6, status: contested, text: "It is presumed (not documented) that Vajiravudh was influenced by the European practice of numbering rulers with the same name.", sources: ["https://en.wikipedia.org/wiki/Rama_(Kings_of_Thailand)"]}
   - {id: c7, status: fact, text: "The Ramakien, Thailand's national epic, is derived from the Ramayana, whose hero is Rama; its murals line the gallery of Wat Phra Kaew.", sources: ["https://en.wikipedia.org/wiki/Ramakien"]}
   - {id: c8, status: fact, text: "King Vajiralongkorn, on the throne since 2016, is styled Rama X.", sources: ["https://en.wikipedia.org/wiki/Vajiralongkorn"]}
-checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Rama (Kings of Thailand), Chakri dynasty, Vajiravudh, Mongkut, Bangkok, Ramakien. Own script; competitor Short used for the topic only.
+checks: []   # sheet render/trend-picks checked 2026-12-22. researched 2026-12-22 (research chat). Read: Wikipedia Rama (Kings of Thailand), Chakri dynasty, Vajiravudh, Mongkut, Bangkok, Ramakien. Own script; competitor Short used for the topic only.
 
 shots:
   - id: hook
