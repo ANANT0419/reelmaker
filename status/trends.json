@@ -1,10 +1,12 @@
 {
- "at": "2026-12-22T10:23:52Z",
+ "at": "2026-12-22T12:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [],
+ "hot": [
+  "vaikuntha-ekadashi"
+ ],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -52,9 +54,9 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Newgrange",
-     "yesterday": 1058,
-     "median30": 389,
-     "ratio": 2.7,
+     "yesterday": 5123,
+     "median30": 393,
+     "ratio": 13.0,
      "level": "rising"
     },
     {
@@ -64,6 +66,45 @@
      "rank": 27,
      "views": 69518,
      "day": "2026-12-21",
+     "level": "hot"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "solstice",
+     "query": "sunrise",
+     "traffic": 500,
+     "news": [
+      "Winter solstice celebrations at Stonehenge draws thousands to stone circle"
+     ],
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 1330,
+     "median30": 124,
+     "ratio": 10.8,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
+     "url": "https://youtube.com/shorts/TALqMzGkDr0",
+     "channel": "A2B Tamizha",
+     "views": 267471,
+     "hours": 22,
+     "views_per_hour": 12268,
      "level": "hot"
     }
    ]
@@ -91,9 +132,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 120,
+     "yesterday": 155,
      "median30": 38,
-     "ratio": 3.2,
+     "ratio": 4.0,
      "level": "rising"
     }
    ]
@@ -137,28 +178,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "done",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "tucson weather",
-     "traffic": 1000,
-     "news": [
-      "WHAT TO EXPECT: Winter storm set to bring wind, mountain snow and the coldest air of the season to Arizona"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "moon",
-     "traffic": 500,
-     "news": [
-      "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know"
-     ],
-     "level": "rising"
     },
     {
      "source": "news",
@@ -372,7 +391,7 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 15,
+     "hours": 17,
      "level": "rising"
     }
    ]
@@ -517,32 +536,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 10500,
-     "median30": 113,
-     "ratio": 92.9,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Ranganathaswamy_Temple,_Srirangam",
-     "yesterday": 1668,
-     "median30": 647,
-     "ratio": 2.6,
-     "level": "rising"
     }
    ]
   },
