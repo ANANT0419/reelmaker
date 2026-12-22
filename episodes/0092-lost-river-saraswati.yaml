@@ -9,7 +9,7 @@ voice: am_michael
 speed: 1.16
 subject_words: [SATELLITES, RIVER, DESERT, GHAGGAR, THAR, INDUS, SARASWATI, RIGVEDA, SUTLEJ]
 hashtags: ["#India", "#History", "#Archaeology", "#Shorts"]
-cover: {text: "A *lost river* under India's desert", image: sat, kicker: "SEEN FROM SPACE", color: subject}
+cover: {text: "A *lost river* under India's desert", image: thar, kicker: "SEEN FROM SPACE", color: subject}
 description: |
   The Ghaggar-Hakra in north-west India and Pakistan is a small river that flows only in the monsoon. Satellite images show a wide ancient course along it, running into the Thar Desert, and hundreds of Indus Civilisation sites (2600-1900 BCE) line its dry bed.
   Many people identify it with the Saraswati, the holy river praised in the Rigveda. That is debated. In 2017 scientists dated the buried sand and found the big Himalayan river, the Sutlej, had left this channel about 8,000 years ago, thousands of years before the cities; the monsoon still fed the valley.
@@ -24,6 +24,9 @@ photos_wanted:
   rigveda: {q: "Rigveda manuscript", need: "an old Rigveda manuscript page in Sanskrit"}
   goddess: {q: "Saraswati painting Raja Ravi Varma", need: "painting of the goddess Saraswati"}
 photos:
+  sat: "File:Thar Desert satellite.jpg"   # NASA, public domain (500 px: print only)
+  ghaggar: "File:Ghaggar river in Panchkula.jpg"
+  thar: "File:Sam dunes (Jaisalmer).jpg"
   map: "File:Sarasvati river.jpg"
   city: "File:Kalibangan 2 Main street.jpg"
   rigveda: "File:1500-1200 BCE Rigveda, manuscript page sample i, Mandala 1, Hymn 1 (Sukta 1), Adhyaya 1, lines 1.1.1 to 1.1.9, Sanskrit, Devanagari.jpg"
@@ -47,7 +50,7 @@ shots:
     top: {kicker: "SEEN FROM SPACE", head: "A LOST RIVER", color: subject}
     hits: [{at: RIVER, fx: thud}]
     visuals:
-      - {image: sat}
+      - {image: sat, print: true, print_h: 800, tag: "NASA SATELLITE VIEW: THE THAR DESERT"}
   - id: today
     say: "Today the Ghaggar barely flows outside the monsoon."
     claims: [c2]
@@ -55,7 +58,7 @@ shots:
     image: ghaggar
     top: {kicker: "NORTH-WEST INDIA", head: "THE GHAGGAR TODAY", color: sacred}
     visuals:
-      - {image: ghaggar}
+      - {image: ghaggar, print: true, print_h: 800, tag: "THE GHAGGAR AT PANCHKULA"}
   - id: channel
     say: "But from above, an old riverbed runs on into the Thar Desert."
     claims: [c1]
@@ -97,7 +100,7 @@ shots:
     claims: [c6]
     template: photo
     image: map
-    top: {kicker: "THE SUTLEJ", head: "GONE 8,000 YEARS AGO", color: pivot}
+    top: {kicker: "THE SUTLEJ", head: "8,000 YEARS AGO", color: pivot}
     hits: [{at: LEFT, fx: boom}]
     visuals:
       - {image: map, print: true, print_h: 800}
@@ -106,15 +109,15 @@ shots:
     claims: [c6]
     template: photo
     image: city
-    top: {kicker: "THE TWIST", head: "THE RIVER WAS GONE", color: emph}
+    top: {kicker: "THE TWIST", head: "ALREADY GONE", color: emph}
     visuals:
       - {image: city}
   - id: question
     say: "Should we still call it the Saraswati? Tell me below."
     claims: [c5]
     template: end_question
-    image: sat
-    top: {kicker: "LOST RIVER", head: "SARASWATI OR NOT?", color: sacred}
+    image: thar
+    top: {kicker: "LOST RIVER", head: "SARASWATI?", color: sacred}
     cta: "TELL ME IN THE COMMENTS"
     visuals:
-      - {image: sat}
+      - {image: thar}
