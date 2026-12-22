@@ -20,7 +20,8 @@ from mathutils import Vector
 
 argv = sys.argv[sys.argv.index("--") + 1:]
 TL, ASSETS, OUT = Path(argv[0]), Path(argv[1]), Path(argv[2])
-W, H, FPS, SAMPLES = (int(argv[3]), int(argv[4]), int(argv[5]), int(argv[6])) if len(argv) > 6 else (720, 1280, 30, 10)
+W, H, FPS, SAMPLES = (int(argv[3]), int(argv[4]), int(argv[5]), int(argv[6])) if len(argv) > 6 and argv[3].isdigit() else (720, 1280, 30, 10)
+ENGINE = next((a for a in argv if a in ("EEVEE", "CYCLES")), "CYCLES")   # EEVEE on the Mac (Metal), Cycles on CPU
 FONT = Path(__file__).resolve().parents[3] / "assets" / "fonts" / "BebasNeue-Regular.ttf"
 tl = json.loads(TL.read_text())
 T = {s["id"]: (s["start"], s["end"]) for s in tl["shots"]}
@@ -30,11 +31,24 @@ f = lambda t: int(round(t * FPS)) + 1          # seconds -> frame
 for o in list(bpy.data.objects):
     bpy.data.objects.remove(o, do_unlink=True)
 sc = bpy.context.scene
-sc.render.engine = "CYCLES"
-sc.cycles.device = "CPU"
-sc.cycles.samples = SAMPLES
-sc.cycles.use_denoising = True
-sc.cycles.max_bounces = 4
+if ENGINE == "EEVEE":
+    for eid in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE"):
+        try:
+            sc.render.engine = eid; break
+        except TypeError:
+            continue
+    sc.eevee.taa_render_samples = max(16, SAMPLES)
+    try:
+        sc.eevee.use_raytracing = True
+    except AttributeError:
+        pass
+else:
+    sc.render.engine = "CYCLES"
+    sc.cycles.device = "CPU"
+    sc.cycles.samples = SAMPLES
+    sc.cycles.use_denoising = True
+    sc.cycles.max_bounces = 4
+print("ENGINE", sc.render.engine)
 sc.render.use_persistent_data = True
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = W, H, 100
 sc.render.fps = FPS
@@ -182,10 +196,6 @@ def cam(name, lens, keys, dof=None):
         co.rotation_euler = (Vector(at) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
         co.keyframe_insert("location", frame=f(t)); co.keyframe_insert("rotation_euler", frame=f(t))
         tgt.keyframe_insert("location", frame=f(t))
-    if co.animation_data and co.animation_data.action:
-        for fc in co.animation_data.action.fcurves:
-            for kp in fc.keyframe_points:
-                kp.interpolation = "BEZIER"
     return co
 a0, a1 = T["wall"]; s0, s1 = T["sea"]
 shots = [

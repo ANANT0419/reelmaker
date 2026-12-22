@@ -1,0 +1,15 @@
+id: "9913"
+slug: roman-concrete-3d-test
+status: draft   # Blender feasibility test (owner via lead, Dec 22); never queued
+voice: am_michael
+speed: 1.12
+subject_words: [ROMANS, CONCRETE, LIME]
+claims:
+  - {id: c1, status: fact, text: "Roman harbour structures of marine concrete have survived about 2,000 years in seawater.", sources: ["https://doi.org/10.2138/am-2017-5993CCBY"]}
+  - {id: c2, status: fact, text: "Roman concrete contains lime clasts; when a crack lets water in, the lime dissolves and recrystallizes as calcium carbonate, sealing the crack (MIT, Science Advances 2023).", sources: ["https://doi.org/10.1126/sciadv.add1602"]}
+shots:
+  - {id: wall, say: "Two thousand years ago, Romans built this harbour wall.", claims: [c1]}
+  - {id: sea, say: "The sea should have destroyed it.", claims: [c1]}
+  - {id: crack, say: "Instead, when a crack opens,", claims: [c2]}
+  - {id: water, say: "water reaches a lump of lime,", claims: [c2]}
+  - {id: heal, say: "and crystals grow and seal it. It heals itself.", claims: [c2]}

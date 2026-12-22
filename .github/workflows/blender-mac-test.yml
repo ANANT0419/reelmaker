@@ -1,0 +1,45 @@
+# Blender feasibility test on the owner's M1 Mac (owner via lead, Dec 22). Runs only on pushes to blender/**
+# branches, on the Mac's self-hosted runner (label reelmaker-mac, docs/11-mac-runner.md). Uses the Blender the owner
+# installed (/Applications/Blender.app, 5.3.1); downloads only CC0 textures from Poly Haven. Renders the Roman
+# concrete test scene with EEVEE on Metal at 1080x1920, 60 fps, and uploads the video + timing as an artifact.
+name: blender-mac-test
+on:
+  push:
+    branches: ["blender/**"]
+permissions: { contents: read }
+concurrency: { group: blender-mac-test, cancel-in-progress: true }
+jobs:
+  render:
+    runs-on: [self-hosted, reelmaker-mac]
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: textures (Poly Haven, CC0)
+        run: |
+          A="$RUNNER_TEMP/assets"; mkdir -p "$A"
+          get() { curl -sfL --retry 3 -o "$A/$1" "$2"; }
+          get sky2.hdr https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_43d_clear_puresky_2k.hdr
+          get concrete_diff.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chipped_concrete/chipped_concrete_diff_2k.jpg
+          get concrete_nor.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chipped_concrete/chipped_concrete_nor_gl_2k.jpg
+          get concrete_rough.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chipped_concrete/chipped_concrete_rough_2k.jpg
+          ls -la "$A"
+      - name: render (EEVEE, Metal)
+        run: |
+          B=/Applications/Blender.app/Contents/MacOS/Blender
+          "$B" --version | head -1
+          O="$RUNNER_TEMP/out"; T=research/editing/blender/test-9913
+          s=$(date +%s)
+          "$B" -b --factory-startup --python research/editing/blender/roman_concrete.py -- "$T/timeline.json" "$RUNNER_TEMP/assets" "$O" 1080 1920 60 32 EEVEE 2>&1 | grep -E "ENGINE|Error|Traceback|Saved: .*f_0(001|300|600)" || true
+          e=$(date +%s); n=$(ls "$O"/f_*.png | wc -l | tr -d ' ')
+          echo "frames=$n seconds=$((e-s)) per_frame=$(echo "scale=2; ($e-$s)/$n" | bc)" | tee "$O/timing.txt"
+      - name: captions + narration
+        run: |
+          export PATH="$HOME/.reelmaker/conda/bin:$PATH"
+          ~/.reelmaker/venv/bin/python research/editing/blender/finish.py "$RUNNER_TEMP/out" research/editing/blender/test-9913/timeline.json research/editing/blender/test-9913/mix.wav "$RUNNER_TEMP/out/blender-mac-test.mp4" 60
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blender-mac-test
+          path: |
+            ${{ runner.temp }}/out/blender-mac-test.mp4
+            ${{ runner.temp }}/out/timing.txt
+          retention-days: 14
