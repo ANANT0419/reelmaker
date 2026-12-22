@@ -1,3 +1,4 @@
-# night-render test (build chat, Dec 22): held, then released to GitHub in quiet mode
-# builder: mac
+# night-render test: quiet GitHub build
+# test
+# builder: github
 0025-hampi-rome
