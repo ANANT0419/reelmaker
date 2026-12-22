@@ -1,7 +1,7 @@
 # Episode 0085: Kiritimati (Christmas Island, Kiribati), one of the first inhabited places to see New Year, is the low top of a >3 km undersea mountain (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
 id: "0085"
 slug: kiritimati-new-year-mountain
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-22
 special: true
 special_at: "2026-12-31T00:30:00Z"   # 06:00 IST Dec 31 (extra New Year special)
 voice: am_michael
@@ -33,7 +33,7 @@ claims:
   - {id: "c2", status: "fact", text: "Captain James Cook visited the atoll on Christmas Eve (24 December) 1777 and named it Christmas Island; its highest point, Joe's Hill, is about 13 m above sea level.", sources: ["https://en.wikipedia.org/wiki/Kiritimati"]}
   - {id: "c3", status: "estimate", text: "NOAA ETOPO1 puts the sea floor around the atoll at about 3,000-4,700 m deep (median ~3,300 m within ~90 km), so the atoll sits on a rise (part of the Line Islands chain) more than 3 km high.", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
   - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
-checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
 shots:
   - {id: "hook", say: "The first place to see New Year is Kiritimati.", claims: ["c1", "cd"]}
   - {id: "where", say: "It's part of Kiribati, in the middle of the Pacific.", claims: ["c1"]}

@@ -1,7 +1,7 @@
 # Episode 0086: Sydney at +65 m (all ice melted): the sea stops 2 m short of the Opera House's 67 m roof; half of Sydney's land under; the bridge arch (134 m) stays above (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
 id: "0086"
 slug: sydney-opera-65m
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-22
 special: true
 special_at: "2026-12-31T16:00:00Z"   # 21:30 IST Dec 31 (extra New Year special)
 voice: am_michael
@@ -35,7 +35,7 @@ claims:
   - {id: "c4", status: "estimate", text: "With the sea 65 m higher, only the top ~2 m of the Opera House's 67 m roof would stay above water.", sources: ["https://en.wikipedia.org/wiki/Sydney_Opera_House"]}
   - {id: "c6", status: "fact", text: "The Sydney Harbour Bridge measures 134 m from the top of its arch to water level.", sources: ["https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"]}
   - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
-checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
 shots:
   - {id: "hook", say: "The Sydney Opera House roof tops out at sixty-seven metres.", claims: ["c1", "cd"]}
   - {id: "nye", say: "And Sydney is one of the first big cities to ring in the New Year.", claims: ["c5"]}

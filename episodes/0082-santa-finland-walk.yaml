@@ -1,7 +1,7 @@
 # Episode 0082: Santa's Finland: drain ~30 m at the Kvarken and you could walk from Finland to Sweden; the land rises ~1 cm a year and may close the gulf in ~2,000 years (holiday map reel, research chat 2026-12-20; owner asked for extra holiday reels in the 0080 map style)
 id: "0082"
 slug: santa-finland-walk
-status: draft   # research chat 2026-12-20
+status: ready   # research chat 2026-12-22
 special: true
 special_at: "2026-12-24T16:00:00Z"   # 21:30 IST Dec 24 (extra Christmas special)
 voice: am_michael
@@ -35,7 +35,7 @@ claims:
   - {id: "c4", status: "fact", text: "Post-glacial land uplift in the Kvarken is almost 10 mm a year.", sources: ["https://en.wikipedia.org/wiki/Kvarken"]}
   - {id: "c5", status: "estimate", text: "It is estimated that within about 2,000 years the sea floor here will rise above water, splitting the Gulf of Bothnia into a southern gulf and a northern lake.", sources: ["https://en.wikipedia.org/wiki/Kvarken"]}
   - {id: "cd", status: "fact", text: "Map relief: NOAA ETOPO1 / ETOPO 2022; land imagery: NASA Blue Marble. Flooded and drained areas are computed from that data (connected to the open sea); water in photos is drawn to scale (illustrative).", sources: ["https://www.ncei.noaa.gov/products/etopo-global-relief-model"]}
-checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses).
+checks: []   # researched 2026-12-20 (research chat): Wikipedia + NOAA ETOPO data checks (flooded/drained areas computed with the same data the map uses). Sheet checked frame by frame 2026-12-22 (research chat): labels readable, counter and headlines clear, drowned landmark scaled from the data.
 shots:
   - {id: "hook", say: "Finland says Santa lives right on the Arctic Circle.", claims: ["c1", "cd"]}
   - {id: "sea", say: "To reach Sweden, his reindeer would have to cross the Gulf of Bothnia.", claims: ["c2"]}
