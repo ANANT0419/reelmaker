@@ -56,3 +56,11 @@ chat, and stops. Long chats cost far more per message on the Pro plan and lose d
 - trig_01By2QPM1gHvz9zDg2SboNCi editing batch-7 review (every 3 h; deletes itself once batch 7 builds).
 - trig_01XzQNxtv4HNxH38Uw58jvL1 Christmas reminder, Dec 17 04:30Z.
 - trig_01HPh95U3KXK9aPNmyVLzwdn old tick: disabled, can be deleted.
+
+## Update Dec 22 (read this first)
+- **Moving to a Claude Project.** Old long chats are being retired. Archived: thumbnails, breakout study, system auditor, scheduler. Still live: research & scripts, trend watch, editing (handing over to a fresh chat), build runner (night render job), dashboard, pipeline tick (trigger disabled). The Instagram chat could not be archived from here (owner does it in the app).
+- **Audience:** always English, US/English viewers first. Foreign topics are fine with a US-relatable angle. Hindi channels are only a source of topics.
+- **No more batches** (`research_new_batches: false`). Daily: a free GitHub competitor tracker (25-40 big Shorts channels, config/competitors.yaml) writes 8-12 numbered ideas in status/competitors.md. The owner picks 2-4; only picks go to research → build → post.
+- **Editing bar = Zack D. Films** (full 3D, a new shot every 2-4 words, a story with a twist): research/editing/refs/zackd/. A Blender test is under way. Blender 5.3.1 is on the owner's M1 Mac; it renders through the Mac's self-hosted runner, never by attaching the Mac.
+- **Night render:** Mac renders wait during the day; the owner taps "Start night render" (or tells the lead "render now") before bed and it runs unattended. A GitHub cloud fallback covers posting deadlines. `builder` is `github` until night mode works, then `mac`.
+- **Owner rules:** ask before starting anything; keep usage low; short plain updates; route module work to module chats.
