@@ -1,8 +1,6 @@
 episode: 0087-big-ben-65m.yaml
-  photo bigben: Christian David · CC BY-SA 4.0
 → reelmaker.narrate episodes/0087-big-ben-65m.yaml
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[0;93m2026-12-20 17:12:02.814725990 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-22 06:16:05.195515805 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
      hook:  0.12– 3.20s  9 words
      late:  3.20– 8.31s  18 words
      melt:  8.31–12.28s  13 words
@@ -23,30 +21,4 @@ final: /home/runner/work/reelmaker/reelmaker/out/0087-big-ben-65m/final.mp4
 video: /home/runner/work/reelmaker/reelmaker/out/0087-big-ben-65m/upload.mp4
 bigben · File:Palace of Westminster seen from the north bank of the Thames, London.jpg · CC BY-SA 4.0
 review: /home/runner/work/reelmaker/reelmaker/review/0087
-master: kept upload.mp4 as master-0087 (ep-1ec1e7dfcf9bf9c8)
-episode: 0088-liberty-65m.yaml
-  photo liberty: William Warby · CC BY 2.0
-→ reelmaker.narrate episodes/0088-liberty-65m.yaml
-[0;93m2026-12-20 17:26:15.941987038 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-     hook:  0.12– 3.65s  9 words
-     ball:  3.65– 6.81s  10 words
-   twenty:  6.81–10.90s  12 words
-     melt: 10.90–14.87s  13 words
-manhattan: 14.87–19.13s  12 words
-    drown: 19.13–22.58s  10 words
- question: 22.58–25.66s  8 words
-total 25.7s, 74 words, 2.88 words/s
-→ reelmaker.score episodes/0088-liberty-65m.yaml
-mix: /home/runner/work/reelmaker/reelmaker/work/0088/mix.wav
-→ reelmaker.drain episodes/0088-liberty-65m.yaml
-    0.0s / 25.7s
-    5.0s / 25.7s
-   10.0s / 25.7s
-   15.0s / 25.7s
-   20.0s / 25.7s
-   25.0s / 25.7s
-final: /home/runner/work/reelmaker/reelmaker/out/0088-liberty-65m/final.mp4
-video: /home/runner/work/reelmaker/reelmaker/out/0088-liberty-65m/upload.mp4
-liberty · File:Statue of Liberty, NY.jpg · CC BY 2.0
-review: /home/runner/work/reelmaker/reelmaker/review/0088
-master: kept upload.mp4 as master-0088 (ep-ef8c67aa685d02a3)
+master: kept upload.mp4 as master-0087 (ep-fb526f0e2407d880)
