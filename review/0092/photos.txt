@@ -1,0 +1,7 @@
+city: File:Kalibanga.jpg
+ghaggar: File:Ghaggar river in Panchkula.jpg
+goddess: File:Saraswati.jpg
+map: File:Sarasvati river.jpg
+rigveda: File:1500-1200 BCE Rigveda, manuscript page sample i, Mandala 1, Hymn 1 (Sukta 1), Adhyaya 1, lines 1.1.1 to 1.1.9, Sanskrit, Devanagari.jpg
+sat: File:Thar Desert satellite.jpg
+thar: File:Sam dunes (Jaisalmer).jpg
