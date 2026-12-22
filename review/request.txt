@@ -1,3 +1,3 @@
-# episodes to build on render/* branches (one per line)
-0003-iron-pillar
-0004-rani-ki-vav
+# night-render test (build chat, Dec 22): held, then released to GitHub in quiet mode
+# builder: mac
+0025-hampi-rome
