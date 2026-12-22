@@ -1,0 +1,120 @@
+# Episode 0092: Satellite images show a wide dry river course (palaeochannel) along the seasonal Ghaggar-Hakra into the Thar Desert, lined with hundreds of Indus Civilisation sites; many identify it with the Rigveda's Saraswati (contested); a 2017 study dated the sand and found the Himalayan Sutlej had left it about 8,000 years ago, before the cities were built (trend special, owner pick Dec 22)
+id: "0092"
+slug: lost-river-saraswati
+status: draft   # research chat 2026-12-22
+special: true   # trend special (docs/16-trends.md)
+special_at: "2026-12-26T10:30:00Z"   # 16:00 IST Dec 26 (trend chat)
+upload_title: "Satellites Found a Lost River Under India's Desert"   # statement
+voice: am_michael
+speed: 1.16
+subject_words: [SATELLITES, RIVER, DESERT, GHAGGAR, THAR, INDUS, SARASWATI, RIGVEDA, SUTLEJ]
+hashtags: ["#India", "#History", "#Archaeology", "#Shorts"]
+cover: {text: "A *lost river* under India's desert", image: sat, kicker: "SEEN FROM SPACE", color: subject}
+description: |
+  The Ghaggar-Hakra in north-west India and Pakistan is a small river that flows only in the monsoon. Satellite images show a wide ancient course along it, running into the Thar Desert, and hundreds of Indus Civilisation sites (2600-1900 BCE) line its dry bed.
+  Many people identify it with the Saraswati, the holy river praised in the Rigveda. That is debated. In 2017 scientists dated the buried sand and found the big Himalayan river, the Sutlej, had left this channel about 8,000 years ago, thousands of years before the cities; the monsoon still fed the valley.
+
+  Should we still call it the Saraswati? Tell me below.
+photos_wanted:
+  sat: {q: "Thar desert satellite image", need: "satellite image of the Thar Desert / Indus plain in north-west India and Pakistan"}
+  ghaggar: {q: "Ghaggar river", need: "the Ghaggar river today, a small or dry river bed in Haryana or Punjab"}
+  thar: {q: "Thar desert dunes Rajasthan", need: "sand dunes of the Thar Desert, Rajasthan, wide"}
+  map: {q: "Sarasvati river map Clift", need: "map of the Ghaggar-Hakra and its ancient palaeochannel"}
+  city: {q: "Kalibangan Harappan site", need: "excavated Indus Civilisation (Harappan) site at Kalibangan or Rakhigarhi"}
+  rigveda: {q: "Rigveda manuscript", need: "an old Rigveda manuscript page in Sanskrit"}
+  goddess: {q: "Saraswati painting Raja Ravi Varma", need: "painting of the goddess Saraswati"}
+photos:
+  map: "File:Sarasvati river.jpg"
+  city: "File:Kalibangan 2 Main street.jpg"
+  rigveda: "File:1500-1200 BCE Rigveda, manuscript page sample i, Mandala 1, Hymn 1 (Sukta 1), Adhyaya 1, lines 1.1.1 to 1.1.9, Sanskrit, Devanagari.jpg"
+  goddess: "File:Saraswati.jpg"
+
+claims:
+  - {id: c1, status: fact, text: "Satellite images held by ISRO and ONGC show a major ancient river course along the present Ghaggar; mapped palaeochannels run on into the Thar Desert (the Hakra course).", sources: ["https://en.wikipedia.org/wiki/Saraswati_River", "https://en.wikipedia.org/wiki/Ghaggar-Hakra_River"]}
+  - {id: c2, status: fact, text: "The Ghaggar-Hakra is an intermittent river in India and Pakistan that flows in force only during the monsoon.", sources: ["https://en.wikipedia.org/wiki/Ghaggar-Hakra_River"]}
+  - {id: c3, status: fact, text: "A large number of Mature Indus Civilisation sites (2600-1900 BCE) lie along the dried-up Ghaggar-Hakra; a 1974-77 survey by M.R. Mughal mapped over 400 sites along 300 miles of the Hakra; Kalibangan is one such site.", sources: ["https://en.wikipedia.org/wiki/Ghaggar-Hakra_River", "https://en.wikipedia.org/wiki/Kalibangan"]}
+  - {id: c4, status: fact, text: "The Saraswati is a deified river of the Rigveda, praised as a great river in all books but the fourth; it is also a goddess.", sources: ["https://en.wikipedia.org/wiki/Saraswati_River"]}
+  - {id: c5, status: contested, text: "Identifying the Ghaggar-Hakra with the Rigvedic Saraswati is debated: proposed since the 19th century, but the river had largely dried up by Vedic times.", sources: ["https://en.wikipedia.org/wiki/Ghaggar-Hakra_River", "https://en.wikipedia.org/wiki/Saraswati_River"]}
+  - {id: c6, status: fact, text: "Singh et al. (2017, Nature Communications 8:1617) dated the channel sands and found the Sutlej had left this course shortly after about 8,000 years ago, well before the Indus cities; the settlements grew along the abandoned valley, which the monsoon still fed.", sources: ["https://www.imperial.ac.uk/news/183368/scientists-show-himalayan-river-system-influenced/", "https://www.gla.ac.uk/research/az/suerc/news/headline_561782_en.html", "https://dro.dur.ac.uk/22810"]}
+checks: []   # researched 2026-12-22 (research chat). Read: Wikipedia Ghaggar-Hakra, Saraswati River; Imperial College and Glasgow releases on Singh et al. 2017. Own script; competitor Short used for the topic only. Identification with Saraswati marked contested.
+
+shots:
+  - id: hook
+    say: "Satellites spotted a lost river under India's desert."
+    claims: [c1]
+    template: photo
+    image: sat
+    top: {kicker: "SEEN FROM SPACE", head: "A LOST RIVER", color: subject}
+    hits: [{at: RIVER, fx: thud}]
+    visuals:
+      - {image: sat}
+  - id: today
+    say: "Today the Ghaggar barely flows outside the monsoon."
+    claims: [c2]
+    template: photo
+    image: ghaggar
+    top: {kicker: "NORTH-WEST INDIA", head: "THE GHAGGAR TODAY", color: sacred}
+    visuals:
+      - {image: ghaggar}
+  - id: channel
+    say: "But from above, an old riverbed runs on into the Thar Desert."
+    claims: [c1]
+    template: photo
+    image: map
+    top: {kicker: "THE OLD COURSE", head: "INTO THE DESERT", color: subject}
+    visuals:
+      - {image: thar}
+      - {at: RIVERBED, image: map, print: true, print_h: 800, tag: "MAP: TODAY'S RIVER AND THE ANCIENT COURSE"}
+  - id: cities
+    say: "Hundreds of ancient Indus towns line its dry bed."
+    claims: [c3]
+    template: photo
+    image: city
+    top: {kicker: "2600-1900 BC", head: "HUNDREDS OF TOWNS", color: emph}
+    hits: [{at: HUNDREDS, fx: boom}]
+    visuals:
+      - {image: city, print: true, print_h: 800, tag: "KALIBANGAN, RAJASTHAN"}
+  - id: saraswati
+    say: "Many believe it's the Saraswati, the holy river of the Rigveda."
+    claims: [c4, c5]
+    template: photo
+    image: rigveda
+    top: {kicker: "THE RIGVEDA", head: "THE SARASWATI?", color: sacred}
+    stamp: {kind: contested, x: 0.5, y: 0.9}
+    visuals:
+      - {image: goddess, print: true, print_h: 680, tag: "SARASWATI, RIVER AND GODDESS"}
+      - {at: RIGVEDA, image: rigveda, print: true, print_h: 800, tag: "A RIGVEDA MANUSCRIPT"}
+  - id: test
+    say: "In twenty seventeen, scientists dated the buried sand."
+    claims: [c6]
+    template: photo
+    image: thar
+    top: {kicker: "THE TEST, 2017", head: "DATING THE SAND", color: pivot}
+    visuals:
+      - {image: thar}
+  - id: sutlej
+    say: "The big Himalayan river, the Sutlej, had left this channel about eight thousand years ago."
+    claims: [c6]
+    template: photo
+    image: map
+    top: {kicker: "THE SUTLEJ", head: "GONE 8,000 YEARS AGO", color: pivot}
+    hits: [{at: LEFT, fx: boom}]
+    visuals:
+      - {image: map, print: true, print_h: 800}
+  - id: twist
+    say: "So the cities rose beside a valley the river had already left."
+    claims: [c6]
+    template: photo
+    image: city
+    top: {kicker: "THE TWIST", head: "THE RIVER WAS GONE", color: emph}
+    visuals:
+      - {image: city}
+  - id: question
+    say: "Should we still call it the Saraswati? Tell me below."
+    claims: [c5]
+    template: end_question
+    image: sat
+    top: {kicker: "LOST RIVER", head: "SARASWATI OR NOT?", color: sacred}
+    cta: "TELL ME IN THE COMMENTS"
+    visuals:
+      - {image: sat}
