@@ -1,11 +1,1 @@
-[
- {
-  "key": "render-check:render/night-test:",
-  "workflow": "render-check.yml",
-  "ref": "render/night-test",
-  "inputs": {},
-  "what": "0025-hampi-rome",
-  "held_at": "2026-12-22T14:36:40Z",
-  "deadline": "2026-12-23T10:36:40Z"
- }
-]
+[]
