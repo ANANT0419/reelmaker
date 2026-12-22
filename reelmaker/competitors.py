@@ -115,11 +115,12 @@ def markdown(r: dict) -> str:
          f"{len(r['channels'])} channels, {r['new_shorts_7d']} new Shorts in 7 days. Data: status/competitors.json.", "",
          "## Shortlist: pick by number (the owner picks; only picked ones are scripted)",
          "English for a US/English audience first; Hindi channels count half. The trend chat adds our title and angle in",
-         "status/shortlist.md; post within 48 h of the breakout while the topic is hot.", ""]
+         "status/shortlist.md only for the numbers the owner picks; 'post by' = 4 days after the competitor posted.", ""]
     for n, s in enumerate(r.get("shortlist", []), 1):
         L.append(f"{n}. **{s['title']}** ({s['channel']}, {s['genre']}{', Hindi' if s.get('lang') == 'hi' else ''}): "
                  f"{s['views']:,} views in {s['hours']} h, {s['vph']:,.0f}/h"
-                 + (f", {s['x_median']}x its median" if s.get('x_median') else "") + f" · {s['url']}")
+                 + (f", {s['x_median']}x its median" if s.get('x_median') else "")
+                 + f" · post by {(datetime.fromisoformat(s['published'].replace('Z', '+00:00')) + timedelta(days=4)):%b %d} · {s['url']}")
     L += ["",
          "## Breakouts (views/hour vs the channel's own median)"]
     L += [f"- **{s['x_median']}x** {s['channel']}: [{s['title']}]({s['url']}) · {s['views']:,} views in {s['hours']} h"

@@ -1,12 +1,10 @@
 {
- "at": "2026-12-22T08:23:50Z",
+ "at": "2026-12-22T14:24:05Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [
-  "christmas-history"
- ],
+ "hot": [],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -71,96 +69,6 @@
    ]
   },
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 2,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "livescience",
-     "topic": "christmas-history",
-     "title": "How did early Christians celebrate Christmas?",
-     "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 22,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "NHRC Full Commission sets aside order on children’s participation in Christmas celebrations",
-     "url": "https://www.thehindu.com/news/national/nhrc-full-commission-sets-aside-order-on-childrens-participation-in-christmas-celebrations/article71844183.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Inside Goa’s vaddos: How food and Christmas keep communities together",
-     "url": "https://www.thehindu.com/life-and-style/inside-goas-vaddos-how-food-and-christmas-keep-communities-together/article71840445.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "later",
-     "topic": "christmas-history",
-     "item": "All I want for Christmas is",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "arudra",
    "name": "Arudra Darshan (Chidambaram)",
    "state": "watch",
@@ -208,6 +116,80 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 2,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "kate middleton",
+     "traffic": 2000,
+     "news": [
+      "William drags Christmas tree as family laugh in festive photos"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "later",
+     "topic": "christmas-history",
+     "item": "All I want for Christmas is",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -370,43 +352,41 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 13,
+     "hours": 19,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregulari",
-   "name": "Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregulari",
+   "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+   "name": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregulari",
-     "title": "Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregularities, admission of ineligible candidates",
-     "url": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-syndicate-calls-for-judicial-probe-into-alleged-exam-irregularities-admission-of-ineligible-candidates/article71844167.ece",
+     "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+     "title": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+     "url": "https://www.thehindu.com/news/cities/Delhi/comprehensive-sop-being-prepared-for-all-heritage-sites-in-delhi-centre-to-sc/article71845142.ece",
      "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:jonny bairstow",
-   "name": "jonny bairstow",
+   "topic": "niche:Linking women’s reservation to delimitation will only reinforce male dominance, ",
+   "name": "Linking women’s reservation to delimitation will only reinforce male dominance, ",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:jonny bairstow",
-     "query": "jonny bairstow",
-     "traffic": 500,
-     "news": [
-      "PSL stars ready for replacement in IPL Names like Hasranga Bairstow in the church"
-     ],
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Linking women’s reservation to delimitation will only reinforce male dominance, ",
+     "title": "Linking women’s reservation to delimitation will only reinforce male dominance, says Krishna Byre Gowda",
+     "url": "https://www.thehindu.com/news/national/karnataka/linking-womens-reservation-to-delimitation-will-only-reinforce-male-dominance-says-krishna-byre-gowda/article71844861.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -834,8 +814,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }

@@ -5,7 +5,7 @@
   "13:00",
   "19:00"
  ],
- "buffer_min": 4,
+ "buffer_min": 0,
  "buffer_max": 20,
  "paused": false,
  "watchdog_stale_hours": 4,
@@ -24,5 +24,9 @@
  "builder": "github",
  "_about_builder": "Where review builds (render-check: photo scouting and rendering) run. mac = the owner's Mac (self-hosted runner, vars.REVIEW_RUNNER). github = GitHub's own cloud runner (free; the repo is public; no Mac needed, videos reach the owner via the previews branch and the run's artifact). Read from main by each build. docs/07-pipeline.md 'Where builds run'.",
  "ntfy_topic": "reelmaker-aea68c433066",
- "_about_ntfy": "Phone alerts (docs/17-scheduler.md 'Alerts'): install the ntfy app and subscribe to this topic. Late slots, failed Instagram posts and watchdog problems are pushed here. Change the name (and resubscribe) if strangers ever spam it."
+ "_about_ntfy": "Phone alerts (docs/17-scheduler.md 'Alerts'): install the ntfy app and subscribe to this topic. Late slots, failed Instagram posts and watchdog problems are pushed here. Change the name (and resubscribe) if strangers ever spam it.",
+ "mac_render": "night",
+ "_about_mac_render": "night = Mac builds (render-check, Blender) are HELD until the owner taps 'Start night render' (night-render.yml; status/night-queue.json lists them), so rendering doesn't slow the Mac by day. anytime = Mac builds start at once. A held job that would miss its time (a special's special_at minus 2 h, or night_max_wait_hours) builds on GitHub instead. Only applies while builder is mac. docs/07-pipeline.md 'Night render'.",
+ "night_start_ist": "23:00",
+ "night_max_wait_hours": 20
 }

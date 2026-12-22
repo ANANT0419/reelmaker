@@ -30,6 +30,7 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}", HANDOVER: "${{ inputs.handover }}"}
         run: |
           python3 -m reelmaker.clock || true
+          python3 -m reelmaker.night expire || true   # held night-render jobs past their deadline -> GitHub (docs/07)
           if [ "$HANDOVER" = "true" ]; then echo "start=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           python3 -c "from reelmaker import clock; print('start=' + ('false' if clock.loop_alive() else 'true'))" | tee -a "$GITHUB_OUTPUT"
   loop:
