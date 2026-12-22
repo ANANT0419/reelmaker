@@ -1,5 +1,4 @@
 # episodes to build on render/* branches (one per line)
-# holiday map reels (research chat), map format: GitHub runner
+# holiday map reels (research chat): rebuild 0087 (Hampstead label fix)
 # builder: github
 0087-big-ben-65m
-0088-liberty-65m
