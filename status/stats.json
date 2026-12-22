@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T12:16:46Z",
+ "at": "2026-12-22T13:53:27Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 45650,
   "subscriberCount": 140,
-  "videoCount": 74
+  "videoCount": 75
  },
  "channel_days": [
   [
@@ -901,7 +901,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1104,
+   "viewCount": 1105,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1567,7 +1567,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 519,
+   "viewCount": 520,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -1859,7 +1859,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 690,
+   "viewCount": 689,
    "likeCount": 21,
    "commentCount": 0,
    "sources": {
@@ -1897,7 +1897,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 95,
+   "viewCount": 94,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {
@@ -2205,7 +2205,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 554,
+   "viewCount": 553,
    "likeCount": 14,
    "commentCount": 0,
    "sources": {
@@ -2247,7 +2247,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 216,
+   "viewCount": 217,
    "likeCount": 10,
    "commentCount": 0,
    "sources": {
@@ -2480,7 +2480,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT41S",
-   "viewCount": 40,
+   "viewCount": 42,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
@@ -2626,7 +2626,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 34,
+   "viewCount": 33,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -2640,7 +2640,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 28,
+   "viewCount": 24,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -2654,7 +2654,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 22,
+   "viewCount": 27,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -2678,13 +2678,14 @@
    "video": "ELIh5PB00gw",
    "url": "https://youtube.com/shorts/ELIh5PB00gw",
    "title": "T. rex Lived Closer to You Than to Stegosaurus #Shorts",
-   "published": "2026-12-20T15:51:39Z",
-   "privacy": "private",
-   "publish_at": "2026-12-22T13:30:00Z",
+   "published": "2026-12-22T13:30:00Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 5,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0078",
