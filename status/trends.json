@@ -1,11 +1,11 @@
 {
- "at": "2026-12-22T06:24:05Z",
+ "at": "2026-12-22T07:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
  "hot": [
-  "vaikuntha-ekadashi"
+  "world:Bigg Boss (Hindi TV series) season 20"
  ],
  "topics": [
   {
@@ -71,63 +71,22 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
+   "topic": "world:Bigg Boss (Hindi TV series) season 20",
+   "name": "Bigg Boss (Hindi TV series) season 20",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 124,
-     "ratio": 10.8,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta Ekadashi Special Kolam🌸🙏. #shorts #vaikuntaekadashi #margazhikolam #minivlog #ekadashi #new",
-     "url": "https://youtube.com/shorts/EB671yF-AgM",
-     "channel": "Himani Iyer",
-     "views": 1561883,
-     "hours": 42,
-     "views_per_hour": 37371,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Happy Vaikuntha Ekadashi 🙏🪷 Om Namo Narayanaya! ❤️ #Shorts",
-     "url": "https://youtube.com/shorts/XUEagFRXYRI",
-     "channel": "Manoj Gudla",
-     "views": 1465686,
-     "hours": 45,
-     "views_per_hour": 32880,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "వైకుంఠ ఏకాదశి ప్రాముఖ్యత 🙏🏻",
-     "url": "https://youtube.com/shorts/8uoVoWF2KU8",
-     "channel": "Sai Sunder",
-     "views": 340112,
-     "hours": 47,
-     "views_per_hour": 7196,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
-     "url": "https://youtube.com/shorts/TALqMzGkDr0",
-     "channel": "A2B Tamizha",
-     "views": 218657,
-     "hours": 16,
-     "views_per_hour": 13833,
-     "level": "hot"
+     "description": "Season of television series",
+     "source": "wikitop_in",
+     "topic": "world:Bigg Boss (Hindi TV series) season 20",
+     "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
+     "project": "en.wikipedia",
+     "rank": 7,
+     "views": 46100,
+     "ratio": 18.1,
+     "level": "hot",
+     "world": true
     }
    ]
   },
@@ -202,23 +161,12 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "phoenix weather",
-     "traffic": 500,
-     "news": [
-      "Cold front to sweep across Arizona, bringing a sharp temperature drop"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "news",
      "feed": "livescience",
      "topic": "christmas-history",
      "title": "How did early Christians celebrate Christmas?",
      "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-     "hours": 20,
+     "hours": 21,
      "level": "rising"
     },
     {
@@ -433,41 +381,7 @@
      "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
      "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 11,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
-   "name": "Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
-     "title": "Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
-     "url": "https://www.thehindu.com/news/national/west-bengal/gangasagar-mela-wb-govt-to-consult-saints-on-sale-of-meat/article71841723.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
-   "name": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna wat",
-     "title": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna water since 1996",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-has-never-received-its-full-annual-quota-of-12-tmc-ft-of-krishna-water-since-1996/article71840709.ece",
-     "hours": 0,
+     "hours": 12,
      "level": "rising"
     }
    ]
@@ -595,6 +509,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 1330,
+     "median30": 124,
+     "ratio": 10.8,
+     "level": "rising"
     }
    ]
   },
@@ -878,6 +809,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
