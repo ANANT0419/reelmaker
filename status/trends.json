@@ -1,12 +1,14 @@
 {
- "at": "2026-12-23T07:23:50Z",
+ "at": "2026-12-23T12:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "solstice",
+  "vaikuntha-ekadashi",
   "world:PMSF",
-  "world:The Legend of Zelda (film)"
+  "world:The Legend of Zelda (film)",
+  "world:clima"
  ],
  "topics": [
   {
@@ -72,6 +74,67 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 324,
+     "median30": 134,
+     "ratio": 2.4,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
+     "url": "https://youtube.com/shorts/aVcsqutM5q0",
+     "channel": "Anmo Studios",
+     "views": 244861,
+     "hours": 30,
+     "views_per_hour": 8190,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
+     "url": "https://youtube.com/shorts/TALqMzGkDr0",
+     "channel": "A2B Tamizha",
+     "views": 309281,
+     "hours": 46,
+     "views_per_hour": 6752,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
+     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
+     "channel": "Hyd Festives",
+     "views": 569264,
+     "hours": 29,
+     "views_per_hour": 19481,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "part 1 #ttd #tirumala #vaikuntaekadasi #tirumaladarshan #ttdnews #swatantratv #viralshorts #explore",
+     "url": "https://youtube.com/shorts/cG_gpx-canQ",
+     "channel": "Swatantra Telugu News",
+     "views": 119986,
+     "hours": 21,
+     "views_per_hour": 5610,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:PMSF",
    "name": "PMSF",
    "state": "hot",
@@ -112,6 +175,26 @@
    ]
   },
   {
+   "topic": "world:clima",
+   "name": "clima",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "world:clima",
+     "query": "clima",
+     "traffic": 100000,
+     "news": [
+      "Clima para mañana y los próximos días en Los Ángeles: Disminuyen los vientos y persisten las bajas temperaturas"
+     ],
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
    "topic": "archaeology-news",
    "name": "Archaeology and heritage news",
    "state": "watch",
@@ -123,7 +206,7 @@
      "topic": "archaeology-news",
      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
      "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-     "hours": 13,
+     "hours": 18,
      "level": "rising"
     }
    ]
@@ -197,17 +280,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "done",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "christmas eve cold supermoon",
-     "traffic": 1000,
-     "news": [
-      "Cold Moon 2026: How and when to see the Christmas Eve supermoon"
-     ],
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -401,17 +473,17 @@
    ]
   },
   {
-   "topic": "niche:Bihar’s rock-cut caves enter India’s tentative UNESCO heritage list",
-   "name": "Bihar’s rock-cut caves enter India’s tentative UNESCO heritage list",
+   "topic": "niche:Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
+   "name": "Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Bihar’s rock-cut caves enter India’s tentative UNESCO heritage list",
-     "title": "Bihar’s rock-cut caves enter India’s tentative UNESCO heritage list",
-     "url": "https://www.thehindu.com/news/national/bihar/bihars-rock-cut-caves-enter-indias-tentative-unesco-heritage-list/article71845385.ece",
+     "topic": "niche:Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
+     "title": "Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
+     "url": "https://www.thehindu.com/news/national/uttar-pradesh/union-home-minister-amit-shah-ayodhya-visit-on-december-23-2026/article71848231.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -429,6 +501,40 @@
      "topic": "niche:Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage",
      "title": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage future influx, says Keralam CM",
      "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Srisailam temple to hold annual Arudrotsavam on December 24 night",
+   "name": "Srisailam temple to hold annual Arudrotsavam on December 24 night",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Srisailam temple to hold annual Arudrotsavam on December 24 night",
+     "title": "Srisailam temple to hold annual Arudrotsavam on December 24 night",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-to-hold-annual-arudrotsavam-on-december-24-night/article71848061.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Raj",
+   "name": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Raj",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Raj",
+     "title": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Rajeeve",
+     "url": "https://www.thehindu.com/news/national/kerala/udf-govt-has-failed-in-handling-pilgrim-rush-in-sabarimala-cpim-leader-p-rajeeve/article71848183.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -557,23 +663,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 324,
-     "median30": 134,
-     "ratio": 2.4,
-     "level": "rising"
     }
    ]
   },
