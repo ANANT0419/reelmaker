@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T02:24:19Z",
+ "at": "2026-12-23T06:16:34Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 45743,
+  "viewCount": 45917,
   "subscriberCount": 140,
-  "videoCount": 75
+  "videoCount": 76
  },
  "channel_days": [
   [
@@ -1306,7 +1306,6 @@
    "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 1,
     "YT_CHANNEL": 4,
     "YT_SEARCH": 14,
     "YT_OTHER_PAGE": 24,
@@ -1390,7 +1389,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 1772,
+   "viewCount": 1775,
    "likeCount": 48,
    "commentCount": 0,
    "sources": {
@@ -1498,7 +1497,7 @@
     "YT_SEARCH": 10,
     "YT_OTHER_PAGE": 6,
     "NOTIFICATION": 1,
-    "SHORTS": 440
+    "SHORTS": 437
    },
    "analytics": {
     "views": 461,
@@ -1705,7 +1704,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2461,
+   "viewCount": 2462,
    "likeCount": 62,
    "commentCount": 0,
    "sources": {
@@ -2184,6 +2183,14 @@
    "viewCount": 730,
    "likeCount": 20,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 5,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 20,
+    "YT_OTHER_PAGE": 5,
+    "SHORTS": 693
+   },
    "analytics": {
     "views": 729,
     "estimatedMinutesWatched": 70,
@@ -2215,9 +2222,17 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 563,
+   "viewCount": 568,
    "likeCount": 14,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 69,
+    "YT_OTHER_PAGE": 9,
+    "SHORTS": 459
+   },
    "analytics": {
     "views": 542,
     "estimatedMinutesWatched": 51,
@@ -2252,6 +2267,13 @@
    "viewCount": 218,
    "likeCount": 10,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 14,
+    "YT_OTHER_PAGE": 4,
+    "SHORTS": 194
+   },
    "analytics": {
     "views": 216,
     "estimatedMinutesWatched": 14,
@@ -2282,6 +2304,13 @@
    "viewCount": 143,
    "likeCount": 11,
    "commentCount": 1,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 7,
+    "YT_OTHER_PAGE": 3,
+    "SHORTS": 128
+   },
    "analytics": {
     "views": 143,
     "estimatedMinutesWatched": 28,
@@ -2309,9 +2338,17 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT45S",
-   "viewCount": 240,
+   "viewCount": 241,
    "likeCount": 14,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 1,
+    "NOTIFICATION": 2,
+    "SHORTS": 229
+   },
    "analytics": {
     "views": 240,
     "estimatedMinutesWatched": 45,
@@ -2342,6 +2379,14 @@
    "viewCount": 176,
    "likeCount": 6,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 22,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS": 141
+   },
    "analytics": {
     "views": 169,
     "estimatedMinutesWatched": 25,
@@ -2372,6 +2417,13 @@
    "viewCount": 136,
    "likeCount": 10,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 20,
+    "SHORTS": 109
+   },
    "analytics": {
     "views": 136,
     "estimatedMinutesWatched": 24,
@@ -2402,6 +2454,14 @@
    "viewCount": 424,
    "likeCount": 7,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 24,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS": 392
+   },
    "analytics": {
     "views": 424,
     "estimatedMinutesWatched": 48,
@@ -2440,6 +2500,12 @@
    "viewCount": 37,
    "likeCount": 4,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 6,
+    "YT_CHANNEL": 2,
+    "SHORTS": 23
+   },
    "analytics": {
     "views": 31,
     "estimatedMinutesWatched": 2,
@@ -2464,7 +2530,8 @@
    "duration": "PT43S",
    "viewCount": 21,
    "likeCount": 3,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0064",
@@ -2593,6 +2660,15 @@
    "viewCount": 185,
    "likeCount": 3,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 1,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 3,
+    "NOTIFICATION": 2,
+    "SHORTS": 168
+   },
    "analytics": {
     "views": 184,
     "estimatedMinutesWatched": 13,
@@ -2623,6 +2699,13 @@
    "viewCount": 43,
    "likeCount": 2,
    "commentCount": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 1,
+    "NOTIFICATION": 1,
+    "SHORTS": 10
+   },
    "analytics": {
     "views": 14,
     "estimatedMinutesWatched": 1,
@@ -2645,9 +2728,10 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 53,
+   "viewCount": 54,
    "likeCount": 2,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0075",
@@ -2660,7 +2744,8 @@
    "duration": "PT24S",
    "viewCount": 38,
    "likeCount": 2,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0076",
@@ -2673,7 +2758,8 @@
    "duration": "PT26S",
    "viewCount": 17,
    "likeCount": 2,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0077",
@@ -2684,22 +2770,24 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 90,
+   "viewCount": 93,
    "likeCount": 4,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0078",
    "video": "HdkXbzN2cIk",
    "url": "https://youtube.com/shorts/HdkXbzN2cIk",
    "title": "Farmers Digging a Well Found an Army of Clay Soldiers #Shorts",
-   "published": "2026-12-20T15:53:02Z",
-   "privacy": "private",
-   "publish_at": "2026-12-23T02:30:00Z",
+   "published": "2026-12-23T02:30:39Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 68,
+   "likeCount": 2,
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0079",
