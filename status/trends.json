@@ -1,12 +1,10 @@
 {
- "at": "2026-12-23T00:23:48Z",
+ "at": "2026-12-23T01:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [
-  "vaikuntha-ekadashi"
- ],
+ "hot": [],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -71,56 +69,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 134,
-     "ratio": 9.9,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
-     "url": "https://youtube.com/shorts/TALqMzGkDr0",
-     "channel": "A2B Tamizha",
-     "views": 303412,
-     "hours": 34,
-     "views_per_hour": 8976,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
-     "url": "https://youtube.com/shorts/aVcsqutM5q0",
-     "channel": "Anmo Studios",
-     "views": 131440,
-     "hours": 18,
-     "views_per_hour": 7345,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
-     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
-     "channel": "Hyd Festives",
-     "views": 293606,
-     "hours": 17,
-     "views_per_hour": 17049,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "archaeology-news",
    "name": "Archaeology and heritage news",
    "state": "watch",
@@ -132,7 +80,7 @@
      "topic": "archaeology-news",
      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
      "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -399,23 +347,6 @@
    ]
   },
   {
-   "topic": "niche:Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pil",
-   "name": "Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pil",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pil",
-     "title": "Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pilgrims",
-     "url": "https://www.thehindu.com/news/national/kerala/forest-dept-opposes-kumily-panchayat-move-to-give-facilities-for-sabarimala-pilgrims/article71845294.ece",
-     "hours": 3,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "niche:Trial for online booking of tickets for two temples from Jan. 6",
    "name": "Trial for online booking of tickets for two temples from Jan. 6",
    "state": "watch",
@@ -427,7 +358,7 @@
      "topic": "niche:Trial for online booking of tickets for two temples from Jan. 6",
      "title": "Trial for online booking of tickets for two temples from Jan. 6",
      "url": "https://www.thehindu.com/news/cities/chennai/trial-for-online-booking-of-tickets-for-two-temples-from-jan-6/article71846443.ece",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -555,6 +486,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 1330,
+     "median30": 134,
+     "ratio": 9.9,
+     "level": "rising"
     }
    ]
   },
