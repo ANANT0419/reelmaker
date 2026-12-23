@@ -1,12 +1,10 @@
 {
- "at": "2026-12-23T18:23:50Z",
+ "at": "2026-12-23T19:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "christmas-history",
   "solstice",
-  "vaikuntha-ekadashi",
   "world:PMSF",
   "world:The Legend of Zelda (film)"
  ],
@@ -35,102 +33,6 @@
      "views": 40600,
      "day": "2026-12-22",
      "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 1,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "simon cowell",
-     "traffic": 100,
-     "news": [
-      "Simon Cowell &amp; Fiancée Lauren Silverman Enjoy Beach Day in St. Barts Ahead of Christmas"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "olympiacos fc",
-     "traffic": 200,
-     "news": [
-      "5,000 Christmas Aid Parcels Distributed to Families in Need with Olympiacos Support"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "full moon supermoon",
-     "traffic": 20000,
-     "news": [
-      "How to watch the last supermoon of the year"
-     ],
-     "level": "hot"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -166,67 +68,6 @@
      "median30": 2352,
      "ratio": 2.4,
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 324,
-     "median30": 134,
-     "ratio": 2.4,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్య భక్తులకు అన్యాయమా? #Tirumala #VaikuntaEkadashi #VaikuntaDwaraDarshan #TTD #VIPDarshan",
-     "url": "https://youtube.com/shorts/3Hj_tUGiao8",
-     "channel": "Brahma UnCut",
-     "views": 508113,
-     "hours": 28,
-     "views_per_hour": 17851,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
-     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
-     "channel": "Hyd Festives",
-     "views": 700932,
-     "hours": 35,
-     "views_per_hour": 19901,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
-     "url": "https://youtube.com/shorts/aVcsqutM5q0",
-     "channel": "Anmo Studios",
-     "views": 267615,
-     "hours": 36,
-     "views_per_hour": 7455,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "part 1 #ttd #tirumala #vaikuntaekadasi #tirumaladarshan #ttdnews #swatantratv #viralshorts #explore",
-     "url": "https://youtube.com/shorts/cG_gpx-canQ",
-     "channel": "Swatantra Telugu News",
-     "views": 180661,
-     "hours": 27,
-     "views_per_hour": 6597,
-     "level": "hot"
     }
    ]
   },
@@ -318,6 +159,80 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 1,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "simon cowell",
+     "traffic": 100,
+     "news": [
+      "Simon Cowell &amp; Fiancée Lauren Silverman Enjoy Beach Day in St. Barts Ahead of Christmas"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -469,17 +384,17 @@
    ]
   },
   {
-   "topic": "niche:Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted ",
-   "name": "Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted ",
+   "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+   "name": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted ",
-     "title": "Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted in massive pilgrim rush to Sathram",
-     "url": "https://www.thehindu.com/news/national/kerala/sabarimala-last-minute-shift-of-spot-booking-centre-from-vandiperiyar-resulted-in-massive-pilgrim-rush-to-sathram/article71849404.ece",
+     "feed": "livescience",
+     "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+     "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+     "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
      "hours": 0,
      "level": "rising"
     }
@@ -625,6 +540,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 324,
+     "median30": 134,
+     "ratio": 2.4,
+     "level": "rising"
     }
    ]
   },
