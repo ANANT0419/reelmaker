@@ -1,11 +1,10 @@
 {
- "at": "2026-12-23T06:24:03Z",
+ "at": "2026-12-23T07:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "solstice",
-  "vaikuntha-ekadashi",
   "world:PMSF",
   "world:The Legend of Zelda (film)"
  ],
@@ -73,56 +72,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 324,
-     "median30": 134,
-     "ratio": 2.4,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
-     "url": "https://youtube.com/shorts/TALqMzGkDr0",
-     "channel": "A2B Tamizha",
-     "views": 306000,
-     "hours": 40,
-     "views_per_hour": 7687,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
-     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
-     "channel": "Hyd Festives",
-     "views": 474683,
-     "hours": 23,
-     "views_per_hour": 20438,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
-     "url": "https://youtube.com/shorts/aVcsqutM5q0",
-     "channel": "Anmo Studios",
-     "views": 216965,
-     "hours": 24,
-     "views_per_hour": 9078,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:PMSF",
    "name": "PMSF",
    "state": "hot",
@@ -174,7 +123,7 @@
      "topic": "archaeology-news",
      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
      "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -248,6 +197,17 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "done",
      "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "christmas eve cold supermoon",
+     "traffic": 1000,
+     "news": [
+      "Cold Moon 2026: How and when to see the Christmas Eve supermoon"
+     ],
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -458,18 +418,18 @@
    ]
   },
   {
-   "topic": "niche:Trial for online booking of tickets for two temples from Jan. 6",
-   "name": "Trial for online booking of tickets for two temples from Jan. 6",
+   "topic": "niche:Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage",
+   "name": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Trial for online booking of tickets for two temples from Jan. 6",
-     "title": "Trial for online booking of tickets for two temples from Jan. 6",
-     "url": "https://www.thehindu.com/news/cities/chennai/trial-for-online-booking-of-tickets-for-two-temples-from-jan-6/article71846443.ece",
-     "hours": 6,
+     "topic": "niche:Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage",
+     "title": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage future influx, says Keralam CM",
+     "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -597,6 +557,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 324,
+     "median30": 134,
+     "ratio": 2.4,
+     "level": "rising"
     }
    ]
   },
@@ -875,6 +852,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
