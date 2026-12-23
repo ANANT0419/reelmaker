@@ -1,10 +1,11 @@
 {
- "at": "2026-12-23T01:23:47Z",
+ "at": "2026-12-23T03:23:46Z",
  "fire": [
-  "niche:Ramayana (2026 film)",
+  "niche:Ramayana (2026 film)"
+ ],
+ "hot": [
   "solstice"
  ],
- "hot": [],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -16,9 +17,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 28,
-     "views": 68028,
-     "day": "2026-12-21",
+     "rank": 39,
+     "views": 57539,
+     "day": "2026-12-22",
      "level": "hot"
     },
     {
@@ -36,8 +37,8 @@
   {
    "topic": "solstice",
    "name": "Winter solstice",
-   "state": "fire",
-   "why": "2 hot sources",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
      "source": "wiki",
@@ -56,15 +57,6 @@
      "median30": 397,
      "ratio": 12.9,
      "level": "rising"
-    },
-    {
-     "source": "wikitop",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "rank": 27,
-     "views": 69518,
-     "day": "2026-12-21",
-     "level": "hot"
     }
    ]
   },
@@ -80,7 +72,7 @@
      "topic": "archaeology-news",
      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
      "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-     "hours": 7,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -358,7 +350,7 @@
      "topic": "niche:Trial for online booking of tickets for two temples from Jan. 6",
      "title": "Trial for online booking of tickets for two temples from Jan. 6",
      "url": "https://www.thehindu.com/news/cities/chennai/trial-for-online-booking-of-tickets-for-two-temples-from-jan-6/article71846443.ece",
-     "hours": 1,
+     "hours": 3,
      "level": "rising"
     }
    ]
