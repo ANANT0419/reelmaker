@@ -1,10 +1,12 @@
 {
- "at": "2026-12-23T03:23:46Z",
+ "at": "2026-12-23T04:23:51Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "solstice"
+  "solstice",
+  "world:PMSF",
+  "world:The Legend of Zelda (film)"
  ],
  "topics": [
   {
@@ -27,9 +29,9 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 6,
-     "views": 47500,
-     "day": "2026-12-21",
+     "rank": 10,
+     "views": 40600,
+     "day": "2026-12-22",
      "level": "hot"
     }
    ]
@@ -53,10 +55,59 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Newgrange",
-     "yesterday": 5123,
-     "median30": 397,
-     "ratio": 12.9,
+     "yesterday": 2633,
+     "median30": 400,
+     "ratio": 6.6,
      "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Stonehenge",
+     "yesterday": 5561,
+     "median30": 2352,
+     "ratio": 2.4,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "world:PMSF",
+   "name": "PMSF",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Chemical compound",
+     "source": "wikitop_in",
+     "topic": "world:PMSF",
+     "article": "PMSF",
+     "project": "en.wikipedia",
+     "rank": 4,
+     "views": 98800,
+     "ratio": 1487.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:The Legend of Zelda (film)",
+   "name": "The Legend of Zelda (film)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Upcoming film by Wes Ball",
+     "source": "wikitop",
+     "topic": "world:The Legend of Zelda (film)",
+     "article": "The_Legend_of_Zelda_(film)",
+     "project": null,
+     "rank": 9,
+     "views": 183252,
+     "ratio": 64.4,
+     "level": "hot",
+     "world": true
     }
    ]
   },
@@ -72,7 +123,7 @@
      "topic": "archaeology-news",
      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
      "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-     "hours": 9,
+     "hours": 10,
      "level": "rising"
     }
    ]
@@ -100,9 +151,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 155,
-     "median30": 39,
-     "ratio": 4.0,
+     "yesterday": 277,
+     "median30": 40,
+     "ratio": 7.0,
      "level": "rising"
     }
    ]
@@ -146,6 +197,17 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "done",
      "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "yaxel lendeborg",
+     "traffic": 1000,
+     "news": [
+      "NBA Mailbag: Favorite memories from Christmas Day games?"
+     ],
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -350,7 +412,7 @@
      "topic": "niche:Trial for online booking of tickets for two temples from Jan. 6",
      "title": "Trial for online booking of tickets for two temples from Jan. 6",
      "url": "https://www.thehindu.com/news/cities/chennai/trial-for-online-booking-of-tickets-for-two-temples-from-jan-6/article71846443.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
