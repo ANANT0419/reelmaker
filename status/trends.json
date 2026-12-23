@@ -1,12 +1,11 @@
 {
- "at": "2026-12-23T13:23:50Z",
+ "at": "2026-12-23T17:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "solstice",
-  "world:PMSF",
-  "world:The Legend of Zelda (film)"
+  "world:PMSF"
  ],
  "topics": [
   {
@@ -85,27 +84,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 98800,
-     "ratio": 1487.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:The Legend of Zelda (film)",
-   "name": "The Legend of Zelda (film)",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Upcoming film by Wes Ball",
-     "source": "wikitop",
-     "topic": "world:The Legend of Zelda (film)",
-     "article": "The_Legend_of_Zelda_(film)",
-     "project": null,
-     "rank": 9,
-     "views": 183252,
-     "ratio": 64.4,
+     "ratio": 17.0,
      "level": "hot",
      "world": true
     }
@@ -123,7 +102,7 @@
      "topic": "archaeology-news",
      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
      "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-     "hours": 19,
+     "hours": 23,
      "level": "rising"
     }
    ]
@@ -197,28 +176,6 @@
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "done",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "is the stock market open on christmas eve",
-     "traffic": 100,
-     "news": [
-      "23-Hour Stock Trading Was Meant to Change the Game. What’s Really Happened."
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "detroit weather",
-     "traffic": 100,
-     "news": [
-      "Strong wind gusts &amp; chances for strong to severe storms possible in Metro Detroit on Wednesday"
-     ],
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -412,51 +369,17 @@
    ]
   },
   {
-   "topic": "niche:Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
-   "name": "Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
+   "topic": "niche:Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted ",
+   "name": "Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted ",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
-     "title": "Amit Shah honours Ram Temple ‘martyrs’, targets rivals over caste politics",
-     "url": "https://www.thehindu.com/news/national/uttar-pradesh/union-home-minister-amit-shah-ayodhya-visit-on-december-23-2026/article71848231.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage",
-   "name": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage",
-     "title": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage future influx, says Keralam CM",
-     "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Raj",
-   "name": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Raj",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Raj",
-     "title": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Rajeeve",
-     "url": "https://www.thehindu.com/news/national/kerala/udf-govt-has-failed-in-handling-pilgrim-rush-in-sabarimala-cpim-leader-p-rajeeve/article71848183.ece",
+     "topic": "niche:Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted ",
+     "title": "Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted in massive pilgrim rush to Sathram",
+     "url": "https://www.thehindu.com/news/national/kerala/sabarimala-last-minute-shift-of-spot-booking-centre-from-vandiperiyar-resulted-in-massive-pilgrim-rush-to-sathram/article71849404.ece",
      "hours": 0,
      "level": "rising"
     }
