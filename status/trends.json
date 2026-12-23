@@ -1,10 +1,12 @@
 {
- "at": "2026-12-22T19:23:49Z",
+ "at": "2026-12-23T00:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "solstice"
  ],
- "hot": [],
+ "hot": [
+  "vaikuntha-ekadashi"
+ ],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -44,8 +46,8 @@
      "topic": "solstice",
      "article": "Winter_solstice",
      "yesterday": 69518,
-     "median30": 2321,
-     "ratio": 30.0,
+     "median30": 2492,
+     "ratio": 27.9,
      "level": "hot"
     },
     {
@@ -53,8 +55,8 @@
      "topic": "solstice",
      "article": "Newgrange",
      "yesterday": 5123,
-     "median30": 393,
-     "ratio": 13.0,
+     "median30": 397,
+     "ratio": 12.9,
      "level": "rising"
     },
     {
@@ -64,6 +66,56 @@
      "rank": 27,
      "views": 69518,
      "day": "2026-12-21",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 1330,
+     "median30": 134,
+     "ratio": 9.9,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Actress Roja Offers Prayers at Tirupati on Vaikunta Ekadasi#சினிமாசெய்திகள்#trending #marriage",
+     "url": "https://youtube.com/shorts/TALqMzGkDr0",
+     "channel": "A2B Tamizha",
+     "views": 303412,
+     "hours": 34,
+     "views_per_hour": 8976,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
+     "url": "https://youtube.com/shorts/aVcsqutM5q0",
+     "channel": "Anmo Studios",
+     "views": 131440,
+     "hours": 18,
+     "views_per_hour": 7345,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
+     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
+     "channel": "Hyd Festives",
+     "views": 293606,
+     "hours": 17,
+     "views_per_hour": 17049,
      "level": "hot"
     }
    ]
@@ -80,7 +132,7 @@
      "topic": "archaeology-news",
      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
      "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-     "hours": 1,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -97,7 +149,7 @@
      "name": "Arudra Darshan (Chidambaram)",
      "date": "2026-12-24",
      "post_on": "2026-12-23",
-     "days_left": 1,
+     "days_left": 0,
      "peak_last_year": 5291,
      "kind": "festival",
      "angle": "Nataraja at Chidambaram and the CERN statue",
@@ -109,7 +161,7 @@
      "topic": "arudra",
      "article": "Thiruvathira",
      "yesterday": 155,
-     "median30": 38,
+     "median30": 39,
      "ratio": 4.0,
      "level": "rising"
     }
@@ -127,7 +179,7 @@
      "name": "Burns Night (Scotland)",
      "date": "2027-01-25",
      "post_on": "2027-01-25",
-     "days_left": 34,
+     "days_left": 33,
      "peak_last_year": 30323,
      "kind": "festival",
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
@@ -148,34 +200,12 @@
      "name": "Christmas",
      "date": "2026-12-25",
      "post_on": "2026-12-24",
-     "days_left": 2,
+     "days_left": 1,
      "peak_last_year": 94674,
      "kind": "festival",
      "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
      "status": "done",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "princess charlotte pink manicure",
-     "traffic": 2000,
-     "news": [
-      "Royal Christmas cards: See the festive photos released by Europe&apos;s royal families"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "meghan harry family outing london",
-     "traffic": 500,
-     "news": [
-      "Meghan Markle and Prince Harry Star in New Photos from London Family Outing"
-     ],
-     "level": "rising"
     },
     {
      "source": "roundup",
@@ -193,9 +223,9 @@
     },
     {
      "source": "roundup",
-     "via": "later",
+     "via": "virlo",
      "topic": "christmas-history",
-     "item": "All I want for Christmas is",
+     "item": "Christmas Cheer",
      "level": "rising"
     },
     {
@@ -233,7 +263,7 @@
      "name": "Apollo 8 'Earthrise' photo (Dec 24, 1968)",
      "date": "2026-12-24",
      "post_on": "2026-12-24",
-     "days_left": 2,
+     "days_left": 1,
      "peak_last_year": 1407,
      "kind": "anniversary",
      "angle": "the photo taken by accident on the fourth orbit",
@@ -254,7 +284,7 @@
      "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 45,
+     "days_left": 44,
      "peak_last_year": 5849,
      "kind": "astronomy",
      "angle": "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring",
@@ -275,7 +305,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 24,
+     "days_left": 23,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -296,7 +326,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 18,
+     "days_left": 17,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -317,7 +347,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 22,
+     "days_left": 21,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -338,7 +368,7 @@
      "name": "Lunar New Year (Year of the Fire Goat)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 45,
+     "days_left": 44,
      "peak_last_year": 148558,
      "kind": "festival",
      "angle": "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links",
@@ -359,7 +389,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 9,
+     "days_left": 8,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -380,7 +410,7 @@
      "topic": "niche:Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pil",
      "title": "Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pilgrims",
      "url": "https://www.thehindu.com/news/national/kerala/forest-dept-opposes-kumily-panchayat-move-to-give-facilities-for-sabarimala-pilgrims/article71845294.ece",
-     "hours": 0,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -414,7 +444,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 15,
+     "days_left": 14,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -435,7 +465,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 12,
+     "days_left": 11,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -456,7 +486,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 12,
+     "days_left": 11,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -477,7 +507,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 34,
+     "days_left": 33,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -498,7 +528,7 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 23,
+     "days_left": 22,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
@@ -519,29 +549,12 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 30,
+     "days_left": 29,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 124,
-     "ratio": 10.8,
-     "level": "rising"
     }
    ]
   },
@@ -557,7 +570,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 21,
+     "days_left": 20,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -578,7 +591,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 24,
+     "days_left": 23,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -593,106 +606,106 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-23T00:23:48Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
+     "name": "Margaret (feat. Bleachers)",
+     "by": "Lana Del Rey",
+     "n": 126
+    },
+    {
      "name": "Avengers: Doomsday Theme",
      "by": "Vagda Music",
-     "n": 113
+     "n": 126
     },
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 95
+     "n": 115
     },
     {
      "name": "December Lights",
      "by": "Peaceful Reveries",
-     "n": 94
+     "n": 102
     },
     {
      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
      "by": "JADE, Lara Raj",
-     "n": 91
-    },
-    {
-     "name": "Margaret (feat. Bleachers)",
-     "by": "Lana Del Rey",
-     "n": 89
-    },
-    {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 64
+     "n": 68
     },
     {
      "name": "Dilruba Dilnasheen",
      "by": "Rito Riba, Siddhant kaushal",
-     "n": 60
-    },
-    {
-     "name": "two faced",
-     "by": "purc",
-     "n": 59
-    },
-    {
-     "name": "Tuu",
-     "by": "Harrdy Sandhu, MixSingh",
-     "n": 57
-    },
-    {
-     "name": "Aura Farming",
-     "by": "Mustafa Saboori",
-     "n": 54
+     "n": 64
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 54
+     "n": 62
     },
     {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
-     "n": 54
+     "name": "Christmas Cheer",
+     "by": "Mandy Madison",
+     "n": 60
+    },
+    {
+     "name": "Aura Farming",
+     "by": "Mustafa Saboori",
+     "n": 57
+    },
+    {
+     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
+     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 55
     },
     {
      "name": "Snowman",
      "by": "Sia",
-     "n": 49
+     "n": 55
     },
     {
-     "name": "Hot Cocoa Swing",
-     "by": "Peaceful Reveries",
-     "n": 46
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
+     "n": 55
+    },
+    {
+     "name": "two faced",
+     "by": "purc",
+     "n": 55
+    },
+    {
+     "name": "The End Of The World (From “Avengers: Doomsday”)",
+     "by": "SIENNA SPIRO",
+     "n": 53
     },
     {
      "name": "Runaway (feat. Pusha T)",
      "by": "Kanye West",
-     "n": 45
+     "n": 52
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-23T00:23:48Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
-     "name": "All I want for Christmas is",
-     "date": "December 18, 2026"
+     "name": "Not right now honey",
+     "date": "December 25, 2026"
     },
     {
-     "name": "Yearly recap",
-     "date": "December 18, 2026"
+     "name": "Had a bad day, maybe I should go for a walk",
+     "date": "December 25, 2026"
     },
     {
-     "name": "If you don't fail...",
-     "date": "December 18, 2026"
+     "name": "What's it like being married to a...?",
+     "date": "December 25, 2026"
     }
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-23T00:23:48Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -701,7 +714,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-23T00:23:48Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -747,7 +760,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-23T00:23:48Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -792,18 +805,13 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-23T00:23:48Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
      "name": "From 2027 manifestations to the Krillion craze, these trends and conversations ruled social media this week",
      "date": "Fri, 18 Dec 2026",
      "url": "https://www.socialketchup.in/whats-trending/trends-roundup-12921449"
-    },
-    {
-     "name": "If there's a viral healthy recipe on your feed, Diyaeatswell probably has a deadpan review of it",
-     "date": "Tue, 15 Dec 2026",
-     "url": "https://www.socialketchup.in/creators/diya-food-reviews-12912092"
     }
    ]
   },
