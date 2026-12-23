@@ -1,5 +1,0 @@
-hell: File:Hell Creek.jpg
-rock: File:Morrison Formation near Arches.jpg
-skull: File:Sue TRex Skull Full Frontal.JPG
-steg: File:HMNS Stegosaurus.jpg
-trex: File:FMNH SUE Trex.jpg
