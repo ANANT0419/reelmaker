@@ -1,14 +1,12 @@
 {
- "at": "2026-12-24T13:23:49Z",
+ "at": "2026-12-24T14:23:52Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
-  "world:Personal life of Clint Eastwood",
   "world:Scott Eastwood",
   "world:Sondra Locke"
  ],
@@ -55,10 +53,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "tucson weather",
+     "query": "mortgage rates",
      "traffic": 200,
      "news": [
-      "Arizona weather forecast: Phoenix under freeze warning ahead of chilly Christmas"
+      "A wave of homeowners are about to see their mortgage payments jump. Here’s why"
      ],
      "level": "rising"
     },
@@ -66,10 +64,21 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "donte divincenzo",
+     "query": "gen x",
+     "traffic": 100,
+     "news": [
+      "Gen X moms &apos;quiet-quitting&apos; Christmas"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "harriet",
      "traffic": 500,
      "news": [
-      "Sources: Timberwolves&apos; Donte DiVincenzo to return on Christmas from torn Achilles"
+      "Peter Phillips’s Wife Harriet Sperling Celebrates Major First as Member of the Royal Family"
      ],
      "level": "rising"
     },
@@ -79,7 +88,16 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 5,
+     "hours": 6,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Churches, streets of Hyderabad lit up for Christmas",
+     "url": "https://www.thehindu.com/news/national/telangana/churches-streets-of-hyderabad-lit-up-for-christmas/article71852992.ece",
+     "hours": 0,
      "level": "hot"
     },
     {
@@ -88,15 +106,6 @@
      "topic": "christmas-history",
      "title": "In pictures: How India is gearing up for Christmas 2026",
      "url": "https://www.thehindu.com/photos/christmas-2026-across-india-xmas-celebrations-in-different-cities-states/article71852262.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "After four years of liturgical strife, Christmas Mass returns to St. Mary’s Cathedral Basilica in Kochi",
-     "url": "https://www.thehindu.com/news/national/kerala/after-four-years-of-liturgical-strife-christmas-mass-returns-to-st-marys-cathedral-basilica-in-kochi/article71851864.ece",
      "hours": 0,
      "level": "hot"
     },
@@ -179,26 +188,6 @@
    ]
   },
   {
-   "topic": "world:Clint Eastwood filmography",
-   "name": "Clint Eastwood filmography",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "",
-     "source": "wikitop",
-     "topic": "world:Clint Eastwood filmography",
-     "article": "Clint_Eastwood_filmography",
-     "project": null,
-     "rank": 3,
-     "views": 643320,
-     "ratio": 275.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
    "topic": "world:National Payments Corporation of India",
    "name": "National Payments Corporation of India",
    "state": "hot",
@@ -233,26 +222,6 @@
      "rank": 8,
      "views": 77300,
      "ratio": 1160.6,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Personal life of Clint Eastwood",
-   "name": "Personal life of Clint Eastwood",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Personal life of Clint Eastwood",
-     "source": "wikitop",
-     "topic": "world:Personal life of Clint Eastwood",
-     "article": "Personal_life_of_Clint_Eastwood",
-     "project": null,
-     "rank": 10,
-     "views": 286401,
-     "ratio": 397.0,
      "level": "hot",
      "world": true
     }
@@ -495,7 +464,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -512,24 +481,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 19,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam bra",
-   "name": "Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam bra",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam bra",
-     "title": "Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam braces for festive rush",
-     "url": "https://www.thehindu.com/news/national/kerala/ro-ro-services-to-run-till-4-am-on-new-years-eve-as-fort-kochi-in-keralam-braces-for-festive-rush/article71852501.ece",
-     "hours": 0,
+     "hours": 20,
      "level": "rising"
     }
    ]
