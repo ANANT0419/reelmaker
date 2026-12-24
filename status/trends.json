@@ -1,10 +1,11 @@
 {
- "at": "2026-12-24T07:23:47Z",
+ "at": "2026-12-24T12:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "christmas-history",
+  "vaikuntha-ekadashi",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
@@ -82,10 +83,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "elsa pataky",
+     "query": "catherine, princess of wales",
      "traffic": 100,
      "news": [
-      "Elsa Pataky Keeps Christmas Dress Code in Australian Home"
+      "Kate Middleton Treated Princess Charlotte and Prince Louis to a Special Secret Outing Before Christmas"
      ],
      "level": "rising"
     },
@@ -95,15 +96,15 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 0,
+     "hours": 4,
      "level": "rising"
     },
     {
      "source": "news",
      "feed": "thehindu-national",
      "topic": "christmas-history",
-     "title": "Assam Bishop’s House clarifies pre-Christmas ‘dress code’",
-     "url": "https://www.thehindu.com/news/national/assam/assam-bishops-house-clarifies-pre-christmas-dress-code/article71849341.ece",
+     "title": "After four years of liturgical strife, Christmas Mass returns to St. Mary’s Cathedral Basilica in Kochi",
+     "url": "https://www.thehindu.com/news/national/kerala/after-four-years-of-liturgical-strife-christmas-mass-returns-to-st-marys-cathedral-basilica-in-kochi/article71851864.ece",
      "hours": 0,
      "level": "rising"
     },
@@ -155,6 +156,67 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Bhumana Karunakar Reddy accuses TTD of pro-VIP approach during Vaikunta Ekadasi",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/bhumana-karunakar-reddy-accuses-ttd-of-pro-vip-approach-during-vaikunta-ekadasi/article71852111.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "సామాన్య భక్తులకు అన్యాయమా? #Tirumala #VaikuntaEkadashi #VaikuntaDwaraDarshan #TTD #VIPDarshan",
+     "url": "https://youtube.com/shorts/3Hj_tUGiao8",
+     "channel": "Brahma UnCut",
+     "views": 520434,
+     "hours": 46,
+     "views_per_hour": 11201,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
+     "url": "https://youtube.com/shorts/UuOIW__RPE4",
+     "channel": "mouli__vlogs",
+     "views": 452973,
+     "hours": 24,
+     "views_per_hour": 19070,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "చార్మినార్‌ వద్ద గంగా హారతి ఎందుకింత అభ్యంతరం | Hyderabad Charminar Ganga Aarti | Pallavi Sanathan",
+     "url": "https://youtube.com/shorts/tE7rbjS4vpQ",
+     "channel": "Pallavi Sanatan",
+     "views": 310635,
+     "hours": 47,
+     "views_per_hour": 6625,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "When the Goddesses Quarrel with Srivaru | Pranaya Kalahotsavam, Tirumala, 25 Dec 2026",
+     "url": "https://youtube.com/shorts/O-kdOZQsVF0",
+     "channel": "Telusukundaama?",
+     "views": 187459,
+     "hours": 25,
+     "views_per_hour": 7645,
+     "level": "hot"
     }
    ]
   },
@@ -475,7 +537,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 12,
+     "hours": 17,
      "level": "rising"
     }
    ]
@@ -492,23 +554,23 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 13,
+     "hours": 18,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautione",
-   "name": "Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautione",
+   "topic": "niche:Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam bra",
+   "name": "Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam bra",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautione",
-     "title": "Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautioned",
-     "url": "https://www.thehindu.com/news/national/kerala/sabarimala-food-safety-checks-stepped-up-pilgrims-with-heart-ailments-cautioned/article71851675.ece",
+     "topic": "niche:Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam bra",
+     "title": "Ro-Ro services to run till 4 a.m. on New Year’s Eve as Fort Kochi in Keralam braces for festive rush",
+     "url": "https://www.thehindu.com/news/national/kerala/ro-ro-services-to-run-till-4-am-on-new-years-eve-as-fort-kochi-in-keralam-braces-for-festive-rush/article71852501.ece",
      "hours": 0,
      "level": "rising"
     }
