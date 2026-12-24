@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T18:24:02Z",
+ "at": "2026-12-24T18:58:29Z",
  "fire": [
-  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "christmas-history",
   "vaikuntha-ekadashi",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
@@ -15,10 +15,37 @@
  ],
  "topics": [
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
    "state": "fire",
    "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 69,
+     "views": 51558,
+     "day": "2026-12-23",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 14,
+     "views": 35900,
+     "day": "2026-12-23",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
      "source": "calendar",
@@ -56,10 +83,21 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
-     "query": "christmas images",
+     "query": "merry christmas song",
      "traffic": 200,
      "news": [
-      "38 Hilarious Photos That Prove Christmas Is The Funniest Holiday Hands Down"
+      "How the Carpenters Turned Their Choir Teacher’s Decades-Old Lyrics into the Holiday Classic ‘Merry Christmas, Darling’"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "happy christmas day",
+     "traffic": 200,
+     "news": [
+      "Why the King&apos;s Christmas message is coming from Highgrove this year"
      ],
      "level": "rising"
     },
@@ -67,12 +105,12 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "emma heming willis",
-     "traffic": 20000,
+     "query": "meghan markle princess lilibet video",
+     "traffic": 2000,
      "news": [
-      "My husband Bruce Willis has FTD. We don&apos;t know who else does | Opinion"
+      "Princess Lilibet Looks So Grown Up in a New Holiday Post From Duchess Meghan"
      ],
-     "level": "hot"
+     "level": "rising"
     },
     {
      "source": "news",
@@ -80,7 +118,7 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 10,
+     "hours": 11,
      "level": "rising"
     },
     {
@@ -144,33 +182,6 @@
    ]
   },
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 69,
-     "views": 51558,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 14,
-     "views": 35900,
-     "day": "2026-12-23",
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "vaikuntha-ekadashi",
    "name": "Vaikuntha Ekadashi",
    "state": "hot",
@@ -182,9 +193,9 @@
      "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
      "url": "https://youtube.com/shorts/UuOIW__RPE4",
      "channel": "mouli__vlogs",
-     "views": 652508,
+     "views": 656689,
      "hours": 30,
-     "views_per_hour": 21927,
+     "views_per_hour": 21650,
      "level": "hot"
     },
     {
@@ -193,9 +204,9 @@
      "title": "Om namo Venkateshaya🙇🏻‍♀️✨",
      "url": "https://youtube.com/shorts/yL-oNCrKfHk",
      "channel": "Hello NRK",
-     "views": 345479,
-     "hours": 34,
-     "views_per_hour": 10092,
+     "views": 347706,
+     "hours": 35,
+     "views_per_hour": 9990,
      "level": "hot"
     },
     {
@@ -204,9 +215,9 @@
      "title": "When the Goddesses Quarrel with Srivaru | Pranaya Kalahotsavam, Tirumala, 25 Dec 2026",
      "url": "https://youtube.com/shorts/O-kdOZQsVF0",
      "channel": "Telusukundaama?",
-     "views": 256030,
+     "views": 260674,
      "hours": 31,
-     "views_per_hour": 8388,
+     "views_per_hour": 8382,
      "level": "hot"
     },
     {
@@ -215,9 +226,9 @@
      "title": "Complete tirumala details below⬇️🙏",
      "url": "https://youtube.com/shorts/PCOhXsz5fxo",
      "channel": "Hello NRK",
-     "views": 98893,
+     "views": 101610,
      "hours": 16,
-     "views_per_hour": 6221,
+     "views_per_hour": 6169,
      "level": "hot"
     }
    ]
@@ -539,7 +550,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 23,
+     "hours": 24,
      "level": "rising"
     }
    ]
@@ -556,7 +567,7 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -596,36 +607,19 @@
    ]
   },
   {
-   "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
-   "name": "Portrait Sculpture Uncovered in Ancient City of Perre",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "archaeology.org",
-     "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
-     "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
-     "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 24,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:hanuman ansh",
-   "name": "hanuman ansh",
+   "topic": "niche:ceramica cleopatra vs al ahly",
+   "name": "ceramica cleopatra vs al ahly",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:hanuman ansh",
-     "query": "hanuman ansh",
-     "traffic": 200,
+     "geo": "US",
+     "topic": "niche:ceramica cleopatra vs al ahly",
+     "query": "ceramica cleopatra vs al ahly",
+     "traffic": 500,
      "news": [
-      "Opinion | &apos;Ramayana&apos; To &apos;Hanuman Ansh&apos;, Why India&apos;s Box Office Is Suddenly Full Of Gods And Gurus"
+      "Ceramica Cleopatra vs Al Ahly SC prediction and betting tips 24 December 2026"
      ],
      "level": "rising"
     }
@@ -642,7 +636,7 @@
      "geo": "IN",
      "topic": "niche:ozempic",
      "query": "ozempic",
-     "traffic": 100,
+     "traffic": 200,
      "news": [
       "Tamannaah Bhatia Breaks Silence On Ozempic Rumours, &quot;A Woman&apos;s Body Is Constantly Changing&quot;"
      ],
@@ -773,15 +767,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "sankranti",
-     "title": "APSRTC to operate 7,554 special buses for Sankranti",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-to-operate-7554-special-buses-for-sankranti/article71853467.ece",
-     "hours": 0,
-     "level": "rising"
     }
    ]
   },
@@ -1107,6 +1092,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
