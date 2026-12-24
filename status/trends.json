@@ -1,10 +1,11 @@
 {
- "at": "2026-12-24T15:23:50Z",
+ "at": "2026-12-24T18:24:02Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "christmas-history",
+  "vaikuntha-ekadashi",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
@@ -14,37 +15,10 @@
  ],
  "topics": [
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 69,
-     "views": 51558,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 14,
-     "views": 35900,
-     "day": "2026-12-23",
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
      "source": "calendar",
@@ -80,12 +54,12 @@
     },
     {
      "source": "gtrends",
-     "geo": "US",
+     "geo": "IN",
      "topic": "christmas-history",
-     "query": "nfl game today",
-     "traffic": 1000,
+     "query": "christmas images",
+     "traffic": 200,
      "news": [
-      "The best way to spread Christmas cheer is previewing high-stakes NFL games for all to hear"
+      "38 Hilarious Photos That Prove Christmas Is The Funniest Holiday Hands Down"
      ],
      "level": "rising"
     },
@@ -93,34 +67,12 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "paige spiranac",
-     "traffic": 200,
+     "query": "emma heming willis",
+     "traffic": 20000,
      "news": [
-      "Paige Spiranac kicks off the holidays with Christmas costumes that definitely bring the holiday cheer"
+      "My husband Bruce Willis has FTD. We don&apos;t know who else does | Opinion"
      ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "tinubu",
-     "traffic": 200,
-     "news": [
-      "Nigeria Christmas"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "500000 scratch off sold before christmas",
-     "traffic": 200,
-     "news": [
-      "Local store sells $500K scratch-off just before Christmas"
-     ],
-     "level": "rising"
+     "level": "hot"
     },
     {
      "source": "news",
@@ -128,7 +80,7 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 7,
+     "hours": 10,
      "level": "rising"
     },
     {
@@ -188,6 +140,85 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 69,
+     "views": 51558,
+     "day": "2026-12-23",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 14,
+     "views": 35900,
+     "day": "2026-12-23",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
+     "url": "https://youtube.com/shorts/UuOIW__RPE4",
+     "channel": "mouli__vlogs",
+     "views": 652508,
+     "hours": 30,
+     "views_per_hour": 21927,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Om namo Venkateshaya🙇🏻‍♀️✨",
+     "url": "https://youtube.com/shorts/yL-oNCrKfHk",
+     "channel": "Hello NRK",
+     "views": 345479,
+     "hours": 34,
+     "views_per_hour": 10092,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "When the Goddesses Quarrel with Srivaru | Pranaya Kalahotsavam, Tirumala, 25 Dec 2026",
+     "url": "https://youtube.com/shorts/O-kdOZQsVF0",
+     "channel": "Telusukundaama?",
+     "views": 256030,
+     "hours": 31,
+     "views_per_hour": 8388,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Complete tirumala details below⬇️🙏",
+     "url": "https://youtube.com/shorts/PCOhXsz5fxo",
+     "channel": "Hello NRK",
+     "views": 98893,
+     "hours": 16,
+     "views_per_hour": 6221,
+     "level": "hot"
     }
    ]
   },
@@ -508,40 +539,57 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 20,
+     "hours": 23,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
-   "name": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+   "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
+   "name": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "livescience",
+     "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
+     "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
+     "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
+     "hours": 2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+   "name": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
-     "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
-     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+     "topic": "niche:Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+     "title": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+     "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
      "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame ",
-   "name": "Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame ",
+   "topic": "niche:From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
+   "name": "From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame ",
-     "title": "Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame game",
-     "url": "https://www.thehindu.com/news/national/kerala/meet-proposes-more-pilgrim-facilities-at-sabarimala-tdb-chief-rules-out-blame-game/article71853088.ece",
+     "topic": "niche:From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
+     "title": "From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
+     "url": "https://www.thehindu.com/news/national/kerala/from-chavittunatakam-to-mat-weaving-saras-mela-celebrates-diversity/article71853577.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -559,7 +607,45 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 21,
+     "hours": 24,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:hanuman ansh",
+   "name": "hanuman ansh",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:hanuman ansh",
+     "query": "hanuman ansh",
+     "traffic": 200,
+     "news": [
+      "Opinion | &apos;Ramayana&apos; To &apos;Hanuman Ansh&apos;, Why India&apos;s Box Office Is Suddenly Full Of Gods And Gurus"
+     ],
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:ozempic",
+   "name": "ozempic",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:ozempic",
+     "query": "ozempic",
+     "traffic": 100,
+     "news": [
+      "Tamannaah Bhatia Breaks Silence On Ozempic Rumours, &quot;A Woman&apos;s Body Is Constantly Changing&quot;"
+     ],
      "level": "rising"
     }
    ]
@@ -687,6 +773,15 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "sankranti",
+     "title": "APSRTC to operate 7,554 special buses for Sankranti",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-to-operate-7554-special-buses-for-sankranti/article71853467.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
@@ -1012,8 +1107,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
