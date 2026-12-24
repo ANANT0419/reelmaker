@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T19:23:48Z",
+ "at": "2026-12-24T20:23:45Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "christmas-history",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
@@ -14,37 +14,10 @@
  ],
  "topics": [
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 69,
-     "views": 51558,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 14,
-     "views": 35900,
-     "day": "2026-12-23",
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
      "source": "calendar",
@@ -82,10 +55,10 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
-     "query": "christmas card",
+     "query": "christmas carols",
      "traffic": 100,
      "news": [
-      "Kate Middleton’s New Family Christmas Photos Include a Sweet Moment With Princess Charlotte"
+      "Kate Middleton Gets ‘into the Christmas Spirit’ with Festive Wreath Making"
      ],
      "level": "rising"
     },
@@ -93,10 +66,21 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
-     "query": "merry christmas song",
-     "traffic": 200,
+     "query": "merry christmas wishes 2026",
+     "traffic": 100,
      "news": [
-      "How the Carpenters Turned Their Choir Teacher’s Decades-Old Lyrics into the Holiday Classic ‘Merry Christmas, Darling’"
+      "Christians worldwide share faith and joy on Christmas: See the moment"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "shimla weather",
+     "traffic": 500,
+     "news": [
+      "Snow, celebrations, gridlock? Shimla, Kullu, Manali stare at Christmas rush"
      ],
      "level": "rising"
     },
@@ -104,21 +88,32 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "nba games today",
-     "traffic": 5000,
-     "news": [
-      "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "meghan markle princess lilibet video",
+     "query": "bill murray",
      "traffic": 2000,
      "news": [
-      "Princess Lilibet Looks So Grown Up in a New Holiday Post From Duchess Meghan"
+      "38 Years Later, Bill Murray&apos;s Best Scrooged Line Is Still The Greatest Christmas Eve Quote"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "beyond the gates",
+     "traffic": 200,
+     "news": [
+      "Why Beyond the Gates Is Repeating an Episode on Christmas Eve and When It Returns"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "weather atlanta",
+     "traffic": 200,
+     "news": [
+      "Christmas Eve snow chance in Atlanta: Flurries spotted in Cobb, Cherokee"
      ],
      "level": "rising"
     },
@@ -128,8 +123,17 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 11,
-     "level": "rising"
+     "hours": 12,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Christmas Eve brings families together at Madurai churches",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
+     "hours": 0,
+     "level": "hot"
     },
     {
      "source": "news",
@@ -138,7 +142,7 @@
      "title": "Churches, streets of Hyderabad lit up for Christmas",
      "url": "https://www.thehindu.com/news/national/telangana/churches-streets-of-hyderabad-lit-up-for-christmas/article71852992.ece",
      "hours": 0,
-     "level": "rising"
+     "level": "hot"
     },
     {
      "source": "roundup",
@@ -188,6 +192,33 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 69,
+     "views": 51558,
+     "day": "2026-12-23",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 14,
+     "views": 35900,
+     "day": "2026-12-23",
+     "level": "hot"
     }
    ]
   },
@@ -508,7 +539,7 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -560,25 +591,6 @@
      "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
      "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:ceramica cleopatra vs al ahly",
-   "name": "ceramica cleopatra vs al ahly",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:ceramica cleopatra vs al ahly",
-     "query": "ceramica cleopatra vs al ahly",
-     "traffic": 500,
-     "news": [
-      "Ceramica Cleopatra vs Al Ahly LIVE, Score and Egyptian Premier League Updates (2-1)"
-     ],
      "level": "rising"
     }
    ]
