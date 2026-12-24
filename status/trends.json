@@ -1,11 +1,10 @@
 {
- "at": "2026-12-24T12:23:47Z",
+ "at": "2026-12-24T13:23:49Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "christmas-history",
-  "vaikuntha-ekadashi",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
@@ -15,37 +14,10 @@
  ],
  "topics": [
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 69,
-     "views": 51558,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 14,
-     "views": 35900,
-     "day": "2026-12-23",
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
      "source": "calendar",
@@ -83,10 +55,21 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "catherine, princess of wales",
-     "traffic": 100,
+     "query": "tucson weather",
+     "traffic": 200,
      "news": [
-      "Kate Middleton Treated Princess Charlotte and Prince Louis to a Special Secret Outing Before Christmas"
+      "Arizona weather forecast: Phoenix under freeze warning ahead of chilly Christmas"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "donte divincenzo",
+     "traffic": 500,
+     "news": [
+      "Sources: Timberwolves&apos; Donte DiVincenzo to return on Christmas from torn Achilles"
      ],
      "level": "rising"
     },
@@ -96,8 +79,17 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 4,
-     "level": "rising"
+     "hours": 5,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "In pictures: How India is gearing up for Christmas 2026",
+     "url": "https://www.thehindu.com/photos/christmas-2026-across-india-xmas-celebrations-in-different-cities-states/article71852262.ece",
+     "hours": 0,
+     "level": "hot"
     },
     {
      "source": "news",
@@ -106,7 +98,7 @@
      "title": "After four years of liturgical strife, Christmas Mass returns to St. Mary’s Cathedral Basilica in Kochi",
      "url": "https://www.thehindu.com/news/national/kerala/after-four-years-of-liturgical-strife-christmas-mass-returns-to-st-marys-cathedral-basilica-in-kochi/article71851864.ece",
      "hours": 0,
-     "level": "rising"
+     "level": "hot"
     },
     {
      "source": "roundup",
@@ -160,62 +152,28 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Bhumana Karunakar Reddy accuses TTD of pro-VIP approach during Vaikunta Ekadasi",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/bhumana-karunakar-reddy-accuses-ttd-of-pro-vip-approach-during-vaikunta-ekadasi/article71852111.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్య భక్తులకు అన్యాయమా? #Tirumala #VaikuntaEkadashi #VaikuntaDwaraDarshan #TTD #VIPDarshan",
-     "url": "https://youtube.com/shorts/3Hj_tUGiao8",
-     "channel": "Brahma UnCut",
-     "views": 520434,
-     "hours": 46,
-     "views_per_hour": 11201,
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 69,
+     "views": 51558,
+     "day": "2026-12-23",
      "level": "hot"
     },
     {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
-     "url": "https://youtube.com/shorts/UuOIW__RPE4",
-     "channel": "mouli__vlogs",
-     "views": 452973,
-     "hours": 24,
-     "views_per_hour": 19070,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "చార్మినార్‌ వద్ద గంగా హారతి ఎందుకింత అభ్యంతరం | Hyderabad Charminar Ganga Aarti | Pallavi Sanathan",
-     "url": "https://youtube.com/shorts/tE7rbjS4vpQ",
-     "channel": "Pallavi Sanatan",
-     "views": 310635,
-     "hours": 47,
-     "views_per_hour": 6625,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "When the Goddesses Quarrel with Srivaru | Pranaya Kalahotsavam, Tirumala, 25 Dec 2026",
-     "url": "https://youtube.com/shorts/O-kdOZQsVF0",
-     "channel": "Telusukundaama?",
-     "views": 187459,
-     "hours": 25,
-     "views_per_hour": 7645,
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 14,
+     "views": 35900,
+     "day": "2026-12-23",
      "level": "hot"
     }
    ]
@@ -537,7 +495,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 17,
+     "hours": 18,
      "level": "rising"
     }
    ]
@@ -554,7 +512,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
