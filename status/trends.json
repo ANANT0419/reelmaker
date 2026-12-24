@@ -1,11 +1,10 @@
 {
- "at": "2026-12-24T03:23:47Z",
+ "at": "2026-12-24T04:23:50Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "solstice",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
@@ -34,6 +33,15 @@
      "level": "watch"
     },
     {
+     "source": "wiki",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "yesterday": 22151,
+     "median30": 8512,
+     "ratio": 2.6,
+     "level": "rising"
+    },
+    {
      "source": "wikitop_in",
      "topic": "christmas-history",
      "article": "Christmas_and_holiday_season",
@@ -47,10 +55,32 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "meghan markle princess lilibet video",
-     "traffic": 2000,
+     "query": "dakota johnson",
+     "traffic": 500,
      "news": [
-      "Meghan Markle Gives New Glimpse of Princess Lilibet, 5, in Cozy Holiday Video"
+      "Inside Dakota Johnson and MGK’s First Holiday Plans as a Couple (Exclusive Source)"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "jokic",
+     "traffic": 500,
+     "news": [
+      "Is this Denver Nuggets center the best NBA Christmas player ever?"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "demar derozan",
+     "traffic": 500,
+     "news": [
+      "DeMar DeRozan gets his Christmas wish in NBA Year 18"
      ],
      "level": "rising"
     },
@@ -78,7 +108,7 @@
      "topic": "christmas-history",
      "title": "A pricier Christmas: Bengaluru bakeries sweeten the season at a cost",
      "url": "https://www.thehindu.com/news/national/karnataka/a-pricier-christmas-bengaluru-bakeries-sweeten-the-season-at-a-cost/article71849111.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "hot"
     },
     {
@@ -87,7 +117,7 @@
      "topic": "christmas-history",
      "title": "How Thiruvananthapuram’s coast lights up for Christmas",
      "url": "https://www.thehindu.com/society/christmas-celebrations-thiruvananthapuram-coast-light-shows/article71844568.ece",
-     "hours": 4,
+     "hours": 5,
      "level": "hot"
     },
     {
@@ -169,32 +199,6 @@
    ]
   },
   {
-   "topic": "solstice",
-   "name": "Winter solstice",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 30025,
-     "median30": 2497,
-     "ratio": 12.0,
-     "level": "hot"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Newgrange",
-     "yesterday": 1016,
-     "median30": 404,
-     "ratio": 2.5,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "world:Clint Eastwood filmography",
    "name": "Clint Eastwood filmography",
    "state": "hot",
@@ -248,7 +252,7 @@
      "project": "en.wikipedia",
      "rank": 8,
      "views": 77300,
-     "ratio": 1475.9,
+     "ratio": 1160.6,
      "level": "hot",
      "world": true
     }
@@ -324,20 +328,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 277,
+     "yesterday": 994,
      "median30": 40,
-     "ratio": 6.9,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "arudra",
-     "query": "thiruvathira 2026",
-     "traffic": 100,
-     "news": [
-      "Thiruvathira Nombu 2026: Date, Rituals &amp; Significance – Keralam’s Karwa Chauth-style midnight festival explained"
-     ],
+     "ratio": 24.9,
      "level": "rising"
     }
    ]
@@ -522,7 +515,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 8,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -539,7 +532,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 9,
+     "hours": 10,
      "level": "rising"
     }
    ]
@@ -556,7 +549,7 @@
      "topic": "niche:Saras mela showcases women’s talent, enterprise and traditions",
      "title": "Saras mela showcases women’s talent, enterprise and traditions",
      "url": "https://www.thehindu.com/news/national/kerala/saras-mela-showcases-womens-talent-enterprise-and-traditions/article71849621.ece",
-     "hours": 4,
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -688,6 +681,32 @@
    ]
   },
   {
+   "topic": "solstice",
+   "name": "Winter solstice",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Winter_solstice",
+     "yesterday": 7577,
+     "median30": 2642,
+     "ratio": 2.9,
+     "level": "rising"
+    },
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Newgrange",
+     "yesterday": 1016,
+     "median30": 404,
+     "ratio": 2.5,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "thaipusam",
    "name": "Thaipusam (Batu Caves, Palani)",
    "state": "watch",
@@ -705,23 +724,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 324,
-     "median30": 135,
-     "ratio": 2.4,
-     "level": "rising"
     }
    ]
   },
