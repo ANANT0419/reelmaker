@@ -1,9 +1,10 @@
 {
- "at": "2026-12-24T01:23:48Z",
+ "at": "2026-12-24T02:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "christmas-history",
   "solstice",
   "world:PMSF",
   "world:The Legend of Zelda (film)",
@@ -34,6 +35,125 @@
      "views": 40600,
      "day": "2026-12-22",
      "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "christmas-history",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "post_on": "2026-12-24",
+     "days_left": 0,
+     "peak_last_year": 94674,
+     "kind": "festival",
+     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
+     "status": "done",
+     "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "army",
+     "traffic": 100,
+     "news": [
+      "Salvation Army hosts 24-hour Red Kettle Blitz to close $80K fundraising gap"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "delhi-ncr fog alert december 24",
+     "traffic": 5000,
+     "news": [
+      "Delhi On Fog Red Alert. Hill States May See Snowfall On Christmas Eve"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
+     "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
+     "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
+     "hours": 10,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "A pricier Christmas: Bengaluru bakeries sweeten the season at a cost",
+     "url": "https://www.thehindu.com/news/national/karnataka/a-pricier-christmas-bengaluru-bakeries-sweeten-the-season-at-a-cost/article71849111.ece",
+     "hours": 2,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "How Thiruvananthapuram’s coast lights up for Christmas",
+     "url": "https://www.thehindu.com/society/christmas-celebrations-thiruvananthapuram-coast-light-shows/article71844568.ece",
+     "hours": 3,
+     "level": "hot"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -167,94 +287,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 0,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "done",
-     "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
-     "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 9,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "A pricier Christmas: Bengaluru bakeries sweeten the season at a cost",
-     "url": "https://www.thehindu.com/news/national/karnataka/a-pricier-christmas-bengaluru-bakeries-sweeten-the-season-at-a-cost/article71849111.ece",
-     "hours": 1,
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -417,7 +449,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -434,7 +466,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 7,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -451,7 +483,7 @@
      "topic": "niche:Saras mela showcases women’s talent, enterprise and traditions",
      "title": "Saras mela showcases women’s talent, enterprise and traditions",
      "url": "https://www.thehindu.com/news/national/kerala/saras-mela-showcases-womens-talent-enterprise-and-traditions/article71849621.ece",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     }
    ]
