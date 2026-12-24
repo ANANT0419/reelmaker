@@ -1,40 +1,40 @@
 {
- "at": "2026-12-23T10:55:44Z",
+ "at": "2026-12-24T03:48:14Z",
  "window": {
-  "startDate": "2026-11-25",
-  "endDate": "2026-12-23"
+  "startDate": "2026-11-26",
+  "endDate": "2026-12-24"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 36435,
-   "estimatedMinutesWatched": 5540
+   "views": 36531,
+   "estimatedMinutesWatched": 5552
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 1409,
-   "estimatedMinutesWatched": 163
+   "views": 1472,
+   "estimatedMinutesWatched": 171
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 532,
+   "views": 533,
    "estimatedMinutesWatched": 90
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 317,
+   "views": 327,
    "estimatedMinutesWatched": 39
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 202,
-   "estimatedMinutesWatched": 23
+   "views": 232,
+   "estimatedMinutesWatched": 28
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -51,14 +51,14 @@
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 34,
+   "views": 37,
    "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "videoOnDemand",
-   "views": 19,
-   "estimatedMinutesWatched": 15
+   "views": 22,
+   "estimatedMinutesWatched": 17
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -69,13 +69,13 @@
   {
    "insightTrafficSourceType": "PLAYLIST",
    "creatorContentType": "videoOnDemand",
-   "views": 8,
+   "views": 7,
    "estimatedMinutesWatched": 1
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
    "creatorContentType": "shorts",
-   "views": 3,
+   "views": 4,
    "estimatedMinutesWatched": 0
   },
   {
@@ -104,11 +104,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-25",
-   "insightTrafficSourceType": "PLAYLIST",
-   "views": 1
-  },
   {
    "day": "2026-11-26",
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -653,12 +648,52 @@
    "day": "2026-12-20",
    "insightTrafficSourceType": "HASHTAGS",
    "views": 1
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 10
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 33
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 63
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 1
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 3
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 96
+  },
+  {
+   "day": "2026-12-21",
+   "insightTrafficSourceType": "HASHTAGS",
+   "views": 1
   }
  ],
  "search_terms": [
   {
    "insightTrafficSourceDetail": "tonsure temple",
-   "views": 15
+   "views": 19
   },
   {
    "insightTrafficSourceDetail": "national emblem",
@@ -671,6 +706,10 @@
   {
    "insightTrafficSourceDetail": "hazara rama temple",
    "views": 8
+  },
+  {
+   "insightTrafficSourceDetail": "headshave temple",
+   "views": 7
   },
   {
    "insightTrafficSourceDetail": "ellora caves",
@@ -698,10 +737,6 @@
   },
   {
    "insightTrafficSourceDetail": "headshave indian women new temple",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "headshave temple",
    "views": 4
   },
   {
