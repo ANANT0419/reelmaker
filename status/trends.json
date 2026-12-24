@@ -1,11 +1,10 @@
 {
- "at": "2026-12-24T00:23:46Z",
+ "at": "2026-12-24T01:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "solstice",
-  "vaikuntha-ekadashi",
   "world:PMSF",
   "world:The Legend of Zelda (film)",
   "world:Tommy DeVito (American football)"
@@ -70,67 +69,6 @@
      "median30": 2340,
      "ratio": 2.4,
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 324,
-     "median30": 135,
-     "ratio": 2.4,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్య భక్తులకు అన్యాయమా? #Tirumala #VaikuntaEkadashi #VaikuntaDwaraDarshan #TTD #VIPDarshan",
-     "url": "https://youtube.com/shorts/3Hj_tUGiao8",
-     "channel": "Brahma UnCut",
-     "views": 514924,
-     "hours": 34,
-     "views_per_hour": 14941,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
-     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
-     "channel": "Hyd Festives",
-     "views": 722150,
-     "hours": 41,
-     "views_per_hour": 17519,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
-     "url": "https://youtube.com/shorts/aVcsqutM5q0",
-     "channel": "Anmo Studios",
-     "views": 274502,
-     "hours": 42,
-     "views_per_hour": 6552,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "part 1 #ttd #tirumala #vaikuntaekadasi #tirumaladarshan #ttdnews #swatantratv #viralshorts #explore",
-     "url": "https://youtube.com/shorts/cG_gpx-canQ",
-     "channel": "Swatantra Telugu News",
-     "views": 199434,
-     "hours": 33,
-     "views_per_hour": 5974,
-     "level": "hot"
     }
    ]
   },
@@ -252,14 +190,21 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
+     "source": "news",
+     "feed": "thehindu-culture",
      "topic": "christmas-history",
-     "query": "lake effect snow warning",
-     "traffic": 2000,
-     "news": [
-      "The snow is on the way. But when? And where? And how much?"
-     ],
+     "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
+     "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
+     "hours": 9,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "A pricier Christmas: Bengaluru bakeries sweeten the season at a cost",
+     "url": "https://www.thehindu.com/news/national/karnataka/a-pricier-christmas-bengaluru-bakeries-sweeten-the-season-at-a-cost/article71849111.ece",
+     "hours": 1,
      "level": "rising"
     },
     {
@@ -472,7 +417,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -489,7 +434,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -506,7 +451,7 @@
      "topic": "niche:Saras mela showcases women’s talent, enterprise and traditions",
      "title": "Saras mela showcases women’s talent, enterprise and traditions",
      "url": "https://www.thehindu.com/news/national/kerala/saras-mela-showcases-womens-talent-enterprise-and-traditions/article71849621.ece",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     }
    ]
@@ -655,6 +600,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "vaikuntha-ekadashi",
+     "article": "Vaikuntha_Ekadashi",
+     "yesterday": 324,
+     "median30": 135,
+     "ratio": 2.4,
+     "level": "rising"
     }
    ]
   },
