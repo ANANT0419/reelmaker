@@ -1,11 +1,10 @@
 {
- "at": "2026-12-24T06:23:48Z",
+ "at": "2026-12-24T07:23:47Z",
  "fire": [
-  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
+  "christmas-history",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
@@ -15,10 +14,37 @@
  ],
  "topics": [
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
    "state": "fire",
    "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 69,
+     "views": 51558,
+     "day": "2026-12-23",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 14,
+     "views": 35900,
+     "day": "2026-12-23",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
      "source": "calendar",
@@ -53,13 +79,24 @@
      "level": "hot"
     },
     {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "elsa pataky",
+     "traffic": 100,
+     "news": [
+      "Elsa Pataky Keeps Christmas Dress Code in Australian Home"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "news",
      "feed": "thehindu-culture",
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
      "hours": 0,
-     "level": "hot"
+     "level": "rising"
     },
     {
      "source": "news",
@@ -68,16 +105,7 @@
      "title": "Assam Bishop’s House clarifies pre-Christmas ‘dress code’",
      "url": "https://www.thehindu.com/news/national/assam/assam-bishops-house-clarifies-pre-christmas-dress-code/article71849341.ece",
      "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "A pricier Christmas: Bengaluru bakeries sweeten the season at a cost",
-     "url": "https://www.thehindu.com/news/national/karnataka/a-pricier-christmas-bengaluru-bakeries-sweeten-the-season-at-a-cost/article71849111.ece",
-     "hours": 6,
-     "level": "hot"
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -127,107 +155,6 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 69,
-     "views": 51558,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 14,
-     "views": 35900,
-     "day": "2026-12-23",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Venkateshwara Swamy Makeover at Charminar Vaikunta Ekadashi 2026 #trending #govinda #srinivasa #yt",
-     "url": "https://youtube.com/shorts/yiaM3j-jXl4",
-     "channel": "Hyd Festives",
-     "views": 749729,
-     "hours": 47,
-     "views_per_hour": 15877,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్య భక్తులకు అన్యాయమా? #Tirumala #VaikuntaEkadashi #VaikuntaDwaraDarshan #TTD #VIPDarshan",
-     "url": "https://youtube.com/shorts/3Hj_tUGiao8",
-     "channel": "Brahma UnCut",
-     "views": 517910,
-     "hours": 40,
-     "views_per_hour": 12799,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Why Srirangam Perumal Gets Roti Every Morning | Thulukka Nachiyar Story #Srirangam #VaikuntaEkadasi",
-     "url": "https://youtube.com/shorts/aVcsqutM5q0",
-     "channel": "Anmo Studios",
-     "views": 278569,
-     "hours": 48,
-     "views_per_hour": 5816,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "చార్మినార్‌ వద్ద గంగా హారతి ఎందుకింత అభ్యంతరం | Hyderabad Charminar Ganga Aarti | Pallavi Sanathan",
-     "url": "https://youtube.com/shorts/tE7rbjS4vpQ",
-     "channel": "Pallavi Sanatan",
-     "views": 299006,
-     "hours": 41,
-     "views_per_hour": 7313,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "part 1 #ttd #tirumala #vaikuntaekadasi #tirumaladarshan #ttdnews #swatantratv #viralshorts #explore",
-     "url": "https://youtube.com/shorts/cG_gpx-canQ",
-     "channel": "Swatantra Telugu News",
-     "views": 206081,
-     "hours": 39,
-     "views_per_hour": 5232,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
-     "url": "https://youtube.com/shorts/UuOIW__RPE4",
-     "channel": "mouli__vlogs",
-     "views": 158366,
-     "hours": 18,
-     "views_per_hour": 8920,
-     "level": "hot"
     }
    ]
   },
@@ -548,7 +475,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 11,
+     "hours": 12,
      "level": "rising"
     }
    ]
@@ -565,7 +492,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
