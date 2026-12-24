@@ -1,21 +1,50 @@
 {
- "at": "2026-12-24T14:23:52Z",
+ "at": "2026-12-24T15:23:50Z",
  "fire": [
-  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
+  "christmas-history",
+  "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
+  "world:Personal life of Clint Eastwood",
   "world:Scott Eastwood",
   "world:Sondra Locke"
  ],
  "topics": [
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
    "state": "fire",
    "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 69,
+     "views": 51558,
+     "day": "2026-12-23",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 14,
+     "views": 35900,
+     "day": "2026-12-23",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
      "source": "calendar",
@@ -53,10 +82,21 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "mortgage rates",
+     "query": "nfl game today",
+     "traffic": 1000,
+     "news": [
+      "The best way to spread Christmas cheer is previewing high-stakes NFL games for all to hear"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "paige spiranac",
      "traffic": 200,
      "news": [
-      "A wave of homeowners are about to see their mortgage payments jump. Here’s why"
+      "Paige Spiranac kicks off the holidays with Christmas costumes that definitely bring the holiday cheer"
      ],
      "level": "rising"
     },
@@ -64,10 +104,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "gen x",
-     "traffic": 100,
+     "query": "tinubu",
+     "traffic": 200,
      "news": [
-      "Gen X moms &apos;quiet-quitting&apos; Christmas"
+      "Nigeria Christmas"
      ],
      "level": "rising"
     },
@@ -75,10 +115,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "harriet",
-     "traffic": 500,
+     "query": "500000 scratch off sold before christmas",
+     "traffic": 200,
      "news": [
-      "Peter Phillips’s Wife Harriet Sperling Celebrates Major First as Member of the Royal Family"
+      "Local store sells $500K scratch-off just before Christmas"
      ],
      "level": "rising"
     },
@@ -88,8 +128,8 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 6,
-     "level": "hot"
+     "hours": 7,
+     "level": "rising"
     },
     {
      "source": "news",
@@ -98,16 +138,7 @@
      "title": "Churches, streets of Hyderabad lit up for Christmas",
      "url": "https://www.thehindu.com/news/national/telangana/churches-streets-of-hyderabad-lit-up-for-christmas/article71852992.ece",
      "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "In pictures: How India is gearing up for Christmas 2026",
-     "url": "https://www.thehindu.com/photos/christmas-2026-across-india-xmas-celebrations-in-different-cities-states/article71852262.ece",
-     "hours": 0,
-     "level": "hot"
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -161,29 +192,22 @@
    ]
   },
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
+   "topic": "world:Clint Eastwood filmography",
+   "name": "Clint Eastwood filmography",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
+     "description": "",
      "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 69,
-     "views": 51558,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 14,
-     "views": 35900,
-     "day": "2026-12-23",
-     "level": "hot"
+     "topic": "world:Clint Eastwood filmography",
+     "article": "Clint_Eastwood_filmography",
+     "project": null,
+     "rank": 3,
+     "views": 643320,
+     "ratio": 275.0,
+     "level": "hot",
+     "world": true
     }
    ]
   },
@@ -222,6 +246,26 @@
      "rank": 8,
      "views": 77300,
      "ratio": 1160.6,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Personal life of Clint Eastwood",
+   "name": "Personal life of Clint Eastwood",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Personal life of Clint Eastwood",
+     "source": "wikitop",
+     "topic": "world:Personal life of Clint Eastwood",
+     "article": "Personal_life_of_Clint_Eastwood",
+     "project": null,
+     "rank": 10,
+     "views": 286401,
+     "ratio": 397.0,
      "level": "hot",
      "world": true
     }
@@ -464,7 +508,41 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 19,
+     "hours": 20,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+   "name": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+     "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame ",
+   "name": "Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame ",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame ",
+     "title": "Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame game",
+     "url": "https://www.thehindu.com/news/national/kerala/meet-proposes-more-pilgrim-facilities-at-sabarimala-tdb-chief-rules-out-blame-game/article71853088.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -481,7 +559,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 20,
+     "hours": 21,
      "level": "rising"
     }
    ]
