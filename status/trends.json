@@ -1,48 +1,24 @@
 {
- "at": "2026-12-24T02:23:50Z",
+ "at": "2026-12-24T03:23:47Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "christmas-history",
   "solstice",
+  "world:Clint Eastwood filmography",
+  "world:National Payments Corporation of India",
   "world:PMSF",
-  "world:The Legend of Zelda (film)",
-  "world:Tommy DeVito (American football)"
+  "world:Personal life of Clint Eastwood",
+  "world:Scott Eastwood",
+  "world:Sondra Locke"
  ],
  "topics": [
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 39,
-     "views": 57539,
-     "day": "2026-12-22",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 10,
-     "views": 40600,
-     "day": "2026-12-22",
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
      "source": "calendar",
@@ -58,24 +34,23 @@
      "level": "watch"
     },
     {
-     "source": "gtrends",
-     "geo": "IN",
+     "source": "wikitop_in",
      "topic": "christmas-history",
-     "query": "army",
-     "traffic": 100,
-     "news": [
-      "Salvation Army hosts 24-hour Red Kettle Blitz to close $80K fundraising gap"
-     ],
-     "level": "rising"
+     "article": "Christmas_and_holiday_season",
+     "project": "en.wikipedia",
+     "rank": 24,
+     "views": 17100,
+     "day": "2026-12-23",
+     "level": "hot"
     },
     {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "delhi-ncr fog alert december 24",
-     "traffic": 5000,
+     "query": "meghan markle princess lilibet video",
+     "traffic": 2000,
      "news": [
-      "Delhi On Fog Red Alert. Hill States May See Snowfall On Christmas Eve"
+      "Meghan Markle Gives New Glimpse of Princess Lilibet, 5, in Cozy Holiday Video"
      ],
      "level": "rising"
     },
@@ -85,7 +60,16 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 10,
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha to continue debate on GST Bills; likely to adjourn early on Christmas Eve",
+     "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+     "hours": 0,
      "level": "hot"
     },
     {
@@ -94,7 +78,7 @@
      "topic": "christmas-history",
      "title": "A pricier Christmas: Bengaluru bakeries sweeten the season at a cost",
      "url": "https://www.thehindu.com/news/national/karnataka/a-pricier-christmas-bengaluru-bakeries-sweeten-the-season-at-a-cost/article71849111.ece",
-     "hours": 2,
+     "hours": 3,
      "level": "hot"
     },
     {
@@ -103,7 +87,7 @@
      "topic": "christmas-history",
      "title": "How Thiruvananthapuram’s coast lights up for Christmas",
      "url": "https://www.thehindu.com/society/christmas-celebrations-thiruvananthapuram-coast-light-shows/article71844568.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "hot"
     },
     {
@@ -158,6 +142,33 @@
    ]
   },
   {
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 69,
+     "views": 51558,
+     "day": "2026-12-23",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 14,
+     "views": 35900,
+     "day": "2026-12-23",
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "solstice",
    "name": "Winter solstice",
    "state": "hot",
@@ -176,19 +187,50 @@
      "source": "wiki",
      "topic": "solstice",
      "article": "Newgrange",
-     "yesterday": 2633,
+     "yesterday": 1016,
      "median30": 404,
-     "ratio": 6.5,
+     "ratio": 2.5,
      "level": "rising"
-    },
+    }
+   ]
+  },
+  {
+   "topic": "world:Clint Eastwood filmography",
+   "name": "Clint Eastwood filmography",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
     {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Stonehenge",
-     "yesterday": 5561,
-     "median30": 2340,
-     "ratio": 2.4,
-     "level": "rising"
+     "description": "",
+     "source": "wikitop",
+     "topic": "world:Clint Eastwood filmography",
+     "article": "Clint_Eastwood_filmography",
+     "project": null,
+     "rank": 3,
+     "views": 643320,
+     "ratio": 275.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:National Payments Corporation of India",
+   "name": "National Payments Corporation of India",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
+     "source": "wikitop_in",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": "en.wikipedia",
+     "rank": 10,
+     "views": 49500,
+     "ratio": 33.4,
+     "level": "hot",
+     "world": true
     }
    ]
   },
@@ -204,8 +246,8 @@
      "topic": "world:PMSF",
      "article": "PMSF",
      "project": "en.wikipedia",
-     "rank": 4,
-     "views": 98800,
+     "rank": 8,
+     "views": 77300,
      "ratio": 1475.9,
      "level": "hot",
      "world": true
@@ -213,40 +255,60 @@
    ]
   },
   {
-   "topic": "world:The Legend of Zelda (film)",
-   "name": "The Legend of Zelda (film)",
+   "topic": "world:Personal life of Clint Eastwood",
+   "name": "Personal life of Clint Eastwood",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Upcoming film by Wes Ball",
+     "description": "Personal life of Clint Eastwood",
      "source": "wikitop",
-     "topic": "world:The Legend of Zelda (film)",
-     "article": "The_Legend_of_Zelda_(film)",
+     "topic": "world:Personal life of Clint Eastwood",
+     "article": "Personal_life_of_Clint_Eastwood",
      "project": null,
-     "rank": 9,
-     "views": 183252,
-     "ratio": 64.2,
+     "rank": 10,
+     "views": 286401,
+     "ratio": 397.0,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "world:Tommy DeVito (American football)",
-   "name": "Tommy DeVito (American football)",
+   "topic": "world:Scott Eastwood",
+   "name": "Scott Eastwood",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "NFL quarterback (born 1998)",
+     "description": "American actor and producer (born 1986)",
      "source": "wikitop",
-     "topic": "world:Tommy DeVito (American football)",
-     "article": "Tommy_DeVito_(American_football)",
+     "topic": "world:Scott Eastwood",
+     "article": "Scott_Eastwood",
      "project": null,
-     "rank": 5,
-     "views": 241253,
-     "ratio": 95.0,
+     "rank": 8,
+     "views": 350912,
+     "ratio": 131.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Sondra Locke",
+   "name": "Sondra Locke",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "American actress (1944–2018)",
+     "source": "wikitop",
+     "topic": "world:Sondra Locke",
+     "article": "Sondra_Locke",
+     "project": null,
+     "rank": 9,
+     "views": 349810,
+     "ratio": 176.1,
      "level": "hot",
      "world": true
     }
@@ -265,6 +327,17 @@
      "yesterday": 277,
      "median30": 40,
      "ratio": 6.9,
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "arudra",
+     "query": "thiruvathira 2026",
+     "traffic": 100,
+     "news": [
+      "Thiruvathira Nombu 2026: Date, Rituals &amp; Significance – Keralam’s Karwa Chauth-style midnight festival explained"
+     ],
      "level": "rising"
     }
    ]
@@ -449,7 +522,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 7,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -466,7 +539,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 8,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -483,7 +556,7 @@
      "topic": "niche:Saras mela showcases women’s talent, enterprise and traditions",
      "title": "Saras mela showcases women’s talent, enterprise and traditions",
      "url": "https://www.thehindu.com/news/national/kerala/saras-mela-showcases-womens-talent-enterprise-and-traditions/article71849621.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
