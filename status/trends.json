@@ -1,14 +1,13 @@
 {
- "at": "2026-12-24T04:23:50Z",
+ "at": "2026-12-24T05:23:50Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
-  "world:Clint Eastwood filmography",
+  "solstice",
   "world:National Payments Corporation of India",
   "world:PMSF",
-  "world:Personal life of Clint Eastwood",
   "world:Scott Eastwood",
   "world:Sondra Locke"
  ],
@@ -33,15 +32,6 @@
      "level": "watch"
     },
     {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 22151,
-     "median30": 8512,
-     "ratio": 2.6,
-     "level": "rising"
-    },
-    {
      "source": "wikitop_in",
      "topic": "christmas-history",
      "article": "Christmas_and_holiday_season",
@@ -55,32 +45,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "dakota johnson",
-     "traffic": 500,
+     "query": "general hospital",
+     "traffic": 200,
      "news": [
-      "Inside Dakota Johnson and MGK’s First Holiday Plans as a Couple (Exclusive Source)"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "jokic",
-     "traffic": 500,
-     "news": [
-      "Is this Denver Nuggets center the best NBA Christmas player ever?"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "demar derozan",
-     "traffic": 500,
-     "news": [
-      "DeMar DeRozan gets his Christmas wish in NBA Year 18"
+      "General Hospital’s Scarlett Spears Trades Port Charles for Disney Christmas Magic"
      ],
      "level": "rising"
     },
@@ -97,18 +65,9 @@
      "source": "news",
      "feed": "thehindu-national",
      "topic": "christmas-history",
-     "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha to continue debate on GST Bills; likely to adjourn early on Christmas Eve",
-     "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
      "title": "A pricier Christmas: Bengaluru bakeries sweeten the season at a cost",
      "url": "https://www.thehindu.com/news/national/karnataka/a-pricier-christmas-bengaluru-bakeries-sweeten-the-season-at-a-cost/article71849111.ece",
-     "hours": 4,
+     "hours": 5,
      "level": "hot"
     },
     {
@@ -117,7 +76,7 @@
      "topic": "christmas-history",
      "title": "How Thiruvananthapuram’s coast lights up for Christmas",
      "url": "https://www.thehindu.com/society/christmas-celebrations-thiruvananthapuram-coast-light-shows/article71844568.ece",
-     "hours": 5,
+     "hours": 6,
      "level": "hot"
     },
     {
@@ -199,22 +158,28 @@
    ]
   },
   {
-   "topic": "world:Clint Eastwood filmography",
-   "name": "Clint Eastwood filmography",
+   "topic": "solstice",
+   "name": "Winter solstice",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "",
-     "source": "wikitop",
-     "topic": "world:Clint Eastwood filmography",
-     "article": "Clint_Eastwood_filmography",
-     "project": null,
-     "rank": 3,
-     "views": 643320,
-     "ratio": 275.0,
-     "level": "hot",
-     "world": true
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Winter_solstice",
+     "yesterday": 30025,
+     "median30": 2497,
+     "ratio": 12.0,
+     "level": "hot"
+    },
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Newgrange",
+     "yesterday": 1016,
+     "median30": 404,
+     "ratio": 2.5,
+     "level": "rising"
     }
    ]
   },
@@ -252,27 +217,7 @@
      "project": "en.wikipedia",
      "rank": 8,
      "views": 77300,
-     "ratio": 1160.6,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Personal life of Clint Eastwood",
-   "name": "Personal life of Clint Eastwood",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Personal life of Clint Eastwood",
-     "source": "wikitop",
-     "topic": "world:Personal life of Clint Eastwood",
-     "article": "Personal_life_of_Clint_Eastwood",
-     "project": null,
-     "rank": 10,
-     "views": 286401,
-     "ratio": 397.0,
+     "ratio": 1475.9,
      "level": "hot",
      "world": true
     }
@@ -515,7 +460,7 @@
      "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 9,
+     "hours": 10,
      "level": "rising"
     }
    ]
@@ -532,7 +477,7 @@
      "topic": "niche:Portrait Sculpture Uncovered in Ancient City of Perre",
      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
      "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
-     "hours": 10,
+     "hours": 11,
      "level": "rising"
     }
    ]
@@ -549,7 +494,26 @@
      "topic": "niche:Saras mela showcases women’s talent, enterprise and traditions",
      "title": "Saras mela showcases women’s talent, enterprise and traditions",
      "url": "https://www.thehindu.com/news/national/kerala/saras-mela-showcases-womens-talent-enterprise-and-traditions/article71849621.ece",
-     "hours": 5,
+     "hours": 6,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:supreet chemicals ipo",
+   "name": "supreet chemicals ipo",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:supreet chemicals ipo",
+     "query": "supreet chemicals ipo",
+     "traffic": 200,
+     "news": [
+      "Supreet Chemicals IPO Day 2: Subscription Status, Timeline &amp; Key Issue Details"
+     ],
      "level": "rising"
     }
    ]
@@ -677,32 +641,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "solstice",
-   "name": "Winter solstice",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 7577,
-     "median30": 2642,
-     "ratio": 2.9,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Newgrange",
-     "yesterday": 1016,
-     "median30": 404,
-     "ratio": 2.5,
-     "level": "rising"
     }
    ]
   },
