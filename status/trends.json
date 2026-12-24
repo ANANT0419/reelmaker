@@ -1,11 +1,10 @@
 {
- "at": "2026-12-24T18:58:29Z",
+ "at": "2026-12-24T19:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)"
  ],
  "hot": [
   "christmas-history",
-  "vaikuntha-ekadashi",
   "world:Clint Eastwood filmography",
   "world:National Payments Corporation of India",
   "world:PMSF",
@@ -83,6 +82,17 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
+     "query": "christmas card",
+     "traffic": 100,
+     "news": [
+      "Kate Middleton’s New Family Christmas Photos Include a Sweet Moment With Princess Charlotte"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
      "query": "merry christmas song",
      "traffic": 200,
      "news": [
@@ -92,12 +102,12 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "happy christmas day",
-     "traffic": 200,
+     "query": "nba games today",
+     "traffic": 5000,
      "news": [
-      "Why the King&apos;s Christmas message is coming from Highgrove this year"
+      "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more"
      ],
      "level": "rising"
     },
@@ -178,58 +188,6 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
-     "url": "https://youtube.com/shorts/UuOIW__RPE4",
-     "channel": "mouli__vlogs",
-     "views": 656689,
-     "hours": 30,
-     "views_per_hour": 21650,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Om namo Venkateshaya🙇🏻‍♀️✨",
-     "url": "https://youtube.com/shorts/yL-oNCrKfHk",
-     "channel": "Hello NRK",
-     "views": 347706,
-     "hours": 35,
-     "views_per_hour": 9990,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "When the Goddesses Quarrel with Srivaru | Pranaya Kalahotsavam, Tirumala, 25 Dec 2026",
-     "url": "https://youtube.com/shorts/O-kdOZQsVF0",
-     "channel": "Telusukundaama?",
-     "views": 260674,
-     "hours": 31,
-     "views_per_hour": 8382,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Complete tirumala details below⬇️🙏",
-     "url": "https://youtube.com/shorts/PCOhXsz5fxo",
-     "channel": "Hello NRK",
-     "views": 101610,
-     "hours": 16,
-     "views_per_hour": 6169,
-     "level": "hot"
     }
    ]
   },
@@ -539,23 +497,6 @@
    ]
   },
   {
-   "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-   "name": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "livescience",
-     "topic": "niche:'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-     "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-     "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "hours": 24,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
    "name": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
    "state": "watch",
@@ -607,6 +548,23 @@
    ]
   },
   {
+   "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+   "name": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+     "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:ceramica cleopatra vs al ahly",
    "name": "ceramica cleopatra vs al ahly",
    "state": "watch",
@@ -619,26 +577,7 @@
      "query": "ceramica cleopatra vs al ahly",
      "traffic": 500,
      "news": [
-      "Ceramica Cleopatra vs Al Ahly SC prediction and betting tips 24 December 2026"
-     ],
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:ozempic",
-   "name": "ozempic",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:ozempic",
-     "query": "ozempic",
-     "traffic": 200,
-     "news": [
-      "Tamannaah Bhatia Breaks Silence On Ozempic Rumours, &quot;A Woman&apos;s Body Is Constantly Changing&quot;"
+      "Ceramica Cleopatra vs Al Ahly LIVE, Score and Egyptian Premier League Updates (2-1)"
      ],
      "level": "rising"
     }
