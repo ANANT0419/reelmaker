@@ -1,11 +1,10 @@
 {
- "at": "2026-12-25T18:23:58Z",
+ "at": "2026-12-25T19:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "christmas-history",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -67,154 +66,6 @@
      "ratio": 33.6,
      "level": "hot",
      "world": true
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 42242,
-     "median30": 8716,
-     "ratio": 4.8,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "netflix subscription",
-     "traffic": 200,
-     "news": [
-      "NFL on Christmas streaming, channels and start-times: Packers-Bears, Bills-Broncos and Rams-Seahawks"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "emma watson",
-     "traffic": 200,
-     "news": [
-      "Emma Watson Celebrates Earning Her Master’s Degree in Creative Writing from Oxford University"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "kalshi",
-     "traffic": 500,
-     "news": [
-      "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "jonnu smith",
-     "traffic": 1000,
-     "news": [
-      "Miles Bokeem Melton Week 16 Preview vs. the Bears"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "bears uniforms today",
-     "traffic": 500,
-     "news": [
-      "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock &apos;Winter Warrior&apos; look"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
-     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 9,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Mysuru celebrates Christmas with religious fervour",
-     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Hyderabad wears its Christmas colours as the city comes together to celebrate",
-     "url": "https://www.thehindu.com/news/national/telangana/hyderabad-wears-its-christmas-colours-as-the-city-comes-together-to-celebrate/article71856615.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -313,6 +164,134 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "yesterday": 42242,
+     "median30": 8716,
+     "ratio": 4.8,
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "bears vs packers",
+     "traffic": 10000,
+     "news": [
+      "Packers vs. Bears | How to watch, stream &amp; listen | Week 16"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "george michael",
+     "traffic": 100,
+     "news": [
+      "Wham&apos;s Last Christmas makes history as the 75th Christmas number one"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "christian watson",
+     "traffic": 2000,
+     "news": [
+      "Who will find the end zone? Top predicted TD scorers for Week 16"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "tyron hopper",
+     "traffic": 1000,
+     "news": [
+      "Packers&apos; Ty&apos;Ron Hopper gets new teeth, vows to use mouthguard"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
+     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
+     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
+     "hours": 10,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Mysuru celebrates Christmas with religious fervour",
+     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -439,25 +418,6 @@
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
      "status": "done",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "niche:रामायण",
-   "name": "रामायण",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:रामायण",
-     "query": "रामायण",
-     "traffic": 1000,
-     "news": [
-      "किंग की तबाही के बीच रामायण ने 51वें दिन पकड़ी रफ्तार, जानें कितना किया कलेक्शन"
-     ],
-     "level": "rising"
     }
    ]
   },
@@ -883,6 +843,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
