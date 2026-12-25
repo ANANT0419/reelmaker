@@ -54,3 +54,6 @@ Branch chats report results to the lead chat (session_01JivD521T4iUPFR8dJW49Zw) 
 4. **Always also write it to the repo:** append to `status/reports/<chat>.md` on `main` (format in `status/reports/README.md`). This works for every chat, including one that can never message (a session that was connected to the owner's Mac, e.g. the Instagram chat). The lead reads `status/reports/` at the start of every turn.
 Put a line pointing here in every new chat's start prompt.
 4. A chat that had to attach the owner's Mac (e.g. the Instagram chat, to see the Meta login screens) can never message other sessions. It reports by committing to `docs/10-status.md` on `main` instead; **the lead reads that file at the start of each turn** and never asks the owner to carry messages.
+
+## Dec 25: moving to a Claude Project
+The current chat list, statuses and handovers are in **docs/00-START-HERE.md §6**. The table above is the Dec 11 history.
