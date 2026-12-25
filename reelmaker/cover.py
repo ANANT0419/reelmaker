@@ -21,6 +21,7 @@ Episode YAML (optional; defaults are derived from the episode when it is missing
     focus: [0.5, 0.55]                # where the subject is in the photo (x, y), default centre
     kicker: "SHANI SHINGNAPUR"        # default: the hook shot's kicker
     color: subject                    # subject | sacred | pivot | emph (default: the hook shot's colour)
+    file: reels3d/sea/cover.jpg       # a picture from this repo instead of a photo (3D reels)
     kind: photo                       # photo | legend | ai  (legend/ai add the truth label)
 
   python -m reelmaker.cover episodes/0051-*.yaml [--sheet] [--out DIR]
@@ -100,6 +101,9 @@ def lint(c: dict) -> list[str]:
 
 
 def _photo(ep: dict, key: str, cache: Path) -> Image.Image:
+    own = (ep.get("cover") or {}).get("file")   # a picture kept in this repo (3D reels have no photos)
+    if own:
+        return Image.open(ROOT / own).convert("RGB")
     ref = (ep.get("photos") or {}).get(key)
     if not ref:
         raise LookupError(f"{ep['id']}: no photo for cover image '{key}'")
