@@ -1,22 +1,22 @@
 {
- "at": "2026-12-24T10:56:06Z",
+ "at": "2026-12-25T03:47:51Z",
  "window": {
-  "startDate": "2026-11-26",
-  "endDate": "2026-12-24"
+  "startDate": "2026-11-27",
+  "endDate": "2026-12-25"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 36527,
-   "estimatedMinutesWatched": 5552
+   "views": 36787,
+   "estimatedMinutesWatched": 5578
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 1471,
-   "estimatedMinutesWatched": 171
+   "views": 1532,
+   "estimatedMinutesWatched": 178
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -27,20 +27,20 @@
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 325,
+   "views": 337,
    "estimatedMinutesWatched": 39
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 230,
+   "views": 234,
    "estimatedMinutesWatched": 28
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "videoOnDemand",
-   "views": 95,
-   "estimatedMinutesWatched": 46
+   "views": 96,
+   "estimatedMinutesWatched": 47
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -51,8 +51,8 @@
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 37,
-   "estimatedMinutesWatched": 8
+   "views": 38,
+   "estimatedMinutesWatched": 9
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -79,14 +79,14 @@
    "estimatedMinutesWatched": 0
   },
   {
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "creatorContentType": "shorts",
-   "views": 2,
+   "insightTrafficSourceType": "YT_SEARCH",
+   "creatorContentType": "videoOnDemand",
+   "views": 3,
    "estimatedMinutesWatched": 0
   },
   {
-   "insightTrafficSourceType": "YT_SEARCH",
-   "creatorContentType": "videoOnDemand",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "creatorContentType": "shorts",
    "views": 2,
    "estimatedMinutesWatched": 0
   },
@@ -104,11 +104,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-26",
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 1
-  },
   {
    "day": "2026-11-27",
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -688,12 +683,47 @@
    "day": "2026-12-21",
    "insightTrafficSourceType": "HASHTAGS",
    "views": 1
+  },
+  {
+   "day": "2026-12-22",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-22",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 14
+  },
+  {
+   "day": "2026-12-22",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 4
+  },
+  {
+   "day": "2026-12-22",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 62
+  },
+  {
+   "day": "2026-12-22",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 0
+  },
+  {
+   "day": "2026-12-22",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 1
+  },
+  {
+   "day": "2026-12-22",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 260
   }
  ],
  "search_terms": [
   {
    "insightTrafficSourceDetail": "tonsure temple",
-   "views": 19
+   "views": 22
   },
   {
    "insightTrafficSourceDetail": "national emblem",
@@ -704,12 +734,12 @@
    "views": 9
   },
   {
-   "insightTrafficSourceDetail": "hazara rama temple",
-   "views": 8
+   "insightTrafficSourceDetail": "headshave temple",
+   "views": 9
   },
   {
-   "insightTrafficSourceDetail": "headshave temple",
-   "views": 7
+   "insightTrafficSourceDetail": "hazara rama temple",
+   "views": 8
   },
   {
    "insightTrafficSourceDetail": "ellora caves",
@@ -736,6 +766,10 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "headshave indian women new temple",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "japan hot springs",
    "views": 4
   },
@@ -748,11 +782,19 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "rajagopuram",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "ramayana",
    "views": 4
   },
   {
    "insightTrafficSourceDetail": "raul death gta 6",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "temple tonsure",
    "views": 4
   },
   {
@@ -768,7 +810,7 @@
    "views": 3
   },
   {
-   "insightTrafficSourceDetail": "headshave indian women new temple",
+   "insightTrafficSourceDetail": "ladies headshave latest in temple",
    "views": 3
   },
   {
@@ -776,20 +818,8 @@
    "views": 3
   },
   {
-   "insightTrafficSourceDetail": "rajagopuram",
-   "views": 3
-  },
-  {
    "insightTrafficSourceDetail": "srirangam temple",
    "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "thai king",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "aaram malayalam movie",
-   "views": 2
   }
  ]
 }
