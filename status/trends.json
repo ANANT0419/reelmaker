@@ -1,11 +1,10 @@
 {
- "at": "2026-12-25T13:23:52Z",
+ "at": "2026-12-25T14:55:29Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "christmas-history",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -67,121 +66,6 @@
      "ratio": 33.6,
      "level": "hot",
      "world": true
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 42242,
-     "median30": 8716,
-     "ratio": 4.8,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "merry christmas song",
-     "traffic": 100,
-     "news": [
-      "How the Carpenters Turned Their Choir Teacher’s Decades-Old Lyrics into the Holiday Classic ‘Merry Christmas, Darling’"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "what stores are open near me",
-     "traffic": 100,
-     "news": [
-      "These stores are open on Christmas Day in Cincinnati"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
-     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 4,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Delhi wakes up to foggy Christmas morning, air quality 'very poor'",
-     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "World rings in Christmas 2026 | In pictures",
-     "url": "https://www.thehindu.com/photos/christmas-2026-across-india-xmas-celebrations-in-different-cities-states/article71852262.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -280,6 +164,134 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "yesterday": 42242,
+     "median30": 8716,
+     "ratio": 4.8,
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "kamal haasan",
+     "traffic": 200,
+     "news": [
+      "&apos;I Thought He Was A Bodybuilder&apos;: Kamal Haasan Recalls His First Impression Of Chiranjeevi"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "അരി",
+     "traffic": 500,
+     "news": [
+      "റേഷൻ കടകളിൽ സ്പെഷ്യൽ അരി അടുത്ത ആഴ്ച മുതൽ"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "ছুটির দিন",
+     "traffic": 500,
+     "news": [
+      "7 days Christmas Holiday: রাজ্যে আজ থেকেই টানা ছুটি! বছর শেষে বন্ধ স্কুল-কলেজ ও সরকারি অফিস"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "john stamos wife",
+     "traffic": 200,
+     "news": [
+      "John Stamos’ Wife Jokes Her ‘Expectations for Christmas Have Risen’ After He Posts Festive Full House Clip"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
+     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
+     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
+     "hours": 5,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Hyderabad wears its Christmas colours as the city comes together to celebrate",
+     "url": "https://www.thehindu.com/news/national/telangana/hyderabad-wears-its-christmas-colours-as-the-city-comes-together-to-celebrate/article71856615.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -421,7 +433,24 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 21,
+     "hours": 23,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Bhumi puja performed for redevelopment of Mrityunjayakunta temple in Kadapa",
+   "name": "Bhumi puja performed for redevelopment of Mrityunjayakunta temple in Kadapa",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Bhumi puja performed for redevelopment of Mrityunjayakunta temple in Kadapa",
+     "title": "Bhumi puja performed for redevelopment of Mrityunjayakunta temple in Kadapa",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/bhumi-puja-performed-for-redevelopment-of-mrityunjayakunta-temple-in-kadapa/article71856541.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -566,17 +595,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "sankranti",
-     "query": "துரைமுருகன்",
-     "traffic": 200,
-     "news": [
-      "ரூ. 37 கோடியில் மதுரையில் வெற்றி தமிழ்நாடு பொங்கல் திருவிழா! தென்மாநில முதல்வர்களுக்கு அழைப்பு?"
-     ],
-     "level": "rising"
     }
    ]
   },
