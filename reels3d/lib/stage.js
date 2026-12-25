@@ -15,7 +15,7 @@ export function pill(txt,x,y,p,o={}){if(p<=0)return;const s=(o.s||62)*K,sc=p<1?(
 export function proj(v){const p=v.clone().project(cam);return[(p.x*.5+.5)*1080,(-p.y*.5+.5)*1920]}
 export function tag(txt,v,dy,p,o){if(p<=0)return;const[x,y]=proj(v);X.strokeStyle=o?.bg||'#17212b';X.lineWidth=5*K;X.globalAlpha=clamp(p*2);X.beginPath();X.moveTo(x*K,y*K);X.lineTo(x*K,(y+dy)*K);X.stroke();X.beginPath();X.arc(x*K,y*K,9*K,0,7);X.fillStyle=o?.bg||'#17212b';X.fill();X.globalAlpha=1;pill(txt,x,y+dy,p,o)}
 // spoken numbers shown as digits in the captions
-const SW={'nineteen seventy-six':'1976','nineteen eighty-eight':'1988','three hundred and forty':'340','twenty-five':'25','two thousand and eight':'2008'};const SWN=Object.keys(SW).map(k=>k.split(' '));const low=w=>w.toLowerCase().replace(/[.,?]/g,'');
+const SW={'nineteen seventy-six':'1976','nineteen eighty-eight':'1988','three hundred and forty':'340','twenty-five':'25','two thousand and eight':'2008','eighteen ninety-four':'1894','thirty-four':'34'};const SWN=Object.keys(SW).map(k=>k.split(' '));const low=w=>w.toLowerCase().replace(/[.,?]/g,'');
 const chunks=[];for(const s of tl){const ws=[];for(let i=0;i<s.words.length;i++){const k=SWN.find(k=>k.every((q,j)=>s.words[i+j]&&low(s.words[i+j][0])===q));if(k){const b=s.words[i+k.length-1];ws.push([SW[k.join(' ')]+(/[.,?]$/.exec(b[0])||[''])[0],s.words[i][1],b[2]]);i+=k.length-1}else ws.push(s.words[i])}
   let c=[];const flush=()=>{if(c.length){chunks.push({t:c.map(w=>w[0]).join(' ').replace(/[.,:]+$/,''),s:c[0][1],e:c.at(-1)[2]});c=[]}};for(const w of ws){c.push(w);if(c.length===3||/[.,?]$/.test(w[0])||c.map(q=>q[0]).join(' ').length>14)flush()}flush()}
 for(let i=0;i<chunks.length-1;i++)if(chunks[i+1].s-chunks[i].e<.35)chunks[i].e=chunks[i+1].s;
