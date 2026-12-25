@@ -1,5 +1,7 @@
 # Growth chat reports (newest first)
 
+- 2026-12-25 06:20Z · **Handover done**: docs/handover/growth.md (2bfb435). The send_message to the lead was refused (untrusted device), so this line is the reply. Key open item: channel views per day fell from ~10.9K (Dec 9) to 200-450 (Dec 19-22), not yet analysed. Growth chat going idle.
+
 - 2026-12-14 05:10Z · Style test. **0056 (Kedarnath, new style) at 24 h: 84 views**, against old style at 24 h: 0034 1,253, 0027 1,129, 0013 845, 0030 709, 0039 365, 0025 305, 0036 297. Lowest of all except the stuck reels. 0060 is now 413 (43 h), also flat. So both new-style reels are under every old-style reel at 24 h. Still mixed with 44 s length and question titles. Analytics retention for them arrives in ~2 days. 0028 is still 2 views at 40 h. **Also: channel views per day are falling** (Analytics): Dec 9 10,907, Dec 10 7,842, Dec 11 4,344. Channel total 34,270, 132 subs.
 
 - 2026-12-13 11:10Z · Style test. **0060 at 24 h: 395 views**, flat since 6 h (290). Old style at 24 h: 0034 1,253, 0027 1,129, 0013 845, 0039 365, 0025 305, 0036 297, so 0060 is in the lower half. **0056 (Kedarnath) at 6 h: 12 views.** Old style at 6 h: 0013 482, 0030 376, 0036 159; 0056 may be heading for the stuck group. Caveat: both new-style reels are also 44 s with question titles, so style, length and title are mixed together; two reels can't separate them. 0028 is still at 2 views (21 h). Channel 32,779 views, 131 subs.
