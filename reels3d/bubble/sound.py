@@ -3,7 +3,7 @@ python sound.py out.wav voice.wav timeline.json cuts.json"""
 import sys,os,json,re,numpy as np,soundfile as sf
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../..'))
 from reelmaker import score as S
-from scipy.signal import resample_poly,lfilter,butter,sosfilt
+from scipy.signal import resample_poly,lfilter,butter,sosfilt,sosfiltfilt
 SR=S.SR;S.lowpass=lambda x,c:(lambda a:lfilter([1-a],[1,-a],lfilter([1-a],[1,-a],x)))(np.exp(-2*np.pi*c/SR))
 tl=json.load(open(sys.argv[3]));J=json.load(open(sys.argv[4]));C=J['cuts'];T=J['dur']
 bare=lambda q:re.sub(r'[^a-z0-9]','',q.lower())
@@ -25,15 +25,15 @@ def fizz(a,b,n,g=-24):
 below=S.lowpass(rng.normal(0,1,N),190);below/=np.abs(below).max();sw=.8+.2*np.sin(2*np.pi*.23*tt)
 sea=band(N,250,2400)*(.75+.25*np.sin(2*np.pi*.4*tt));thr=np.sign(np.sin(2*np.pi*31*tt))+.6*np.sin(2*np.pi*62*tt);thr=S.lowpass(thr,300)
 for a,b in((0,w(2)),(w(6),w(21)),(w(27),w(28)),(w(30),w(33))):fx+=below*sw*.17*env(a,b)
-fx+=sea*(.10*env(w(2)-.05,w(4,'brand'))+.17*env(w(28)-.05,w(30))+.09*env(w(35)-.05,w(36)))
-on=env(w(4,'brand'),w(6),.3)*.05+env(w(12),w(21),.2)*.05+env(w(19),w(21),.6)*.05+env(w(28),w(30))*.05+env(w(35),w(36))*.035
+fx+=sea*(.10*env(w(2)-.05,w(4,'brand'))+.12*env(w(28)-.05,w(30))+.09*env(w(35)-.05,w(36)))
+on=env(w(4,'brand'),w(6),.3)*.05+env(w(12),w(21),.2)*.05+env(w(19),w(21),.6)*.05+env(w(28),w(30))*.03+env(w(35),w(36))*.035
 fx+=thr*on*(.75+.25*np.sin(2*np.pi*9*tt))
 rush=band(N,500,3600);fx+=rush*(.05*env(w(5,'grabs'),w(6),.2)+.045*env(w(13),w(14))+.03*env(w(6,'blade')-.4,w(10),.2))
 for c in steps:P(fx,S.whoosh(.5),max(0,c-.2),-14);P(fx,S.boom(1.2),c+.02,-10)
 for i in(0,1):P(fx,bub(300+180*i,.22),w(i)+.02,-12)
 P(fx,S.riser(1.5),max(0,w(2)-1.5),-20);stamp(w(2,'stop'))
 t=np.arange(int(.9*SR))/SR;horn=S.lowpass(sum(np.sign(np.sin(2*np.pi*f*t)) for f in(233,294)),1100)*np.minimum(1,t*20)*np.minimum(1,(.9-t)*6)
-P(fx,horn,w(2)-.05,-27);P(fx,horn,w(29)+.05,-28);stamp(w(3,'eighteen'));P(fx,S.pop(),w(4,'turbinia'),-14);P(fx,S.pop(),w(4,'turbinia')+.45,-16)
+P(fx,horn,w(2)-.05,-27);P(fx,horn,w(29)+.05,-28);stamp(w(3,'eighteen'));P(fx,S.pop(),w(4,'turbinia')-.15,-18)
 P(fx,S.whoosh(.7),w(4,'brand')-.2,-15);P(fx,ring(520,.6,7),w(4,'engine')-.35,-19)
 P(fx,S.pop(),w(5,'propeller')-.25,-14);P(fx,S.whoosh(.6),w(5,'grabs'),-15);P(fx,S.whoosh(.7),w(5,'backwards')-.35,-12);P(fx,S.whoosh(.8),w(5,'drives')-.1,-12);stamp(w(5,'drives')+.05)
 b=w(6,'blade')-.45;P(fx,ring(700,.5,9),b,-17);P(fx,S.pop(),b+.35,-15);P(fx,S.whoosh(.5),w(6,'pull')-.15,-14);P(fx,S.pop(),w(6,'pull')-.1,-13)
@@ -56,7 +56,7 @@ stamp(w(22,'problem')-.1);P(fx,S.pop(),w(23,'few')-.12,-14);stamp(w(23,'pulling'
 stamp(w(25,'pull'));a,b=w(26,'nine')-.1,w(26,'work')+.1
 for i in range(9):P(fx,ring(440*2**(i/12*1.4),.4,9),a+(b-a)*i/9,-15)
 stamp(w(26,'share')-.05);P(fx,squeak(620,200,.9),w(27,'pulls'),-18);stamp(w(27,'hardly')-.1)
-P(fx,S.riser(1.0),w(28)-.1,-16);stamp(w(28,'knots')+.02);P(fx,S.boom(2),w(28,'knots')+.02,-9);stamp(w(29,'fastest'))
+P(fx,S.riser(1.0),w(28)-1.05,-18);stamp(w(28,'knots')+.3);P(fx,S.boom(2),w(28,'knots')+.3,-9);stamp(w(29,'fastest'))
 P(fx,S.whoosh(.9),w(30)-.15,-12);stamp(w(30,'lost')-.12);P(fx,squeak(420,130,.6),w(30,'lost'),-14)
 P(fx,squeak(180,520,.3),w(31,'finished')-.2,-13)
 cr,pp=w(32,'crushes')-.45,w(32,'tenthousandth')+.28;P(fx,S.whoosh(.5),cr,-14);P(fx,S.riser(max(.8,pp-cr)),cr,-13);P(fx,squeak(260,1500,max(.6,pp-cr)),cr,-19)
@@ -69,5 +69,8 @@ bang(ho,1);stamp(ho);e=w(36,'eat')-.08;stamp(e)
 for i in range(3):P(fx,band(int(.09*SR),700,5000)*np.exp(-np.arange(int(.09*SR))/SR*45),e+.05+i*.26,-10);P(fx,ring(900,.2,20),e+.05+i*.26,-18)
 P(fx,S.pop(),tl[36]['e']+.25,-12);P(fx,ring(1200,.6,7),T-1.0,-20)
 for c in C[1:]:P(fx,S.whoosh(.35),max(0,c-.16),-21)
-sp=np.abs(v);sp=lfilter([.0006],[1,-.9994],sp);duck=1-.55*np.clip(sp/.12,0,1);x=v+(m+fx)*duck
+# Under speech everything else dips, and the 300-5000 Hz part where words live dips most. The key runs forwards and backwards, so the dip starts before the word.
+key=lambda x:lfilter([.0006],[1,-.9994],x)
+sp=np.maximum(key(np.abs(v)),key(np.abs(v)[::-1])[::-1]);sp=np.clip(sp/.07,0,1);bed=m+fx
+mid=sosfiltfilt(butter(2,[300,5000],'band',fs=SR,output='sos'),bed);x=v+(bed-mid)*(1-.55*sp)+mid*(1-.8*sp)
 f=int(.25*SR);x[-f:]*=np.linspace(1,0,f);x=np.tanh(x*1.05)/1.02;sf.write(sys.argv[1],x,SR);print(round(T,2),'s')
