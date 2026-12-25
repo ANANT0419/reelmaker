@@ -61,7 +61,7 @@ while b0+k*.81<same:                               # the rope creaks and the air
     k+=1
 P(fx,slosh(2.4),same+.1,-11);stamp(w(22,'roll')-.03);P(fx,creak(1.3),w(22)-.2,-15)
 P(fx,creak(1.6,46),w(23,'tips')-.1,-10);stamp(w(23,'wobbly')-.08);P(fx,S.whoosh(.9),w(23,'thrown')-.15,-10);P(fx,slosh(1.3),w(23,'thrown')-.05,-10);stamp(w(23,'steady')-.33);P(fx,creak(1.6,42),w(23,'further')-.6,-9);stamp(w(23,'further')-.03)
-s0,s1=w(24,'nudge')-.1,w(24,'five')+.45;P(fx,S.thud(.3),s0-.05,-12)
+s0,s1=w(24)+.4,w(24,'five')+.45;P(fx,S.thud(.3),s0-.05,-12)
 for i in range(5):q=s0+.05+(s1-s0)*(i+.35)/5;P(fx,slosh(.9),q,-15+1.2*i);P(fx,S.pop(),q,-13)
 P(fx,S.riser(1.2),s1-1.2,-18);stamp(s1+.02);P(fx,creak(1.0),s1-.3,-12)
 P(fx,creak(1.6,42),trap+.1,-9);P(fx,splash(1.3),trap+.5,-13)
