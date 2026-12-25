@@ -101,7 +101,8 @@ Look at every contact sheet and every frame of `review/<id>/sheet.jpg`. Never tr
 | `docs/handover/research-tools/` | small helpers saved from this chat's scratch space: `elevation.py` (NOAA height at a point), `map_episode.py` (writes a map-reel YAML), `map-stills.sh` (quick stills of a map reel), `wikitext.sh` (Wikipedia wikitext) |
 
 ## 8. Branches this chat created
-Every episode on them is identical to main (compared 25 Dec), and each reel's master video is in its GitHub release `master-<id>`.
+Every episode on them is identical to main (compared 25 Dec). Master videos are not on branches: they sit in the GitHub release `master-<id>` until a reel is posted
+on every platform, then `reelmaker/cleanup.py` deletes them (owner, Dec 9). All queued reels still have theirs; a posted reel can be rebuilt from its YAML.
 None was merged as a branch; finished files were copied to main. All are **safe to delete once the owner agrees**. None was deleted.
 | Branch | Holds |
 |---|---|
