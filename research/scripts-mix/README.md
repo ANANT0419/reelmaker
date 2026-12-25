@@ -1,0 +1,6 @@
+# Mix-and-match script finder (Dec 25 2026)
+Owner's idea: split a script into its necessary parts, list options for each, try every combination, then choose with the owner.
+- `mix.py [N]`: scores all 60,480 mixes and prints the top N different ones. Scores are judgement, not a view forecast; edit SPARK, CLASH, FRESH and PULL as reels report back.
+- `search_shorts.py "query" ...`: top YouTube results with views, to see whether an idea (and its telling) is already done.
+- `shorts-views-2026-12-25.csv`: public view counts for the channels studied.
+- Finding: all 19 rare true stories searched already had Shorts, mostly under 3K views. The telling must be new, not only the topic.
