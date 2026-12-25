@@ -1,12 +1,11 @@
 {
- "at": "2026-12-25T12:23:50Z",
+ "at": "2026-12-25T13:23:52Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "christmas-history",
-  "vaikuntha-ekadashi",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -90,10 +89,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "greg abbott",
-     "traffic": 200,
+     "query": "merry christmas song",
+     "traffic": 100,
      "news": [
-      "Abbott grants four Christmas Eve pardons in one of final acts as Texas governor"
+      "How the Carpenters Turned Their Choir Teacher’s Decades-Old Lyrics into the Holiday Classic ‘Merry Christmas, Darling’"
      ],
      "level": "rising"
     },
@@ -101,32 +100,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "stop and shop christmas hours",
-     "traffic": 200,
+     "query": "what stores are open near me",
+     "traffic": 100,
      "news": [
-      "Which retailers, businesses are closing early on Christmas Eve in western Massachusetts?"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "is stop and shop open on christmas",
-     "traffic": 2000,
-     "news": [
-      "Are RI grocery stores open on Christmas Day 2026? Where you can go"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "coffee places open on christmas day",
-     "traffic": 500,
-     "news": [
-      "Is Starbucks Open On Christmas Eve And Christmas Day 2026? Holiday Hours"
+      "These stores are open on Christmas Day in Cincinnati"
      ],
      "level": "rising"
     },
@@ -136,7 +113,7 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "hot"
     },
     {
@@ -205,25 +182,6 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
-     "url": "https://youtube.com/shorts/UuOIW__RPE4",
-     "channel": "mouli__vlogs",
-     "views": 699678,
-     "hours": 48,
-     "views_per_hour": 14652,
-     "level": "hot"
     }
    ]
   },
@@ -463,7 +421,7 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 20,
+     "hours": 21,
      "level": "rising"
     }
    ]
@@ -608,6 +566,17 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "sankranti",
+     "query": "துரைமுருகன்",
+     "traffic": 200,
+     "news": [
+      "ரூ. 37 கோடியில் மதுரையில் வெற்றி தமிழ்நாடு பொங்கல் திருவிழா! தென்மாநில முதல்வர்களுக்கு அழைப்பு?"
+     ],
+     "level": "rising"
     }
    ]
   },
