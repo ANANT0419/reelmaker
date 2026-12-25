@@ -1,11 +1,12 @@
 {
- "at": "2026-12-25T03:23:46Z",
+ "at": "2026-12-25T06:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "christmas-history",
+  "vaikuntha-ekadashi",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -80,19 +81,19 @@
      "source": "wiki",
      "topic": "christmas-history",
      "article": "Christmas",
-     "yesterday": 22151,
-     "median30": 8589,
-     "ratio": 2.6,
+     "yesterday": 42242,
+     "median30": 8716,
+     "ratio": 4.8,
      "level": "rising"
     },
     {
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "santa tracked",
-     "traffic": 2000,
+     "query": "power outage nyc",
+     "traffic": 200,
      "news": [
-      "Christmas Around the World, Seen Through the Eyes of Nat Geo Photographers"
+      "Low-hanging service line and area power outage, New York NY"
      ],
      "level": "rising"
     },
@@ -100,10 +101,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "mike mcdaniel",
+     "query": "chicago weather",
      "traffic": 1000,
      "news": [
-      "Mike McDaniel to Join Netflix’s Christmas Day NFL Coverage"
+      "Chicago weather forecast: Mild weather gives Chicago a holiday reprieve, temperatures drop ahead of Christmas amid travel rush"
      ],
      "level": "rising"
     },
@@ -111,9 +112,36 @@
      "source": "news",
      "feed": "thehindu-culture",
      "topic": "christmas-history",
+     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
+     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 19,
+     "hours": 22,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
+     "url": "https://www.thehindu.com/news/cities/Delhi/christmas-rush-traffic-curbs-in-central-delhi-diversions-around-churches/article71855673.ece",
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "World rings in Christmas 2026 | In pictures",
+     "url": "https://www.thehindu.com/photos/christmas-2026-across-india-xmas-celebrations-in-different-cities-states/article71852262.ece",
+     "hours": 0,
      "level": "hot"
     },
     {
@@ -122,7 +150,7 @@
      "topic": "christmas-history",
      "title": "Muted Christmas celebrations in West Bengal",
      "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
-     "hours": 1,
+     "hours": 4,
      "level": "hot"
     },
     {
@@ -131,7 +159,7 @@
      "topic": "christmas-history",
      "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
      "url": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
-     "hours": 2,
+     "hours": 5,
      "level": "hot"
     },
     {
@@ -140,7 +168,7 @@
      "topic": "christmas-history",
      "title": "Christmas Eve brings families together at Madurai churches",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
-     "hours": 2,
+     "hours": 5,
      "level": "hot"
     },
     {
@@ -195,6 +223,58 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
+     "url": "https://youtube.com/shorts/UuOIW__RPE4",
+     "channel": "mouli__vlogs",
+     "views": 670225,
+     "hours": 42,
+     "views_per_hour": 16052,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Balaji Mandir Charminar Temple #vaikunthaekadashi Celebrations #venkateswara #govindagovinda",
+     "url": "https://youtube.com/shorts/kAgkKESe0QM",
+     "channel": "Mass Masti",
+     "views": 697239,
+     "hours": 43,
+     "views_per_hour": 16376,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Om namo Venkateshaya🙇🏻‍♀️✨",
+     "url": "https://youtube.com/shorts/yL-oNCrKfHk",
+     "channel": "Hello NRK",
+     "views": 360045,
+     "hours": 46,
+     "views_per_hour": 7788,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "When the Goddesses Quarrel with Srivaru | Pranaya Kalahotsavam, Tirumala, 25 Dec 2026",
+     "url": "https://youtube.com/shorts/O-kdOZQsVF0",
+     "channel": "Telusukundaama?",
+     "views": 275443,
+     "hours": 43,
+     "views_per_hour": 6478,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:National Payments Corporation of India",
    "name": "National Payments Corporation of India",
    "state": "hot",
@@ -208,7 +288,7 @@
      "project": "en.wikipedia",
      "rank": 8,
      "views": 45100,
-     "ratio": 32.4,
+     "ratio": 27.4,
      "level": "hot",
      "world": true
     }
@@ -228,7 +308,7 @@
      "project": null,
      "rank": 8,
      "views": 207045,
-     "ratio": 6.9,
+     "ratio": 11.2,
      "level": "hot",
      "world": true
     }
@@ -248,7 +328,7 @@
      "project": null,
      "rank": 11,
      "views": 179375,
-     "ratio": 9.4,
+     "ratio": 15.5,
      "level": "hot",
      "world": true
     }
@@ -264,9 +344,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 994,
-     "median30": 40,
-     "ratio": 24.9,
+     "yesterday": 2443,
+     "median30": 42,
+     "ratio": 58.9,
      "level": "rising"
     }
    ]
@@ -430,41 +510,7 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 11,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Book on Sri Thyagarajaswami Temple in Tiruvarur released",
-   "name": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Book on Sri Thyagarajaswami Temple in Tiruvarur released",
-     "title": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
-     "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
-     "hours": 4,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
-   "name": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
-     "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
-     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
-     "hours": 3,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -592,23 +638,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "solstice",
-   "name": "Winter solstice",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 7577,
-     "median30": 2788,
-     "ratio": 2.7,
-     "level": "rising"
     }
    ]
   },
