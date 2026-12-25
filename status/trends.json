@@ -1,10 +1,11 @@
 {
- "at": "2026-12-25T20:23:46Z",
+ "at": "2026-12-25T21:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "christmas-history",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth"
  ],
@@ -65,6 +66,123 @@
      "ratio": 33.6,
      "level": "hot",
      "world": true
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "yesterday": 42242,
+     "median30": 8716,
+     "ratio": 4.8,
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "last christmas",
+     "traffic": 200,
+     "news": [
+      "Wham&apos;s Last Christmas makes history as the 75th Christmas number one"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "celtics vs heat",
+     "traffic": 500,
+     "news": [
+      "Giannis And Jayson Tatum Headline Heat-Celtics Christmas Battle As Fans Revive &apos;Best Rivalry In Sports&apos; Debate"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "nfl standings",
+     "traffic": 50000,
+     "news": [
+      "Live tracking the NFL playoff picture: Updated chances to make the postseason, win divisions"
+     ],
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
+     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
+     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
+     "hours": 12,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Mysuru celebrates Christmas with religious fervour",
+     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -143,123 +261,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 42242,
-     "median30": 8716,
-     "ratio": 4.8,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "celtics vs heat",
-     "traffic": 200,
-     "news": [
-      "Giannis And Jayson Tatum Headline Heat-Celtics Christmas Battle As Fans Revive &apos;Best Rivalry In Sports&apos; Debate"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "bears vs packers",
-     "traffic": 100,
-     "news": [
-      "Brooke Sterling&apos;s national anthem performance divides NFL fans during Bears vs Packers Christmas Day game | Hindustan Times"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "jeremy lin",
-     "traffic": 500,
-     "news": [
-      "Q&amp;A: ESPN&apos;s Jeremy Lin, Danny Green preview NBA on Christmas Day slate"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
-     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 11,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Mysuru celebrates Christmas with religious fervour",
-     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -584,53 +585,58 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Christmas Cheer",
      "by": "Mandy Madison",
-     "n": 354
-    },
-    {
-     "name": "Margaret (feat. Bleachers)",
-     "by": "Lana Del Rey",
-     "n": 158
+     "n": 349
     },
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 148
-    },
-    {
-     "name": "Avengers: Doomsday Theme",
-     "by": "Vagda Music",
-     "n": 132
+     "n": 168
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 101
-    },
-    {
-     "name": "December Lights",
-     "by": "Peaceful Reveries",
-     "n": 98
+     "n": 107
     },
     {
      "name": "The End Of The World (From “Avengers: Doomsday”)",
      "by": "SIENNA SPIRO",
-     "n": 82
+     "n": 95
+    },
+    {
+     "name": "Avengers: Doomsday Theme",
+     "by": "Vagda Music",
+     "n": 94
+    },
+    {
+     "name": "Margaret (feat. Bleachers)",
+     "by": "Lana Del Rey",
+     "n": 92
+    },
+    {
+     "name": "Back In Black",
+     "by": "AC/DC",
+     "n": 67
+    },
+    {
+     "name": "December Lights",
+     "by": "Peaceful Reveries",
+     "n": 66
     },
     {
      "name": "Me And The Devil Instrumental",
      "by": "Ergashov",
-     "n": 71
+     "n": 65
     },
     {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
-     "n": 63
+     "name": "Не виновен",
+     "by": "ICEGERGERT, A-THIS 52",
+     "n": 65
     },
     {
      "name": "Snowman",
@@ -638,34 +644,29 @@
      "n": 62
     },
     {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 56
+    },
+    {
      "name": "two faced",
      "by": "purc",
-     "n": 61
+     "n": 53
     },
     {
      "name": "Dilruba Dilnasheen",
      "by": "Rito Riba, Siddhant kaushal",
-     "n": 59
+     "n": 53
     },
     {
-     "name": "Back In Black",
-     "by": "AC/DC",
-     "n": 57
-    },
-    {
-     "name": "Не виновен",
-     "by": "ICEGERGERT, A-THIS 52",
-     "n": 55
-    },
-    {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 52
+     "name": "Kangana Tera Ni",
+     "by": "Abeer Arora",
+     "n": 47
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -683,7 +684,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -692,7 +693,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -738,7 +739,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -783,7 +784,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
