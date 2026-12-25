@@ -1,12 +1,11 @@
 {
- "at": "2026-12-25T06:23:50Z",
+ "at": "2026-12-25T07:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "christmas-history",
-  "vaikuntha-ekadashi",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -90,10 +89,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "power outage nyc",
-     "traffic": 200,
+     "query": "san francisco weather",
+     "traffic": 100,
      "news": [
-      "Low-hanging service line and area power outage, New York NY"
+      "Christmas week brings some of the year&apos;s coldest temperatures and high tides to San Diego"
      ],
      "level": "rising"
     },
@@ -101,10 +100,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "chicago weather",
-     "traffic": 1000,
+     "query": "power outage nyc",
+     "traffic": 200,
      "news": [
-      "Chicago weather forecast: Mild weather gives Chicago a holiday reprieve, temperatures drop ahead of Christmas amid travel rush"
+      "Low-hanging service line and area power outage, New York NY"
      ],
      "level": "rising"
     },
@@ -123,7 +122,43 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 22,
+     "hours": 23,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Christmas has religious, secular significance, should not be boycotted: Bengal FM",
+     "url": "https://www.thehindu.com/news/national/west-bengal/christmas-has-religious-secular-significance-should-not-be-boycotted-bengal-fm/article71855798.ece",
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Muted Christmas celebrations in West Bengal",
+     "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+     "url": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
+     "hours": 0,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Delhi wakes up to foggy Christmas morning, air quality 'very poor'",
+     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece",
+     "hours": 0,
      "level": "hot"
     },
     {
@@ -142,33 +177,6 @@
      "title": "World rings in Christmas 2026 | In pictures",
      "url": "https://www.thehindu.com/photos/christmas-2026-across-india-xmas-celebrations-in-different-cities-states/article71852262.ece",
      "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Muted Christmas celebrations in West Bengal",
-     "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
-     "hours": 4,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
-     "url": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
-     "hours": 5,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Christmas Eve brings families together at Madurai churches",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
-     "hours": 5,
      "level": "hot"
     },
     {
@@ -219,58 +227,6 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
-     "url": "https://youtube.com/shorts/UuOIW__RPE4",
-     "channel": "mouli__vlogs",
-     "views": 670225,
-     "hours": 42,
-     "views_per_hour": 16052,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Balaji Mandir Charminar Temple #vaikunthaekadashi Celebrations #venkateswara #govindagovinda",
-     "url": "https://youtube.com/shorts/kAgkKESe0QM",
-     "channel": "Mass Masti",
-     "views": 697239,
-     "hours": 43,
-     "views_per_hour": 16376,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Om namo Venkateshaya🙇🏻‍♀️✨",
-     "url": "https://youtube.com/shorts/yL-oNCrKfHk",
-     "channel": "Hello NRK",
-     "views": 360045,
-     "hours": 46,
-     "views_per_hour": 7788,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "When the Goddesses Quarrel with Srivaru | Pranaya Kalahotsavam, Tirumala, 25 Dec 2026",
-     "url": "https://youtube.com/shorts/O-kdOZQsVF0",
-     "channel": "Telusukundaama?",
-     "views": 275443,
-     "hours": 43,
-     "views_per_hour": 6478,
-     "level": "hot"
     }
    ]
   },
@@ -510,7 +466,26 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 14,
+     "hours": 15,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:celine dion",
+   "name": "celine dion",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:celine dion",
+     "query": "celine dion",
+     "traffic": 200,
+     "news": [
+      "At Celine, Fort Point gets a neighborhood bistro with Canadian flair"
+     ],
      "level": "rising"
     }
    ]
