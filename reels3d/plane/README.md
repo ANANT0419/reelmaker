@@ -4,7 +4,7 @@ Three real flights, each missing something. Every time: what is lost, and what t
 
 - `models.js`: the A330, A300 and F-15D (built from cross-sections, in metres, to published sizes), the air streams and the sky, sea and ground. No downloaded files. The paint is made up; no airline marks.
 - `plane.js`: the shots and the card at the top. `sound.py`: the mix. `script.json`: the narration (Orpheus, "dan", seed 1, speed 1.12).
-- `digits.py`: run after `lib/words.py`; shows spoken numbers as digits. In this take the start of "Okay" and "Then" was set by hand from the sound, because the word finder put them in the pause before.
+- `digits.py`: run after `lib/words.py`; shows spoken numbers as digits. In this take the start of "Okay" and "Then" was set by hand from the sound, because the word finder put them in the pause before. A 0.65 s pause was added after "Lose a wing" so the blast doesn't cover the words.
 
 ## Claims
 | Line | Kind | Source |

@@ -111,7 +111,7 @@ add(s19,(t,k,u,D)=>{const q=clamp(k/(D-.05)),x=lerp(395,1125,ease(q)*.5+q*.5),x0
 const TB=T(20)+.3;
 add(T(20),(t,k,u)=>{const gy=-B.userData.gy,b=t-TB;plane(B,t,{rw:1,gear:1,pw:.25,fire:1,pos:V(0,gy+(b<0?16*b*b-2*b:0),1.5),pitch:b<0?.05:.05*exp(-b*2.5),roll:b<0?.03:0});touch(b,{x:-6,z:4.9,s:1},.2);world('desert',t*80,{h:.3,s:.05,cl:.2});runway.userData.go(t*80);look(V(66-k*4,7,-62).add(kick(b,.5)),V(-2,5,-2),42);return{scene:S,post(){card(t);stampF('LANDED',540,530,pop(t,fl-.1),{s:160,bg:GREEN});small('ALL 3 CREW SAFE',1310,pop(t,fl+.1))}}});
 /* ================= 3: no wing ================= */
-const wg=cue(22,'wing')+.1;
+const wg=end(22)+.06;
 function rip(k){if(k<=0)return;const w=G(F).wingR,c=V(1.0,.1,4.2),q=new THREE.Quaternion().setFromEuler(new THREE.Euler(k*5,k*3,-k*4));w.visible=k<1.6;w.quaternion.copy(q);w.position.copy(c.clone().sub(c.clone().applyQuaternion(q)).add(V(-30*k*k-9*k,3*k-6*k*k,7*k)));G(F).torn.visible=true}
 add(T(21),(t,k,u)=>{const b=t-wg;plane(F,t,{pos:bob(t,.12),pw:.5,roll:b>0?.35*sin(clamp(b/.9)*PI)*1:0,mist:.7});if(b>0){rip(b);smoke(fm,V(-1.5,.1,2.6),t,clamp(b*3)*.6,{r:1.7,l:13,s:.8,o:.55});bits(b*1.2,at(F,V(0,.2,3)))}if(b>0&&b<.8)boom.forEach((h,i)=>{h.visible=true;h.position.copy(at(F,V(0,.3,2.6)));h.material.opacity=exp(-b*(7-i*2));h.scale.setScalar((i?17:10)*(1+b))});world('desert',t*110);look(mix(V(25,19,34),V(21,18,36),ease(u)).add(kick(b,.5)),V(.6,2.2,1.2),42);return{scene:S,flash:.45*(1-clamp(k/.14))+(b>0?.7*exp(-b*9):0),post(){card(t)}}});
 const ji=cue(23,'jet')-.1;

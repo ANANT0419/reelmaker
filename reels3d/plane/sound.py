@@ -59,7 +59,7 @@ a, b = w(19), w(20) - .1
 for i in range(10): P(fx, S.tick(.06), a + (b - a) * (i + .5) / 10.6, -13)
 td = w(20) + .25; P(fx, screech(), td, -12); P(fx, S.thud(.7), td, -5); stamp(w(20, 'landed') - .1)
 # no wing
-wg = w(22, 'wing') + .1; blast(wg, -3); P(fx, ring(420, .7), wg + .06, -15); P(fx, creak(.9), wg + .2, -13)
+wg = tl[22]['e'] + .06; blast(wg, 3); P(fx, ring(420, .7), wg + .06, -11); P(fx, creak(.8), wg + .1, -12)
 stamp(w(23, '1983') - .05); stamp(w(23, 'jet') - .1); pop(w(24, 'body') - .05); stamp(w(24, 'wide') - .05); P(fx, S.riser(1.0), w(25, 'body') - 1.05, -19); stamp(w(25, 'body') - .05)
 P(fx, whine(1.2, 520, 150), w(26, 'slowed') - .15, -16); P(fx, creak(1.2), w(26, 'started') - .1, -11); P(fx, S.whoosh(1.0), w(26, 'roll') - .3, -10); stamp(w(26, 'roll') - .05)
 td = w(27, 'landed') + .15; P(fx, screech(.6), td, -11); P(fx, S.thud(.7), td, -5); stamp(w(27, 'twice') - .08); stamp(w(27, 'normal') - .05)

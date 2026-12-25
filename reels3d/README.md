@@ -6,7 +6,7 @@ pipeline builds one with `reelmaker/render3d.py` when an episode YAML says `form
 The owner watches every film before its episode becomes `ready`.
 
 - `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `words.py` (checks the words, writes `timeline.json`), `render.cjs`.
-- `sea/`: "You Are The Sea". `building/`: the first test.
+- `sea/`: "You Are The Sea". `plane/`: "How Much Of A Plane Can You Lose?" (three planes, air streams, skies and a runway to reuse). `building/`: the first test.
 
 ## Make one
 1. `script.json`: `takes` for the voice, `sentences` in order.
