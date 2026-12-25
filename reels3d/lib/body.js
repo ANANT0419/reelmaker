@@ -61,8 +61,8 @@ function face(w,v){return(x,y,z)=>{const X=abs(x);let d=ell(x,y,z,[0,.142,-.012]
   let lid=hypot(X-EX,y-EY,z-EZ)-(ER+.0035);const op=max((y-EY)-(.0078-(X-EX)**2*13),-(y-EY)-(.0076-(X-EX)**2*9));lid=smax(lid,-smax(op,EZ-z+.004,.002),.0025);return smin(d,lid,.006)}}
 // lips and brows are thin layers on the face itself, so they follow it from every angle
 const seg2=(x,y,a,b,r1,r2)=>cone(x,y,0,[a[0],a[1],0],[b[0],b[1],0],r1,r2);
-const lips=(w)=>{const F=face(w,0);return(x,y,z)=>{const X=abs(x),my=.041+X*X*8,r=(w?.0075:.0048)*sqrt(max(0,1-(X/.031)**2));const d=max(abs(y-my+(y<my?-.0008:.0006)*0)-r,X-.031,.07-z);return smax(F(x,y,z)-.0016,d,.002)}};
-const brow=(w)=>{const F=face(w,0);return(x,y,z)=>{const X=abs(x);const d=min(seg2(X,y,[.017,.1525],[.036,.1575],w?.0022:.0038,w?.0028:.0044),seg2(X,y,[.036,.1575],[.06,.151],w?.0028:.0044,.0014));return smax(F(x,y,z)-.0024,max(d,.03-z),.002)}};
+const lips=(w,worry)=>{const F=face(w,0);return(x,y,z)=>{const X=abs(x),my=worry?.046-X*X*6:.041+X*X*8,r=(w?.0075:.0048)*sqrt(max(0,1-(X/.031)**2));const d=max(abs(y-my+(y<my?-.0008:.0006)*0)-r,X-.031,.07-z);return smax(F(x,y,z)-.0016,d,.002)}};
+const brow=(w,worry)=>{const F=face(w,0),a=worry?[.016,.163]:[.017,.1525],m=[.036,.1575],e=worry?[.06,.1455]:[.06,.151];return(x,y,z)=>{const X=abs(x);const d=min(seg2(X,y,a,m,w?.0022:.0038,w?.0028:.0044),seg2(X,y,m,e,w?.0028:.0044,.0014));return smax(F(x,y,z)-.0024,max(d,.03-z),.002)}};
 function hairF(w,st){return(x,y,z)=>{const X=abs(x),th=Math.atan2(x,z);if(w){ // finger-waved bob, side parting
     let d=ell(x,y,z,[0,.142,-.016],[.103,.113,.116]);for(const s of[-1,1])d=smin(d,ell(x,y,z,[s*.083,.075,-.018],[.03,.055,.052]),.045);d=smin(d,ell(x,y,z,[0,.07,-.075],[.083,.055,.045]),.05);
     d+=.0045*sin(y*118+4*sin(th*1.5)+x*22)+.0011*sin(th*24+y*30);d+=.007*exp(-(((x-.03)/.006)**2))*ss(.19,.24,y);
@@ -86,7 +86,7 @@ const mats=new Map(),Mt=(c,r,e=0)=>{const k=c+r+e;if(!mats.has(k))mats.set(k,new
 const eyeT=new Map();function eyeMap(c){if(eyeT.has(c))return eyeT.get(c);const k=document.createElement('canvas');k.width=k.height=256;const g=k.getContext('2d');g.fillStyle='#f6f1ea';g.fillRect(0,0,256,256);const q=g.createRadialGradient(128,128,12,128,128,72);q.addColorStop(0,c);q.addColorStop(.7,c);q.addColorStop(1,'#1b130d');g.fillStyle=q;g.beginPath();g.arc(128,128,70,0,7);g.fill();g.fillStyle='#0c0908';g.beginPath();g.arc(128,128,33,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(146,108,11,0,7);g.fill();const t=new THREE.CanvasTexture(k);t.colorSpace=THREE.SRGBColorSpace;eyeT.set(c,t);return t}
 function eyeGeo(){const key='eye';if(cache.has(key))return cache.get(key);const g=new THREE.SphereGeometry(ER,28,22);const p=g.attributes.position,u=g.attributes.uv;for(let i=0;i<p.count;i++)u.setXY(i,.5+p.getX(i)/ER*.62,p.getZ(i)>0?.5+p.getY(i)/ER*.62:.01);cache.set(key,g);return g}
 /* o: shirt pants skirt vest braces hat hair skin tie apron-less; lod 0 close, 1 far */
-export function person(o={}){const{shirt:cs='#f3efe6',pants:cp='#3b4252',hair:ch='#3a2618',skin='#e9b999',hat=null,vest=null,woman:w=false,skirt=null,tie=null,rolled=false,lod=1,helmet=null,grip=false,braces=null}=o;
+export function person(o={}){const{shirt:cs='#f3efe6',pants:cp='#3b4252',hair:ch='#3a2618',skin='#e9b999',hat=null,vest=null,woman:w=false,skirt=null,tie=null,rolled=false,lod=1,helmet=null,grip=false,braces=null,worry=false}=o;
   const j=J(w),g=new THREE.Group(),G=()=>new THREE.Group();const hips=G();hips.position.y=HY;g.add(hips);const spine=G();hips.add(spine);const head=G();head.position.set(0,.6,0);spine.add(head);const hs=1.1;
   const arms=[],legs=[];for(const i of[0,1]){const s=i?1:-1,a=G();a.position.set(j.sh[i][0],.435,0);a.rotation.z=s*A0;spine.add(a);const f=G();f.position.y=-.28;a.add(f);arms.push({a,f,s})}
   for(const i of[0,1]){const a=G();a.position.set(j.hp[i][0],-.02,0);hips.add(a);const f=G();f.position.y=-.43;a.add(f);legs.push({a,f})}
@@ -103,7 +103,7 @@ export function person(o={}){const{shirt:cs='#f3efe6',pants:cp='#3b4252',hair:ch
   const oy=HY+.6,hd=(n,f,lo,hi,h,m,tint)=>{const wf=W('head');const key=K+n;let q=cache.get(key);if(!q){q=part(key,f,lo,hi,h,wf,tint);q.translate(0,oy,0)}return put(q,m)};
   const blush=(x,y,z)=>{const X=abs(x);let r=exp(-(((X-.05)/.022)**2+((y-.077)/.02)**2))*(z>0?1:0)*.9+exp(-((X/.013)**2+((y-.08)/.014)**2))*(z>.1?1:0)*.7+exp(-(((X-.1)/.012)**2))*(z<.03?1:0)*.5;const st=w?0:ss(.075,.045,y)*ss(-.02,.03,y)*ss(.0,.05,z)*.2;return[1.03-st,1-.16*r-st*.9,1-.2*r-st*.75]};
   hd('face',face(w,0),[-.125,-.13,-.135],[.125,.26,.145],hh,Mt(skin,.48,.05),blush);hd('hair'+(hat||helmet?'h':''),hat||helmet?(x,y,z)=>smax(hairF(w)(x,y,z)+.004,y-.19,.01):hairF(w),[-.135,-.01,-.15],[.135,.28,.125],hh,Mt(ch,.62));
-  if(!lod||1){hd('brow',brow(w),[-.075,.135,.03],[.075,.175,.125],lod?.007:.0022,Mt(ch,.7));if(!lod)hd('lips',lips(w),[-.042,.02,.05],[.042,.07,.125],.0022,Mt(w?'#b8424a':'#b06a58',.4))}
+  if(!lod||1){hd('brow'+(worry?'w':''),brow(w,worry),[-.075,.135,.03],[.075,.175,.125],lod?.007:.0022,Mt(ch,.7));if(!lod)hd('lips'+(worry?'w':''),lips(w,worry),[-.042,.02,.05],[.042,.07,.125],.0022,Mt(w?'#b8424a':'#b06a58',.4))}
   const em=new THREE.MeshStandardMaterial({map:eyeMap(['#5b3a20','#3f6a86','#4a6b45','#4b2f1a'][(ch.length+cs.charCodeAt(2)+cs.charCodeAt(4))%4]),roughness:.12});for(const s of[-1,1]){const e=new THREE.Mesh(eyeGeo(),em);e.position.set(s*EX,EY,EZ);head.add(e)}
   if(helmet)hd('helm',helmF,[-.16,.12,-.2],[.16,.31,.21],lod?.011:.0052,Mt(helmet,.35));if(hat)hd('cap',capF,[-.14,.12,-.155],[.14,.26,.165],lod?.011:.0052,Mt(hat,.95));
   if(tie){const t=new THREE.Mesh(new THREE.CapsuleGeometry(.018,.17,4,10),Mt2(tie));t.position.set(0,.36,.118);t.scale.z=.35;t.rotation.x=-.05;spine.add(t)}

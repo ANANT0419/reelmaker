@@ -18,6 +18,14 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "work" / "3d-tools"
 PINS = {"three": "0.188.0", "playwright": "1.63.0"}
 FPS, WORKERS = 60, 4
+# How the mix is finished (episode key `master`). "dense" keeps everything at one level; "natural" leaves the quiet
+# parts quiet, for a sound.py that is written with real pauses.
+MASTER = {
+    "dense": "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=1,volume=11.3dB,"
+             "alimiter=limit=0.72:level=false",
+    "natural": "acompressor=threshold=-14dB:ratio=2:attack=10:release=180:makeup=1,volume=8.5dB,"
+               "alimiter=limit=0.8:level=false",
+}
 
 
 def tools() -> Path:
@@ -65,8 +73,7 @@ def render(ep_path: Path) -> Path:
     subprocess.run([sys.executable, str(reel / "sound.py"), str(raw), str(reel / "voice.flac"),
                     str(reel / "timeline.json"), str(frames / "cuts.json")], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
-                    "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=1,volume=11.3dB,"
-                    "alimiter=limit=0.72:level=false,aresample=48000", str(mix)], check=True)
+                    MASTER[ep.get("master", "dense")] + ",aresample=48000", str(mix)], check=True)
     tmp = out.with_name("part.mp4")     # moved into place when complete, so a broken file is never posted
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"), "-i", str(mix),
                     "-frames:v", str(n), "-c:v", "libx264", "-preset", "fast", "-crf", "19",
