@@ -1,13 +1,12 @@
-You are a bolt. You're as long as an arm, and you're holding down a Space Shuttle.
-There are eight of you, with one job. Hold on. Then, at exactly zero, let go.
-Six seconds left. The engines light, and the whole Shuttle leans over, pulling on you.
-Not yet.
-It swings back upright. Three. Two. One.
-Bang. The nut on your head splits in half, and you drop into a box of sand.
-The Shuttle leaves without you. Lovely.
-Except sometimes, you don't drop. Twenty-five times, a bolt got stuck.
-And the Shuttle doesn't wait. It just drags itself off you, scraping metal as it goes.
-It was built to cope with three of you stuck. Four was the scary number.
-A big part of the problem? Two tiny charges split that nut, and one fired a quarter of a millisecond late.
-So they linked the two together.
-Right. You are a bolt. Hold on. And this time, let go.
+You are a bolt, holding down a Space Shuttle. At launch, you get a fifth of a second to get out of its way.
+But first, hold on. The engines light, and the whole Shuttle leans, pulling on you.
+Eight of you pull back, 340 tonnes each. More than the Shuttle weighs.
+It swings upright. Three. Two. One.
+Bang. Two charges split the nut on your head. Now drop about ten inches.
+Just fall, and it's a tie.
+But you're a spring. That pull stretched you by a millimetre. So you snap back, and shoot down into a box of sand. Lovely.
+Except 25 times, a bolt didn't make it. The Shuttle pinched it, and dragged itself free.
+The main suspect? One charge fired late. By a quarter of a thousandth of a second.
+But your whole snap lasts about that long. Half the nut's still holding you, and you lose your kick.
+So in 2008, NASA linked the charges. Twelve more launches. Not one stuck bolt on record.
+Right. You are a bolt. Hold on. Now, get out of the way.
