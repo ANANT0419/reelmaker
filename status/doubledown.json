@@ -1,9 +1,23 @@
 {
  "_about": "Double-down rule (owner yes, Dec 11; docs/20-breakout.md §6 #2, docs/15-growth.md).",
- "hits": [],
+ "hits": [
+  {
+   "episode": "0064",
+   "title": "This Goa Church Is Older Than the Taj Mahal #Shorts",
+   "views": 442,
+   "baseline": 77.5,
+   "multiple": 5.7,
+   "published": "2026-12-24T05:00:38Z",
+   "detected": "2026-12-25T12:16:25Z",
+   "window_end": "2026-12-26T05:00:38Z",
+   "max_followups": 3,
+   "followups": [],
+   "claimed": null
+  }
+ ],
  "baseline": {
-  "median_views": 95,
-  "at": "2026-12-25T09:09:01Z",
-  "trigger": 475.0
+  "median_views": 77.5,
+  "at": "2026-12-25T12:16:25Z",
+  "trigger": 387.5
  }
 }
