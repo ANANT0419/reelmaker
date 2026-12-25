@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T20:37:43Z",
+ "at": "2026-12-25T02:24:20Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,13 +51,9 @@
  "channel": {
   "viewCount": 46405,
   "subscriberCount": 140,
-  "videoCount": 84
+  "videoCount": 85
  },
  "channel_days": [
-  [
-   "2026-12-10",
-   7779
-  ],
   [
    "2026-12-11",
    4308
@@ -404,7 +400,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT21S",
-   "viewCount": 1041,
+   "viewCount": 1042,
    "likeCount": 18,
    "commentCount": 0,
    "sources": {
@@ -1408,7 +1404,7 @@
     "HASHTAGS": 2
    },
    "analytics": {
-    "views": 1778,
+    "views": 1777,
     "estimatedMinutesWatched": 379,
     "averageViewDuration": 22,
     "averageViewPercentage": 79.34,
@@ -1709,7 +1705,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2481,
+   "viewCount": 2485,
    "likeCount": 62,
    "commentCount": 1,
    "sources": {
@@ -1766,7 +1762,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1797,
+   "viewCount": 1803,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1817,7 +1813,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "viewCount": 1092,
+   "viewCount": 1093,
    "likeCount": 34,
    "commentCount": 2,
    "sources": {
@@ -2243,7 +2239,7 @@
     "SHORTS": 459
    },
    "analytics": {
-    "views": 573,
+    "views": 572,
     "estimatedMinutesWatched": 53,
     "averageViewDuration": 12,
     "averageViewPercentage": 43.68,
@@ -2568,7 +2564,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 198,
+   "viewCount": 248,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -2587,7 +2583,7 @@
    "commentCount": 0,
    "sources": {},
    "analytics": {
-    "views": 1,
+    "views": 0,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 9,
     "averageViewPercentage": 34.04,
@@ -2720,7 +2716,7 @@
     "SHORTS": 167
    },
    "analytics": {
-    "views": 189,
+    "views": 186,
     "estimatedMinutesWatched": 13,
     "averageViewDuration": 14,
     "averageViewPercentage": 50.38,
@@ -2756,8 +2752,8 @@
     "SHORTS": 38
    },
    "analytics": {
-    "views": 46,
-    "estimatedMinutesWatched": 4,
+    "views": 44,
+    "estimatedMinutesWatched": 3,
     "averageViewDuration": 13,
     "averageViewPercentage": 55.57,
     "likes": 2,
@@ -2911,7 +2907,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 95,
+   "viewCount": 96,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {
@@ -3006,7 +3002,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT30S",
-   "viewCount": 5,
+   "viewCount": 6,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -3020,7 +3016,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 8,
+   "viewCount": 10,
    "likeCount": 0,
    "commentCount": 0,
    "sources": {}
@@ -3030,13 +3026,14 @@
    "video": "cQZaAsiqmR0",
    "url": "https://youtube.com/shorts/cQZaAsiqmR0",
    "title": "If All the Ice Melted, Santhome Would Be Under the Sea #Shorts",
-   "published": "2026-12-22T06:18:38Z",
-   "privacy": "private",
-   "publish_at": "2026-12-25T00:30:00Z",
+   "published": "2026-12-25T00:30:20Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
+   "viewCount": 7,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0084",
@@ -3112,7 +3109,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT37S",
-   "viewCount": 33,
+   "viewCount": 34,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
