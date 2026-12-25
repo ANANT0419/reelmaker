@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T03:47:51Z",
+ "at": "2026-12-25T11:15:56Z",
  "window": {
   "startDate": "2026-11-27",
   "endDate": "2026-12-25"
@@ -9,8 +9,8 @@
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 36787,
-   "estimatedMinutesWatched": 5578
+   "views": 36786,
+   "estimatedMinutesWatched": 5577
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
@@ -27,14 +27,14 @@
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 337,
+   "views": 332,
    "estimatedMinutesWatched": 39
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 234,
-   "estimatedMinutesWatched": 28
+   "views": 225,
+   "estimatedMinutesWatched": 26
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -51,14 +51,14 @@
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 38,
+   "views": 37,
    "estimatedMinutesWatched": 9
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "videoOnDemand",
-   "views": 21,
-   "estimatedMinutesWatched": 17
+   "views": 18,
+   "estimatedMinutesWatched": 15
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -652,12 +652,12 @@
   {
    "day": "2026-12-21",
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 10
+   "views": 5
   },
   {
    "day": "2026-12-21",
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 33
+   "views": 21
   },
   {
    "day": "2026-12-21",
@@ -672,12 +672,12 @@
   {
    "day": "2026-12-21",
    "insightTrafficSourceType": "NOTIFICATION",
-   "views": 3
+   "views": 2
   },
   {
    "day": "2026-12-21",
    "insightTrafficSourceType": "SHORTS",
-   "views": 96
+   "views": 95
   },
   {
    "day": "2026-12-21",
