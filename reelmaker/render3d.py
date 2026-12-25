@@ -5,6 +5,8 @@
 The folder (episode key `reel3d`) holds the scenes, the narration (voice.flac), timeline.json and sound.py: see
 reels3d/README.md. Frames are drawn by four headless browsers without a graphics card, about 20-30 minutes for a
 one-minute reel. A run that stopped continues from the frames it already has. FRAMES=n renders only the first n (tests).
+SHARD=i/n draws only part i (0 to n-1) of the frames and stops: GitHub's machines are about ten times slower than ours,
+so render-check.yml draws the parts on several machines at once and then runs this once more to finish the video.
 """
 import json
 import os
@@ -61,10 +63,14 @@ def render(ep_path: Path) -> Path:
     cuts = json.loads((frames / "cuts.json").read_text())
     full = round(cuts["dur"] * FPS)
     n = min(int(os.environ.get("FRAMES") or full), full)
-    print(f"rendering {n} frames with {WORKERS} browsers", flush=True)
-    procs = [subprocess.Popen(cmd(i, n, WORKERS), env=env) for i in range(WORKERS)]
+    shard, shards = map(int, os.environ.get("SHARD", "0/1").split("/"))
+    a, b = n * shard // shards, n * (shard + 1) // shards
+    print(f"rendering frames {a} to {b} of {n} with {WORKERS} browsers", flush=True)
+    procs = [subprocess.Popen(cmd(a + i, b, WORKERS), env=env) for i in range(WORKERS)]
     if any([p.wait() for p in procs]):
         sys.exit("3D render failed (see the log above)")
+    if shards > 1:
+        return frames
     missing = [i for i in range(n) if not (frames / f"{i:05d}.jpg").exists()]
     if missing:
         sys.exit(f"3D render: {len(missing)} frames missing, first {missing[0]}")
