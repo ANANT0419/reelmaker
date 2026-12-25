@@ -63,7 +63,7 @@ jobs:
     needs: pick
     if: needs.pick.outputs.hold != 'true'
     runs-on: ${{ needs.pick.outputs.runner }}
-    timeout-minutes: 200
+    timeout-minutes: 120
     env:
       TEST_BUILD: ${{ needs.pick.outputs.test }}
       DO_NOT_TRACK: "1"

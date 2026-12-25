@@ -1,6 +1,6 @@
 # You Are The Bolt
 
-A Space Shuttle hold-down bolt has a fifth of a second to get out of the way. Script 2 in https://claude.ai/artifact/XKGSBH2eAxAaQtVEjNC3C2, which lists every source; Mishu said "build it" on Dec 25, 2026. Version 1 was not clear enough; version 2 tells it in five labelled steps (the job, the problem, the trick, the catch, the fix), one point per shot. Not approved for upload yet.
+A Space Shuttle hold-down bolt has a fifth of a second to get out of the way. Script 2 in https://claude.ai/artifact/XKGSBH2eAxAaQtVEjNC3C2, which lists every source; Mishu said "build it" on Dec 25, 2026. Version 1 was not clear enough; version 2 tells it in five labelled steps (the job, the problem, the trick, the catch, the fix), one point per shot. Mishu approved uploading version 2 ("Upload it", Dec 25).
 
 - `models.js`: the Shuttle on its pad (metres), and one hold-down post cut open (inches). The post, nut and link follow the drawings in NASA fact sheet NP-2008-09-143; the bolt and broken nut follow photos of a real one at the Cosmosphere (heroicrelics.org).
 - `bolt.js`: the shots. `sound.py`: the mix. `script.json`: the narration.
