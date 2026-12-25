@@ -1,10 +1,15 @@
 {
- "at": "2026-12-22T14:24:05Z",
+ "at": "2026-12-25T03:23:46Z",
  "fire": [
   "niche:Ramayana (2026 film)",
-  "solstice"
+  "world:King (2026 film)"
  ],
- "hot": [],
+ "hot": [
+  "christmas-history",
+  "world:National Payments Corporation of India",
+  "world:The Further Mis-Adventures of Cliff Booth",
+  "world:Werwulf"
+ ],
  "topics": [
   {
    "topic": "niche:Ramayana (2026 film)",
@@ -16,9 +21,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 28,
-     "views": 68028,
-     "day": "2026-12-21",
+     "rank": 48,
+     "views": 51213,
+     "day": "2026-12-24",
      "level": "hot"
     },
     {
@@ -26,127 +31,123 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 6,
-     "views": 47500,
-     "day": "2026-12-21",
+     "rank": 9,
+     "views": 35900,
+     "day": "2026-12-24",
      "level": "hot"
     }
    ]
   },
   {
-   "topic": "solstice",
-   "name": "Winter solstice",
+   "topic": "world:King (2026 film)",
+   "name": "King (2026 film)",
    "state": "fire",
    "why": "2 hot sources",
    "signals": [
     {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "yesterday": 69518,
-     "median30": 2321,
-     "ratio": 30.0,
-     "level": "hot"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Newgrange",
-     "yesterday": 5123,
-     "median30": 393,
-     "ratio": 13.0,
-     "level": "rising"
-    },
-    {
+     "description": "Indian film by Siddharth Anand",
      "source": "wikitop",
-     "topic": "solstice",
-     "article": "Winter_solstice",
-     "rank": 27,
-     "views": 69518,
-     "day": "2026-12-21",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "arudra",
-     "name": "Arudra Darshan (Chidambaram)",
-     "date": "2026-12-24",
-     "post_on": "2026-12-23",
-     "days_left": 1,
-     "peak_last_year": 5291,
-     "kind": "festival",
-     "angle": "Nataraja at Chidambaram and the CERN statue",
-     "status": "idea",
-     "level": "watch"
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": null,
+     "rank": 5,
+     "views": 536651,
+     "ratio": 33.6,
+     "level": "hot",
+     "world": true
     },
     {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 155,
-     "median30": 38,
-     "ratio": 4.0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 34,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
+     "description": "Indian film by Siddharth Anand",
+     "source": "wikitop_in",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 3,
+     "views": 366700,
+     "ratio": 33.6,
+     "level": "hot",
+     "world": true
     }
    ]
   },
   {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
-     "source": "calendar",
+     "source": "wiki",
      "topic": "christmas-history",
-     "name": "Christmas",
-     "date": "2026-12-25",
-     "post_on": "2026-12-24",
-     "days_left": 2,
-     "peak_last_year": 94674,
-     "kind": "festival",
-     "angle": "Bom Jesus Goa (UNESCO), St Thomas tradition in Kerala (tradition), Kerala paper star, Church of the Nativity",
-     "status": "done",
-     "level": "watch"
+     "article": "Christmas",
+     "yesterday": 22151,
+     "median30": 8589,
+     "ratio": 2.6,
+     "level": "rising"
     },
     {
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "kate middleton",
+     "query": "santa tracked",
      "traffic": 2000,
      "news": [
-      "William drags Christmas tree as family laugh in festive photos"
+      "Christmas Around the World, Seen Through the Eyes of Nat Geo Photographers"
      ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "mike mcdaniel",
+     "traffic": 1000,
+     "news": [
+      "Mike McDaniel to Join Netflix’s Christmas Day NFL Coverage"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
+     "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
+     "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
+     "hours": 19,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Muted Christmas celebrations in West Bengal",
+     "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+     "hours": 1,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+     "url": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
+     "hours": 2,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Christmas Eve brings families together at Madurai churches",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
+     "hours": 2,
+     "level": "hot"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
      "level": "rising"
     },
     {
@@ -165,9 +166,9 @@
     },
     {
      "source": "roundup",
-     "via": "later",
+     "via": "virlo",
      "topic": "christmas-history",
-     "item": "All I want for Christmas is",
+     "item": "Last Christmas (Instrumental)",
      "level": "rising"
     },
     {
@@ -194,21 +195,98 @@
    ]
   },
   {
-   "topic": "earthrise",
-   "name": "Apollo 8 'Earthrise' photo (Dec 24, 1968)",
+   "topic": "world:National Payments Corporation of India",
+   "name": "National Payments Corporation of India",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
+     "source": "wikitop_in",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": "en.wikipedia",
+     "rank": 8,
+     "views": 45100,
+     "ratio": 32.4,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:The Further Mis-Adventures of Cliff Booth",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by David Fincher",
+     "source": "wikitop",
+     "topic": "world:The Further Mis-Adventures of Cliff Booth",
+     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+     "project": null,
+     "rank": 8,
+     "views": 207045,
+     "ratio": 6.9,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Werwulf",
+   "name": "Werwulf",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by Robert Eggers",
+     "source": "wikitop",
+     "topic": "world:Werwulf",
+     "article": "Werwulf",
+     "project": null,
+     "rank": 11,
+     "views": 179375,
+     "ratio": 9.4,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "arudra",
+     "article": "Thiruvathira",
+     "yesterday": 994,
+     "median30": 40,
+     "ratio": 24.9,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "calendar",
-     "topic": "earthrise",
-     "name": "Apollo 8 'Earthrise' photo (Dec 24, 1968)",
-     "date": "2026-12-24",
-     "post_on": "2026-12-24",
-     "days_left": 2,
-     "peak_last_year": 1407,
-     "kind": "anniversary",
-     "angle": "the photo taken by accident on the fourth orbit",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 31,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
     }
@@ -226,7 +304,7 @@
      "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 45,
+     "days_left": 42,
      "peak_last_year": 5849,
      "kind": "astronomy",
      "angle": "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring",
@@ -247,7 +325,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 24,
+     "days_left": 21,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -268,7 +346,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 18,
+     "days_left": 15,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -289,7 +367,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 22,
+     "days_left": 19,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -310,7 +388,7 @@
      "name": "Lunar New Year (Year of the Fire Goat)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 45,
+     "days_left": 42,
      "peak_last_year": 148558,
      "kind": "festival",
      "angle": "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links",
@@ -331,7 +409,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 9,
+     "days_left": 6,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -341,52 +419,52 @@
    ]
   },
   {
-   "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
-   "name": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
+   "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
+   "name": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "archaeology.org",
-     "topic": "niche:Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
-     "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
-     "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/",
-     "hours": 19,
+     "feed": "livescience",
+     "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
+     "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
+     "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
+     "hours": 11,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
-   "name": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+   "topic": "niche:Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+   "name": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
-     "title": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
-     "url": "https://www.thehindu.com/news/cities/Delhi/comprehensive-sop-being-prepared-for-all-heritage-sites-in-delhi-centre-to-sc/article71845142.ece",
-     "hours": 0,
+     "topic": "niche:Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+     "title": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+     "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
+     "hours": 4,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Linking women’s reservation to delimitation will only reinforce male dominance, ",
-   "name": "Linking women’s reservation to delimitation will only reinforce male dominance, ",
+   "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+   "name": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Linking women’s reservation to delimitation will only reinforce male dominance, ",
-     "title": "Linking women’s reservation to delimitation will only reinforce male dominance, says Krishna Byre Gowda",
-     "url": "https://www.thehindu.com/news/national/karnataka/linking-womens-reservation-to-delimitation-will-only-reinforce-male-dominance-says-krishna-byre-gowda/article71844861.ece",
-     "hours": 0,
+     "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
+     "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -403,7 +481,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 15,
+     "days_left": 12,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -424,7 +502,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 12,
+     "days_left": 9,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -445,10 +523,31 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 12,
+     "days_left": 9,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "ramadan-2027",
+   "name": "Ramadan begins",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "ramadan-2027",
+     "name": "Ramadan begins",
+     "date": "2027-02-08",
+     "post_on": "2027-02-07",
+     "days_left": 44,
+     "peak_last_year": 151579,
+     "kind": "festival",
+     "angle": "the lunar calendar; India's oldest mosque (Cheraman Juma, Kodungallur: tradition says 629 AD, label tradition)",
      "status": "idea",
      "level": "watch"
     }
@@ -466,7 +565,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 34,
+     "days_left": 31,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -487,12 +586,29 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 23,
+     "days_left": 20,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "solstice",
+   "name": "Winter solstice",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "solstice",
+     "article": "Winter_solstice",
+     "yesterday": 7577,
+     "median30": 2788,
+     "ratio": 2.7,
+     "level": "rising"
     }
    ]
   },
@@ -508,29 +624,12 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 30,
+     "days_left": 27,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "vaikuntha-ekadashi",
-     "article": "Vaikuntha_Ekadashi",
-     "yesterday": 1330,
-     "median30": 124,
-     "ratio": 10.8,
-     "level": "rising"
     }
    ]
   },
@@ -546,7 +645,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 21,
+     "days_left": 18,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -567,7 +666,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 24,
+     "days_left": 21,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -582,106 +681,106 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-25T00:23:52Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
-     "name": "Avengers: Doomsday Theme",
-     "by": "Vagda Music",
-     "n": 113
-    },
-    {
-     "name": "Last Christmas",
-     "by": "Wham!",
-     "n": 95
-    },
-    {
-     "name": "December Lights",
-     "by": "Peaceful Reveries",
-     "n": 94
-    },
-    {
-     "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-     "by": "JADE, Lara Raj",
-     "n": 91
+     "name": "Christmas Cheer",
+     "by": "Mandy Madison",
+     "n": 354
     },
     {
      "name": "Margaret (feat. Bleachers)",
      "by": "Lana Del Rey",
-     "n": 89
+     "n": 158
     },
     {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 64
+     "name": "Last Christmas",
+     "by": "Wham!",
+     "n": 148
     },
     {
-     "name": "Dilruba Dilnasheen",
-     "by": "Rito Riba, Siddhant kaushal",
-     "n": 60
-    },
-    {
-     "name": "two faced",
-     "by": "purc",
-     "n": 59
-    },
-    {
-     "name": "Tuu",
-     "by": "Harrdy Sandhu, MixSingh",
-     "n": 57
-    },
-    {
-     "name": "Aura Farming",
-     "by": "Mustafa Saboori",
-     "n": 54
+     "name": "Avengers: Doomsday Theme",
+     "by": "Vagda Music",
+     "n": 132
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 54
+     "n": 101
+    },
+    {
+     "name": "December Lights",
+     "by": "Peaceful Reveries",
+     "n": 98
+    },
+    {
+     "name": "The End Of The World (From “Avengers: Doomsday”)",
+     "by": "SIENNA SPIRO",
+     "n": 82
     },
     {
      "name": "Me And The Devil Instrumental",
      "by": "Ergashov",
-     "n": 54
+     "n": 71
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 63
     },
     {
      "name": "Snowman",
      "by": "Sia",
-     "n": 49
+     "n": 62
     },
     {
-     "name": "Hot Cocoa Swing",
-     "by": "Peaceful Reveries",
-     "n": 46
+     "name": "two faced",
+     "by": "purc",
+     "n": 61
     },
     {
-     "name": "Runaway (feat. Pusha T)",
-     "by": "Kanye West",
-     "n": 45
+     "name": "Dilruba Dilnasheen",
+     "by": "Rito Riba, Siddhant kaushal",
+     "n": 59
+    },
+    {
+     "name": "Back In Black",
+     "by": "AC/DC",
+     "n": 57
+    },
+    {
+     "name": "Не виновен",
+     "by": "ICEGERGERT, A-THIS 52",
+     "n": 55
+    },
+    {
+     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
+     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+     "n": 52
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-25T00:23:52Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
-     "name": "All I want for Christmas is",
-     "date": "December 18, 2026"
+     "name": "Not right now honey",
+     "date": "December 25, 2026"
     },
     {
-     "name": "Yearly recap",
-     "date": "December 18, 2026"
+     "name": "Had a bad day, maybe I should go for a walk",
+     "date": "December 25, 2026"
     },
     {
-     "name": "If you don't fail...",
-     "date": "December 18, 2026"
+     "name": "What's it like being married to a...?",
+     "date": "December 25, 2026"
     }
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-25T00:23:52Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -690,7 +789,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-25T00:23:52Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -736,7 +835,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-25T00:23:52Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -781,18 +880,13 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-22T00:23:44Z",
+   "fetched": "2026-12-25T00:23:52Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
      "name": "From 2027 manifestations to the Krillion craze, these trends and conversations ruled social media this week",
      "date": "Fri, 18 Dec 2026",
      "url": "https://www.socialketchup.in/whats-trending/trends-roundup-12921449"
-    },
-    {
-     "name": "If there's a viral healthy recipe on your feed, Diyaeatswell probably has a deadpan review of it",
-     "date": "Tue, 15 Dec 2026",
-     "url": "https://www.socialketchup.in/creators/diya-food-reviews-12912092"
     }
    ]
   },
@@ -814,6 +908,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }

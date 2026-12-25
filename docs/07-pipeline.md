@@ -25,6 +25,13 @@ Render once: the review build keeps its video as release asset `master-<id>` (`r
 - Switch: dashboard, or edit `builder` on main. Back: set it to `mac`. Builds already queued keep their runner; push again to move one.
 - Per-branch override for tests: `# builder: github` in `review/request.txt`. `# test` there = quiet build (no master release, no previews, nothing copied to main).
 
+## Night render (Dec 22): the Mac renders while the owner sleeps
+`config/pipeline.json` `mac_render: "night"` (alternative `"anytime"`; only matters while `builder` is `mac`). In night mode a build meant for the Mac is **held**: `render-check`'s `pick` job writes it to `status/night-queue.json` (the dashboard can list it) and the build is skipped. **Start night render** (workflow `night-render.yml`: dashboard button, Actions tab, or the lead chat when the owner says "render now") releases every held job in the order it was held, with `release=true`; each runs on the Mac with `caffeinate -i` (no sudo) so it can't sleep, then lets it sleep again. A failed night job is retried once; a second failure goes to the owner's phone (ntfy).
+- **Fallback to GitHub:** a held job that can't wait (a special's `special_at` minus 2 h, or `night_max_wait_hours`, default 20) is sent to GitHub's cloud by the clock's 5-minute check (`reelmaker.night expire` -> `night-render.yml only=expired where=github`).
+- **Settings:** `night_start_ist` (23:00; only used for the fallback maths), `night_max_wait_hours` (20). Back to normal: `mac_render: "anytime"`.
+- **Other Mac jobs (Blender):** add boolean input `release` and string `where`, call `python3 -m reelmaker.night gate` in the first job with `BUILDER=mac KEY=<unique> WORKFLOW=<file> REF INPUTS EPISODES` (see `pick` in render-check.yml), and skip the Mac job when it prints `HOLD true`. Pushes to old `render/*` branches cut before Dec 22 run their own old workflow, which ignores night mode: cut new branches from `main`.
+- Tested Dec 22 on `render/night-test`: held (queue entry written, build skipped), then released to GitHub and built. Not yet seen on the real Mac: the first night render is the test of `caffeinate`.
+
 ## Step 1: what a script session does (Claude)
 
 Per topic, in one sitting:

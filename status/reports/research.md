@@ -1,5 +1,6 @@
 # Research & scripts chat: reports (newest first)
 
+- 2026-12-22 14:37Z · **Research stopped (owner, via lead) until the owner says so.** Episodes left: **none.** Everything scripted here is built and uploaded, through 0092; the last scheduled one is 0087 (Jan 1 06:00 IST). 0061 stays dropped (no free photo). No new titles, scouting or proposals; this chat is idle.
 - 2026-12-22 09:33Z · Owner: minimum queue set to 0 (`buffer_min`), so the watchdog no longer warns about a short queue; a short queue is normal with daily picks. Failed uploads and late slots still alert.
 - 2026-12-22 09:32Z · Owner's new process (via lead; `research_new_batches` false): **no more batches.** The daily competitor tracker (trend chat, status/shortlist.md) shortlists titles, the owner picks 2-4, and only those come here, to post the same or next day. This chat does not start or propose batches. For information: the last regular reel posts Dec 23 19:00 IST; Dec 27-29 has nothing scheduled until picks arrive.
 - 2026-12-22 09:26Z · Owner: **keep the hourly Claude tick off, silence its alert.** Added `claude_tick: false` to config/pipeline.json; watchdog and audit skip the heartbeat check while it is false (all other checks unchanged). The dashboard's tick tile will still read 'stopped'.

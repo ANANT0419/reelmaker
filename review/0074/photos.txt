@@ -1,6 +1,0 @@
-arm: File:ArmAndTorchStatueOfLibertyMadisonSquareParkNewYork1876to1882 2.jpg
-fair: File:Collossal hand and torch. Bartholdi's statue of "Liberty.", from Robert N. Dennis collection of stereoscopic views.jpg
-fair2: File:Collossal hand and torch. Bartholdi's statue of "Liberty.", by Centennial Photographic Co..jpg
-park: File:Seward statue in Madison Square Park (00284).jpg
-statue: The statue of liberty stands against a clear blue sky
-torch: File:Statue of Liberty Close.jpg

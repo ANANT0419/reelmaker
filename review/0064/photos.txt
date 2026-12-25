@@ -1,7 +1,0 @@
-casket: File:Casket of Saint Francis Xavier.jpg
-casket2: File:Mortal Remains of St. Francis Xavier.jpg
-front: File:Facade of the Basilica of Bom Jesus (Goa) (1).jpg
-inside: File:Details on the altar of the Basilica of Bom Jesus.JPG
-oldgoa: File:Churches in Old Goa in 2024 26.jpg
-side: File:Side Elevation of Basilica of Bom Jesus.jpg
-taj: File:El Taj Mahal-Agra India0023.JPG
