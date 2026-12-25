@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T17:23:57Z",
+ "at": "2026-12-25T18:23:58Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
@@ -8,8 +8,7 @@
   "christmas-history",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
-  "world:Werwulf",
-  "world:nfl"
+  "world:Werwulf"
  ],
  "topics": [
   {
@@ -90,6 +89,17 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
+     "query": "netflix subscription",
+     "traffic": 200,
+     "news": [
+      "NFL on Christmas streaming, channels and start-times: Packers-Bears, Bills-Broncos and Rams-Seahawks"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
      "query": "emma watson",
      "traffic": 200,
      "news": [
@@ -99,12 +109,12 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "knicks vs spurs",
+     "query": "kalshi",
      "traffic": 500,
      "news": [
-      "San Antonio Spurs vs New York Knicks Prediction, Picks &amp; Odds | NBA Friday"
+      "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL"
      ],
      "level": "rising"
     },
@@ -112,10 +122,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "wemby",
-     "traffic": 500,
+     "query": "jonnu smith",
+     "traffic": 1000,
      "news": [
-      "Meet ‘Park Wemby,’ the Wembanyama lookalike taking over social media"
+      "Miles Bokeem Melton Week 16 Preview vs. the Bears"
      ],
      "level": "rising"
     },
@@ -123,21 +133,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "quinta brunson",
-     "traffic": 200,
-     "news": [
-      "What Happened When Jalen Brunson Met Quinta Brunson"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "rhode",
+     "query": "bears uniforms today",
      "traffic": 500,
      "news": [
-      "WPRI 12 Weather Forecast 12/24/26"
+      "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock &apos;Winter Warrior&apos; look"
      ],
      "level": "rising"
     },
@@ -147,7 +146,7 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 8,
+     "hours": 9,
      "level": "hot"
     },
     {
@@ -274,26 +273,6 @@
      "rank": 11,
      "views": 179375,
      "ratio": 15.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:nfl",
-   "name": "nfl",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "world:nfl",
-     "query": "nfl",
-     "traffic": 200000,
-     "news": [
-      "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
-     ],
      "level": "hot",
      "world": true
     }
@@ -460,6 +439,25 @@
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
      "status": "done",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "niche:रामायण",
+   "name": "रामायण",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:रामायण",
+     "query": "रामायण",
+     "traffic": 1000,
+     "news": [
+      "किंग की तबाही के बीच रामायण ने 51वें दिन पकड़ी रफ्तार, जानें कितना किया कलेक्शन"
+     ],
+     "level": "rising"
     }
    ]
   },
