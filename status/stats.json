@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T02:24:20Z",
+ "at": "2026-12-25T06:16:14Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -49,9 +49,9 @@
   ]
  ],
  "channel": {
-  "viewCount": 46405,
+  "viewCount": 46575,
   "subscriberCount": 140,
-  "videoCount": 85
+  "videoCount": 86
  },
  "channel_days": [
   [
@@ -1083,7 +1083,7 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 13,
-    "YT_CHANNEL": 8,
+    "YT_CHANNEL": 7,
     "YT_SEARCH": 129,
     "YT_OTHER_PAGE": 45,
     "NOTIFICATION": 4,
@@ -1259,7 +1259,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 336,
+   "viewCount": 337,
    "likeCount": 8,
    "commentCount": 0,
    "sources": {
@@ -1301,7 +1301,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT31S",
-   "viewCount": 631,
+   "viewCount": 635,
    "likeCount": 20,
    "commentCount": 1,
    "sources": {
@@ -1395,7 +1395,7 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 22,
-    "YT_CHANNEL": 6,
+    "YT_CHANNEL": 5,
     "YT_SEARCH": 25,
     "YT_OTHER_PAGE": 23,
     "EXT_URL": 59,
@@ -1407,7 +1407,7 @@
     "views": 1777,
     "estimatedMinutesWatched": 379,
     "averageViewDuration": 22,
-    "averageViewPercentage": 79.34,
+    "averageViewPercentage": 79.37,
     "likes": 48,
     "comments": 0,
     "shares": 9,
@@ -1711,7 +1711,7 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 84,
-    "YT_CHANNEL": 3,
+    "YT_CHANNEL": 2,
     "YT_SEARCH": 138,
     "YT_OTHER_PAGE": 29,
     "EXT_URL": 2,
@@ -1771,8 +1771,7 @@
     "YT_CHANNEL": 4,
     "YT_SEARCH": 125,
     "YT_OTHER_PAGE": 9,
-    "NOTIFICATION": 1,
-    "SHORTS": 1564
+    "SHORTS": 1563
    },
    "analytics": {
     "views": 1766,
@@ -2381,7 +2380,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT42S",
-   "viewCount": 180,
+   "viewCount": 181,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {
@@ -2419,7 +2418,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT39S",
-   "viewCount": 136,
+   "viewCount": 137,
    "likeCount": 10,
    "commentCount": 0,
    "sources": {
@@ -2507,7 +2506,7 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 11,
+    "SUBSCRIBER": 6,
     "YT_CHANNEL": 5,
     "SHORTS": 26
    },
@@ -2564,7 +2563,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 248,
+   "viewCount": 268,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -2578,34 +2577,24 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 13,
+   "viewCount": 14,
    "likeCount": 1,
    "commentCount": 0,
-   "sources": {},
-   "analytics": {
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 9,
-    "averageViewPercentage": 34.04,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   }
+   "sources": {}
   },
   {
    "episode": "0066",
    "video": "6ceo014BSOE",
    "url": "https://youtube.com/shorts/6ceo014BSOE",
    "title": "India's Oldest Christians Date Their Faith to 52 AD #Shorts",
-   "published": "2026-12-20T14:36:38Z",
-   "privacy": "private",
-   "publish_at": "2026-12-25T05:00:00Z",
+   "published": "2026-12-25T05:00:30Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT27S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0067",
@@ -2719,7 +2708,7 @@
     "views": 186,
     "estimatedMinutesWatched": 13,
     "averageViewDuration": 14,
-    "averageViewPercentage": 50.38,
+    "averageViewPercentage": 50.61,
     "likes": 3,
     "comments": 0,
     "shares": 0,
@@ -2754,8 +2743,8 @@
    "analytics": {
     "views": 44,
     "estimatedMinutesWatched": 3,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 55.57,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 49.36,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -2779,7 +2768,7 @@
    "sources": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 3,
-    "YT_CHANNEL": 4,
+    "YT_CHANNEL": 3,
     "YT_SEARCH": 2,
     "YT_OTHER_PAGE": 1,
     "SHORTS": 47
@@ -2811,7 +2800,7 @@
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 6,
+    "YT_CHANNEL": 5,
     "YT_SEARCH": 4,
     "SHORTS": 29
    },
@@ -2950,7 +2939,6 @@
    "commentCount": 1,
    "sources": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 1,
     "SHORTS": 3
    },
    "analytics": {
@@ -2978,9 +2966,7 @@
    "viewCount": 19,
    "likeCount": 1,
    "commentCount": 0,
-   "sources": {
-    "YT_CHANNEL": 1
-   },
+   "sources": {},
    "analytics": {
     "views": 1,
     "estimatedMinutesWatched": 0,
@@ -3030,7 +3016,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 7,
+   "viewCount": 25,
    "likeCount": 0,
    "commentCount": 0,
    "sources": {}
@@ -3109,7 +3095,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT37S",
-   "viewCount": 34,
+   "viewCount": 35,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -3123,7 +3109,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 4,
+   "viewCount": 5,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
