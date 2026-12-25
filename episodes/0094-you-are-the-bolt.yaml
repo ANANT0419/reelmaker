@@ -1,0 +1,30 @@
+# Episode 0094: a Space Shuttle hold-down bolt, told by the bolt. Second 3D reel:
+# scenes, voice and sound are in reels3d/bolt/, rendered by reelmaker/render3d.py.
+id: "0094"
+slug: you-are-the-bolt
+status: draft   # owner watched version 2 and said "Upload it" (Dec 25); ready once GitHub's render is checked
+format: 3d
+reel3d: reels3d/bolt
+upload_title: "You Are a Bolt. You Have 0.2 Seconds."
+voice: orpheus-dan
+hashtags: ["#Engineering", "#SpaceShuttle", "#NASA", "#Shorts"]
+cover: {text: "You have *0.2 seconds*", kicker: "YOU ARE THE BOLT", file: reels3d/bolt/cover.jpg, color: subject}
+description: |
+  Eight bolts held the Space Shuttle to its launch pad. At lift-off each one had to be out of the way in about a fifth of a second, before the Shuttle started to move.
+
+  Each bolt was tightened until it stretched. When two small charges split the nut on top, the stretched bolt snapped back and shot down into a box of sand. But 25 times a bolt got stuck, and NASA's main suspect was a tiny delay between the two charges. From 2008 the charges were linked, and the last twelve launches have no stuck bolt on record.
+
+  This is a 3D animation. The lean and the stretch are drawn much bigger than real. The one millimetre of stretch, the falling time and the length of the snap are our own estimates.
+
+  Which small part should you be next?
+
+claims:
+  - {id: c1, status: fact, text: "Eight hold-down bolts attach the Shuttle to its launch platform. Each has a nut with two charges on opposite sides.", sources: ["https://www.nasa.gov/sites/default/files/290339main_8-388221J.pdf"]}
+  - {id: c2, status: fact, text: "The Shuttle first moves about 0.2 to 0.25 seconds after the boosters ignite.", sources: ["https://www.nasa.gov/sites/default/files/290339main_8-388221J.pdf"]}
+  - {id: c3, status: estimate, text: "The bolt stretches about 1 mm and its snap lasts about 0.0002 to 0.0003 s; falling alone covers under 8 of about 10 inches in 0.2 s. Our sums, see reels3d/bolt/README.md.", sources: ["https://www.nasa.gov/sites/default/files/290339main_8-388221J.pdf"]}
+  - {id: c4, status: fact, text: "The two charges typically fired about 0.00025 s apart, the leading suspect in 25 stuck bolts.", sources: ["https://www.nasa.gov/sites/default/files/290339main_8-388221J.pdf"]}
+  - {id: c5, status: fact, text: "The charges were linked from STS-126 in 2008. The mission reports of the twelve launches from then on record no stuck bolt.", sources: ["https://www.nasa.gov/sites/default/files/290339main_8-388221J.pdf", "https://www.ibiblio.org/apollo/Shuttle/Reports"]}
+checks: []   # frames, cuts, loudness and every spoken word checked Dec 25; sources in reels3d/bolt/README.md
+
+photos: {}
+shots: []

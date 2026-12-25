@@ -1,0 +1,43 @@
+{
+ "takes": {
+  "a": "You are a bolt. You and seven others hold a Space Shuttle to the ground. Its engines light, it leans, and you hold it steady.",
+  "b": "But now, you're the problem. You're stuck through its foot. And once the boosters fire, it moves in a fifth of a second. So the nut on your head is blown in half, and you have to drop out of the hole, before the Shuttle lifts. Just falling? Barely fast enough.",
+  "c": "So here's the trick. Before launch, engineers stretch you. Only a millimetre. But you're solid steel, so now, you're a giant spring. The nut breaks, you snap back, and shoot down into a box of sand. Lovely.",
+  "d": "But there's a catch. The nut has two charges, one on each side. If one fires late, half the nut still grips you, and the spring is wasted. How late? A quarter of a thousandth of a second. That's about as long as your whole snap.",
+  "e": "It's NASA's main suspect for twenty-five stuck bolts. Each time, the Shuttle had to drag itself free.",
+  "f": "The fix? Link the two charges, so both sides break together. Twelve more launches. Not one stuck bolt on record.",
+  "g": "So. Hold on. Then get out of the way."
+ },
+ "sentences": [
+  "You are a bolt.",
+  "You and seven others hold a Space Shuttle to the ground.",
+  "Its engines light, it leans, and you hold it steady.",
+  "But now, you're the problem.",
+  "You're stuck through its foot.",
+  "And once the boosters fire, it moves in a fifth of a second.",
+  "So the nut on your head is blown in half, and you have to drop out of the hole, before the Shuttle lifts.",
+  "Just falling?",
+  "Barely fast enough.",
+  "So here's the trick.",
+  "Before launch, engineers stretch you.",
+  "Only a millimetre.",
+  "But you're solid steel, so now, you're a giant spring.",
+  "The nut breaks, you snap back, and shoot down into a box of sand.",
+  "Lovely.",
+  "But there's a catch.",
+  "The nut has two charges, one on each side.",
+  "If one fires late, half the nut still grips you, and the spring is wasted.",
+  "How late?",
+  "A quarter of a thousandth of a second.",
+  "That's about as long as your whole snap.",
+  "It's NASA's main suspect for twenty-five stuck bolts.",
+  "Each time, the Shuttle had to drag itself free.",
+  "The fix?",
+  "Link the two charges, so both sides break together.",
+  "Twelve more launches.",
+  "Not one stuck bolt on record.",
+  "So.",
+  "Hold on.",
+  "Then get out of the way."
+ ]
+}
