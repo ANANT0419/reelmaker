@@ -112,6 +112,11 @@ def produce(ep_path: Path) -> Path:
     out = ROOT / "out" / f"{ep['id']}-{ep['slug']}"
     is_map = ep.get("format") == "map"            # map reels: reelmaker/drain.py (photos only for cutaways)
     fetch_photos(ep)
+    if ep.get("format") == "3d":                  # 3D reels: scenes, voice and sound live in reels3d/ (reelmaker/render3d.py)
+        if not (out / "upload.mp4").exists():
+            run("reelmaker.render3d", str(ep_path))
+        write_upload_text(ep_path, ep)
+        return out / "upload.mp4"
     if not is_map:
         build_map(ep)
     if not (work / "timeline.json").exists() or ep_path.stat().st_mtime > (work / "timeline.json").stat().st_mtime:

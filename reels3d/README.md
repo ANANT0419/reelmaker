@@ -1,7 +1,9 @@
 # 3D reels from code
 
-Vertical 1080x1920, 60 fps films made with three.js in headless Chromium. CPU only: no Mac, no Blender. Not built by the
-upload pipeline: after the owner says yes, the finished video goes up as release `master-<id>` with an episode YAML (see `episodes/0093-you-are-the-sea.yaml`), and `produce.py` posts that file.
+Vertical 1080x1920, 60 fps films made with three.js in headless Chromium. CPU only: no Mac, no Blender. The upload
+pipeline builds one with `reelmaker/render3d.py` when an episode YAML says `format: 3d` and `reel3d: reels3d/<folder>`
+(example: `episodes/0093-you-are-the-sea.yaml`). It needs `voice.flac`, `timeline.json` and `sound.py` in that folder.
+The owner watches every film before its episode becomes `ready`.
 
 - `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `words.py` (checks the words, writes `timeline.json`), `render.cjs`.
 - `sea/`: "You Are The Sea". `building/`: the first test.
