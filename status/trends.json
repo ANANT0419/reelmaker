@@ -1,11 +1,12 @@
 {
- "at": "2026-12-25T07:23:49Z",
+ "at": "2026-12-25T12:23:50Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "christmas-history",
+  "vaikuntha-ekadashi",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -89,10 +90,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "san francisco weather",
-     "traffic": 100,
+     "query": "greg abbott",
+     "traffic": 200,
      "news": [
-      "Christmas week brings some of the year&apos;s coldest temperatures and high tides to San Diego"
+      "Abbott grants four Christmas Eve pardons in one of final acts as Texas governor"
      ],
      "level": "rising"
     },
@@ -100,10 +101,32 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "power outage nyc",
+     "query": "stop and shop christmas hours",
      "traffic": 200,
      "news": [
-      "Low-hanging service line and area power outage, New York NY"
+      "Which retailers, businesses are closing early on Christmas Eve in western Massachusetts?"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "is stop and shop open on christmas",
+     "traffic": 2000,
+     "news": [
+      "Are RI grocery stores open on Christmas Day 2026? Where you can go"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "coffee places open on christmas day",
+     "traffic": 500,
+     "news": [
+      "Is Starbucks Open On Christmas Eve And Christmas Day 2026? Holiday Hours"
      ],
      "level": "rising"
     },
@@ -113,43 +136,7 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
-     "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 23,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Christmas has religious, secular significance, should not be boycotted: Bengal FM",
-     "url": "https://www.thehindu.com/news/national/west-bengal/christmas-has-religious-secular-significance-should-not-be-boycotted-bengal-fm/article71855798.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Muted Christmas celebrations in West Bengal",
-     "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
-     "url": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
-     "hours": 0,
+     "hours": 3,
      "level": "hot"
     },
     {
@@ -158,15 +145,6 @@
      "topic": "christmas-history",
      "title": "Delhi wakes up to foggy Christmas morning, air quality 'very poor'",
      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
-     "url": "https://www.thehindu.com/news/cities/Delhi/christmas-rush-traffic-curbs-in-central-delhi-diversions-around-churches/article71855673.ece",
      "hours": 0,
      "level": "hot"
     },
@@ -227,6 +205,25 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Plz DO SUBSCRIBE🤌❤️#viral#hindu#upavasam#ekadashi#govinda#venkateswaraswamy#trending#shorts#fyp",
+     "url": "https://youtube.com/shorts/UuOIW__RPE4",
+     "channel": "mouli__vlogs",
+     "views": 699678,
+     "hours": 48,
+     "views_per_hour": 14652,
+     "level": "hot"
     }
    ]
   },
@@ -466,26 +463,24 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 15,
+     "hours": 20,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:celine dion",
-   "name": "celine dion",
+   "topic": "niche:Visakha Organic Mela 2027: Farm-fresh, eco-friendly products draw big crowds",
+   "name": "Visakha Organic Mela 2027: Farm-fresh, eco-friendly products draw big crowds",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:celine dion",
-     "query": "celine dion",
-     "traffic": 200,
-     "news": [
-      "At Celine, Fort Point gets a neighborhood bistro with Canadian flair"
-     ],
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Visakha Organic Mela 2027: Farm-fresh, eco-friendly products draw big crowds",
+     "title": "Visakha Organic Mela 2027: Farm-fresh, eco-friendly products draw big crowds",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/visakha-organic-mela-2027-farm-fresh-eco-friendly-products-draw-big-crowds/article71856148.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
