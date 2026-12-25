@@ -2,7 +2,7 @@
 # scenes, voice and sound are in reels3d/sea/, rendered by reelmaker/render3d.py.
 id: "0093"
 slug: you-are-the-sea
-status: draft   # owner watched version 2 and said "You may upload it" (Dec 25); becomes ready once GitHub has rendered it
+status: ready   # owner watched version 2 and said "You may upload it" (Dec 25)
 format: 3d
 reel3d: reels3d/sea
 upload_title: "You Are the Sea. Break Into This Tunnel."

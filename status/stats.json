@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T12:16:25Z",
+ "at": "2026-12-25T15:16:36Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 46575,
   "subscriberCount": 140,
-  "videoCount": 87
+  "videoCount": 86
  },
  "channel_days": [
   [
@@ -1077,7 +1077,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2366,
+   "viewCount": 2370,
    "likeCount": 72,
    "commentCount": 0,
    "sources": {
@@ -1566,7 +1566,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT29S",
-   "viewCount": 522,
+   "viewCount": 524,
    "likeCount": 17,
    "commentCount": 0,
    "sources": {
@@ -1705,7 +1705,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2486,
+   "viewCount": 2488,
    "likeCount": 62,
    "commentCount": 1,
    "sources": {
@@ -1762,7 +1762,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1809,
+   "viewCount": 1810,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1898,7 +1898,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 107,
+   "viewCount": 111,
    "likeCount": 7,
    "commentCount": 0,
    "sources": {
@@ -2563,7 +2563,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 442,
+   "viewCount": 482,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {}
@@ -2591,7 +2591,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 8,
+   "viewCount": 12,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -2605,8 +2605,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 1,
+   "likeCount": 1,
    "commentCount": 0,
    "sources": {}
   },
@@ -2859,7 +2859,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 95,
+   "viewCount": 96,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {
@@ -3137,6 +3137,19 @@
    "privacy": "private",
    "publish_at": "2026-12-26T10:30:00Z",
    "duration": "PT33S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0093",
+   "video": "7xgJGDrV3jk",
+   "url": "https://youtube.com/shorts/7xgJGDrV3jk",
+   "title": "You Are the Sea. Break Into This Tunnel. #Shorts",
+   "published": "2026-12-25T13:55:16Z",
+   "privacy": "private",
+   "publish_at": "2026-12-26T02:30:00Z",
+   "duration": "PT57S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
