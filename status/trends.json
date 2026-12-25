@@ -1,23 +1,80 @@
 {
- "at": "2026-12-25T01:23:44Z",
+ "at": "2026-12-25T03:23:46Z",
  "fire": [
-  "christmas-history",
-  "niche:Ramayana (2026 film)"
+  "niche:Ramayana (2026 film)",
+  "world:King (2026 film)"
  ],
  "hot": [
-  "world:Clint Eastwood filmography",
+  "christmas-history",
   "world:National Payments Corporation of India",
-  "world:PMSF",
-  "world:Personal life of Clint Eastwood",
-  "world:Scott Eastwood",
-  "world:Sondra Locke"
+  "world:The Further Mis-Adventures of Cliff Booth",
+  "world:Werwulf"
  ],
  "topics": [
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
    "state": "fire",
    "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 48,
+     "views": 51213,
+     "day": "2026-12-24",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 9,
+     "views": 35900,
+     "day": "2026-12-24",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "world:King (2026 film)",
+   "name": "King (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "description": "Indian film by Siddharth Anand",
+     "source": "wikitop",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": null,
+     "rank": 5,
+     "views": 536651,
+     "ratio": 33.6,
+     "level": "hot",
+     "world": true
+    },
+    {
+     "description": "Indian film by Siddharth Anand",
+     "source": "wikitop_in",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 3,
+     "views": 366700,
+     "ratio": 33.6,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
      "source": "wiki",
@@ -29,23 +86,13 @@
      "level": "rising"
     },
     {
-     "source": "wikitop_in",
-     "topic": "christmas-history",
-     "article": "Christmas_and_holiday_season",
-     "project": "en.wikipedia",
-     "rank": 24,
-     "views": 17100,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "play",
-     "traffic": 100,
+     "query": "santa tracked",
+     "traffic": 2000,
      "news": [
-      "The best games for families to play together over the holidays"
+      "Christmas Around the World, Seen Through the Eyes of Nat Geo Photographers"
      ],
      "level": "rising"
     },
@@ -53,10 +100,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "jordan mailata",
-     "traffic": 500,
+     "query": "mike mcdaniel",
+     "traffic": 1000,
      "news": [
-      "Eagles star sick of seeing teammate disrespected by NFL peers: ‘I find that absurd’"
+      "Mike McDaniel to Join Netflix’s Christmas Day NFL Coverage"
      ],
      "level": "rising"
     },
@@ -66,7 +113,7 @@
      "topic": "christmas-history",
      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 17,
+     "hours": 19,
      "level": "hot"
     },
     {
@@ -75,7 +122,16 @@
      "topic": "christmas-history",
      "title": "Muted Christmas celebrations in West Bengal",
      "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
-     "hours": 0,
+     "hours": 1,
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+     "url": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
+     "hours": 2,
      "level": "hot"
     },
     {
@@ -84,16 +140,7 @@
      "topic": "christmas-history",
      "title": "Christmas Eve brings families together at Madurai churches",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Churches, streets of Hyderabad lit up for Christmas",
-     "url": "https://www.thehindu.com/news/national/telangana/churches-streets-of-hyderabad-lit-up-for-christmas/article71852992.ece",
-     "hours": 4,
+     "hours": 2,
      "level": "hot"
     },
     {
@@ -148,53 +195,6 @@
    ]
   },
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 69,
-     "views": 51558,
-     "day": "2026-12-23",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 14,
-     "views": 35900,
-     "day": "2026-12-23",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "world:Clint Eastwood filmography",
-   "name": "Clint Eastwood filmography",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "",
-     "source": "wikitop",
-     "topic": "world:Clint Eastwood filmography",
-     "article": "Clint_Eastwood_filmography",
-     "project": null,
-     "rank": 3,
-     "views": 643320,
-     "ratio": 275.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
    "topic": "world:National Payments Corporation of India",
    "name": "National Payments Corporation of India",
    "state": "hot",
@@ -206,8 +206,8 @@
      "topic": "world:National Payments Corporation of India",
      "article": "National_Payments_Corporation_of_India",
      "project": "en.wikipedia",
-     "rank": 10,
-     "views": 49500,
+     "rank": 8,
+     "views": 45100,
      "ratio": 32.4,
      "level": "hot",
      "world": true
@@ -215,80 +215,40 @@
    ]
   },
   {
-   "topic": "world:PMSF",
-   "name": "PMSF",
+   "topic": "world:The Further Mis-Adventures of Cliff Booth",
+   "name": "The Further Mis-Adventures of Cliff Booth",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Chemical compound",
-     "source": "wikitop_in",
-     "topic": "world:PMSF",
-     "article": "PMSF",
-     "project": "en.wikipedia",
-     "rank": 8,
-     "views": 77300,
-     "ratio": 1160.6,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Personal life of Clint Eastwood",
-   "name": "Personal life of Clint Eastwood",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Personal life of Clint Eastwood",
+     "description": "2026 film by David Fincher",
      "source": "wikitop",
-     "topic": "world:Personal life of Clint Eastwood",
-     "article": "Personal_life_of_Clint_Eastwood",
-     "project": null,
-     "rank": 10,
-     "views": 286401,
-     "ratio": 401.7,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Scott Eastwood",
-   "name": "Scott Eastwood",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "American actor and producer (born 1986)",
-     "source": "wikitop",
-     "topic": "world:Scott Eastwood",
-     "article": "Scott_Eastwood",
+     "topic": "world:The Further Mis-Adventures of Cliff Booth",
+     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
      "project": null,
      "rank": 8,
-     "views": 350912,
-     "ratio": 131.2,
+     "views": 207045,
+     "ratio": 6.9,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "world:Sondra Locke",
-   "name": "Sondra Locke",
+   "topic": "world:Werwulf",
+   "name": "Werwulf",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "American actress (1944–2018)",
+     "description": "2026 film by Robert Eggers",
      "source": "wikitop",
-     "topic": "world:Sondra Locke",
-     "article": "Sondra_Locke",
+     "topic": "world:Werwulf",
+     "article": "Werwulf",
      "project": null,
-     "rank": 9,
-     "views": 349810,
-     "ratio": 174.6,
+     "rank": 11,
+     "views": 179375,
+     "ratio": 9.4,
      "level": "hot",
      "world": true
     }
@@ -470,7 +430,7 @@
      "topic": "niche:9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to inter",
      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "hours": 9,
+     "hours": 11,
      "level": "rising"
     }
    ]
@@ -487,23 +447,6 @@
      "topic": "niche:Book on Sri Thyagarajaswami Temple in Tiruvarur released",
      "title": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
      "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
-     "hours": 2,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
-   "name": "From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
-     "title": "From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
-     "url": "https://www.thehindu.com/news/national/kerala/from-chavittunatakam-to-mat-weaving-saras-mela-celebrates-diversity/article71853577.ece",
      "hours": 4,
      "level": "rising"
     }
@@ -521,26 +464,7 @@
      "topic": "niche:Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virup",
      "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
-     "hours": 1,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:travancore devaswom board",
-   "name": "travancore devaswom board",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:travancore devaswom board",
-     "query": "travancore devaswom board",
-     "traffic": 1000,
-     "news": [
-      "What exactly is the ‘humanitarian crisis’ at Sabarimala?"
-     ],
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -684,15 +608,6 @@
      "yesterday": 7577,
      "median30": 2788,
      "ratio": 2.7,
-     "level": "rising"
-    },
-    {
-     "source": "wiki",
-     "topic": "solstice",
-     "article": "Newgrange",
-     "yesterday": 1016,
-     "median30": 405,
-     "ratio": 2.5,
      "level": "rising"
     }
    ]
