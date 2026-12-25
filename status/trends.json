@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T16:23:49Z",
+ "at": "2026-12-25T17:23:57Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
@@ -8,7 +8,8 @@
   "christmas-history",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
-  "world:Werwulf"
+  "world:Werwulf",
+  "world:nfl"
  ],
  "topics": [
   {
@@ -87,12 +88,56 @@
     },
     {
      "source": "gtrends",
-     "geo": "US",
+     "geo": "IN",
      "topic": "christmas-history",
-     "query": "los angeles dodgers",
+     "query": "emma watson",
      "traffic": 200,
      "news": [
-      "10 MLB managers and GMs with the hottest seats this Christmas, lockout or not"
+      "Emma Watson Celebrates Earning Her Master’s Degree in Creative Writing from Oxford University"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "knicks vs spurs",
+     "traffic": 500,
+     "news": [
+      "San Antonio Spurs vs New York Knicks Prediction, Picks &amp; Odds | NBA Friday"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "wemby",
+     "traffic": 500,
+     "news": [
+      "Meet ‘Park Wemby,’ the Wembanyama lookalike taking over social media"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "quinta brunson",
+     "traffic": 200,
+     "news": [
+      "What Happened When Jalen Brunson Met Quinta Brunson"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "rhode",
+     "traffic": 500,
+     "news": [
+      "WPRI 12 Weather Forecast 12/24/26"
      ],
      "level": "rising"
     },
@@ -102,7 +147,7 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 7,
+     "hours": 8,
      "level": "hot"
     },
     {
@@ -229,6 +274,26 @@
      "rank": 11,
      "views": 179375,
      "ratio": 15.5,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:nfl",
+   "name": "nfl",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "world:nfl",
+     "query": "nfl",
+     "traffic": 200000,
+     "news": [
+      "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
+     ],
      "level": "hot",
      "world": true
     }
@@ -820,8 +885,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
