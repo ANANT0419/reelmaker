@@ -3,14 +3,15 @@
 Owner's yes: Dec 25, project thread. A 17 s engineering story in the simple 3D look of Explorix, made with three.js
 in headless Chromium. No GPU, no Mac, no Blender, no downloaded models or footage. Not an episode; nothing here is in the live pipeline.
 
+Shared parts now live in `../lib/` (see `../README.md`); this folder keeps only this film's own files.
+
 - `body.js`: people. Each garment, face and hand is one smooth surface grown from a distance field and bent by a skeleton (`lod: 0` for close-ups, `1` for crowds). `pt.html` + `pt.js` show them on their own.
 - `kit.js`: reusable parts (sized boxes, brick and plank textures, `grime()` for stains, arm reach).
 - `bell.js`: the scenes, cameras, labels and captions. Every frame is a pure function of time.
 - `render.cjs`: frames to JPEG. Run several copies with a different start and the same step to share the work.
 - `voice_orpheus.py`: Orpheus 3B voice on CPU (about 4 min a take). `words.py`: checks the words and writes `timeline.json`; cuts and captions follow it, so any voice take drops in. `sound.py`: mix from `reelmaker/score.py`. (`voice.py`, `align.py`: the version 1 Kokoro voice.)
 
-Run: `npm i three` in a scratch folder, then
-`node render.cjs <scratch>/node_modules/three <out> 1 60 0 927 4` (and 1, 2, 3), then ffmpeg at 60 fps with the mix.
+Run it as described in `../README.md` with `REEL=reels3d/building`.
 
 ## Claims
 | Line | Label | Source |

@@ -1,7 +1,7 @@
 // "The building that turned" 3D test. Every frame is a pure function of time: window.frame(t) -> jpeg.
 import * as THREE from 'three';
-import {V,clamp,ease,lerp,seg,rnd,M,tex,box,merged,mesh,rbox,cyl,brick,planks,grime,sit,reach,skins} from './kit.js';
-import {person} from './body.js';
+import {V,clamp,ease,lerp,seg,rnd,M,tex,box,merged,mesh,rbox,cyl,brick,planks,grime,sit,reach,skins} from '/lib/kit.js';
+import {person} from '/lib/body.js';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 const Q=new URLSearchParams(location.search),K=+(Q.get('k')||1),W=1080*K,H=1920*K;
 const tl=await (await fetch('timeline.json')).json();

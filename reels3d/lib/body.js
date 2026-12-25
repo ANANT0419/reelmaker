@@ -70,6 +70,7 @@ function hairF(w,st){return(x,y,z)=>{const X=abs(x),th=Math.atan2(x,z);if(w){ //
   let d=ell(x,y,z,[0,.146,-.014],[.0935,.1055,.1105]);d+=.0016*sin(th*46+y*40)+.0014*sin(x*130+z*40);d=smin(d,ell(x,y,z,[-.012,.232,.03],[.062,.02,.055]),.03);const hl=z-(.052+(y-.175)*.75);const side=max(z-(.028-max(0,.1-y)*1.8),-(y-(z<-.03?.03:.075)));return smax(d,y>.178?hl:mixn(side,hl,ss(.15,.178,y)),.01)}}
 const capF=(x,y,z)=>{ // flat cap
   let d=ell(x,y,z,[0,.187,-.012],[.115,.05,.128]);d=smin(d,ell(x,y,z,[0,.2,-.02],[.126,.03,.13]),.03);d=smax(d,-(y-.168-z*.08),.008);d+=.0022*sin(Math.atan2(x,z)*8)*ss(.06,.12,hypot(x,z));let b=ell(x,y,z,[0,.168,.092],[.082,.06,.062]);b=max(b,abs(y-(.176-(z-.08)*.42-x*x*1.6))-.0045);return min(smin(d,cone(x,y,z,[0,.232,-.02],[0,.234,-.02],.009,.008),.004),b)};
+const helmF=(x,y,z)=>{let d=ell(x,y,z,[0,.17,-.012],[.123,.112,.138]);d=smax(d,-(y-.168),.004);d=min(d,max(ell(x,y,z,[0,.17,.012],[.142,.08,.172]),abs(y-.17-max(0,z)*-.06)-.004));d=smin(d,cone(x,y,z,[0,.278,-.09],[0,.283,.07],.012,.012),.012);return d}; // hard hat
 /* ---- skinning ---- */
 // bones: 0 hips 1 spine 2 head 3/4 upper arm 5/6 forearm 7/8 thigh 9/10 shin
 function weights(kind,w,j){return(x,y,z)=>{const i=x>0?1:0,W=new Float32Array(11);if(kind==='head'){const h=ss(-.075,.01,y);W[2]=h;W[1]=1-h;return W}
@@ -85,7 +86,7 @@ const mats=new Map(),Mt=(c,r,e=0)=>{const k=c+r+e;if(!mats.has(k))mats.set(k,new
 const eyeT=new Map();function eyeMap(c){if(eyeT.has(c))return eyeT.get(c);const k=document.createElement('canvas');k.width=k.height=256;const g=k.getContext('2d');g.fillStyle='#f6f1ea';g.fillRect(0,0,256,256);const q=g.createRadialGradient(128,128,12,128,128,72);q.addColorStop(0,c);q.addColorStop(.7,c);q.addColorStop(1,'#1b130d');g.fillStyle=q;g.beginPath();g.arc(128,128,70,0,7);g.fill();g.fillStyle='#0c0908';g.beginPath();g.arc(128,128,33,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(146,108,11,0,7);g.fill();const t=new THREE.CanvasTexture(k);t.colorSpace=THREE.SRGBColorSpace;eyeT.set(c,t);return t}
 function eyeGeo(){const key='eye';if(cache.has(key))return cache.get(key);const g=new THREE.SphereGeometry(ER,28,22);const p=g.attributes.position,u=g.attributes.uv;for(let i=0;i<p.count;i++)u.setXY(i,.5+p.getX(i)/ER*.62,p.getZ(i)>0?.5+p.getY(i)/ER*.62:.01);cache.set(key,g);return g}
 /* o: shirt pants skirt vest braces hat hair skin tie apron-less; lod 0 close, 1 far */
-export function person(o={}){const{shirt:cs='#f3efe6',pants:cp='#3b4252',hair:ch='#3a2618',skin='#e9b999',hat=null,vest=null,woman:w=false,skirt=null,tie=null,rolled=false,lod=1,grip=false,braces=null}=o;
+export function person(o={}){const{shirt:cs='#f3efe6',pants:cp='#3b4252',hair:ch='#3a2618',skin='#e9b999',hat=null,vest=null,woman:w=false,skirt=null,tie=null,rolled=false,lod=1,helmet=null,grip=false,braces=null}=o;
   const j=J(w),g=new THREE.Group(),G=()=>new THREE.Group();const hips=G();hips.position.y=HY;g.add(hips);const spine=G();hips.add(spine);const head=G();head.position.set(0,.6,0);spine.add(head);const hs=1.1;
   const arms=[],legs=[];for(const i of[0,1]){const s=i?1:-1,a=G();a.position.set(j.sh[i][0],.435,0);a.rotation.z=s*A0;spine.add(a);const f=G();f.position.y=-.28;a.add(f);arms.push({a,f,s})}
   for(const i of[0,1]){const a=G();a.position.set(j.hp[i][0],-.02,0);hips.add(a);const f=G();f.position.y=-.43;a.add(f);legs.push({a,f})}
@@ -101,10 +102,10 @@ export function person(o={}){const{shirt:cs='#f3efe6',pants:cp='#3b4252',hair:ch
   // head parts live in head space, shifted to bind position
   const oy=HY+.6,hd=(n,f,lo,hi,h,m,tint)=>{const wf=W('head');const key=K+n;let q=cache.get(key);if(!q){q=part(key,f,lo,hi,h,wf,tint);q.translate(0,oy,0)}return put(q,m)};
   const blush=(x,y,z)=>{const X=abs(x);let r=exp(-(((X-.05)/.022)**2+((y-.077)/.02)**2))*(z>0?1:0)*.9+exp(-((X/.013)**2+((y-.08)/.014)**2))*(z>.1?1:0)*.7+exp(-(((X-.1)/.012)**2))*(z<.03?1:0)*.5;const st=w?0:ss(.075,.045,y)*ss(-.02,.03,y)*ss(.0,.05,z)*.2;return[1.03-st,1-.16*r-st*.9,1-.2*r-st*.75]};
-  hd('face',face(w,0),[-.125,-.13,-.135],[.125,.26,.145],hh,Mt(skin,.48,.05),blush);hd('hair'+(hat?'h':''),hat?(x,y,z)=>smax(hairF(w)(x,y,z)+.004,y-.19,.01):hairF(w),[-.135,-.01,-.15],[.135,.28,.125],hh,Mt(ch,.62));
+  hd('face',face(w,0),[-.125,-.13,-.135],[.125,.26,.145],hh,Mt(skin,.48,.05),blush);hd('hair'+(hat||helmet?'h':''),hat||helmet?(x,y,z)=>smax(hairF(w)(x,y,z)+.004,y-.19,.01):hairF(w),[-.135,-.01,-.15],[.135,.28,.125],hh,Mt(ch,.62));
   if(!lod||1){hd('brow',brow(w),[-.075,.135,.03],[.075,.175,.125],lod?.007:.0022,Mt(ch,.7));if(!lod)hd('lips',lips(w),[-.042,.02,.05],[.042,.07,.125],.0022,Mt(w?'#b8424a':'#b06a58',.4))}
   const em=new THREE.MeshStandardMaterial({map:eyeMap(['#5b3a20','#3f6a86','#4a6b45','#4b2f1a'][(ch.length+cs.charCodeAt(2)+cs.charCodeAt(4))%4]),roughness:.12});for(const s of[-1,1]){const e=new THREE.Mesh(eyeGeo(),em);e.position.set(s*EX,EY,EZ);head.add(e)}
-  if(hat)hd('cap',capF,[-.14,.12,-.155],[.14,.26,.165],lod?.011:.0052,Mt(hat,.95));
+  if(helmet)hd('helm',helmF,[-.16,.12,-.2],[.16,.31,.21],lod?.011:.0052,Mt(helmet,.35));if(hat)hd('cap',capF,[-.14,.12,-.155],[.14,.26,.165],lod?.011:.0052,Mt(hat,.95));
   if(tie){const t=new THREE.Mesh(new THREE.CapsuleGeometry(.018,.17,4,10),Mt2(tie));t.position.set(0,.36,.118);t.scale.z=.35;t.rotation.x=-.05;spine.add(t)}
   head.scale.setScalar(hs);g.userData={hips,spine,head,arms,legs};for(const a of arms)a.a.rotation.z=a.s*.1;return g}
 const Mt2=c=>new THREE.MeshStandardMaterial({color:c,roughness:.6});

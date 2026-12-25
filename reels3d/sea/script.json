@@ -1,0 +1,38 @@
+{
+ "takes": {
+  "a": "You are the ocean. About a hundred metres under your floor, there's a train. Get in.",
+  "b": "You start with rock. Solid rock. But rock has cracks, and you've got time. So you squeeze through, and hit cement. They've pumped it into the cracks, harder than you can push. Rude.",
+  "c": "You need a soft spot. In nineteen seventy-six, you find one. You burst in at seventy tonnes a minute, and drown three kilometres of tunnel. It takes them months to push you back out.",
+  "d": "In nineteen eighty-eight, the trains start running. So, you lost? Look down. You're already inside. About twenty tonnes of you, every single minute.",
+  "e": "They never managed to keep you out. They just collect you in drains, and pump you back up. All day. All night. Because they have to win every minute.",
+  "f": "And you? You're the ocean. You've got time."
+ },
+ "sentences": [
+  "You are the ocean.",
+  "About a hundred metres under your floor, there's a train.",
+  "Get in.",
+  "You start with rock.",
+  "Solid rock.",
+  "But rock has cracks, and you've got time.",
+  "So you squeeze through, and hit cement.",
+  "They've pumped it into the cracks, harder than you can push.",
+  "Rude.",
+  "You need a soft spot.",
+  "In nineteen seventy-six, you find one.",
+  "You burst in at seventy tonnes a minute, and drown three kilometres of tunnel.",
+  "It takes them months to push you back out.",
+  "In nineteen eighty-eight, the trains start running.",
+  "So, you lost?",
+  "Look down.",
+  "You're already inside.",
+  "About twenty tonnes of you, every single minute.",
+  "They never managed to keep you out.",
+  "They just collect you in drains, and pump you back up.",
+  "All day.",
+  "All night.",
+  "Because they have to win every minute.",
+  "And you?",
+  "You're the ocean.",
+  "You've got time."
+ ]
+}
