@@ -1,7 +1,7 @@
 # 3D reels from code
 
-Vertical 1080x1920, 60 fps films made with three.js in headless Chromium. CPU only: no Mac, no Blender. Not connected to the
-upload pipeline: a film here is reviewed by the owner first, and nothing is marked `ready`.
+Vertical 1080x1920, 60 fps films made with three.js in headless Chromium. CPU only: no Mac, no Blender. Not built by the
+upload pipeline: after the owner says yes, the finished video goes up as release `master-<id>` with an episode YAML (see `episodes/0093-you-are-the-sea.yaml`), and `produce.py` posts that file.
 
 - `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `words.py` (checks the words, writes `timeline.json`), `render.cjs`.
 - `sea/`: "You Are The Sea". `building/`: the first test.

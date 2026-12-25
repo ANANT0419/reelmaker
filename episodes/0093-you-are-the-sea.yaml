@@ -1,0 +1,30 @@
+# Episode 0093: the Seikan Tunnel (Japan) told from the sea's side. First 3D reel (reels3d/sea/), made outside produce.py:
+# the finished video is release master-0093, and produce.py posts that file. It can't be rendered from this YAML (no shots).
+id: "0093"
+slug: you-are-the-sea
+status: ready   # owner watched version 2 and said "You may upload it" (Dec 25)
+format: 3d
+upload_title: "You Are the Sea. Break Into This Tunnel."
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Japan", "#Tunnel", "#Shorts"]
+cover: {text: "Break into this *tunnel*", kicker: "YOU ARE THE SEA", file: reels3d/sea/cover.jpg, color: subject}
+description: |
+  Japan's Seikan Tunnel runs about 100 metres under the sea floor, and the sea has been trying to get in since the digging began. In 1976 it broke through at about 70 tonnes a minute and flooded around 3 km of tunnel. It took about half a year to recover.
+  The tunnel opened in 1988. Water still leaks in, about 20 tonnes every minute, and it is collected in drains and pumped back out.
+
+  34 workers died building it.
+
+  This is a 3D animation. The depths, cracks and pump room are simplified and not to scale.
+
+  If you were the sea, where would you try next?
+
+claims:
+  - {id: c1, status: fact, text: "The Seikan Tunnel's track lies about 100 m below the sea floor (240 m below sea level).", sources: ["https://en.wikipedia.org/wiki/Seikan_Tunnel", "https://onlinepubs.trb.org/Onlinepubs/trnews/trnews146-001.pdf"]}
+  - {id: c2, status: fact, text: "Cement grout was injected into the rock at 2 to 3 times the water pressure.", sources: ["https://www.issmge.org/uploads/publications/1/36/1977_03_0002.pdf"]}
+  - {id: c3, status: fact, text: "In the 1976 flood about 70 cubic metres a minute came in (PBS says 80 tonnes), about 3 km of work tunnel and 1.5 km of main tunnel flooded, and recovery took about half a year.", sources: ["https://www.mlit.go.jp/tetudo/content/001446135.pdf", "https://www.pbs.org/wgbh/buildingbig/wonder/structure/seikan.html"]}
+  - {id: c4, status: fact, text: "The tunnel opened on 13 March 1988. 34 workers died during construction.", sources: ["https://en.wikipedia.org/wiki/Seikan_Tunnel"]}
+  - {id: c5, status: fact, text: "About 20 tonnes of water a minute still comes in and is drained and pumped out.", sources: ["https://www.jrhokkaido.co.jp/network/seikan/04.html"]}
+checks: []   # frames, cuts, loudness and every spoken word checked Dec 25; sources in reels3d/sea/README.md
+
+photos: {}
+shots: []
