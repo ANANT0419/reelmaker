@@ -113,16 +113,16 @@ add(T(11),(t,k,u)=>{const q=EX[7]-.3+k*.16;night(t,{...st(t,q,.9),wake:.6});ext(
 add(T(12),(t,k,u)=>{const q=EX[8]-.28+k*.2;room(t,st(t,q,.9),{mug:null,lever:-.95,turn:lerp(-.75,.7,ease((k-.15)/.8)),nod:-.04,bend:.14,crouch:.15});lookAtHead(V(2.1,1.62,.34),V(0,-.1,0),36-5*u,.5);return{scene:S}});
 /* 4. under the bow: wide up here, thin down here */
 add(T(13),(t,k,u)=>{const l=ease(k/1.0);cut(t,{ph:-2.2+k*.3,amp:.35});ext(mix(V(318,46,-96),V(262,-15,-62),l),mix(V(80,20,0),V(108,6,0),l),40);return{scene:C,under:smear(k,0,1)}});
-{const b=T(15);const f=(t,k,u)=>{const w=t<b,e=ease(pop(t,w?cue(14,'here')-.12:cue(15,'here')-.12,.25));cut(t,{ph:-2.0+(t-T(14))*.2,amp:.25,band:w?[13.6,27,e,GREEN]:[-2,11.2,e,ORANGE,86],dry:!w});const n=w?0:1;bars[n].visible=e>.02;bars[n].scale.z=Math.max(.02,e);bars[0].visible=!w||e>.02;if(!w)bars[0].scale.z=1;if(w)ext(mix(V(262,-15,-62),V(268,20,-5),ease(k/.4)),V(118,13,0),38);else ext(mix(V(268,20,-5),V(250,27,3),ease(k/.45)),V(118,9,0),36);return{scene:C}};add(T(14),f);add(b,f)}
+{const b=T(15);const f=(t,k,u)=>{const w=t<b,e=ease(pop(t,w?cue(14,'here')-.12:cue(15,'here')-.12,.25));cut(t,{ph:-2.0+(t-T(14))*.2,amp:.25,band:w?[13.6,27,e,GREEN]:[-2,11.2,e,ORANGE,86],dry:!w});const n=w?0:1;bars[n].visible=e>.02;bars[n].scale.z=Math.max(.02,e);bars[0].visible=!w||e>.02;if(!w)bars[0].scale.z=1;if(w)ext(mix(V(262,-15,-62),V(268,20,-5),ease(k/.4)).add(V(-13*k,2*k,4*k)),V(118,13,0),38);else ext(mix(V(262,22,0),V(250,27,3),ease(k/.45)).add(V(-10*k,3*k,-6*k)),V(118,9,0),36);return{scene:C}};add(T(14),f);add(b,f)}
 const E7=7,Z7=up(E7);
 {const hg=cue(16,'wide')-.12,ph=strack([[T(16)-.1,-3.0],[cue(16,'middle')+.1,-.25],[hg+.2,-.02],[end(16)+.3,.1]]);
-add(T(16),(t,k,u)=>{cut(t,{ph:ph(t),glow:.55});ext(V(lerp(66,74,u),lerp(16,9,u),-330),V(lerp(62,70,u),-1,0),38);return{scene:C}});
-add(hg,(t,k,u)=>{cut(t,{ph:ph(t),band:[13.6,27,1,GREEN]});ext(V(250-10*u,-6+3*u,-120),V(108,4,0),40);return{scene:C,under:smear(k,-1)}})}
+add(T(16),(t,k,u)=>{cut(t,{ph:ph(t),glow:.55});ext(V(lerp(44,78,u),lerp(18,7,u),lerp(-345,-300,u)),V(lerp(46,74,u),-1,0),38);return{scene:C}});
+add(hg,(t,k,u)=>{cut(t,{ph:ph(t),band:[13.6,27,1,GREEN]});ext(V(256-26*u,-9+8*u,-136+34*u),V(108,4,0),40);return{scene:C,under:smear(k,-1)}})}
 const tipEnd=end(18)+.12;const q17=track([[T(17),Z7-.05],[T(18),Z7+.02],[tipEnd,EX[E7]]]);
-add(T(17),(t,k,u)=>{const q=q17(t),s=st(t,q);if(t<T(18))s.roll+=.045*sin((t-T(17))*5.2);cut(t,{...s,band:[-2,11.2,1,ORANGE]});ext(V(330,-4,0).add(V(-20*u,0,0)),V(60,4,0),31);return{scene:C,under:smear(k,1)}});
+add(T(17),(t,k,u)=>{const q=q17(t),s=st(t,q);if(t<T(18))s.roll+=.045*sin((t-T(17))*5.2);cut(t,{...s,band:[-2,11.2,1,ORANGE]});ext(V(338-44*u,-4,-14+20*u),V(60,4,0),31);return{scene:C,under:smear(k,1)}});
 /* 5. the wave moves on: the wide part drops in and throws it back, past the middle */
 {const dr=cue(20,'drops')-.05,sh=cue(20,'shoves')-.05,ou=cue(21,'other')+.25;const q=track([[T(19),EX[E7]],[dr+.35,EX[E7]+.12],[sh+.1,EX[E7]+.15],[T(21)+.1,up(E7+1)-.02],[cue(21,'past')+.1,up(E7+1)+.05],[ou,EX[E7+1]],[ou+1,EX[E7+1]+.1]]);
-add(T(19),(t,k,u)=>{cut(t,{...st(t,q(t)),glow:.55});ext(V(70,10,-330),V(68,-1,0),38);return{scene:C}});
+add(T(19),(t,k,u)=>{cut(t,{...st(t,q(t)),glow:.55});ext(V(74-16*u,8+4*u,-300-20*u),V(72-14*u,-1,0),38);return{scene:C}});
 add(cue(20,'wide')-.12,(t,k,u)=>{const e=ease((t-dr)/.5);cut(t,{...st(t,q(t)),band:[13.6,27,1,GREEN]});sprayC(t-dr-.12);ext(V(236,2+4*u,-104).add(kick(t-dr-.25,1.2)),V(110,6-3*e,0),40);return{scene:C,under:smear(k,-1)}});
 add(sh-.08,(t,k,u)=>{const s=st(t,q(t),1.05);cut(t,{...s,band:[13.6,27,1-ease((t-T(21)-.3)/.4),GREEN]});ext(V(318-14*u,8,0),V(60,6,0),33);return{scene:C}})}
 /* 6. tip, shove, tip, shove */

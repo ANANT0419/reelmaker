@@ -48,17 +48,17 @@ for k in range(42):
     if k in DAWN:bed+=e*(sea*.035+wind*.006)
     elif k in IN:bed+=e*(muf*.06+rain*.004)*(.6 if k==41 else 1)
     elif k in CUTAWAY:bed+=e*gurg*.045
-    else:bed+=e*(wind*.05+rain*.022+sea*.05)*(.7 if k>=38 else 1)
+    else:bed+=e*(wind*.05+rain*.022+sea*.05)*(.4 if k in(23,25) else .65 if k==2 or k>=38 else 1)   # low under the one-word lines
 bed*=quiet
 hum=(np.sin(2*np.pi*98*tt)+.5*np.sin(2*np.pi*147*tt+.7*np.sin(2*np.pi*.9*tt)))*.02*(env(C[4],C[6])+env(C[28],C[30])+env(C[36],C[37]));bed+=hum
 p=S.pad(T)*.05*(env(C[11],C[17],.8,.4)+env(C[29],hush[1][0],.5,.1)+env(C[33],T,1.2,.5));m=p
-m+=S.pulse(T,[C[21]],bpm=112)*.075*env(C[21],hush[1][0],.4,.06)   # the only drums: the waves finding their rhythm
+m+=S.pulse(T,[C[21]],bpm=112)*.075*env(C[21],hush[1][0],.4,.06)*(1-.6*env(C[22],C[26]))   # the only drums: the waves finding their rhythm
 def boxes(a,n,step,g):
     for i in range(n):P(fx,clang(105+rng.random()**2*330),a+i*step*(.6+.8*rng.random()),g-rng.random()*9)
 # the hook: steel already falling
 boxes(.0,20,.11,-10);P(fx,wash(1.6),.55,-14);P(fx,creak(1.6,60),.2,-15)
 P(fx,creak(1.3,84),C[1]+.1,-17)
-P(fx,S.boom(2.2),w(2,'night')+.42,-14)                       # thunder, far off
+P(fx,S.boom(2.2),w(2,'night')+.6,-15)                       # thunder, far off
 P(fx,slosh(1.6),C[3]+.5,-13);P(fx,wash(1.3),w(3,'building')-.15,-15)
 P(fx,lever(),C[5]+.28,-5);P(fx,slosh(1.8),C[6]+.1,-15)
 P(fx,wash(1.8),w(6,'front')+.12,-8);P(fx,S.thud(.4),w(6,'front')+.15,-13)
@@ -70,9 +70,9 @@ P(fx,slosh(1.1),C[12]+.35,-11);P(fx,slosh(1.8),w(16,'lifts')-.2,-14);P(fx,creak(
 P(fx,creak(1.6,52),w(18)-.2,-12);P(fx,slosh(1.4),w(18,'tip')-.1,-13)
 P(fx,slosh(1.6),w(19),-15);P(fx,wash(1.7),w(20,'drops')+.02,-8);P(fx,S.thud(.6),w(20,'drops')+.08,-11);P(fx,S.whoosh(.7),w(20,'shoves')-.12,-14);P(fx,creak(1.8,48),w(21,'swing')-.3,-12);P(fx,slosh(1.5),w(21,'other')-.2,-13)
 # tip, shove, tip, shove: a groan, a hit, louder each time
-for i,(k,g) in enumerate(((22,-14),(24,-12))):P(fx,creak(.9,62-6*i),C[k]+.02,g)
-for i,(k,g) in enumerate(((23,-12),(25,-10))):P(fx,wash(1.2,.09),C[k]+.32,g+1);P(fx,S.thud(.5),C[k]+.3,g-1);P(fx,clang(130+20*i),C[k]+.34,g-8)
-P(fx,creak(1.6,50),C[26]+.1,-12)
+for i,(k,g) in enumerate(((22,-16),(24,-14))):P(fx,creak(.42,62-6*i),C[k]+.02,g)
+for i,(k,g) in enumerate(((23,-12),(25,-10))):P(fx,wash(1.2,.09),C[k]+.44,g-1);P(fx,S.thud(.5),C[k]+.42,g-3);P(fx,clang(130+20*i),C[k]+.46,g-10)
+P(fx,creak(1.6,50),C[26]+.1,-15)
 P(fx,wash(1.1),C[27]+.35,-13);P(fx,wash(1.0),C[27]+1.2,-14);P(fx,lever(),w(29,'slowed')+.02,-10)
 # nearly forty
 q=w(31,'forty');P(fx,creak(2.2,40),q-.75,-10);P(fx,wash(1.8),q+.1,-10);P(fx,S.boom(1.8),q+.2,-15);P(fx,creak(1.5,46),C[31]+.1,-12)
