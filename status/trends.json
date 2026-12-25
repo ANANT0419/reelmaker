@@ -1,12 +1,14 @@
 {
- "at": "2026-12-25T22:23:48Z",
+ "at": "2026-12-25T23:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "christmas-history",
   "world:National Payments Corporation of India",
-  "world:The Further Mis-Adventures of Cliff Booth"
+  "world:The Further Mis-Adventures of Cliff Booth",
+  "world:Werwulf"
  ],
  "topics": [
   {
@@ -69,88 +71,10 @@
    ]
   },
   {
-   "topic": "world:National Payments Corporation of India",
-   "name": "National Payments Corporation of India",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
-     "source": "wikitop_in",
-     "topic": "world:National Payments Corporation of India",
-     "article": "National_Payments_Corporation_of_India",
-     "project": "en.wikipedia",
-     "rank": 8,
-     "views": 45100,
-     "ratio": 27.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:The Further Mis-Adventures of Cliff Booth",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by David Fincher",
-     "source": "wikitop",
-     "topic": "world:The Further Mis-Adventures of Cliff Booth",
-     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
-     "project": null,
-     "rank": 8,
-     "views": 207045,
-     "ratio": 11.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 2443,
-     "median30": 42,
-     "ratio": 58.9,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 31,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
+   "state": "hot",
+   "why": "1 hot sources",
    "signals": [
     {
      "source": "wiki",
@@ -163,36 +87,14 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "nfl",
-     "traffic": 200,
-     "news": [
-      "NFL Christmas Day games 2026: Here’s how to watch all three showdowns, start times and all you should know"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "celtics vs heat",
-     "traffic": 500,
-     "news": [
-      "Giannis And Jayson Tatum Headline Heat-Celtics Christmas Battle As Fans Revive &apos;Best Rivalry In Sports&apos; Debate"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "the take",
-     "traffic": 1000,
+     "query": "lakers",
+     "traffic": 20000,
      "news": [
-      "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027"
+      "Luka Claus returns as Doncic surprises Lakers&apos; arena staff with Christmas gift"
      ],
-     "level": "rising"
+     "level": "hot"
     },
     {
      "source": "news",
@@ -200,7 +102,7 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 13,
+     "hours": 14,
      "level": "rising"
     },
     {
@@ -209,7 +111,7 @@
      "topic": "christmas-history",
      "title": "Mysuru celebrates Christmas with religious fervour",
      "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     },
     {
@@ -260,6 +162,104 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "world:National Payments Corporation of India",
+   "name": "National Payments Corporation of India",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
+     "source": "wikitop_in",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": "en.wikipedia",
+     "rank": 8,
+     "views": 45100,
+     "ratio": 27.4,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:The Further Mis-Adventures of Cliff Booth",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by David Fincher",
+     "source": "wikitop",
+     "topic": "world:The Further Mis-Adventures of Cliff Booth",
+     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+     "project": null,
+     "rank": 8,
+     "views": 207045,
+     "ratio": 11.2,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Werwulf",
+   "name": "Werwulf",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by Robert Eggers",
+     "source": "wikitop",
+     "topic": "world:Werwulf",
+     "article": "Werwulf",
+     "project": null,
+     "rank": 11,
+     "views": 179375,
+     "ratio": 15.5,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "arudra",
+     "article": "Thiruvathira",
+     "yesterday": 2443,
+     "median30": 42,
+     "ratio": 58.9,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 31,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
     }
    ]
   },
