@@ -53,7 +53,7 @@ for i in range(1,7):P(fx,S.tick(.06),w(22)+(L2-w(22))*i/7,-13)
 blast(L2,-6)
 for a in(w(23)+.35,w(23,'that')-.1):P(fx,S.whoosh(.45),a,-16)
 P(fx,S.pop(),w(23,'that')+.25,-13);P(fx,creak(.8),weak+.05,-17);stamp(w(24,'kick')-.12)
-stamp(w(25,'two'));k=w(25,'nasa')+.05;P(fx,S.whoosh(.5),k,-16);bo=w(25,'charges')+.12;blast(bo,-2)
+stamp(w(25)+.06);k=w(25,'two')+.5;P(fx,S.whoosh(.5),k,-16);bo=w(25,'charges')+.22;blast(bo,-2)
 d=(w(27,'stuck')-twelve-.02)/12.5
 for i in range(12):P(fx,S.pop(),twelve+.08+i*d,-14);P(fx,S.whoosh(.3),twelve+.02+i*d,-22)
 stamp(w(27,'stuck')-.1);stamp(w(30,'hold')-.03);P(fx,S.pop(),w(29,'you'),-15)
