@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T12:16:35Z",
+ "at": "2026-12-26T12:53:46Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -1705,7 +1705,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2501,
+   "viewCount": 2499,
    "likeCount": 62,
    "commentCount": 1,
    "sources": {
@@ -1898,7 +1898,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT25S",
-   "viewCount": 115,
+   "viewCount": 118,
    "likeCount": 7,
    "commentCount": 0,
    "sources": {
@@ -2603,7 +2603,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 15,
+   "viewCount": 16,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -2617,7 +2617,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 17,
+   "viewCount": 18,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -3046,7 +3046,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 33,
+   "viewCount": 35,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -3060,7 +3060,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 33,
+   "viewCount": 45,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -3187,7 +3187,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 148,
+   "viewCount": 140,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
@@ -3201,7 +3201,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT33S",
-   "viewCount": 19,
+   "viewCount": 12,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -3215,7 +3215,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT57S",
-   "viewCount": 90,
+   "viewCount": 97,
    "likeCount": 3,
    "commentCount": 0,
    "sources": {}
@@ -3229,7 +3229,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT1M10S",
-   "viewCount": 81,
+   "viewCount": 87,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
