@@ -2,7 +2,7 @@
 # scenes, voice and sound are in reels3d/fault/, rendered by reelmaker/render3d.py.
 id: "0097"
 slug: bullet-train-over-a-fault
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/fault
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
