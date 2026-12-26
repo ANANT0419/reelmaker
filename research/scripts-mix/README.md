@@ -6,3 +6,11 @@ Owner's idea: split a script into its necessary parts, list options for each, tr
 - Finding: all 19 rare true stories searched already had Shorts, mostly under 3K views. The telling must be new, not only the topic.
 - `drafts/`: narration of the three ideas the owner picked (sea, bolt, plane). Shots and sources: https://claude.ai/artifact/XKGSBH2eAxAaQtVEjNC3C2 (doc "Engineering reels: first three scripts"). Not approved yet, not episodes. Kokoro am_michael at 1.16: 43, 55, 65 s. Bolt rewritten Dec 25 to the depth standard: 750,000 lb preload per stud (NASA TP-1950 p.11), ~10 in drop (scaled from drawings), no hang-ups reported on STS-126 to 135.
 - Round 2 (Dec 25): `drafts/plane.txt` (rewritten), `ship.txt` (parametric rolling, 1998), `bubble.txt` (Turbinia, cavitation). Shots, sources, doubts: https://claude.ai/artifact/SR1TiNYcwTzKUKgVWgNPVr. Kokoro 66, 69, 63 s; Dan runs about 10% longer. `sums.py` holds the sums. Not approved yet.
+
+## Round 3 (Dec 26 2026)
+
+Drafts `park`, `window`, `miners`, `diver`: one idea, one person, one chain of events (174 to 204 words, 51 to 58 s in Kokoro).
+Key sources: AFCESA ETL 06-7 (DTIC ADA453025) for parking on sea ice, AAIB 1/92 for the window, Center Rock's job story for the
+cuttings falling to the miners. Our sums: ice deflection w = P / (8 sqrt(kD)) gives 3 to 8 cm for 201 t on 1.83 to 2.24 m;
+rock from reaming 5.5 in to 28 in over 622 m is about 640 t.
+Dropped: ice-road trucks (3.2M and 2.5M Shorts in the last month), Betty Lou Oliver (5.3M Short, cause disputed).
