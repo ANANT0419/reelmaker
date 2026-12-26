@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T03:47:54Z",
+ "at": "2026-12-26T10:37:31Z",
  "window": {
   "startDate": "2026-11-28",
   "endDate": "2026-12-26"
@@ -9,13 +9,13 @@
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 37000,
+   "views": 36990,
    "estimatedMinutesWatched": 5605
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 1586,
+   "views": 1587,
    "estimatedMinutesWatched": 185
   },
   {
@@ -692,7 +692,7 @@
   {
    "day": "2026-12-22",
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 62
+   "views": 63
   },
   {
    "day": "2026-12-22",
@@ -707,7 +707,7 @@
   {
    "day": "2026-12-22",
    "insightTrafficSourceType": "SHORTS",
-   "views": 260
+   "views": 250
   },
   {
    "day": "2026-12-23",
