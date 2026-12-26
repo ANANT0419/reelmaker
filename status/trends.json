@@ -1,10 +1,11 @@
 {
- "at": "2026-12-26T00:24:00Z",
+ "at": "2026-12-26T01:23:33Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "christmas-history",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -66,6 +67,123 @@
      "ratio": 33.4,
      "level": "hot",
      "world": true
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "yesterday": 42242,
+     "median30": 8843,
+     "ratio": 4.8,
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "zakk wylde seattle",
+     "traffic": 1000,
+     "news": [
+      "Seahawks call in rock and metal legend Zakk Wylde to handle Christmas Day anthem duties"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "rams qb",
+     "traffic": 500,
+     "news": [
+      "Myles Garrett is active for Rams-Seahawks on Christmas"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "broncos nfl standings",
+     "traffic": 50000,
+     "news": [
+      "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds"
+     ],
+     "level": "hot"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-culture",
+     "topic": "christmas-history",
+     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
+     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
+     "hours": 16,
+     "level": "rising"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "christmas-history",
+     "title": "Mysuru celebrates Christmas with religious fervour",
+     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
+     "hours": 4,
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
     }
    ]
   },
@@ -164,134 +282,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 42242,
-     "median30": 8843,
-     "ratio": 4.8,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "thunder vs timberwolves",
-     "traffic": 5000,
-     "news": [
-      "Game Preview #32: Wolves vs Thunder Discussion Thread"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "kobe bryant",
-     "traffic": 500,
-     "news": [
-      "Mavericks 117-111 Kings (Dec 23, 2026) Game Recap"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "nfl officiating packers vs bears",
-     "traffic": 2000,
-     "news": [
-      "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "tyler bass",
-     "traffic": 1000,
-     "news": [
-      "Zach Allen notches Broncos&apos; fourth sack of Christmas Day against Josh Allen"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
-     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 15,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Mysuru celebrates Christmas with religious fervour",
-     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-     "hours": 3,
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
     }
    ]
   },
@@ -843,6 +833,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
