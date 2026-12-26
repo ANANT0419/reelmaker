@@ -14,3 +14,10 @@ Key sources: AFCESA ETL 06-7 (DTIC ADA453025) for parking on sea ice, AAIB 1/92 
 cuttings falling to the miners. Our sums: ice deflection w = P / (8 sqrt(kD)) gives 3 to 8 cm for 201 t on 1.83 to 2.24 m;
 rock from reaming 5.5 in to 28 in over 622 m is about 640 t.
 Dropped: ice-road trucks (3.2M and 2.5M Shorts in the last month), Betty Lou Oliver (5.3M Short, cause disputed).
+
+## Round 4 (Dec 26 2026): routes, not stories
+
+`mix.py` combined storytelling styles, so topics still came from famous events (round 3 did not use the mixer at all).
+`routes.py` combines physical parts: thing x job x place x borrowed trick, with a physics gate. 22,680 mixes, 82 pass.
+Finalists after 36 YouTube searches: dead jet towed home, bullet train over a fault line, lowered from a circling jet,
+cruise ship that half sinks. `rope.py V r L m` models the circling rope (m/s, m, m, kg). Ideas only; no scripts until Mishu picks.
