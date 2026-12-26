@@ -1,15 +1,27 @@
+<<<<<<< HEAD
 episode: 0096-can-a-jet-tow-a-jet.yaml
 → reelmaker.render3d episodes/0096-can-a-jet-tow-a-jet.yaml
+=======
+episode: 0097-bullet-train-over-a-fault.yaml
+→ reelmaker.render3d episodes/0097-bullet-train-over-a-fault.yaml
+>>>>>>> origin/main
 
 added 3 packages in 2s
 Installing dependencies...
 Switching to root user to install dependencies...
 Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+<<<<<<< HEAD
 Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
 Hit:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease
 Hit:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease
 Hit:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease
+=======
+>>>>>>> origin/main
 Hit:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease
+Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Hit:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease
 Reading package lists...
 Reading package lists...
 Building dependency tree...
@@ -89,7 +101,11 @@ Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encod
 Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
 Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
 Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
+<<<<<<< HEAD
 Fetched 22.2 MB in 0s (51.8 MB/s)
+=======
+Fetched 22.2 MB in 1s (22.5 MB/s)
+>>>>>>> origin/main
 Selecting previously unselected package fonts-ipafont-gothic.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 215505 files and directories currently installed.)
 Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
@@ -194,13 +210,25 @@ Downloading Chrome Headless Shell 153.0.8010.12 (playwright chromium-headless-sh
 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 114.3 MiB
 Chrome Headless Shell 153.0.8010.12 (playwright chromium-headless-shell v1243) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1243
 0 frames 0.00 s/frame
+<<<<<<< HEAD
 rendering frames 0 to 4621 of 4621 with 4 browsers
+=======
+rendering frames 0 to 4712 of 4712 with 4 browsers
+>>>>>>> origin/main
 0 frames 0.01 s/frame
 0 frames 0.01 s/frame
 0 frames 0.01 s/frame
 0 frames 0.01 s/frame
+<<<<<<< HEAD
 77.02 s
 3D reel: /home/runner/work/reelmaker/reelmaker/out/0096-can-a-jet-tow-a-jet/upload.mp4 (52 MB, 77.0 s)
 video: /home/runner/work/reelmaker/reelmaker/out/0096-can-a-jet-tow-a-jet/upload.mp4
 review: /home/runner/work/reelmaker/reelmaker/review/0096
 master: kept upload.mp4 as master-0096 (ep-95668b363c5c80cf)
+=======
+78.53 s
+3D reel: /home/runner/work/reelmaker/reelmaker/out/0097-bullet-train-over-a-fault/upload.mp4 (194 MB, 78.5 s)
+video: /home/runner/work/reelmaker/reelmaker/out/0097-bullet-train-over-a-fault/upload.mp4
+review: /home/runner/work/reelmaker/reelmaker/review/0097
+master: kept upload.mp4 as master-0097 (ep-9bc07677c65fa533)
+>>>>>>> origin/main

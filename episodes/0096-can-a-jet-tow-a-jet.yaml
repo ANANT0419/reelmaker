@@ -2,7 +2,7 @@
 # scenes, voice and sound are in reels3d/tow/, rendered by reelmaker/render3d.py.
 id: "0096"
 slug: can-a-jet-tow-a-jet
-status: draft
+status: ready   # Mishu, Dec 26: "you can upload this"
 format: 3d
 reel3d: reels3d/tow
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
@@ -25,7 +25,7 @@ claims:
   - {id: c3, status: estimate, text: "High up the towing jet has too little spare thrust; the pair would level off at about 10,000 feet. Our own estimate from an A320's usual climb rates.", sources: ["https://skybrary.aero/aircraft/a320"]}
   - {id: c4, status: estimate, text: "Nobody has done this with an airliner: we found no case. A mid-air rescue tow was patented in 1956.", sources: ["https://patents.google.com/patent/US2734697"]}
   - {id: c5, status: fact, text: "NASA's Eclipse project towed an F-106 fighter behind a C-141 on a rope, taking off from the runway.", sources: ["https://www.nasa.gov/wp-content/uploads/2021/09/120303main_FS-049-DFRC.pdf"]}
-checks: []   # frames, sound and every spoken word checked Dec 26; sources in reels3d/tow/README.md
+checks: []   # frames, sound and every spoken word checked Dec 26, and the GitHub render matches; sources in reels3d/tow/README.md
 
 photos: {}
 shots: []

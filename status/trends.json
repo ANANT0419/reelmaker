@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T05:23:47Z",
+ "at": "2026-12-26T07:23:50Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
@@ -18,16 +18,16 @@
    "topic": "christmas-history",
    "name": "Christmas",
    "state": "fire",
-   "why": "extreme signal",
+   "why": "2 hot sources",
    "signals": [
     {
      "source": "wiki",
      "topic": "christmas-history",
      "article": "Christmas",
-     "yesterday": 107493,
-     "median30": 8850,
-     "ratio": 12.1,
-     "level": "extreme"
+     "yesterday": 42242,
+     "median30": 8843,
+     "ratio": 4.8,
+     "level": "rising"
     },
     {
      "source": "wikitop",
@@ -89,21 +89,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "nfl standings seahawks",
-     "traffic": 20000,
+     "query": "masked singer",
+     "traffic": 1000,
      "news": [
-      "Seahawks playoff picture: What Seattle needs to make the playoffs after Christmas win"
-     ],
-     "level": "hot"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "jenny mccarthy",
-     "traffic": 500,
-     "news": [
-      "Jenny McCarthy Refuses to Give Up This Tradition on Christmas"
+      "‘The Masked Singer’ Christmas Special airs on Boxing Day – preview the costumes!"
      ],
      "level": "rising"
     },
@@ -113,7 +102,7 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 20,
+     "hours": 22,
      "level": "rising"
     },
     {
@@ -217,7 +206,7 @@
      "project": null,
      "rank": 2,
      "views": 617898,
-     "ratio": 37.9,
+     "ratio": 33.4,
      "level": "hot",
      "world": true
     },
@@ -229,7 +218,7 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 422000,
-     "ratio": 37.9,
+     "ratio": 33.4,
      "level": "hot",
      "world": true
     }
@@ -309,7 +298,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 116400,
-     "ratio": 64.6,
+     "ratio": 25.6,
      "level": "hot",
      "world": true
     }
@@ -349,7 +338,7 @@
      "project": null,
      "rank": 10,
      "views": 333235,
-     "ratio": 17.4,
+     "ratio": 15.5,
      "level": "hot",
      "world": true
     }
@@ -365,9 +354,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 384,
-     "median30": 42,
-     "ratio": 9.3,
+     "yesterday": 2443,
+     "median30": 40,
+     "ratio": 61.1,
      "level": "rising"
     }
    ]
@@ -941,8 +930,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
