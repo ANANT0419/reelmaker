@@ -1,6 +1,6 @@
 # Give It Room
 
-A bullet train has to cross a fault that will jump four metres sideways. One builder ("you"), one spot, three tries: strong track, loose track, empty ground. Script approved by Mishu on Dec 26, 2026 ("build them"). Upload not approved yet.
+A bullet train has to cross a fault that will jump four metres sideways. One builder ("you"), one spot, three tries: strong track, loose track, empty ground. Script approved by Mishu on Dec 26, 2026 ("build them"). Upload approved by Mishu the same day.
 
 - `models.js`: the valley in two halves (the far half really moves), both tracks, the train, the walls, poles and bridge. `fault.js`: the shots. `sound.py`: the mix (`master: natural`). `script.json`: the narration.
 - Captions are the sea and bolt size (84) with key words in yellow. Other text on screen is only what the picture can't say: 4 metres, 300 km/h, 4 km, strong/loose, and the checklist.

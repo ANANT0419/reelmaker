@@ -1,0 +1,30 @@
+# Episode 0097: "Give it room", a bullet train line across a fault that will jump. Fifth 3D reel:
+# scenes, voice and sound are in reels3d/fault/, rendered by reelmaker/render3d.py.
+id: "0097"
+slug: bullet-train-over-a-fault
+status: draft
+format: 3d
+reel3d: reels3d/fault
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "The Ground Here Will Jump 4 Metres. Build a Bullet Train Across It."
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Trains", "#Earthquake", "#Shorts"]
+cover: {text: "The ground here *will jump*", kicker: "BULLET TRAIN VS FAULT", file: reels3d/fault/cover.jpg, color: subject}
+description: |
+  Your bullet train line has to cross a fault, and one day the ground there will jump four metres sideways. Do you build the track stronger, or do you let go?
+
+  The answer comes from a real design guide written for California's high-speed rail project: track on loose stones, wide and level ground, and nothing beside or above the line, so a train that leaves the rails can slide to a stop and stay upright.
+
+  Four metres is about what the ground did in Alaska in 2002. The four kilometres to stop is our own estimate (3 to 5.6 km, depending on the brakes), and how each track tears or bends is our own reasoning. This is a 3D animation: the place and the builder are illustrations, the jump is sped up, and a real train would slide much further.
+
+  What should we take apart next?
+
+claims:
+  - {id: c1, status: fact, text: "The ground at a fault can jump about 4 metres sideways: about 14 feet (4.3 m) in Alaska in 2002.", sources: ["https://pubs.usgs.gov/fs/2003/fs014-03/pipeline.html"]}
+  - {id: c2, status: estimate, text: "Strong track bolted to both sides is torn at the line, and track on loose stones bends instead. Our own reasoning; the guide asks for track on stones at sideways faults.", sources: ["https://hsr.ca.gov/wp-content/uploads/docs/programs/eir_memos/Proj_Guidelines_TM2_10_6R01.pdf"]}
+  - {id: c3, status: estimate, text: "At 300 km/h a train needs about 4 km to stop (3 to 5.6 km depending on the brakes). Our own sum.", sources: ["https://hsr.ca.gov/wp-content/uploads/docs/programs/eir_memos/Proj_Guidelines_TM2_10_6R01.pdf"]}
+  - {id: c4, status: fact, text: "California's guide says a train at high speed will likely derail there, so the ground must be wide and level, with no structures over or beside the track, so it can stop while staying upright.", sources: ["https://hsr.ca.gov/wp-content/uploads/docs/programs/eir_memos/Proj_Guidelines_TM2_10_6R01.pdf"]}
+checks: []   # frames, sound and every spoken word checked Dec 26; sources in reels3d/fault/README.md
+
+photos: {}
+shots: []
