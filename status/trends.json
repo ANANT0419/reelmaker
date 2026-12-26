@@ -1,11 +1,12 @@
 {
- "at": "2026-12-26T16:23:47Z",
+ "at": "2026-12-26T18:23:47Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -89,10 +90,10 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
-     "query": "moon",
-     "traffic": 500,
+     "query": "gulmarg weather",
+     "traffic": 200,
      "news": [
-      "Don&apos;t miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight"
+      "Snowfall sparks winter tourism boost; Gulmarg sold out for Christmas &amp; New Year"
      ],
      "level": "rising"
     },
@@ -100,10 +101,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "sports today",
+     "query": "walter payton",
      "traffic": 500,
      "news": [
-      "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
+      "UCLA alum named as the LA Rams&apos; Walter Payton Man of the Year nominee"
      ],
      "level": "rising"
     },
@@ -227,6 +228,47 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
+     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
+     "channel": "TJ talks",
+     "views": 1472750,
+     "hours": 12,
+     "views_per_hour": 117823,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
+     "url": "https://youtube.com/shorts/PWTQYSl2snE",
+     "channel": "Sakshi TV Live",
+     "views": 261123,
+     "hours": 10,
+     "views_per_hour": 25461,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
+     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
+     "channel": "Sakshi TV Live",
+     "views": 223873,
+     "hours": 10,
+     "views_per_hour": 22064,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -343,6 +385,23 @@
      "ratio": 17.4,
      "level": "hot",
      "world": true
+    }
+   ]
+  },
+  {
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "livescience",
+     "topic": "archaeology-news",
+     "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+     "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
@@ -528,17 +587,17 @@
    ]
   },
   {
-   "topic": "niche:Two Sabarimala pilgrims rescued after falling into gorge in forest",
-   "name": "Two Sabarimala pilgrims rescued after falling into gorge in forest",
+   "topic": "niche:Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
+   "name": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Two Sabarimala pilgrims rescued after falling into gorge in forest",
-     "title": "Two Sabarimala pilgrims rescued after falling into gorge in forest",
-     "url": "https://www.thehindu.com/news/national/kerala/two-sabarimala-pilgrims-rescued-after-falling-into-gorge-in-forest/article71859523.ece",
+     "topic": "niche:Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
+     "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -739,88 +798,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-25T21:23:48Z",
+   "fetched": "2026-12-26T18:23:47Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Christmas Cheer",
      "by": "Mandy Madison",
-     "n": 349
+     "n": 301
     },
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 168
+     "n": 186
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 107
+     "n": 118
     },
     {
      "name": "The End Of The World (From “Avengers: Doomsday”)",
      "by": "SIENNA SPIRO",
-     "n": 95
-    },
-    {
-     "name": "Avengers: Doomsday Theme",
-     "by": "Vagda Music",
-     "n": 94
-    },
-    {
-     "name": "Margaret (feat. Bleachers)",
-     "by": "Lana Del Rey",
-     "n": 92
+     "n": 93
     },
     {
      "name": "Back In Black",
      "by": "AC/DC",
-     "n": 67
-    },
-    {
-     "name": "December Lights",
-     "by": "Peaceful Reveries",
-     "n": 66
+     "n": 75
     },
     {
      "name": "Me And The Devil Instrumental",
      "by": "Ergashov",
-     "n": 65
+     "n": 71
     },
     {
-     "name": "Не виновен",
-     "by": "ICEGERGERT, A-THIS 52",
-     "n": 65
+     "name": "Margaret (feat. Bleachers)",
+     "by": "Lana Del Rey",
+     "n": 71
     },
     {
      "name": "Snowman",
      "by": "Sia",
-     "n": 62
+     "n": 64
+    },
+    {
+     "name": "Avengers: Doomsday Theme",
+     "by": "Vagda Music",
+     "n": 63
+    },
+    {
+     "name": "Не виновен",
+     "by": "ICEGERGERT, A-THIS 52",
+     "n": 61
     },
     {
      "name": "Last Christmas (Instrumental)",
      "by": "Wham!",
-     "n": 56
+     "n": 57
+    },
+    {
+     "name": "Aura Farming",
+     "by": "Mustafa Saboori",
+     "n": 52
     },
     {
      "name": "two faced",
      "by": "purc",
-     "n": 53
-    },
-    {
-     "name": "Dilruba Dilnasheen",
-     "by": "Rito Riba, Siddhant kaushal",
-     "n": 53
+     "n": 50
     },
     {
      "name": "Kangana Tera Ni",
      "by": "Abeer Arora",
-     "n": 47
+     "n": 49
+    },
+    {
+     "name": "December Lights",
+     "by": "Peaceful Reveries",
+     "n": 49
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-25T21:23:48Z",
+   "fetched": "2026-12-26T18:23:47Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -838,7 +897,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-25T21:23:48Z",
+   "fetched": "2026-12-26T18:23:47Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -847,7 +906,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-25T21:23:48Z",
+   "fetched": "2026-12-26T18:23:47Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -893,7 +952,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-25T21:23:48Z",
+   "fetched": "2026-12-26T18:23:47Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -938,7 +997,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-25T21:23:48Z",
+   "fetched": "2026-12-26T18:23:47Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
