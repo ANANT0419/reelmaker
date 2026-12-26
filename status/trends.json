@@ -1,12 +1,13 @@
 {
- "at": "2026-12-26T06:23:55Z",
+ "at": "2026-12-26T07:23:50Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
+  "world:Aakasamlo Oka Tara",
+  "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
   "world:Saturday night special",
@@ -85,12 +86,23 @@
      "level": "hot"
     },
     {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "masked singer",
+     "traffic": 1000,
+     "news": [
+      "‘The Masked Singer’ Christmas Special airs on Boxing Day – preview the costumes!"
+     ],
+     "level": "rising"
+    },
+    {
      "source": "news",
      "feed": "thehindu-culture",
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 21,
+     "hours": 22,
      "level": "rising"
     },
     {
@@ -194,7 +206,7 @@
      "project": null,
      "rank": 2,
      "views": 617898,
-     "ratio": 37.9,
+     "ratio": 33.4,
      "level": "hot",
      "world": true
     },
@@ -206,28 +218,49 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 422000,
-     "ratio": 37.9,
+     "ratio": 33.4,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
+   "topic": "world:Aakasamlo Oka Tara",
+   "name": "Aakasamlo Oka Tara",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 60280,
-     "hours": 1,
-     "views_per_hour": 60280,
-     "level": "hot"
+     "description": "2026 Indian film by Pavan Sadineni",
+     "source": "wikitop_in",
+     "topic": "world:Aakasamlo Oka Tara",
+     "article": "Aakasamlo_Oka_Tara",
+     "project": "en.wikipedia",
+     "rank": 9,
+     "views": 56700,
+     "ratio": 9.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Harry Potter (TV series)",
+   "name": "Harry Potter (TV series)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "HBO fantasy television series",
+     "source": "wikitop",
+     "topic": "world:Harry Potter (TV series)",
+     "article": "Harry_Potter_(TV_series)",
+     "project": null,
+     "rank": 5,
+     "views": 446017,
+     "ratio": 25.9,
+     "level": "hot",
+     "world": true
     }
    ]
   },
@@ -265,7 +298,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 116400,
-     "ratio": 64.6,
+     "ratio": 25.6,
      "level": "hot",
      "world": true
     }
@@ -321,9 +354,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 384,
-     "median30": 42,
-     "ratio": 9.3,
+     "yesterday": 2443,
+     "median30": 40,
+     "ratio": 61.1,
      "level": "rising"
     }
    ]
