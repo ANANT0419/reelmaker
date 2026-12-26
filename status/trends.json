@@ -1,12 +1,11 @@
 {
- "at": "2026-12-26T18:23:47Z",
+ "at": "2026-12-26T19:23:44Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -90,10 +89,10 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
-     "query": "gulmarg weather",
-     "traffic": 200,
+     "query": "vicky kaushal",
+     "traffic": 100,
      "news": [
-      "Snowfall sparks winter tourism boost; Gulmarg sold out for Christmas &amp; New Year"
+      "Katrina Kaif Ditches Christmas Red For A Rs 1.5 Lakh White Lace Dress"
      ],
      "level": "rising"
     },
@@ -101,10 +100,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "walter payton",
+     "query": "trae young",
      "traffic": 500,
      "news": [
-      "UCLA alum named as the LA Rams&apos; Walter Payton Man of the Year nominee"
+      "A Tale of Two Somnambulations: Wizards loss to the Cavs is no Christmas Carol"
      ],
      "level": "rising"
     },
@@ -224,47 +223,6 @@
      "ratio": 37.9,
      "level": "hot",
      "world": true
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 1472750,
-     "hours": 12,
-     "views_per_hour": 117823,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
-     "url": "https://youtube.com/shorts/PWTQYSl2snE",
-     "channel": "Sakshi TV Live",
-     "views": 261123,
-     "hours": 10,
-     "views_per_hour": 25461,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
-     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
-     "channel": "Sakshi TV Live",
-     "views": 223873,
-     "hours": 10,
-     "views_per_hour": 22064,
-     "level": "hot"
     }
    ]
   },
@@ -400,7 +358,7 @@
      "topic": "archaeology-news",
      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
