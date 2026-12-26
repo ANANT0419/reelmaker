@@ -1,11 +1,13 @@
 {
- "at": "2026-12-26T09:23:45Z",
+ "at": "2026-12-26T10:23:47Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "world:Aakasamlo Oka Tara",
+  "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
   "world:Saturday night special",
@@ -16,16 +18,16 @@
    "topic": "christmas-history",
    "name": "Christmas",
    "state": "fire",
-   "why": "2 hot sources",
+   "why": "extreme signal",
    "signals": [
     {
      "source": "wiki",
      "topic": "christmas-history",
      "article": "Christmas",
-     "yesterday": 42242,
-     "median30": 8843,
-     "ratio": 4.8,
-     "level": "rising"
+     "yesterday": 107493,
+     "median30": 8850,
+     "ratio": 12.1,
+     "level": "extreme"
     },
     {
      "source": "wikitop",
@@ -84,12 +86,14 @@
      "level": "hot"
     },
     {
-     "source": "news",
-     "feed": "thehindu-culture",
+     "source": "gtrends",
+     "geo": "IN",
      "topic": "christmas-history",
-     "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
-     "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 24,
+     "query": "alanna panday",
+     "traffic": 200,
+     "news": [
+      "Alanna Panday and Ivor McCray welcome baby girl on Christmas Day as Ananya calls her ‘perfect’"
+     ],
      "level": "rising"
     },
     {
@@ -98,7 +102,7 @@
      "topic": "christmas-history",
      "title": "CM Suvendu joins Christmas celebrations in Kolkata; Bengal FM refutes claims of restrictions",
      "url": "https://www.thehindu.com/news/national/west-bengal/christmas-has-religious-secular-significance-should-not-be-boycotted-bengal-fm/article71855798.ece",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     },
     {
@@ -212,6 +216,46 @@
    ]
   },
   {
+   "topic": "world:Aakasamlo Oka Tara",
+   "name": "Aakasamlo Oka Tara",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 Indian film by Pavan Sadineni",
+     "source": "wikitop_in",
+     "topic": "world:Aakasamlo Oka Tara",
+     "article": "Aakasamlo_Oka_Tara",
+     "project": "en.wikipedia",
+     "rank": 9,
+     "views": 56700,
+     "ratio": 9.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Harry Potter (TV series)",
+   "name": "Harry Potter (TV series)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "HBO fantasy television series",
+     "source": "wikitop",
+     "topic": "world:Harry Potter (TV series)",
+     "article": "Harry_Potter_(TV_series)",
+     "project": null,
+     "rank": 5,
+     "views": 446017,
+     "ratio": 25.9,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
    "topic": "world:Irandu Vaanam",
    "name": "Irandu Vaanam",
    "state": "hot",
@@ -285,7 +329,7 @@
      "project": null,
      "rank": 10,
      "views": 333235,
-     "ratio": 15.5,
+     "ratio": 17.4,
      "level": "hot",
      "world": true
     }
@@ -301,9 +345,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 2443,
-     "median30": 40,
-     "ratio": 61.1,
+     "yesterday": 384,
+     "median30": 42,
+     "ratio": 9.3,
      "level": "rising"
     }
    ]
