@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T06:16:16Z",
+ "at": "2026-12-26T08:46:17Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -51,7 +51,7 @@
  "channel": {
   "viewCount": 47005,
   "subscriberCount": 140,
-  "videoCount": 90
+  "videoCount": 91
  },
  "channel_days": [
   [
@@ -660,8 +660,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT24S",
-   "viewCount": 1004,
-   "likeCount": 25,
+   "viewCount": 1006,
+   "likeCount": 26,
    "commentCount": 0,
    "sources": {
     "NO_LINK_OTHER": 0,
@@ -1705,7 +1705,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT32S",
-   "viewCount": 2497,
+   "viewCount": 2499,
    "likeCount": 62,
    "commentCount": 1,
    "sources": {
@@ -1762,7 +1762,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1818,
+   "viewCount": 1821,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -1859,7 +1859,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 700,
+   "viewCount": 702,
    "likeCount": 21,
    "commentCount": 0,
    "sources": {
@@ -2562,7 +2562,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 523,
+   "viewCount": 524,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {
@@ -3060,7 +3060,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 24,
+   "viewCount": 31,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -3187,8 +3187,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 52,
-   "likeCount": 0,
+   "viewCount": 108,
+   "likeCount": 2,
    "commentCount": 0,
    "sources": {}
   },
@@ -3224,13 +3224,14 @@
    "video": "ySyH8a2iSBo",
    "url": "https://youtube.com/shorts/ySyH8a2iSBo",
    "title": "You Are a Bolt. You Have 0.2 Seconds. #Shorts",
-   "published": "2026-12-25T18:21:32Z",
-   "privacy": "private",
-   "publish_at": "2026-12-26T07:30:00Z",
+   "published": "2026-12-26T07:30:14Z",
+   "privacy": "public",
+   "publish_at": null,
    "duration": "PT1M10S",
    "viewCount": 0,
    "likeCount": 0,
-   "commentCount": 0
+   "commentCount": 0,
+   "sources": {}
   },
   {
    "episode": "0095",
@@ -3241,6 +3242,32 @@
    "privacy": "private",
    "publish_at": "2026-12-26T13:30:00Z",
    "duration": "PT1M23S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0096",
+   "video": "9wEVHER-LCM",
+   "url": "https://youtube.com/shorts/9wEVHER-LCM",
+   "title": "Both Engines Are Dead. Can Another Jet Tow You Home? #Shorts",
+   "published": "2026-12-26T07:44:41Z",
+   "privacy": "private",
+   "publish_at": "2026-12-27T07:30:00Z",
+   "duration": "PT1M18S",
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "episode": "0097",
+   "video": "8jwwUT784P0",
+   "url": "https://youtube.com/shorts/8jwwUT784P0",
+   "title": "The Ground Here Will Jump 4 Metres. Build a Bullet Train Across It. #Shorts",
+   "published": "2026-12-26T07:42:39Z",
+   "privacy": "private",
+   "publish_at": "2026-12-27T02:30:00Z",
+   "duration": "PT1M19S",
    "viewCount": 0,
    "likeCount": 0,
    "commentCount": 0
