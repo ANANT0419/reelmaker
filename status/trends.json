@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T18:23:58Z",
+ "at": "2026-12-25T23:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
@@ -87,58 +87,14 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "netflix subscription",
-     "traffic": 200,
-     "news": [
-      "NFL on Christmas streaming, channels and start-times: Packers-Bears, Bills-Broncos and Rams-Seahawks"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "emma watson",
-     "traffic": 200,
-     "news": [
-      "Emma Watson Celebrates Earning Her Master’s Degree in Creative Writing from Oxford University"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "kalshi",
-     "traffic": 500,
+     "query": "lakers",
+     "traffic": 20000,
      "news": [
-      "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL"
+      "Luka Claus returns as Doncic surprises Lakers&apos; arena staff with Christmas gift"
      ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "jonnu smith",
-     "traffic": 1000,
-     "news": [
-      "Miles Bokeem Melton Week 16 Preview vs. the Bears"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "bears uniforms today",
-     "traffic": 500,
-     "news": [
-      "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock &apos;Winter Warrior&apos; look"
-     ],
-     "level": "rising"
+     "level": "hot"
     },
     {
      "source": "news",
@@ -146,8 +102,8 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 9,
-     "level": "hot"
+     "hours": 14,
+     "level": "rising"
     },
     {
      "source": "news",
@@ -155,17 +111,8 @@
      "topic": "christmas-history",
      "title": "Mysuru celebrates Christmas with religious fervour",
      "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-     "hours": 0,
-     "level": "hot"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Hyderabad wears its Christmas colours as the city comes together to celebrate",
-     "url": "https://www.thehindu.com/news/national/telangana/hyderabad-wears-its-christmas-colours-as-the-city-comes-together-to-celebrate/article71856615.ece",
-     "hours": 0,
-     "level": "hot"
+     "hours": 2,
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -443,25 +390,6 @@
    ]
   },
   {
-   "topic": "niche:रामायण",
-   "name": "रामायण",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:रामायण",
-     "query": "रामायण",
-     "traffic": 1000,
-     "news": [
-      "किंग की तबाही के बीच रामायण ने 51वें दिन पकड़ी रफ्तार, जानें कितना किया कलेक्शन"
-     ],
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "orthodox-christmas",
    "name": "Orthodox Christmas / Ethiopian Genna",
    "state": "watch",
@@ -656,53 +584,58 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Christmas Cheer",
      "by": "Mandy Madison",
-     "n": 354
-    },
-    {
-     "name": "Margaret (feat. Bleachers)",
-     "by": "Lana Del Rey",
-     "n": 158
+     "n": 349
     },
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 148
-    },
-    {
-     "name": "Avengers: Doomsday Theme",
-     "by": "Vagda Music",
-     "n": 132
+     "n": 168
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 101
-    },
-    {
-     "name": "December Lights",
-     "by": "Peaceful Reveries",
-     "n": 98
+     "n": 107
     },
     {
      "name": "The End Of The World (From “Avengers: Doomsday”)",
      "by": "SIENNA SPIRO",
-     "n": 82
+     "n": 95
+    },
+    {
+     "name": "Avengers: Doomsday Theme",
+     "by": "Vagda Music",
+     "n": 94
+    },
+    {
+     "name": "Margaret (feat. Bleachers)",
+     "by": "Lana Del Rey",
+     "n": 92
+    },
+    {
+     "name": "Back In Black",
+     "by": "AC/DC",
+     "n": 67
+    },
+    {
+     "name": "December Lights",
+     "by": "Peaceful Reveries",
+     "n": 66
     },
     {
      "name": "Me And The Devil Instrumental",
      "by": "Ergashov",
-     "n": 71
+     "n": 65
     },
     {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
-     "n": 63
+     "name": "Не виновен",
+     "by": "ICEGERGERT, A-THIS 52",
+     "n": 65
     },
     {
      "name": "Snowman",
@@ -710,34 +643,29 @@
      "n": 62
     },
     {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 56
+    },
+    {
      "name": "two faced",
      "by": "purc",
-     "n": 61
+     "n": 53
     },
     {
      "name": "Dilruba Dilnasheen",
      "by": "Rito Riba, Siddhant kaushal",
-     "n": 59
+     "n": 53
     },
     {
-     "name": "Back In Black",
-     "by": "AC/DC",
-     "n": 57
-    },
-    {
-     "name": "Не виновен",
-     "by": "ICEGERGERT, A-THIS 52",
-     "n": 55
-    },
-    {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the L…",
-     "by": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-     "n": 52
+     "name": "Kangana Tera Ni",
+     "by": "Abeer Arora",
+     "n": 47
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -755,7 +683,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -764,7 +692,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -810,7 +738,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -855,7 +783,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-25T00:23:52Z",
+   "fetched": "2026-12-25T21:23:48Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
@@ -883,6 +811,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
