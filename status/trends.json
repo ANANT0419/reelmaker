@@ -1,177 +1,23 @@
 {
- "at": "2026-12-26T02:23:49Z",
+ "at": "2026-12-26T06:23:55Z",
  "fire": [
+  "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "vaikuntha-ekadashi",
+  "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
-  "world:The Further Mis-Adventures of Cliff Booth",
+  "world:Saturday night special",
   "world:Werwulf"
  ],
  "topics": [
   {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 48,
-     "views": 51213,
-     "day": "2026-12-24",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 9,
-     "views": 35900,
-     "day": "2026-12-24",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "world:King (2026 film)",
-   "name": "King (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "description": "Indian film by Siddharth Anand",
-     "source": "wikitop",
-     "topic": "world:King (2026 film)",
-     "article": "King_(2026_film)",
-     "project": null,
-     "rank": 5,
-     "views": 536651,
-     "ratio": 33.4,
-     "level": "hot",
-     "world": true
-    },
-    {
-     "description": "Indian film by Siddharth Anand",
-     "source": "wikitop_in",
-     "topic": "world:King (2026 film)",
-     "article": "King_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 3,
-     "views": 366700,
-     "ratio": 33.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:National Payments Corporation of India",
-   "name": "National Payments Corporation of India",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
-     "source": "wikitop_in",
-     "topic": "world:National Payments Corporation of India",
-     "article": "National_Payments_Corporation_of_India",
-     "project": "en.wikipedia",
-     "rank": 8,
-     "views": 45100,
-     "ratio": 25.6,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:The Further Mis-Adventures of Cliff Booth",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by David Fincher",
-     "source": "wikitop",
-     "topic": "world:The Further Mis-Adventures of Cliff Booth",
-     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
-     "project": null,
-     "rank": 8,
-     "views": 207045,
-     "ratio": 12.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Werwulf",
-   "name": "Werwulf",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by Robert Eggers",
-     "source": "wikitop",
-     "topic": "world:Werwulf",
-     "article": "Werwulf",
-     "project": null,
-     "rank": 11,
-     "views": 179375,
-     "ratio": 15.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 2443,
-     "median30": 40,
-     "ratio": 61.1,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 30,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
+   "state": "fire",
+   "why": "2 hot sources",
    "signals": [
     {
      "source": "wiki",
@@ -183,21 +29,77 @@
      "level": "rising"
     },
     {
+     "source": "wikitop",
+     "topic": "christmas-history",
+     "article": "A_Christmas_Story",
+     "rank": 24,
+     "views": 108175,
+     "day": "2026-12-25",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "rank": 25,
+     "views": 107493,
+     "day": "2026-12-25",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop",
+     "topic": "christmas-history",
+     "article": "White_Christmas_(film)",
+     "rank": 55,
+     "views": 67655,
+     "day": "2026-12-25",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop",
+     "topic": "christmas-history",
+     "article": "National_Lampoon's_Christmas_Vacation",
+     "rank": 72,
+     "views": 58678,
+     "day": "2026-12-25",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "project": "en.wikipedia",
+     "rank": 46,
+     "views": 11400,
+     "day": "2026-12-25",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "christmas-history",
+     "article": "Christmas_and_holiday_season",
+     "project": "en.wikipedia",
+     "rank": 54,
+     "views": 10300,
+     "day": "2026-12-25",
+     "level": "hot"
+    },
+    {
      "source": "news",
      "feed": "thehindu-culture",
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 17,
+     "hours": 21,
      "level": "rising"
     },
     {
      "source": "news",
      "feed": "thehindu-national",
      "topic": "christmas-history",
-     "title": "Mysuru celebrates Christmas with religious fervour",
-     "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-     "hours": 5,
+     "title": "CM Suvendu joins Christmas celebrations in Kolkata; Bengal FM refutes claims of restrictions",
+     "url": "https://www.thehindu.com/news/national/west-bengal/christmas-has-religious-secular-significance-should-not-be-boycotted-bengal-fm/article71855798.ece",
+     "hours": 0,
      "level": "rising"
     },
     {
@@ -248,6 +150,202 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 83,
+     "views": 55644,
+     "day": "2026-12-25",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 12,
+     "views": 38100,
+     "day": "2026-12-25",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "world:King (2026 film)",
+   "name": "King (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "description": "Indian film by Siddharth Anand",
+     "source": "wikitop",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": null,
+     "rank": 2,
+     "views": 617898,
+     "ratio": 37.9,
+     "level": "hot",
+     "world": true
+    },
+    {
+     "description": "Indian film by Siddharth Anand",
+     "source": "wikitop_in",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 2,
+     "views": 422000,
+     "ratio": 37.9,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
+     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
+     "channel": "TJ talks",
+     "views": 60280,
+     "hours": 1,
+     "views_per_hour": 60280,
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "world:Irandu Vaanam",
+   "name": "Irandu Vaanam",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film directed by Ram Kumar",
+     "source": "wikitop_in",
+     "topic": "world:Irandu Vaanam",
+     "article": "Irandu_Vaanam",
+     "project": "en.wikipedia",
+     "rank": 10,
+     "views": 40900,
+     "ratio": 20.4,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:National Payments Corporation of India",
+   "name": "National Payments Corporation of India",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
+     "source": "wikitop_in",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": "en.wikipedia",
+     "rank": 5,
+     "views": 116400,
+     "ratio": 64.6,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Saturday night special",
+   "name": "Saturday night special",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Inexpensive, compact, small-caliber handgun",
+     "source": "wikitop",
+     "topic": "world:Saturday night special",
+     "article": "Saturday_night_special",
+     "project": null,
+     "rank": 9,
+     "views": 345976,
+     "ratio": 2162.3,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Werwulf",
+   "name": "Werwulf",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by Robert Eggers",
+     "source": "wikitop",
+     "topic": "world:Werwulf",
+     "article": "Werwulf",
+     "project": null,
+     "rank": 10,
+     "views": 333235,
+     "ratio": 15.5,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "arudra",
+     "article": "Thiruvathira",
+     "yesterday": 384,
+     "median30": 42,
+     "ratio": 9.3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 30,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
     }
    ]
   },
@@ -799,8 +897,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
