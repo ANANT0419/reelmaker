@@ -1,0 +1,31 @@
+# Episode 0096: "Tow me home", a what-if about towing an airliner with two dead engines. Fourth 3D reel:
+# scenes, voice and sound are in reels3d/tow/, rendered by reelmaker/render3d.py.
+id: "0096"
+slug: can-a-jet-tow-a-jet
+status: ready   # Mishu, Dec 26: "you can upload this"
+format: 3d
+reel3d: reels3d/tow
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Both Engines Are Dead. Can Another Jet Tow You Home?"
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Aviation", "#Physics", "#Shorts"]
+cover: {text: "Can a jet *tow a jet*?", kicker: "BOTH ENGINES DEAD", file: reels3d/tow/cover.jpg, color: subject}
+description: |
+  Both engines are dead, land is an hour away, and you can glide for about 20 minutes. Then another airliner slides in front, trailing a rope.
+
+  This is a what-if. We found no case of an airliner being towed like this. But in 1997 and 1998 NASA really did tow an F-106 fighter jet behind a C-141 cargo plane, starting from the runway, and the two photos in this video are from that project.
+
+  The pull (about 4 tons for a 64-ton jet), the rope's thickness and the height where the fall stops (about 10,000 feet) are our own estimates. This is a 3D animation: the people and planes are illustrations, the catching arm on the nose is made up because airliners don't have one, and time is sped up on the way down.
+
+  What should we take apart next?
+
+claims:
+  - {id: c1, status: fact, text: "An airliner with both engines out can glide for about 20 minutes: Air Transat 236 did for about 19 minutes in 2001.", sources: ["https://en.wikipedia.org/wiki/Air_Transat_Flight_236"]}
+  - {id: c2, status: estimate, text: "A 64-ton jet needs about 4 tons of pull (3.4 to 4.3 tons), which about 13 mm of strong synthetic rope can hold. Our own sum.", sources: ["https://skybrary.aero/aircraft/a320"]}
+  - {id: c3, status: estimate, text: "High up the towing jet has too little spare thrust; the pair would level off at about 10,000 feet. Our own estimate from an A320's usual climb rates.", sources: ["https://skybrary.aero/aircraft/a320"]}
+  - {id: c4, status: estimate, text: "Nobody has done this with an airliner: we found no case. A mid-air rescue tow was patented in 1956.", sources: ["https://patents.google.com/patent/US2734697"]}
+  - {id: c5, status: fact, text: "NASA's Eclipse project towed an F-106 fighter behind a C-141 on a rope, taking off from the runway.", sources: ["https://www.nasa.gov/wp-content/uploads/2021/09/120303main_FS-049-DFRC.pdf"]}
+checks: []   # frames, sound and every spoken word checked Dec 26, and the GitHub render matches; sources in reels3d/tow/README.md
+
+photos: {}
+shots: []
