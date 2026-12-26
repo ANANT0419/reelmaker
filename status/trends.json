@@ -1,13 +1,11 @@
 {
- "at": "2026-12-26T07:23:50Z",
+ "at": "2026-12-26T09:23:45Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "world:Aakasamlo Oka Tara",
-  "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
   "world:Saturday night special",
@@ -86,23 +84,12 @@
      "level": "hot"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "masked singer",
-     "traffic": 1000,
-     "news": [
-      "‘The Masked Singer’ Christmas Special airs on Boxing Day – preview the costumes!"
-     ],
-     "level": "rising"
-    },
-    {
      "source": "news",
      "feed": "thehindu-culture",
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 22,
+     "hours": 24,
      "level": "rising"
     },
     {
@@ -206,7 +193,7 @@
      "project": null,
      "rank": 2,
      "views": 617898,
-     "ratio": 33.4,
+     "ratio": 37.9,
      "level": "hot",
      "world": true
     },
@@ -218,47 +205,7 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 422000,
-     "ratio": 33.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Aakasamlo Oka Tara",
-   "name": "Aakasamlo Oka Tara",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 Indian film by Pavan Sadineni",
-     "source": "wikitop_in",
-     "topic": "world:Aakasamlo Oka Tara",
-     "article": "Aakasamlo_Oka_Tara",
-     "project": "en.wikipedia",
-     "rank": 9,
-     "views": 56700,
-     "ratio": 9.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Harry Potter (TV series)",
-   "name": "Harry Potter (TV series)",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "HBO fantasy television series",
-     "source": "wikitop",
-     "topic": "world:Harry Potter (TV series)",
-     "article": "Harry_Potter_(TV_series)",
-     "project": null,
-     "rank": 5,
-     "views": 446017,
-     "ratio": 25.9,
+     "ratio": 37.9,
      "level": "hot",
      "world": true
     }
@@ -298,7 +245,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 116400,
-     "ratio": 25.6,
+     "ratio": 64.6,
      "level": "hot",
      "world": true
     }
@@ -505,6 +452,23 @@
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
      "status": "done",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "niche:VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawa",
+   "name": "VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawa",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawa",
+     "title": "VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawada",
+     "url": "https://www.thehindu.com/news/cities/Vijayawada/vip-darshan-suspended-in-view-of-pilgrim-rush-at-kanaka-durga-temple-in-vijayawada/article71858534.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
@@ -930,6 +894,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
