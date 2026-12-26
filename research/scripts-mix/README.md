@@ -21,3 +21,8 @@ Dropped: ice-road trucks (3.2M and 2.5M Shorts in the last month), Betty Lou Oli
 `routes.py` combines physical parts: thing x job x place x borrowed trick, with a physics gate. 22,680 mixes, 82 pass.
 Finalists after 36 YouTube searches: dead jet towed home, bullet train over a fault line, lowered from a circling jet,
 cruise ship that half sinks. `rope.py V r L m` models the circling rope (m/s, m, m, kg). Ideas only; no scripts until Mishu picks.
+
+Mishu picked routes 1 and 2. Drafts: `tow`, `fault`; sums in `sums2.py`. Correction: a same-size jet can only hold a dead one
+level near 10,000 ft (from A320 climb rates), not 25,000 ft as first estimated. Sources: NASA FS-049 (Eclipse tow), patent
+US2734697 (1956 airplane rescue tow), Air Transat 236 (19 min glide), California HSR TM 2.10.6 (fault crossings: loose stone track,
+wide flat land, room to stop upright), USGS FS 014-03 (Denali, 14 ft), JSCE Kocaeli report (rails deformed at Tepetarla, 1999).
