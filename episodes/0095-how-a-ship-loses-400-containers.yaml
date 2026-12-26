@@ -2,7 +2,7 @@
 # scenes, voice and sound are in reels3d/ship/, rendered by reelmaker/render3d.py.
 id: "0095"
 slug: how-a-ship-loses-400-containers
-status: draft
+status: ready   # owner, Dec 26: "Make the reels and upload them. You have all my permissions."
 format: 3d
 reel3d: reels3d/ship
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
@@ -26,7 +26,7 @@ claims:
   - {id: c4, status: fact, text: "The waves matched the ship's roll at about 5 to 10 knots. A model rolled from a few degrees to over 30 in five rolls.", sources: ["https://www.steamshipmutual.com/sites/default/files/ParametricRoll.pdf"]}
   - {id: c5, status: estimate, text: "At 20 to 25 knots the waves would come every 8 to 12 seconds, too fast for the 12.8 second beat. Our own sum.", sources: ["https://www.steamshipmutual.com/sites/default/files/ParametricRoll.pdf"]}
   - {id: c6, status: fact, text: "Accident investigators advise changing speed or course to break the match.", sources: ["https://jtsb.mlit.go.jp/eng-mar_report/2024/2022tk0001e.pdf"]}
-checks: []
+checks: []   # frames, sound and every spoken word checked Dec 26, and the GitHub render matches; sources in reels3d/ship/README.md
 
 photos: {}
 shots: []
