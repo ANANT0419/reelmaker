@@ -10,6 +10,7 @@ bare=lambda q:re.sub(r'[^a-z0-9]','',q.lower())
 w=lambda i,s=None:tl[i]['s'] if s is None else next(q[1] for q in tl[i]['words'] if bare(q[0]).startswith(s))
 N=int(T*SR);tt=np.arange(N)/SR
 v,r=sf.read(sys.argv[2]);v=resample_poly(v,SR//r,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v=v/np.abs(v).max()*.82
+f0=w(21,'shake');v*=1+.5*np.clip((tt-f0+.08)/.05,0,1)*np.clip((w(21,'sets')-.02-tt)/.05,0,1)   # lift one soft word
 rng=np.random.default_rng(3);P=S.place
 def noise(n,a,b):x=sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),rng.normal(0,1,n));return x/np.abs(x).max()
 def tim(d):return np.arange(int(d*SR))/SR
@@ -43,7 +44,7 @@ air=noise(N,350,3200);hum=np.sin(2*np.pi*118*tt)+.6*np.sin(2*np.pi*177*tt)+.4*np
 off=w(23,'off')-.05
 def run(a,b,g,i=.05,o=.06):
     e=env(a,b,i,o)*g;return air*.17*e+hum*.018*e+rum*.2*e
-bed+=run(C[15],C[16],.35,.9)+run(C[16],C[17],1.)+run(C[17],C[18],.4)+run(C[18],w(21,'sets')-.05,.4)+run(w(21,'sets')-.05,C[19],.5)+run(C[19],C[20],.22,.05,1.)+run(C[20],off,1.,.2)
+bed+=run(C[15],C[16],.35,.9)+run(C[16],C[17],1.)+run(C[17],C[18],.4)+run(C[18],w(21,'sets')-.05,.08)+run(w(21,'sets')-.05,C[19],.5)+run(C[19],C[20],.22,.05,1.)+run(C[20],off,1.,.2)
 g0,g1=C[26],w(31,'stay')+.15;sl=np.clip(1-(tt-g0)/(g1-g0),0,1)*env(g0,g1+.3,.06,.4);grav=noise(N,260,3600)*(.7+.3*np.sin(2*np.pi*(9*tt)))
 bed+=(grav*.2+rum*.3)*sl+(grav*.22+rum*.3)*env(off,C[21],.03,.04)
 bed*=quiet
@@ -62,8 +63,7 @@ rl=w(14,'stop')+.02;P(fx,clang(1450,.7,8),rl+.68,-19)
 P(fx,stones(1.0,130),C[12]-.02,-6);d=w(15,'loose')-.35;P(fx,clang(260,.8,8),d+.75,-15);P(fx,slab(),d+.55,-10)
 P(fx,quake(2.2),J2,-3);P(fx,stones(1.5,170),J2+.1,-4)
 P(fx,groan(.9,80),C[14]-.1,-18)
-P(fx,quake(1.2),w(21,'first')-.1,-20)
-sq=C[19]-(w(21,'sets')-.05)+.5;t=tim(sq);P(fx,(np.sin(2*np.pi*np.cumsum(2150-260*t/sq+30*np.sin(2*np.pi*23*t))/SR)*.3+noise(len(t),1800,5200)*.35)*np.clip(t/.1,0,1)*np.clip((sq-t)/.5,0,1),w(21,'sets')-.05,-17)
+sq=C[19]-(w(21,'sets')-.05)+.5;t=tim(sq);P(fx,(np.sin(2*np.pi*np.cumsum(2150-260*t/sq+30*np.sin(2*np.pi*23*t))/SR)*.3+noise(len(t),1800,5200)*.35)*np.clip(t/.1,0,1)*np.clip((sq-t)/.5,0,1),w(21,'sets')+.02,-18)
 P(fx,clang(110,.9,6),off,-7);P(fx,stones(.6,60),off+.02,-6)
 for i,(k,s) in enumerate(((27,'walls'),(28,'poles'),(29,'bridge'))):P(fx,slab(),w(k,s)+.3,-7+i)
 a=C[29]+.37;b=(tl[33]['e']-.35-a)/2
