@@ -5,6 +5,8 @@
 The folder (episode key `reel3d`) holds the scenes, the narration (voice.flac), timeline.json and sound.py: see
 reels3d/README.md. Frames are drawn by four headless browsers without a graphics card, about 20-30 minutes for a
 one-minute reel. A run that stopped continues from the frames it already has. FRAMES=n renders only the first n (tests).
+SHARD=i/n draws only part i (0 to n-1) of the frames and stops: GitHub's machines are about ten times slower than ours,
+so render-check.yml draws the parts on several machines at once and then runs this once more to finish the video.
 """
 import json
 import os
@@ -18,6 +20,14 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "work" / "3d-tools"
 PINS = {"three": "0.188.0", "playwright": "1.63.0"}
 FPS, WORKERS = 60, 4
+# How the mix is finished (episode key `master`). "dense" keeps everything at one level; "natural" leaves the quiet
+# parts quiet, for a sound.py that is written with real pauses.
+MASTER = {
+    "dense": "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=1,volume=11.3dB,"
+             "alimiter=limit=0.72:level=false",
+    "natural": "acompressor=threshold=-14dB:ratio=2:attack=10:release=180:makeup=1,volume=8.5dB,"
+               "alimiter=limit=0.8:level=false",
+}
 
 
 def tools() -> Path:
@@ -53,10 +63,14 @@ def render(ep_path: Path) -> Path:
     cuts = json.loads((frames / "cuts.json").read_text())
     full = round(cuts["dur"] * FPS)
     n = min(int(os.environ.get("FRAMES") or full), full)
-    print(f"rendering {n} frames with {WORKERS} browsers", flush=True)
-    procs = [subprocess.Popen(cmd(i, n, WORKERS), env=env) for i in range(WORKERS)]
+    shard, shards = map(int, os.environ.get("SHARD", "0/1").split("/"))
+    a, b = n * shard // shards, n * (shard + 1) // shards
+    print(f"rendering frames {a} to {b} of {n} with {WORKERS} browsers", flush=True)
+    procs = [subprocess.Popen(cmd(a + i, b, WORKERS), env=env) for i in range(WORKERS)]
     if any([p.wait() for p in procs]):
         sys.exit("3D render failed (see the log above)")
+    if shards > 1:
+        return frames
     missing = [i for i in range(n) if not (frames / f"{i:05d}.jpg").exists()]
     if missing:
         sys.exit(f"3D render: {len(missing)} frames missing, first {missing[0]}")
@@ -65,8 +79,7 @@ def render(ep_path: Path) -> Path:
     subprocess.run([sys.executable, str(reel / "sound.py"), str(raw), str(reel / "voice.flac"),
                     str(reel / "timeline.json"), str(frames / "cuts.json")], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
-                    "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=1,volume=11.3dB,"
-                    "alimiter=limit=0.72:level=false,aresample=48000", str(mix)], check=True)
+                    MASTER[ep.get("master", "dense")] + ",aresample=48000", str(mix)], check=True)
     tmp = out.with_name("part.mp4")     # moved into place when complete, so a broken file is never posted
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"), "-i", str(mix),
                     "-frames:v", str(n), "-c:v", "libx264", "-preset", "fast", "-crf", "19",

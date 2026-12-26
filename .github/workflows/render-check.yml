@@ -35,6 +35,7 @@ jobs:
       builder: ${{ steps.p.outputs.builder }}
       test: ${{ steps.p.outputs.test }}
       hold: ${{ steps.p.outputs.hold }}
+      d3: ${{ steps.p.outputs.d3 }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main, sparse-checkout: "reelmaker\nconfig", sparse-checkout-cone-mode: false }
@@ -56,14 +57,40 @@ jobs:
           while read -r k v; do case "$k" in BUILDER) b=$v;; HOLD) h=true; echo "held for the night render" >> "$GITHUB_STEP_SUMMARY";; esac
           done < <(BUILDER=$b TEST=$t EPISODES="$eps" KEY="render-check:$REF_NAME:$EP_INPUT" WORKFLOW=render-check.yml REF="$REF_NAME" INPUTS="$inp" python3 -m reelmaker.night gate)
           case "$b" in github) r=ubuntu-latest;; *) b=mac; r=${MAC:-ubuntu-latest};; esac
+          # a 3D reel on GitHub is drawn by several machines at once (job frames3d)
+          d3=false; [ "$b" = github ] && [ -n "$EP_INPUT" ] && raw "episodes/$EP_INPUT.yaml" "$SHA" | grep -qE '^format: *3d\b' && d3=true
+          echo "d3=$d3" >> "$GITHUB_OUTPUT"
           echo "builder=$b runner=$r test=$t hold=$h" | tee -a "$GITHUB_STEP_SUMMARY"
           { echo "builder=$b"; echo "runner=$r"; echo "test=$t"; echo "hold=$h"; } >> "$GITHUB_OUTPUT"
 
-  build:
+  # An 82 s 3D reel takes one GitHub machine well over 3 hours, so eight machines draw an eighth of the frames each.
+  # The build job collects them and draws any that are missing.
+  frames3d:
     needs: pick
-    if: needs.pick.outputs.hold != 'true'
-    runs-on: ${{ needs.pick.outputs.runner }}
+    if: needs.pick.outputs.hold != 'true' && needs.pick.outputs.d3 == 'true'
+    runs-on: ubuntu-latest
     timeout-minutes: 120
+    permissions: { contents: read }
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: pip install -q pyyaml
+      - env: { EP_INPUT: "${{ inputs.episode }}", SHARD: "${{ matrix.shard }}/8", DO_NOT_TRACK: "1" }
+        run: |
+          case "$EP_INPUT" in *[!A-Za-z0-9-]*) echo "bad episode name"; exit 1;; esac
+          python -m reelmaker.render3d "episodes/$EP_INPUT.yaml"
+      - uses: actions/upload-artifact@v4
+        with: { name: "frames3d-${{ matrix.shard }}", path: "work/*/frames", retention-days: 1, compression-level: 0 }
+
+  build:
+    needs: [pick, frames3d]
+    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.pick.outputs.hold != 'true' }}
+    runs-on: ${{ needs.pick.outputs.runner }}
+    timeout-minutes: 200
     env:
       TEST_BUILD: ${{ needs.pick.outputs.test }}
       DO_NOT_TRACK: "1"
@@ -131,6 +158,10 @@ jobs:
           path: work/*/img
           key: photos-${{ github.run_id }}
           restore-keys: photos-
+      - name: collect the 3D frames
+        if: needs.frames3d.result != 'skipped'
+        uses: actions/download-artifact@v4
+        with: { pattern: "frames3d-*", merge-multiple: true, path: work }
       - name: build requested episodes
         env:
           EP_INPUT: "${{ inputs.episode }}"

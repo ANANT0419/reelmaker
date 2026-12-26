@@ -1,0 +1,32 @@
+# Episode 0095: a captain does what captains are taught and still loses the cargo. Third 3D reel (version 2 of the ship):
+# scenes, voice and sound are in reels3d/ship/, rendered by reelmaker/render3d.py.
+id: "0095"
+slug: how-a-ship-loses-400-containers
+status: ready   # owner, Dec 26: "Make the reels and upload them. You have all my permissions."
+format: 3d
+reel3d: reels3d/ship
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "How a Ship Loses 400 Containers Doing Everything Right"
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Ships", "#Physics", "#Shorts"]
+cover: {text: "You did *everything right*", kicker: "400 CONTAINERS GONE", file: reels3d/ship/cover.jpg, color: subject}
+description: |
+  A captain slows down and points straight into the waves, as captains are taught. Then the coffee starts to slide.
+
+  In October 1998 a big container ship met a storm in the North Pacific at night. The crew reported rolls of 35 to 40 degrees each way. One third of almost 1,300 containers on deck went overboard, and another third were damaged. Engineers later found why: the ship is wide on top and thin underneath at the front, so each wave passing under it took its balance away and gave it back, in time with its own roll. In a tank, a model went from a few degrees to over 30 in five rolls. It is called parametric rolling.
+
+  This is a 3D animation. The captain, the bridge, the coffee and the ship itself are illustrations, not the real people or vessel. Time is sped up and the waves are tidier than a real storm. "At full speed the waves come too fast" is our own calculation. This is not advice for sailing a ship.
+
+  What should we take apart next?
+
+claims:
+  - {id: c1, status: fact, text: "Late October 1998: the master reduced speed and steered into the seas. The crew reported rolls of 35 to 40 degrees. One third of almost 1,300 deck containers (about 430) were lost and another third damaged.", sources: ["https://www.steamshipmutual.com/sites/default/files/ParametricRoll.pdf"]}
+  - {id: c2, status: fact, text: "Significant waves that night were about 11 to 15 metres in the study's hindcast; four storeys is about 14 metres.", sources: ["https://www.steamshipmutual.com/sites/default/files/ParametricRoll.pdf"]}
+  - {id: c3, status: fact, text: "With a wave crest under the middle, a flared bow and wide stern hang over the troughs and the ship loses stability; with the trough there it gains stability.", sources: ["https://www.steamshipmutual.com/sites/default/files/ParametricRoll.pdf"]}
+  - {id: c4, status: fact, text: "The waves matched the ship's roll at about 5 to 10 knots. A model rolled from a few degrees to over 30 in five rolls.", sources: ["https://www.steamshipmutual.com/sites/default/files/ParametricRoll.pdf"]}
+  - {id: c5, status: estimate, text: "At 20 to 25 knots the waves would come every 8 to 12 seconds, too fast for the 12.8 second beat. Our own sum.", sources: ["https://www.steamshipmutual.com/sites/default/files/ParametricRoll.pdf"]}
+  - {id: c6, status: fact, text: "Accident investigators advise changing speed or course to break the match.", sources: ["https://jtsb.mlit.go.jp/eng-mar_report/2024/2022tk0001e.pdf"]}
+checks: []   # frames, sound and every spoken word checked Dec 26, and the GitHub render matches; sources in reels3d/ship/README.md
+
+photos: {}
+shots: []
