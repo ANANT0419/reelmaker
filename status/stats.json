@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T15:17:15Z",
+ "at": "2026-12-26T19:24:45Z",
  "has": {
   "video_stats": true,
   "analytics": true
@@ -96,7 +96,7 @@
   ],
   [
    "2026-12-22",
-   341
+   332
   ],
   [
    "2026-12-23",
@@ -901,7 +901,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1105,
+   "viewCount": 1106,
    "likeCount": 19,
    "commentCount": 0,
    "sources": {
@@ -1077,7 +1077,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 2373,
+   "viewCount": 2376,
    "likeCount": 72,
    "commentCount": 0,
    "sources": {
@@ -1762,7 +1762,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT27S",
-   "viewCount": 1823,
+   "viewCount": 1828,
    "likeCount": 45,
    "commentCount": 0,
    "sources": {
@@ -2562,7 +2562,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT28S",
-   "viewCount": 527,
+   "viewCount": 532,
    "likeCount": 6,
    "commentCount": 0,
    "sources": {
@@ -3060,7 +3060,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT26S",
-   "viewCount": 58,
+   "viewCount": 69,
    "likeCount": 2,
    "commentCount": 0,
    "sources": {}
@@ -3187,7 +3187,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT35S",
-   "viewCount": 184,
+   "viewCount": 185,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -3201,7 +3201,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT33S",
-   "viewCount": 35,
+   "viewCount": 49,
    "likeCount": 1,
    "commentCount": 0,
    "sources": {}
@@ -3215,7 +3215,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT57S",
-   "viewCount": 128,
+   "viewCount": 136,
    "likeCount": 4,
    "commentCount": 0,
    "sources": {}
@@ -3229,7 +3229,7 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT1M10S",
-   "viewCount": 112,
+   "viewCount": 114,
    "likeCount": 5,
    "commentCount": 0,
    "sources": {}
@@ -3243,8 +3243,8 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT1M23S",
-   "viewCount": 1,
-   "likeCount": 1,
+   "viewCount": 28,
+   "likeCount": 3,
    "commentCount": 0,
    "sources": {}
   },
