@@ -1,12 +1,13 @@
 {
- "at": "2026-12-26T12:23:48Z",
+ "at": "2026-12-26T13:23:47Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
+  "world:Aakasamlo Oka Tara",
+  "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
   "world:Saturday night special",
@@ -17,16 +18,16 @@
    "topic": "christmas-history",
    "name": "Christmas",
    "state": "fire",
-   "why": "2 hot sources",
+   "why": "extreme signal",
    "signals": [
     {
      "source": "wiki",
      "topic": "christmas-history",
      "article": "Christmas",
-     "yesterday": 42242,
-     "median30": 8843,
-     "ratio": 4.8,
-     "level": "rising"
+     "yesterday": 107493,
+     "median30": 8850,
+     "ratio": 12.1,
+     "level": "extreme"
     },
     {
      "source": "wikitop",
@@ -86,12 +87,23 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "weather new delhi",
+     "query": "meghan markle christmas photo",
      "traffic": 200,
      "news": [
-      "Delhi wakes up to foggy Christmas morning, air quality &apos;very poor&apos;"
+      "Princess Lilibet Switches Up Her Red Curls With Cute Hairstyle in Festive Clip With Meghan Markle"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "why is it called boxing day",
+     "traffic": 100,
+     "news": [
+      "Why is the day after Christmas called Boxing Day?"
      ],
      "level": "rising"
     },
@@ -206,21 +218,42 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
+   "topic": "world:Aakasamlo Oka Tara",
+   "name": "Aakasamlo Oka Tara",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 927959,
-     "hours": 6,
-     "views_per_hour": 142767,
-     "level": "hot"
+     "description": "2026 Indian film by Pavan Sadineni",
+     "source": "wikitop_in",
+     "topic": "world:Aakasamlo Oka Tara",
+     "article": "Aakasamlo_Oka_Tara",
+     "project": "en.wikipedia",
+     "rank": 9,
+     "views": 56700,
+     "ratio": 9.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Harry Potter (TV series)",
+   "name": "Harry Potter (TV series)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "HBO fantasy television series",
+     "source": "wikitop",
+     "topic": "world:Harry Potter (TV series)",
+     "article": "Harry_Potter_(TV_series)",
+     "project": null,
+     "rank": 5,
+     "views": 446017,
+     "ratio": 25.9,
+     "level": "hot",
+     "world": true
     }
    ]
   },
@@ -480,23 +513,6 @@
      "topic": "niche:Keralam govt. extends darshan hours in Sabarimala; announces steps to provide re",
      "title": "Keralam govt. extends darshan hours in Sabarimala; announces steps to provide relief to stranded pilgrims",
      "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-extends-darshan-hours-in-sabarimala-announces-steps-to-provide-relief-to-stranded-pilgrims/article71858727.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawa",
-   "name": "VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawa",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawa",
-     "title": "VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawada",
-     "url": "https://www.thehindu.com/news/cities/Vijayawada/vip-darshan-suspended-in-view-of-pilgrim-rush-at-kanaka-durga-temple-in-vijayawada/article71858534.ece",
      "hours": 0,
      "level": "rising"
     }
