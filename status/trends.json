@@ -1,11 +1,10 @@
 {
- "at": "2026-12-25T23:23:49Z",
+ "at": "2026-12-26T00:24:00Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "christmas-history",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
@@ -52,7 +51,7 @@
      "project": null,
      "rank": 5,
      "views": 536651,
-     "ratio": 33.6,
+     "ratio": 33.4,
      "level": "hot",
      "world": true
     },
@@ -64,24 +63,122 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 366700,
-     "ratio": 33.6,
+     "ratio": 33.4,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
+   "topic": "world:National Payments Corporation of India",
+   "name": "National Payments Corporation of India",
    "state": "hot",
    "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
+     "source": "wikitop_in",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": "en.wikipedia",
+     "rank": 8,
+     "views": 45100,
+     "ratio": 25.6,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:The Further Mis-Adventures of Cliff Booth",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by David Fincher",
+     "source": "wikitop",
+     "topic": "world:The Further Mis-Adventures of Cliff Booth",
+     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+     "project": null,
+     "rank": 8,
+     "views": 207045,
+     "ratio": 12.2,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Werwulf",
+   "name": "Werwulf",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by Robert Eggers",
+     "source": "wikitop",
+     "topic": "world:Werwulf",
+     "article": "Werwulf",
+     "project": null,
+     "rank": 11,
+     "views": 179375,
+     "ratio": 15.5,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "arudra",
+     "article": "Thiruvathira",
+     "yesterday": 2443,
+     "median30": 40,
+     "ratio": 61.1,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 30,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
    "signals": [
     {
      "source": "wiki",
      "topic": "christmas-history",
      "article": "Christmas",
      "yesterday": 42242,
-     "median30": 8716,
+     "median30": 8843,
      "ratio": 4.8,
      "level": "rising"
     },
@@ -89,12 +186,45 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "lakers",
-     "traffic": 20000,
+     "query": "thunder vs timberwolves",
+     "traffic": 5000,
      "news": [
-      "Luka Claus returns as Doncic surprises Lakers&apos; arena staff with Christmas gift"
+      "Game Preview #32: Wolves vs Thunder Discussion Thread"
      ],
-     "level": "hot"
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "kobe bryant",
+     "traffic": 500,
+     "news": [
+      "Mavericks 117-111 Kings (Dec 23, 2026) Game Recap"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "nfl officiating packers vs bears",
+     "traffic": 2000,
+     "news": [
+      "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "tyler bass",
+     "traffic": 1000,
+     "news": [
+      "Zach Allen notches Broncos&apos; fourth sack of Christmas Day against Josh Allen"
+     ],
+     "level": "rising"
     },
     {
      "source": "news",
@@ -102,7 +232,7 @@
      "topic": "christmas-history",
      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
      "url": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     },
     {
@@ -111,7 +241,7 @@
      "topic": "christmas-history",
      "title": "Mysuru celebrates Christmas with religious fervour",
      "url": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     },
     {
@@ -166,104 +296,6 @@
    ]
   },
   {
-   "topic": "world:National Payments Corporation of India",
-   "name": "National Payments Corporation of India",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
-     "source": "wikitop_in",
-     "topic": "world:National Payments Corporation of India",
-     "article": "National_Payments_Corporation_of_India",
-     "project": "en.wikipedia",
-     "rank": 8,
-     "views": 45100,
-     "ratio": 27.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:The Further Mis-Adventures of Cliff Booth",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by David Fincher",
-     "source": "wikitop",
-     "topic": "world:The Further Mis-Adventures of Cliff Booth",
-     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
-     "project": null,
-     "rank": 8,
-     "views": 207045,
-     "ratio": 11.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Werwulf",
-   "name": "Werwulf",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by Robert Eggers",
-     "source": "wikitop",
-     "topic": "world:Werwulf",
-     "article": "Werwulf",
-     "project": null,
-     "rank": 11,
-     "views": 179375,
-     "ratio": 15.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 2443,
-     "median30": 42,
-     "ratio": 58.9,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 31,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
-    }
-   ]
-  },
-  {
    "topic": "eclipse-feb-2027",
    "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
    "state": "watch",
@@ -275,7 +307,7 @@
      "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 42,
+     "days_left": 41,
      "peak_last_year": 5849,
      "kind": "astronomy",
      "angle": "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring",
@@ -296,7 +328,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 21,
+     "days_left": 20,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -317,7 +349,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 15,
+     "days_left": 14,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -338,7 +370,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 19,
+     "days_left": 18,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -359,7 +391,7 @@
      "name": "Lunar New Year (Year of the Fire Goat)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 42,
+     "days_left": 41,
      "peak_last_year": 148558,
      "kind": "festival",
      "angle": "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links",
@@ -380,7 +412,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 6,
+     "days_left": 5,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -401,7 +433,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 12,
+     "days_left": 11,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -422,7 +454,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 9,
+     "days_left": 8,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -443,7 +475,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 9,
+     "days_left": 8,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -464,7 +496,7 @@
      "name": "Ramadan begins",
      "date": "2027-02-08",
      "post_on": "2027-02-07",
-     "days_left": 44,
+     "days_left": 43,
      "peak_last_year": 151579,
      "kind": "festival",
      "angle": "the lunar calendar; India's oldest mosque (Cheraman Juma, Kodungallur: tradition says 629 AD, label tradition)",
@@ -485,7 +517,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 31,
+     "days_left": 30,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -506,7 +538,7 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 20,
+     "days_left": 19,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
@@ -527,7 +559,7 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 27,
+     "days_left": 26,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
@@ -548,7 +580,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 18,
+     "days_left": 17,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -569,7 +601,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 21,
+     "days_left": 20,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -811,8 +843,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
