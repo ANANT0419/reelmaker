@@ -1,9 +1,8 @@
 {
- "at": "2026-12-26T15:23:46Z",
+ "at": "2026-12-26T16:23:47Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
-  "niche:weather tomorrow",
   "world:King (2026 film)"
  ],
  "hot": [
@@ -88,12 +87,12 @@
     },
     {
      "source": "gtrends",
-     "geo": "US",
+     "geo": "IN",
      "topic": "christmas-history",
-     "query": "simple flying",
+     "query": "moon",
      "traffic": 500,
      "news": [
-      "&quot;Pillows And Blankets&quot;: American Airlines Passengers Spend Entire Christmas Day Stuck At LAX"
+      "Don&apos;t miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight"
      ],
      "level": "rising"
     },
@@ -101,22 +100,20 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "is the stock market open today",
-     "traffic": 1000,
+     "query": "sports today",
+     "traffic": 500,
      "news": [
-      "Are U.S. markets open on Christmas Eve and Christmas? (SPY)"
+      "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
      ],
      "level": "rising"
     },
     {
-     "source": "gtrends",
-     "geo": "US",
+     "source": "news",
+     "feed": "thehindu-national",
      "topic": "christmas-history",
-     "query": "marshall football",
-     "traffic": 200,
-     "news": [
-      "Scouting report: What you need to know about Saturday’s 68 Ventures Bowl"
-     ],
+     "title": "Santa Claus spreads Christmas cheer among children at Zoo",
+     "url": "https://www.thehindu.com/news/national/karnataka/santa-claus-spreads-christmas-cheer-among-children-at-zoo/article71859693.ece",
+     "hours": 0,
      "level": "rising"
     },
     {
@@ -194,25 +191,6 @@
      "views": 38100,
      "day": "2026-12-25",
      "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "niche:weather tomorrow",
-   "name": "weather tomorrow",
-   "state": "fire",
-   "why": "extreme signal",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:weather tomorrow",
-     "query": "weather tomorrow",
-     "traffic": 200000,
-     "news": [
-      "Vaishno Devi Yatra temporarily suspended due to inclement weather"
-     ],
-     "level": "extreme"
     }
    ]
   },
@@ -544,23 +522,6 @@
      "topic": "niche:Call to harmonise economic progress with India’s cultural and spiritual heritage",
      "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Temple to distribute two lakh laddus on New Year Day in Mysuru",
-   "name": "Temple to distribute two lakh laddus on New Year Day in Mysuru",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Temple to distribute two lakh laddus on New Year Day in Mysuru",
-     "title": "Temple to distribute two lakh laddus on New Year Day in Mysuru",
-     "url": "https://www.thehindu.com/news/national/karnataka/temple-to-distribute-two-lakh-laddus-on-new-year-day-in-mysuru/article71859244.ece",
      "hours": 0,
      "level": "rising"
     }
