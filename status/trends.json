@@ -1,12 +1,14 @@
 {
- "at": "2026-12-26T14:23:48Z",
+ "at": "2026-12-26T15:23:46Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
+  "niche:weather tomorrow",
   "world:King (2026 film)"
  ],
  "hot": [
   "world:Aakasamlo Oka Tara",
+  "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
   "world:Saturday night special",
@@ -17,16 +19,16 @@
    "topic": "christmas-history",
    "name": "Christmas",
    "state": "fire",
-   "why": "2 hot sources",
+   "why": "extreme signal",
    "signals": [
     {
      "source": "wiki",
      "topic": "christmas-history",
      "article": "Christmas",
-     "yesterday": 42242,
-     "median30": 8843,
-     "ratio": 4.8,
-     "level": "rising"
+     "yesterday": 107493,
+     "median30": 8850,
+     "ratio": 12.1,
+     "level": "extreme"
     },
     {
      "source": "wikitop",
@@ -86,12 +88,34 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "fulham vs brighton",
+     "query": "simple flying",
+     "traffic": 500,
+     "news": [
+      "&quot;Pillows And Blankets&quot;: American Airlines Passengers Spend Entire Christmas Day Stuck At LAX"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "is the stock market open today",
+     "traffic": 1000,
+     "news": [
+      "Are U.S. markets open on Christmas Eve and Christmas? (SPY)"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "marshall football",
      "traffic": 200,
      "news": [
-      "&apos;We cannot make any mistakes!&apos; - Fulham boss Alvaro Arbeloa puts Christmas on hold ahead of daunting Brighton test"
+      "Scouting report: What you need to know about Saturday’s 68 Ventures Bowl"
      ],
      "level": "rising"
     },
@@ -174,6 +198,25 @@
    ]
   },
   {
+   "topic": "niche:weather tomorrow",
+   "name": "weather tomorrow",
+   "state": "fire",
+   "why": "extreme signal",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:weather tomorrow",
+     "query": "weather tomorrow",
+     "traffic": 200000,
+     "news": [
+      "Vaishno Devi Yatra temporarily suspended due to inclement weather"
+     ],
+     "level": "extreme"
+    }
+   ]
+  },
+  {
    "topic": "world:King (2026 film)",
    "name": "King (2026 film)",
    "state": "fire",
@@ -187,7 +230,7 @@
      "project": null,
      "rank": 2,
      "views": 617898,
-     "ratio": 33.4,
+     "ratio": 37.9,
      "level": "hot",
      "world": true
     },
@@ -199,7 +242,7 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 422000,
-     "ratio": 33.4,
+     "ratio": 37.9,
      "level": "hot",
      "world": true
     }
@@ -220,6 +263,26 @@
      "rank": 9,
      "views": 56700,
      "ratio": 9.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Harry Potter (TV series)",
+   "name": "Harry Potter (TV series)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "HBO fantasy television series",
+     "source": "wikitop",
+     "topic": "world:Harry Potter (TV series)",
+     "article": "Harry_Potter_(TV_series)",
+     "project": null,
+     "rank": 5,
+     "views": 446017,
+     "ratio": 25.9,
      "level": "hot",
      "world": true
     }
@@ -470,34 +533,51 @@
    ]
   },
   {
-   "topic": "niche:CM offers prayers to Kondagattu temple presiding deity during Nijaroopa Darshan,",
-   "name": "CM offers prayers to Kondagattu temple presiding deity during Nijaroopa Darshan,",
+   "topic": "niche:Call to harmonise economic progress with India’s cultural and spiritual heritage",
+   "name": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:CM offers prayers to Kondagattu temple presiding deity during Nijaroopa Darshan,",
-     "title": "CM offers prayers to Kondagattu temple presiding deity during Nijaroopa Darshan, lays foundation for ₹200-crore four-lane road",
-     "url": "https://www.thehindu.com/news/national/telangana/cm-offers-prayers-to-kondagattu-temple-presiding-deity-during-nijaroopa-darshan-lays-foundation-for-200-crore-four-lane-road/article71858852.ece",
+     "topic": "niche:Call to harmonise economic progress with India’s cultural and spiritual heritage",
+     "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
      "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:KBNU holds free health camp at Mailaralingeshwara temple in Kalaburagi",
-   "name": "KBNU holds free health camp at Mailaralingeshwara temple in Kalaburagi",
+   "topic": "niche:Temple to distribute two lakh laddus on New Year Day in Mysuru",
+   "name": "Temple to distribute two lakh laddus on New Year Day in Mysuru",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:KBNU holds free health camp at Mailaralingeshwara temple in Kalaburagi",
-     "title": "KBNU holds free health camp at Mailaralingeshwara temple in Kalaburagi",
-     "url": "https://www.thehindu.com/news/national/karnataka/kbnu-holds-free-health-camp-at-mailaralingeshwara-temple-in-kalaburagi/article71858959.ece",
+     "topic": "niche:Temple to distribute two lakh laddus on New Year Day in Mysuru",
+     "title": "Temple to distribute two lakh laddus on New Year Day in Mysuru",
+     "url": "https://www.thehindu.com/news/national/karnataka/temple-to-distribute-two-lakh-laddus-on-new-year-day-in-mysuru/article71859244.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Two Sabarimala pilgrims rescued after falling into gorge in forest",
+   "name": "Two Sabarimala pilgrims rescued after falling into gorge in forest",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Two Sabarimala pilgrims rescued after falling into gorge in forest",
+     "title": "Two Sabarimala pilgrims rescued after falling into gorge in forest",
+     "url": "https://www.thehindu.com/news/national/kerala/two-sabarimala-pilgrims-rescued-after-falling-into-gorge-in-forest/article71859523.ece",
      "hours": 0,
      "level": "rising"
     }
