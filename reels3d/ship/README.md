@@ -18,7 +18,7 @@ Version 2 of "Why Is This Ship Falling Over?". Version 1 "reached the point" but
 | The front is wide on top and thin below | fact: flared bow. The green and orange bars are the hull's real widths at one slice, 112 m ahead of midships | study, hull form section |
 | Crest under the middle = balancing on the thin part; the wave moves on = shoved upright | fact, simplified (the wide flat stern does the same as the bow) | study, "Righting arm curves..." |
 | Tip, shove, further every time | fact: two waves per roll; a tank model went from a few degrees to over 30 in five rolls | study, model tests |
-| At full speed the waves come too fast | our sum: a wave every 8 to 12 s at 20 to 25 knots, against the 12.8 s beat | `research/scripts-mix/sums.py` |
+| At full speed the waves come too fast | our sum: a wave every 8 to 12 s at 20 to 25 knots, against the 12.8 s beat | `scripts/scripts-mix/sums.py` in the private repo |
 | You slowed down, the perfect rhythm | fact: the match happened at 5 to 10 knots | study |
 | Nearly forty degrees | fact, reported by the crew: "35 deg to 40 deg" | study, p. 1 |
 | Change your speed, or turn a little | advice | https://jtsb.mlit.go.jp/eng-mar_report/2024/2022tk0001e.pdf, pp. 28 to 30 |
