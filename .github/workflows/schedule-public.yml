@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: {ref: "${{ github.ref_name }}"}   # main normally; a branch run records on its own branch
+        with: {ref: main}
       - run: pip install -q pyyaml requests
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -31,5 +31,5 @@ jobs:
           git add -A episodes/uploads episodes/published.json
           git diff --cached --quiet && exit 0
           git commit -m "record public schedule changes"
-          for n in 1 2 3 4; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done
+          for n in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
           exit 1

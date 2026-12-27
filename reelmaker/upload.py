@@ -410,10 +410,7 @@ def yt_delete(ids: list[str]) -> None:
 
 
 def yt_unschedule(ids: list[str]) -> None:
-    """Hold a scheduled video: it stays private until the owner gives it a new date or publishes it by hand.
-    YouTube usually keeps the old public time when asked to drop it, so then the time is moved a year ahead."""
-    from datetime import datetime, timedelta, timezone
-    far = (datetime.now(timezone.utc) + timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:00Z")
+    """Remove a scheduled public time: the video stays private until the owner publishes it by hand."""
     tok = yt_token()
     hdr = {"Authorization": f"Bearer {tok}"}
     for i in ids:
@@ -435,18 +432,19 @@ def yt_unschedule(ids: list[str]) -> None:
                          json={"id": yt["id"], "status": {**keep, "privacyStatus": "private"}})
         if not u.ok:
             print(f"{i}: YouTube refused: {u.status_code} {u.text[:300]}"); continue
-        left = u.json().get("status", {}).get("publishAt")
+        # the update's own reply still shows the old time after YouTube has cleared it (seen Dec 27), so ask again
+        time.sleep(3)
+        again = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                             params={"part": "status", "id": yt["id"]}).json().get("items") or [u.json()]
+        left = again[0].get("status", {}).get("publishAt")
         if left:
-            u = requests.put("https://www.googleapis.com/youtube/v3/videos?part=status", headers=hdr, timeout=30,
-                             json={"id": yt["id"], "status": {**keep, "privacyStatus": "private", "publishAt": far}})
-            now_at = u.json().get("status", {}).get("publishAt") if u.ok else None
-            if not now_at or now_at == left:
-                print(f"{i}: YouTube kept the public time {left}; change it by hand in YouTube Studio"); continue
-            left = now_at
-        yt["publish_at"] = left   # None, or the far date; Instagram follows this time too (posting.slot_time)
+            print(f"{i}: YouTube kept the public time {left}; change it by hand in YouTube Studio"); continue
+        yt["publish_at"] = None
         log["youtube"] = yt
         log_path.write_text(json.dumps(log, indent=1))
-        print(f"{i}: held, " + (f"public time moved to {left}" if left else "schedule removed, stays private"))
+        print(f"{i}: schedule removed, stays private")
+        if "instagram" in posting.load(i)["platforms"]:   # with no date, Instagram would count it as already out
+            print(f"{i}: Instagram is still on for it; set platforms to youtube only in episodes/settings/{i}.json")
 
 
 def main() -> None:
