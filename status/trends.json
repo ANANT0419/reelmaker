@@ -1,12 +1,11 @@
 {
- "at": "2026-12-27T12:23:59Z",
+ "at": "2026-12-27T13:23:47Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -88,47 +87,6 @@
      "rank": 40,
      "views": 13700,
      "day": "2026-12-26",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 1865462,
-     "hours": 31,
-     "views_per_hour": 61157,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
-     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
-     "channel": "Sakshi TV Live",
-     "views": 397161,
-     "hours": 28,
-     "views_per_hour": 14109,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
-     "url": "https://youtube.com/shorts/PWTQYSl2snE",
-     "channel": "Sakshi TV Live",
-     "views": 303696,
-     "hours": 28,
-     "views_per_hour": 10747,
      "level": "hot"
     }
    ]
@@ -265,7 +223,7 @@
      "topic": "archaeology-news",
      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -327,10 +285,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "covid symptoms",
-     "traffic": 500,
+     "query": "page six",
+     "traffic": 100,
      "news": [
-      "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?"
+      "What did Kate say to Georgina? Moment royal pulls away on walkabout"
      ],
      "level": "rising"
     },
@@ -523,7 +481,26 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 2,
+     "hours": 3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:coventry vs chelsea",
+   "name": "coventry vs chelsea",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:coventry vs chelsea",
+     "query": "coventry vs chelsea",
+     "traffic": 2000,
+     "news": [
+      "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;"
+     ],
      "level": "rising"
     }
    ]
@@ -971,6 +948,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
