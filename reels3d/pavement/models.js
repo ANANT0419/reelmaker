@@ -34,7 +34,7 @@ float e=min(v,1.-v);float seam=1.-smoothstep(.022,.026+px,e);c=mix(c,vec3(.52,.5
   const g=new THREE.PlaneGeometry(600,12,60,1).rotateX(-PI/2).translate(0,0,-6);const b=new THREE.Mesh(g,m);b.receiveShadow=true;b.userData=u;return b}
 /* ---------- street: one 96 m block, repeated ---------- */
 export const BL=96;
-const glassM=new THREE.MeshStandardMaterial({color:'#33485a',roughness:.07,metalness:.55,envMapIntensity:1.5}),frameM=M('#eef0ee',{roughness:.6});
+const glassM=new THREE.MeshStandardMaterial({color:'#5a7488',roughness:.07,metalness:.5,envMapIntensity:1.9,emissive:'#5a4a30',emissiveIntensity:.45}),frameM=M('#eef0ee',{roughness:.6});
 const leafM=grime(M('#fff',{vertexColors:true,roughness:.9,side:THREE.DoubleSide}),.5,2.4);
 function tint(g,c){const k=new THREE.Color(c),n=g.attributes.position.count,a=new Float32Array(n*3);for(let i=0;i<n;i++){a[3*i]=k.r;a[3*i+1]=k.g;a[3*i+2]=k.b}g.setAttribute('color',new THREE.BufferAttribute(a,3));return g}
 function facades(seed,sgn){const r=rnd(seed),wall=[],gl=[],fr=[];const cols=['#e6d3b8','#c98f6d','#d9dcd6','#b96a50','#ecdfc7','#9fb0b4','#d8b07a','#c9c3b8'];let x=0,k=0;
@@ -51,10 +51,10 @@ function tree(seed){const r=rnd(seed),L=[];const tr=tint(cyl(.09,.15,3.2,9).tran
 export function street(){const G=new THREE.Group(),wallM=grime(M('#fff',{vertexColors:true,roughness:.9}),.16,.8,.35);const NC=5;const inst=(g,m,sh)=>{const q=new THREE.InstancedMesh(g,m,NC);for(let i=0;i<NC;i++)q.setMatrixAt(i,new THREE.Matrix4().makeTranslation((i-2.5)*BL,0,0));q.castShadow=sh;q.receiveShadow=true;q.frustumCulled=false;G.add(q);return q};
   const near=new THREE.Group(),far=new THREE.Group();
   for(const[sd,s,z]of[[3,1,-15.6],[11,-1,6.6]])for(const[g,t]of facades(sd,s)){g.translate(0,0,z);const q=inst(g,t==='w'?wallM:t==='g'?glassM:frameM,s>0);(s>0?far:near).add(q)}
-  G.add(near,far);G.userData={near,far};
+  G.add(near,far);const poles=new THREE.Group();G.add(poles);G.userData={near,far,poles};
   const gm=M('#fff',{map:tPav,roughness:.85});inst(box(BL,.3,6.6,BL/2,-.15,3.3),gm);inst(box(BL,.3,3.6,BL/2,-.15,-13.8),gm);const kerb=M('#d8d4ca',{roughness:.7});inst(mergeGeometries([box(BL,.02,.28,BL/2,.012,.16),box(BL,.02,.28,BL/2,.012,-12.16)]),kerb);
-  const T=[],K=[];for(let i=0;i<8;i++){const[l,t]=tree(20+i);l.translate(6+i*12,0,-14.1);t.translate(6+i*12,0,-14.1);T.push(l,t);const[l2,t2]=tree(40+i);l2.translate(i*12,0,3.6);t2.translate(i*12,0,3.6);if(i%2===0)K.push(l2,t2)}inst(mergeGeometries(T),leafM,true);near.add(inst(mergeGeometries(K),leafM,true));
-  const P=[],LG=[];for(let i=0;i<8;i++)for(const z of[1.1,-13.0]){const x=i*12+3;P.push(cyl(.045,.07,4.6,10).translate(x,2.3,z),cyl(.11,.13,.5,12).translate(x,.25,z),cyl(.2,.05,.16,14).translate(x,4.6,z));LG.push(new THREE.SphereGeometry(.17,14,10).translate(x,4.78,z))}inst(mergeGeometries(P.map(g=>g)),M('#26323a',{roughness:.45,metalness:.5}),true);inst(mergeGeometries(LG),M('#fff6e0',{emissive:'#ffe6b0',emissiveIntensity:.35}),false);
+  const T=[],K=[];for(let i=0;i<8;i++){const[l,t]=tree(20+i);l.translate(6+i*12,0,-14.1);t.translate(6+i*12,0,-14.1);T.push(l,t);const[l2,t2]=tree(40+i);l2.translate(i*12,0,3.6);t2.translate(i*12,0,3.6);if(i%2===0)K.push(l2,t2)}poles.add(inst(mergeGeometries(T),leafM,true));near.add(inst(mergeGeometries(K),leafM,true));
+  for(const z of[1.1,-13.0]){const P=[],LG=[];for(let i=0;i<8;i++){const x=i*12+3;P.push(cyl(.045,.07,4.6,10).translate(x,2.3,z),cyl(.11,.13,.5,12).translate(x,.25,z),cyl(.2,.05,.16,14).translate(x,4.6,z));LG.push(new THREE.SphereGeometry(.17,14,10).translate(x,4.78,z))}const a=inst(mergeGeometries(P),M('#26323a',{roughness:.45,metalness:.5}),true),b=inst(mergeGeometries(LG),M('#fff6e0',{emissive:'#ffe6b0',emissiveIntensity:.35}),false);if(z<0)poles.add(a,b)}
   return G}
 /* ---------- people baked into light still figures for the crowd ---------- */
 const _v=new THREE.Vector3();

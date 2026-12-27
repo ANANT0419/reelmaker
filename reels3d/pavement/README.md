@@ -4,9 +4,10 @@ Twelve moving belts side by side, each 5 km/h faster than the last, so you can w
 son falls on belt seven. Stop only his belt and the next one is still doing 40, with you on the wrong side of it. So no belt may
 ever stop alone. Round 7, idea 3 (https://claude.ai/artifact/Y4SLPiLMN3aDhJaPdf7DRV). Built Dec 27, 2026. Upload NOT approved yet.
 
-- `models.js`: the street, belts, baked crowd, scarf, glass, Paris 1900, the 2002 corridor. `pavement.js`: the 30 shots.
+- `models.js`: the street, belts, baked crowd, scarf, glass, Paris 1900, the 2002 corridor. `pavement.js`: the 31 shots.
   `sound.py`: the mix (`master: natural`). `script.json`: narration (Orpheus "dan"), with the pause after each sentence for `lib/pace.py`.
 - The belts' numbers, people and motor note all follow the same real speeds. The stop runs in real time: 1 m/s2 on belt twelve, 16.7 s.
+- Simplified: the "5, 4, 3" labels follow the spoken countdown, quicker than the real brake (the km/h and seconds counters are true to it).
 - `assets/`: Poly Haven, CC0: qwantani_afternoon_puresky, granite_tile, concrete_pavers.
 
 | Line | Label | Source |
