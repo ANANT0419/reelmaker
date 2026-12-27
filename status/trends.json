@@ -1,11 +1,12 @@
 {
- "at": "2026-12-27T05:23:46Z",
+ "at": "2026-12-27T06:04:07Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -87,6 +88,47 @@
      "rank": 40,
      "views": 13700,
      "day": "2026-12-26",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
+     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
+     "channel": "TJ talks",
+     "views": 1714993,
+     "hours": 24,
+     "views_per_hour": 70950,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
+     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
+     "channel": "Sakshi TV Live",
+     "views": 328210,
+     "hours": 22,
+     "views_per_hour": 15043,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
+     "url": "https://youtube.com/shorts/PWTQYSl2snE",
+     "channel": "Sakshi TV Live",
+     "views": 281803,
+     "hours": 22,
+     "views_per_hour": 12851,
      "level": "hot"
     }
    ]
@@ -223,7 +265,7 @@
      "topic": "archaeology-news",
      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-     "hours": 11,
+     "hours": 12,
      "level": "rising"
     }
    ]
@@ -279,17 +321,6 @@
      "yesterday": 22316,
      "median30": 8999,
      "ratio": 2.5,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "moon jupiter and mars",
-     "traffic": 1000,
-     "news": [
-      "Don&apos;t miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight"
-     ],
      "level": "rising"
     },
     {
@@ -498,7 +529,7 @@
      "topic": "niche:Cochin Carnival: curbs on traffic to Fort Kochi",
      "title": "Cochin Carnival: curbs on traffic to Fort Kochi",
      "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -515,7 +546,7 @@
      "topic": "niche:Food, craft, culture, enterprise take centre stage at Saras mela",
      "title": "Food, craft, culture, enterprise take centre stage at Saras mela",
      "url": "https://www.thehindu.com/news/national/kerala/food-craft-culture-enterprise-take-centre-stage-at-saras-mela/article71859436.ece",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -980,8 +1011,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
