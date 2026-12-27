@@ -9,7 +9,7 @@ const PI=Math.PI,sin=Math.sin,cos=Math.cos,abs=Math.abs,exp=Math.exp;
 export const CL=.115;
 export function cup(){const g=new THREE.Group();const t=tex(512,256,(c,w,h)=>{c.fillStyle='#fbf7ee';c.fillRect(0,0,w,h);c.fillStyle='#ffc233';c.fillRect(0,h*.30,w,h*.30);c.fillStyle='#e0301e';for(let i=0;i<8;i++){const x=(i+.5)*w/8,y=h*.45;c.beginPath();for(let k=0;k<10;k++){const a=k*PI/5-PI/2,r=k%2?9:22;c.lineTo(x+cos(a)*r,y+sin(a)*r)}c.fill()}});
  const o=new THREE.CylinderGeometry(.043,.031,CL,40,1,true).rotateX(PI/2).translate(0,0,CL/2);g.add(mesh(o,new THREE.MeshStandardMaterial({map:t,roughness:.6})));const inn=new THREE.MeshStandardMaterial({color:'#efe9dc',roughness:.8,side:THREE.BackSide,emissive:'#ffb52e',emissiveIntensity:0});g.add(mesh(new THREE.CylinderGeometry(.0415,.0295,CL,40,1,true).rotateX(PI/2).translate(0,0,CL/2),inn));const b=M('#f4eee2');g.add(mesh(new THREE.CircleGeometry(.031,32),new THREE.MeshStandardMaterial({color:'#f4eee2',side:THREE.DoubleSide,emissive:'#ffb52e',emissiveIntensity:0}),0,0,.004),mesh(new THREE.TorusGeometry(.043,.0026,10,48),b,0,0,CL),mesh(new THREE.SphereGeometry(.006,12,8),redM,0,0,.008),mesh(new THREE.SphereGeometry(.0045,12,8),redM,0,0,-.002));g.userData.inn=[inn,g.children[2].material];const gl=glow('#ffb52e');gl.scale.setScalar(.26);gl.position.z=CL*.6;gl.visible=false;g.add(gl);g.userData.glow=v=>{g.userData.inn.forEach(m=>m.emissiveIntensity=v*1.6);gl.visible=v>.01;gl.material.opacity=v*.55};g.visible=false;S.add(g);return g}
-export function kid(o){const p=person({lod:0,kid:true,grip:true,...o});p.scale.setScalar(.76);p.userData.head.scale.setScalar(1.40);p.visible=false;S.add(p);return p}
+export function kid(o){const p=person({lod:0,kid:true,grip:true,...o});p.scale.setScalar(.72);p.userData.head.scale.setScalar(1.62);p.visible=false;S.add(p);return p}
 export const boy=kid({shirt:'#2f8fd8',pants:'#37445c',hair:'#1c1310',skin:'#b9805c',rolled:true,bob:false});
 export const girl=kid({shirt:'#f2a61d',pants:'#5a3f78',hair:'#1a110e',skin:'#a86f4c',rolled:true,bob:true});
 {const c=M('#1a110e',{roughness:.6}),b=M('#e0301e',{roughness:.5});for(const s of[-1,1]){const g=new THREE.Group();g.position.set(s*.105,.05,-.05);g.add(mesh(new THREE.SphereGeometry(.018,14,10),b));for(let i=0;i<5;i++)g.add(mesh(new THREE.SphereGeometry(.026-.003*i,14,10).scale(1,1.25,1),c,s*.004*i,-.03-i*.034,-.004*i));girl.userData.head.add(g)}}
@@ -21,7 +21,7 @@ export function pose(p,c,mode,o={}){p.visible=true;c.visible=true;const u=p.user
  if(mode==='talk')e=u.head.localToWorld(MO.clone()).add(V(0,0,-CL-.004));else e=u.head.localToWorld(V(s*.098,.098,-.004)).add(V(0,0,-CL-.002));
  if(dn)e.lerp(p.localToWorld(V(s*.22,.98,.22)),dn);c.position.copy(e);c.rotation.set((o.cr||0)+dn*.9,0,0);c.updateMatrixWorld(true);
  const ax=V(0,0,1).applyQuaternion(c.quaternion),mid=e.clone().addScaledVector(ax,CL*.5);const i=mode==='talk'?1:(s>0?1:0);
- const wr=mode==='talk'?mid.clone().add(V(-.035,-.115,.035)):mid.clone().add(V(s*.02,-.118,.0));reach(p,i,wr,mode==='talk'?V(.7,-1,-.1):V(s*.9,-1,.25));p.updateMatrixWorld(true);return e}
+ const wr=mode==='talk'?mid.clone().add(V(-.030,-.085,.03)):mid.clone().add(V(s*.028,-.078,.0));reach(p,i,wr,mode==='talk'?V(.7,-1,-.1):V(s*.9,-1,.25));p.updateMatrixWorld(true);return e}
 /* ---------- the world from space. Radius 100 ---------- */
 export const E=new THREE.Scene();E.background=new THREE.Color('#02040a');
 export const ll=(la,lo,r=100)=>{const a=la*PI/180,b=lo*PI/180;return V(cos(a)*sin(b)*r,sin(a)*r,cos(a)*cos(b)*r)};
