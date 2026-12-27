@@ -1,7 +1,7 @@
 # The Button (helicopter rescue cable), 91 s
 
 You run the winch on a rescue helicopter. Under your hand is a button that cuts the cable, even with a man on it.
-Built Dec 27 2026. **Not approved for upload**: the owner watches it first.
+Built Dec 27 2026. The owner watched it and approved this upload the same day (episode 0100).
 
 ## Build
 Voice: `lib/voice_orpheus.py` (voice "dan"; takes a–i, k, o, p seed 1, j seed 3, l m q r seed 2, n seed 6 pitched down 10%),
