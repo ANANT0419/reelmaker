@@ -2,7 +2,7 @@
 # room away. 3D reel: scenes, voice and sound are in reels3d/room/, rendered by reelmaker/render3d.py.
 id: "0099"
 slug: divers-lifeboat
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/room
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
