@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T20:23:44Z",
+ "at": "2026-12-27T21:23:48Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
@@ -11,8 +11,7 @@
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
-  "world:Werwulf",
-  "world:patriots playoff chances"
+  "world:Werwulf"
  ],
  "topics": [
   {
@@ -213,26 +212,6 @@
    ]
   },
   {
-   "topic": "world:patriots playoff chances",
-   "name": "patriots playoff chances",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "world:patriots playoff chances",
-     "query": "patriots playoff chances",
-     "traffic": 100000,
-     "news": [
-      "Week 16 Saturday doubleheader: What We Learned from Bengals-Colts, Commanders-Vikings"
-     ],
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
    "topic": "archaeology-news",
    "name": "Archaeology and heritage news",
    "state": "watch",
@@ -244,7 +223,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -502,7 +481,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 4,
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -519,7 +498,7 @@
      "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
      "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa D",
      "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -553,25 +532,25 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 10,
+     "hours": 11,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:irandu vaanam box office collection",
-   "name": "irandu vaanam box office collection",
+   "topic": "niche:indian idol winner legends return",
+   "name": "indian idol winner legends return",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
      "geo": "IN",
-     "topic": "niche:irandu vaanam box office collection",
-     "query": "irandu vaanam box office collection",
-     "traffic": 100,
+     "topic": "niche:indian idol winner legends return",
+     "query": "indian idol winner legends return",
+     "traffic": 2000,
      "news": [
-      "Irandu Vaanam Movie Review: A gentle tale of defiant love"
+      "Indian Idol Legends Return: Top 6 duos to battle it out for the winner&apos;s title in the grand finale"
      ],
      "level": "rising"
     }
