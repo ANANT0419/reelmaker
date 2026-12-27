@@ -1,1 +1,7 @@
-{}
+{
+ "0105": {
+  "at": 1798388124.170589,
+  "count": 1,
+  "error": "every attempt failed: our cover: byte upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | no cover: byte upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | re-encoded, our cover: byte upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":"
+ }
+}
