@@ -1,12 +1,12 @@
 {
- "at": "2026-12-27T18:23:49Z",
+ "at": "2026-12-27T19:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
+  "niche:palace vs arsenal",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -56,7 +56,7 @@
      "project": null,
      "rank": 3,
      "views": 539928,
-     "ratio": 31.2,
+     "ratio": 37.3,
      "level": "hot",
      "world": true
     },
@@ -68,7 +68,7 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 370300,
-     "ratio": 31.2,
+     "ratio": 37.3,
      "level": "hot",
      "world": true
     }
@@ -93,42 +93,20 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
+   "topic": "niche:palace vs arsenal",
+   "name": "palace vs arsenal",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 1978746,
-     "hours": 37,
-     "views_per_hour": 54212,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
-     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
-     "channel": "Sakshi TV Live",
-     "views": 440968,
-     "hours": 34,
-     "views_per_hour": 12914,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "క్యూలో ఉండలేక మధ్య నుండే #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
-     "url": "https://youtube.com/shorts/89FsPTsENKA",
-     "channel": "Sakshi TV Live",
-     "views": 262117,
-     "hours": 34,
-     "views_per_hour": 7733,
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:palace vs arsenal",
+     "query": "palace vs arsenal",
+     "traffic": 20000,
+     "news": [
+      "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea"
+     ],
      "level": "hot"
     }
    ]
@@ -147,7 +125,7 @@
      "project": "en.wikipedia",
      "rank": 6,
      "views": 99700,
-     "ratio": 14.6,
+     "ratio": 9.2,
      "level": "hot",
      "world": true
     }
@@ -167,7 +145,7 @@
      "project": null,
      "rank": 4,
      "views": 534810,
-     "ratio": 29.8,
+     "ratio": 25.4,
      "level": "hot",
      "world": true
     }
@@ -265,7 +243,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -331,17 +309,6 @@
      "traffic": 200,
      "news": [
       "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "gulmarg weather",
-     "traffic": 200,
-     "news": [
-      "Snowfall sparks winter tourism boost; Gulmarg sold out for Christmas &amp; New Year"
      ],
      "level": "rising"
     },
@@ -534,7 +501,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -585,36 +552,44 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 8,
+     "hours": 9,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:palace vs arsenal",
-   "name": "palace vs arsenal",
+   "topic": "niche:irandu vaanam box office collection",
+   "name": "irandu vaanam box office collection",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
      "geo": "IN",
-     "topic": "niche:palace vs arsenal",
-     "query": "palace vs arsenal",
-     "traffic": 5000,
+     "topic": "niche:irandu vaanam box office collection",
+     "query": "irandu vaanam box office collection",
+     "traffic": 100,
      "news": [
-      "Crystal Palace v Arsenal: Premier League – live"
+      "Irandu Vaanam Movie Review: A gentle tale of defiant love"
      ],
      "level": "rising"
-    },
+    }
+   ]
+  },
+  {
+   "topic": "niche:max dowman",
+   "name": "max dowman",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
     {
      "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:palace vs arsenal",
-     "query": "palace vs arsenal",
-     "traffic": 5000,
+     "geo": "IN",
+     "topic": "niche:max dowman",
+     "query": "max dowman",
+     "traffic": 200,
      "news": [
-      "Crystal Palace v Arsenal: Premier League – live"
+      "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea"
      ],
      "level": "rising"
     }
