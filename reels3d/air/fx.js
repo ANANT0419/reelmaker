@@ -9,7 +9,7 @@ export function flames(L){const g=new THREE.InstancedBufferGeometry(),b=new THRE
  const u={t:{value:0},o:{value:1},k:{value:1}};const m=new THREE.ShaderMaterial({uniforms:u,transparent:true,depthWrite:false,side:THREE.DoubleSide,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneMinusSrcAlphaFactor,
  vertexShader:`attribute vec4 ip;attribute vec2 iq;uniform float o;varying vec2 u;varying float s,asp;void main(){u=vec2(uv.x*2.-1.,uv.y);s=iq.y;float h=iq.x*mix(.42,1.,o);asp=h/ip.w;vec4 w=modelMatrix*vec4(ip.xyz,1.);vec3 d=cameraPosition-w.xyz;d.y=0.;d=normalize(d);vec3 r=vec3(d.z,0.,-d.x);w.xyz+=r*position.x*ip.w+vec3(0.,1.,0.)*position.y*h;gl_Position=projectionMatrix*viewMatrix*w;vec4 q=projectionMatrix*viewMatrix*(w+vec4(normalize(cameraPosition-w.xyz)*.32,0.));gl_Position.z=q.z/q.w*gl_Position.w;}`, // sorted a little nearer, so a flame never shows a hard cut where it meets a carton
  fragmentShader:`uniform float t,o,k;varying vec2 u;varying float s,asp;${NOISE}
-void main(){float sp=mix(.9,2.5,o),v=u.y,y=v*asp;float wx=(gn(vec3(u.x*1.1+s,y*1.3-t*sp*.8,t*.35+s))-.5)*1.15*v+(gn(vec3(u.x*2.6,y*3.-t*sp*1.5,s*2.+t*.6))-.5)*.42*v;float x=u.x+wx;
+void main(){float sp=2.5,v=u.y,y=v*asp;float wx=(gn(vec3(u.x*1.1+s,y*1.3-t*sp*.8,t*.35+s))-.5)*1.15*v+(gn(vec3(u.x*2.6,y*3.-t*sp*1.5,s*2.+t*.6))-.5)*.42*v;float x=u.x+wx;
 float f=gn(vec3(x*1.7+s,y*2.1-t*sp*1.25,s+t*.3))*.55+gn(vec3(x*4.2,y*4.4-t*sp*2.1,s*3.+t*.7))*.30+gn(vec3(x*9.,y*9.-t*sp*3.2,s))*.15;
 float body=(1.-smoothstep(.15,1.,abs(x)*(1.+.55*v)))*(1.-pow(v,1.15))*1.25;float a=body+(f-.5)*1.75-.20-.30*v;a*=smoothstep(0.,.10,v+.06*f)*(1.-smoothstep(.72,1.,abs(u.x)))*(1.-smoothstep(.45,.97,v));
 float q=clamp(a,0.,1.);if(q<.004)discard;q*=mix(.62,1.,o);
