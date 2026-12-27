@@ -6,8 +6,13 @@ from faster_whisper import WhisperModel
 S=json.load(open(sys.argv[3]))["sentences"]
 m=WhisperModel("small.en",device="cpu",compute_type="int8",cpu_threads=2)
 a,r=sf.read(sys.argv[1],dtype='float32');g=gcd(r,16000);a=resample_poly(a,16000//g,r//g).astype('float32')
-seg,_=m.transcribe(a,word_timestamps=True,beam_size=5,initial_prompt=" ".join(S))
-w=[x for s in seg for x in s.words];print(" ".join(x.word.strip() for x in w))
+# optional 4th argument: seconds to cut at (in pauses), for a track where Whisper skips a stretch
+cuts=[0]+[float(x) for x in sys.argv[4].split(",")]+[len(a)/16000] if len(sys.argv)>4 else [0,len(a)/16000];w=[]
+for c0,c1 in zip(cuts,cuts[1:]):
+    seg,_=m.transcribe(a[int(c0*16000):int(c1*16000)],word_timestamps=True,beam_size=5,initial_prompt=" ".join(S))
+    for s in seg:
+        for x in s.words:x.start+=c0;x.end+=c0;w.append(x)
+print(" ".join(x.word.strip() for x in w))
 wav=a
 n=lambda t:re.sub(r"[^a-z0-9]","",t.lower())
 # match on letters, so "11,000-ton" style spellings only cost the words they touch
