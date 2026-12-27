@@ -1,12 +1,11 @@
 {
- "at": "2026-12-27T00:23:46Z",
+ "at": "2026-12-27T01:23:48Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -88,12 +87,12 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "weather chandigarh",
+     "query": "amy poehler",
      "traffic": 200,
      "news": [
-      "Ludhiana braces for stormy weekend as IMD issues orange alert for rain, hail | Hindustan Times"
+      "‘Parks and Rec’ costars Amy Poehler and Aubrey Plaza reunite at Knicks game on Christmas Day"
      ],
      "level": "rising"
     },
@@ -101,21 +100,10 @@
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "nfl tonight",
-     "traffic": 2000,
+     "query": "jason kelce",
+     "traffic": 1000,
      "news": [
-      "NFL Christmas slate: Two must-know storylines for each holiday game"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "best movies to stream right now",
-     "traffic": 2000,
-     "news": [
-      "10 new and classic movies and TV shows to stream this holiday weekend"
+      "Why Jason Kelce is joining an unusual three-man NFL broadcast team Saturday"
      ],
      "level": "rising"
     },
@@ -125,7 +113,7 @@
      "topic": "christmas-history",
      "title": "Santa Claus spreads Christmas cheer among children at Zoo",
      "url": "https://www.thehindu.com/news/national/karnataka/santa-claus-spreads-christmas-cheer-among-children-at-zoo/article71859693.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     },
     {
@@ -239,36 +227,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 1637079,
-     "hours": 18,
-     "views_per_hour": 88494,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
-     "url": "https://youtube.com/shorts/PWTQYSl2snE",
-     "channel": "Sakshi TV Live",
-     "views": 270321,
-     "hours": 16,
-     "views_per_hour": 16630,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -335,7 +293,7 @@
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Umbrella organisation for operating retail payments and settlement systems in India",
+     "description": "Indian public sector company",
      "source": "wikitop_in",
      "topic": "world:National Payments Corporation of India",
      "article": "National_Payments_Corporation_of_India",
@@ -400,7 +358,7 @@
      "topic": "archaeology-news",
      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -581,26 +539,7 @@
      "topic": "niche:Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
      "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-     "hours": 1,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:कुंभ",
-   "name": "कुंभ",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:कुंभ",
-     "query": "कुंभ",
-     "traffic": 500,
-     "news": [
-      "Kumbh Tarot Rashifal 27 December 2026: छोटी-सी बहस बिगाड़ सकती है काम, आज इन मामलों में रहें सतर्क!"
-     ],
+     "hours": 2,
      "level": "rising"
     }
    ]
