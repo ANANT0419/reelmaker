@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import {V,clamp,ease,lerp,rnd,tex} from './kit.js';
 const Q=new URLSearchParams(location.search);export const K=+(Q.get('k')||1),W=1080*K,H=1920*K;
 export const tl=await(await fetch('timeline.json')).json();
-export const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.NeutralToneMapping;R.toneMappingExposure=1.02;R.localClippingEnabled=true;
+export const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,logarithmicDepthBuffer:!!window.LOGDEPTH});R.setPixelRatio(1);R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.NeutralToneMapping;R.toneMappingExposure=1.02;R.localClippingEnabled=true;
 const out=document.createElement('canvas');out.width=W;out.height=H;export const X=out.getContext('2d');document.body.append(out);await document.fonts.load('800 40px M');
 export const cam=new THREE.PerspectiveCamera(40,W/H,.05,1500);
 export function look(p,q,f,roll=0){cam.position.copy(p);cam.up.set(Math.sin(roll),Math.cos(roll),0);cam.fov=f;cam.lookAt(q);cam.updateProjectionMatrix();cam.updateMatrixWorld(true)}
