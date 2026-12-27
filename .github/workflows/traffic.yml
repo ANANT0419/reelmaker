@@ -1,27 +1,30 @@
-# Daily: where Shorts views come from (reelmaker/traffic.py -> status/traffic.json). No Claude usage.
+# Daily: where Shorts views come from (reelmaker/traffic.py -> status/traffic.json in the PRIVATE repo). No Claude usage.
 # Read it to judge the custom covers (docs/18-thumbnails.md): only non-feed sources can move.
 name: traffic
 on:
   schedule: [{cron: "47 3 * * *"}]   # 09:17 IST
   workflow_dispatch:
-permissions: { contents: write }
+permissions: { contents: read }
 jobs:
   traffic:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}
+        with: {ref: "${{ github.ref }}"}
+      - uses: actions/checkout@v4   # our numbers live in a private repo (docs/25-private-repo.md)
+        with: {repository: ANANT0419/reelmaker-private, token: "${{ secrets.PRIVATE_REPO_TOKEN }}", path: private}
       - run: pip install -q requests pyyaml
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python -m reelmaker.traffic
-      - name: save
+      - name: save (private repo only)
         run: |
+          cd private
           git config user.name "reelmaker-bot"; git config user.email "reelmaker-bot@users.noreply.github.com"
-          git add status/traffic.json; git diff --cached --quiet && exit 0
-          git commit -qm "traffic: $(date -u +%Y-%m-%d) [skip ci]"
-          for n in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          git add status; git diff --cached --quiet && exit 0
+          git commit -qm "traffic: $(date -u +%Y-%m-%d)"
+          for n in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1
