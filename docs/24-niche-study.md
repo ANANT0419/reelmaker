@@ -270,4 +270,4 @@ With 10 reels this shows a direction, not proof.
 | S13 | [Wikipedia: YouTube Creator Awards](https://en.wikipedia.org/wiki/YouTube_Creator_Awards) | **Medium-high** |
 | S14 | [Tubefilter: 2025 Shorts recap](https://www.tubefilter.com/2025/12/02/youtube-shorts-year-end-recap-mrbeast-squid-game-kpop-demon-hunters/amp/) | **Medium-high**; no view numbers given |
 | S15 | YouTube channel and search pages, read Dec 22, 2026 | **High** for the numbers on that day; one snapshot. Social Blade was blocked, so not used |
-| S16 | Our own `status/stats.json` and `docs/23-next-directions.md` | **High** for our numbers; small sample |
+| S16 | Our own `private/status/stats.json` and `docs/23-next-directions.md` | **High** for our numbers; small sample |

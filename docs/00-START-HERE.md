@@ -61,7 +61,7 @@ This is the entry point for any new chat, including chats in the reelmaker Claud
 | schedule-public | Makes scheduled videos public at their slot |
 | covers-set | Sets YouTube thumbnails |
 | instagram, instagram-check, instagram-token | Instagram posting, checks, and monthly token refresh |
-| stats, traffic, ytcheck | Analytics into `status/stats*.json` and `traffic.json` |
+| stats, traffic, ytcheck | Analytics into `private/status/stats*.json` and `traffic.json` |
 | watchdog, audit | Health checks; ntfy alerts |
 | trends | Hourly trend scan → `status/trends.json` |
 | competitors | Competitor tracker (`config/competitors.yaml` → `status/competitors.md`); **schedule paused** until a niche is picked |
@@ -75,7 +75,7 @@ This is the entry point for any new chat, including chats in the reelmaker Claud
 **Dashboard:** `studio/index.html` (`docs/08-studio.md`), hosted copy in the public repo `reelmaker-studio`. It writes only `config/pipeline.json`, `episodes/settings/`, `topics/requests.yaml`.
 
 ## 4. Where things stand (Dec 25)
-- **Posting:** episodes up to about 0091 exist (92 episode files). Christmas specials 0064-0067 were scheduled for Dec 24-25. Batch 9 (0072-0079), New Year (0068-0071), map reels and the trend picks were built from Dec 20-22. Check `episodes/published.json` and `status/stats.json` for what actually went out.
+- **Posting:** episodes up to about 0091 exist (92 episode files). Christmas specials 0064-0067 were scheduled for Dec 24-25. Batch 9 (0072-0079), New Year (0068-0071), map reels and the trend picks were built from Dec 20-22. Check `episodes/published.json` and `private/status/stats.json` for what actually went out.
 - **Paused by the owner (Dec 22):**
   - **No new research:** finish and upload only what was already planned.
   - **No daily trend picks** until the niche is chosen.

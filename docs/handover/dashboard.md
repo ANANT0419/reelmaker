@@ -26,7 +26,7 @@ collapsible sections, each with a one-line summary and a coloured dot (open stat
 - **Controls** (writes `config/pipeline.json`): YouTube public times, keep-scheduled min/max, pause, **Build reels on
   Mac/GitHub** (`builder`). Instagram times/delay are shown read-only. Also **Request reels** (writes `topics/requests.yaml`).
 - **Production**: batches by ledger stage (docs/14 ledger), live Mac progress, ready / held / scheduled counts, render branches.
-- **Library**: everything posted with YouTube links; views, % viewed, shares, subs (sortable) from `status/stats.json`; **Refresh stats** dispatches `stats.yml`.
+- **Library**: everything posted with YouTube links; views, % viewed, shares, subs (sortable) from `private/status/stats.json`; **Refresh stats** dispatches `stats.yml`.
 - **Reports**: newest lines from every `status/reports/<chat>.md`.
 The Instagram card turns red when the newest `instagram.yml` run failed (< 6 h) or a slot passed 2 h ago with a ready reel and no post.
 

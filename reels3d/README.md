@@ -5,7 +5,7 @@ pipeline builds one with `reelmaker/render3d.py` when an episode YAML says `form
 (example: `episodes/0093-you-are-the-sea.yaml`). It needs `voice.flac`, `timeline.json` and `sound.py` in that folder.
 The owner watches every film before its episode becomes `ready`.
 
-- `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `words.py` (checks the words, writes `timeline.json`), `render.cjs`.
+- `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `pace.py` (re-spaces a joined track, with its own pause after each sentence, from `gap` and `gaps` in script.json), `words.py` (checks the words, writes `timeline.json`), `render.cjs`.
 - `sea/`: "You Are The Sea".  `ship/`: "Why Is This Ship Falling Over?". `building/`: the first test.
 
 ## Make one

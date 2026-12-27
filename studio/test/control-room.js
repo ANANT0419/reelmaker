@@ -46,6 +46,10 @@ async function scenario(browser, name, {clock, mutate, delay = 0, status, token 
     if (status) return route.fulfill({status, body: JSON.stringify({message: "Bad credentials"}), contentType: "application/json"});
     let m0;
     const json = (o, s = 200) => route.fulfill({status: s, body: JSON.stringify(o), contentType: "application/json"});
+    if (u.pathname === `/repos/${REPO}-private/contents/status/stats.json`) {   // our numbers live in the private repo
+      const t = st.files["private/status/stats.json"];
+      return t ? json({sha: sha(t), content: Buffer.from(t).toString("base64")}) : json({message: "Not Found"}, 404);
+    }
     if (p === "") return json({full_name: REPO});
     if (p === "/actions/runs") return json({workflow_runs: (u.searchParams.get("page") || "1") === "1" ? st.runs : []});
     if (p === "/actions/workflows/render-check.yml/runs") return json({workflow_runs: st.runs.filter(r => (r.path || "").endsWith("render-check.yml"))});
@@ -185,7 +189,7 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
       const id = k.slice(17, 21), y = JSON.parse(st.files[k]).youtube;
       return {episode: id, video: y.id, url: y.url, viewCount: String(1200 * (i + 1) + 37), likeCount: String(40 + i),
               analytics: {views: 1000 * (i + 1), averageViewPercentage: 55 + (i * 7) % 40, shares: 3 * i, subscribersGained: i % 5, subscribersLost: i % 2}}; });
-    st.files["status/stats.json"] = JSON.stringify({at: "2026-12-09T02:23:00Z", has: {video_stats: true, analytics: true}, analytics_error: null, videos: vids}); }});
+    st.files["private/status/stats.json"] = JSON.stringify({at: "2026-12-09T02:23:00Z", has: {video_stats: true, analytics: true}, analytics_error: null, videos: vids}); }});
   await ready(s.page);
   check(/views/.test(await s.page.textContent("#lib")) && !(await s.page.locator("#libsort").isHidden()), "library shows stats and sort");
   await s.page.click('#libsort button[data-v="views"]');
@@ -261,7 +265,7 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
     up("0024", {youtube: {id: "bbbbbbbbbbb", url: "https://youtube.com/shorts/bbbbbbbbbbb", at: 1796872098, publish_at: "2026-12-10T05:15:00Z"}});
     up("0038", {youtube: {id: "ccccccccccc", url: "https://youtube.com/shorts/ccccccccccc", at: 1796872098, publish_at: "2026-12-10T02:30:00Z"}});
     up("0026", {youtube: {id: "ddddddddddd", url: "https://youtube.com/shorts/ddddddddddd", at: 1796872155, publish_at: "2026-12-11T02:30:00Z"}});
-    st.files["status/stats.json"] = JSON.stringify({at: "2026-12-11T04:00:00Z", has: {video_stats: true, analytics: false}, videos: [
+    st.files["private/status/stats.json"] = JSON.stringify({at: "2026-12-11T04:00:00Z", has: {video_stats: true, analytics: false}, videos: [
       {episode: "0024", published: "2026-12-10T05:15:00Z", viewCount: 700}, {episode: "0038", published: "2026-12-10T02:30:00Z", viewCount: 1300}, {episode: "0026", published: "2026-12-11T02:30:00Z", viewCount: 200}]}); }});
   await ready(s.page);
   const ig = await s.page.textContent("#igcard");

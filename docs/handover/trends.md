@@ -37,7 +37,7 @@ GitHub drafts the shortlist daily (no Claude) -> owner picks 2-4 numbers -> tren
 the slot, briefs the Research & scripts chat. **English for a US/English audience first**; Hindi channels only feed
 topics. Competitor videos are topic inspiration only: own research, script, title and visuals, nothing copied.
 
-## Past trend calls (views from status/stats.json, Dec 25 02:24Z; channel median ~140)
+## Past trend calls (views from private/status/stats.json, Dec 25 02:24Z; channel median ~140)
 | Batch | Reels | Views | Verdict |
 |---|---|---|---|
 | Ramayana in stone (film peg) | 0038-0041 | 521, 718, 1,236, 2,485 | best: film peg + Indian anchor worked |
