@@ -1,0 +1,34 @@
+# Episode 0103: "A pavement at 60 km/h", a what-if about twelve moving belts side by side. 3D reel:
+# scenes, voice and sound are in reels3d/pavement/, rendered by reelmaker/render3d.py.
+id: "0103"
+slug: a-pavement-at-60
+status: ready
+format: 3d
+reel3d: reels3d/pavement
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "A Pavement at 60 km/h. Then Your Son Falls."
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Physics", "#WhatIf", "#Shorts"]
+cover: {text: "This pavement does *60 km/h*", kicker: "WHAT IF?", file: reels3d/pavement/cover.jpg, color: subject}
+description: |
+  Twelve moving belts, side by side, each 5 km/h faster than the last. You walk across, one small step at a time, until you are standing still at 60 km/h. Then your son falls on belt seven. Which belt do you stop?
+
+  Nobody has built this street. It's a what-if, based on our own sums. But Paris did open a moving pavement with two speeds in 1900, about 4 and 8 km/h, and tried a faster one in the metro in 2002, where people fell.
+
+  The idea of belts side by side is an old one: H. G. Wells wrote about moving streets in the 1890s, and Robert Heinlein in "The Roads Must Roll" (1940). The rule at the end, that all twelve slow down together, is our own reasoning. The 17 seconds come from braking gently enough for standing people, about 1 m/s².
+
+  This is a 3D animation. Paris in 1900 and 2002 are illustrations, not real pictures.
+
+  Would you step on?
+
+claims:
+  - {id: c1, status: estimate, text: "Twelve belts, each 5 km/h faster, reach 60 km/h; nobody has built this street. A what-if, our own sum, said in the film.", sources: []}
+  - {id: c2, status: estimate, text: "With one foot on each of two belts, the feet are 1.39 m apart after one second (5 km/h). Our own sum.", sources: []}
+  - {id: c3, status: fact, text: "Paris, 1900: a moving pavement with two belts, about 4 and 8 km/h (4.2 and 8.5).", sources: ["https://en.wikipedia.org/wiki/Rue_de_l%27Avenir"]}
+  - {id: c4, status: fact, text: "It carried up to 70,000 people in one afternoon, on Easter Sunday 1900.", sources: ["https://unframed.lacma.org/node/3266"]}
+  - {id: c5, status: fact, text: "Paris, 2002: a faster moving walkway at Montparnasse station, up to 11 or 12 km/h; people fell, it was slowed to 9 and later given up.", sources: ["https://www.pariszigzag.fr/insolite/secrets-metro/trottoir-roulant-montparnasse/", "https://en.wikipedia.org/wiki/Moving_walkway"]}
+  - {id: c6, status: estimate, text: "Standing people cope with braking up to about 1 m/s2, so stopping from 60 km/h takes about 17 seconds. The limit is from a study; the time is our own sum.", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC8343014"]}
+checks: []   # frames, sound and every spoken word checked Dec 27; sources in reels3d/pavement/README.md
+
+photos: {}
+shots: []

@@ -13,7 +13,7 @@ export function tex(w,h,draw,rx=1,ry=1){const c=document.createElement('canvas')
 export function box(w,h,d,x=0,y=0,z=0){const g=new THREE.BoxGeometry(w,h,d);const p=g.attributes.position,n=g.attributes.normal,u=g.attributes.uv;
   for(let i=0;i<p.count;i++){const X=p.getX(i)+x,Y=p.getY(i)+y,Z=p.getZ(i)+z;if(Math.abs(n.getX(i))>.5)u.setXY(i,Z,Y);else if(Math.abs(n.getY(i))>.5)u.setXY(i,X,Z);else u.setXY(i,X,Y)}
   g.translate(x,y,z);return g}
-export function merged(list,mat,sh=true){const m=new THREE.Mesh(mergeGeometries(list),mat);m.castShadow=sh;m.receiveShadow=true;return m}
+export function merged(list,mat,sh=true){if(list.some(g=>!g.index)&&list.some(g=>g.index))list=list.map(g=>g.index?g.toNonIndexed():g);const m=new THREE.Mesh(mergeGeometries(list),mat);m.castShadow=sh;m.receiveShadow=true;return m}
 export function mesh(g,mat,x=0,y=0,z=0,sh=true){const m=new THREE.Mesh(g,mat);m.position.set(x,y,z);m.castShadow=sh;m.receiveShadow=true;return m}
 export const rbox=(w,h,d,r=.05)=>new RoundedBoxGeometry(w,h,d,3,r);
 export const cyl=(r1,r2,h,n=20)=>new THREE.CylinderGeometry(r1,r2,h,n);
