@@ -1,0 +1,34 @@
+# Episode 0101: "A slide from the 100th floor", could you slide down a skyscraper and live? 3D reel:
+# scenes, voice and sound are in reels3d/slide/, rendered by reelmaker/render3d.py.
+id: "0101"
+slug: slide-from-the-100th-floor
+status: ready
+format: 3d
+reel3d: reels3d/slide
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Could You Slide Down 100 Floors and Live?"
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Physics", "#WhatIf", "#Shorts"]
+cover: {text: "Slide down *100 floors*?", kicker: "COULD YOU LIVE?", file: reels3d/slide/cover.jpg, color: subject}
+description: |
+  You're on the 100th floor, the alarm goes off, and there's a slide. Could you really ride it down and live? The height turns out not to be the problem.
+
+  This is a what-if. The speeds, the ninety seconds, the heat and the reversed last four turns are our own sums and our own idea, and nobody has tested them. We assumed how slippery clothes are on steel; with other values the spiral gives about 19 to 30 km/h.
+
+  The real part: in 1904, Chicago schools had spiral slide fire escapes, and in one test 300 children came down from the fourth floor in under four minutes. Emptying Taipei 101 by the stairs took about two hours in a test.
+
+  Sources: Elevator World on Taipei 101, Chicagology quoting 1904 newspapers, and a 2011 study of how long the feeling of spinning lasts. This is a 3D animation: the tower, the slide, the school and the ears are illustrations.
+
+  What childhood thing should we build at full size next?
+
+claims:
+  - {id: c1, status: fact, text: "Emptying Taipei 101 by the stairs took about two hours in a test.", sources: ["https://elevatorworld.com/article/exploring-the-concept-of-using-lifts-to-assist-the-evacuation-of-very-tall-buildings/"]}
+  - {id: c2, status: estimate, text: "One rider on a 300 m high spiral slide takes about 90 seconds (72 to 115 s) at about 25 km/h (19 to 30), and the height makes no difference. Our own sums, friction assumed 0.2 to 0.4.", sources: ["https://www.cnn.com/style/article/worlds-tallest-longest-tunnel-slide/index.html"]}
+  - {id: c3, status: estimate, text: "A straight slide reaches about 100 km/h at the ground (89 to 134 sitting or leaning back); the rubbing makes about 2.3 kW, like an electric kettle. Our own sums (reels3d/slide/sums.py).", sources: []}
+  - {id: c4, status: fact, text: "After turning stops, the liquid in the inner ear keeps moving and the feeling of spinning fades over about 16 seconds (simplified).", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC3060364/"]}
+  - {id: c5, status: estimate, text: "Turning the other way for the last four turns cuts the leftover spin by about 55 to 99%. Our own idea and sums, not tested on anyone.", sources: []}
+  - {id: c6, status: fact, text: "Chicago, 1904: spiral slide escapes on schools; 300 children came down from the fourth floor in under four minutes in a test.", sources: ["https://chicagology.com/skyscrapers/skyscrapers206/"]}
+checks: []   # frames, sound and every spoken word checked Dec 27; sources in reels3d/slide/README.md
+
+photos: {}
+shots: []
