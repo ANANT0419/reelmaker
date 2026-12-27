@@ -2,7 +2,7 @@
 # scenes, voice and sound are in reels3d/string/, rendered by reelmaker/render3d.py.
 id: "0102"
 slug: string-phone-to-another-city
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/string
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
