@@ -30,7 +30,7 @@ def click(f=1500,d=.12):t=tim(d);return np.sin(2*np.pi*f*t)*np.exp(-t*60)*.6+noi
 def flare(d=1.6):                                # fire taking a breath in, then roaring
     t=tim(d);return S.lowpass(noise(len(t),50,1500),700)*(np.clip(t/.16,0,1)**2*np.exp(-np.clip(t-.16,0,9)*2.0))*2.6
 fx=np.zeros(N);bed=np.zeros(N)
-FI=w(0,'fire')-.06;VT=w(6,'air')-.10;VS=w(6,'let')-.02;STR=w(18)-.05;TH=w(23,'kill')-.06;SL=w(25,'box')+.10;EE=w(33)-.05;HO=w(34,'holds');Q0=w(20)-.17;Q1=w(21)-.05
+FI=w(0,'fire')-.06;VT=w(6,'air')-.10;VS=w(6)+.03;STR=w(18)-.05;TH=w(23,'kill')-.06;SL=w(25,'box')+.10;EE=w(33)-.05;HO=w(34,'holds');Q0=w(20)-.17;Q1=w(21)-.05
 # the fire: a low roar, a hiss and crackles; g = how loud, over time
 roar=S.lowpass(noise(N,35,420),300);roar/=np.abs(roar).max();roar*=.72+.2*np.sin(2*np.pi*.9*tt)+.12*np.sin(2*np.pi*2.3*tt+1)
 hiss=noise(N,1400,6000)*(.6+.4*np.sin(2*np.pi*1.7*tt+2))

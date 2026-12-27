@@ -1,0 +1,31 @@
+# Episode 0098: "Let the air out", a cargo jet on fire two hours from land. 3D reel:
+# scenes, voice and sound are in reels3d/air/, rendered by reelmaker/render3d.py.
+id: "0098"
+slug: let-the-air-out
+status: draft   # waits for Mishu to watch it and say yes
+format: 3d
+reel3d: reels3d/air
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Your Cargo Is On Fire. So You Let The Air Out."
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Aviation", "#Physics", "#Shorts"]
+cover: {text: "Let the *air out*", kicker: "CARGO JET ON FIRE", file: reels3d/air/cover.jpg, color: subject}
+description: |
+  On many cargo jets there is nothing in the main hold to put a fire out. The crew has one move: masks on, and let the air out of the plane. The flames go down. But the runway is at the bottom, where the air is.
+
+  U.S. fire tests found that a fire held down this way comes back even stronger when the plane descends. In September 2010 UPS Flight 6 burned near Dubai and both pilots died. It was carrying lithium batteries, and thin air does not stop those. Afterwards UPS and the FAA tested containers that shut the fire in: one held a 650 °C fire for more than four hours.
+
+  This is a 3D animation. The flight that gets home is a what-if, and the people, planes and switch label are illustrations. Not every cargo jet carries these containers, and we are not saying they stop every battery fire.
+
+  What should we take apart next?
+
+claims:
+  - {id: c1, status: fact, text: "The main hold of many freighters needs no fire-killing system; crews use oxygen masks and take the pressure out of the hold.", sources: ["https://www.faa.gov/sites/faa.gov/files/2022-11/UPS6_Accident_Report.pdf"]}
+  - {id: c2, status: estimate, text: "At a 25,000 ft cabin there is about half the air of a normal cabin (37% against 74% of sea-level pressure). Our own sum.", sources: ["https://www.faa.gov/sites/faa.gov/files/2022-11/UPS6_Accident_Report.pdf"]}
+  - {id: c3, status: fact, text: "In FAA tests the fire resumed at an even greater intensity once oxygen returned, for example as the aircraft descends.", sources: ["https://www.ntsb.gov/safety/safety-recs/recletters/A-12-068-070.pdf"]}
+  - {id: c4, status: fact, text: "UPS Flight 6, September 3 2010, near Dubai: both pilots died. The cargo included lithium batteries, whose runaway does not depend on oxygen.", sources: ["https://www.faa.gov/sites/faa.gov/files/2022-11/UPS6_Findings.pdf"]}
+  - {id: c5, status: fact, text: "In UPS and FAA tests a fire-resistant container held a 1,200 F (650 C) fire for more than four hours.", sources: ["https://www.aviationpros.com/gse/baggage-cargo/cargo-handling-equipment-accessories/uld-containers/article/11127544/ups-begins-using-fire-resistant-cargo-containers", "https://www2023.icao.int/safety/DangerousGoods/DGP%2024%20Working%20Papers/UPSPresentation.pdf"]}
+checks: []
+
+photos: {}
+shots: []

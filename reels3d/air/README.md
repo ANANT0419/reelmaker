@@ -14,7 +14,7 @@ A cargo jet is on fire two hours from land. Thin air holds the fire down, but th
 | Thin air can't stop batteries | fact | GCAA findings: runaway in lithium cells does not depend on oxygen |
 | 650 degrees, four hours, the box stayed shut | fact | UPS and FAA container tests seen by the NTSB: a 1,200 F (650 C) peak fire held for more than four hours (AIN, July 2013; UPS presentation to ICAO) |
 
-Links: [NTSB letter](https://www.ntsb.gov/safety/safety-recs/recletters/A-12-068-070.pdf), [GCAA report](https://www.faa.gov/sites/faa.gov/files/2022-11/UPS6_Accident_Report.pdf), [findings](https://www.faa.gov/sites/faa.gov/files/2022-11/UPS6_Findings.pdf).
+Links: [NTSB letter](https://www.ntsb.gov/safety/safety-recs/recletters/A-12-068-070.pdf), [GCAA report](https://www.faa.gov/sites/faa.gov/files/2022-11/UPS6_Accident_Report.pdf), [findings](https://www.faa.gov/sites/faa.gov/files/2022-11/UPS6_Findings.pdf), [container tests](https://www.aviationpros.com/gse/baggage-cargo/cargo-handling-equipment-accessories/uld-containers/article/11127544/ups-begins-using-fire-resistant-cargo-containers), [UPS presentation](https://www2023.icao.int/safety/DangerousGoods/DGP%2024%20Working%20Papers/UPSPresentation.pdf).
 
 ## What must not be claimed
 - That letting the air out would have saved the 2010 crew. The reel says the opposite: batteries don't need the air.

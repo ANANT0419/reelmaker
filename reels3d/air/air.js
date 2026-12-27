@@ -72,8 +72,8 @@ const sw=(t,o)=>{panel(t,o);const g=clamp(o.guard||0);if(o.press!=null){const q=
 const GD=cue(4,'one')-.05;
 add(T(4),(t,k,u)=>{reset();sw(t,{guard:ease((t-GD)/.22)});look(V(59.86+.015*u,1.37,.74-.04*u).add(sway(t,.0012)),V(60.006,1.205,.02),34);return{scene:HS,post(){HA.visible=false}}});
 add(T(5)-.03,(t,k,u)=>{reset();face(t,u,9800,{look:.02,nod:.03+.05*exp(-k*5)*cos(k*16),lb:.3,la:.95,worry:1},31,{z:.20,d:.92});return{scene:S}});
-const VT=cue(6,'air')-.10,VS=cue(6,'let')-.02;
-add(T(6),(t,k,u)=>{reset();sw(t,{guard:1,press:ease((t-VS)/.16),on:t>VS+.1?1:0,lamp:t>VS+.1?1.2:undefined});look(V(59.88,1.32,.56-.05*u).add(hit(t-VS-.1,.006)),V(60.006,1.205,.02),33);return{scene:HS,post(){HA.visible=false}}});
+const VT=cue(6,'air')-.10,PR=T(6)-.24,VS=T(6)+.08;
+add(PR,(t,k,u)=>{reset();sw(t,{guard:1,press:ease((t-VS)/.16),on:t>VS+.1?1:0,lamp:t>VS+.1?1.2:undefined});look(V(59.88,1.32,.56-.05*u).add(hit(t-VS-.1,.006)),V(60.006,1.205,.02),33);return{scene:HS,post(){HA.visible=false}}});
 add(VT,(t,k,u)=>{reset();me(t,{pos:bob(t,.1)});flap.rotation.y=1.0*ease(k/.18);TR.visible=true;vent(t,VT+.05);look(V(-33+2*u,2.8,14.5).add(hit(k-.05,.30)).add(load(t,.03)),V(-19,-1.4,2.2),46);out(t,9800,{at:V(-15,0,0),size:20,ki:2.3});return{scene:S}});
 /* ================= 4. fire has to breathe ================= */
 const A8=T(8)+.05,A8e=end(8)+.55;const whenOut=r=>lerp(A8,A8e,(1-r)/.5);const airOut=t=>1-.5*clamp((t-A8)/(A8e-A8));
@@ -123,7 +123,7 @@ const HR=[T(27),T(28),T(29)];
 add(T(26),(t,k,u)=>{reset();hall(t,{fire:0,shut:1,seam:1.25,lamp:.35,hemi:.25,wisp:.3});crewT([]);look(V(lerp(3.7,3.3,ease(u)),1.25,1.15).add(sway(t,.002)).add(load(t,.0025)),V(1.0,1.05,.30),46);return{scene:TS,post(){pill('650°C',540,300,pop(k,.12,.12),{s:132,bg:'#ff5a1f'})}}});
 const wide=(t,z,h,o={})=>{hall(t,{fire:0,shut:1,clock:h,lamp:.5,hemi:.3,...o});look(V(z,1.62,o.dz??.2),V(-1,1.95,0),44)};
 [[27,1,8.4,1.15,.42],[28,2,7.5,1.0,.36],[29,4,6.6,.8,.30]].forEach(([i,h,z,s,l])=>add(HR[i-27],(t,k,u)=>{reset();crewT(i===27?[[E1,3.9,-1.45,-PI/2],[E2w,4.0,1.35,-PI/2]]:i===28?[[E1,3.4,-1.5,-PI/2,{nod:.1}],[E2w,3.2,1.5,-PI/2-.2]]:[[E2w,3.0,1.5,-PI/2-.15],[E3,3.1,-1.5,-PI/2+.1]]);wide(t,z-.12*u,h,{seam:s,lamp:l,wisp:.25});return{scene:TS}}));
-add(T(30),(t,k,u)=>{reset();hall(t,{fire:0,shut:1,seam:lerp(.55,.10,ease(k/1.8)),lamp:.75,hemi:.35,clock:4,wisp:.12});crewT([[E2w,2.55,-.95,-PI/2+.55,{nod:.05}]]);look(V(lerp(7.3,6.5,ease(u)),1.5,.7).add(sway(t,.002)),V(-1,1.78,-.05),45);return{scene:TS}});
+add(T(30),(t,k,u)=>{reset();hall(t,{fire:0,shut:1,seam:lerp(.55,.10,ease(k/1.8)),lamp:.75,hemi:.35,clock:4,wisp:.12});crewT([]);look(V(lerp(7.3,6.5,ease(u)),1.5,.7).add(sway(t,.002)),V(-1,1.78,-.05),45);return{scene:TS}});
 /* ================= 12. down again ================= */
 const E0=T(31),EA=T(32),EE=T(33),EB=T(34);const airB=t=>.5+.5*clamp((t-EA)/(EE-EA+.25)),whenIn=r=>lerp(EA-.2,EE+.1,(r-.5)/.5);
 add(E0,(t,k,u)=>{reset();const q=ease((k-.1)/1.1),pi=lerp(-.02,-.19,q);inCk(t,{pitch:pi,pull:lerp(.3,-.6,q),nod:.03,fo:{nod:.05},la:.5,lb:.35});back(t,{y:1.14,f:60});ckW(t,7300,{land:9000});return{scene:S,post(){gauge(.5,pop(k,.05,.2))}}});
