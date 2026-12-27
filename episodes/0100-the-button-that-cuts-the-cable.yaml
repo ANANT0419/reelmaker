@@ -1,0 +1,31 @@
+# Episode 0100: "The Button", a winch operator who can cut the cable with a man on it. 3D reel:
+# scenes, voice and sound are in reels3d/cable/, rendered by reelmaker/render3d.py.
+id: "0100"
+slug: the-button-that-cuts-the-cable
+status: ready
+format: 3d
+reel3d: reels3d/cable
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "This Button Cuts the Cable. There's a Man on It."
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Helicopter", "#Rescue", "#Shorts"]
+cover: {text: "This button *cuts* the cable", kicker: "HELICOPTER RESCUE", file: reels3d/cable/cover.jpg, color: subject}
+description: |
+  You run the winch on a helicopter, and there is a man on the end of the cable. Under your hand is a button that cuts it. When would you ever press it?
+
+  This is a true case. In April 2014, off Astoria, Oregon, a helicopter was lowering a ship's pilot onto a cargo ship at night, in the rain. The bow dropped, the helicopter drifted, and the cable pulled him off the deck. The winch operator cut it. He fell a few feet, fractured his shoulder blade, guided the ship in, and credited the operator.
+
+  Sources: the US accident report (NTSB WPR14LA160), and news reports on the inquiry into the 2008 Coast Guard crash off Hawaii. "More than a ton" is our own sum from US helicopter rules. This is a 3D animation: the button panel, the cutter, the ship and the helicopters are illustrations, and the cable is drawn thicker than it is.
+
+  What should we take apart next?
+
+claims:
+  - {id: c1, status: fact, text: "The rescue cable is steel, 3/16 inch (4.8 mm) thick, thinner than a pencil.", sources: ["https://www.airmedandrescue.com/latest/long-read/industry-voice-breeze-eastern-four-strand-cable"]}
+  - {id: c2, status: estimate, text: "It can hold more than a ton: a 600 lb rating times the 3.5 load factor and 1.5 safety factor is about 3,150 lb. Our own sum.", sources: ["https://www.law.cornell.edu/cfr/text/14/29.865"]}
+  - {id: c3, status: fact, text: "Hawaii, 2008: a loop of cable caught on a rescue boat, the boat dropped in the waves, the cable pulled the helicopter over and snapped, and all four crew died.", sources: ["https://archives.starbulletin.com/content/20091212_coast_guard_crash_was_preventable.html", "https://honoluluadvertiser.com/article/2009/Dec/11/br/hawaii91211023.html"]}
+  - {id: c4, status: fact, text: "A small explosive cutter severs the cable, and crews agree beforehand on cutting it with someone on the hook.", sources: ["https://www.airmedandrescue.com/latest/long-read/cut-cord-hoisting-cable-cutting-during-helicopter-rescues"]}
+  - {id: c5, status: fact, text: "Oregon, 2014: the operator cut the cable with a ship pilot on it; he fell a few feet, fractured his shoulder blade, piloted the ship in and credited the operator.", sources: ["https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/89025/pdf"]}
+checks: []   # frames, sound and every spoken word checked Dec 27; sources in reels3d/cable/README.md
+
+photos: {}
+shots: []

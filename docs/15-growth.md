@@ -255,7 +255,7 @@ Added to `research/leads-temples.md` under "Growth leads (Dec 10)". Leads only: 
 7. **Instagram caption builder:** keep at most 5 hashtags (posting code; a pipeline chat, not render).
 
 ## 8. Data tools and access
-- The lead chat built `reelmaker/stats.py` and `stats.yml` (`status/stats.json`; % viewed, shares, subscribers per reel). This chat will run them once the owner has re-authorised the token with the `youtube` and `yt-analytics.readonly` scopes (`docs/07-pipeline.md`, YouTube steps 1 and 4), and fold the numbers in here.
+- The lead chat built `reelmaker/stats.py` and `stats.yml` (`private/status/stats.json`; % viewed, shares, subscribers per reel). This chat will run them once the owner has re-authorised the token with the `youtube` and `yt-analytics.readonly` scopes (`docs/07-pipeline.md`, YouTube steps 1 and 4), and fold the numbers in here.
 - `research/growth/tools/` holds small scripts that read public Shorts pages (views, likes, age, title) for any channel or search. YouTube blocks yt-dlp from cloud IPs, so durations and full channel histories need a run from the Mac. One more permission was blocked: YouTube's internal "load more" API, so channel lists stop at the first page (~24–48 Shorts).
 - Re-run weekly and compare our reels' 48-h views with the batch median.
 
@@ -290,7 +290,7 @@ What stays the same on both: the reel itself (the same master), the research, an
 
 ## 11. Strong vs weak reels: rules for batch 8 (Dec 12)
 
-**measured**, from `status/stats.json` at 02:24 UTC Dec 12. Live views; Analytics (retention and traffic source) covers the reels public up to Dec 10.
+**measured**, from `private/status/stats.json` at 02:24 UTC Dec 12. Live views; Analytics (retention and traffic source) covers the reels public up to Dec 10.
 - "Rate" = views per hour since the reel went public, which compares reels of different ages.
 - "Feed" = Shorts-feed views (traffic source SHORTS).
 - "Viewed" = average percentage viewed.
@@ -327,7 +327,7 @@ What separates them:
 5. **Topic test before scripting:** could the hook land as a single sentence to someone who knows nothing about India? If it needs the Ramayana explained first, it is a second-half beat, not a reel.
 6. **Length (owner): 35–50 s; 40–60 s for story reels.** Keep the regular slots.
 7. **Test in batch 8 (owner yes):** make half the titles questions built on the same fact ("Why Was This Temple Built Upside Down?") and half plain statements. Alternate them in posting order, so neither kind gets the better slots.
-   **How it is measured:** `stats.py` keeps a history of every run (`status/stats-history.jsonl`). `python -m reelmaker.titletest` takes each batch 8 reel's views at 24 h after going public (interpolated between runs), groups them as question (title ends in "?") or statement, and compares the medians. The growth chat reports once every batch 8 reel is 24 h old. With ~6 reels a side this is a direction, not proof: a gap under 1.5× counts as no difference.
+   **How it is measured:** `stats.py` keeps a history of every run (`private/status/stats-history.jsonl`). `python -m reelmaker.titletest` takes each batch 8 reel's views at 24 h after going public (interpolated between runs), groups them as question (title ends in "?") or statement, and compares the medians. The growth chat reports once every batch 8 reel is 24 h old. With ~6 reels a side this is a direction, not proof: a gap under 1.5× counts as no difference.
 
 ---
 

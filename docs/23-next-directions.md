@@ -3,7 +3,7 @@
 One pass for the owner (via lead). Builds on docs/15 (growth), 16 (trends), 20 (breakout); doesn't repeat them.
 **NEEDS OWNER: pick 2-3 genres from §5.**
 
-## 3. Our own data (status/stats.json, Dec 18 08:25Z; analytics lag ~2 days)
+## 3. Our own data (private/status/stats.json, Dec 18 08:25Z; analytics lag ~2 days)
 
 Channel: 42,890 views, 136 subs, 62 videos. Viewers: India 12.9k ≈ US 11.2k, then GB, PH, CA. Daily views peaked on the first
 posting day (Dec 9: 10.9k) and fell to ~1-2k/day by Dec 13-15. More posts have not added up; each reel gets one test push.

@@ -1,6 +1,6 @@
 """Question vs statement titles (docs/15-growth.md §11 rule 7, owner yes Dec 12).
 
-Views at 24 h after going public, interpolated from status/stats-history.jsonl (one line per stats run),
+Views at 24 h after going public, interpolated from private/status/stats-history.jsonl (one line per stats run),
 grouped by title form: question (title ends in "?") or statement. Compares the medians.
 
   python -m reelmaker.titletest            episodes 0062 and up (batch 8 on)
@@ -10,9 +10,8 @@ import json
 import statistics
 import sys
 from datetime import datetime, timedelta
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+from reelmaker import private
 AT = timedelta(hours=24)
 
 
@@ -33,8 +32,8 @@ def views_at(hist, ep, t):
 
 
 def main(lo="0062", hi="9999"):
-    stats = json.loads((ROOT / "status" / "stats.json").read_text())
-    hp = ROOT / "status" / "stats-history.jsonl"
+    stats = json.loads((private.STATUS / "stats.json").read_text())
+    hp = private.STATUS / "stats-history.jsonl"
     hist = [json.loads(l) for l in hp.read_text().splitlines() if l.strip()] if hp.exists() else []
     groups = {"question": [], "statement": []}
     for v in stats["videos"]:

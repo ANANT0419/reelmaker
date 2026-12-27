@@ -243,4 +243,4 @@ One experiment alongside: **question vs statement titles** (B2), alternating on 
 18. vidIQ Research, title formulas study (Jul 2026): https://vidiq.com/research/youtube-title-formulas-study/
 19. Metricool, YouTube Trends 2026 (799,718 videos): https://metricool.com/youtube-trends/
 20. Mishra, "The Science of the First Three Seconds" (OSF preprint 2025, abstract only): https://sciety.org/articles/activity/10.31235/osf.io/rj2mz_v1
-21. Our data: public YouTube Shorts pages and yt-dlp metadata, fetched Dec 11 2026: `research/breakout/case-channels-2026-12-11.csv`, `research/breakout/search-scan-2026-12-11.jsonl`; our reels' views: public pages Dec 11 07:28Z and `status/stats.json`.
+21. Our data: public YouTube Shorts pages and yt-dlp metadata, fetched Dec 11 2026: `research/breakout/case-channels-2026-12-11.csv`, `research/breakout/search-scan-2026-12-11.jsonl`; our reels' views: public pages Dec 11 07:28Z and `private/status/stats.json`.

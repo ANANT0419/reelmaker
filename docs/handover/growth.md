@@ -60,8 +60,8 @@ Main doc: `docs/15-growth.md` (Strategy at the top, §0–§11, sources at the e
 |---|---|
 | `docs/15-growth.md` | The growth study and every rule/decision since |
 | `research/growth/` | Niche CSVs (Dec 10) and the public-page scripts in `tools/` (yt.py, chan.py, search.py, discover.py, chanstats.py, analyse.py) |
-| `reelmaker/stats.py`, `.github/workflows/stats.yml` | Stats 4× a day (07:53, 11:45, 18:15, 21:15 IST). Writes `status/stats.json` (live views and likes per reel; Analytics % viewed, countries and traffic sources; channel totals and views per day) and appends `status/stats-history.jsonl` |
-| `reelmaker/doubledown.py` | Breakout detection after each stats run → `status/doubledown.json` plus a phone alert; tick step 0b in `docs/14-continuous.md` makes up to 3 follow-ups |
+| `reelmaker/stats.py`, `.github/workflows/stats.yml` | Stats 4× a day (07:53, 11:45, 18:15, 21:15 IST). Writes `private/status/stats.json` (live views and likes per reel; Analytics % viewed, countries and traffic sources; channel totals and views per day) and appends `private/status/stats-history.jsonl` |
+| `reelmaker/doubledown.py` | Breakout detection after each stats run → `private/status/doubledown.json` plus a phone alert; tick step 0b in `docs/14-continuous.md` makes up to 3 follow-ups |
 | `reelmaker/titletest.py` | Question vs statement titles, views at 24 h from the history |
 | `reelmaker/ytcheck.py`, `.github/workflows/ytcheck.yml` | Read-only Data API diagnosis for given episode ids |
 | `reelmaker/instagram.py` (slot logic), `reelmaker/watchdog.py` (missed-slot check) | Instagram on its own slots (12:00, 18:30, 21:30 IST), 24 h after YouTube, best YouTube views/h first; specials exempt |
@@ -88,5 +88,5 @@ Main doc: `docs/15-growth.md` (Strategy at the top, §0–§11, sources at the e
 
 ## How a fresh chat continues
 1. Read `docs/15-growth.md` (Strategy and §11), the top of `status/reports/growth.md`, and this file.
-2. Run the stats workflow (Actions → stats → Run, or `gh api -X POST repos/anant0419/reelmaker/actions/workflows/stats.yml/dispatches -f ref=main`), pull `main`, and read `status/stats.json` (`channel`, `channel_days`, per-video `analytics` and `sources`).
+2. Run the stats workflow (Actions → stats → Run, or `gh api -X POST repos/anant0419/reelmaker/actions/workflows/stats.yml/dispatches -f ref=main`), pull `main`, and read `private/status/stats.json` (`channel`, `channel_days`, per-video `analytics` and `sources`).
 3. Work the decline first (half-done 4): compare views/h at 24 h by publish date, using `python -m reelmaker.titletest 0002 9999` as a 24 h table. Then write the batch 7 verdict and report both to the lead.

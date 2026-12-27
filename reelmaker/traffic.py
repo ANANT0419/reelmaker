@@ -1,5 +1,5 @@
 """Where our Shorts views come from: views by traffic source x content type, for the last 28 days and per day.
-Writes status/traffic.json (daily, .github/workflows/traffic.yml). Thumbnails chat, docs/18-thumbnails.md §1.
+Writes private/status/traffic.json (daily, .github/workflows/traffic.yml). Thumbnails chat, docs/18-thumbnails.md §1.
 
 Why: Studio's 0% impressions CTR is expected for Shorts, because Shorts-feed views (insightTrafficSourceType SHORTS)
 have no thumbnail. Custom covers (from Dec 11) can only move YT_SEARCH, YT_CHANNEL, SUBSCRIBER, BROWSE (Home
@@ -9,14 +9,13 @@ Not in the API (Studio only): impressions, impressions CTR, Shown in feed, Viewe
 import json
 import sys
 from datetime import date, datetime, timedelta, timezone
-from pathlib import Path
 
 import requests
 
+from reelmaker import private
 from reelmaker.upload import env, yt_token
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "status" / "traffic.json"
+OUT = private.STATUS / "traffic.json"
 
 
 def q(tok: str, **p) -> list[dict]:
@@ -29,6 +28,7 @@ def q(tok: str, **p) -> list[dict]:
 
 
 def main() -> int:
+    private.need()
     env("YT_REFRESH_TOKEN")
     tok = yt_token()
     end = date.today()
@@ -53,9 +53,9 @@ def main() -> int:
     OUT.write_text(json.dumps(out, indent=1) + "\n")
     shorts = [r for r in out.get("by_source", []) if str(r.get("creatorContentType", "")).lower() == "shorts"]
     tot = sum(r["views"] for r in shorts) or 1
-    print(f"Shorts views {start}..{end}: {tot}")
+    private.say(f"Shorts views {start}..{end}: {tot}")
     for r in shorts:
-        print(f"  {r['insightTrafficSourceType']:<16} {r['views']:>7}  {100 * r['views'] / tot:5.1f}%")
+        private.say(f"  {r['insightTrafficSourceType']:<16} {r['views']:>7}  {100 * r['views'] / tot:5.1f}%")
     return 0
 
 

@@ -5,7 +5,7 @@ Owner, Dec 10 (docs/15-growth.md §10): YouTube and Instagram are handled separa
 - YouTube goes first and tests: a reel becomes ready for Instagram "instagram_delay_hours" (default 24)
   after its YouTube public time. Reels with no YouTube upload are ready at once.
 - At each Instagram slot, of the ready reels, the one with the most YouTube views per hour
-  (status/stats.json) is posted; with no stats, the oldest. Trend specials skip the delay.
+  (private/status/stats.json) is posted; with no stats, the oldest. Trend specials skip the delay.
 
 Run every 15 min by .github/workflows/instagram.yml. Each run posts at most ONE reel, only while an
 Instagram slot is open (from the slot until 2 h later, and nothing posted since the slot). It
@@ -27,7 +27,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from reelmaker import posting
+from reelmaker import posting, private
 
 ROOT = Path(__file__).resolve().parent.parent
 TOKEN_STATUS = ROOT / "status" / "ig_token.json"
@@ -138,9 +138,9 @@ def due(now: datetime | None = None) -> list[tuple[str, datetime]]:
 
 
 def views_per_hour(eid: str) -> float:
-    """YouTube views per hour since it went public, from status/stats.json (0 if unknown)."""
+    """YouTube views per hour since it went public, from private/status/stats.json (0 if unknown)."""
     try:
-        st = json.loads((ROOT / "status" / "stats.json").read_text())
+        st = json.loads((private.STATUS / "stats.json").read_text())
         at = datetime.fromisoformat(st["at"].replace("Z", "+00:00"))
         for v in st.get("videos", []):
             if v.get("episode") == eid and v.get("published") and v.get("viewCount") is not None:
