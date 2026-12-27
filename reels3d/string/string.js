@@ -2,12 +2,13 @@
 import * as THREE from 'three';
 import {V,clamp,ease,lerp,rnd,M,box,mesh,merged,cyl,seg} from '/lib/kit.js';
 import {K,W,H,X,R,cam,look as look0,mix,cue,end,pill,proj,hot,run,tl} from '/lib/stage.js';
-import {S,place,warm,Line,redM,wireM,glow,city,roof,country,wire,wx,PH as WH,PS,TT} from './world.js';
+import {S,place,fill,warm,Line,redM,wireM,glow,city,roof,country,wire,wx,PH as WH,PS,TT} from './world.js';
 import {CL,cup,boy,girl,pose,E,ll,DEL,MUM,slerp,path,pins,spark,earth,WEB,C,SAG,arcY,cs,cg,Q,qk,qr,YA,ST,GL,HR,LT,BX,cutA,cutB,ql,qs,O,DESK,ROOM,man,phone,ok,ow,train,rails,U,HUT,ug,us,PH,handset,scr,pl,ps} from './models.js';
 const PI=Math.PI,sin=Math.sin,cos=Math.cos,exp=Math.exp,abs=Math.abs;
 hot('cups','string','city','delhi','mumbai','straight','underground','curves','26','deep','poles','20,000','steel','15','faster','hello','squeeze','5','kilometres','four','minutes','waits','nothing','pole','took','rest','tried','1880s','electricity','wire','london','3','miles','farthest','perfect','fade','catch','gone','glass','hair','light','fades','80','hut','strong','again','hear','hundredth','real','every','you','video','say');
 const T=i=>tl[i].s-.05,shots=[],add=(t,draw)=>shots.push({t,draw}),pop=(t,a,d=.16)=>clamp((t-a)/d),out3=x=>1-(1-clamp(x))**3,in2=x=>clamp(x)**2;
-let NEAR=.05;const look=(p,q,f,r=0)=>{cam.near=NEAR;cam.far=9000;look0(p,q,f,r)};
+let NEAR=.05;const look=(p,q,f,r=0)=>{cam.near=NEAR;cam.far=9000;look0(p,q,f,r);fill.position.copy(p)}; // the fill light sits at this frame's camera, not the last one's
+
 const sway=(t,a=1)=>V(sin(t*.9)*.6+sin(t*2.3+1)*.25,sin(t*1.1+2)*.6+sin(t*2.7)*.25,sin(t*.8+4)*.5).multiplyScalar(a);
 const kick=(k,a=.2,f=26,d=5)=>k>0?V(sin(k*f*.8)*a*.6,-cos(k*f)*a,0).multiplyScalar(exp(-k*d)*Math.min(1,k/.02)):V(0,0,0);
 const label=(txt,v,dy,p,o={})=>{if(p<=0)return;const[x,y]=proj(v);X.globalAlpha=clamp(p*2);X.strokeStyle=o.bg||'#17212b';X.lineWidth=6*K;X.beginPath();X.moveTo(x*K,y*K);X.lineTo(x*K,(y+dy)*K);X.stroke();X.globalAlpha=1;pill(txt,x,y+dy,p,{s:50,...o})};
@@ -30,7 +31,7 @@ const say=(e,k,v=9)=>{red.glow(k*v,.10,k>0?4.5:0,.9)};
 /* ================= 1. the question ================= */
 function opening(t,k){clear();delhi(t);const e=pose(boy,c1,'ear',{t,nod:.02,tilt:-.05,turn:.10});red.set(far(e));const p=mix(V(1.02,1.17,.42),V(1.30,1.24,.66),ease(k/2.6));look(p.add(sway(t,.008)),mix(V(.02,.99,-.17),V(.02,.98,-.27),ease(k/2.6)),42);return{scene:S}}
 add(0,(t,k)=>opening(t,k));
-add(T(1),(t,k,u)=>{clear();delhi(t,'day',{at:V(0,0,0),size:10});const e=pose(boy,c1,'ear',{t});red.set(far(e));const z=.55-in2(u)*420-u*2;look(V(e.x+.22+.9*u,e.y+.24+1.6*ease(u),z).add(sway(t,.01)),V(e.x+.05,e.y-1.0-3.4*u,z-22),48);boy.visible=z>.2;return{scene:S}});
+add(T(1),(t,k,u)=>{clear();delhi(t,'day',{at:V(0,0,0),size:10});const e=pose(boy,c1,'ear',{t});red.set(far(e));const z=.55-in2(u)*170-u*2;look(V(e.x+.22+.9*u,e.y+.24+1.6*ease(u),z).add(sway(t,.01)),V(e.x+.05,e.y-1.0-3.4*u,z-22),48);boy.visible=z>.2;return{scene:S}});
 const MID=ll(24.0,75.3);
 function mapcam(a,b,u,o={}){const p=mix(a,b,u);look(p,o.q||MID,o.f||34)}
 add(T(2),(t,k,u)=>{earth(0);const D=cue(2,'delhi'),MU=cue(2,'mumbai');mapcam(ll(15,73.8,152),ll(17.5,74.2,142),ease(u));pins[0].visible=t>D-.1;pins[1].visible=t>MU-.1;const q=out3((t-cue(2,'moves'))/(MU+.15-cue(2,'moves')));if(q>0){path.u.uR.value=.05;path.set(s=>slerp(DEL,MUM,s*q,100.12),1.6).glow()}return{scene:E,post(){label('DELHI',ll(...DEL,100.2),-120,pop(t,D-.05),YOU);label('MUMBAI',ll(...MUM,100.2),130,pop(t,MU-.05),FR)}}});
@@ -52,7 +53,7 @@ add(BC,(t,k,u)=>{clear();plain(t,'day',{size:30});const q=Math.max(0,t-cue(8,'so
 add(T(9)-.45,(t,k,u)=>{clear();delhi(t,'day',{sun:V(-.45,.6,-.55)});const e=pose(boy,c1,'talk',{t,nod:.03});red.set(far(e));const q=t-cue(9,'hello');c1.userData.glow(q>0?exp(-q*2.2)*clamp(q*14):0);say(e,q>0?q-.02:-1,2.2);look(mix(V(-.62,1.18,-1.05),V(-.50,1.14,-.92),ease(u)).add(sway(t,.004)),V(.0,1.055,-.14),40);return{scene:S}});
 add(T(10),(t,k,u)=>{qset([LT],'dark',{k:2.2,e:1.0});const p=lerp(-2.2,3.6,(t-T(10))/(T(11)+1.5-T(10)));LT.userData.set(p,.13,1);look(mix(V(-1.6,.55,2.3),V(-.2,.35,1.95),ease(u)),mix(V(-1.1,0,0),V(.3,0,0),ease(u)),38,.55);return{scene:Q}});
 const RI=cue(11,'moving')-.1;
-add(T(11),(t,k,u)=>{qset([LT],'dark',{k:2.2,e:1.0});const p=lerp(-2.2,3.6,(t-T(10))/(T(11)+1.5-T(10)));LT.userData.set(p,.13,1);look(V(p+.1,.22,1.05+.1*u),V(p,0,0),40,.55);return{scene:Q}});
+add(T(11),(t,k,u)=>{qset([LT],'dark',{k:2.2,e:1.0});const p=-.6+.62*k; /* slow: at half a layer a frame the rows of atoms strobe */LT.userData.set(p,.13,1);look(V(p+.1,.22,1.05+.1*u),V(p,0,0),40,.55);return{scene:Q}});
 const ride=(t,k,o={})=>{const v=o.v||150,z=-30-v*k,p=wire(0,1)(-z);wr.u.uR.value=.016;const z0=z+60;wr.set(s=>wire(0,1)(-(z0-s*420)),1.6);wr.glow(60+.3,1.3,6*(o.g??1),16);at(pu,p,1.7,.95*(o.g??1));CO.userData.posts(null,-Math.floor((-z-80)/PS)*PS);return p};
 add(RI,(t,k,u)=>{clear();const v=150,z=-30-v*k;plain(t,'day',{at:V(0,3,z-10),size:40});const p=ride(t,k);look(V(p.x+2.5-.3*u,WH+1.0,z+4.6),V(p.x-.5,WH-.55,z-6),56,.04*sin(t*3));return{scene:S}});
 const TM=227; // seconds, Delhi to Mumbai in steel

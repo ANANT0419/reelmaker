@@ -17,7 +17,7 @@ const LOOK={day:{key:'#fff0d6',ki:3.0,hs:'#bcd8ff',hg:'#8a7a62',hi:.9,env:.55,fo
  late:{key:'#ffb48a',ki:1.7,hs:'#8f9bd0',hg:'#4a4258',hi:1.0,env:.8,fog:'#a08ea4',fn:180,ff:2900,ex:1.08,bg:1},
  night:{key:'#9dbcff',ki:1.15,hs:'#5b78b8',hg:'#1a2136',hi:.95,env:.9,fog:'#33446e',fn:160,ff:2700,ex:1.1,bg:1}};
 const key=new THREE.DirectionalLight('#fff',1);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.bias=-.0004;const hemi=new THREE.HemisphereLight('#fff','#000',1),fill=new THREE.DirectionalLight('#fff',1);S.add(key,key.target,hemi,fill,fill.target);
-export const warm=new THREE.PointLight('#ffb84d',0,9,1.6);S.add(warm);
+export{fill};export const warm=new THREE.PointLight('#ffb84d',0,9,1.6);S.add(warm);
 export const NIGHT={value:0};
 export function place(look,o={}){const L=LOOK[look];S.background=SKY[look];S.backgroundIntensity=L.bg;S.backgroundRotation.y=o.rot||0;S.environmentRotation.y=o.rot||0;S.environment=ENV[look];S.environmentIntensity=o.env??L.env;S.fog=S.fog||new THREE.Fog('#fff',1,2);S.fog.color.set(o.fog||L.fog);S.fog.near=o.fn??L.fn;S.fog.far=o.ff??L.ff;R.toneMappingExposure=L.ex*(o.ex??1);NIGHT.value=look==='night'?1:look==='late'?.55:look==='dusk'?.12:0;
  const d=(o.sun||V(.55,.62,.35)).clone().normalize(),a=o.at||V(0,0,0),z=o.size||12;key.color.set(L.key);key.intensity=L.ki*(o.ki??1);key.target.position.copy(a);key.position.copy(a).addScaledVector(d,150);const c=key.shadow.camera;c.left=c.bottom=-z;c.right=c.top=z;c.near=10;c.far=400;c.updateProjectionMatrix();key.shadow.normalBias=Math.min(.12,z*.0035);hemi.color.set(L.hs);hemi.groundColor.set(L.hg);hemi.intensity=L.hi*(o.hi??1);
