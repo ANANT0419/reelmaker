@@ -1,4 +1,4 @@
-"""Pull YouTube stats for every reel we uploaded into status/stats.json (daily, .github/workflows/stats.yml).
+"""Pull YouTube stats for every reel we uploaded into private/status/stats.json (daily, .github/workflows/stats.yml).
 
 Two sources:
   - YouTube Data API (videos.list): live views, likes, comments, privacy, scheduled time. Needs the token
@@ -9,7 +9,7 @@ Two sources:
 
 Shorts-only numbers in Studio ("viewed vs swiped away", "shown in feed") are not in the public API.
 
-  python -m reelmaker.stats            write status/stats.json
+  python -m reelmaker.stats            write private/status/stats.json
   python -m reelmaker.stats --check    say which scopes the token has, write nothing
 """
 import json
@@ -20,10 +20,11 @@ from pathlib import Path
 
 import requests
 
+from reelmaker import private
 from reelmaker.upload import env, yt_token
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "status" / "stats.json"
+OUT = private.STATUS / "stats.json"
 METRICS = ["views", "estimatedMinutesWatched", "averageViewDuration", "averageViewPercentage",
            "likes", "comments", "shares", "subscribersGained", "subscribersLost"]
 
@@ -140,6 +141,7 @@ def main() -> int:
     if not (can_data or can_an):
         print("nothing to fetch with this token; see docs/07-pipeline.md (YouTube setup step 4)")
         return 0   # not a failure: waiting for the owner to re-authorise
+    private.need()
     vids = our_videos()
     ids = list(vids)
     live = data_api(tok, ids) if can_data else {}
@@ -154,7 +156,7 @@ def main() -> int:
     if can_data:
         try:
             chan = channel_stats(tok)
-            print("channel:", chan)
+            private.say("channel:", chan)
         except requests.HTTPError as e:
             print("channel stats failed:", str(e)[:200])
     if can_an and not an_err:
@@ -188,7 +190,6 @@ def main() -> int:
         rows.append({"episode": ep, "video": vid, "url": f"https://youtube.com/shorts/{vid}",
                      **live.get(vid, {}), **({"analytics": an[vid]} if vid in an else {})})
     rows.sort(key=lambda r: r["episode"])
-    OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "has": {"video_stats": can_data, "analytics": can_an and not an_err},
                                "analytics_error": an_err, "note": "analytics lag about 2 days",
@@ -202,7 +203,7 @@ def main() -> int:
     print(f"wrote {OUT.relative_to(ROOT)}: {len(rows)} videos, {len(live)} with live stats, {len(an)} with analytics")
     for r in rows:
         a = r.get("analytics", {})
-        print(f"  {r['episode']} {r.get('viewCount', '-'):>7} views  {a.get('averageViewPercentage', '-')}% viewed  "
+        private.say(f"  {r['episode']} {r.get('viewCount', '-'):>7} views  {a.get('averageViewPercentage', '-')}% viewed  "
               f"{r.get('privacy', '?'):8} {(r.get('title') or '')[:50]}")
     return 0
 

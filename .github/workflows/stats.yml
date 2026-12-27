@@ -1,31 +1,42 @@
-# Daily YouTube stats for our reels -> status/stats.json (reelmaker/stats.py). Read by the control room
+# Daily YouTube stats for our reels -> status/stats.json in the PRIVATE repo reelmaker-private (reelmaker/stats.py). Read by the control room
 # and the growth chat. Needs YT_REFRESH_TOKEN with the youtube + yt-analytics.readonly scopes.
 name: stats
 on:
   schedule: [{cron: "23 2 * * *"}, {cron: "15 6,12,15 * * *"}]   # 07:53 IST, plus 11:45 18:15 21:15 IST (fresh YouTube views before each Instagram slot, docs/15-growth.md §10)
   workflow_dispatch:
+    inputs:
+      deep: {description: "also write deepstats.json (retention curves, engaged views)", type: boolean, default: false}
 permissions:
-  contents: write
+  contents: read
 jobs:
   stats:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}
+        with: {ref: "${{ github.ref }}"}
+      - uses: actions/checkout@v4   # our numbers live in a private repo (docs/25-private-repo.md)
+        with: {repository: ANANT0419/reelmaker-private, token: "${{ secrets.PRIVATE_REPO_TOKEN }}", path: private}
       - run: pip install -q requests pyyaml
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python -m reelmaker.stats
+      - name: deep numbers (by hand only, reelmaker/deepstats.py)
+        if: inputs.deep
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m reelmaker.deepstats
       - name: double-down check (docs/20 §6 #2)
         run: python -m reelmaker.doubledown check || true
-      - name: save
+      - name: save (private repo only)
         run: |
+          cd private
           git config user.name "reelmaker-bot"; git config user.email "reelmaker-bot@users.noreply.github.com"
-          git add status/stats.json status/stats-history.jsonl status/doubledown.json 2>/dev/null || git add status/stats.json
-          git diff --cached --quiet && exit 0
+          git add status; git diff --cached --quiet && exit 0
           git commit -qm "stats: $(date -u +%Y-%m-%d)"
-          for n in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          for n in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1

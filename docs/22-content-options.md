@@ -4,7 +4,7 @@ Owner (Dec 11): park the shower-thought reels as plan B; first list every conten
 works best, and whether there is a slot for a new one.
 
 ## What we've made so far (55 episodes)
-Views from `status/stats.json` (11 Dec 06:15Z). "Healthy" excludes the 7 reels YouTube never showed
+Views from `private/status/stats.json` (11 Dec 06:15Z). "Healthy" excludes the 7 reels YouTube never showed
 (0009, 0011, 0018-0022: 0-2 views each, a per-video problem, docs/15 §0) and anything public under 10 h.
 
 | Line | Episodes | Healthy public: views | Avg | Status |
