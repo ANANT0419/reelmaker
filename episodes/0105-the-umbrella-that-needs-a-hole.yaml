@@ -1,0 +1,38 @@
+# Episode 0105: "The umbrella that needs a hole", jumping off a roof with a seven-metre umbrella. 3D reel:
+# scenes, voice and sound are in reels3d/umbrella/, rendered by reelmaker/render3d.py.
+id: "0105"
+slug: the-umbrella-that-needs-a-hole
+status: draft
+format: 3d
+reel3d: reels3d/umbrella
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+special: true       # owner, Dec 27: out tonight, outside the three regular slots
+special_at: "2026-12-27T16:00:00Z"   # 9:30 PM IST
+upload_title: "This Umbrella Only Works With a Hole in It"
+voice: orpheus-dan
+hashtags: ["#Physics", "#Engineering", "#WhatIf", "#Shorts"]
+cover: {text: "Why cut a *hole* in it?", kicker: "300 METRES UP", file: reels3d/umbrella/cover.jpg, color: subject}
+description: |
+  You jump off a 300 metre roof with an umbrella seven metres wide. It slows you down. Then it starts to swing, and the only fix is to cut a hole in it.
+
+  Never try this. A real umbrella will not save anyone, from any height.
+
+  This is a what-if. The speeds, the fall time and the landing are our own sums, and nobody has tested cutting the hole in mid-air. The size of the hole, the climb and the glass tower are our own idea.
+
+  The real part: in 1797 André Garnerin jumped over Paris under a seven metre parachute with no hole, and it swung wildly. An astronomer, Lalande, is credited with the answer: an opening at the top. Many round parachutes still have one.
+
+  Sources: Wikipedia and History.com on Garnerin, ParachuteHistory on the opening, and the Aerodynamic Decelerator wiki on why round parachutes swing. This is a 3D animation: the city, the towers and Paris are illustrations.
+
+  What everyday thing should we test next?
+
+claims:
+  - {id: c1, status: estimate, text: "An ordinary umbrella flips inside out and you reach the street at over 100 km/h. Our own sums.", sources: []}
+  - {id: c2, status: estimate, text: "A seven-metre umbrella brings one person down at about 20 km/h (19 to 23), almost a minute from 300 m. Our own sums (reels3d/umbrella/sums.py).", sources: []}
+  - {id: c3, status: estimate, text: "Most people can hang by their hands for about 30 to 60 seconds; commonly quoted, no study found.", sources: ["https://marathonhandbook.com/good-hang-time/"]}
+  - {id: c4, status: fact, text: "A round canopy with no openings swings, because the air breaks away from alternate sides (simplified).", sources: ["https://mediawiki.aerodecelerator.org/index.php/Parachute_Performance"]}
+  - {id: c5, status: fact, text: "An opening at the top greatly reduces the swinging of a round parachute; Lalande is credited with it.", sources: ["https://www.parachutehistory.com/eng/drs.html", "https://en.wikipedia.org/wiki/Parachute"]}
+  - {id: c6, status: fact, text: "Garnerin jumped over Paris in 1797 from about 1,000 m under a parachute about seven metres wide, and it swung violently.", sources: ["https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin", "https://www.history.com/this-day-in-history/october-22/the-first-parachutist"]}
+checks: []   # frames, sound and every spoken word checked Dec 27; sources in reels3d/umbrella/README.md
+
+photos: {}
+shots: []
