@@ -1,13 +1,11 @@
 {
- "at": "2026-12-27T06:23:51Z",
+ "at": "2026-12-27T07:23:51Z",
  "fire": [
-  "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -17,19 +15,271 @@
  ],
  "topics": [
   {
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "source": "wikitop",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "rank": 67,
+     "views": 53058,
+     "day": "2026-12-26",
+     "level": "hot"
+    },
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 11,
+     "views": 36600,
+     "day": "2026-12-26",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "world:King (2026 film)",
+   "name": "King (2026 film)",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "description": "Indian film by Siddharth Anand",
+     "source": "wikitop",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": null,
+     "rank": 3,
+     "views": 539928,
+     "ratio": 31.2,
+     "level": "hot",
+     "world": true
+    },
+    {
+     "description": "Indian film by Siddharth Anand",
+     "source": "wikitop_in",
+     "topic": "world:King (2026 film)",
+     "article": "King_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 2,
+     "views": 370300,
+     "ratio": 31.2,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "niche:Vishnu Vishal",
+   "name": "Vishnu Vishal",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Vishnu Vishal",
+     "article": "Vishnu_Vishal",
+     "project": "en.wikipedia",
+     "rank": 40,
+     "views": 13700,
+     "day": "2026-12-26",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "world:Aakasamlo Oka Tara",
+   "name": "Aakasamlo Oka Tara",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 Indian film by Pavan Sadineni",
+     "source": "wikitop_in",
+     "topic": "world:Aakasamlo Oka Tara",
+     "article": "Aakasamlo_Oka_Tara",
+     "project": "en.wikipedia",
+     "rank": 6,
+     "views": 99700,
+     "ratio": 14.6,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Harry Potter (TV series)",
+   "name": "Harry Potter (TV series)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "HBO fantasy television series",
+     "source": "wikitop",
+     "topic": "world:Harry Potter (TV series)",
+     "article": "Harry_Potter_(TV_series)",
+     "project": null,
+     "rank": 4,
+     "views": 534810,
+     "ratio": 29.8,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Irandu Vaanam",
+   "name": "Irandu Vaanam",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film directed by Ram Kumar",
+     "source": "wikitop_in",
+     "topic": "world:Irandu Vaanam",
+     "article": "Irandu_Vaanam",
+     "project": "en.wikipedia",
+     "rank": 7,
+     "views": 85400,
+     "ratio": 39.9,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:National Payments Corporation of India",
+   "name": "National Payments Corporation of India",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Indian public sector company",
+     "source": "wikitop_in",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": "en.wikipedia",
+     "rank": 5,
+     "views": 116200,
+     "ratio": 61.4,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:The Further Mis-Adventures of Cliff Booth",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by David Fincher",
+     "source": "wikitop",
+     "topic": "world:The Further Mis-Adventures of Cliff Booth",
+     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+     "project": null,
+     "rank": 10,
+     "views": 186628,
+     "ratio": 10.1,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Werwulf",
+   "name": "Werwulf",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by Robert Eggers",
+     "source": "wikitop",
+     "topic": "world:Werwulf",
+     "article": "Werwulf",
+     "project": null,
+     "rank": 8,
+     "views": 423713,
+     "ratio": 15.2,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "livescience",
+     "topic": "archaeology-news",
+     "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+     "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+     "hours": 13,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "arudra",
+   "name": "Arudra Darshan (Chidambaram)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "wiki",
+     "topic": "arudra",
+     "article": "Thiruvathira",
+     "yesterday": 155,
+     "median30": 44,
+     "ratio": 3.6,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 29,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
    "topic": "christmas-history",
    "name": "Christmas",
-   "state": "fire",
-   "why": "extreme signal",
+   "state": "watch",
+   "why": "rising or upcoming",
    "signals": [
     {
      "source": "wiki",
      "topic": "christmas-history",
      "article": "Christmas",
-     "yesterday": 107493,
-     "median30": 8857,
-     "ratio": 12.1,
-     "level": "extreme"
+     "yesterday": 22316,
+     "median30": 8999,
+     "ratio": 2.5,
+     "level": "rising"
     },
     {
      "source": "gtrends",
@@ -90,299 +340,6 @@
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "source": "wikitop",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "rank": 67,
-     "views": 53058,
-     "day": "2026-12-26",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 11,
-     "views": 36600,
-     "day": "2026-12-26",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "world:King (2026 film)",
-   "name": "King (2026 film)",
-   "state": "fire",
-   "why": "2 hot sources",
-   "signals": [
-    {
-     "description": "Indian film by Siddharth Anand",
-     "source": "wikitop",
-     "topic": "world:King (2026 film)",
-     "article": "King_(2026_film)",
-     "project": null,
-     "rank": 3,
-     "views": 539928,
-     "ratio": 37.3,
-     "level": "hot",
-     "world": true
-    },
-    {
-     "description": "Indian film by Siddharth Anand",
-     "source": "wikitop_in",
-     "topic": "world:King (2026 film)",
-     "article": "King_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 2,
-     "views": 370300,
-     "ratio": 37.3,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "niche:Vishnu Vishal",
-   "name": "Vishnu Vishal",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Vishnu Vishal",
-     "article": "Vishnu_Vishal",
-     "project": "en.wikipedia",
-     "rank": 40,
-     "views": 13700,
-     "day": "2026-12-26",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 1724570,
-     "hours": 25,
-     "views_per_hour": 70389,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
-     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
-     "channel": "Sakshi TV Live",
-     "views": 332626,
-     "hours": 22,
-     "views_per_hour": 15019,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
-     "url": "https://youtube.com/shorts/PWTQYSl2snE",
-     "channel": "Sakshi TV Live",
-     "views": 283155,
-     "hours": 22,
-     "views_per_hour": 12722,
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "world:Aakasamlo Oka Tara",
-   "name": "Aakasamlo Oka Tara",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 Indian film by Pavan Sadineni",
-     "source": "wikitop_in",
-     "topic": "world:Aakasamlo Oka Tara",
-     "article": "Aakasamlo_Oka_Tara",
-     "project": "en.wikipedia",
-     "rank": 6,
-     "views": 99700,
-     "ratio": 9.2,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Harry Potter (TV series)",
-   "name": "Harry Potter (TV series)",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "HBO fantasy television series",
-     "source": "wikitop",
-     "topic": "world:Harry Potter (TV series)",
-     "article": "Harry_Potter_(TV_series)",
-     "project": null,
-     "rank": 4,
-     "views": 534810,
-     "ratio": 25.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Irandu Vaanam",
-   "name": "Irandu Vaanam",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film directed by Ram Kumar",
-     "source": "wikitop_in",
-     "topic": "world:Irandu Vaanam",
-     "article": "Irandu_Vaanam",
-     "project": "en.wikipedia",
-     "rank": 7,
-     "views": 85400,
-     "ratio": 20.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:National Payments Corporation of India",
-   "name": "National Payments Corporation of India",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Indian public sector company",
-     "source": "wikitop_in",
-     "topic": "world:National Payments Corporation of India",
-     "article": "National_Payments_Corporation_of_India",
-     "project": "en.wikipedia",
-     "rank": 5,
-     "views": 116200,
-     "ratio": 63.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:The Further Mis-Adventures of Cliff Booth",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by David Fincher",
-     "source": "wikitop",
-     "topic": "world:The Further Mis-Adventures of Cliff Booth",
-     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
-     "project": null,
-     "rank": 10,
-     "views": 186628,
-     "ratio": 10.1,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Werwulf",
-   "name": "Werwulf",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by Robert Eggers",
-     "source": "wikitop",
-     "topic": "world:Werwulf",
-     "article": "Werwulf",
-     "project": null,
-     "rank": 8,
-     "views": 423713,
-     "ratio": 12.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "livescience",
-     "topic": "archaeology-news",
-     "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
-     "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-     "hours": 12,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 384,
-     "median30": 43,
-     "ratio": 8.9,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 29,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
     }
    ]
   },
@@ -524,7 +481,7 @@
      "topic": "niche:25 years of Vijayawada edition: A journey through the city’s history and heritag",
      "title": "25 years of Vijayawada edition: A journey through the city’s history and heritage",
      "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-a-journey-through-the-citys-history-and-heritage/article71857426.ece",
-     "hours": 4,
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -541,24 +498,7 @@
      "topic": "niche:Cochin Carnival: curbs on traffic to Fort Kochi",
      "title": "Cochin Carnival: curbs on traffic to Fort Kochi",
      "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece",
-     "hours": 4,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Food, craft, culture, enterprise take centre stage at Saras mela",
-   "name": "Food, craft, culture, enterprise take centre stage at Saras mela",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Food, craft, culture, enterprise take centre stage at Saras mela",
-     "title": "Food, craft, culture, enterprise take centre stage at Saras mela",
-     "url": "https://www.thehindu.com/news/national/kerala/food-craft-culture-enterprise-take-centre-stage-at-saras-mela/article71859436.ece",
-     "hours": 7,
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -575,7 +515,7 @@
      "topic": "niche:Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
      "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-     "hours": 7,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -724,6 +664,25 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "vaikuntha-ekadashi",
+     "query": "tirumala",
+     "traffic": 100,
+     "news": [
+      "UNPRECEDENTED RUSH IN THE HISTORY OF TIRUMALA FRO VAIKUNTA DARSHAN _ తొలి ఆరు రోజుల్లో 5.05 లక్షల మంది భక్తులకు వైకుంఠ ద్వార దర్శనం కల్పించాం"
+     ],
+     "level": "rising"
     }
    ]
   },
@@ -1023,6 +982,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
