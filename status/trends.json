@@ -1,16 +1,17 @@
 {
- "at": "2026-12-27T01:23:48Z",
+ "at": "2026-12-27T04:23:47Z",
  "fire": [
   "christmas-history",
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "niche:Vishnu Vishal",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
-  "world:Saturday night special",
+  "world:The Further Mis-Adventures of Cliff Booth",
   "world:Werwulf"
  ],
  "topics": [
@@ -30,90 +31,25 @@
      "level": "extreme"
     },
     {
-     "source": "wikitop",
+     "source": "gtrends",
+     "geo": "US",
      "topic": "christmas-history",
-     "article": "A_Christmas_Story",
-     "rank": 24,
-     "views": 108175,
-     "day": "2026-12-25",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "rank": 25,
-     "views": 107493,
-     "day": "2026-12-25",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop",
-     "topic": "christmas-history",
-     "article": "White_Christmas_(film)",
-     "rank": 55,
-     "views": 67655,
-     "day": "2026-12-25",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop",
-     "topic": "christmas-history",
-     "article": "National_Lampoon's_Christmas_Vacation",
-     "rank": 72,
-     "views": 58678,
-     "day": "2026-12-25",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "project": "en.wikipedia",
-     "rank": 46,
-     "views": 11400,
-     "day": "2026-12-25",
-     "level": "hot"
-    },
-    {
-     "source": "wikitop_in",
-     "topic": "christmas-history",
-     "article": "Christmas_and_holiday_season",
-     "project": "en.wikipedia",
-     "rank": 54,
-     "views": 10300,
-     "day": "2026-12-25",
-     "level": "hot"
+     "query": "vikings nfl standings",
+     "traffic": 10000,
+     "news": [
+      "Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways - The Athletic"
+     ],
+     "level": "rising"
     },
     {
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "amy poehler",
+     "query": "brook lopez",
      "traffic": 200,
      "news": [
-      "‘Parks and Rec’ costars Amy Poehler and Aubrey Plaza reunite at Knicks game on Christmas Day"
+      "Three Clippers Players Who Could Be Playing Their Last Season in LA"
      ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "jason kelce",
-     "traffic": 1000,
-     "news": [
-      "Why Jason Kelce is joining an unusual three-man NFL broadcast team Saturday"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "christmas-history",
-     "title": "Santa Claus spreads Christmas cheer among children at Zoo",
-     "url": "https://www.thehindu.com/news/national/karnataka/santa-claus-spreads-christmas-cheer-among-children-at-zoo/article71859693.ece",
-     "hours": 4,
      "level": "rising"
     },
     {
@@ -177,9 +113,9 @@
      "source": "wikitop",
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
-     "rank": 83,
-     "views": 55644,
-     "day": "2026-12-25",
+     "rank": 67,
+     "views": 53058,
+     "day": "2026-12-26",
      "level": "hot"
     },
     {
@@ -187,9 +123,9 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 12,
-     "views": 38100,
-     "day": "2026-12-25",
+     "rank": 11,
+     "views": 36600,
+     "day": "2026-12-26",
      "level": "hot"
     }
    ]
@@ -206,8 +142,8 @@
      "topic": "world:King (2026 film)",
      "article": "King_(2026_film)",
      "project": null,
-     "rank": 2,
-     "views": 617898,
+     "rank": 3,
+     "views": 539928,
      "ratio": 37.3,
      "level": "hot",
      "world": true
@@ -219,10 +155,28 @@
      "article": "King_(2026_film)",
      "project": "en.wikipedia",
      "rank": 2,
-     "views": 422000,
+     "views": 370300,
      "ratio": 37.3,
      "level": "hot",
      "world": true
+    }
+   ]
+  },
+  {
+   "topic": "niche:Vishnu Vishal",
+   "name": "Vishnu Vishal",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Vishnu Vishal",
+     "article": "Vishnu_Vishal",
+     "project": "en.wikipedia",
+     "rank": 40,
+     "views": 13700,
+     "day": "2026-12-26",
+     "level": "hot"
     }
    ]
   },
@@ -238,8 +192,8 @@
      "topic": "world:Aakasamlo Oka Tara",
      "article": "Aakasamlo_Oka_Tara",
      "project": "en.wikipedia",
-     "rank": 9,
-     "views": 56700,
+     "rank": 6,
+     "views": 99700,
      "ratio": 9.2,
      "level": "hot",
      "world": true
@@ -258,8 +212,8 @@
      "topic": "world:Harry Potter (TV series)",
      "article": "Harry_Potter_(TV_series)",
      "project": null,
-     "rank": 5,
-     "views": 446017,
+     "rank": 4,
+     "views": 534810,
      "ratio": 25.4,
      "level": "hot",
      "world": true
@@ -278,8 +232,8 @@
      "topic": "world:Irandu Vaanam",
      "article": "Irandu_Vaanam",
      "project": "en.wikipedia",
-     "rank": 10,
-     "views": 40900,
+     "rank": 7,
+     "views": 85400,
      "ratio": 20.4,
      "level": "hot",
      "world": true
@@ -299,28 +253,28 @@
      "article": "National_Payments_Corporation_of_India",
      "project": "en.wikipedia",
      "rank": 5,
-     "views": 116400,
-     "ratio": 63.0,
+     "views": 116200,
+     "ratio": 61.4,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "world:Saturday night special",
-   "name": "Saturday night special",
+   "topic": "world:The Further Mis-Adventures of Cliff Booth",
+   "name": "The Further Mis-Adventures of Cliff Booth",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "Inexpensive, compact, small-caliber handgun",
+     "description": "2026 film by David Fincher",
      "source": "wikitop",
-     "topic": "world:Saturday night special",
-     "article": "Saturday_night_special",
+     "topic": "world:The Further Mis-Adventures of Cliff Booth",
+     "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
      "project": null,
-     "rank": 9,
-     "views": 345976,
-     "ratio": 2189.7,
+     "rank": 10,
+     "views": 186628,
+     "ratio": 10.1,
      "level": "hot",
      "world": true
     }
@@ -338,9 +292,9 @@
      "topic": "world:Werwulf",
      "article": "Werwulf",
      "project": null,
-     "rank": 10,
-     "views": 333235,
-     "ratio": 12.4,
+     "rank": 8,
+     "views": 423713,
+     "ratio": 15.2,
      "level": "hot",
      "world": true
     }
@@ -358,7 +312,7 @@
      "topic": "archaeology-news",
      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-     "hours": 7,
+     "hours": 10,
      "level": "rising"
     }
    ]
@@ -528,6 +482,57 @@
    ]
   },
   {
+   "topic": "niche:25 years of Vijayawada edition: A journey through the city’s history and heritag",
+   "name": "25 years of Vijayawada edition: A journey through the city’s history and heritag",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:25 years of Vijayawada edition: A journey through the city’s history and heritag",
+     "title": "25 years of Vijayawada edition: A journey through the city’s history and heritage",
+     "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-a-journey-through-the-citys-history-and-heritage/article71857426.ece",
+     "hours": 2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Cochin Carnival: curbs on traffic to Fort Kochi",
+   "name": "Cochin Carnival: curbs on traffic to Fort Kochi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Cochin Carnival: curbs on traffic to Fort Kochi",
+     "title": "Cochin Carnival: curbs on traffic to Fort Kochi",
+     "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece",
+     "hours": 2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Food, craft, culture, enterprise take centre stage at Saras mela",
+   "name": "Food, craft, culture, enterprise take centre stage at Saras mela",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Food, craft, culture, enterprise take centre stage at Saras mela",
+     "title": "Food, craft, culture, enterprise take centre stage at Saras mela",
+     "url": "https://www.thehindu.com/news/national/kerala/food-craft-culture-enterprise-take-centre-stage-at-saras-mela/article71859436.ece",
+     "hours": 5,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
    "name": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
    "state": "watch",
@@ -539,7 +544,24 @@
      "topic": "niche:Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
      "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-     "hours": 2,
+     "hours": 5,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:prasidh krishna",
+   "name": "prasidh krishna",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:prasidh krishna",
+     "query": "prasidh krishna",
+     "traffic": 500,
+     "news": [],
      "level": "rising"
     }
    ]
