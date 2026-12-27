@@ -1,0 +1,32 @@
+# Episode 0102: "Two cups and a string", why a string phone can't reach another city, and how one finally did. 3D reel:
+# scenes, voice and sound are in reels3d/string/, rendered by reelmaker/render3d.py.
+id: "0102"
+slug: string-phone-to-another-city
+status: ready
+format: 3d
+reel3d: reels3d/string
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Can a String Phone Reach Another City?"
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Physics", "#Science", "#Shorts"]
+cover: {text: "Can a string reach *another city?*", kicker: "DELHI TO MUMBAI", file: reels3d/string/cover.jpg, color: subject}
+description: |
+  Two cups and a string. You're in Delhi, your best friend moves to Mumbai. Why can't you just use a longer string?
+
+  The phone between the two cities is a what-if, on our own sums. Pulled straight, the string would run about 26 km under the ground. On poles, in steel, your voice would need almost four minutes, and it would fade away long before it got there. The wire phones of the 1880s were real: companies sold them, and a test beside a London railway was reported in 1890 at more than three miles. That is the farthest we could find.
+
+  Sources: English Mechanic, 17 January 1890 (the Pulsion Telephone); US patent 238,740 (1881), the page shown in the video; Data Center Dynamics on the amplifiers that boost light in long cables. This is a 3D animation: the curve of the Earth is exaggerated, the straight line between the cities is not the real cable route, and strings and wires are drawn thicker than they are. Images of Earth: NASA.
+
+  How far did your string phone ever reach?
+
+claims:
+  - {id: c1, status: estimate, text: "Delhi to Mumbai is 1,148 km along the ground, so a straight string would pass about 26 km below the surface halfway. At 50 to 60 m a pole it needs about twenty thousand poles. Our own sums.", sources: ["https://en.wikipedia.org/wiki/Great-circle_distance"]}
+  - {id: c3, status: fact, text: "Sound runs along a thin steel wire at about 5 km a second, almost fifteen times faster than through air, so the trip takes almost four minutes by our sum.", sources: ["https://en.wikipedia.org/wiki/Speed_of_sound"]}
+  - {id: c4, status: fact, text: "In the 1880s companies sold phones that worked by a tight wire, with no electricity.", sources: ["http://strowger-net.telefoonmuseum.com/tel_tech_mechanical.html", "https://en.wikipedia.org/wiki/Tin-can_telephone"]}
+  - {id: c5, status: fact, text: "A test beside a London railway was reported in 1890 to carry voices more than three miles. The farthest we could find.", sources: ["https://garden.org/thread/view/117200/pulsion-telephone/"]}
+  - {id: c6, status: fact, text: "Long glass cables boost the light about every 80 to 100 km.", sources: ["https://www.datacenterdynamics.com/en/analysis/everything-you-need-to-know-about-in-line-amplifiers/"]}
+  - {id: c7, status: estimate, text: "Light in glass covers Delhi to Mumbai in about 5.6 thousandths of a second. Our own sum.", sources: ["https://en.wikipedia.org/wiki/Optical_fiber"]}
+checks: []   # frames, sound and every spoken word checked Dec 27; sources in reels3d/string/README.md
+
+photos: {}
+shots: []
