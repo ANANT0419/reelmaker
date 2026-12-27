@@ -1,40 +1,40 @@
 {
- "at": "2026-12-26T10:37:31Z",
+ "at": "2026-12-27T03:47:49Z",
  "window": {
-  "startDate": "2026-11-28",
-  "endDate": "2026-12-26"
+  "startDate": "2026-11-29",
+  "endDate": "2026-12-27"
  },
  "note": "analytics lag ~2 days; covers set on all uploads 2026-12-11 (status/covers.json)",
  "by_source": [
   {
    "insightTrafficSourceType": "SHORTS",
    "creatorContentType": "shorts",
-   "views": 36990,
-   "estimatedMinutesWatched": 5605
+   "views": 37183,
+   "estimatedMinutesWatched": 5630
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
    "creatorContentType": "shorts",
-   "views": 1587,
-   "estimatedMinutesWatched": 185
+   "views": 1817,
+   "estimatedMinutesWatched": 206
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "creatorContentType": "shorts",
-   "views": 536,
+   "views": 537,
    "estimatedMinutesWatched": 91
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
    "creatorContentType": "shorts",
-   "views": 337,
-   "estimatedMinutesWatched": 39
+   "views": 365,
+   "estimatedMinutesWatched": 42
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
    "creatorContentType": "shorts",
-   "views": 236,
-   "estimatedMinutesWatched": 26
+   "views": 241,
+   "estimatedMinutesWatched": 27
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -51,8 +51,8 @@
   {
    "insightTrafficSourceType": "NOTIFICATION",
    "creatorContentType": "shorts",
-   "views": 39,
-   "estimatedMinutesWatched": 9
+   "views": 41,
+   "estimatedMinutesWatched": 10
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -67,14 +67,14 @@
    "estimatedMinutesWatched": 10
   },
   {
-   "insightTrafficSourceType": "PLAYLIST",
-   "creatorContentType": "videoOnDemand",
-   "views": 5,
-   "estimatedMinutesWatched": 0
-  },
-  {
    "insightTrafficSourceType": "HASHTAGS",
    "creatorContentType": "shorts",
+   "views": 6,
+   "estimatedMinutesWatched": 1
+  },
+  {
+   "insightTrafficSourceType": "PLAYLIST",
+   "creatorContentType": "videoOnDemand",
    "views": 4,
    "estimatedMinutesWatched": 0
   },
@@ -104,11 +104,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-28",
-   "insightTrafficSourceType": "PLAYLIST",
-   "views": 1
-  },
   {
    "day": "2026-11-29",
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -727,7 +722,7 @@
   {
    "day": "2026-12-23",
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 54
+   "views": 53
   },
   {
    "day": "2026-12-23",
@@ -742,7 +737,47 @@
   {
    "day": "2026-12-23",
    "insightTrafficSourceType": "SHORTS",
-   "views": 214
+   "views": 210
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 0
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 28
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 5
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 231
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 1
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 2
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "SHORTS",
+   "views": 197
+  },
+  {
+   "day": "2026-12-24",
+   "insightTrafficSourceType": "HASHTAGS",
+   "views": 2
   }
  ],
  "search_terms": [
@@ -751,24 +786,36 @@
    "views": 22
   },
   {
+   "insightTrafficSourceDetail": "goa tourism",
+   "views": 17
+  },
+  {
+   "insightTrafficSourceDetail": "goa church",
+   "views": 16
+  },
+  {
+   "insightTrafficSourceDetail": "old goa church",
+   "views": 16
+  },
+  {
    "insightTrafficSourceDetail": "national emblem",
    "views": 13
+  },
+  {
+   "insightTrafficSourceDetail": "rajagopuram",
+   "views": 10
   },
   {
    "insightTrafficSourceDetail": "hampi temple",
    "views": 9
   },
   {
+   "insightTrafficSourceDetail": "hazara rama temple",
+   "views": 9
+  },
+  {
    "insightTrafficSourceDetail": "headshave temple",
    "views": 9
-  },
-  {
-   "insightTrafficSourceDetail": "rajagopuram",
-   "views": 9
-  },
-  {
-   "insightTrafficSourceDetail": "hazara rama temple",
-   "views": 8
   },
   {
    "insightTrafficSourceDetail": "ellora caves",
@@ -779,7 +826,19 @@
    "views": 6
   },
   {
+   "insightTrafficSourceDetail": "goa famous church",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "national emblem of india",
+   "views": 5
+  },
+  {
    "insightTrafficSourceDetail": "nishiyama onsen keiunkan",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "old goa tourist places",
    "views": 5
   },
   {
@@ -795,6 +854,14 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "christmas crib in goa",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "goa tourist places",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "headshave indian women new temple",
    "views": 4
   },
@@ -807,44 +874,12 @@
    "views": 4
   },
   {
-   "insightTrafficSourceDetail": "national emblem of india",
-   "views": 4
-  },
-  {
    "insightTrafficSourceDetail": "ramayana",
    "views": 4
   },
   {
    "insightTrafficSourceDetail": "raul death gta 6",
    "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "temple tonsure",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "aditi chavan",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "ashok stambh",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "egypt pyramids",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "ladies headshave latest in temple",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "pyramids of egypt",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "srirangam temple",
-   "views": 3
   }
  ]
 }
