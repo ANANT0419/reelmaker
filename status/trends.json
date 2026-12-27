@@ -1,11 +1,12 @@
 {
- "at": "2026-12-27T13:23:47Z",
+ "at": "2026-12-27T18:23:49Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -87,6 +88,47 @@
      "rank": 40,
      "views": 13700,
      "day": "2026-12-26",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
+     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
+     "channel": "TJ talks",
+     "views": 1978746,
+     "hours": 37,
+     "views_per_hour": 54212,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
+     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
+     "channel": "Sakshi TV Live",
+     "views": 440968,
+     "hours": 34,
+     "views_per_hour": 12914,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "క్యూలో ఉండలేక మధ్య నుండే #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
+     "url": "https://youtube.com/shorts/89FsPTsENKA",
+     "channel": "Sakshi TV Live",
+     "views": 262117,
+     "hours": 34,
+     "views_per_hour": 7733,
      "level": "hot"
     }
    ]
@@ -219,11 +261,11 @@
    "signals": [
     {
      "source": "news",
-     "feed": "livescience",
+     "feed": "sciencedaily",
      "topic": "archaeology-news",
-     "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
-     "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-     "hours": 19,
+     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -283,12 +325,23 @@
     },
     {
      "source": "gtrends",
-     "geo": "US",
+     "geo": "IN",
      "topic": "christmas-history",
-     "query": "page six",
-     "traffic": 100,
+     "query": "wwe smackdown",
+     "traffic": 200,
      "news": [
-      "What did Kate say to Georgina? Moment royal pulls away on walkabout"
+      "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "gulmarg weather",
+     "traffic": 200,
+     "news": [
+      "Snowfall sparks winter tourism boost; Gulmarg sold out for Christmas &amp; New Year"
      ],
      "level": "rising"
     },
@@ -470,6 +523,57 @@
    ]
   },
   {
+   "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
+   "name": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "livescience",
+     "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
+     "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
+     "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
+     "hours": 2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
+   "name": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
+     "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa D",
+     "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  3",
+   "name": "Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  3",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  3",
+     "title": "Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  30 for Makaravilakku",
+     "url": "https://www.thehindu.com/news/national/kerala/sabarimala-mandalam-pilgrimage-season-concludes-temple-to-reopen-on-december-30-for-makaravilakku/article71862501.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:What sort of contacts did ancient Rome and China have?",
    "name": "What sort of contacts did ancient Rome and China have?",
    "state": "watch",
@@ -481,25 +585,36 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 3,
+     "hours": 8,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:coventry vs chelsea",
-   "name": "coventry vs chelsea",
+   "topic": "niche:palace vs arsenal",
+   "name": "palace vs arsenal",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
      "geo": "IN",
-     "topic": "niche:coventry vs chelsea",
-     "query": "coventry vs chelsea",
-     "traffic": 2000,
+     "topic": "niche:palace vs arsenal",
+     "query": "palace vs arsenal",
+     "traffic": 5000,
      "news": [
-      "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;"
+      "Crystal Palace v Arsenal: Premier League – live"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:palace vs arsenal",
+     "query": "palace vs arsenal",
+     "traffic": 5000,
+     "news": [
+      "Crystal Palace v Arsenal: Premier League – live"
      ],
      "level": "rising"
     }
@@ -628,6 +743,15 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "sankranti",
+     "title": "Anbumani urges govt. to give 2 sugar cane stalks as Pongal gift",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-urges-govt-to-give-2-sugar-cane-stalks-as-pongal-gift/article71861643.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
@@ -721,88 +845,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-26T18:23:47Z",
+   "fetched": "2026-12-27T18:23:49Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Christmas Cheer",
      "by": "Mandy Madison",
-     "n": 301
+     "n": 244
     },
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 186
+     "n": 190
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 118
+     "n": 144
     },
     {
      "name": "The End Of The World (From “Avengers: Doomsday”)",
      "by": "SIENNA SPIRO",
-     "n": 93
+     "n": 95
     },
     {
      "name": "Back In Black",
      "by": "AC/DC",
-     "n": 75
+     "n": 88
     },
     {
      "name": "Me And The Devil Instrumental",
      "by": "Ergashov",
-     "n": 71
-    },
-    {
-     "name": "Margaret (feat. Bleachers)",
-     "by": "Lana Del Rey",
-     "n": 71
-    },
-    {
-     "name": "Snowman",
-     "by": "Sia",
-     "n": 64
-    },
-    {
-     "name": "Avengers: Doomsday Theme",
-     "by": "Vagda Music",
-     "n": 63
-    },
-    {
-     "name": "Не виновен",
-     "by": "ICEGERGERT, A-THIS 52",
-     "n": 61
+     "n": 85
     },
     {
      "name": "Last Christmas (Instrumental)",
      "by": "Wham!",
+     "n": 76
+    },
+    {
+     "name": "Kangana Tera Ni",
+     "by": "Abeer Arora",
+     "n": 63
+    },
+    {
+     "name": "Training Season (Live from the Royal Albert Hall)",
+     "by": "Dua Lipa",
+     "n": 59
+    },
+    {
+     "name": "Snowman",
+     "by": "Sia",
+     "n": 59
+    },
+    {
+     "name": "Margaret (feat. Bleachers)",
+     "by": "Lana Del Rey",
+     "n": 57
+    },
+    {
+     "name": "Не виновен",
+     "by": "ICEGERGERT, A-THIS 52",
      "n": 57
     },
     {
      "name": "Aura Farming",
      "by": "Mustafa Saboori",
-     "n": 52
+     "n": 53
     },
     {
-     "name": "two faced",
-     "by": "purc",
+     "name": "SOMETHING LOVELY",
+     "by": "Zuze",
+     "n": 53
+    },
+    {
+     "name": "It's the Most Wonderful Time of the Year",
+     "by": "Andy Williams",
      "n": 50
-    },
-    {
-     "name": "Kangana Tera Ni",
-     "by": "Abeer Arora",
-     "n": 49
-    },
-    {
-     "name": "December Lights",
-     "by": "Peaceful Reveries",
-     "n": 49
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-26T18:23:47Z",
+   "fetched": "2026-12-27T18:23:49Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -820,7 +944,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-26T18:23:47Z",
+   "fetched": "2026-12-27T18:23:49Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -829,7 +953,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-26T18:23:47Z",
+   "fetched": "2026-12-27T18:23:49Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -875,7 +999,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-26T18:23:47Z",
+   "fetched": "2026-12-27T18:23:49Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -920,7 +1044,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-26T18:23:47Z",
+   "fetched": "2026-12-27T18:23:49Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
