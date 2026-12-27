@@ -31,7 +31,7 @@ the size of every string and wire, the arcs on the globe, and light standing in 
 Pictures from space: NASA Blue Marble and Black Marble (GIBS), public domain. Skies: Poly Haven (CC0): kloofendal_48d_partly_cloudy, industrial_sunset, qwantani_dusk_2.
 
 ## Build
-Voice: `lib/voice_orpheus.py`, "dan" for the narrator, "leo" and "zoe" pitched up for the two children; then `lib/join.py`, `lib/words.py`, `lib/pace.py` (pauses in `script.json`) and `lib/words.py` again.
+Voice: `lib/voice_orpheus.py`, "dan" for the narrator, "zoe" (boy) and "mia" (girl) pitched up for the two children; then `lib/join.py`, `lib/words.py`, `lib/pace.py` (pauses in `script.json`) and `lib/words.py` again.
 Pictures: `REEL=reels3d/string node reels3d/lib/render.cjs`. Sound: `string/sound.py`, then the `natural` master in `reelmaker/render3d.py`.
 
 Reusable: `world.js` (rooftop cities for day, dusk and night, a sea front, country with telegraph posts, `Line`: a string that never flickers and can carry a glow), `models.js` (children, globe by day and night,
