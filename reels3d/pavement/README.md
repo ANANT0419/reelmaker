@@ -2,7 +2,7 @@
 
 Twelve moving belts side by side, each 5 km/h faster than the last, so you can walk to 60 km/h in twelve small steps. Then your
 son falls on belt seven. Stop only his belt and the next one is still doing 40, with you on the wrong side of it. So no belt may
-ever stop alone. Round 7, idea 3 (https://claude.ai/artifact/Y4SLPiLMN3aDhJaPdf7DRV). Built Dec 27, 2026. Upload NOT approved yet.
+ever stop alone. Round 7, idea 3 (https://claude.ai/artifact/Y4SLPiLMN3aDhJaPdf7DRV). Built Dec 27, 2026. Approved for upload Dec 27 (episode 0103).
 
 - `models.js`: the street, belts, baked crowd, scarf, glass, Paris 1900, the 2002 corridor. `pavement.js`: the 31 shots.
   `sound.py`: the mix (`master: natural`). `script.json`: narration (Orpheus "dan"), with the pause after each sentence for `lib/pace.py`.
