@@ -1,0 +1,33 @@
+# Episode 0099: "The room you can't leave", divers under pressure on a sinking ship and the lifeboat that carries their
+# room away. 3D reel: scenes, voice and sound are in reels3d/room/, rendered by reelmaker/render3d.py.
+id: "0099"
+slug: divers-lifeboat
+status: draft
+format: 3d
+reel3d: reels3d/room
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Your Ship Is Sinking. You Can't Open Your Door."
+voice: orpheus-dan
+hashtags: ["#Engineering", "#Diving", "#Ships", "#Shorts"]
+cover: {text: "You can't *open this door*", kicker: "SINKING SHIP", file: reels3d/room/cover.jpg, color: subject}
+description: |
+  Your ship is sinking and everyone is running for the lifeboats. But you are a deep-sea diver, living in a steel room squeezed as hard as the sea a hundred metres down, and you can't open your door. So how do you get off the ship?
+
+  The answer is a lifeboat with a second pressure room inside, joined to yours by a tunnel and held on by one clamp. That clamp must not open until the pressure in the tunnel is gone.
+
+  In 2011 six divers were still in their pressure room when the Koosha 1 went down in the Persian Gulf. In 1983 five men were killed on the Byford Dolphin oil rig when a clamp was opened too soon.
+
+  Four days is an estimate for a dive to 100 metres, and the 29 tons is our own sum for a 60 cm opening. This is a 3D animation: the ships, the rig and the people are illustrations, not the real ones, and emptying the tunnel is sped up.
+
+  What should we take apart next?
+
+claims:
+  - {id: c1, status: estimate, text: "Coming back to surface pressure from 100 metres takes about four days: about a day per 100 feet, plus a day.", sources: ["https://dan.org/?p=14863"]}
+  - {id: c2, status: fact, text: "Six divers died in their pressure room when the Koosha 1 sank in the Persian Gulf in October 2011.", sources: ["https://en.radiozamaneh.com/6560"]}
+  - {id: c3, status: fact, text: "In 1983 a clamp was opened too soon on the Byford Dolphin rig and five men were killed.", sources: ["https://en.wikipedia.org/wiki/Byford_Dolphin"]}
+  - {id: c4, status: estimate, text: "The pressure in the tunnel pushes the boat away with about 29 tons: 10 bar on a 60 cm opening. Our own sum.", sources: ["https://en.wikipedia.org/wiki/Byford_Dolphin"]}
+  - {id: c5, status: fact, text: "Divers' lifeboats must not be releasable while the tunnel is under pressure, and carry warnings so that nobody opens them.", sources: ["https://puc.overheid.nl/doc/PUC_1408_14/1"]}
+checks: []   # frames, sound and every spoken word checked Dec 27; sources in reels3d/room/README.md
+
+photos: {}
+shots: []

@@ -1,6 +1,6 @@
 # The Room You Can't Leave
 
-Deep-sea divers live for weeks in a steel room under pressure. If their ship sinks they can't step out, so the room has to leave the ship: a tunnel, a lifeboat with a second pressure room inside, and one clamp that must not open early. Round 6, idea 2. Built Dec 27, 2026. **Mishu has not watched it yet and has not approved an upload.**
+Deep-sea divers live for weeks in a steel room under pressure. If their ship sinks they can't step out, so the room has to leave the ship: a tunnel, a lifeboat with a second pressure room inside, and one clamp that must not open early. Round 6, idea 2. Built Dec 27, 2026. Mishu watched it and approved the upload on Dec 27, 2026. Episode 0099.
 
 - `models.js`: the ship, the divers' room, tunnel, clamp, pressure panel, lifeboat (outside, inside and cut open), sea, oil rig. `room.js`: the shots. `sound.py`: the mix (`master: natural`). `script.json`: the narration, with the pause after each sentence (`gap`, `gaps`) read by `lib/pace.py`.
 - Weight, not effects: the ship leans further through the whole film and is the clock. There are few loud hits, and each one follows a silence. The climax is a person waiting for a dial to reach zero, so nothing is cut fast there.
