@@ -1,12 +1,12 @@
-episode: 0099-divers-lifeboat.yaml
-→ reelmaker.render3d episodes/0099-divers-lifeboat.yaml
+episode: 0102-string-phone-to-another-city.yaml
+→ reelmaker.render3d episodes/0102-string-phone-to-another-city.yaml
 
-added 3 packages in 2s
+added 3 packages in 3s
 Installing dependencies...
 Switching to root user to install dependencies...
 Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
-Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
 Hit:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease
+Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
 Hit:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease
 Hit:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease
 Hit:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease
@@ -89,7 +89,7 @@ Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encod
 Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
 Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
 Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
-Fetched 22.2 MB in 1s (39.7 MB/s)
+Fetched 22.2 MB in 0s (80.0 MB/s)
 Selecting previously unselected package fonts-ipafont-gothic.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 215505 files and directories currently installed.)
 Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
@@ -194,13 +194,13 @@ Downloading Chrome Headless Shell 153.0.8010.12 (playwright chromium-headless-sh
 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 114.3 MiB
 Chrome Headless Shell 153.0.8010.12 (playwright chromium-headless-shell v1243) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1243
 0 frames 0.00 s/frame
-rendering frames 0 to 5731 of 5731 with 4 browsers
+rendering frames 0 to 5744 of 5744 with 4 browsers
 0 frames 0.03 s/frame
-0 frames 0.02 s/frame
-0 frames 0.01 s/frame
-0 frames 0.01 s/frame
-95.52 s
-3D reel: /home/runner/work/reelmaker/reelmaker/out/0099-divers-lifeboat/upload.mp4 (98 MB, 95.5 s)
-video: /home/runner/work/reelmaker/reelmaker/out/0099-divers-lifeboat/upload.mp4
-review: /home/runner/work/reelmaker/reelmaker/review/0099
-master: kept upload.mp4 as master-0099 (ep-a9cfb5f5600c20d0)
+0 frames 0.05 s/frame
+0 frames 0.03 s/frame
+0 frames 0.10 s/frame
+95.73 s
+3D reel: /home/runner/work/reelmaker/reelmaker/out/0102-string-phone-to-another-city/upload.mp4 (92 MB, 95.7 s)
+video: /home/runner/work/reelmaker/reelmaker/out/0102-string-phone-to-another-city/upload.mp4
+review: /home/runner/work/reelmaker/reelmaker/review/0102
+master: kept upload.mp4 as master-0102 (ep-18221499e9af6842)
