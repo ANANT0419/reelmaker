@@ -1,7 +1,7 @@
 # A slide from the 100th floor
 
 You are on the 100th floor, the alarm goes, and there is a slide. A what-if from our own sums, and the reel says so.
-Asked for by Mishu on Dec 27, 2026 ("let's build them", idea 1 of round 7). Upload not approved yet.
+Asked for by Mishu on Dec 27, 2026 ("let's build them", idea 1 of round 7). Mishu approved the upload the same day (episode 0101).
 
 - `models.js`: the slide as one path (straight, coiled, or with its last four turns reversed), tower, city, school, ear. `slide.js`: the shots. `sound.py`: the mix (`master: natural`). `script.json`: the narration (Orpheus, "dan", `lib/pace.py` for the pauses). `sums.py`: every number.
 - `assets/`: Poly Haven, CC0: kloofendal_48d_partly_cloudy_puresky.
