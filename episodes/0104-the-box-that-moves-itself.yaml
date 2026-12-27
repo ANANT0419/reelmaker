@@ -2,7 +2,7 @@
 # scenes, voice and sound are in reels3d/box/, rendered by reelmaker/render3d.py.
 id: "0104"
 slug: the-box-that-moves-itself
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/box
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
