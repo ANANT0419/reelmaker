@@ -23,6 +23,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
+      - continue-on-error: true   # without the stats it still posts, oldest reel first
+        uses: actions/checkout@v4   # our numbers live in a private repo (docs/25-private-repo.md)
+        with: {repository: ANANT0419/reelmaker-private, token: "${{ secrets.PRIVATE_REPO_TOKEN }}", path: private}
       - name: anything due?
         id: plan
         env:

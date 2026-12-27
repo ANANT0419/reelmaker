@@ -11,8 +11,8 @@ Baseline ("typical reel"): the median views of public reels that are 24 h to 10 
 least 5 views (the zero-view distribution failures are left out so they don't drag it down). It uses
 current views, which slightly overstates a 24-h median, so the trigger errs on the strict side.
 
-  python -m reelmaker.doubledown check   read status/stats.json, record new breakouts in
-                                         status/doubledown.json, push a phone alert for each
+  python -m reelmaker.doubledown check   read private/status/stats.json, record new breakouts in
+                                         private/status/doubledown.json, push a phone alert for each
   python -m reelmaker.doubledown list    show breakouts and their follow-ups
 """
 import json
@@ -21,9 +21,11 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from reelmaker import private
+
 ROOT = Path(__file__).resolve().parent.parent
-STATS = ROOT / "status" / "stats.json"
-OUT = ROOT / "status" / "doubledown.json"
+STATS = private.STATUS / "stats.json"
+OUT = private.STATUS / "doubledown.json"
 MULTIPLE = 5.0
 WINDOW = timedelta(hours=48)
 MAX_FOLLOWUPS = 3
@@ -72,7 +74,7 @@ def detect(stats: dict, now: datetime | None = None) -> tuple[float | None, list
 
 def check() -> int:
     if not STATS.exists():
-        print("no status/stats.json yet"); return 0
+        print("no private/status/stats.json yet"); return 0
     stats = json.loads(STATS.read_text())
     median, hits = detect(stats)
     if median is None:
@@ -83,13 +85,13 @@ def check() -> int:
     new = [h for h in hits if h["episode"] not in known]
     rec["hits"] = new + rec["hits"]
     OUT.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
-    print(f"double-down: baseline {median:.0f} views, trigger {MULTIPLE * median:.0f}; {len(new)} new breakout(s)")
+    private.say(f"double-down: baseline {median:.0f} views, trigger {MULTIPLE * median:.0f}; {len(new)} new breakout(s)")
     for h in new:
-        print(f"  {h['episode']} {h['views']} views ({h['multiple']}x) {h['title']}")
+        private.say(f"  {h['episode']} {h['views']} views ({h['multiple']}x) {h['title']}")
         try:
             from reelmaker import notify
-            notify.push(f"Breakout: {h['episode']} at {h['multiple']}x",
-                        f"{h['title']} has {h['views']} views ({h['multiple']}x the usual {median:.0f}). "
+            notify.push(f"Breakout: {h['episode']}",
+                        f"{h['title']} is doing far better than usual. "   # no numbers: the ntfy topic is public
                         f"The pipeline will add up to {MAX_FOLLOWUPS} follow-ups before {h['window_end']} UTC.",
                         priority="default", tags="chart_with_upwards_trend")
         except Exception as e:   # the alert is a courtesy; the record is what the tick reads
