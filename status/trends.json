@@ -1,18 +1,18 @@
 {
- "at": "2026-12-27T19:23:45Z",
+ "at": "2026-12-27T20:23:44Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Vishnu Vishal",
-  "niche:palace vs arsenal",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:National Payments Corporation of India",
   "world:The Further Mis-Adventures of Cliff Booth",
-  "world:Werwulf"
+  "world:Werwulf",
+  "world:patriots playoff chances"
  ],
  "topics": [
   {
@@ -56,7 +56,7 @@
      "project": null,
      "rank": 3,
      "views": 539928,
-     "ratio": 37.3,
+     "ratio": 31.2,
      "level": "hot",
      "world": true
     },
@@ -68,7 +68,7 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 370300,
-     "ratio": 37.3,
+     "ratio": 31.2,
      "level": "hot",
      "world": true
     }
@@ -93,25 +93,6 @@
    ]
   },
   {
-   "topic": "niche:palace vs arsenal",
-   "name": "palace vs arsenal",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:palace vs arsenal",
-     "query": "palace vs arsenal",
-     "traffic": 20000,
-     "news": [
-      "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea"
-     ],
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -125,7 +106,7 @@
      "project": "en.wikipedia",
      "rank": 6,
      "views": 99700,
-     "ratio": 9.2,
+     "ratio": 14.6,
      "level": "hot",
      "world": true
     }
@@ -145,7 +126,7 @@
      "project": null,
      "rank": 4,
      "views": 534810,
-     "ratio": 25.4,
+     "ratio": 29.8,
      "level": "hot",
      "world": true
     }
@@ -232,6 +213,26 @@
    ]
   },
   {
+   "topic": "world:patriots playoff chances",
+   "name": "patriots playoff chances",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "world:patriots playoff chances",
+     "query": "patriots playoff chances",
+     "traffic": 100000,
+     "news": [
+      "Week 16 Saturday doubleheader: What We Learned from Bengals-Colts, Commanders-Vikings"
+     ],
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
    "topic": "archaeology-news",
    "name": "Archaeology and heritage news",
    "state": "watch",
@@ -243,7 +244,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 4,
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -305,10 +306,10 @@
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
-     "query": "wwe smackdown",
-     "traffic": 200,
+     "query": "mammootty",
+     "traffic": 100,
      "news": [
-      "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight"
+      "Mammootty&apos;s New Film Is Called Mela, But Did You Know He Starred In A 1980 Film With The Same Name?"
      ],
      "level": "rising"
     },
@@ -501,7 +502,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -552,7 +553,7 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 9,
+     "hours": 10,
      "level": "rising"
     }
    ]
@@ -571,25 +572,6 @@
      "traffic": 100,
      "news": [
       "Irandu Vaanam Movie Review: A gentle tale of defiant love"
-     ],
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:max dowman",
-   "name": "max dowman",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:max dowman",
-     "query": "max dowman",
-     "traffic": 200,
-     "news": [
-      "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea"
      ],
      "level": "rising"
     }
