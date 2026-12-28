@@ -1,11 +1,13 @@
 {
- "at": "2026-12-27T21:23:48Z",
+ "at": "2026-12-28T00:23:46Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
+  "archaeology-news",
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -55,7 +57,7 @@
      "project": null,
      "rank": 3,
      "views": 539928,
-     "ratio": 31.2,
+     "ratio": 29.9,
      "level": "hot",
      "world": true
     },
@@ -67,9 +69,37 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 370300,
-     "ratio": 31.2,
+     "ratio": 29.9,
      "level": "hot",
      "world": true
+    }
+   ]
+  },
+  {
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "sciencedaily",
+     "topic": "archaeology-news",
+     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+     "hours": 9,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "archaeology-news",
+     "title": "أشياء غريبة تم العثور عليها في أماكن قديمة 🔍 #اكتشاف #تاريخ #غرائب",
+     "url": "https://youtube.com/shorts/vJ6FPdGIDts",
+     "channel": "إكتشافات-مينا",
+     "views": 66470,
+     "hours": 12,
+     "views_per_hour": 5588,
+     "level": "hot"
     }
    ]
   },
@@ -92,6 +122,47 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
+     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
+     "channel": "TJ talks",
+     "views": 2008659,
+     "hours": 42,
+     "views_per_hour": 47263,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
+     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
+     "channel": "Sakshi TV Live",
+     "views": 449305,
+     "hours": 40,
+     "views_per_hour": 11192,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "క్యూలో ఉండలేక మధ్య నుండే #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
+     "url": "https://youtube.com/shorts/89FsPTsENKA",
+     "channel": "Sakshi TV Live",
+     "views": 266832,
+     "hours": 40,
+     "views_per_hour": 6688,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -105,7 +176,7 @@
      "project": "en.wikipedia",
      "rank": 6,
      "views": 99700,
-     "ratio": 14.6,
+     "ratio": 14.9,
      "level": "hot",
      "world": true
     }
@@ -125,7 +196,7 @@
      "project": null,
      "rank": 4,
      "views": 534810,
-     "ratio": 29.8,
+     "ratio": 29.3,
      "level": "hot",
      "world": true
     }
@@ -165,7 +236,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 116200,
-     "ratio": 61.4,
+     "ratio": 59.9,
      "level": "hot",
      "world": true
     }
@@ -185,7 +256,7 @@
      "project": null,
      "rank": 10,
      "views": 186628,
-     "ratio": 10.1,
+     "ratio": 11.0,
      "level": "hot",
      "world": true
     }
@@ -205,26 +276,9 @@
      "project": null,
      "rank": 8,
      "views": 423713,
-     "ratio": 15.2,
+     "ratio": 14.7,
      "level": "hot",
      "world": true
-    }
-   ]
-  },
-  {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "sciencedaily",
-     "topic": "archaeology-news",
-     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 6,
-     "level": "rising"
     }
    ]
   },
@@ -240,7 +294,7 @@
      "article": "Thiruvathira",
      "yesterday": 155,
      "median30": 44,
-     "ratio": 3.6,
+     "ratio": 3.5,
      "level": "rising"
     }
    ]
@@ -257,7 +311,7 @@
      "name": "Burns Night (Scotland)",
      "date": "2027-01-25",
      "post_on": "2027-01-25",
-     "days_left": 29,
+     "days_left": 28,
      "peak_last_year": 30323,
      "kind": "festival",
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
@@ -277,18 +331,18 @@
      "topic": "christmas-history",
      "article": "Christmas",
      "yesterday": 22316,
-     "median30": 8999,
-     "ratio": 2.5,
+     "median30": 9141,
+     "ratio": 2.4,
      "level": "rising"
     },
     {
      "source": "gtrends",
      "geo": "IN",
      "topic": "christmas-history",
-     "query": "mammootty",
+     "query": "delhi weather",
      "traffic": 100,
      "news": [
-      "Mammootty&apos;s New Film Is Called Mela, But Did You Know He Starred In A 1980 Film With The Same Name?"
+      "Delhi wakes up to foggy Christmas morning, air quality &apos;very poor&apos;"
      ],
      "level": "rising"
     },
@@ -355,7 +409,7 @@
      "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 40,
+     "days_left": 39,
      "peak_last_year": 5849,
      "kind": "astronomy",
      "angle": "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring",
@@ -376,7 +430,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 19,
+     "days_left": 18,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -397,7 +451,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 13,
+     "days_left": 12,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -418,7 +472,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 17,
+     "days_left": 16,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -439,7 +493,7 @@
      "name": "Lunar New Year (Year of the Fire Goat)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 40,
+     "days_left": 39,
      "peak_last_year": 148558,
      "kind": "festival",
      "angle": "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links",
@@ -460,7 +514,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 4,
+     "days_left": 3,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -481,7 +535,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 5,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -498,7 +552,7 @@
      "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
      "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa D",
      "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-     "hours": 1,
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -515,7 +569,7 @@
      "topic": "niche:Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  3",
      "title": "Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  30 for Makaravilakku",
      "url": "https://www.thehindu.com/news/national/kerala/sabarimala-mandalam-pilgrimage-season-concludes-temple-to-reopen-on-december-30-for-makaravilakku/article71862501.ece",
-     "hours": 0,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -532,26 +586,7 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 11,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:indian idol winner legends return",
-   "name": "indian idol winner legends return",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:indian idol winner legends return",
-     "query": "indian idol winner legends return",
-     "traffic": 2000,
-     "news": [
-      "Indian Idol Legends Return: Top 6 duos to battle it out for the winner&apos;s title in the grand finale"
-     ],
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -568,7 +603,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 10,
+     "days_left": 9,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -589,7 +624,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 7,
+     "days_left": 6,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -610,7 +645,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 7,
+     "days_left": 6,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -631,7 +666,7 @@
      "name": "Ramadan begins",
      "date": "2027-02-08",
      "post_on": "2027-02-07",
-     "days_left": 42,
+     "days_left": 41,
      "peak_last_year": 151579,
      "kind": "festival",
      "angle": "the lunar calendar; India's oldest mosque (Cheraman Juma, Kodungallur: tradition says 629 AD, label tradition)",
@@ -652,7 +687,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 29,
+     "days_left": 28,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -673,7 +708,7 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 18,
+     "days_left": 17,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
@@ -686,7 +721,7 @@
      "topic": "sankranti",
      "title": "Anbumani urges govt. to give 2 sugar cane stalks as Pongal gift",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-urges-govt-to-give-2-sugar-cane-stalks-as-pongal-gift/article71861643.ece",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -703,7 +738,7 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 25,
+     "days_left": 24,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
@@ -724,7 +759,7 @@
      "name": "Vasant Panchami / Saraswati Puja",
      "date": "2027-02-11",
      "post_on": "2027-02-10",
-     "days_left": 45,
+     "days_left": 44,
      "peak_last_year": 96547,
      "kind": "festival",
      "angle": "the Saraswati river: myth, satellite paleochannels and Harappan sites",
@@ -745,7 +780,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 16,
+     "days_left": 15,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -766,7 +801,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 19,
+     "days_left": 18,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
