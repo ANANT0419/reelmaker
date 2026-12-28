@@ -1,12 +1,11 @@
 {
- "at": "2026-12-28T18:23:47Z",
+ "at": "2026-12-28T19:23:45Z",
  "fire": [
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Bigg Boss Kannada season 13",
   "world:Harry Potter (TV series)",
@@ -79,25 +78,6 @@
      "rank": 32,
      "views": 17600,
      "day": "2026-12-27",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "🔴LIVE: ஸ்ரீரங்கம் கோயில் வைகுந்த ஏகாதசி பெருவிழா 2026 இராப்பத்து உற்சவம் 9-ம்  திருநாள் (நண்பகல்)",
-     "url": "https://youtube.com/shorts/vqDv_Wwk3oE",
-     "channel": "Stv Bakthi ",
-     "views": 20471,
-     "hours": 1,
-     "views_per_hour": 20471,
      "level": "hot"
     }
    ]
@@ -266,28 +246,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "digger",
-     "traffic": 100,
-     "news": [
-      "The year in flops, from &apos;Digger&apos; to &apos;Madden,&apos; and what lessons Hollywood can learn from them"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "how did the today show hosts announce emilie ikeda&apos;s baby birth",
-     "traffic": 1000,
-     "news": [
-      "‘Today’s Emilie Ikeda Welcomes First Baby Early After ‘Dramatic’ Delivery"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -636,15 +594,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "sankranti",
-     "title": "Telangana RTC announces 7,308 special buses in view of Sankranti rush",
-     "url": "https://www.thehindu.com/news/national/telangana/telangana-rtc-announces-7308-special-buses-in-view-of-sankranti-rush/article71865981.ece",
-     "hours": 0,
-     "level": "rising"
     }
    ]
   },
