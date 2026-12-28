@@ -1,12 +1,11 @@
 {
- "at": "2026-12-28T06:24:03Z",
+ "at": "2026-12-28T07:23:50Z",
  "fire": [
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Bigg Boss Kannada season 13",
   "world:Harry Potter (TV series)",
@@ -84,36 +83,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
-     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
-     "channel": "Sakshi TV Live",
-     "views": 455330,
-     "hours": 46,
-     "views_per_hour": 9866,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
-     "url": "https://youtube.com/shorts/PWTQYSl2snE",
-     "channel": "Sakshi TV Live",
-     "views": 331563,
-     "hours": 46,
-     "views_per_hour": 7167,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -167,7 +136,7 @@
      "project": null,
      "rank": 7,
      "views": 382687,
-     "ratio": 20.1,
+     "ratio": 29.3,
      "level": "hot",
      "world": true
     }
@@ -245,7 +214,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 15,
+     "hours": 16,
      "level": "rising"
     }
    ]
@@ -260,9 +229,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 108,
-     "median30": 45,
-     "ratio": 2.4,
+     "yesterday": 155,
+     "median30": 44,
+     "ratio": 3.5,
      "level": "rising"
     }
    ]
@@ -295,11 +264,20 @@
    "why": "rising or upcoming",
    "signals": [
     {
+     "source": "wiki",
+     "topic": "christmas-history",
+     "article": "Christmas",
+     "yesterday": 22316,
+     "median30": 9141,
+     "ratio": 2.4,
+     "level": "rising"
+    },
+    {
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
      "query": "blueface",
-     "traffic": 200,
+     "traffic": 500,
      "news": [
       "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both"
      ],
@@ -494,7 +472,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -511,7 +489,7 @@
      "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
      "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa D",
      "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -545,7 +523,7 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 20,
+     "hours": 21,
      "level": "rising"
     }
    ]
@@ -562,7 +540,7 @@
      "topic": "niche:Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
      "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
      "url": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -690,15 +668,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "sankranti",
-     "title": "Anbumani urges govt. to give 2 sugar cane stalks as Pongal gift",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-urges-govt-to-give-2-sugar-cane-stalks-as-pongal-gift/article71861643.ece",
-     "hours": 7,
-     "level": "rising"
     }
    ]
   },
@@ -1019,6 +988,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
