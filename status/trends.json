@@ -1,11 +1,12 @@
 {
- "at": "2026-12-28T07:23:50Z",
+ "at": "2026-12-28T18:23:47Z",
  "fire": [
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Bigg Boss Kannada season 13",
   "world:Harry Potter (TV series)",
@@ -28,7 +29,7 @@
      "project": null,
      "rank": 5,
      "views": 461954,
-     "ratio": 29.9,
+     "ratio": 23.5,
      "level": "hot",
      "world": true
     },
@@ -40,7 +41,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 316700,
-     "ratio": 29.9,
+     "ratio": 23.5,
      "level": "hot",
      "world": true
     }
@@ -83,6 +84,25 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "🔴LIVE: ஸ்ரீரங்கம் கோயில் வைகுந்த ஏகாதசி பெருவிழா 2026 இராப்பத்து உற்சவம் 9-ம்  திருநாள் (நண்பகல்)",
+     "url": "https://youtube.com/shorts/vqDv_Wwk3oE",
+     "channel": "Stv Bakthi ",
+     "views": 20471,
+     "hours": 1,
+     "views_per_hour": 20471,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -96,7 +116,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 116800,
-     "ratio": 14.9,
+     "ratio": 16.9,
      "level": "hot",
      "world": true
     }
@@ -136,7 +156,7 @@
      "project": null,
      "rank": 7,
      "views": 382687,
-     "ratio": 29.3,
+     "ratio": 20.1,
      "level": "hot",
      "world": true
     }
@@ -156,7 +176,7 @@
      "project": "en.wikipedia",
      "rank": 6,
      "views": 105100,
-     "ratio": 39.9,
+     "ratio": 46.7,
      "level": "hot",
      "world": true
     }
@@ -176,7 +196,7 @@
      "project": null,
      "rank": 10,
      "views": 185452,
-     "ratio": 11.0,
+     "ratio": 10.0,
      "level": "hot",
      "world": true
     }
@@ -196,26 +216,9 @@
      "project": null,
      "rank": 8,
      "views": 320848,
-     "ratio": 14.7,
+     "ratio": 10.8,
      "level": "hot",
      "world": true
-    }
-   ]
-  },
-  {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "sciencedaily",
-     "topic": "archaeology-news",
-     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 16,
-     "level": "rising"
     }
    ]
   },
@@ -229,9 +232,9 @@
      "source": "wiki",
      "topic": "arudra",
      "article": "Thiruvathira",
-     "yesterday": 155,
-     "median30": 44,
-     "ratio": 3.5,
+     "yesterday": 108,
+     "median30": 45,
+     "ratio": 2.4,
      "level": "rising"
     }
    ]
@@ -264,30 +267,25 @@
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "wiki",
+     "source": "gtrends",
+     "geo": "IN",
      "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 22316,
-     "median30": 9141,
-     "ratio": 2.4,
+     "query": "digger",
+     "traffic": 100,
+     "news": [
+      "The year in flops, from &apos;Digger&apos; to &apos;Madden,&apos; and what lessons Hollywood can learn from them"
+     ],
      "level": "rising"
     },
     {
      "source": "gtrends",
      "geo": "US",
      "topic": "christmas-history",
-     "query": "blueface",
-     "traffic": 500,
+     "query": "how did the today show hosts announce emilie ikeda&apos;s baby birth",
+     "traffic": 1000,
      "news": [
-      "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both"
+      "‘Today’s Emilie Ikeda Welcomes First Baby Early After ‘Dramatic’ Delivery"
      ],
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
      "level": "rising"
     },
     {
@@ -308,7 +306,21 @@
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
      "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You (Magical Christmas Mix)",
      "level": "rising"
     },
     {
@@ -330,6 +342,13 @@
      "via": "buffer",
      "topic": "christmas-history",
      "item": "All I Want For Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "socialketchup",
+     "topic": "christmas-history",
+     "item": "From Doomsday reactions to Christmas celebrations, these trends and conversations ruled social media this week",
      "level": "rising"
     }
    ]
@@ -461,86 +480,35 @@
    ]
   },
   {
-   "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
-   "name": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "livescience",
-     "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
-     "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
-     "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 15,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
-   "name": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
+   "topic": "niche:BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
+   "name": "BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
-     "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa D",
-     "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-     "hours": 4,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's da",
-   "name": "Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's da",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's da",
-     "title": "Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's day",
-     "url": "https://www.thehindu.com/news/national/odisha/security-beefed-up-in-puri-for-pilgrim-rush-at-jagannath-temple-on-new-years-day/article71863937.ece",
+     "topic": "niche:BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
+     "title": "BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
+     "url": "https://www.thehindu.com/news/national/telangana/brs-conceded-63-of-krishna-water-to-ap-leaving-37-to-telangana-says-uttam/article71866258.ece",
      "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:What sort of contacts did ancient Rome and China have?",
-   "name": "What sort of contacts did ancient Rome and China have?",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "livescience",
-     "topic": "niche:What sort of contacts did ancient Rome and China have?",
-     "title": "What sort of contacts did ancient Rome and China have?",
-     "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 21,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
-   "name": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
+   "topic": "niche:Evergreen melodies, Shiva’s cosmic dance enthral audience at Rapadi",
+   "name": "Evergreen melodies, Shiva’s cosmic dance enthral audience at Rapadi",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
-     "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
-     "url": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
-     "hours": 7,
+     "topic": "niche:Evergreen melodies, Shiva’s cosmic dance enthral audience at Rapadi",
+     "title": "Evergreen melodies, Shiva’s cosmic dance enthral audience at Rapadi",
+     "url": "https://www.thehindu.com/news/national/kerala/evergreen-melodies-shivas-cosmic-dance-enthral-audience-at-rapadi/article71864793.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -668,6 +636,15 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "sankranti",
+     "title": "Telangana RTC announces 7,308 special buses in view of Sankranti rush",
+     "url": "https://www.thehindu.com/news/national/telangana/telangana-rtc-announces-7308-special-buses-in-view-of-sankranti-rush/article71865981.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
@@ -761,88 +738,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-27T18:23:49Z",
+   "fetched": "2026-12-28T18:23:47Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
-     "name": "Christmas Cheer",
-     "by": "Mandy Madison",
-     "n": 244
-    },
-    {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 190
+     "n": 208
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 144
+     "n": 182
     },
     {
-     "name": "The End Of The World (From “Avengers: Doomsday”)",
-     "by": "SIENNA SPIRO",
-     "n": 95
+     "name": "Christmas Cheer",
+     "by": "Mandy Madison",
+     "n": 180
     },
     {
      "name": "Back In Black",
      "by": "AC/DC",
-     "n": 88
+     "n": 100
     },
     {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
-     "n": 85
+     "name": "The End Of The World (From “Avengers: Doomsday”)",
+     "by": "SIENNA SPIRO",
+     "n": 90
     },
     {
      "name": "Last Christmas (Instrumental)",
      "by": "Wham!",
-     "n": 76
+     "n": 84
     },
     {
      "name": "Kangana Tera Ni",
      "by": "Abeer Arora",
-     "n": 63
+     "n": 79
     },
     {
-     "name": "Training Season (Live from the Royal Albert Hall)",
-     "by": "Dua Lipa",
-     "n": 59
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
+     "n": 79
     },
     {
      "name": "Snowman",
      "by": "Sia",
-     "n": 59
-    },
-    {
-     "name": "Margaret (feat. Bleachers)",
-     "by": "Lana Del Rey",
-     "n": 57
+     "n": 76
     },
     {
      "name": "Не виновен",
      "by": "ICEGERGERT, A-THIS 52",
-     "n": 57
+     "n": 67
+    },
+    {
+     "name": "Training Season (Live from the Royal Albert Hall)",
+     "by": "Dua Lipa",
+     "n": 63
+    },
+    {
+     "name": "All I Want For Christmas Is You (Magical Christmas Mix)",
+     "by": "Mariah Carey",
+     "n": 60
     },
     {
      "name": "Aura Farming",
      "by": "Mustafa Saboori",
-     "n": 53
+     "n": 59
     },
     {
      "name": "SOMETHING LOVELY",
      "by": "Zuze",
-     "n": 53
+     "n": 57
     },
     {
      "name": "It's the Most Wonderful Time of the Year",
      "by": "Andy Williams",
-     "n": 50
+     "n": 56
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-27T18:23:49Z",
+   "fetched": "2026-12-28T18:23:47Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -860,7 +837,7 @@
    ]
   },
   "socialbee": {
-   "fetched": "2026-12-27T18:23:49Z",
+   "fetched": "2026-12-28T18:23:47Z",
    "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/",
    "items": [
     {
@@ -869,7 +846,7 @@
    ]
   },
   "metricool": {
-   "fetched": "2026-12-27T18:23:49Z",
+   "fetched": "2026-12-28T18:23:47Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -915,7 +892,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-27T18:23:49Z",
+   "fetched": "2026-12-28T18:23:47Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -960,13 +937,13 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-27T18:23:49Z",
+   "fetched": "2026-12-28T18:23:47Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
-     "name": "From 2027 manifestations to the Krillion craze, these trends and conversations ruled social media this week",
-     "date": "Fri, 18 Dec 2026",
-     "url": "https://www.socialketchup.in/whats-trending/trends-roundup-12921449"
+     "name": "From Doomsday reactions to Christmas celebrations, these trends and conversations ruled social media this week",
+     "date": "Mon, 28 Dec 2026",
+     "url": "https://www.socialketchup.in/whats-trending/social-media-this-week-12944348"
     }
    ]
   },

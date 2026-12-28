@@ -14,6 +14,18 @@ DESIGNS={
  'pavement':dict(lift=.95,sat=1.15,con=1.06,words=[('60 KM/H',360,640,YEL),('PAVEMENT',545,640,WHT)]),
  'cable':dict(lift=.62,sat=1.2,con=1.08,words=[('PRESS IT',350,560,WHT),('HE FALLS',530,640,YEL)]),
  'moon':dict(lift=.86,sat=1.2,con=1.06,words=[('THE MOON',672,470,WHT),('IS THE RING',810,570,YEL)]),
+ 'robot':dict(lift=.75,sat=1.2,con=1.08,words=[('STUCK ON',345,560,WHT),('AN ASTEROID',515,820,YEL)]),
+ 'door':dict(lift=.75,sat=1.15,con=1.08,words=[("DON'T OPEN",340,640,WHT),('THIS DOOR',515,700,YEL)]),
+ 'bolt':dict(down=260,lift=.82,sat=1.25,con=1.08,words=[('0.2 SECONDS',350,760,YEL),('TO LET GO',520,560,WHT)]),
+ 'newyears':dict(lift=.85,sat=1.12,con=1.06,words=[('20+',378,340,YEL),('NEW YEARS',575,640,WHT)]),
+ 'tendays':dict(lift=.62,sat=1.15,con=1.05,words=[('10 DAYS',345,520,YEL),('VANISHED',525,640,WHT)]),
+ 'mountain':dict(down=230,lift=.62,sat=1.15,con=1.05,words=[('HIDDEN',325,340,WHT),('3 KM MOUNTAIN',455,800,YEL)]),
+ 'string':dict(lift=.85,sat=1.25,con=1.08,words=[('DELHI TO MUMBAI',335,820,WHT),('ON 1 STRING?',485,720,YEL)]),
+ 'march':dict(lift=.9,sat=1.12,con=1.06,words=[('NEW YEAR',340,540,WHT),('IN MARCH?',500,600,YEL)]),
+ 'king':dict(down=230,lift=.68,sat=1.15,con=1.06,words=[('NEW YEAR?',330,560,WHT),('SLAP THE KING',485,840,YEL)]),
+ 'air':dict(lift=.75,sat=1.15,con=1.06,words=[('ON FIRE?',340,520,WHT),('LET THE AIR OUT',500,880,YEL)]),
+ 'ship':dict(lift=.88,sat=1.25,con=1.08,words=[('400 BOXES',335,560,YEL),('OVERBOARD',500,640,WHT)]),
+ 'tow':dict(lift=.85,sat=1.2,con=1.08,words=[('CAN A JET',340,540,WHT),('TOW A JET?',510,720,YEL)]),
  'slide':dict(lift=.88,sat=1.15,con=1.08,words=[('100',382,350,YEL),('FLOORS DOWN',580,780,WHT)]),
 }
 def make(name,src):
