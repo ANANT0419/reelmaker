@@ -23,7 +23,7 @@ Episode YAML (optional; defaults are derived from the episode when it is missing
     color: subject                    # subject | sacred | pivot | emph (default: the hook shot's colour)
     file: reels3d/sea/cover.jpg       # a picture from this repo instead of a photo (3D reels)
     kind: photo                       # photo | legend | ai  (legend/ai add the truth label)
-  A finished cover (1080x1920, words included) saved as cover-final.jpg next to `file` replaces all of this (docs/18, section 9).
+  A finished cover (1080x1920, words included) saved as covers/<id>.jpg replaces all of this (docs/18, section 9).
 
   python -m reelmaker.cover episodes/0051-*.yaml [--sheet] [--out DIR]
   python -m reelmaker.cover set-youtube [ID ...]   set the cover as the YouTube thumbnail of every uploaded
@@ -116,10 +116,13 @@ def _photo(ep: dict, key: str, cache: Path) -> Image.Image:
 
 
 def _finished(ep: dict) -> Image.Image | None:
-    """A cover that is already complete (words included): `cover-final.jpg` next to cover.file. Used exactly as it is."""
+    """A cover that is already complete (words included), used exactly as it is: `covers/<id>.jpg`, or
+    `cover-final.jpg` next to cover.file."""
     own = (ep.get("cover") or {}).get("file")
-    f = (ROOT / own).with_name("cover-final.jpg") if own else None
-    if not (f and f.exists()):
+    f = ROOT / "covers" / f"{ep['id']}.jpg"
+    if not f.exists() and own:
+        f = (ROOT / own).with_name("cover-final.jpg")
+    if not f.exists():
         return None
     im = Image.open(f).convert("RGB")
     if im.size != (W, H):
