@@ -1,0 +1,36 @@
+# Episode 0109: "Marry me, on the Moon", sixty mirrors that turn the full Moon into a diamond ring. 3D reel, narrator Leo.
+# Scenes, voice, sound, sums and the claims table are in reelmaker-private, reels3d/moon/; the approved file itself is
+# posted (release master-0109, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0109"
+slug: marry-me-on-the-moon
+status: ready
+format: 3d
+reel3d: reels3d/moon
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "How to Turn the Moon Into a Diamond Ring"
+voice: orpheus-leo
+hashtags: ["#Moon", "#Space", "#Engineering", "#Shorts"]
+cover: {text: "The Moon is *the ring*", kicker: "MARRY ME", file: reels3d/moon/cover-final.jpg, color: subject}
+description: |
+  You want to propose, so you write it on the Moon. A laser loses to the Sun. Robots raking the dust into shadows lose to the full Moon. So stop fighting the Sun, and use it.
+
+  The real parts: Pizza Hut really did look into putting its logo on the Moon with a laser, in 1999. Drawing on the Moon with raked shadows is a real American patent, and it says the picture vanishes at full Moon. And flat mirrors in space really do flash sunlight at the ground: Iridium satellites did it by accident, and Russia did it on purpose in 1993.
+
+  The ring of mirrors on the Moon is our own idea, with our own sums. A mirror 1,000 feet wide would look about twice as bright as the patch of full Moon behind it. The Sun's slow crawl across the Moon's sky gives you about one hour. And sunlight spreads, so the flash is about 2,200 miles wide when it reaches the Earth. Nobody has built anything like it, and every mirror would need its own exact tilt.
+
+  Sources: Tasting Table on Pizza Hut's Moon logo; patent US8515595; Wikipedia on satellite flares and on Znamya. This is a 3D animation and not to scale: the Moon is drawn far too close, and the mirrors, robots and people far too big. Moon pictures: NASA's Scientific Visualization Studio.
+
+  Would you say yes?
+
+claims:
+  - {id: c1, status: fact, text: "Pizza Hut looked into drawing its logo on the Moon with a laser in 1999.", sources: ["https://www.tastingtable.com/2245847/old-school-pizza-chain-moon-logo-lasers/"]}
+  - {id: c2, status: estimate, text: "Making a Texas-sized patch of the Moon 1% brighter takes about 9.5 terawatts, about half the power humanity uses. Our own sum.", sources: []}
+  - {id: c3, status: fact, text: "A patent describes drawing on the Moon with shadows from ridges raked in the dust; the picture vanishes at full Moon.", sources: ["https://patents.google.com/patent/US8515595"]}
+  - {id: c4, status: estimate, text: "To be seen from Earth a line must be about 60 miles thick; writing the words takes about 3,000 robots a year of non-stop raking. Our own sums.", sources: []}
+  - {id: c5, status: fact, text: "Flat mirrors in space flash sunlight at the ground: Iridium satellite flares, and Russia's Znamya mirror in 1993.", sources: ["https://en.wikipedia.org/wiki/Satellite_flare", "https://en.wikipedia.org/wiki/Znamya_(satellite)"]}
+  - {id: c6, status: estimate, text: "A 1,000-foot mirror on the Moon would look about 2.4 times as bright as the patch of full Moon behind it. The ring of 60 mirrors is our own idea; nobody has built one.", sources: []}
+  - {id: c7, status: estimate, text: "The flash passes in about an hour and is about 2,200 miles wide at the Earth, because the Sun is half a degree wide. Our own sums.", sources: []}
+checks: []   # frames, sound and every spoken word checked Dec 28
+
+photos: {}
+shots: []
