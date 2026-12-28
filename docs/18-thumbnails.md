@@ -107,3 +107,9 @@ Prompt lessons: "photoreal background detail", "realistic lighting" and "real pe
 - Meta: IG user media (cover_url, thumb_offset), https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
 - Our probes: branch `probe/thumbs-traffic` (Actions logs; throwaway), contact sheets kept out of the repo (third-party images).
 - Not verified: Instagram's own announcement of the 3:4 grid (help pages render client-side). The crop sizes used here are the commonly reported ones; the sheet shows both crops anyway.
+
+### Lessons from the 15 scheduled reels (Dec 28)
+- Text-only prompts gave the best people. Name the job, the clothes, the feeling and one odd thing happening.
+- When the model keeps getting a shape wrong (it always drew the towing jet nose-on), roughly draw the right shape over its own picture and let it repaint that. One pass fixed it.
+- Check wrists for watches in period scenes, ropes for a second strand, and hulls and panels for fake writing.
+- Vary the person from cover to cover. Finished covers live in `covers/<id>.jpg`.
