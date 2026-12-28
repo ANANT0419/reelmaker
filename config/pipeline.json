@@ -1,10 +1,11 @@
 {
  "_about": "Pipeline settings the owner (or the dashboard) may change. Read by reelmaker/posting.py and the watchdog. Times are India time (IST).",
  "youtube_slots_ist": [
+  "05:00",
   "08:00",
-  "13:00",
-  "19:00"
+  "22:30"
  ],
+ "_about_slots": "US audience (owner, Dec 28), docs/15-growth.md section 10. YouTube 05:00 08:00 22:30 IST = 18:30 21:30 12:00 New York; Instagram 05:30 08:30 21:30 IST = 19:00 22:00 11:00 New York (winter time; from mid-March to early November New York is one hour later on the clock)",
  "buffer_min": 0,
  "buffer_max": 20,
  "paused": false,
@@ -16,12 +17,12 @@
  "research_new_batches": false,
  "_about_research": "true = the hourly tick researches new batches when the buffer is low. Owner, Dec 10: on again; Indian temples only for now, per docs/15-growth.md (Strategy + section 5): 'Why…?' living traditions, then-vs-now old photos, hidden details, ~30% trend-pegged; 35–50 s; question titles. 3 a day.",
  "instagram_slots_ist": [
-  "12:00",
-  "18:30",
+  "05:30",
+  "08:30",
   "21:30"
  ],
  "instagram_delay_hours": 24,
- "instagram_order": ["0108", "0107", "0106", "0105", "0101", "0103", "0102", "0104", "0100", "0097", "0098", "0099", "0096", "0095", "0094"],
+ "instagram_order": ["0108", "0107", "0106", "0101", "0097", "0105", "0103", "0102", "0104", "0100", "0098", "0099", "0096", "0095", "0094"],
  "builder": "mac",
  "_about_builder": "Where review builds (render-check: photo scouting and rendering) run. mac = the owner's Mac (self-hosted runner, vars.REVIEW_RUNNER). github = GitHub's own cloud runner (free; the repo is public; no Mac needed, videos reach the owner via the previews branch and the run's artifact). Read from main by each build. docs/07-pipeline.md 'Where builds run'.",
  "ntfy_topic": "reelmaker-aea68c433066",

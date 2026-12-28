@@ -1015,6 +1015,7 @@ function igModel(){
     if (!v || !v.published || v.viewCount == null || !stAt) return 0; return Number(v.viewCount) / Math.max((stAt - ts(v.published)) / HOUR, 1); };
   const order = (Array.isArray(cfg.instagram_order) ? cfg.instagram_order : []).filter(x => /^\d+$/.test(x)), newest = Math.max(0, ...order.map(Number));
   const rank = id => order.includes(id) ? [0, order.indexOf(id)] : [!order.length || Number(id) > newest ? -1 : 1, -Number(id)];
+  const first = w => w.special && !order.includes(w.id);   // date-tied, unless the owner listed it
   const byRank = (a, b) => { const x = rank(a.id), y = rank(b.id); return x[0] - y[0] || x[1] - y[1]; };
   const slotAtOrAfter = x => { const d0 = istDayStart(x); for (let d = 0; d < 4; d++) for (const s of slots) { const v = slotTime(d0 + d*DAY, s); if (v >= x) return v; } return x; };
   const waiting = [], posted = [];
@@ -1038,7 +1039,7 @@ function igModel(){
   const pool = waiting.map(w => ({...w, slot: slotAtOrAfter(w.ready)}));
   const plan = [];
   for (let k = 0; k < 6 && cursor; k++) {
-    const cand = pool.filter(w => w.slot <= cursor).sort((a,b) => (b.special - a.special) || byRank(a, b));
+    const cand = pool.filter(w => w.slot <= cursor).sort((a,b) => (first(b) - first(a)) || byRank(a, b));
     plan.push({at: cursor, pick: cand[0] || null, open: cursor <= t});
     if (cand[0]) pool.splice(pool.indexOf(cand[0]), 1);
     cursor = slotAtOrAfter(cursor + MIN);

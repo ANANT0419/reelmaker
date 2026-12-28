@@ -1,13 +1,13 @@
 """Instagram Reels on Instagram's own slots (the Instagram API publishes at once; it cannot schedule).
 
 Owner, Dec 10 (docs/15-growth.md §10): YouTube and Instagram are handled separately.
-- Instagram has its own times: config "instagram_slots_ist" (default 12:00 18:30 21:30 IST).
+- Instagram has its own times: config "instagram_slots_ist" (default 12:00 18:30 21:30 IST; US times since Dec 28).
 - YouTube goes first and tests: a reel becomes ready for Instagram "instagram_delay_hours" (default 24)
   after its YouTube public time. Reels with no YouTube upload are ready at once.
 - At each Instagram slot, of the ready reels, the newest goes first (owner, Dec 28: post the newest, strongest
   reels first; before that it was the most YouTube views per hour). config "instagram_order" sets the order of the
   reels it lists, best first; reels newer than those go before them, older ones after. Trend specials are
-  date-tied: they skip the delay and go first.
+  date-tied: they skip the delay and go first, unless they are in that list.
 
 Run every 15 min by .github/workflows/instagram.yml. Each run posts at most ONE reel, only while an
 Instagram slot is open (from the slot until 2 h later, and nothing posted since the slot). It
@@ -143,7 +143,7 @@ def due(now: datetime | None = None) -> list[tuple[str, datetime]]:
     if not slot_open(now):
         return []
     return sorted([r for r in waiting() if r[1] <= now and not _skipped(r[0], now)],
-                  key=lambda r: (not posting.upload_log(r[0]).get("youtube", {}).get("special"), _rank(r[0])))
+                  key=lambda r: (not posting.upload_log(r[0]).get("youtube", {}).get("special") or _rank(r[0])[0] == 0, _rank(r[0])))
 
 
 def views_per_hour(eid: str) -> float:
