@@ -1,21 +1,32 @@
-"""Colour, face light and words for a painted cover (paint.py). poster_words.py picture.png  ->  final.jpg and a check sheet s.jpg.
-The cloud cover's words, places and crop are written in; change them for another reel."""
-from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
+"""Colour and words for a painted cover (paint.py): poster_words.py <design> <picture.png> <out.jpg>
+A design: words as (text, centre y, width, colour), `down` slides the picture down, `lift` < 1 brightens the shadows,
+`face` (x, y, radius) puts a soft light on the face, `sky` rows are cleaned of grain. Words stay between y 265 and 620."""
 import os,sys,cv2,numpy as np
-ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../..')
-W,H=1080,1920;FONT=os.path.join(ROOT,'assets/fonts/Anton-Regular.ttf')
-a=cv2.imread(sys.argv[1]);g=cv2.fastNlMeansDenoisingColored(a,None,3,3,5,15);k=np.zeros(a.shape[:2],'uint8');k[:430]=255;a[k>0]=g[k>0]
-im=Image.fromarray(a[:,:,::-1]).resize((W,H),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
-dn=55;o=Image.new('RGB',(W,H));o.paste(im.crop((0,0,W,200)).resize((W,200+dn),Image.BICUBIC),(0,0));o.paste(im.crop((0,200,W,H-dn)),(0,200+dn))
-im=o.point([int(255*(v/255)**.80) for v in range(256)]*3)
-face=Image.new('L',(W//4,H//4),0);ImageDraw.Draw(face).ellipse((115,160,165,215),fill=80);im=Image.composite(ImageEnhance.Brightness(im).enhance(1.35),im,face.filter(ImageFilter.GaussianBlur(12)).resize((W,H)))
-im=ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.38)).enhance(1.12)
-def line(txt,cy,w,fill):
-    f=ImageFont.truetype(FONT,100);l,t,r,b=f.getbbox(txt);s=int(100*w/(r-l));f=ImageFont.truetype(FONT,s);l,t,r,b=f.getbbox(txt);at=(W/2-(l+r)/2,cy-(t+b)/2)
-    sh=Image.new('L',(W,H),0);ImageDraw.Draw(sh).text((at[0],at[1]+10),txt,font=f,fill=255,stroke_width=10,stroke_fill=255)
-    for rad,k in((40,.55),(8,.75)):
-        q=sh.resize((W//4,H//4)).filter(ImageFilter.GaussianBlur(rad/4)).resize((W,H)).point(lambda v:int(v*k));im.paste((6,20,44),(0,0,W,H),q)
-    ImageDraw.Draw(im).text(at,txt,font=f,fill=fill);print(txt,at[1]+t,at[1]+b)
-line('WALK ON',345,560,'#FFFFFF');line('A CLOUD?',518,720,'#FFD91A')
-im.save('final.jpg',quality=94)
-S=Image.new('RGB',(1500,1000),'#0f0f0f');S.paste(im.resize((562,1000),Image.LANCZOS),(0,0));S.paste(im.resize((180,320),Image.LANCZOS),(620,40));S.paste(Image.open(os.path.join(ROOT,'status/covers/0106.jpg')).convert('RGB').resize((180,320)),(820,40));S.paste(im.crop((0,240,W,1680)).resize((180,240)),(620,400));S.paste(im.crop((300,560,880,1010)),(900,500));S.save('s.jpg')
+from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
+W,H=1080,1920;ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../..');FONT=os.path.join(ROOT,'assets/fonts/Anton-Regular.ttf')
+WHT,YEL='#FFFFFF','#FFD91A'
+DESIGNS={
+ 'cloud':dict(down=55,lift=.80,sat=1.38,con=1.12,sky=430,face=(560,750,100),words=[('WALK ON',345,560,WHT),('A CLOUD?',518,720,YEL)]),
+ 'scream':dict(lift=.88,sat=1.12,con=1.05,words=[('3,000 SCREAMS',340,820,WHT),('1 ICE CREAM',505,820,YEL)]),
+ 'ring':dict(lift=.82,sat=1.2,con=1.08,words=[('STAND STILL',340,640,WHT),('GO 1,670 KM/H',496,860,YEL)]),
+ 'fault':dict(lift=.88,sat=1.15,con=1.08,words=[('OFF BY',345,460,WHT),('4 METRES',515,760,YEL)]),
+ 'slide':dict(lift=.88,sat=1.15,con=1.08,words=[('100',370,400,YEL),('FLOORS DOWN',560,780,WHT)]),
+}
+def make(name,src):
+    d=DESIGNS[name];a=cv2.imread(src)
+    if d.get('sky'):a[:d['sky']]=cv2.fastNlMeansDenoisingColored(a,None,3,3,5,15)[:d['sky']]
+    im=Image.fromarray(a[:,:,::-1]).resize((W,H),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2));n=d.get('down',0)
+    if n:
+        o=Image.new('RGB',(W,H));o.paste(im.crop((0,0,W,200)).resize((W,200+n),Image.BICUBIC),(0,0));o.paste(im.crop((0,200,W,H-n)),(0,200+n));im=o
+    im=im.point([int(255*(v/255)**d['lift']) for v in range(256)]*3)
+    if d.get('face'):
+        x,y,r=(v//4 for v in d['face']);m=Image.new('L',(W//4,H//4),0);ImageDraw.Draw(m).ellipse((x-r,y-r,x+r,y+r),fill=80)
+        im=Image.composite(ImageEnhance.Brightness(im).enhance(1.35),im,m.filter(ImageFilter.GaussianBlur(12)).resize((W,H)))
+    im=ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(d['sat'])).enhance(d['con'])
+    for txt,cy,w,fill in d['words']:
+        f=ImageFont.truetype(FONT,100);l,t,r,b=f.getbbox(txt);f=ImageFont.truetype(FONT,int(100*w/(r-l)));l,t,r,b=f.getbbox(txt);at=(W/2-(l+r)/2,cy-(t+b)/2)
+        sh=Image.new('L',(W,H),0);ImageDraw.Draw(sh).text((at[0],at[1]+10),txt,font=f,fill=255,stroke_width=10,stroke_fill=255)
+        for rad,k in((40,.55),(8,.75)):im.paste((6,20,44),(0,0,W,H),sh.resize((W//4,H//4)).filter(ImageFilter.GaussianBlur(rad/4)).resize((W,H)).point(lambda v:int(v*k)))
+        ImageDraw.Draw(im).text(at,txt,font=f,fill=fill);print(name,txt,round(at[1]+t),round(at[1]+b))
+    return im
+if __name__=='__main__':make(sys.argv[1],sys.argv[2]).save(sys.argv[3],quality=94)
