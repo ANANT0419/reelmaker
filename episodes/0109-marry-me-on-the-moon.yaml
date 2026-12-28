@@ -10,7 +10,7 @@ master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
 upload_title: "How to Turn the Moon Into a Diamond Ring"
 voice: orpheus-leo
 hashtags: ["#Moon", "#Space", "#Engineering", "#Shorts"]
-cover: {text: "The Moon is *your ring*", kicker: "MARRY ME", file: reels3d/moon/cover-final.jpg, color: subject}
+cover: {text: "The Moon is *the ring*", kicker: "MARRY ME", file: reels3d/moon/cover-final.jpg, color: subject}
 description: |
   You want to propose, so you write it on the Moon. A laser loses to the Sun. Robots raking the dust into shadows lose to the full Moon. So stop fighting the Sun, and use it.
 

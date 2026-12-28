@@ -13,6 +13,7 @@ DESIGNS={
  'umbrella':dict(lift=.75,sat=1.25,con=1.08,words=[('WHY THE HOLE?',345,860,YEL)]),
  'pavement':dict(lift=.95,sat=1.15,con=1.06,words=[('60 KM/H',360,640,YEL),('PAVEMENT',545,640,WHT)]),
  'cable':dict(lift=.62,sat=1.2,con=1.08,words=[('PRESS IT',350,560,WHT),('HE FALLS',530,640,YEL)]),
+ 'moon':dict(lift=.86,sat=1.2,con=1.06,words=[('THE MOON',672,470,WHT),('IS THE RING',810,570,YEL)]),
  'slide':dict(lift=.88,sat=1.15,con=1.08,words=[('100',382,350,YEL),('FLOORS DOWN',580,780,WHT)]),
 }
 def make(name,src):
