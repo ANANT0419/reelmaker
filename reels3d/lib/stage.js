@@ -31,33 +31,43 @@ export function arrow(x1,y1,x2,y2,p,o={}){if(p<=0)return;const q=ease(p),L=Math.
 export function stamp(txt,x,y,p,o={}){if(p<=0)return;const s=(o.s||150)*K,q=clamp(p),z=1+1.1*(1-ease(q));X.save();X.translate(x*K,y*K);X.rotate(o.rot??-.09);X.scale(z,z);X.globalAlpha=clamp(q*1.6);X.font=`800 ${s}px M`;const w=X.measureText(txt).width+s*.6,h=s*1.42;X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=24*K;X.shadowOffsetY=8*K;X.fillStyle=o.bg||'#d8362a';rr(-w/2,-h/2,w,h,h*.14);X.fill();X.shadowColor='transparent';X.strokeStyle=o.fg||'#fff';X.lineWidth=8*K;rr(-w/2+13*K,-h/2+13*K,w-26*K,h-26*K,h*.1);X.stroke();X.fillStyle=o.fg||'#fff';X.textAlign='center';X.textBaseline='middle';X.fillText(txt,0,s*.05);X.restore();X.globalAlpha=1}
 // how far along: a bar from the start (top) to the goal (bottom)
 export function gauge(v,p,a,b,col='#39b9f5'){if(p<=0)return;const x=78,y0=560,y1=1230,yy=lerp(y0,y1,clamp(v));X.save();X.globalAlpha=clamp(p);X.lineCap='round';const ln=(c,w,ya,yb)=>{X.strokeStyle=c;X.lineWidth=w*K;X.beginPath();X.moveTo(x*K,ya*K);X.lineTo(x*K,yb*K);X.stroke()};ln('rgba(12,16,22,.85)',46,y0,y1);ln('rgba(255,255,255,.28)',26,y0,y1);ln(col,26,y0,yy);X.beginPath();X.arc(x*K,yy*K,30*K,0,7);X.fillStyle=col;X.fill();X.strokeStyle='#fff';X.lineWidth=8*K;X.stroke();X.restore();pill(a,x,y0-78,p,{s:40});pill(b,x,y1+78,p,{s:40,bg:'#ffd23f',fg:'#17212b'})}
+/* One camera that travels: fly([[t,[x,y,z],[x,y,z] looked at,fov,roll],...]) gives t => sets the camera. It passes every key without stopping,
+   and speeds up and slows down softly. follow(t) => Vector3 is added, for a camera that goes along with somebody. */
+export function fly(keys,o={}){const K0=keys.map(([t,p,q,f=42,r=0])=>[t,[...p,...q,f,r]]),n=K0.length,m=K0.map(([t,v],i)=>v.map((x,j)=>{if(!i||i===n-1)return 0;const a=(x-K0[i-1][1][j])/(t-K0[i-1][0]),b=(K0[i+1][1][j]-x)/(K0[i+1][0]-t);return a*b<=0?0:2*a*b/(a+b)}));
+  const at=t=>{t=clamp(t,K0[0][0],K0[n-1][0]);let i=0;while(i<n-2&&t>K0[i+1][0])i++;const[a,x]=K0[i],[b,y]=K0[i+1],h=b-a,u=(t-a)/h,u2=u*u,u3=u2*u;return x.map((_,j)=>(2*u3-3*u2+1)*x[j]+(u3-2*u2+u)*h*m[i][j]+(3*u2-2*u3)*y[j]+(u3-u2)*h*m[i+1][j])};
+  const s=o.soft??.14;return t=>{let w=0;const v=new Array(8).fill(0);for(let i=-4;i<=4;i++){const g=Math.exp(-i*i/5);w+=g;at(t+i*s/4).forEach((x,j)=>v[j]+=g*x)}for(let j=0;j<8;j++)v[j]/=w;const F=o.follow?o.follow(t):V(0,0,0);if(o.near)cam.near=o.near;look(V(v[0],v[1],v[2]).add(F).add(o.shake?o.shake(t):V(0,0,0)),V(v[3],v[4],v[5]).add(F),v[6],v[7])}}
 /* shots: [{t, draw(t,k,u)->{scene,post,flash,hard,blur,nocap}, hard}] in time order.
    Smooth by default, for every reel (window.SMOOTH={...} changes a number, window.SMOOTH=false is the old look):
-   join   seconds in which one shot melts into the next. A shot that opens on a flash, or says hard:1, still cuts dead.
+   sweep  seconds over which the lens rushes into a cut and settles after it, so one move carries across. 0 on a shot (sweep:0) leaves its start alone.
+   join   seconds in which one shot melts into the next, for a shot that says melt:1 (white into white, dark into dark).
+          A shot that opens on a flash, or says hard:1, cuts dead: no sweep, no melt.
    blur   how long the shutter stays open, in frames, when the camera moves fast. A shot adds blur:N for N exposures when its things move fast.
    drift  how far a resting camera wanders, in 1080-wide pixels, so no picture ever freezes.
    shade  shadows start at the lit side of a thing, which closes the bright cracks between it and its shadow. */
-const SM={join:.15,blur:.5,drift:3,shade:1,...(window.SMOOTH===false?{join:0,blur:0,drift:0,shade:0}:window.SMOOTH||{})};
+const SM={sweep:.24,join:.15,blur:.8,drift:3,shade:1,...(window.SMOOTH===false?{sweep:0,join:0,blur:0,drift:0,shade:0}:window.SMOOTH||{})};
 const DV=window.DRAWN={last:0};
 const canvas=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c};
 const shaded=new WeakSet();const shade=sc=>sc.traverse(o=>{if(!o.isMesh||!o.castShadow)return;for(const m of[].concat(o.material))if(!shaded.has(m)){shaded.add(m);if(m.shadowSide===null&&m.side===THREE.FrontSide&&!m.transparent)m.shadowSide=THREE.DoubleSide}});
 // two slow waves that never meet: the hand of somebody holding still
 const wander=t=>{if(!SM.drift)return;const a=SM.drift/1080*2*Math.tan(cam.fov*Math.PI/360)*W/H;cam.rotateY(a*(.6*Math.sin(t*.83)+.4*Math.sin(t*1.47+1)));cam.rotateX(a*(.6*Math.sin(t*.71+2)+.4*Math.sin(t*1.31)));cam.updateMatrixWorld(true)};
+// the lens rushes in before a cut (speeding up) and is still arriving after it (slowing down)
+const rush=(left,k)=>{if(!SM.sweep)return;const o=clamp(1-left/SM.sweep),i=clamp(1-k/(SM.sweep*1.5));const z=(1+.75*o**3)/(1+.45*i**3);if(z===1)return;cam.fov=2*Math.atan(Math.tan(cam.fov*Math.PI/360)/z)*180/Math.PI;cam.updateProjectionMatrix()};
 // how many 1080-wide pixels the picture shifts between two cameras, measured at what the camera looks at
 const shift=(a,b)=>{let m=0;for(const[x,y]of[[0,0],[.7,.7],[-.7,-.7]]){const v=V(x,y,.5).unproject(a.c).sub(a.p).normalize().multiplyScalar(a.d).add(a.p),n=v.project(b.c);m=Math.max(m,Math.hypot((n.x-x)*540,(n.y-y)*960))}return m};
 const snap=()=>({c:cam.clone(),p:cam.position.clone(),d:cam.userData.d||5});
 export function run(shots,DUR){window.DUR=DUR;window.CUT=shots.map(s=>s.t);const B=canvas(),BX=B.getContext('2d'),FR=1/60;
-  const set=(n,t)=>{const a=shots[n].t,b=shots[n+1]?.t??DUR,k=t-a;X.globalAlpha=1;cam.near=.05;const r=shots[n].draw(t,k,clamp(k/(b-a)),b-a);wander(t);return r};
+  const set=(n,t)=>{const a=shots[n].t,b=shots[n+1]?.t??DUR,k=t-a;X.globalAlpha=1;cam.near=.05;const r=shots[n].draw(t,k,clamp(k/(b-a)),b-a);wander(t);rush(n<shots.length-1&&joins(n+1)?b-t:9,n&&joins(n)?k:9);return r};
+  const joins=n=>{const s=shots[n];return s.sweep!==0&&!s.melt&&s.hard===false};
   const shoot=r=>{if(SM.shade)shade(r.scene);r.scene.updateMatrixWorld(true);R.render(r.scene,cam)};
   const paint=(n,t)=>{let r,N=1;const a=shots[n].t,h=SM.blur*FR;
-    if(h){const t0=Math.max(a,t-h/2),t1=t0+h;set(n,t0);const p=snap();r=set(n,t1);N=r.blur||clamp(Math.ceil(shift(p,snap())/7),1,6);
+    if(h){const t0=Math.max(a,t-h/2),t1=t0+h;set(n,t0);const p=snap();r=set(n,t1);N=r.blur||clamp(Math.ceil(shift(p,snap())/9),1,10);
       if(N>1){for(let i=0;i<N;i++){r=set(n,lerp(t0,t1,(i+.5)/N));shoot(r);X.globalAlpha=1/(i+1);X.drawImage(R.domElement,0,0,W,H)}X.globalAlpha=1}}
     DV.last=N;if(N>1||h)r=set(n,t);if(N>1){r.scene.updateMatrixWorld(true)}else{shoot(r);X.drawImage(R.domElement,0,0,W,H)}
     if(r.under)r.under();const g=X.createRadialGradient(W/2,H*.46,H*.3,W/2,H*.5,H*.66);g.addColorStop(0,'rgba(4,10,20,0)');g.addColorStop(1,'rgba(4,10,20,.42)');X.fillStyle=g;X.fillRect(0,0,W,H);
     const f=r.flash||0;if(f>0){X.fillStyle=`rgba(255,255,255,${f})`;X.fillRect(0,0,W,H)}r.post?.();X.globalAlpha=1;return r};
   const dead=n=>{const s=shots[n];if(s.hard===undefined){const r=set(n,s.t+.001);s.hard=!!(r.hard||r.flash>.15)}return s.hard};
-  window.draw=t=>{let n=shots.length-1;while(n>0&&t<shots[n].t)n--;const k=t-shots[n].t;
-    const melt=n>0&&k<SM.join&&!dead(n);const r=paint(n,t);
+  shots.forEach((s,n)=>dead(n));window.draw=t=>{let n=shots.length-1;while(n>0&&t<shots[n].t)n--;const k=t-shots[n].t;
+    const melt=shots[n].melt&&n>0&&k<SM.join&&!dead(n);const r=paint(n,t);
     if(melt){BX.globalAlpha=1;BX.drawImage(out,0,0);paint(n-1,t);X.globalAlpha=ease((k+FR)/(SM.join+FR));X.drawImage(B,0,0);X.globalAlpha=1}
     if(!Q.get('nocap')&&!r.nocap)caption(t)};
   window.frame=(t,q=.93)=>{draw(t);return out.toDataURL('image/jpeg',q)};window.READY=1}

@@ -18,13 +18,21 @@ The owner watches every film before its episode becomes `ready`.
 
 5. `python lib/smooth.py film.mp4 <out>/cuts.json`: look at every JUMP and FROZEN line and fix the ones nobody planned (a hand that restarts its loop, a prop that appears from nothing).
 
-## Smoothness (owner, Dec 28 2026: "smoothness needs to be added between the frame changing and scene changing", but "not too much")
-`run()` in `stage.js` does this for every reel without asking; `window.SMOOTH={join,blur,drift,shade}` changes it, `window.SMOOTH=false` is the old look.
-- Scenes melt into each other over 0.15 s, both still moving. A shot that opens on a white flash, or has `hard:1`, cuts dead: keep that for impacts. A shot is therefore drawn up to 0.15 s past its end, so it must not break there.
-- Fast camera moves get motion blur. For fast things under a still camera return `blur:4` from the shot.
-- A resting camera wanders by 3 pixels, so nothing freezes.
-- Shadows start at the lit side, which closes the bright cracks between a thing and its shadow.
-- Captions fade in and out next to a silence. `nocap:1` hides them for one shot.
+## Smoothness (owner, Dec 28 2026: like Explorix, Zack D. Films, Knox Clips and the ram pump Short)
+A soft blend at each cut was tried first and turned down ("not much of a difference"). What those channels do, seen frame by frame:
+- **The camera travels between ideas; it doesn't jump.** The ram pump Short goes tap, bill, switch, buckets in one pan. Zack's lock Short stays in one workshop for its first 14 s: things slide in as others leave.
+- **Neighbouring lines share one place.** A new place only when the story really moves there.
+- **Every shot makes one big move** (ground to sky, side to top) that speeds up and settles. Ours had crept forward by a hand's width.
+- **When Explorix does cut, the lens rushes in for about 0.15 s, blurred, and the next shot is still arriving.**
+- **People and things keep moving through it**, so no pose starts from nothing.
+
+How to build it: write the shots of a place as one `shot()` with one `fly([[t,[camera],[looked at],fov],...],{follow})`, keys on the words that need them. Keep the subject in the frame while the camera swings: aim at the subject, not past it. Hold still about 0.3 s on anything that must be read. To change scale, dive into something and come out in the next place in the same colour (`melt:1`).
+`run()` in `stage.js` does the rest without asking; `window.SMOOTH={sweep,join,blur,drift,shade}` changes a number, `window.SMOOTH=false` is the old look:
+- the rush in and out of each cut (`sweep`). A shot that opens on a white flash, or has `hard:1`, cuts dead: keep that for impacts;
+- motion blur on fast camera moves (for fast things under a still camera return `blur:4` from the shot);
+- a resting camera wanders by 3 pixels, so nothing freezes;
+- shadows start at the lit side, which closes the bright cracks between a thing and its shadow;
+- captions fade next to a silence. `nocap:1` hides them for one shot.
 
 Never run the voice and the render together; each slows the other several times over.
 
