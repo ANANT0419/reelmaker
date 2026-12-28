@@ -1,7 +1,5 @@
 {
- "ok": false,
- "problems": [
-  "stats.yml slot 21:15 IST ran 40 min late."
- ],
+ "ok": true,
+ "problems": [],
  "issue": "https://github.com/ANANT0419/reelmaker/issues/54"
 }
