@@ -72,7 +72,7 @@ cover: {text: "Bricks that *float*?", image: wide, kicker: "RAMAPPA · 1213 CE",
 3. **Instagram cover** (`instagram.py` → `upload.ig_upload(..., cover_url=)`): sends `https://raw.githubusercontent.com/ANANT0419/reelmaker/main/status/covers/<id>.jpg` when that file exists (`covers-set.yml` commits it). If Meta rejects the container with the cover, it retries once without it, so a post is never lost over a cover.
 4. **Research step:** write `cover:` (text + image) with the script. Without it, the default is the upload title (6 words or fewer) or the hook's kicker + headline. The lint flags lines over 7 words.
 
-## 8. Poster covers for 3D reels (Dec 28 2026; designs waiting for the owner's verdict)
+## 8. Poster covers for 3D reels (Dec 28 2026; turned down, see section 9)
 Owner: covers must be "very catchy, very precise". Section 6's look (thin type, grey band, small subject, five words) read as weak. Explorix's designed covers use 1 to 4 huge words, white and yellow, one giant subject and strong colour.
 - **Pose a picture for the cover, never cut a frame.** Put `reels3d/<reel>/poster.js` next to the reel (examples: cloud, fault, slide): the danger is in view, the subject fills half the width, and the camera is close.
 - **2 to 4 words**, Anton, one line white and the key line yellow. Use a number or a short question that the film really answers. One red arrow at most, only to show a distance.
@@ -85,14 +85,14 @@ python3 reels3d/lib/poster.py <pictures> <out> cloud
 ```
 The output becomes `reels3d/<reel>/cover.jpg`. A cover that is already live changes only when `covers-set.yml` is run with its id.
 
-## 9. Painted covers (Dec 28 2026; replaces section 8's look if the owner approves)
+## 9. Painted covers (Dec 28 2026; approved by the owner; replaces section 8's look)
 The owner turned down the plain 3D covers: they should feel real, like the most realistic scenes in modern anime films. First one: the cloud walk.
 1. Pose the scene with `poster.cjs` (section 8) and shrink it to 432x768: it fixes the camera and pose.
 2. `python3 reels3d/lib/paint.py out.png 5 prompt.txt 576 1024 ref.png` paints over it with FLUX.2 klein 4B (Apache-2.0, free, no account; about 2.5 minutes on 4 CPUs). Try a few seeds and pick one.
 3. Paint the pick again at 864x1536 with itself as the reference (about 6 minutes).
 4. Check hands, face and feet up close, then add the words: Anton, white and yellow, soft shadow, no thick outline.
 
-**Owner's correction, Dec 28:** scene approved, but the person must look like a real human, not an anime character. For that, skip the 3D reference (it brings the doll's big head back) and paint from words alone: "Live-action blockbuster film still, real photograph, 24mm lens, high camera angle", an adult with natural proportions and an ordinary face, invented, never a real person. Make 5 seeds, pick one, stretch its sky so the head starts near y 600, then repaint at 864x1536. `poster_words.py` does colour, face light and words. Prompts: project files `thumbnails/painted-method/p3.txt` and `h1.txt`.
+**Owner's correction, Dec 28:** scene approved, but the person must look like a real human, not an anime character. For that, skip the 3D reference (it brings the doll's big head back) and paint from words alone: "Live-action blockbuster film still, real photograph, 24mm lens, high camera angle", an adult with natural proportions and an ordinary face, invented, never a real person. Make 5 seeds, pick one, stretch its sky so the head starts near y 600, then repaint at 864x1536. `poster_words.py` does colour, face light and words. Save the approved picture as `reels3d/<reel>/cover-final.jpg`: `reelmaker/cover.py` then uses it exactly as it is, on YouTube and Instagram. Run `covers-set.yml` with the id to put it live. Prompts: project files `thumbnails/painted-method/p3.txt` and `h1.txt`.
 
 Prompt lessons: "photoreal background detail", "realistic lighting" and "real person" give the look; "drawn anime face" turns the whole picture flat, and "wide-eyed, mouth open" at full size gives an ugly photo face. Never name a studio, film or artist.
 
