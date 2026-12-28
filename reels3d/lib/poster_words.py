@@ -13,6 +13,7 @@ DESIGNS={
  'umbrella':dict(lift=.75,sat=1.25,con=1.08,words=[('WHY THE HOLE?',345,860,YEL)]),
  'pavement':dict(lift=.95,sat=1.15,con=1.06,words=[('60 KM/H',360,640,YEL),('PAVEMENT',545,640,WHT)]),
  'cable':dict(lift=.62,sat=1.2,con=1.08,words=[('PRESS IT',350,560,WHT),('HE FALLS',530,640,YEL)]),
+ 'straw':dict(lift=.85,sat=1.12,con=1.05,words=[('300-FOOT',322,560,WHT),('STRAW?',488,560,YEL)]),
  'moon':dict(lift=.86,sat=1.2,con=1.06,words=[('THE MOON',672,470,WHT),('IS THE RING',810,570,YEL)]),
  'robot':dict(lift=.75,sat=1.2,con=1.08,words=[('STUCK ON',345,560,WHT),('AN ASTEROID',515,820,YEL)]),
  'door':dict(lift=.75,sat=1.15,con=1.08,words=[("DON'T OPEN",340,640,WHT),('THIS DOOR',515,700,YEL)]),
