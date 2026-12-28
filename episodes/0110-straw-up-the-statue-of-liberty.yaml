@@ -3,7 +3,7 @@
 # posted (release master-0110, reelmaker/handover.py), so GitHub must not draw this one.
 id: "0110"
 slug: straw-up-the-statue-of-liberty
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/straw
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
