@@ -59,5 +59,6 @@ steps 4-5. With it, the token renews on the 1st of each month by itself.
 - The master (full video) is kept until Instagram has posted too (`reelmaker/cleanup.py`).
 - Caption: `upload.ig_caption`: the episode text, a short photo-credits line (authors + licence), 3 hashtags.
 - Token: `instagram-token.yml` monthly; `status/ig_token.json` holds only the date (and a hash prefix).
-- Not yet confirmed: Meta documents the direct video upload (rupload) only for Facebook Login; we try it
-  with an Instagram Login token. If the first test fails there, the fallback is a short-lived public link.
+- How the video gets there (Dec 28): Instagram fetches it from the public master release. Sending the bytes ourselves
+  is only the fallback: it fails about 35 s in on longer reels. To test reels without posting: run instagram-check
+  with their ids.

@@ -271,7 +271,7 @@ def _post_one(eid: str) -> int:
     cov = (f"https://raw.githubusercontent.com/ANANT0419/reelmaker/main/status/covers/{eid}.jpg"
            if (posting.ROOT / "status" / "covers" / f"{eid}.jpg").exists() else None)
     print(f"cover: {cov or 'none (Instagram picks the first frame)'}")
-    mid = upload.ig_upload(video, caption, cover_url=cov, reencode=ig_safe_copy)
+    mid = upload.ig_upload(video, caption, cover_url=cov, reencode=ig_safe_copy, link=upload.master_link(eid))
     log = posting.upload_log(eid)
     log["instagram"] = {"id": mid, "at": datetime.now(timezone.utc).timestamp()}
     try:

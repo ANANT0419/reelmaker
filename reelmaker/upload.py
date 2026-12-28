@@ -9,6 +9,7 @@ Commands:
   python -m reelmaker.upload refresh-instagram          extends the 60-day IG token, prints the new one
                                                         (or writes it to $IG_TOKEN_OUT, as the workflow does)
   python -m reelmaker.upload check-instagram            does IG_TOKEN still work? (prints the @handle)
+  python -m reelmaker.upload try-instagram ID [ID ...]   does Instagram accept these masters by link? (posts nothing)
   python -m reelmaker.upload schedule ID [ID ...]        already-uploaded private videos: give them the next free slots
   python -m reelmaker.upload EPISODE.yaml [--youtube] [--instagram] [--privacy private|unlisted|public]
 
@@ -235,8 +236,11 @@ class IGRefused(RuntimeError):
     """Meta refused this file on every attempt (the account itself is fine): skip this reel, post another."""
 
 
-def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=None) -> str:
-    """Post a Reel. Tries, in order, until one works (each on a fresh container), and logs which:
+def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=None, link: str | None = None) -> str:
+    """Post a Reel. First, if there is a public link to the video, Instagram fetches it from there (link).
+    Sending the bytes ourselves fails about 35 s in on longer reels, whatever the file size: Dec 11-28, 83% of tries
+    under 30 s long worked, 0 of 28 at 65 s or more. With a link, Meta processes the video in its own time.
+    After that, by bytes, in order, until one works (each on a fresh container), and logs which:
     1) the video with our cover (cover_url); 2) the video with no cover (Instagram's own; 0039 posted only this way);
     3) a conservative re-encode (reencode(video) -> Path, from instagram.py) with our cover; 4) the re-encode, no cover.
     Meta's rupload answers some files with a bare non-retriable "ProcessingFailedError" (0041 on Dec 10 with no
@@ -248,6 +252,10 @@ def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=
         sys.exit(BLOCKED)
     uid = ig_user_id()
     tries = []
+    if link and cover_url:
+        tries.append(("by link, our cover", False, {"cover_url": cover_url, "video_url": link}))
+    if link:
+        tries.append(("by link, no cover", False, {"video_url": link}))
     if cover_url:
         tries.append(("our cover", False, {"cover_url": cover_url}))
     tries.append(("no cover", False, {}))
@@ -275,20 +283,23 @@ def ig_upload(video: Path, caption: str, cover_url: str | None = None, reencode=
 
 
 def _ig_try(uid: str, tok: str, video: Path, caption: str, extra: dict) -> tuple[str | None, str | None]:
-    """One container + byte upload + processing. extra: cover_url (our cover, reelmaker/cover.py, docs/18) or
-    thumb_offset (ms into the video). Returns (error, container id)."""
-    form = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-            "share_to_feed": "true", "access_token": tok, **extra}
+    """One container + video + processing. extra: cover_url (our cover, reelmaker/cover.py, docs/18), thumb_offset
+    (ms into the video), video_url (Instagram fetches the video there; no byte upload). Returns (error, container id)."""
+    form = {"media_type": "REELS", "caption": caption, "share_to_feed": "true", "access_token": tok, **extra}
+    if "video_url" not in extra:
+        form["upload_type"] = "resumable"
     c = requests.post(f"{IG_API}/{uid}/media", timeout=60, data=form).json()
     if "id" not in c:
         return f"container: {c.get('error', c)}", None
-    cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{IG_VER}/{c['id']}"
-    data = video.read_bytes()
-    u = requests.post(uri, data=data, timeout=1800, headers={
-        "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
-    if u.status_code >= 300:
-        return f"byte upload {u.status_code} {u.text[:200]}", None
-    for _ in range(90):
+    cid = c["id"]
+    if "video_url" not in extra:
+        uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{IG_VER}/{cid}"
+        data = video.read_bytes()
+        u = requests.post(uri, data=data, timeout=1800, headers={
+            "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
+        if u.status_code >= 300:
+            return f"byte upload {u.status_code} {u.text[:200]}", None
+    for _ in range(60 if "video_url" in extra else 90):   # by link: 10 min at most, so a stuck one leaves time for the rest
         st = requests.get(f"{IG_API}/{cid}", timeout=30, params={"fields": "status_code,status", "access_token": tok}).json()
         if st.get("status_code") == "FINISHED":
             return None, cid
@@ -296,6 +307,25 @@ def _ig_try(uid: str, tok: str, video: Path, caption: str, extra: dict) -> tuple
             return f"processing: {st}", None
         time.sleep(10)
     return "processing timed out", None
+
+
+def ig_try_links(ids: list[str]) -> None:
+    """Test only: does Instagram accept these masters by link? Makes hidden drafts (containers), never publishes them;
+    Meta deletes an unpublished one after 24 h. Run by instagram-check.yml."""
+    tok, uid = env("IG_TOKEN"), ig_user_id()
+    bad = 0
+    for i in ids:
+        t = time.time()
+        err, _ = _ig_try(uid, tok, None, "test, not published", {"video_url": master_link(i)})
+        bad += bool(err)
+        print(f"{i} by link: {err or 'accepted'} ({time.time() - t:.0f} s); nothing published", flush=True)
+    if bad:
+        sys.exit(1)
+
+
+def master_link(eid: str) -> str:
+    """The reviewed master's public address (reelmaker/master.py keeps it as a release file)."""
+    return f"https://github.com/ANANT0419/reelmaker/releases/download/master-{eid}/upload.mp4"
 
 
 # ---------- main ----------
@@ -456,6 +486,8 @@ def main() -> None:
         return ig_refresh()
     if len(sys.argv) > 1 and sys.argv[1] == "check-instagram":
         return ig_check()
+    if len(sys.argv) > 1 and sys.argv[1] == "try-instagram":
+        return ig_try_links(sys.argv[2:])
     if len(sys.argv) > 1 and sys.argv[1] == "delete":
         return yt_delete(sys.argv[2:])
     if len(sys.argv) > 1 and sys.argv[1] == "special":
