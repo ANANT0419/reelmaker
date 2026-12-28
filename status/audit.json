@@ -1,28 +1,28 @@
 {
- "at": "2026-12-27T10:43:59Z",
+ "at": "2026-12-28T03:47:49Z",
  "state": "warn",
- "summary": "Everything runs; 11 warnings and 54 cleanup proposals to look at.",
- "score": 56,
+ "summary": "Everything runs; 10 warnings and 55 cleanup proposals to look at.",
+ "score": 60,
  "nodes": {
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52096357319"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52219228435"
   },
   "wf.produce": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52095558851"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52210359463"
   },
   "wf.render-check": {
-   "health": "warn",
-   "note": "render-check.yml failed 6 times in 7 days (branches: claude/project-thread-ioj42p, render/maps-howrah, render/trend-christmas, render/trend-",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52070166191"
+   "health": "ok",
+   "note": "",
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52216571819"
   },
   "wf.instagram": {
    "health": "warn",
    "note": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52076102446"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52167683211"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -37,37 +37,37 @@
   "wf.watchdog": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52096334757"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52218593714"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52094416041"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52216506551"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52084640702"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52209121005"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52096446267"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52211286651"
   },
   "wf.schedule-public": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52081824104"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52115333641"
   },
   "wf.masters": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/48348783470"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52217977507"
   },
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52096683825"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52219435962"
   },
   "mod.produce": {
    "health": "ok",
@@ -306,7 +306,7 @@
   },
   "svc.github": {
    "health": "warn",
-   "note": "Repo grew 70% in a week to 666 MB.",
+   "note": "Repo grew 53% in a week to 752 MB.",
    "url": null
   },
   "svc.youtube": {
@@ -349,7 +349,7 @@
   {
    "what": "Repo interaction limit 'collaborators only' (protects the Mac runner)",
    "expires": "2027-06-10",
-   "days_left": 165,
+   "days_left": 164,
    "renew": "Settings \u2192 Moderation options \u2192 Interaction limits",
    "url": "https://github.com/ANANT0419/reelmaker/settings/interaction_limits",
    "node": "mac.runner"
@@ -357,7 +357,7 @@
   {
    "what": "cron-job.org GitHub token (fine-grained PAT, Actions r/w)",
    "expires": "2027-12-10",
-   "days_left": 348,
+   "days_left": 347,
    "renew": "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header",
    "url": "https://console.cron-job.org/jobs",
    "node": "svc.cronjob"
@@ -383,7 +383,7 @@
   {
    "id": "branch:art/channel-banner",
    "what": "delete branch art/channel-banner",
-   "why": "no commit for 15 days (4 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 16 days (4 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -393,7 +393,7 @@
   {
    "id": "branch:claude/adoring-newton-fhvf0z",
    "what": "delete branch claude/adoring-newton-fhvf0z",
-   "why": "no commit for 16 days (16 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 17 days (16 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -403,7 +403,7 @@
   {
    "id": "branch:claude/editing-v2",
    "what": "delete branch claude/editing-v2",
-   "why": "no commit for 16 days (11 commits not on main); needs the editing chat's OK",
+   "why": "no commit for 17 days (11 commits not on main); needs the editing chat's OK",
    "risk": "low",
    "owner": "editing",
    "needs_ok": "editing",
@@ -501,8 +501,8 @@
    "approved": false
   },
   {
-   "id": "branch:claude/project-thread-ll6wdd",
-   "what": "delete branch claude/project-thread-ll6wdd",
+   "id": "branch:claude/project-thread-ns1gil",
+   "what": "delete branch claude/project-thread-ns1gil",
    "why": "fully merged into main (no commits of its own)",
    "risk": "low",
    "owner": "lead",
@@ -511,8 +511,8 @@
    "approved": false
   },
   {
-   "id": "branch:claude/project-thread-ns1gil",
-   "what": "delete branch claude/project-thread-ns1gil",
+   "id": "branch:claude/project-thread-ompu3w",
+   "what": "delete branch claude/project-thread-ompu3w",
    "why": "fully merged into main (no commits of its own)",
    "risk": "low",
    "owner": "lead",
@@ -533,7 +533,7 @@
   {
    "id": "branch:probe/thumbs-traffic",
    "what": "delete branch probe/thumbs-traffic",
-   "why": "no commit for 16 days (4 commits not on main); needs the thumbnails chat's OK",
+   "why": "no commit for 17 days (4 commits not on main); needs the thumbnails chat's OK",
    "risk": "low",
    "owner": "thumbnails",
    "needs_ok": "thumbnails",
@@ -543,7 +543,7 @@
   {
    "id": "branch:render/batch3",
    "what": "delete branch render/batch3",
-   "why": "no commit for 17 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 18 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -553,7 +553,7 @@
   {
    "id": "branch:render/batch4",
    "what": "delete branch render/batch4",
-   "why": "no commit for 17 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 18 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -593,7 +593,7 @@
   {
    "id": "branch:render/editing-v2",
    "what": "delete branch render/editing-v2",
-   "why": "no commit for 16 days (12 commits not on main); needs the editing chat's OK",
+   "why": "no commit for 17 days (12 commits not on main); needs the editing chat's OK",
    "risk": "low",
    "owner": "editing",
    "needs_ok": "editing",
@@ -653,7 +653,7 @@
   {
    "id": "branch:render/mac-test",
    "what": "delete branch render/mac-test",
-   "why": "no commit for 17 days (10 commits not on main); needs the build chat's OK",
+   "why": "no commit for 18 days (10 commits not on main); needs the build chat's OK",
    "risk": "low",
    "owner": "build",
    "needs_ok": "build",
@@ -703,7 +703,7 @@
   {
    "id": "branch:render/remaster",
    "what": "delete branch render/remaster",
-   "why": "no commit for 17 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 18 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -733,7 +733,7 @@
   {
    "id": "branch:render/temples4",
    "what": "delete branch render/temples4",
-   "why": "no commit for 17 days (11 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 18 days (11 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -763,7 +763,7 @@
   {
    "id": "branch:render/thumbs-covers",
    "what": "delete branch render/thumbs-covers",
-   "why": "no commit for 16 days (7 commits not on main); needs the thumbnails chat's OK",
+   "why": "no commit for 17 days (7 commits not on main); needs the thumbnails chat's OK",
    "risk": "low",
    "owner": "thumbnails",
    "needs_ok": "thumbnails",
@@ -793,7 +793,17 @@
   {
    "id": "branch:render/trend-longest-night",
    "what": "delete branch render/trend-longest-night",
-   "why": "no commit for 14 days (13 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 15 days (13 commits not on main); needs the trends chat's OK",
+   "risk": "low",
+   "owner": "trends",
+   "needs_ok": "trends",
+   "size_mb": null,
+   "approved": false
+  },
+  {
+   "id": "branch:render/trend-newyear",
+   "what": "delete branch render/trend-newyear",
+   "why": "no commit for 7 days (11 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -912,25 +922,16 @@
   },
   {
    "id": "previews:posted",
-   "what": "delete 48 preview videos",
-   "why": "48 preview videos of reels already on every platform; needs the dashboard chat's OK",
+   "what": "delete 50 preview videos",
+   "why": "50 preview videos of reels already on every platform; needs the dashboard chat's OK",
    "risk": "med",
    "owner": "dashboard",
    "needs_ok": "dashboard",
-   "size_mb": 138.8,
+   "size_mb": 150.2,
    "approved": true
   }
  ],
- "failures": [
-  {
-   "what": "render-check.yml",
-   "count": 6,
-   "window": "7d",
-   "last": "2026-12-26T05:53:50Z",
-   "note": "branches: claude/project-thread-ioj42p, render/maps-howrah, render/trend-christmas, render/trend-picks-4",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/51905640491"
-  }
- ],
+ "failures": [],
  "findings": [
   {
    "id": "cons.doc-ig15.07-pipeline.md:79",
@@ -999,21 +1000,14 @@
    "id": "left.size-growth",
    "area": "leftovers",
    "level": "warn",
-   "text": "Repo grew 70% in a week to 666 MB.",
+   "text": "Repo grew 53% in a week to 752 MB.",
    "node": "svc.github"
-  },
-  {
-   "id": "rec.render-check.yml",
-   "area": "recurring",
-   "level": "warn",
-   "text": "render-check.yml failed 6 times in 7 days (branches: claude/project-thread-ioj42p, render/maps-howrah, render/trend-christmas, render/trend-picks-4); last 2026-12-26T05:53Z https://github.com/ANANT0419/reelmaker/actions/runs/51905640491",
-   "node": "wf.render-check"
   },
   {
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "20 masters kept for reels not yet on every platform.",
+   "text": "23 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -1059,6 +1053,13 @@
    "node": "status.reports"
   },
   {
+   "id": "left.report.dashboard",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/dashboard.md: last line 2026-12-25 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
    "id": "left.report.editing",
    "area": "leftovers",
    "level": "ok",
@@ -1066,10 +1067,24 @@
    "node": "status.reports"
   },
   {
+   "id": "left.report.growth",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/growth.md: last line 2026-12-25 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
    "id": "left.report.instagram",
    "area": "leftovers",
    "level": "ok",
    "text": "status/reports/instagram.md: last line 2026-12-11 (quiet chat?).",
+   "node": "status.reports"
+  },
+  {
+   "id": "left.report.research",
+   "area": "leftovers",
+   "level": "ok",
+   "text": "status/reports/research.md: last line 2026-12-25 (quiet chat?).",
    "node": "status.reports"
   },
   {
@@ -1110,25 +1125,26 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 406,
-  "github_min": 2281,
+  "runs": 423,
+  "github_min": 3689,
   "mac_min": 0,
   "by_workflow_min": {
-   "clock.yml": 1214,
-   "render-check.yml": 958,
-   "watchdog.yml": 35,
-   "trends.yml": 22,
-   "covers-set.yml": 21,
-   "stats.yml": 10,
-   "instagram.yml": 7,
-   "schedule-public.yml": 6,
-   "produce.yml": 6,
+   "render-check.yml": 2207,
+   "clock.yml": 1283,
+   "watchdog.yml": 54,
+   "produce.yml": 44,
+   "covers-set.yml": 37,
+   "trends.yml": 23,
+   "instagram.yml": 18,
+   "schedule-public.yml": 11,
+   "stats.yml": 9,
    "audit.yml": 1,
    "traffic.yml": 1,
-   "ytcheck.yml": 1
+   "ytcheck.yml": 1,
+   "masters.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
-  "youtube_uploads_24h": 3,
+  "youtube_uploads_24h": 8,
   "instagram_posts_24h": 3,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
@@ -1204,6 +1220,10 @@
   [
    "2026-12-27",
    682123
+  ],
+  [
+   "2026-12-28",
+   770100
   ]
  ]
 }
