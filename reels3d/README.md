@@ -17,3 +17,12 @@ The owner watches every film before its episode becomes `ready`.
 4. `python sea/sound.py mix.wav voice.wav sea/timeline.json <out>/cuts.json`, then ffmpeg at 60 fps.
 
 Never run the voice and the render together; each slows the other several times over.
+
+## Upload (after the owner's yes for that reel)
+The approved file itself goes up; GitHub does not draw it again (`reelmaker/handover.py`).
+1. On the chat's own branch, commit and push `episodes/NNNN-slug.yaml` with `status: draft` (copy the newest 3D one) and its `cover.jpg`.
+2. `python3 -m reelmaker.handover send episodes/NNNN-slug.yaml <video.mp4>`. Send the full-quality file (`upload.mp4` from the render), never a smaller copy made for watching. It passes through the private repo and starts `masters.yml`, which keeps it as release `master-NNNN` in a minute or two. That release is public.
+3. When that run is green, open the PR with `status: ready`. Merging it uploads the reel.
+
+After step 2, change only text, status, times or cover in the YAML. Anything else no longer matches the video, and posting would draw it again.
+If the handover fails, the old way still works: run `render-check` with `where: github` (45 to 90 minutes) in place of step 2.
