@@ -19,7 +19,7 @@ permissions: {contents: write}
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60   # room for the link tries, then the byte tries
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
