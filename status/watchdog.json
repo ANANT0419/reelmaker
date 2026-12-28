@@ -1,5 +1,7 @@
 {
- "ok": true,
- "problems": [],
+ "ok": false,
+ "problems": [
+  "stats.yml slot 21:15 IST ran 40 min late."
+ ],
  "issue": null
 }
