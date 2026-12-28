@@ -1,13 +1,11 @@
 {
- "at": "2026-12-28T00:23:46Z",
+ "at": "2026-12-28T01:23:45Z",
  "fire": [
   "niche:Ramayana (2026 film)",
   "world:King (2026 film)"
  ],
  "hot": [
-  "archaeology-news",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
@@ -76,34 +74,6 @@
    ]
   },
   {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "sciencedaily",
-     "topic": "archaeology-news",
-     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 9,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "archaeology-news",
-     "title": "أشياء غريبة تم العثور عليها في أماكن قديمة 🔍 #اكتشاف #تاريخ #غرائب",
-     "url": "https://youtube.com/shorts/vJ6FPdGIDts",
-     "channel": "إكتشافات-مينا",
-     "views": 66470,
-     "hours": 12,
-     "views_per_hour": 5588,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "niche:Vishnu Vishal",
    "name": "Vishnu Vishal",
    "state": "hot",
@@ -117,47 +87,6 @@
      "rank": 40,
      "views": 13700,
      "day": "2026-12-26",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Vaikunta ekadasi roju #shorts #venkateswaraswamy #anniversary #devotional",
-     "url": "https://youtube.com/shorts/7ghytPZ8hRM",
-     "channel": "TJ talks",
-     "views": 2008659,
-     "hours": 42,
-     "views_per_hour": 47263,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
-     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
-     "channel": "Sakshi TV Live",
-     "views": 449305,
-     "hours": 40,
-     "views_per_hour": 11192,
-     "level": "hot"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "క్యూలో ఉండలేక మధ్య నుండే #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
-     "url": "https://youtube.com/shorts/89FsPTsENKA",
-     "channel": "Sakshi TV Live",
-     "views": 266832,
-     "hours": 40,
-     "views_per_hour": 6688,
      "level": "hot"
     }
    ]
@@ -283,6 +212,23 @@
    ]
   },
   {
+   "topic": "archaeology-news",
+   "name": "Archaeology and heritage news",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "sciencedaily",
+     "topic": "archaeology-news",
+     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+     "hours": 10,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "arudra",
    "name": "Arudra Darshan (Chidambaram)",
    "state": "watch",
@@ -337,12 +283,23 @@
     },
     {
      "source": "gtrends",
-     "geo": "IN",
+     "geo": "US",
      "topic": "christmas-history",
-     "query": "delhi weather",
-     "traffic": 100,
+     "query": "kate beckinsale",
+     "traffic": 500,
      "news": [
-      "Delhi wakes up to foggy Christmas morning, air quality &apos;very poor&apos;"
+      "Kate Beckinsale Makes Social Media Return After Alarming Cryptic Post"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "ricky alvarez",
+     "traffic": 200,
+     "news": [
+      "Ariana Grande and Ricky Alvarez&apos;s Christmas plans: How they&apos;ll reportedly spend the holiday"
      ],
      "level": "rising"
     },
@@ -535,7 +492,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 8,
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -569,7 +526,7 @@
      "topic": "niche:Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  3",
      "title": "Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  30 for Makaravilakku",
      "url": "https://www.thehindu.com/news/national/kerala/sabarimala-mandalam-pilgrimage-season-concludes-temple-to-reopen-on-december-30-for-makaravilakku/article71862501.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -586,7 +543,7 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -721,7 +678,7 @@
      "topic": "sankranti",
      "title": "Anbumani urges govt. to give 2 sugar cane stalks as Pongal gift",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-urges-govt-to-give-2-sugar-cane-stalks-as-pongal-gift/article71861643.ece",
-     "hours": 1,
+     "hours": 2,
      "level": "rising"
     }
    ]
