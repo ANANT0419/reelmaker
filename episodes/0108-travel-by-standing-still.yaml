@@ -3,7 +3,7 @@
 # posted (release master-0108, reelmaker/handover.py), so GitHub must not draw this one.
 id: "0108"
 slug: travel-by-standing-still
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/ring
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
