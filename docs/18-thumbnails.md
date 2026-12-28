@@ -85,6 +85,15 @@ python3 reels3d/lib/poster.py <pictures> <out> cloud
 ```
 The output becomes `reels3d/<reel>/cover.jpg`. A cover that is already live changes only when `covers-set.yml` is run with its id.
 
+## 9. Painted covers (Dec 28 2026; replaces section 8's look if the owner approves)
+The owner turned down the plain 3D covers: they should feel real, like the most realistic scenes in modern anime films. First one: the cloud walk.
+1. Pose the scene with `poster.cjs` (section 8) and shrink it to 432x768: it fixes the camera and pose.
+2. `python3 reels3d/lib/paint.py out.png 5 prompt.txt 576 1024 ref.png` paints over it with FLUX.2 klein 4B (Apache-2.0, free, no account; about 2.5 minutes on 4 CPUs). Try a few seeds and pick one.
+3. Paint the pick again at 864x1536 with itself as the reference (about 6 minutes).
+4. Check hands, face and feet up close, then add the words: Anton, white and yellow, soft shadow, no thick outline.
+
+Prompt lessons: "photoreal background detail", "realistic lighting" and "real person" give the look; "drawn anime face" turns the whole picture flat, and "wide-eyed, mouth open" at full size gives an ugly photo face. Never name a studio, film or artist.
+
 ## Sources
 - YouTube Help: Check thumbnail impressions and watch time, https://support.google.com/youtube/answer/9314486
 - YouTube Help: Impressions & CTR FAQs, https://support.google.com/youtube/answer/7628154
