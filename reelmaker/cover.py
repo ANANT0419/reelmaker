@@ -23,6 +23,7 @@ Episode YAML (optional; defaults are derived from the episode when it is missing
     color: subject                    # subject | sacred | pivot | emph (default: the hook shot's colour)
     file: reels3d/sea/cover.jpg       # a picture from this repo instead of a photo (3D reels)
     kind: photo                       # photo | legend | ai  (legend/ai add the truth label)
+  A finished cover (1080x1920, words included) saved as cover-final.jpg next to `file` replaces all of this (docs/18, section 9).
 
   python -m reelmaker.cover episodes/0051-*.yaml [--sheet] [--out DIR]
   python -m reelmaker.cover set-youtube [ID ...]   set the cover as the YouTube thumbnail of every uploaded
@@ -114,6 +115,18 @@ def _photo(ep: dict, key: str, cache: Path) -> Image.Image:
     return Image.open(dest).convert("RGB")
 
 
+def _finished(ep: dict) -> Image.Image | None:
+    """A cover that is already complete (words included): `cover-final.jpg` next to cover.file. Used exactly as it is."""
+    own = (ep.get("cover") or {}).get("file")
+    f = (ROOT / own).with_name("cover-final.jpg") if own else None
+    if not (f and f.exists()):
+        return None
+    im = Image.open(f).convert("RGB")
+    if im.size != (W, H):
+        raise ValueError(f"{f.relative_to(ROOT)} is {im.size}, not {W}x{H}")
+    return im
+
+
 def _fill(im: Image.Image, focus) -> Image.Image:
     """Scale to cover 1080x1920 and crop around the focus point."""
     s = max(W / im.width, H / im.height)
@@ -166,6 +179,9 @@ def _words(text: str) -> list[tuple[str, bool]]:
 
 
 def render(ep: dict, cache: Path) -> Image.Image:
+    done = _finished(ep)
+    if done:
+        return done
     c = spec(ep)
     im = _fill(_photo(ep, c["image"], cache), c["focus"])
     im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.12)).enhance(1.06)
