@@ -1004,7 +1004,7 @@ function renderNext(){
 
 // ---------------------------------------------------------------- Instagram (same rules as reelmaker/instagram.py)
 // Its own slots; a reel is ready instagram_delay_hours after its YouTube public time (specials: at once);
-// at each slot the ready reel with the most YouTube views per hour goes (specials first, then oldest).
+// at each slot specials go first, then newest first; instagram_order sets the order of the reels it lists (instagram.py _rank).
 function igModel(){
   const cfg = D.cfg, t = now();
   if (cfg.instagram_since == null) return {off: true};
@@ -1013,6 +1013,9 @@ function igModel(){
   const st = D.stats, stAt = st ? ts(st.at) : null;
   const vph = id => { const v = st && Array.isArray(st.videos) ? st.videos.find(x => String(x.episode) === id) : null;
     if (!v || !v.published || v.viewCount == null || !stAt) return 0; return Number(v.viewCount) / Math.max((stAt - ts(v.published)) / HOUR, 1); };
+  const order = (Array.isArray(cfg.instagram_order) ? cfg.instagram_order : []).filter(x => /^\d+$/.test(x)), newest = Math.max(0, ...order.map(Number));
+  const rank = id => order.includes(id) ? [0, order.indexOf(id)] : [!order.length || Number(id) > newest ? -1 : 1, -Number(id)];
+  const byRank = (a, b) => { const x = rank(a.id), y = rank(b.id); return x[0] - y[0] || x[1] - y[1]; };
   const slotAtOrAfter = x => { const d0 = istDayStart(x); for (let d = 0; d < 4; d++) for (const s of slots) { const v = slotTime(d0 + d*DAY, s); if (v >= x) return v; } return x; };
   const waiting = [], posted = [];
   for (const [id, log] of Object.entries(D.uploads)) {
@@ -1035,7 +1038,7 @@ function igModel(){
   const pool = waiting.map(w => ({...w, slot: slotAtOrAfter(w.ready)}));
   const plan = [];
   for (let k = 0; k < 6 && cursor; k++) {
-    const cand = pool.filter(w => w.slot <= cursor).sort((a,b) => (b.special - a.special) || (b.vph - a.vph) || (a.slot - b.slot) || a.id.localeCompare(b.id));
+    const cand = pool.filter(w => w.slot <= cursor).sort((a,b) => (b.special - a.special) || byRank(a, b));
     plan.push({at: cursor, pick: cand[0] || null, open: cursor <= t});
     if (cand[0]) pool.splice(pool.indexOf(cand[0]), 1);
     cursor = slotAtOrAfter(cursor + MIN);
@@ -1066,7 +1069,7 @@ function renderIG(){
         h("div",{class:"cd mono", id:"igcd"}, nx.open ? "posting now" : countdown(nx.at - now())),
         h("div",{class:"meta mono"}, (nx.open ? "SLOT OPEN SINCE " + hm(nx.at) : whenLabel(nx.at).toUpperCase()) + " IST"),
         h("div",{class:"ttl"}, e.title),
-        h("div",{class:"meta"}, e.id + (nx.pick.special ? " · special (skips the wait)" : nx.pick.vph ? ` · ${Math.round(nx.pick.vph)} YouTube views/h, the best of the ready reels` : " · first in line")),
+        h("div",{class:"meta"}, e.id + (nx.pick.special ? " · special (skips the wait)" : nx.pick.vph ? ` · ${Math.round(nx.pick.vph)} YouTube views/h, first of the ready reels` : " · first in line")),
         h("div",{class:"btns"}, nx.pick.yt ? ext(nx.pick.yt.url, "Watch on YouTube", "btn ghost") : null))));
     if (G.plan[0] && !G.plan[0].pick) c.append(h("div",{class:"meta", style:"margin-top:8px"}, `The ${hm(G.plan[0].at)} slot has nothing ready yet, so this one waits for ${hm(nx.at)}.`));
   }

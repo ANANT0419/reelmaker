@@ -4,8 +4,10 @@ Owner, Dec 10 (docs/15-growth.md §10): YouTube and Instagram are handled separa
 - Instagram has its own times: config "instagram_slots_ist" (default 12:00 18:30 21:30 IST).
 - YouTube goes first and tests: a reel becomes ready for Instagram "instagram_delay_hours" (default 24)
   after its YouTube public time. Reels with no YouTube upload are ready at once.
-- At each Instagram slot, of the ready reels, the one with the most YouTube views per hour
-  (private/status/stats.json) is posted; with no stats, the oldest. Trend specials skip the delay.
+- At each Instagram slot, of the ready reels, the newest goes first (owner, Dec 28: post the newest, strongest
+  reels first; before that it was the most YouTube views per hour). config "instagram_order" sets the order of the
+  reels it lists, best first; reels newer than those go before them, older ones after. Trend specials are
+  date-tied: they skip the delay and go first.
 
 Run every 15 min by .github/workflows/instagram.yml. Each run posts at most ONE reel, only while an
 Instagram slot is open (from the slot until 2 h later, and nothing posted since the slot). It
@@ -126,15 +128,22 @@ def _skipped(eid: str, now: datetime) -> bool:
     return bool(r) and now.timestamp() - r.get("at", 0) < REFUSED_WAIT.total_seconds()
 
 
+def _rank(eid: str) -> tuple[int, int]:
+    """Smaller goes first: reels newer than config instagram_order, then that list in order, then older reels."""
+    order = [x for x in (posting.config().get("instagram_order") or []) if isinstance(x, str) and x.isdigit()]
+    if eid in order:
+        return 0, order.index(eid)
+    return (-1 if not order or int(eid) > max(map(int, order)) else 1), -int(eid)
+
+
 def due(now: datetime | None = None) -> list[tuple[str, datetime]]:
-    """Reels that may be posted right now (a slot is open), best YouTube performer first.
+    """Reels that may be posted right now (a slot is open): trend specials, then newest first (_rank).
     A reel Meta refused on every attempt is left out for REFUSED_WAIT, so one bad file never blocks a slot."""
     now = now or datetime.now(timezone.utc)
     if not slot_open(now):
         return []
-    # trend specials first (date-tied; they have no YouTube track record yet), then best YouTube performer
     return sorted([r for r in waiting() if r[1] <= now and not _skipped(r[0], now)],
-                  key=lambda r: (not posting.upload_log(r[0]).get("youtube", {}).get("special"), -views_per_hour(r[0]), r[1], r[0]))
+                  key=lambda r: (not posting.upload_log(r[0]).get("youtube", {}).get("special"), _rank(r[0])))
 
 
 def views_per_hour(eid: str) -> float:
