@@ -1,25 +1,40 @@
-# Maintenance for saved masters (reelmaker/master.py): relabel or drop, no rendering. Runs in seconds.
+# Maintenance for saved masters (reelmaker/master.py), no rendering: relabel, drop, clean. Runs in seconds.
+# receive: keep the finished video a chat sent through the private repo as master-<id>, so an approved reel is not
+# drawn a second time here (reelmaker/handover.py starts this; receive-check does everything but make the release).
 name: masters
+run-name: "masters: ${{ inputs.cmd }} ${{ inputs.episodes }}"
 on:
   workflow_dispatch:
     inputs:
-      cmd: {description: "relabel, drop, or clean (delete masters of posted reels)", required: true, default: relabel}
-      episodes: {description: "episode file names without .yaml, space separated", required: true}
+      cmd: {description: "relabel, drop, clean (delete masters of posted reels), receive or receive-check (reelmaker.handover)", required: true, default: relabel}
+      episodes: {description: "episode file names without .yaml, space separated (receive: just one)", required: true}
+      commit: {description: "receive only: the commit in the private repo", required: false}
 permissions:
   contents: write
 jobs:
   masters:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - if: startsWith(inputs.cmd, 'receive')
+        uses: actions/checkout@v4
+        with: {repository: ANANT0419/reelmaker-private, token: "${{ secrets.PRIVATE_REPO_TOKEN }}", path: private}
       - run: pip install -q pyyaml
       - env:
           GH_TOKEN: ${{ github.token }}
           CMD: ${{ inputs.cmd }}
           EPS: ${{ inputs.episodes }}
+          COMMIT: ${{ inputs.commit }}
         run: |
-          case "$CMD" in relabel|drop|clean) ;; *) echo "bad cmd"; exit 1;; esac
+          case "$CMD" in relabel|drop|clean|receive|receive-check) ;; *) echo "bad cmd"; exit 1;; esac
           if [ "$CMD" = clean ]; then python -m reelmaker.cleanup posted; exit 0; fi
+          case "$CMD" in receive*)
+            case "$EPS" in *[!A-Za-z0-9-]*) echo "bad name"; exit 1;; esac
+            set -- receive "episodes/$EPS.yaml" "$COMMIT"
+            if [ "$CMD" = receive-check ]; then set -- "$@" --check; fi
+            python -m reelmaker.handover "$@"; exit 0;;
+          esac
           for ep in $EPS; do
             case "$ep" in *[!A-Za-z0-9-]*) echo "bad name $ep"; exit 1;; esac
             python -m reelmaker.master "$CMD" "episodes/$ep.yaml" || true
