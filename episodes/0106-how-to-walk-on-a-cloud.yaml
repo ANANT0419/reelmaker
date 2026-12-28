@@ -2,11 +2,12 @@
 # scenes, voice and sound are in reels3d/cloud/, rendered by reelmaker/render3d.py.
 id: "0106"
 slug: how-to-walk-on-a-cloud
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/cloud
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
 special: true       # owner, Dec 28: upload right now, outside the three regular slots
+special_at: "2026-12-28T05:35:00Z"   # 11:05 AM IST
 upload_title: "How to Walk on a Cloud"
 voice: orpheus-dan
 hashtags: ["#Physics", "#Engineering", "#WhatIf", "#Shorts"]
