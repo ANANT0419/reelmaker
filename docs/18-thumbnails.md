@@ -72,6 +72,19 @@ cover: {text: "Bricks that *float*?", image: wide, kicker: "RAMAPPA · 1213 CE",
 3. **Instagram cover** (`instagram.py` → `upload.ig_upload(..., cover_url=)`): sends `https://raw.githubusercontent.com/ANANT0419/reelmaker/main/status/covers/<id>.jpg` when that file exists (`covers-set.yml` commits it). If Meta rejects the container with the cover, it retries once without it, so a post is never lost over a cover.
 4. **Research step:** write `cover:` (text + image) with the script. Without it, the default is the upload title (6 words or fewer) or the hook's kicker + headline. The lint flags lines over 7 words.
 
+## 8. Poster covers for 3D reels (Dec 28 2026; designs waiting for the owner's verdict)
+Owner: covers must be "very catchy, very precise". Section 6's look (thin type, grey band, small subject, five words) read as weak. Explorix's designed covers use 1 to 4 huge words, white and yellow, one giant subject and strong colour.
+- **Pose a picture for the cover, never cut a frame.** Put `reels3d/<reel>/poster.js` next to the reel (examples: cloud, fault, slide): the danger is in view, the subject fills half the width, and the camera is close.
+- **2 to 4 words**, Anton, one line white and the key line yellow. Use a number or a short question that the film really answers. One red arrow at most, only to show a distance.
+- Words sit between y 265 and 830; nothing that matters in the bottom 22%.
+- Judge at 180 px wide, next to the old cover.
+
+```
+REEL=reels3d/cloud NODE_PATH=$(npm root -g) node reels3d/lib/poster.cjs <three dir> <pictures> 1 b
+python3 reels3d/lib/poster.py <pictures> <out> cloud
+```
+The output becomes `reels3d/<reel>/cover.jpg`. A cover that is already live changes only when `covers-set.yml` is run with its id.
+
 ## Sources
 - YouTube Help: Check thumbnail impressions and watch time, https://support.google.com/youtube/answer/9314486
 - YouTube Help: Impressions & CTR FAQs, https://support.google.com/youtube/answer/7628154
