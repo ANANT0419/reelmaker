@@ -432,13 +432,19 @@ def yt_unschedule(ids: list[str]) -> None:
                          json={"id": yt["id"], "status": {**keep, "privacyStatus": "private"}})
         if not u.ok:
             print(f"{i}: YouTube refused: {u.status_code} {u.text[:300]}"); continue
-        left = u.json().get("status", {}).get("publishAt")
+        # the update's own reply still shows the old time after YouTube has cleared it (seen Dec 27), so ask again
+        time.sleep(3)
+        again = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=hdr, timeout=30,
+                             params={"part": "status", "id": yt["id"]}).json().get("items") or [u.json()]
+        left = again[0].get("status", {}).get("publishAt")
         if left:
             print(f"{i}: YouTube kept the public time {left}; change it by hand in YouTube Studio"); continue
         yt["publish_at"] = None
         log["youtube"] = yt
         log_path.write_text(json.dumps(log, indent=1))
         print(f"{i}: schedule removed, stays private")
+        if "instagram" in posting.load(i)["platforms"]:   # with no date, Instagram would count it as already out
+            print(f"{i}: Instagram is still on for it; set platforms to youtube only in episodes/settings/{i}.json")
 
 
 def main() -> None:

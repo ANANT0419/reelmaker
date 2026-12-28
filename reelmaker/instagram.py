@@ -299,7 +299,7 @@ if __name__ == "__main__":
         print(f"Instagram slots {_cfg()[0]} IST, YouTube first by {_cfg()[1]}; slot open now: {slot_open(now)}")
         for eid, t in waiting():
             print(f"{eid}  {'ready' if t <= now else 'wait '}  from {t.astimezone(posting.IST):%a %d %b %H:%M} IST"
-                  f"  ({views_per_hour(eid):.0f} YT views/h)")
+                  + ("" if private.PUBLIC_LOG else f"  ({views_per_hour(eid):.0f} YT views/h)"))   # not in a public workflow log
     elif cmd == "post":
         arg = sys.argv[2] if len(sys.argv) > 2 else None
         if arg and not (len(arg) == 4 and arg.isdigit()):
