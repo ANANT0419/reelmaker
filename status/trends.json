@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T04:23:47Z",
+ "at": "2026-12-28T05:23:46Z",
  "fire": [
   "world:King (2026 film)"
  ],
@@ -11,7 +11,8 @@
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:The Further Mis-Adventures of Cliff Booth",
-  "world:Werwulf"
+  "world:Werwulf",
+  "world:श्रेयस अय्यर"
  ],
  "topics": [
   {
@@ -28,7 +29,7 @@
      "project": null,
      "rank": 5,
      "views": 461954,
-     "ratio": 29.9,
+     "ratio": 23.5,
      "level": "hot",
      "world": true
     },
@@ -40,7 +41,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 316700,
-     "ratio": 29.9,
+     "ratio": 23.5,
      "level": "hot",
      "world": true
     }
@@ -96,7 +97,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 116800,
-     "ratio": 14.9,
+     "ratio": 16.9,
      "level": "hot",
      "world": true
     }
@@ -136,7 +137,7 @@
      "project": null,
      "rank": 7,
      "views": 382687,
-     "ratio": 29.3,
+     "ratio": 20.1,
      "level": "hot",
      "world": true
     }
@@ -156,7 +157,7 @@
      "project": "en.wikipedia",
      "rank": 6,
      "views": 105100,
-     "ratio": 39.9,
+     "ratio": 46.7,
      "level": "hot",
      "world": true
     }
@@ -176,7 +177,7 @@
      "project": null,
      "rank": 10,
      "views": 185452,
-     "ratio": 11.0,
+     "ratio": 10.0,
      "level": "hot",
      "world": true
     }
@@ -196,7 +197,27 @@
      "project": null,
      "rank": 8,
      "views": 320848,
-     "ratio": 14.7,
+     "ratio": 10.8,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:श्रेयस अय्यर",
+   "name": "श्रेयस अय्यर",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "world:श्रेयस अय्यर",
+     "query": "श्रेयस अय्यर",
+     "traffic": 100000,
+     "news": [
+      "कप्तान श्रेयस अय्यर ने दिखाई दरियादिली... श्रीलंका का क्लीन स्वीप कर इन्हें थमाई ट्रॉफी, VIDEO"
+     ],
      "level": "hot",
      "world": true
     }
@@ -214,7 +235,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 13,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -263,26 +284,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "wiki",
-     "topic": "christmas-history",
-     "article": "Christmas",
-     "yesterday": 22316,
-     "median30": 9141,
-     "ratio": 2.4,
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "warriors game today",
-     "traffic": 200,
-     "news": [
-      "NBA Christmas Day 2026: Recaps, scores and highlights"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -472,7 +473,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -489,7 +490,24 @@
      "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
      "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa D",
      "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-     "hours": 1,
+     "hours": 2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's da",
+   "name": "Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's da",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's da",
+     "title": "Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's day",
+     "url": "https://www.thehindu.com/news/national/odisha/security-beefed-up-in-puri-for-pilgrim-rush-at-jagannath-temple-on-new-years-day/article71863937.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -506,7 +524,7 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -523,26 +541,7 @@
      "topic": "niche:Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
      "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
      "url": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
-     "hours": 4,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:bse",
-   "name": "bse",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:bse",
-     "query": "bse",
-     "traffic": 500,
-     "news": [
-      "Planning to set up Rs. 463 crore greenfield expansion in Vapi: Manjeetsingh Gurbirsingh Sarna, Managing Director, Supreet Chemicals"
-     ],
+     "hours": 5,
      "level": "rising"
     }
    ]
@@ -677,7 +676,7 @@
      "topic": "sankranti",
      "title": "Anbumani urges govt. to give 2 sugar cane stalks as Pongal gift",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-urges-govt-to-give-2-sugar-cane-stalks-as-pongal-gift/article71861643.ece",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
