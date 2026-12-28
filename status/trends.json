@@ -1,18 +1,18 @@
 {
- "at": "2026-12-28T05:23:46Z",
+ "at": "2026-12-28T06:24:03Z",
  "fire": [
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Bigg Boss Kannada season 13",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
   "world:The Further Mis-Adventures of Cliff Booth",
-  "world:Werwulf",
-  "world:श्रेयस अय्यर"
+  "world:Werwulf"
  ],
  "topics": [
   {
@@ -29,7 +29,7 @@
      "project": null,
      "rank": 5,
      "views": 461954,
-     "ratio": 23.5,
+     "ratio": 29.9,
      "level": "hot",
      "world": true
     },
@@ -41,7 +41,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 316700,
-     "ratio": 23.5,
+     "ratio": 29.9,
      "level": "hot",
      "world": true
     }
@@ -84,6 +84,36 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "ఇంత దారుణమైన పరిస్థిత గతంలో ఎప్పుడూ లేదు #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD",
+     "url": "https://youtube.com/shorts/G8CheVTJN_Y",
+     "channel": "Sakshi TV Live",
+     "views": 455330,
+     "hours": 46,
+     "views_per_hour": 9866,
+     "level": "hot"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "సామాన్యుడి పరిస్థితి ఏంటి? #tirumalatirupati #vaikuntaekadasi2026 #tirumalarush #TTD #sakshitvlive",
+     "url": "https://youtube.com/shorts/PWTQYSl2snE",
+     "channel": "Sakshi TV Live",
+     "views": 331563,
+     "hours": 46,
+     "views_per_hour": 7167,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -97,7 +127,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 116800,
-     "ratio": 16.9,
+     "ratio": 14.9,
      "level": "hot",
      "world": true
     }
@@ -157,7 +187,7 @@
      "project": "en.wikipedia",
      "rank": 6,
      "views": 105100,
-     "ratio": 46.7,
+     "ratio": 39.9,
      "level": "hot",
      "world": true
     }
@@ -177,7 +207,7 @@
      "project": null,
      "rank": 10,
      "views": 185452,
-     "ratio": 10.0,
+     "ratio": 11.0,
      "level": "hot",
      "world": true
     }
@@ -197,27 +227,7 @@
      "project": null,
      "rank": 8,
      "views": 320848,
-     "ratio": 10.8,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:श्रेयस अय्यर",
-   "name": "श्रेयस अय्यर",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "world:श्रेयस अय्यर",
-     "query": "श्रेयस अय्यर",
-     "traffic": 100000,
-     "news": [
-      "कप्तान श्रेयस अय्यर ने दिखाई दरियादिली... श्रीलंका का क्लीन स्वीप कर इन्हें थमाई ट्रॉफी, VIDEO"
-     ],
+     "ratio": 14.7,
      "level": "hot",
      "world": true
     }
@@ -235,7 +245,7 @@
      "topic": "archaeology-news",
      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "hours": 14,
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -284,6 +294,17 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "blueface",
+     "traffic": 200,
+     "news": [
+      "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both"
+     ],
+     "level": "rising"
+    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -473,7 +494,7 @@
      "topic": "niche:10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an anc",
      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-     "hours": 13,
+     "hours": 14,
      "level": "rising"
     }
    ]
@@ -490,7 +511,7 @@
      "topic": "niche:Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesse",
      "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa D",
      "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-     "hours": 2,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -524,7 +545,7 @@
      "topic": "niche:What sort of contacts did ancient Rome and China have?",
      "title": "What sort of contacts did ancient Rome and China have?",
      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-     "hours": 19,
+     "hours": 20,
      "level": "rising"
     }
    ]
@@ -541,7 +562,7 @@
      "topic": "niche:Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
      "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
      "url": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
-     "hours": 5,
+     "hours": 6,
      "level": "rising"
     }
    ]
@@ -676,7 +697,7 @@
      "topic": "sankranti",
      "title": "Anbumani urges govt. to give 2 sugar cane stalks as Pongal gift",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-urges-govt-to-give-2-sugar-cane-stalks-as-pongal-gift/article71861643.ece",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -998,8 +1019,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
