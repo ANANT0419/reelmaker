@@ -1,11 +1,15 @@
 # Does IG_TOKEN work, and on which API host? Prints the account name and token type, never the token.
 name: instagram-check
-on: {workflow_dispatch: {}}
+# With ids: also makes a hidden draft of each reel from its public link, to see if Instagram accepts it. Never publishes.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "reel ids to test, e.g. 0106 0097 (posts nothing); blank = token only", required: false}
 permissions: {contents: read}
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pyyaml requests
@@ -13,4 +17,8 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_API: ${{ vars.IG_API }}
           IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
-        run: python -m reelmaker.upload check-instagram
+          IDS: ${{ inputs.ids }}
+        run: |
+          python -m reelmaker.upload check-instagram
+          case "$IDS" in *[!0-9\ ]*) echo "bad ids"; exit 1;; esac
+          if [ -n "$IDS" ]; then python -m reelmaker.upload try-instagram $IDS; fi
