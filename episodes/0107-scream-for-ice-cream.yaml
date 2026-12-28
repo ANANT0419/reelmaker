@@ -1,0 +1,36 @@
+# Episode 0107: "Scream for ice cream", three thousand horns, one giant ear and one scoop. 3D reel narrated by Leo.
+# The approved film itself is uploaded (reelmaker/handover.py); the scenes are in reelmaker-private, reels3d/scream.
+id: "0107"
+slug: scream-for-ice-cream
+status: draft
+format: 3d
+reel3d: reels3d/scream
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Can You Scream Hard Enough to Make Ice Cream?"
+voice: orpheus-leo
+hashtags: ["#Physics", "#Engineering", "#WhatIf", "#Shorts"]
+cover: {text: "Scream for *ice cream*", kicker: "3,000 PEOPLE, ONE SCOOP", file: reels3d/scream/cover.jpg, color: subject}
+description: |
+  Scream, and the air in front of your mouth really does get colder. Only by a tiny bit, and only for about a thousandth of a second. So how do you steal that cold and turn it into ice cream? You need thin plates in a pipe, three thousand friends with stadium horns, and an ear the size of a house.
+
+  The real part: engineers at Penn State built an ice cream freezer that is cooled by sound, for Ben & Jerry's, in 2004. They used a loudspeaker.
+
+  Our idea, which nobody has built: the stadium. Horn players' lips do follow the note of their own pipe, but nobody has tried three thousand people on one pipe, or a six-metre eardrum.
+
+  Our own estimates: about a week of screaming alone, or about five minutes with three thousand people. Both are generous and leave out the heat that leaks in. Please don't try it, that much noise would hurt your ears.
+
+  Sources: Penn State's thermoacoustics group on the Ben & Jerry's cooler, and Scientific American on how loud it is inside. This is a 3D animation, and the inside of the cooler is simplified.
+
+  What flavour would you scream for?
+
+claims:
+  - {id: c1, status: estimate, text: "A 100 dB scream cools the air by about 0.002 °C for about a thousandth of a second. Our own sum.", sources: []}
+  - {id: c2, status: fact, text: "A stack of thin plates in a pipe lets a sound wave carry heat from one end to the other.", sources: ["https://news.psu.edu/story/140772/2003/09/01/research/sounds-cool"]}
+  - {id: c3, status: estimate, text: "One person would need about a week and 3,000 people about five minutes for one scoop. Our own generous sums, no heat leaking in.", sources: []}
+  - {id: c4, status: estimate, text: "3,000 players falling into step on one shared pipe is our idea; a pipe's echo pulling one player's lips to its note is known.", sources: []}
+  - {id: c5, status: estimate, text: "The sound in the cooler is thousands of times stronger than a scream: 173 dB against 100 dB.", sources: ["https://www.scientificamerican.com/article/sound-waves-chill-in-new/"]}
+  - {id: c6, status: fact, text: "Penn State engineers built a sound-driven ice cream freezer for Ben & Jerry's in 2004, with a loudspeaker.", sources: ["https://news.psu.edu/story/140772/2003/09/01/research/sounds-cool", "https://www.psu.edu/news/research/story/green-chiller-technology-rolled-out-earth-day"]}
+checks: []   # frames, sound and every spoken word checked Dec 28
+
+photos: {}
+shots: []
