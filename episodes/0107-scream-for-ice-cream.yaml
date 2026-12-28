@@ -2,7 +2,7 @@
 # The approved film itself is uploaded (reelmaker/handover.py); the scenes are in reelmaker-private, reels3d/scream.
 id: "0107"
 slug: scream-for-ice-cream
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/scream
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
