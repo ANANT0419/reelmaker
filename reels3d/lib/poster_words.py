@@ -9,8 +9,8 @@ DESIGNS={
  'cloud':dict(down=55,lift=.80,sat=1.38,con=1.12,sky=430,face=(560,750,100),words=[('WALK ON',345,560,WHT),('A CLOUD?',518,720,YEL)]),
  'scream':dict(lift=.88,sat=1.12,con=1.05,words=[('3,000 SCREAMS',340,820,WHT),('1 ICE CREAM',505,820,YEL)]),
  'ring':dict(lift=.82,sat=1.2,con=1.08,words=[('STAND STILL',340,640,WHT),('GO 1,670 KM/H',496,860,YEL)]),
- 'fault':dict(lift=.88,sat=1.15,con=1.08,words=[('OFF BY',345,460,WHT),('4 METRES',515,760,YEL)]),
- 'slide':dict(lift=.88,sat=1.15,con=1.08,words=[('100',370,400,YEL),('FLOORS DOWN',560,780,WHT)]),
+ 'fault':dict(lift=.78,sat=1.25,con=1.12,sky=560,words=[('OFF BY',345,430,WHT),('4 METRES',525,760,YEL)]),
+ 'slide':dict(lift=.88,sat=1.15,con=1.08,words=[('100',382,350,YEL),('FLOORS DOWN',580,780,WHT)]),
 }
 def make(name,src):
     d=DESIGNS[name];a=cv2.imread(src)
