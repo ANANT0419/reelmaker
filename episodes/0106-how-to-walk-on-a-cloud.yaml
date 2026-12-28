@@ -1,0 +1,40 @@
+# Episode 0106: "How to walk on a cloud", a spider's trick, a bicycle wheel and a very big stove. 3D reel:
+# scenes, voice and sound are in reels3d/cloud/, rendered by reelmaker/render3d.py.
+id: "0106"
+slug: how-to-walk-on-a-cloud
+status: ready
+format: 3d
+reel3d: reels3d/cloud
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+special: true       # owner, Dec 28: upload right now, outside the three regular slots
+special_at: "2026-12-28T05:35:00Z"   # 11:05 AM IST
+upload_title: "How to Walk on a Cloud"
+voice: orpheus-dan
+hashtags: ["#Physics", "#Engineering", "#WhatIf", "#Shorts"]
+cover: {text: "How to walk on a *cloud*", kicker: "STEP BY STEP", file: reels3d/cloud/cover.jpg, color: subject}
+description: |
+  A cloud weighs as much as a hundred elephants and stays up. You weigh 70 kilos and fall straight through. So here is how to walk on one, step by step: a spider's trick, a bicycle wheel and a very big stove.
+
+  Nobody has done it yet, and nobody can weave that web today. This is a what-if, so please don't try it.
+
+  The real parts: cloud drops are always falling, only slower than the air inside the cloud rises. Spiders really do fly on their threads, kilometres up. And in France in 1961, a scientist really did burn a tonne of oil a minute in a field to make clouds. That he could do it in a clear blue sky is his own claim.
+
+  Our own sums: the 12,000 kilometres of thread and its weight, the 17 trillion drops, and the water that lands on the web.
+
+  Sources: USGS on the weight of a cloud, the University of Alabama in Huntsville on how small clouds rise and die, Cho and others (2018) on flying spiders, and INA and Visit Auvergne on the French cloud machine. This is a 3D animation: the cloud is drawn smaller, and the threads much thicker, than they would be.
+
+  What did you believe you could do as a child?
+
+claims:
+  - {id: c1, status: estimate, text: "A cumulus cloud about 1 km across holds about 500 tonnes of water, the weight of about a hundred elephants.", sources: ["https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh"]}
+  - {id: c2, status: fact, text: "Cloud drops fall about a centimetre a second, slower than the air inside a small cumulus rises.", sources: ["https://www.nsstc.uah.edu/mips/personnel/kevin/thermo/clouds.pdf"]}
+  - {id: c3, status: estimate, text: "70 kg of water is about 17 trillion drops of 20 microns. Our own sum (reels3d/cloud/sums.py).", sources: []}
+  - {id: c4, status: fact, text: "Spiders fly by letting out very thin threads that the air drags on.", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC6001951"]}
+  - {id: c5, status: estimate, text: "A web 50 m wide that holds a person in air rising at 3 m/s needs about 12,000 km of thread, lighter than a slice of bread. Our own sums; nobody can weave it today.", sources: []}
+  - {id: c6, status: estimate, text: "The web would catch more than a bucket of water a minute. Our own sum.", sources: []}
+  - {id: c7, status: fact, text: "Small cumulus clouds live 10 to 30 minutes.", sources: ["https://www.nsstc.uah.edu/mips/personnel/kevin/thermo/clouds.pdf"]}
+  - {id: c8, status: fact, text: "The Meteotron in France, 1961: a hundred burners, about a tonne of oil a minute, and sometimes small whirlwinds. Making a cloud in a clear sky is the scientist's own claim.", sources: ["https://www.ina.fr/ina-eclaire-actu/meteotron-henri-dessens-meteorologie-pluie-cumulus-nuage-pluie-artificielle", "https://visitauvergne.org/the-bizarre-story-of-a-tornado-machine-conceived-in-auvergne/"]}
+checks: []   # frames, sound and every spoken word checked Dec 28; sources in reels3d/cloud/README.md
+
+photos: {}
+shots: []
