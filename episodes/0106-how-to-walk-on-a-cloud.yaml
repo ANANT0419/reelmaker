@@ -25,14 +25,14 @@ description: |
   What did you believe you could do as a child?
 
 claims:
-  - {id: c1, status: estimate, text: "A cumulus cloud about 1 km across holds about 500 tonnes of water, the weight of about a hundred elephants.", sources: ["https://www.usgs.gov/special-topics/water-science-school/science/how-much-does-a-cloud-weigh"]}
-  - {id: c2, status: fact, text: "Cloud drops fall about a centimetre a second, slower than the air inside a small cumulus rises.", sources: []}
+  - {id: c1, status: estimate, text: "A cumulus cloud about 1 km across holds about 500 tonnes of water, the weight of about a hundred elephants.", sources: ["https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh"]}
+  - {id: c2, status: fact, text: "Cloud drops fall about a centimetre a second, slower than the air inside a small cumulus rises.", sources: ["https://www.nsstc.uah.edu/mips/personnel/kevin/thermo/clouds.pdf"]}
   - {id: c3, status: estimate, text: "70 kg of water is about 17 trillion drops of 20 microns. Our own sum (reels3d/cloud/sums.py).", sources: []}
-  - {id: c4, status: fact, text: "Spiders fly by letting out very thin threads that the air drags on.", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC6001951/"]}
+  - {id: c4, status: fact, text: "Spiders fly by letting out very thin threads that the air drags on.", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC6001951"]}
   - {id: c5, status: estimate, text: "A web 50 m wide that holds a person in air rising at 3 m/s needs about 12,000 km of thread, lighter than a slice of bread. Our own sums; nobody can weave it today.", sources: []}
   - {id: c6, status: estimate, text: "The web would catch more than a bucket of water a minute. Our own sum.", sources: []}
-  - {id: c7, status: fact, text: "Small cumulus clouds live 10 to 30 minutes.", sources: []}
-  - {id: c8, status: fact, text: "The Meteotron in France, 1961: a hundred burners, about a tonne of oil a minute, and sometimes small whirlwinds. Making a cloud in a clear sky is the scientist's own claim.", sources: []}
+  - {id: c7, status: fact, text: "Small cumulus clouds live 10 to 30 minutes.", sources: ["https://www.nsstc.uah.edu/mips/personnel/kevin/thermo/clouds.pdf"]}
+  - {id: c8, status: fact, text: "The Meteotron in France, 1961: a hundred burners, about a tonne of oil a minute, and sometimes small whirlwinds. Making a cloud in a clear sky is the scientist's own claim.", sources: ["https://www.ina.fr/ina-eclaire-actu/meteotron-henri-dessens-meteorologie-pluie-cumulus-nuage-pluie-artificielle", "https://visitauvergne.org/the-bizarre-story-of-a-tornado-machine-conceived-in-auvergne/"]}
 checks: []   # frames, sound and every spoken word checked Dec 28; sources in reels3d/cloud/README.md
 
 photos: {}
