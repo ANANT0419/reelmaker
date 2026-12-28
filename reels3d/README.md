@@ -5,7 +5,7 @@ pipeline builds one with `reelmaker/render3d.py` when an episode YAML says `form
 (example: `episodes/0093-you-are-the-sea.yaml`). It needs `voice.flac`, `timeline.json` and `sound.py` in that folder.
 The owner watches every film before its episode becomes `ready`.
 
-- `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `pace.py` (re-spaces a joined track, with its own pause after each sentence, from `gap` and `gaps` in script.json), `words.py` (checks the words, writes `timeline.json`), `render.cjs`.
+- `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `pace.py` (re-spaces a joined track, with its own pause after each sentence, from `gap` and `gaps` in script.json), `words.py` (checks the words, writes `timeline.json`), `render.cjs`, `smooth.py` (finds jumps, frozen moments and dead cuts in a finished film).
 - `sea/`: "You Are The Sea".  `ship/`: "Why Is This Ship Falling Over?". `building/`: the first test.
 
 ## Make one
@@ -15,6 +15,16 @@ The owner watches every film before its episode becomes `ready`.
    `REEL=reels3d/sea NODE_PATH=$(npm root -g) node reels3d/lib/render.cjs <scratch>/node_modules/three <out> 1 60 <0-3> <frames> 4`.
    For stills, add a list of times as the last argument and use a small scale such as `.35`.
 4. `python sea/sound.py mix.wav voice.wav sea/timeline.json <out>/cuts.json`, then ffmpeg at 60 fps.
+
+5. `python lib/smooth.py film.mp4 <out>/cuts.json`: look at every JUMP and FROZEN line and fix the ones nobody planned (a hand that restarts its loop, a prop that appears from nothing).
+
+## Smoothness (owner, Dec 28 2026: "smoothness needs to be added between the frame changing and scene changing", but "not too much")
+`run()` in `stage.js` does this for every reel without asking; `window.SMOOTH={join,blur,drift,shade}` changes it, `window.SMOOTH=false` is the old look.
+- Scenes melt into each other over 0.15 s, both still moving. A shot that opens on a white flash, or has `hard:1`, cuts dead: keep that for impacts. A shot is therefore drawn up to 0.15 s past its end, so it must not break there.
+- Fast camera moves get motion blur. For fast things under a still camera return `blur:4` from the shot.
+- A resting camera wanders by 3 pixels, so nothing freezes.
+- Shadows start at the lit side, which closes the bright cracks between a thing and its shadow.
+- Captions fade in and out next to a silence. `nocap:1` hides them for one shot.
 
 Never run the voice and the render together; each slows the other several times over.
 
