@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from reelmaker import upload
+from reelmaker import instagram, posting, upload
 
 
 class Reply:
@@ -55,6 +55,19 @@ class LinkFirst(unittest.TestCase):
     def test_without_link_as_before(self):
         self.assertEqual(self.run_upload(True), "published-1")
         self.assertEqual(self.bytes_sent, 1)
+
+
+class NewestFirst(unittest.TestCase):
+    def order(self, ids, listed):
+        with mock.patch.object(posting, "config", lambda: {"instagram_order": listed}):
+            return sorted(ids, key=instagram._rank)
+
+    def test_newer_then_listed_then_older(self):
+        self.assertEqual(self.order(["0073", "0101", "0110", "0103", "0080", "0109"], ["0101", "0103"]),
+                         ["0110", "0109", "0101", "0103", "0080", "0073"])
+
+    def test_no_list_is_newest_first(self):
+        self.assertEqual(self.order(["0001", "0003", "0002"], None), ["0003", "0002", "0001"])
 
 
 if __name__ == "__main__":

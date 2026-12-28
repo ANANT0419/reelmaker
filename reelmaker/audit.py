@@ -124,9 +124,9 @@ def consistency() -> None:
         elif x.group(1).replace(" ", "") != y.group(1).replace(" ", ""):
             add(f"cons.dash-ig.{name}", "consistency", "warn", f"Dashboard forecast and instagram.py disagree on {name}: "
                 f"{y.group(1)} vs {x.group(1)}.", "dash.control-room")
-    if "b.special - a.special" not in js or "not posting.upload_log(r[0]).get(\"youtube\", {}).get(\"special\")" not in py:
+    if "(b.special - a.special) || byRank(a, b)" not in js or "_rank(r[0])" not in py or "not posting.upload_log(r[0]).get(\"youtube\", {}).get(\"special\")" not in py:
         add("cons.dash-ig.order", "consistency", "warn", "Dashboard and instagram.py may pick Instagram reels in a different order "
-            "(specials first, then YouTube views per hour).", "dash.control-room")
+            "(specials first, then newest first / instagram_order).", "dash.control-room")
 
     # On-time limits: reelmaker/clock.py LATE vs the docs/17 table.
     d17 = read("docs/17-scheduler.md")

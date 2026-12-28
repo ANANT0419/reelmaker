@@ -282,7 +282,7 @@ The owner's point, and the study agrees: the two platforms reward different thin
 
 **Instagram plan, approved by the owner and built Dec 10** (`reelmaker/instagram.py`; settings `instagram_slots_ist` and `instagram_delay_hours` in `config/pipeline.json`; `stats.yml` refreshes YouTube views before each Instagram slot):
 1. **Own Instagram slots, not YouTube's.** Use **12:00, 18:30 and 21:30 IST**: Indian lunch, commute and late-evening scrolling. That is 3 a day, never within an hour of each other.
-2. **YouTube tests, Instagram gets the winners.** Each reel goes to YouTube first. After ~24 h, the next Instagram slot takes the waiting reel with the most YouTube views per hour (on a tie, the oldest first). Weak reels still post, just later. This costs nothing, because Instagram can't tell what YouTube did, and our reels are original on both.
+2. **Newest, strongest reels first** (owner, Dec 28; before that: most YouTube views per hour). Each reel goes to YouTube first. After ~24 h it is ready, and each Instagram slot takes the newest ready reel; `instagram_order` in the config sets the order of the reels it lists. Date-tied specials go first.
 3. **Trial reels for hook tests**, once a week (one reel, two openings). This needs the app, or API support if Meta offers it; the Instagram chat checks.
 4. **Instagram-only dressing:** keep the 3-hashtag caption; add a send line ("Send this to someone who's been to Hampi"); pick a cover frame for the grid (a render module's job, later).
 

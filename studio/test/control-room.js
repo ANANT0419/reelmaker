@@ -269,7 +269,7 @@ const check = (ok, msg) => { console.log((ok ? "  ok   " : "  FAIL ") + msg); if
       {episode: "0024", published: "2026-12-10T05:15:00Z", viewCount: 700}, {episode: "0038", published: "2026-12-10T02:30:00Z", viewCount: 1300}, {episode: "0026", published: "2026-12-11T02:30:00Z", viewCount: 200}]}); }});
   await ready(s.page);
   const ig = await s.page.textContent("#igcard");
-  check(/0038/.test(ig.split("posted")[0].slice(0, 400)) && /Next on Instagram/.test(ig), "next Instagram reel is the best views/h ready one (0038)");
+  check(/0038/.test(ig.split("posted")[0].slice(0, 400)) && /Next on Instagram/.test(ig), "next Instagram reel is the newest ready one (0038)");
   check(/0024/.test(ig) && /posted/.test(ig) && /0023/.test(ig), "lists the one after and the last posted");
   check(/12:00 0038/.test(await s.page.textContent("#tl")), "schedule shows the Instagram lane");
   const c1 = await s.page.textContent("#igcd"); await s.page.clock.runFor(2000); check(c1 !== await s.page.textContent("#igcd"), "Instagram countdown ticks");

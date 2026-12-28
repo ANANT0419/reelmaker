@@ -12,7 +12,7 @@
  "claude_tick": false,
  "_about_claude_tick": "false = the hourly Claude tick is switched off on purpose (owner, Dec 22), so the watchdog and audit don't alert about its old heartbeat. Set true when the scheduled task 'reelmaker pipeline tick' is turned back on.",
  "instagram_since": "2026-12-10T00:00:00Z",
- "_about_instagram": "Reels going public on YouTube on/after instagram_since (UTC) also go to Instagram (reelmaker/instagram.py), on Instagram's own slots instagram_slots_ist (IST), at least instagram_delay_hours after YouTube; each slot posts the ready reel with the most YouTube views per hour (owner, Dec 10; docs/15-growth.md §10). null instagram_since = Instagram off. instagram.yml runs only 7 and 67 min after each slot (cron, UTC): change it too if instagram_slots_ist changes.",
+ "_about_instagram": "Reels going public on YouTube on/after instagram_since (UTC) also go to Instagram (reelmaker/instagram.py), on Instagram's own slots instagram_slots_ist (IST), at least instagram_delay_hours after YouTube; each slot posts the newest ready reel first, in the order of instagram_order for the reels it lists (owner, Dec 28). null instagram_since = Instagram off. instagram.yml runs only 7 and 67 min after each slot (cron, UTC): change it too if instagram_slots_ist changes.",
  "research_new_batches": false,
  "_about_research": "true = the hourly tick researches new batches when the buffer is low. Owner, Dec 10: on again; Indian temples only for now, per docs/15-growth.md (Strategy + section 5): 'Why…?' living traditions, then-vs-now old photos, hidden details, ~30% trend-pegged; 35–50 s; question titles. 3 a day.",
  "instagram_slots_ist": [
@@ -21,6 +21,7 @@
   "21:30"
  ],
  "instagram_delay_hours": 24,
+ "instagram_order": ["0108", "0107", "0106", "0105", "0101", "0103", "0102", "0104", "0100", "0097", "0098", "0099", "0096", "0095", "0094"],
  "builder": "mac",
  "_about_builder": "Where review builds (render-check: photo scouting and rendering) run. mac = the owner's Mac (self-hosted runner, vars.REVIEW_RUNNER). github = GitHub's own cloud runner (free; the repo is public; no Mac needed, videos reach the owner via the previews branch and the run's artifact). Read from main by each build. docs/07-pipeline.md 'Where builds run'.",
  "ntfy_topic": "reelmaker-aea68c433066",
