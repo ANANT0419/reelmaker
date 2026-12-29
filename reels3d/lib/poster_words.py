@@ -27,6 +27,7 @@ DESIGNS={
  'air':dict(lift=.75,sat=1.15,con=1.06,words=[('ON FIRE?',340,520,WHT),('LET THE AIR OUT',500,880,YEL)]),
  'ship':dict(lift=.88,sat=1.25,con=1.08,words=[('400 BOXES',335,560,YEL),('OVERBOARD',500,640,WHT)]),
  'tow':dict(lift=.85,sat=1.2,con=1.08,words=[('CAN A JET',340,540,WHT),('TOW A JET?',510,720,YEL)]),
+ 'runner':dict(lift=.85,sat=1.15,con=1.06,words=[('HE WAS',335,560,WHT),('NEVER RUNNING',500,880,YEL)]),
  'slide':dict(lift=.88,sat=1.15,con=1.08,words=[('100',382,350,YEL),('FLOORS DOWN',580,780,WHT)]),
 }
 def make(name,src):
