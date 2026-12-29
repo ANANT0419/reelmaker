@@ -225,28 +225,31 @@ def platforms_for(ep_id: str, log: dict | None = None) -> list[str]:
 
 
 def next_slot(now: datetime | None = None) -> datetime:
-    """The first free slot after both now (+20 min) and the last scheduled reel, so they go out in order."""
+    """The first free slot after both now (+20 min) and the last scheduled reel, so they go out in order.
+    A slot that a special was pinned to (special_at exactly on it) is skipped."""
     now = now or datetime.now(timezone.utc)
+    pinned = set(scheduled_times(special=True))
     after = max([now + timedelta(minutes=20)] + scheduled_times())
     day = after.astimezone(IST).date()
     for d in range(30):
         for hm in SLOTS_IST:
             h, m = map(int, hm.split(":"))
             t = datetime(day.year, day.month, day.day, h, m, tzinfo=IST) + timedelta(days=d)
-            if t > after:
+            if t > after and t not in pinned:
                 return t.astimezone(timezone.utc)
     raise RuntimeError("no slot in 30 days")
 
 
 def near_regular(t: datetime, gap: timedelta = timedelta(minutes=45)) -> bool:
     """True if t is within `gap` of a regular slot time (any day): an explicit special_at there would
-    crowd a regular reel, so it falls back to the next special slot."""
+    crowd a regular reel, so it falls back to the next special slot. Exactly on a slot is fine: the special
+    then takes that slot (callers check that it is free, and next_slot skips it)."""
     loc = t.astimezone(IST)
     for d in (-1, 0, 1):
         day = loc.date() + timedelta(days=d)
         for hm in SLOTS_IST:
             h, m = map(int, hm.split(":"))
-            if abs(datetime(day.year, day.month, day.day, h, m, tzinfo=IST) - t) < gap:
+            if timedelta(0) < abs(datetime(day.year, day.month, day.day, h, m, tzinfo=IST) - t) < gap:
                 return True
     return False
 
