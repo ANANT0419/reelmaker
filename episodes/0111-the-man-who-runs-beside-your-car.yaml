@@ -1,0 +1,37 @@
+# Episode 0111: "The man who runs beside your car". 3D reel, narrator Leo.
+# Scenes, voice, sound and the claims table are in reelmaker-private, reels3d/runner/; the approved file itself is
+# posted (release master-0111, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0111"
+slug: the-man-who-runs-beside-your-car
+status: draft
+format: 3d
+reel3d: reels3d/runner
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "The Man Who Ran Beside Your Car, Built for Real"
+voice: orpheus-leo
+hashtags: ["#Childhood", "#Engineering", "#Physics", "#Shorts"]
+cover: {text: "He was *real*", kicker: "THE MAN BESIDE YOUR CAR", file: covers/0111.jpg, color: subject}
+description: |
+  You looked out of the car window and imagined someone running alongside, jumping every lamp post. So we worked out what it would take to build him.
+
+  The real parts: the fastest human ever timed hit 44.72 km/h (Usain Bolt, 2009). The best sprinters push on the ground with a peak of about five times their weight.
+
+  Our own sums, for 8-metre posts 40 metres apart and a car at 80 km/h: a jump over one post covers 57 metres, so it overlaps the next. Running along the tops, a foot has about 0.045 seconds, and the kick has to average 40 times his weight. Wings of 2.2 square metres could carry 95 percent of him, but they cost about 9 horsepower in drag.
+
+  Our own idea, and nobody has built it: the wings, the rope to your car, and reeling him down onto the roof before the wind runs out. Please don't try any of it.
+
+  Sources: Wikipedia, Footspeed; Scientific American, The Secret to Human Speed. This is a 3D animation.
+
+  Did yours run, or did he jump the posts?
+
+claims:
+  - {id: c1, status: fact, text: "The fastest speed measured for a human is 44.72 km/h, Usain Bolt, 2009.", sources: ["https://en.wikipedia.org/wiki/Footspeed"]}
+  - {id: c2, status: fact, text: "The best sprinters hit the ground with a peak force of up to five times their body weight.", sources: ["https://www.scientificamerican.com/article/the-secret-to-human-speed/"]}
+  - {id: c3, status: estimate, text: "At 80 km/h, jumping an 8 m post covers about 57 m, more than the 40 m between posts. Our own sum, no air drag.", sources: []}
+  - {id: c4, status: estimate, text: "Post to post, the foot has about 45 ms and must push with about 40 times his weight on average. Our own sum: 1.8 s between posts, 1 m of travel in contact.", sources: []}
+  - {id: c5, status: estimate, text: "Wings of 2.2 square metres carry 95 percent of an 80 kg man at 80 km/h, with about 9 horsepower of drag. Our own sums.", sources: []}
+  - {id: c6, status: estimate, text: "A winch can bring him down onto the roof while the car still moves. Our own idea and a simple simulation, never tested.", sources: []}
+checks: []   # frames, sound and every spoken word checked Dec 29
+
+photos: {}
+shots: []
