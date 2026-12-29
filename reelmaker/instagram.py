@@ -1,7 +1,7 @@
 """Instagram Reels on Instagram's own slots (the Instagram API publishes at once; it cannot schedule).
 
 Owner, Dec 10 (docs/15-growth.md §10): YouTube and Instagram are handled separately.
-- Instagram has its own times: config "instagram_slots_ist" (default 12:00 18:30 21:30 IST; US times since Dec 28).
+- Instagram has its own times: config "instagram_slots_ist" (default 12:00 18:30 21:30 IST; 08:00 18:00 20:00 since Dec 29).
 - YouTube goes first and tests: a reel becomes ready for Instagram "instagram_delay_hours" (default 24)
   after its YouTube public time. Reels with no YouTube upload are ready at once.
 - At each Instagram slot, of the ready reels, the newest goes first (owner, Dec 28: post the newest, strongest

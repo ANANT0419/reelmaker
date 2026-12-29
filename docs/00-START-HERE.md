@@ -44,8 +44,8 @@ This is the entry point for any new chat, including chats in the reelmaker Claud
 
 | Setting | Value |
 |---|---|
-| YouTube slots (IST) | 08:00, 13:00, 19:00 |
-| Instagram slots (IST) | 12:00, 18:30, 21:30; `instagram_delay_hours` 24 |
+| YouTube slots (IST) | 08:00, 18:00, 20:00 |
+| Instagram slots (IST) | 08:00, 18:00, 20:00; `instagram_delay_hours` 24 |
 | `research_new_batches` | **false** (no batches; owner, Dec 22) |
 | `claude_tick` | false (the Claude tick is off) |
 | `builder` | **mac** |

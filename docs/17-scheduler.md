@@ -26,7 +26,7 @@ Owner, Dec 10: "Our scheduled tasks need to be on time." GitHub's own cron fired
 ## "On time" per job (`LATE` in `reelmaker/clock.py`)
 | Job | Cron (UTC) | On time = first run within |
 |---|---|---|
-| instagram (slots 05:30 08:30 21:30 IST) | 7 and 67 min after each slot | 10 min |
+| instagram (slots 08:00 18:00 20:00 IST) | 7 and 67 min after each slot | 10 min |
 | watchdog | hourly :40 | 20 min |
 | trends | hourly :23 | 20 min |
 | stats | 02:23, 06:15, 12:15, 15:15 | 20 min |
