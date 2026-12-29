@@ -18,9 +18,9 @@
  "research_new_batches": false,
  "_about_research": "true = the hourly tick researches new batches when the buffer is low. Owner, Dec 10: on again; Indian temples only for now, per docs/15-growth.md (Strategy + section 5): 'Why…?' living traditions, then-vs-now old photos, hidden details, ~30% trend-pegged; 35–50 s; question titles. 3 a day.",
  "instagram_slots_ist": [
-  "05:30",
-  "08:30",
-  "21:30"
+  "08:00",
+  "18:00",
+  "20:00"
  ],
  "instagram_delay_hours": 24,
  "instagram_order": ["0109", "0110", "0108", "0107", "0106", "0101", "0097", "0105", "0103", "0102", "0104", "0100", "0098", "0099", "0096", "0095", "0094"],
