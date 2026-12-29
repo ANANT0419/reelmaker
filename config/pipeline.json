@@ -1,11 +1,12 @@
 {
  "_about": "Pipeline settings the owner (or the dashboard) may change. Read by reelmaker/posting.py and the watchdog. Times are India time (IST).",
  "youtube_slots_ist": [
-  "05:00",
   "08:00",
-  "22:30"
+  "18:00",
+  "20:00"
  ],
- "_about_slots": "US audience (owner, Dec 28), docs/15-growth.md section 10. YouTube 05:00 08:00 22:30 IST = 18:30 21:30 12:00 New York; Instagram 05:30 08:30 21:30 IST = 19:00 22:00 11:00 New York (winter time; from mid-March to early November New York is one hour later on the clock)",
+ "special_slots_ist": ["10:30", "13:00", "16:00"],
+ "_about_slots": "Owner, Dec 29: 08:00 and 18:00 IST are fixed; the third slot follows YouTube Studio's 'When your viewers are on YouTube' chart (peak 20:00-22:00 IST every day). Trend specials use special_slots_ist, all in busy hours. Don't change times without the owner. docs/15-growth.md section 10.",
  "buffer_min": 0,
  "buffer_max": 20,
  "paused": false,
