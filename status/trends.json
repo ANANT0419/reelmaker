@@ -1,10 +1,11 @@
 {
- "at": "2026-12-30T13:23:48Z",
+ "at": "2026-12-30T19:23:50Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
  ],
  "hot": [
+  "christmas-history",
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
   "world:Aakasamlo Oka Tara",
@@ -75,6 +76,88 @@
      "ratio": 128.8,
      "level": "hot",
      "world": true
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "new year&apos;s eve",
+     "traffic": 20000,
+     "news": [
+      "Kolkata Metro to run late-night services on Blue, Green lines on December 31"
+     ],
+     "level": "hot"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want for Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Christmas Cheer",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "Last Christmas (Instrumental)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "virlo",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You (Magical Christmas Mix)",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Last Christmas",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "metricool",
+     "topic": "christmas-history",
+     "item": "Christmas Vibes",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "buffer",
+     "topic": "christmas-history",
+     "item": "All I Want For Christmas Is You",
+     "level": "rising"
+    },
+    {
+     "source": "roundup",
+     "via": "socialketchup",
+     "topic": "christmas-history",
+     "item": "From Doomsday reactions to Christmas celebrations, these trends and conversations ruled social media this week",
+     "level": "rising"
     }
    ]
   },
@@ -161,7 +244,7 @@
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "HBO fantasy television series",
+     "description": "HBO fantasy television series (since 2026)",
      "source": "wikitop",
      "topic": "world:Harry Potter (TV series)",
      "article": "Harry_Potter_(TV_series)",
@@ -215,23 +298,6 @@
    ]
   },
   {
-   "topic": "archaeology-news",
-   "name": "Archaeology and heritage news",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "archaeology.org",
-     "topic": "archaeology-news",
-     "title": "Unusual Double-Doored Temple Unearthed in Greece",
-     "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
-     "hours": 19,
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "burns-night",
    "name": "Burns Night (Scotland)",
    "state": "watch",
@@ -249,77 +315,6 @@
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "christmas-history",
-   "name": "Christmas",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want for Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Christmas Cheer",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You (Magical Christmas Mix)",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "metricool",
-     "topic": "christmas-history",
-     "item": "Christmas Vibes",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "buffer",
-     "topic": "christmas-history",
-     "item": "All I Want For Christmas Is You",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "socialketchup",
-     "topic": "christmas-history",
-     "item": "From Doomsday reactions to Christmas celebrations, these trends and conversations ruled social media this week",
-     "level": "rising"
     }
    ]
   },
@@ -461,41 +456,43 @@
      "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
      "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
      "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
-     "hours": 1,
+     "hours": 7,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM",
-   "name": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM",
+   "topic": "niche:35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
+   "name": "35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM",
-     "title": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM’s Special Advisers",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/rti-reply-reveals-appointment-of-jhon-arockiasamy-vishnu-reddy-as-tamil-nadu-cms-special-advisers/article71871465.ece",
+     "topic": "niche:35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
+     "title": "35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/35000-devotees-relinquish-bhavani-deeksha-at-kanaka-durga-temple-in-vijayawada/article71871641.ece",
      "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 day",
-   "name": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 day",
+   "topic": "niche:palace vs bournemouth",
+   "name": "palace vs bournemouth",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 day",
-     "title": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 days",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-gets-record-hundi-collection-of-more-than-844-crore-in-33-days/article71871248.ece",
-     "hours": 0,
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:palace vs bournemouth",
+     "query": "palace vs bournemouth",
+     "traffic": 500,
+     "news": [
+      "Crystal Palace vs Bournemouth: Premier League preview, team news, stats &amp; head-to-head"
+     ],
      "level": "rising"
     }
    ]
@@ -623,6 +620,15 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "sankranti",
+     "title": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-1000-cash-gift-hampers-for-pongal-2027-to-rice-ration-card-holders/article71872879.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
@@ -644,23 +650,6 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Record 8.55 lakh pilgrims have Vaikunta Dwara Darshan at Tirumala in 10 days",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/record-855-lakh-pilgrims-have-vaikunta-dwara-darshan-at-tirumala-in-10-days/article71872602.ece",
-     "hours": 0,
-     "level": "rising"
     }
    ]
   },
