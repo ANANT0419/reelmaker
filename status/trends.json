@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T12:23:48Z",
+ "at": "2026-12-30T13:23:48Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,7 +7,6 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Cuba",
   "world:Harry Potter (TV series)",
@@ -111,34 +110,6 @@
      "rank": 23,
      "views": 19900,
      "day": "2026-12-29",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Record 8.55 lakh pilgrims have Vaikunta Dwara Darshan at Tirumala in 10 days",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/record-855-lakh-pilgrims-have-vaikunta-dwara-darshan-at-tirumala-in-10-days/article71872602.ece",
-     "hours": 0,
-     "level": "rising"
-    },
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
-     "url": "https://youtube.com/shorts/DASl5xInRfg",
-     "channel": "Sarcastic Sai",
-     "views": 31551,
-     "hours": 1,
-     "views_per_hour": 31551,
      "level": "hot"
     }
    ]
@@ -255,7 +226,7 @@
      "topic": "archaeology-news",
      "title": "Unusual Double-Doored Temple Unearthed in Greece",
      "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
-     "hours": 18,
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -287,15 +258,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-culture",
-     "topic": "christmas-history",
-     "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
-     "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-     "hours": 24,
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -499,7 +461,7 @@
      "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
      "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
      "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
-     "hours": 0,
+     "hours": 1,
      "level": "rising"
     }
    ]
@@ -661,15 +623,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    },
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "sankranti",
-     "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
-     "url": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece",
-     "hours": 0,
-     "level": "rising"
     }
    ]
   },
@@ -691,6 +644,23 @@
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
      "status": "idea",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Record 8.55 lakh pilgrims have Vaikunta Dwara Darshan at Tirumala in 10 days",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/record-855-lakh-pilgrims-have-vaikunta-dwara-darshan-at-tirumala-in-10-days/article71872602.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
