@@ -3,7 +3,7 @@
 # posted (release master-0112, reelmaker/handover.py), so GitHub must not draw this one.
 id: "0112"
 slug: bless-you
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/sneeze
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
