@@ -1,0 +1,38 @@
+# Episode 0112: "Bless you". 3D reel, narrator Leo.
+# Scenes, voice, sound and the claims table are in reelmaker-private, reels3d/sneeze/; the approved file itself is
+# posted (release master-0112, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0112"
+slug: bless-you
+status: draft
+format: 3d
+reel3d: reels3d/sneeze
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "You Sneezed 70 Years Ago. Now Your Mum Is Kevin."
+voice: orpheus-leo
+hashtags: ["#ButterflyEffect", "#TimeTravel", "#Science", "#Shorts"]
+cover: {text: "Mum is *Kevin*", kicker: "I SNEEZED", file: covers/0112.jpg, color: subject}
+description: |
+  You go back seventy years, touch nothing, and sneeze once. Then you come home, knock on your mum's door, and a man called Kevin opens it.
+
+  The real parts: in weather models, tiny differences double, and the smallest swirls double fastest. In one computer model of the Earth, a change of a thousandth of a degree left the forecast unrecognisable after 17 days. A resting person gives off about 100 watts, like an old light bulb.
+
+  Still argued about: whether something as small as a sneeze is enough to start it. Some scientists say no, and nobody has tested a sneeze.
+
+  Made up by us: the time trip, the rain, the bus, Kevin and Brenda. That a one-second delay means a different person is accepted reasoning, not an experiment.
+
+  Sources: NCAR, Confronting the unpredictable; Physics Today, The real butterfly effect; National Geographic, on the debate; Human Reproduction Update; Body Physics. This is a 3D animation.
+
+  Who would open your mum's door?
+
+claims:
+  - {id: c1, status: fact, text: "In weather models, small differences double, and the smallest swirls double fastest.", sources: ["https://physicstoday.aip.org/features/the-real-butterfly-effect-and-maggoty-apples"]}
+  - {id: c2, status: fact, text: "In a computer model of the Earth, a temperature change of a thousandth of a degree left the forecasts unlinked after 17 days.", sources: ["https://news.ucar.edu/132673/confronting-unpredictable"]}
+  - {id: c3, status: contested, text: "Something as small as a sneeze can start it. Some scientists say no; the reel says so on screen.", sources: ["https://www.nationalgeographic.com/science/article/real-butterfly-effect-chaos-theory"]}
+  - {id: c4, status: fact, text: "The race has tens of millions of runners: 39 million is the low end of normal.", sources: ["https://academic.oup.com/humupd/article/16/3/231/639175"]}
+  - {id: c5, status: estimate, text: "A one-second delay very likely means a different person. Accepted reasoning, not an experiment.", sources: ["https://plato.stanford.edu/entries/nonidentity-problem/"]}
+  - {id: c6, status: estimate, text: "Nearly everyone under seventy would be somebody else. Our own reasoning.", sources: []}
+  - {id: c7, status: fact, text: "A resting person gives off about 100 watts.", sources: ["https://openoregon.pressbooks.pub/bodyphysics2ed/chapter/windchill-factor/"]}
+checks: []   # frames, sound and every spoken word checked Dec 30
+
+photos: {}
+shots: []
