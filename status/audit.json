@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T11:41:27Z",
+ "at": "2026-12-30T03:47:49Z",
  "state": "warn",
  "summary": "Everything runs; 10 warnings and 65 cleanup proposals to look at.",
  "score": 60,
@@ -7,12 +7,12 @@
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52512885539"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52673556688"
   },
   "wf.produce": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52501950118"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52663783858"
   },
   "wf.render-check": {
    "health": "ok",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52504325612"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52672456233"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -37,27 +37,27 @@
   "wf.watchdog": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52512844341"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52672859634"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52510104261"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52670544944"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52489190315"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52661288511"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52503242191"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52667286629"
   },
   "wf.schedule-public": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52368450408"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52517506824"
   },
   "wf.masters": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52512949729"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/52673790782"
   },
   "mod.produce": {
    "health": "ok",
@@ -206,7 +206,7 @@
   },
   "data.config": {
    "health": "warn",
-   "note": "docs/14-continuous.md:65 gives YouTube slots 00:00 06:00 12:00 18:00; config has 05:00 08:00 22:30.",
+   "note": "docs/14-continuous.md:65 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 18:00 20:00.",
    "url": null
   },
   "data.episodes": {
@@ -349,7 +349,7 @@
   {
    "what": "Repo interaction limit 'collaborators only' (protects the Mac runner)",
    "expires": "2027-06-10",
-   "days_left": 163,
+   "days_left": 162,
    "renew": "Settings \u2192 Moderation options \u2192 Interaction limits",
    "url": "https://github.com/ANANT0419/reelmaker/settings/interaction_limits",
    "node": "mac.runner"
@@ -357,7 +357,7 @@
   {
    "what": "cron-job.org GitHub token (fine-grained PAT, Actions r/w)",
    "expires": "2027-12-10",
-   "days_left": 346,
+   "days_left": 345,
    "renew": "docs/17-scheduler.md 'Optional pinger' step 1, paste into the cron-job.org header",
    "url": "https://console.cron-job.org/jobs",
    "node": "svc.cronjob"
@@ -383,7 +383,7 @@
   {
    "id": "branch:art/channel-banner",
    "what": "delete branch art/channel-banner",
-   "why": "no commit for 17 days (4 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 18 days (4 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -403,7 +403,7 @@
   {
    "id": "branch:claude/adoring-newton-fhvf0z",
    "what": "delete branch claude/adoring-newton-fhvf0z",
-   "why": "no commit for 18 days (16 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 19 days (16 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -423,7 +423,7 @@
   {
    "id": "branch:claude/editing-v2",
    "what": "delete branch claude/editing-v2",
-   "why": "no commit for 18 days (11 commits not on main); needs the editing chat's OK",
+   "why": "no commit for 19 days (11 commits not on main); needs the editing chat's OK",
    "risk": "low",
    "owner": "editing",
    "needs_ok": "editing",
@@ -583,7 +583,7 @@
   {
    "id": "branch:probe/thumbs-traffic",
    "what": "delete branch probe/thumbs-traffic",
-   "why": "no commit for 18 days (4 commits not on main); needs the thumbnails chat's OK",
+   "why": "no commit for 19 days (4 commits not on main); needs the thumbnails chat's OK",
    "risk": "low",
    "owner": "thumbnails",
    "needs_ok": "thumbnails",
@@ -643,7 +643,7 @@
   {
    "id": "branch:render/editing-v2",
    "what": "delete branch render/editing-v2",
-   "why": "no commit for 18 days (12 commits not on main); needs the editing chat's OK",
+   "why": "no commit for 19 days (12 commits not on main); needs the editing chat's OK",
    "risk": "low",
    "owner": "editing",
    "needs_ok": "editing",
@@ -703,7 +703,7 @@
   {
    "id": "branch:render/mac-test",
    "what": "delete branch render/mac-test",
-   "why": "no commit for 19 days (10 commits not on main); needs the build chat's OK",
+   "why": "no commit for 20 days (10 commits not on main); needs the build chat's OK",
    "risk": "low",
    "owner": "build",
    "needs_ok": "build",
@@ -753,7 +753,7 @@
   {
    "id": "branch:render/remaster",
    "what": "delete branch render/remaster",
-   "why": "no commit for 19 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 20 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -783,7 +783,7 @@
   {
    "id": "branch:render/temples4",
    "what": "delete branch render/temples4",
-   "why": "no commit for 19 days (11 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 20 days (11 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -813,7 +813,7 @@
   {
    "id": "branch:render/thumbs-covers",
    "what": "delete branch render/thumbs-covers",
-   "why": "no commit for 18 days (7 commits not on main); needs the thumbnails chat's OK",
+   "why": "no commit for 19 days (7 commits not on main); needs the thumbnails chat's OK",
    "risk": "low",
    "owner": "thumbnails",
    "needs_ok": "thumbnails",
@@ -843,7 +843,7 @@
   {
    "id": "branch:render/trend-longest-night",
    "what": "delete branch render/trend-longest-night",
-   "why": "no commit for 16 days (13 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 17 days (13 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -1022,12 +1022,12 @@
   },
   {
    "id": "previews:posted",
-   "what": "delete 55 preview videos",
-   "why": "55 preview videos of reels already on every platform; needs the dashboard chat's OK",
+   "what": "delete 57 preview videos",
+   "why": "57 preview videos of reels already on every platform; needs the dashboard chat's OK",
    "risk": "med",
    "owner": "dashboard",
    "needs_ok": "dashboard",
-   "size_mb": 205.4,
+   "size_mb": 231.4,
    "approved": true
   }
  ],
@@ -1044,14 +1044,14 @@
    "id": "cons.doc-yt.07-pipeline.md:115",
    "area": "docs",
    "level": "warn",
-   "text": "docs/07-pipeline.md:115 gives YouTube slots 07:00 08:15 09:30 10:45 18:00 19:15 20:30 21:45; config has 05:00 08:00 22:30.",
+   "text": "docs/07-pipeline.md:115 gives YouTube slots 07:00 08:15 09:30 10:45 18:00 19:15 20:30 21:45; config has 08:00 18:00 20:00.",
    "node": "data.config"
   },
   {
    "id": "cons.doc-yt.14-continuous.md:5",
    "area": "docs",
    "level": "warn",
-   "text": "docs/14-continuous.md:5 gives YouTube slots 07:00 08:15 09:30 10:45 18:00 19:15 20:30 21:45; config has 05:00 08:00 22:30.",
+   "text": "docs/14-continuous.md:5 gives YouTube slots 07:00 08:15 09:30 10:45 18:00 19:15 20:30 21:45; config has 08:00 18:00 20:00.",
    "node": "data.config"
   },
   {
@@ -1065,7 +1065,7 @@
    "id": "cons.doc-yt.14-continuous.md:65",
    "area": "docs",
    "level": "warn",
-   "text": "docs/14-continuous.md:65 gives YouTube slots 00:00 06:00 12:00 18:00; config has 05:00 08:00 22:30.",
+   "text": "docs/14-continuous.md:65 gives YouTube slots 00:00 06:00 12:00 18:00; config has 08:00 18:00 20:00.",
    "node": "data.config"
   },
   {
@@ -1107,7 +1107,7 @@
    "id": "left.masters-kept",
    "area": "leftovers",
    "level": "ok",
-   "text": "24 masters kept for reels not yet on every platform.",
+   "text": "21 masters kept for reels not yet on every platform.",
    "node": "gh.masters"
   },
   {
@@ -1225,29 +1225,28 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 428,
-  "github_min": 1338,
+  "runs": 402,
+  "github_min": 1227,
   "mac_min": 0,
   "by_workflow_min": {
-   "clock.yml": 1186,
-   "watchdog.yml": 44,
-   "instagram.yml": 34,
-   "trends.yml": 21,
-   "covers-set.yml": 15,
-   "produce.yml": 9,
-   "stats.yml": 9,
-   "masters.yml": 6,
-   "schedule-public.yml": 5,
-   "instagram-check.yml": 4,
-   "audit.yml": 3,
-   "traffic.yml": 2
+   "clock.yml": 1161,
+   "trends.yml": 22,
+   "watchdog.yml": 11,
+   "instagram.yml": 10,
+   "stats.yml": 7,
+   "covers-set.yml": 6,
+   "produce.yml": 4,
+   "schedule-public.yml": 2,
+   "audit.yml": 1,
+   "traffic.yml": 1,
+   "masters.yml": 1
   },
   "note": "public repo: GitHub minutes are free; the clock loop holds one runner all day (not counted until it ends)",
-  "youtube_uploads_24h": 5,
-  "instagram_posts_24h": 4,
+  "youtube_uploads_24h": 1,
+  "instagram_posts_24h": 3,
   "youtube_quota": "not readable by API (Google Cloud console); uploads counted instead",
   "instagram_quota": {
-   "used": 4,
+   "used": 3,
    "total": 100
   }
  },
@@ -1327,6 +1326,10 @@
   [
    "2026-12-29",
    818996
+  ],
+  [
+   "2026-12-30",
+   818920
   ]
  ]
 }
