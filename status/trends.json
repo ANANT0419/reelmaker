@@ -1,11 +1,10 @@
 {
- "at": "2026-12-30T19:23:50Z",
+ "at": "2026-12-30T20:23:45Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
  ],
  "hot": [
-  "christmas-history",
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
   "world:Aakasamlo Oka Tara",
@@ -29,7 +28,7 @@
      "project": null,
      "rank": 7,
      "views": 310490,
-     "ratio": 13.8,
+     "ratio": 17.5,
      "level": "hot",
      "world": true
     },
@@ -41,7 +40,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 213100,
-     "ratio": 13.8,
+     "ratio": 17.5,
      "level": "hot",
      "world": true
     }
@@ -61,7 +60,7 @@
      "project": null,
      "rank": 6,
      "views": 324263,
-     "ratio": 128.8,
+     "ratio": 19.1,
      "level": "hot",
      "world": true
     },
@@ -73,28 +72,185 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 323600,
-     "ratio": 128.8,
+     "ratio": 19.1,
      "level": "hot",
      "world": true
     }
    ]
   },
   {
-   "topic": "christmas-history",
-   "name": "Christmas",
+   "topic": "niche:Ramayana (2026 film)",
+   "name": "Ramayana (2026 film)",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "new year&apos;s eve",
-     "traffic": 20000,
-     "news": [
-      "Kolkata Metro to run late-night services on Blue, Green lines on December 31"
-     ],
+     "source": "wikitop_in",
+     "topic": "niche:Ramayana (2026 film)",
+     "article": "Ramayana_(2026_film)",
+     "project": "en.wikipedia",
+     "rank": 12,
+     "views": 27200,
+     "day": "2026-12-29",
      "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Vishnu Vishal",
+   "name": "Vishnu Vishal",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "wikitop_in",
+     "topic": "niche:Vishnu Vishal",
+     "article": "Vishnu_Vishal",
+     "project": "en.wikipedia",
+     "rank": 23,
+     "views": 19900,
+     "day": "2026-12-29",
+     "level": "hot"
+    }
+   ]
+  },
+  {
+   "topic": "world:Aakasamlo Oka Tara",
+   "name": "Aakasamlo Oka Tara",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 Indian film by Pavan Sadineni",
+     "source": "wikitop_in",
+     "topic": "world:Aakasamlo Oka Tara",
+     "article": "Aakasamlo_Oka_Tara",
+     "project": "en.wikipedia",
+     "rank": 7,
+     "views": 83600,
+     "ratio": 14.8,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Cuba",
+   "name": "Cuba",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "Country in the Caribbean",
+     "source": "wikitop",
+     "topic": "world:Cuba",
+     "article": "Cuba",
+     "project": null,
+     "rank": 10,
+     "views": 177047,
+     "ratio": 59.4,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Harry Potter (TV series)",
+   "name": "Harry Potter (TV series)",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "HBO fantasy television series",
+     "source": "wikitop",
+     "topic": "world:Harry Potter (TV series)",
+     "article": "Harry_Potter_(TV_series)",
+     "project": null,
+     "rank": 9,
+     "views": 205443,
+     "ratio": 14.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Irandu Vaanam",
+   "name": "Irandu Vaanam",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film directed by Ram Kumar",
+     "source": "wikitop_in",
+     "topic": "world:Irandu Vaanam",
+     "article": "Irandu_Vaanam",
+     "project": "en.wikipedia",
+     "rank": 5,
+     "views": 116300,
+     "ratio": 36.7,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Werwulf",
+   "name": "Werwulf",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 film by Robert Eggers",
+     "source": "wikitop",
+     "topic": "world:Werwulf",
+     "article": "Werwulf",
+     "project": null,
+     "rank": 8,
+     "views": 205728,
+     "ratio": 7.8,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "burns-night",
+   "name": "Burns Night (Scotland)",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "burns-night",
+     "name": "Burns Night (Scotland)",
+     "date": "2027-01-25",
+     "post_on": "2027-01-25",
+     "days_left": 26,
+     "peak_last_year": 30323,
+     "kind": "festival",
+     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "christmas-history",
+   "name": "Christmas",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "epl table",
+     "traffic": 1000,
+     "news": [
+      "Do the top team at Christmas usually win the Premier League?"
+     ],
+     "level": "rising"
     },
     {
      "source": "roundup",
@@ -158,163 +314,6 @@
      "topic": "christmas-history",
      "item": "From Doomsday reactions to Christmas celebrations, these trends and conversations ruled social media this week",
      "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Ramayana (2026 film)",
-   "name": "Ramayana (2026 film)",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Ramayana (2026 film)",
-     "article": "Ramayana_(2026_film)",
-     "project": "en.wikipedia",
-     "rank": 12,
-     "views": 27200,
-     "day": "2026-12-29",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Vishnu Vishal",
-   "name": "Vishnu Vishal",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "wikitop_in",
-     "topic": "niche:Vishnu Vishal",
-     "article": "Vishnu_Vishal",
-     "project": "en.wikipedia",
-     "rank": 23,
-     "views": 19900,
-     "day": "2026-12-29",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "world:Aakasamlo Oka Tara",
-   "name": "Aakasamlo Oka Tara",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 Indian film by Pavan Sadineni",
-     "source": "wikitop_in",
-     "topic": "world:Aakasamlo Oka Tara",
-     "article": "Aakasamlo_Oka_Tara",
-     "project": "en.wikipedia",
-     "rank": 7,
-     "views": 83600,
-     "ratio": 12.5,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Cuba",
-   "name": "Cuba",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Country in the Caribbean",
-     "source": "wikitop",
-     "topic": "world:Cuba",
-     "article": "Cuba",
-     "project": null,
-     "rank": 10,
-     "views": 177047,
-     "ratio": 36.4,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Harry Potter (TV series)",
-   "name": "Harry Potter (TV series)",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "HBO fantasy television series (since 2026)",
-     "source": "wikitop",
-     "topic": "world:Harry Potter (TV series)",
-     "article": "Harry_Potter_(TV_series)",
-     "project": null,
-     "rank": 9,
-     "views": 205443,
-     "ratio": 10.0,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Irandu Vaanam",
-   "name": "Irandu Vaanam",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film directed by Ram Kumar",
-     "source": "wikitop_in",
-     "topic": "world:Irandu Vaanam",
-     "article": "Irandu_Vaanam",
-     "project": "en.wikipedia",
-     "rank": 5,
-     "views": 116300,
-     "ratio": 30.3,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Werwulf",
-   "name": "Werwulf",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 film by Robert Eggers",
-     "source": "wikitop",
-     "topic": "world:Werwulf",
-     "article": "Werwulf",
-     "project": null,
-     "rank": 8,
-     "views": 205728,
-     "ratio": 6.3,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "burns-night",
-   "name": "Burns Night (Scotland)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "calendar",
-     "topic": "burns-night",
-     "name": "Burns Night (Scotland)",
-     "date": "2027-01-25",
-     "post_on": "2027-01-25",
-     "days_left": 26,
-     "peak_last_year": 30323,
-     "kind": "festival",
-     "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
-     "status": "idea",
-     "level": "watch"
     }
    ]
   },
@@ -456,7 +455,7 @@
      "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
      "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
      "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
-     "hours": 7,
+     "hours": 8,
      "level": "rising"
     }
    ]
@@ -479,19 +478,19 @@
    ]
   },
   {
-   "topic": "niche:palace vs bournemouth",
-   "name": "palace vs bournemouth",
+   "topic": "niche:man u",
+   "name": "man u",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:palace vs bournemouth",
-     "query": "palace vs bournemouth",
-     "traffic": 500,
+     "geo": "US",
+     "topic": "niche:man u",
+     "query": "man u",
+     "traffic": 2000,
      "news": [
-      "Crystal Palace vs Bournemouth: Premier League preview, team news, stats &amp; head-to-head"
+      "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job"
      ],
      "level": "rising"
     }
