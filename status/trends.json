@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T03:23:49Z",
+ "at": "2026-12-30T12:23:48Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,6 +7,7 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Cuba",
   "world:Harry Potter (TV series)",
@@ -28,7 +29,7 @@
      "project": null,
      "rank": 7,
      "views": 310490,
-     "ratio": 17.5,
+     "ratio": 13.8,
      "level": "hot",
      "world": true
     },
@@ -40,7 +41,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 213100,
-     "ratio": 17.5,
+     "ratio": 13.8,
      "level": "hot",
      "world": true
     }
@@ -60,7 +61,7 @@
      "project": null,
      "rank": 6,
      "views": 324263,
-     "ratio": 19.1,
+     "ratio": 128.8,
      "level": "hot",
      "world": true
     },
@@ -72,7 +73,7 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 323600,
-     "ratio": 19.1,
+     "ratio": 128.8,
      "level": "hot",
      "world": true
     }
@@ -115,6 +116,34 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Record 8.55 lakh pilgrims have Vaikunta Dwara Darshan at Tirumala in 10 days",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/record-855-lakh-pilgrims-have-vaikunta-dwara-darshan-at-tirumala-in-10-days/article71872602.ece",
+     "hours": 0,
+     "level": "rising"
+    },
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
+     "url": "https://youtube.com/shorts/DASl5xInRfg",
+     "channel": "Sarcastic Sai",
+     "views": 31551,
+     "hours": 1,
+     "views_per_hour": 31551,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -148,7 +177,7 @@
      "project": null,
      "rank": 10,
      "views": 177047,
-     "ratio": 59.4,
+     "ratio": 36.4,
      "level": "hot",
      "world": true
     }
@@ -168,7 +197,7 @@
      "project": null,
      "rank": 9,
      "views": 205443,
-     "ratio": 14.0,
+     "ratio": 10.0,
      "level": "hot",
      "world": true
     }
@@ -188,7 +217,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 116300,
-     "ratio": 36.7,
+     "ratio": 30.3,
      "level": "hot",
      "world": true
     }
@@ -226,7 +255,7 @@
      "topic": "archaeology-news",
      "title": "Unusual Double-Doored Temple Unearthed in Greece",
      "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
-     "hours": 9,
+     "hours": 18,
      "level": "rising"
     }
    ]
@@ -259,14 +288,12 @@
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "gtrends",
-     "geo": "US",
+     "source": "news",
+     "feed": "thehindu-culture",
      "topic": "christmas-history",
-     "query": "tim hardaway jr",
-     "traffic": 200,
-     "news": [
-      "Portland Trail Blazers Encouraged To Target 34-Year-Old Sharpshooter"
-     ],
+     "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
+     "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
+     "hours": 24,
      "level": "rising"
     },
     {
@@ -461,51 +488,51 @@
    ]
   },
   {
-   "topic": "niche:Beach protection measures at Keralam’s Fort Kochi hanging fire",
-   "name": "Beach protection measures at Keralam’s Fort Kochi hanging fire",
+   "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
+   "name": "10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Beach protection measures at Keralam’s Fort Kochi hanging fire",
-     "title": "Beach protection measures at Keralam’s Fort Kochi hanging fire",
-     "url": "https://www.thehindu.com/news/national/kerala/beach-protection-measures-at-keralams-fort-kochi-hanging-fire/article71869903.ece",
-     "hours": 2,
+     "feed": "livescience",
+     "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
+     "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
+     "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
+     "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Innovation, enterprise and tradition come together at Saras mela",
-   "name": "Innovation, enterprise and tradition come together at Saras mela",
+   "topic": "niche:RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM",
+   "name": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Innovation, enterprise and tradition come together at Saras mela",
-     "title": "Innovation, enterprise and tradition come together at Saras mela",
-     "url": "https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece",
-     "hours": 3,
+     "topic": "niche:RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM",
+     "title": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM’s Special Advisers",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/rti-reply-reveals-appointment-of-jhon-arockiasamy-vishnu-reddy-as-tamil-nadu-cms-special-advisers/article71871465.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
   },
   {
-   "topic": "niche:Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid win",
-   "name": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid win",
+   "topic": "niche:Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 day",
+   "name": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 day",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid win",
-     "title": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid winter fury",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
+     "topic": "niche:Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 day",
+     "title": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 days",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-gets-record-hundi-collection-of-more-than-844-crore-in-33-days/article71871248.ece",
      "hours": 0,
      "level": "rising"
     }
@@ -634,6 +661,15 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
+    },
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "sankranti",
+     "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
+     "url": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
