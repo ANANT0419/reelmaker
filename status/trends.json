@@ -1,7 +1,8 @@
 {
- "at": "2026-12-29T04:23:51Z",
+ "at": "2026-12-30T03:23:49Z",
  "fire": [
-  "world:King (2026 film)"
+  "world:King (2026 film)",
+  "world:National Payments Corporation of India"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
@@ -10,7 +11,6 @@
   "world:Cuba",
   "world:Harry Potter (TV series)",
   "world:Irandu Vaanam",
-  "world:National Payments Corporation of India",
   "world:Werwulf"
  ],
  "topics": [
@@ -26,9 +26,9 @@
      "topic": "world:King (2026 film)",
      "article": "King_(2026_film)",
      "project": null,
-     "rank": 6,
-     "views": 372736,
-     "ratio": 21.7,
+     "rank": 7,
+     "views": 310490,
+     "ratio": 17.5,
      "level": "hot",
      "world": true
     },
@@ -38,9 +38,41 @@
      "topic": "world:King (2026 film)",
      "article": "King_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 3,
-     "views": 256600,
-     "ratio": 21.7,
+     "rank": 4,
+     "views": 213100,
+     "ratio": 17.5,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:National Payments Corporation of India",
+   "name": "National Payments Corporation of India",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "description": "Indian public sector company",
+     "source": "wikitop",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": null,
+     "rank": 6,
+     "views": 324263,
+     "ratio": 19.1,
+     "level": "hot",
+     "world": true
+    },
+    {
+     "description": "Indian public sector company",
+     "source": "wikitop_in",
+     "topic": "world:National Payments Corporation of India",
+     "article": "National_Payments_Corporation_of_India",
+     "project": "en.wikipedia",
+     "rank": 2,
+     "views": 323600,
+     "ratio": 19.1,
      "level": "hot",
      "world": true
     }
@@ -58,8 +90,8 @@
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
      "rank": 12,
-     "views": 30100,
-     "day": "2026-12-28",
+     "views": 27200,
+     "day": "2026-12-29",
      "level": "hot"
     }
    ]
@@ -75,9 +107,9 @@
      "topic": "niche:Vishnu Vishal",
      "article": "Vishnu_Vishal",
      "project": "en.wikipedia",
-     "rank": 27,
-     "views": 18600,
-     "day": "2026-12-28",
+     "rank": 23,
+     "views": 19900,
+     "day": "2026-12-29",
      "level": "hot"
     }
    ]
@@ -94,9 +126,9 @@
      "topic": "world:Aakasamlo Oka Tara",
      "article": "Aakasamlo_Oka_Tara",
      "project": "en.wikipedia",
-     "rank": 5,
-     "views": 98000,
-     "ratio": 17.1,
+     "rank": 7,
+     "views": 83600,
+     "ratio": 12.5,
      "level": "hot",
      "world": true
     }
@@ -114,9 +146,9 @@
      "topic": "world:Cuba",
      "article": "Cuba",
      "project": null,
-     "rank": 7,
-     "views": 288592,
-     "ratio": 9.1,
+     "rank": 10,
+     "views": 177047,
+     "ratio": 59.4,
      "level": "hot",
      "world": true
     }
@@ -134,9 +166,9 @@
      "topic": "world:Harry Potter (TV series)",
      "article": "Harry_Potter_(TV_series)",
      "project": null,
-     "rank": 8,
-     "views": 280379,
-     "ratio": 19.3,
+     "rank": 9,
+     "views": 205443,
+     "ratio": 14.0,
      "level": "hot",
      "world": true
     }
@@ -154,29 +186,9 @@
      "topic": "world:Irandu Vaanam",
      "article": "Irandu_Vaanam",
      "project": "en.wikipedia",
-     "rank": 4,
-     "views": 111500,
-     "ratio": 46.7,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:National Payments Corporation of India",
-   "name": "National Payments Corporation of India",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Indian public sector company",
-     "source": "wikitop_in",
-     "topic": "world:National Payments Corporation of India",
-     "article": "National_Payments_Corporation_of_India",
-     "project": "en.wikipedia",
-     "rank": 8,
-     "views": 42200,
-     "ratio": 19.4,
+     "rank": 5,
+     "views": 116300,
+     "ratio": 36.7,
      "level": "hot",
      "world": true
     }
@@ -194,9 +206,9 @@
      "topic": "world:Werwulf",
      "article": "Werwulf",
      "project": null,
-     "rank": 9,
-     "views": 241953,
-     "ratio": 10.5,
+     "rank": 8,
+     "views": 205728,
+     "ratio": 6.3,
      "level": "hot",
      "world": true
     }
@@ -212,35 +224,9 @@
      "source": "news",
      "feed": "archaeology.org",
      "topic": "archaeology-news",
-     "title": "Tang Dynasty Mirror Unearthed in Japan",
-     "url": "https://archaeology.org/news/2026/12/28/tang-dynasty-mirror-unearthed-in-japan/",
-     "hours": 10,
-     "level": "rising"
-    },
-    {
-     "source": "news",
-     "feed": "archaeology.org",
-     "topic": "archaeology-news",
-     "title": "Large Bakery Excavated in Armenia",
-     "url": "https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/",
-     "hours": 10,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "arudra",
-   "name": "Arudra Darshan (Chidambaram)",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "wiki",
-     "topic": "arudra",
-     "article": "Thiruvathira",
-     "yesterday": 108,
-     "median30": 46,
-     "ratio": 2.3,
+     "title": "Unusual Double-Doored Temple Unearthed in Greece",
+     "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
+     "hours": 9,
      "level": "rising"
     }
    ]
@@ -257,7 +243,7 @@
      "name": "Burns Night (Scotland)",
      "date": "2027-01-25",
      "post_on": "2027-01-25",
-     "days_left": 27,
+     "days_left": 26,
      "peak_last_year": 30323,
      "kind": "festival",
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
@@ -272,6 +258,17 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "tim hardaway jr",
+     "traffic": 200,
+     "news": [
+      "Portland Trail Blazers Encouraged To Target 34-Year-Old Sharpshooter"
+     ],
+     "level": "rising"
+    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -349,7 +346,7 @@
      "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 38,
+     "days_left": 37,
      "peak_last_year": 5849,
      "kind": "astronomy",
      "angle": "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring",
@@ -370,7 +367,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 17,
+     "days_left": 16,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -391,7 +388,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 11,
+     "days_left": 10,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -412,7 +409,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 15,
+     "days_left": 14,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -433,7 +430,7 @@
      "name": "Lunar New Year (Year of the Fire Goat)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 38,
+     "days_left": 37,
      "peak_last_year": 148558,
      "kind": "festival",
      "angle": "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links",
@@ -454,7 +451,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 2,
+     "days_left": 1,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -464,18 +461,52 @@
    ]
   },
   {
-   "topic": "niche:BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
-   "name": "BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
+   "topic": "niche:Beach protection measures at Keralam’s Fort Kochi hanging fire",
+   "name": "Beach protection measures at Keralam’s Fort Kochi hanging fire",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
      "feed": "thehindu-national",
-     "topic": "niche:BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
-     "title": "BRS conceded 63% of Krishna water to A.P., leaving 37% to Telangana, says Uttam",
-     "url": "https://www.thehindu.com/news/national/telangana/brs-conceded-63-of-krishna-water-to-ap-leaving-37-to-telangana-says-uttam/article71866258.ece",
-     "hours": 5,
+     "topic": "niche:Beach protection measures at Keralam’s Fort Kochi hanging fire",
+     "title": "Beach protection measures at Keralam’s Fort Kochi hanging fire",
+     "url": "https://www.thehindu.com/news/national/kerala/beach-protection-measures-at-keralams-fort-kochi-hanging-fire/article71869903.ece",
+     "hours": 2,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Innovation, enterprise and tradition come together at Saras mela",
+   "name": "Innovation, enterprise and tradition come together at Saras mela",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Innovation, enterprise and tradition come together at Saras mela",
+     "title": "Innovation, enterprise and tradition come together at Saras mela",
+     "url": "https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece",
+     "hours": 3,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid win",
+   "name": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid win",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid win",
+     "title": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid winter fury",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
@@ -492,7 +523,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 8,
+     "days_left": 7,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -513,7 +544,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 5,
+     "days_left": 4,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -534,7 +565,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 5,
+     "days_left": 4,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -555,7 +586,7 @@
      "name": "Ramadan begins",
      "date": "2027-02-08",
      "post_on": "2027-02-07",
-     "days_left": 40,
+     "days_left": 39,
      "peak_last_year": 151579,
      "kind": "festival",
      "angle": "the lunar calendar; India's oldest mosque (Cheraman Juma, Kodungallur: tradition says 629 AD, label tradition)",
@@ -576,7 +607,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 27,
+     "days_left": 26,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -597,23 +628,12 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 16,
+     "days_left": 15,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "sankranti",
-     "query": "திருவிழா",
-     "traffic": 500,
-     "news": [
-      "&apos;வெற்றி தமிழர் திருவிழா&apos; கொண்டாட்டத்திற்கு ரூ.70 கோடி: நிதித்துறை அனுமதி"
-     ],
-     "level": "rising"
     }
    ]
   },
@@ -629,10 +649,31 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 23,
+     "days_left": 22,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
+     "status": "idea",
+     "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "valentines",
+   "name": "Valentine's Day",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "calendar",
+     "topic": "valentines",
+     "name": "Valentine's Day",
+     "date": "2027-02-14",
+     "post_on": "2027-02-13",
+     "days_left": 45,
+     "peak_last_year": 354896,
+     "kind": "festival",
+     "angle": "the saint(s), Chaucer's 1382 poem that tied it to love",
      "status": "idea",
      "level": "watch"
     }
@@ -650,7 +691,7 @@
      "name": "Vasant Panchami / Saraswati Puja",
      "date": "2027-02-11",
      "post_on": "2027-02-10",
-     "days_left": 43,
+     "days_left": 42,
      "peak_last_year": 96547,
      "kind": "festival",
      "angle": "the Saraswati river: myth, satellite paleochannels and Harappan sites",
@@ -671,7 +712,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 14,
+     "days_left": 13,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -692,7 +733,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 17,
+     "days_left": 16,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -707,88 +748,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-28T18:23:47Z",
+   "fetched": "2026-12-30T03:23:49Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 208
+     "n": 207
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 182
+     "n": 170
     },
     {
      "name": "Christmas Cheer",
      "by": "Mandy Madison",
-     "n": 180
+     "n": 119
     },
     {
      "name": "Back In Black",
      "by": "AC/DC",
-     "n": 100
-    },
-    {
-     "name": "The End Of The World (From “Avengers: Doomsday”)",
-     "by": "SIENNA SPIRO",
-     "n": 90
-    },
-    {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
      "n": 84
     },
     {
      "name": "Kangana Tera Ni",
      "by": "Abeer Arora",
-     "n": 79
+     "n": 84
     },
     {
      "name": "Me And The Devil Instrumental",
      "by": "Ergashov",
-     "n": 79
+     "n": 84
+    },
+    {
+     "name": "Training Season (Live from the Royal Albert Hall)",
+     "by": "Dua Lipa",
+     "n": 81
     },
     {
      "name": "Snowman",
      "by": "Sia",
+     "n": 78
+    },
+    {
+     "name": "Last Christmas (Instrumental)",
+     "by": "Wham!",
+     "n": 76
+    },
+    {
+     "name": "The End Of The World (From “Avengers: Doomsday”)",
+     "by": "SIENNA SPIRO",
      "n": 76
     },
     {
      "name": "Не виновен",
      "by": "ICEGERGERT, A-THIS 52",
-     "n": 67
-    },
-    {
-     "name": "Training Season (Live from the Royal Albert Hall)",
-     "by": "Dua Lipa",
-     "n": 63
+     "n": 68
     },
     {
      "name": "All I Want For Christmas Is You (Magical Christmas Mix)",
      "by": "Mariah Carey",
-     "n": 60
+     "n": 65
     },
     {
      "name": "Aura Farming",
      "by": "Mustafa Saboori",
-     "n": 59
+     "n": 61
+    },
+    {
+     "name": "Tu Mil Jaaye (From \"King\")",
+     "by": "Sachin-Jigar, Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi",
+     "n": 58
     },
     {
      "name": "SOMETHING LOVELY",
      "by": "Zuze",
-     "n": 57
-    },
-    {
-     "name": "It's the Most Wonderful Time of the Year",
-     "by": "Andy Williams",
-     "n": 56
+     "n": 51
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-28T18:23:47Z",
+   "fetched": "2026-12-30T03:23:49Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -812,10 +853,11 @@
     {
      "name": "Somewhere I Belong by Linkin Park"
     }
-   ]
+   ],
+   "error": "layout changed: no items parsed"
   },
   "metricool": {
-   "fetched": "2026-12-28T18:23:47Z",
+   "fetched": "2026-12-30T03:23:49Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -861,7 +903,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-28T18:23:47Z",
+   "fetched": "2026-12-30T03:23:49Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -906,7 +948,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-28T18:23:47Z",
+   "fetched": "2026-12-30T03:23:49Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
