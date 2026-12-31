@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:24:06Z",
+ "at": "2026-12-31T07:23:50Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,7 +7,6 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Werwulf"
@@ -114,25 +113,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
-     "url": "https://youtube.com/shorts/DASl5xInRfg",
-     "channel": "Sarcastic Sai",
-     "views": 291861,
-     "hours": 19,
-     "views_per_hour": 15581,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -219,17 +199,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "what day is it",
-     "traffic": 200,
-     "news": [
-      "&apos;Twixmas&apos; phenomenon: Details behind the post-holiday slump"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -433,26 +402,7 @@
      "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
      "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
      "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
-     "hours": 18,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:countdown nye",
-   "name": "countdown nye",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:countdown nye",
-     "query": "countdown nye",
-     "traffic": 200,
-     "news": [
-      "SoFlo native, country singer Ry Rivers to headline Fort Lauderdale Downtown Countdown on New Year’s Eve"
-     ],
+     "hours": 19,
      "level": "rising"
     }
    ]
@@ -922,6 +872,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
