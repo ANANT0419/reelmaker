@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T01:23:44Z",
+ "at": "2026-12-31T03:24:06Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -8,9 +8,7 @@
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
   "world:Aakasamlo Oka Tara",
-  "world:Cuba",
   "world:Harry Potter (TV series)",
-  "world:Irandu Vaanam",
   "world:Werwulf"
  ],
  "topics": [
@@ -26,9 +24,9 @@
      "topic": "world:King (2026 film)",
      "article": "King_(2026_film)",
      "project": null,
-     "rank": 7,
-     "views": 310490,
-     "ratio": 13.1,
+     "rank": 6,
+     "views": 270276,
+     "ratio": 9.0,
      "level": "hot",
      "world": true
     },
@@ -39,8 +37,8 @@
      "article": "King_(2026_film)",
      "project": "en.wikipedia",
      "rank": 4,
-     "views": 213100,
-     "ratio": 13.1,
+     "views": 184400,
+     "ratio": 9.0,
      "level": "hot",
      "world": true
     }
@@ -58,9 +56,9 @@
      "topic": "world:National Payments Corporation of India",
      "article": "National_Payments_Corporation_of_India",
      "project": null,
-     "rank": 6,
-     "views": 324263,
-     "ratio": 115.4,
+     "rank": 7,
+     "views": 236507,
+     "ratio": 74.4,
      "level": "hot",
      "world": true
     },
@@ -70,9 +68,9 @@
      "topic": "world:National Payments Corporation of India",
      "article": "National_Payments_Corporation_of_India",
      "project": "en.wikipedia",
-     "rank": 2,
-     "views": 323600,
-     "ratio": 115.4,
+     "rank": 3,
+     "views": 233700,
+     "ratio": 74.4,
      "level": "hot",
      "world": true
     }
@@ -89,9 +87,9 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 12,
-     "views": 27200,
-     "day": "2026-12-29",
+     "rank": 13,
+     "views": 24300,
+     "day": "2026-12-30",
      "level": "hot"
     }
    ]
@@ -107,9 +105,9 @@
      "topic": "niche:Vishnu Vishal",
      "article": "Vishnu_Vishal",
      "project": "en.wikipedia",
-     "rank": 23,
-     "views": 19900,
-     "day": "2026-12-29",
+     "rank": 22,
+     "views": 19000,
+     "day": "2026-12-30",
      "level": "hot"
     }
    ]
@@ -127,28 +125,8 @@
      "article": "Aakasamlo_Oka_Tara",
      "project": "en.wikipedia",
      "rank": 7,
-     "views": 83600,
+     "views": 61600,
      "ratio": 12.7,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Cuba",
-   "name": "Cuba",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "Country in the Caribbean",
-     "source": "wikitop",
-     "topic": "world:Cuba",
-     "article": "Cuba",
-     "project": null,
-     "rank": 10,
-     "views": 177047,
-     "ratio": 36.4,
      "level": "hot",
      "world": true
     }
@@ -166,29 +144,9 @@
      "topic": "world:Harry Potter (TV series)",
      "article": "Harry_Potter_(TV_series)",
      "project": null,
-     "rank": 9,
-     "views": 205443,
-     "ratio": 9.7,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Irandu Vaanam",
-   "name": "Irandu Vaanam",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 Indian film",
-     "source": "wikitop_in",
-     "topic": "world:Irandu Vaanam",
-     "article": "Irandu_Vaanam",
-     "project": "en.wikipedia",
-     "rank": 5,
-     "views": 116300,
-     "ratio": 30.3,
+     "rank": 10,
+     "views": 155740,
+     "ratio": 7.3,
      "level": "hot",
      "world": true
     }
@@ -207,8 +165,8 @@
      "article": "Werwulf",
      "project": null,
      "rank": 8,
-     "views": 205728,
-     "ratio": 6.1,
+     "views": 208736,
+     "ratio": 6.0,
      "level": "hot",
      "world": true
     }
@@ -241,17 +199,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "bitcoin",
-     "traffic": 1000,
-     "news": [
-      "Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -455,7 +402,7 @@
      "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
      "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
      "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
-     "hours": 13,
+     "hours": 15,
      "level": "rising"
     }
    ]
@@ -472,7 +419,7 @@
      "topic": "niche:35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
      "title": "35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/35000-devotees-relinquish-bhavani-deeksha-at-kanaka-durga-temple-in-vijayawada/article71871641.ece",
-     "hours": 1,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -607,7 +554,7 @@
      "topic": "sankranti",
      "title": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-1000-cash-gift-hampers-for-pongal-2027-to-rice-ration-card-holders/article71872879.ece",
-     "hours": 1,
+     "hours": 3,
      "level": "rising"
     }
    ]
@@ -951,8 +898,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
