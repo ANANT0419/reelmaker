@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T16:23:47Z",
+ "at": "2026-12-31T18:23:49Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,6 +7,7 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Werwulf"
@@ -113,6 +114,25 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
+     "url": "https://youtube.com/shorts/DASl5xInRfg",
+     "channel": "Sarcastic Sai",
+     "views": 340084,
+     "hours": 31,
+     "views_per_hour": 11068,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -199,6 +219,28 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "christmas-history",
+     "query": "gift",
+     "traffic": 100,
+     "news": [
+      "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married"
+     ],
+     "level": "rising"
+    },
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "sandra bullock",
+     "traffic": 500,
+     "news": [
+      "Sandra Bullock Settles a 31-Year Debate About Her Classic &apos;90s Hit, Says It &quot;Is a Christmas Movie&quot;"
+     ],
+     "level": "rising"
+    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -420,6 +462,25 @@
      "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
      "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
      "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
+   "topic": "niche:krishna",
+   "name": "krishna",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "IN",
+     "topic": "niche:krishna",
+     "query": "krishna",
+     "traffic": 200,
+     "news": [
+      "Gujarat’s Rs 92 Crore Museum Suffers Roof Collapse During Load Test, Probe Launched"
+     ],
      "level": "rising"
     }
    ]
@@ -889,8 +950,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
