@@ -3,7 +3,7 @@
 # posted (release master-0113, reelmaker/handover.py), so GitHub must not draw this one.
 id: "0113"
 slug: fall-asleep-to-school
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/asleep
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
