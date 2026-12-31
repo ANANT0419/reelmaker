@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T20:23:45Z",
+ "at": "2026-12-31T00:23:52Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,6 +7,7 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Cuba",
   "world:Harry Potter (TV series)",
@@ -28,7 +29,7 @@
      "project": null,
      "rank": 7,
      "views": 310490,
-     "ratio": 17.5,
+     "ratio": 13.1,
      "level": "hot",
      "world": true
     },
@@ -40,7 +41,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 213100,
-     "ratio": 17.5,
+     "ratio": 13.1,
      "level": "hot",
      "world": true
     }
@@ -60,7 +61,7 @@
      "project": null,
      "rank": 6,
      "views": 324263,
-     "ratio": 19.1,
+     "ratio": 115.4,
      "level": "hot",
      "world": true
     },
@@ -72,7 +73,7 @@
      "project": "en.wikipedia",
      "rank": 2,
      "views": 323600,
-     "ratio": 19.1,
+     "ratio": 115.4,
      "level": "hot",
      "world": true
     }
@@ -115,6 +116,25 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
+     "url": "https://youtube.com/shorts/DASl5xInRfg",
+     "channel": "Sarcastic Sai",
+     "views": 266728,
+     "hours": 13,
+     "views_per_hour": 20956,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -128,7 +148,7 @@
      "project": "en.wikipedia",
      "rank": 7,
      "views": 83600,
-     "ratio": 14.8,
+     "ratio": 12.7,
      "level": "hot",
      "world": true
     }
@@ -148,7 +168,7 @@
      "project": null,
      "rank": 10,
      "views": 177047,
-     "ratio": 59.4,
+     "ratio": 36.4,
      "level": "hot",
      "world": true
     }
@@ -168,7 +188,7 @@
      "project": null,
      "rank": 9,
      "views": 205443,
-     "ratio": 14.0,
+     "ratio": 9.7,
      "level": "hot",
      "world": true
     }
@@ -181,14 +201,14 @@
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "2026 film directed by Ram Kumar",
+     "description": "2026 Indian film",
      "source": "wikitop_in",
      "topic": "world:Irandu Vaanam",
      "article": "Irandu_Vaanam",
      "project": "en.wikipedia",
      "rank": 5,
      "views": 116300,
-     "ratio": 36.7,
+     "ratio": 30.3,
      "level": "hot",
      "world": true
     }
@@ -208,7 +228,7 @@
      "project": null,
      "rank": 8,
      "views": 205728,
-     "ratio": 7.8,
+     "ratio": 6.1,
      "level": "hot",
      "world": true
     }
@@ -226,7 +246,7 @@
      "name": "Burns Night (Scotland)",
      "date": "2027-01-25",
      "post_on": "2027-01-25",
-     "days_left": 26,
+     "days_left": 25,
      "peak_last_year": 30323,
      "kind": "festival",
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
@@ -241,17 +261,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "epl table",
-     "traffic": 1000,
-     "news": [
-      "Do the top team at Christmas usually win the Premier League?"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -329,7 +338,7 @@
      "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 37,
+     "days_left": 36,
      "peak_last_year": 5849,
      "kind": "astronomy",
      "angle": "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring",
@@ -350,7 +359,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 16,
+     "days_left": 15,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -371,7 +380,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 10,
+     "days_left": 9,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -392,7 +401,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 14,
+     "days_left": 13,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -413,7 +422,7 @@
      "name": "Lunar New Year (Year of the Fire Goat)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 37,
+     "days_left": 36,
      "peak_last_year": 148558,
      "kind": "festival",
      "angle": "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links",
@@ -434,7 +443,7 @@
      "name": "New Year's Day",
      "date": "2027-01-01",
      "post_on": "2026-12-31",
-     "days_left": 1,
+     "days_left": 0,
      "peak_last_year": 225008,
      "kind": "festival",
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
@@ -455,7 +464,7 @@
      "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
      "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
      "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
-     "hours": 8,
+     "hours": 12,
      "level": "rising"
     }
    ]
@@ -478,25 +487,6 @@
    ]
   },
   {
-   "topic": "niche:man u",
-   "name": "man u",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:man u",
-     "query": "man u",
-     "traffic": 2000,
-     "news": [
-      "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job"
-     ],
-     "level": "rising"
-    }
-   ]
-  },
-  {
    "topic": "orthodox-christmas",
    "name": "Orthodox Christmas / Ethiopian Genna",
    "state": "watch",
@@ -508,7 +498,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 7,
+     "days_left": 6,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -529,7 +519,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 4,
+     "days_left": 3,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -550,7 +540,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 4,
+     "days_left": 3,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -571,7 +561,7 @@
      "name": "Ramadan begins",
      "date": "2027-02-08",
      "post_on": "2027-02-07",
-     "days_left": 39,
+     "days_left": 38,
      "peak_last_year": 151579,
      "kind": "festival",
      "angle": "the lunar calendar; India's oldest mosque (Cheraman Juma, Kodungallur: tradition says 629 AD, label tradition)",
@@ -592,7 +582,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 26,
+     "days_left": 25,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -613,7 +603,7 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 15,
+     "days_left": 14,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
@@ -643,7 +633,7 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 22,
+     "days_left": 21,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
@@ -664,7 +654,7 @@
      "name": "Valentine's Day",
      "date": "2027-02-14",
      "post_on": "2027-02-13",
-     "days_left": 45,
+     "days_left": 44,
      "peak_last_year": 354896,
      "kind": "festival",
      "angle": "the saint(s), Chaucer's 1382 poem that tied it to love",
@@ -685,7 +675,7 @@
      "name": "Vasant Panchami / Saraswati Puja",
      "date": "2027-02-11",
      "post_on": "2027-02-10",
-     "days_left": 42,
+     "days_left": 41,
      "peak_last_year": 96547,
      "kind": "festival",
      "angle": "the Saraswati river: myth, satellite paleochannels and Harappan sites",
@@ -706,7 +696,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 13,
+     "days_left": 12,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -727,7 +717,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 16,
+     "days_left": 15,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -742,88 +732,88 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2026-12-30T03:23:49Z",
+   "fetched": "2026-12-31T00:23:52Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
      "name": "Last Christmas",
      "by": "Wham!",
-     "n": 207
+     "n": 191
     },
     {
      "name": "All I Want for Christmas Is You",
      "by": "Mariah Carey",
-     "n": 170
+     "n": 148
     },
     {
      "name": "Christmas Cheer",
      "by": "Mandy Madison",
-     "n": 119
-    },
-    {
-     "name": "Back In Black",
-     "by": "AC/DC",
-     "n": 84
+     "n": 79
     },
     {
      "name": "Kangana Tera Ni",
      "by": "Abeer Arora",
-     "n": 84
-    },
-    {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
-     "n": 84
-    },
-    {
-     "name": "Training Season (Live from the Royal Albert Hall)",
-     "by": "Dua Lipa",
-     "n": 81
+     "n": 78
     },
     {
      "name": "Snowman",
      "by": "Sia",
-     "n": 78
+     "n": 76
+    },
+    {
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
+     "n": 70
     },
     {
      "name": "Last Christmas (Instrumental)",
      "by": "Wham!",
-     "n": 76
+     "n": 68
+    },
+    {
+     "name": "Training Season (Live from the Royal Albert Hall)",
+     "by": "Dua Lipa",
+     "n": 67
     },
     {
      "name": "The End Of The World (From “Avengers: Doomsday”)",
      "by": "SIENNA SPIRO",
-     "n": 76
+     "n": 64
     },
     {
      "name": "Не виновен",
      "by": "ICEGERGERT, A-THIS 52",
-     "n": 68
+     "n": 60
     },
     {
-     "name": "All I Want For Christmas Is You (Magical Christmas Mix)",
-     "by": "Mariah Carey",
-     "n": 65
+     "name": "Back In Black",
+     "by": "AC/DC",
+     "n": 59
     },
     {
-     "name": "Aura Farming",
-     "by": "Mustafa Saboori",
-     "n": 61
+     "name": "Solace",
+     "by": "Txmy",
+     "n": 58
     },
     {
      "name": "Tu Mil Jaaye (From \"King\")",
      "by": "Sachin-Jigar, Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi",
-     "n": 58
+     "n": 56
     },
     {
-     "name": "SOMETHING LOVELY",
-     "by": "Zuze",
-     "n": 51
+     "name": "Aura Farming",
+     "by": "Mustafa Saboori",
+     "n": 53
+    },
+    {
+     "name": "All I Want For Christmas Is You (Magical Christmas Mix)",
+     "by": "Mariah Carey",
+     "n": 53
     }
    ]
   },
   "later": {
-   "fetched": "2026-12-30T03:23:49Z",
+   "fetched": "2026-12-31T00:23:52Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
@@ -851,7 +841,7 @@
    "error": "layout changed: no items parsed"
   },
   "metricool": {
-   "fetched": "2026-12-30T03:23:49Z",
+   "fetched": "2026-12-31T00:23:52Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -897,7 +887,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2026-12-30T03:23:49Z",
+   "fetched": "2026-12-31T00:23:52Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -942,7 +932,7 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2026-12-30T03:23:49Z",
+   "fetched": "2026-12-31T00:23:52Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
     {
@@ -970,8 +960,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
