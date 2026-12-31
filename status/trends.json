@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T12:23:49Z",
+ "at": "2026-12-31T13:23:46Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,7 +7,6 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Werwulf"
@@ -114,25 +113,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
-     "url": "https://youtube.com/shorts/DASl5xInRfg",
-     "channel": "Sarcastic Sai",
-     "views": 318126,
-     "hours": 25,
-     "views_per_hour": 12865,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -219,17 +199,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "baby pygmy hippo",
-     "traffic": 200,
-     "news": [
-      "Rare pygmy hippo born at Virginia zoo days before Christmas"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -418,6 +387,25 @@
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
      "status": "done",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "niche:1980s shopping mall closing january",
+   "name": "1980s shopping mall closing january",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "niche:1980s shopping mall closing january",
+     "query": "1980s shopping mall closing january",
+     "traffic": 200,
+     "news": [
+      "Golden Age 1980s mall is shutting down for good in January — &amp; cutting prices before last day"
+     ],
+     "level": "rising"
     }
    ]
   },
