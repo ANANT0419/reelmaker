@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T13:23:46Z",
+ "at": "2026-12-31T15:30:01Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -9,6 +9,7 @@
   "niche:Vishnu Vishal",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
+  "world:Irandu Vaanam",
   "world:Werwulf"
  ],
  "topics": [
@@ -26,7 +27,7 @@
      "project": null,
      "rank": 6,
      "views": 270276,
-     "ratio": 9.0,
+     "ratio": 13.1,
      "level": "hot",
      "world": true
     },
@@ -38,7 +39,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 184400,
-     "ratio": 9.0,
+     "ratio": 13.1,
      "level": "hot",
      "world": true
     }
@@ -58,7 +59,7 @@
      "project": null,
      "rank": 7,
      "views": 236507,
-     "ratio": 74.4,
+     "ratio": 115.4,
      "level": "hot",
      "world": true
     },
@@ -70,7 +71,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 233700,
-     "ratio": 74.4,
+     "ratio": 115.4,
      "level": "hot",
      "world": true
     }
@@ -126,7 +127,7 @@
      "project": "en.wikipedia",
      "rank": 7,
      "views": 61600,
-     "ratio": 9.5,
+     "ratio": 12.7,
      "level": "hot",
      "world": true
     }
@@ -146,7 +147,27 @@
      "project": null,
      "rank": 10,
      "views": 155740,
-     "ratio": 7.3,
+     "ratio": 9.7,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Irandu Vaanam",
+   "name": "Irandu Vaanam",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 Indian film",
+     "source": "wikitop_in",
+     "topic": "world:Irandu Vaanam",
+     "article": "Irandu_Vaanam",
+     "project": "en.wikipedia",
+     "rank": 5,
+     "views": 105500,
+     "ratio": 30.3,
      "level": "hot",
      "world": true
     }
@@ -166,7 +187,7 @@
      "project": null,
      "rank": 8,
      "views": 208736,
-     "ratio": 6.0,
+     "ratio": 6.1,
      "level": "hot",
      "world": true
     }
@@ -199,6 +220,17 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
+    {
+     "source": "gtrends",
+     "geo": "US",
+     "topic": "christmas-history",
+     "query": "what college football games are on today",
+     "traffic": 10000,
+     "news": [
+      "2026-27 college football bowl game schedule, scores, TV channels, times"
+     ],
+     "level": "rising"
+    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -391,20 +423,18 @@
    ]
   },
   {
-   "topic": "niche:1980s shopping mall closing january",
-   "name": "1980s shopping mall closing january",
+   "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
+   "name": "NIUM, HYDRAA sign deal to protect heritage water structures",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "niche:1980s shopping mall closing january",
-     "query": "1980s shopping mall closing january",
-     "traffic": 200,
-     "news": [
-      "Golden Age 1980s mall is shutting down for good in January — &amp; cutting prices before last day"
-     ],
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
+     "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
+     "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
+     "hours": 0,
      "level": "rising"
     }
    ]
