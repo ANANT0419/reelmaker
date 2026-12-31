@@ -3,7 +3,7 @@
 # posted (release master-0114, reelmaker/handover.py), so GitHub must not draw this one.
 id: "0114"
 slug: the-wrong-cat
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/cat
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
