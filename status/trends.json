@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T15:30:01Z",
+ "at": "2026-12-31T16:23:47Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -9,7 +9,6 @@
   "niche:Vishnu Vishal",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
-  "world:Irandu Vaanam",
   "world:Werwulf"
  ],
  "topics": [
@@ -27,7 +26,7 @@
      "project": null,
      "rank": 6,
      "views": 270276,
-     "ratio": 13.1,
+     "ratio": 9.0,
      "level": "hot",
      "world": true
     },
@@ -39,7 +38,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 184400,
-     "ratio": 13.1,
+     "ratio": 9.0,
      "level": "hot",
      "world": true
     }
@@ -59,7 +58,7 @@
      "project": null,
      "rank": 7,
      "views": 236507,
-     "ratio": 115.4,
+     "ratio": 74.4,
      "level": "hot",
      "world": true
     },
@@ -71,7 +70,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 233700,
-     "ratio": 115.4,
+     "ratio": 74.4,
      "level": "hot",
      "world": true
     }
@@ -127,7 +126,7 @@
      "project": "en.wikipedia",
      "rank": 7,
      "views": 61600,
-     "ratio": 12.7,
+     "ratio": 9.5,
      "level": "hot",
      "world": true
     }
@@ -147,27 +146,7 @@
      "project": null,
      "rank": 10,
      "views": 155740,
-     "ratio": 9.7,
-     "level": "hot",
-     "world": true
-    }
-   ]
-  },
-  {
-   "topic": "world:Irandu Vaanam",
-   "name": "Irandu Vaanam",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "description": "2026 Indian film",
-     "source": "wikitop_in",
-     "topic": "world:Irandu Vaanam",
-     "article": "Irandu_Vaanam",
-     "project": "en.wikipedia",
-     "rank": 5,
-     "views": 105500,
-     "ratio": 30.3,
+     "ratio": 7.3,
      "level": "hot",
      "world": true
     }
@@ -187,7 +166,7 @@
      "project": null,
      "rank": 8,
      "views": 208736,
-     "ratio": 6.1,
+     "ratio": 6.0,
      "level": "hot",
      "world": true
     }
@@ -220,17 +199,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "what college football games are on today",
-     "traffic": 10000,
-     "news": [
-      "2026-27 college football bowl game schedule, scores, TV channels, times"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -419,6 +387,23 @@
      "angle": "why Jan 1 at all: Janus, the Roman consuls of 153 BC, and calendars that start in spring (Ugadi, Nowruz)",
      "status": "done",
      "level": "watch"
+    }
+   ]
+  },
+  {
+   "topic": "niche:Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Ma",
+   "name": "Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Ma",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Ma",
+     "title": "Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Makaravilakku fete",
+     "url": "https://www.thehindu.com/news/national/kerala/authorities-step-up-safety-pilgrim-facilities-on-sabarimala-forest-paths-for-makaravilakku-fete/article71877124.ece",
+     "hours": 0,
+     "level": "rising"
     }
    ]
   },
