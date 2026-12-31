@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T18:23:49Z",
+ "at": "2026-12-31T19:24:04Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,7 +7,6 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Werwulf"
@@ -114,25 +113,6 @@
    ]
   },
   {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
-     "url": "https://youtube.com/shorts/DASl5xInRfg",
-     "channel": "Sarcastic Sai",
-     "views": 340084,
-     "hours": 31,
-     "views_per_hour": 11068,
-     "level": "hot"
-    }
-   ]
-  },
-  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -219,28 +199,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "christmas-history",
-     "query": "gift",
-     "traffic": 100,
-     "news": [
-      "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "sandra bullock",
-     "traffic": 500,
-     "news": [
-      "Sandra Bullock Settles a 31-Year Debate About Her Classic &apos;90s Hit, Says It &quot;Is a Christmas Movie&quot;"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -450,37 +408,18 @@
    ]
   },
   {
-   "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
-   "name": "NIUM, HYDRAA sign deal to protect heritage water structures",
+   "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
+   "name": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
     {
      "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
-     "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
-     "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:krishna",
-   "name": "krishna",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "niche:krishna",
-     "query": "krishna",
-     "traffic": 200,
-     "news": [
-      "Gujarat’s Rs 92 Crore Museum Suffers Roof Collapse During Load Test, Probe Launched"
-     ],
+     "feed": "archaeology.org",
+     "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
+     "title": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
+     "url": "https://archaeology.org/news/2026/12/31/new-dating-pinpoints-when-thousands-of-ancient-buddhist-texts-were-hidden/",
+     "hours": 1,
      "level": "rising"
     }
    ]
