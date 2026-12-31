@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T03:24:06Z",
+ "at": "2026-12-31T04:23:50Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -9,6 +9,7 @@
   "niche:Vishnu Vishal",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
+  "world:Irandu Vaanam",
   "world:Werwulf"
  ],
  "topics": [
@@ -26,7 +27,7 @@
      "project": null,
      "rank": 6,
      "views": 270276,
-     "ratio": 9.0,
+     "ratio": 13.1,
      "level": "hot",
      "world": true
     },
@@ -38,7 +39,7 @@
      "project": "en.wikipedia",
      "rank": 4,
      "views": 184400,
-     "ratio": 9.0,
+     "ratio": 13.1,
      "level": "hot",
      "world": true
     }
@@ -58,7 +59,7 @@
      "project": null,
      "rank": 7,
      "views": 236507,
-     "ratio": 74.4,
+     "ratio": 115.4,
      "level": "hot",
      "world": true
     },
@@ -70,7 +71,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 233700,
-     "ratio": 74.4,
+     "ratio": 115.4,
      "level": "hot",
      "world": true
     }
@@ -146,7 +147,27 @@
      "project": null,
      "rank": 10,
      "views": 155740,
-     "ratio": 7.3,
+     "ratio": 9.7,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:Irandu Vaanam",
+   "name": "Irandu Vaanam",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "description": "2026 Indian film",
+     "source": "wikitop_in",
+     "topic": "world:Irandu Vaanam",
+     "article": "Irandu_Vaanam",
+     "project": "en.wikipedia",
+     "rank": 5,
+     "views": 105500,
+     "ratio": 30.3,
      "level": "hot",
      "world": true
     }
@@ -166,7 +187,7 @@
      "project": null,
      "rank": 8,
      "views": 208736,
-     "ratio": 6.0,
+     "ratio": 6.1,
      "level": "hot",
      "world": true
     }
@@ -402,7 +423,7 @@
      "topic": "niche:10 Roman Empire discoveries from 2026 that prove we are still learning more abou",
      "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
      "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
-     "hours": 15,
+     "hours": 16,
      "level": "rising"
     }
    ]
@@ -419,7 +440,7 @@
      "topic": "niche:35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
      "title": "35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
      "url": "https://www.thehindu.com/news/national/andhra-pradesh/35000-devotees-relinquish-bhavani-deeksha-at-kanaka-durga-temple-in-vijayawada/article71871641.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -554,7 +575,7 @@
      "topic": "sankranti",
      "title": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-1000-cash-gift-hampers-for-pongal-2027-to-rice-ration-card-holders/article71872879.ece",
-     "hours": 3,
+     "hours": 4,
      "level": "rising"
     }
    ]
@@ -898,6 +919,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
