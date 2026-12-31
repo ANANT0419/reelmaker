@@ -1,0 +1,38 @@
+# Episode 0113: "Fall asleep. Literally." 3D reel, narrator Leo.
+# Scenes, voice, sound and the claims table are in reelmaker-private, reels3d/asleep/; the approved file itself is
+# posted (release master-0113, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0113"
+slug: fall-asleep-to-school
+status: draft
+format: 3d
+reel3d: reels3d/asleep
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Fall Asleep in Bed. Wake Up at School."
+voice: orpheus-leo
+hashtags: ["#Physics", "#Engineering", "#School", "#Shorts"]
+cover: {text: "To *school*", kicker: "FELL ASLEEP", file: covers/0113.jpg, color: subject}
+description: |
+  You're asleep, class starts in one minute, and school is three miles away. So we drop your bed into a tunnel and let gravity carry you there without waking you.
+
+  The real parts: the spinning Earth already carries you at about 800 mph at the latitude of New York. A straight tunnel between any two places takes about 42 minutes on gravity alone. A cold superconductor really does lock in place over magnets.
+
+  Our own sums, with no air and no friction: a tunnel that dips almost a mile takes about one minute, tops out near 370 mph, and takes your weight down to a third and up to almost double. The 45 feet off target depends on where you live and which way you travel.
+
+  Made up by us: a superconducting bed on a track a mile deep. Nobody knows if you would stay asleep, and a real one would need a small push each trip.
+
+  Sources: Wikipedia, Gravity train; ASME, Quantum levitation. This is a 3D animation.
+
+  Would you sleep through it?
+
+claims:
+  - {id: c1, status: fact, text: "The spinning Earth carries you at about 800 mph at about 40 degrees north.", sources: []}
+  - {id: c2, status: fact, text: "A straight tunnel between any two places takes about 42 minutes on gravity alone (about 38 for the real Earth).", sources: ["https://en.wikipedia.org/wiki/Gravity_train"]}
+  - {id: c3, status: fact, text: "A superconductor cooled with liquid nitrogen (minus 196 C) locks in place over magnets.", sources: ["https://www.asme.org/topics-resources/content/quantum-levitation-goes-viral"]}
+  - {id: c4, status: estimate, text: "A curved tunnel almost a mile deep takes about one minute for three miles, tops out near 370 mph, and weight goes from a third to almost double. Our sums, no air, no friction.", sources: []}
+  - {id: c5, status: estimate, text: "Without the lock, the turning Earth puts you about 45 feet off target. Our sums; depends on latitude and direction.", sources: []}
+  - {id: c6, status: estimate, text: "The tunnel holds about 13 tonnes of air. Our sums, 1.5 m wide and 6 km long.", sources: []}
+  - {id: c7, status: contested, text: "Whether you would stay asleep is unknown; nobody has tested it, and the reel says so on screen.", sources: []}
+checks: []   # frames, sound and every spoken word checked Dec 31
+
+photos: {}
+shots: []
