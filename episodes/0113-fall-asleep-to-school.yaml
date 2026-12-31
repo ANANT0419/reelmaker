@@ -8,7 +8,7 @@ format: 3d
 reel3d: reels3d/asleep
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
 special: true       # owner, Dec 31: out today, at the busiest hour that is free
-special_at: "2026-12-31T15:30:00Z"   # 9 PM IST
+special_at: "2026-12-31T14:30:00Z"   # 8 PM IST (owner, Dec 31: swapped with 0085)
 upload_title: "Fall Asleep in Bed. Wake Up at School."
 voice: orpheus-leo
 hashtags: ["#Physics", "#Engineering", "#School", "#Shorts"]
