@@ -3,7 +3,7 @@
 # posted (release master-0118, reelmaker/handover.py), so GitHub must not draw this one.
 id: "0118"
 slug: the-bridge-that-comes-to-you
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/bridge
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
