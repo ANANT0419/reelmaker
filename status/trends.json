@@ -1,11 +1,12 @@
 {
- "at": "2027-01-01T03:23:45Z",
+ "at": "2027-01-01T06:24:05Z",
  "fire": [
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
+  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:National Payments Corporation of India",
   "world:Werwulf"
@@ -25,7 +26,7 @@
      "project": null,
      "rank": 6,
      "views": 220669,
-     "ratio": 7.4,
+     "ratio": 5.9,
      "level": "hot",
      "world": true
     },
@@ -37,7 +38,7 @@
      "project": "en.wikipedia",
      "rank": 3,
      "views": 147900,
-     "ratio": 7.4,
+     "ratio": 5.9,
      "level": "hot",
      "world": true
     }
@@ -80,6 +81,25 @@
    ]
   },
   {
+   "topic": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "state": "hot",
+   "why": "1 hot sources",
+   "signals": [
+    {
+     "source": "youtube",
+     "topic": "vaikuntha-ekadashi",
+     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
+     "url": "https://youtube.com/shorts/DASl5xInRfg",
+     "channel": "Sarcastic Sai",
+     "views": 360718,
+     "hours": 43,
+     "views_per_hour": 8441,
+     "level": "hot"
+    }
+   ]
+  },
+  {
    "topic": "world:Aakasamlo Oka Tara",
    "name": "Aakasamlo Oka Tara",
    "state": "hot",
@@ -93,7 +113,7 @@
      "project": "en.wikipedia",
      "rank": 7,
      "views": 46900,
-     "ratio": 9.7,
+     "ratio": 7.4,
      "level": "hot",
      "world": true
     }
@@ -113,7 +133,7 @@
      "project": "en.wikipedia",
      "rank": 5,
      "views": 88000,
-     "ratio": 66.7,
+     "ratio": 18.9,
      "level": "hot",
      "world": true
     }
@@ -133,7 +153,7 @@
      "project": null,
      "rank": 7,
      "views": 184047,
-     "ratio": 5.9,
+     "ratio": 5.2,
      "level": "hot",
      "world": true
     }
@@ -166,28 +186,6 @@
    "state": "watch",
    "why": "rising or upcoming",
    "signals": [
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "gen z years",
-     "traffic": 200,
-     "news": [
-      "What Gen Z Got for Christmas in 2026"
-     ],
-     "level": "rising"
-    },
-    {
-     "source": "gtrends",
-     "geo": "US",
-     "topic": "christmas-history",
-     "query": "kris jenner",
-     "traffic": 500,
-     "news": [
-      "Kylie Jenner Shares Photo of Rare Crocodile Hermès Birkin Bag from Mom Kris with Six-Figure Price Tag"
-     ],
-     "level": "rising"
-    },
     {
      "source": "roundup",
      "via": "virlo",
@@ -345,6 +343,23 @@
    ]
   },
   {
+   "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
+   "name": "NIUM, HYDRAA sign deal to protect heritage water structures",
+   "state": "watch",
+   "why": "rising or upcoming",
+   "signals": [
+    {
+     "source": "news",
+     "feed": "thehindu-national",
+     "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
+     "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
+     "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
+     "hours": 0,
+     "level": "rising"
+    }
+   ]
+  },
+  {
    "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
    "name": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
    "state": "watch",
@@ -356,24 +371,7 @@
      "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
      "title": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
      "url": "https://archaeology.org/news/2026/12/31/new-dating-pinpoints-when-thousands-of-ancient-buddhist-texts-were-hidden/",
-     "hours": 9,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:Perumkaliyattam at Payyanur temple in Keralam to draw thousands of devotees, The",
-   "name": "Perumkaliyattam at Payyanur temple in Keralam to draw thousands of devotees, The",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:Perumkaliyattam at Payyanur temple in Keralam to draw thousands of devotees, The",
-     "title": "Perumkaliyattam at Payyanur temple in Keralam to draw thousands of devotees, Theyyam enthusiasts",
-     "url": "https://www.thehindu.com/news/national/kerala/perumkaliyattam-at-payyanur-temple-in-keralam-to-draw-thousands-of-devotees-theyyam-enthusiasts/article71877538.ece",
-     "hours": 4,
+     "hours": 12,
      "level": "rising"
     }
    ]
@@ -843,8 +841,6 @@
   ]
  },
  "source_errors": [],
- "source_notes": [
-  "feeds failing: indianexpress-culture"
- ],
+ "source_notes": [],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
