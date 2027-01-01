@@ -1,0 +1,36 @@
+# Episode 0117: "I Played a Thunderstorm Like a Piano." 3D reel, narrator Leo.
+# Scenes, voice, sound and the claims table are in reelmaker-private, reels3d/piano/; the finished file itself is
+# posted (release master-0117, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0117"
+slug: the-thunderstorm-piano
+status: ready
+format: 3d
+reel3d: reels3d/piano
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "I Played a Thunderstorm Like a Piano"
+voice: orpheus-leo
+hashtags: ["#Lightning", "#Physics", "#Music", "#Shorts"]
+cover: {text: "*thunder*", kicker: "I PLAYED", file: covers/0117.jpg, color: subject}
+description: |
+  His little brother hides from every storm. So he makes the storm play Twinkle Twinkle, with one bolt of lightning.
+
+  The real parts: scientists trigger lightning with small rockets that pull a wire up towards the cloud. Thunder rumbles because a bolt is kilometres long and the far parts reach you later. And the staircase of the pyramid at Chichén Itzá answers a clap with a chirp, because every step sends back its own little echo.
+
+  Our own design: about a thousand rows of thin wire, bent in circles around one chair. They all crack at once, but sound is slow, so they arrive one by one, and the gap between the rows sets the note. The thunder song you hear was not composed: we added up the cracks row by row, as they would reach that chair. Nobody has built this, and getting one bolt to share itself between a thousand wires is the big unknown. Never go near lightning.
+
+  Sources: Nature News, Mystery of 'chirping' pyramid decoded (2004); University of Florida on rocket-triggered lightning (2003); Smithsonian Magazine, first images of thunder (2015). This is a 3D animation.
+
+  Which song should the storm play next?
+
+claims:
+  - {id: c1, status: fact, text: "Scientists trigger lightning with small rockets that trail a thin wire.", sources: ["https://archive.news.ufl.edu/articles/2003/01/florida-researchers-lightning-emits-x-rays-modern-day-ben-franklins-use-rocke.html", "https://www.smithsonianmag.com/science-nature/rockets-and-microphones-reveal-first-images-thunder-180955179/"]}
+  - {id: c2, status: estimate, text: "Thunder rumbles because sound from the far parts of a kilometres-long bolt arrives later than sound from the near parts. Textbook explanation and our own sum at 343 m/s.", sources: []}
+  - {id: c3, status: fact, text: "A handclap at the foot of El Castillo's staircase at Chichen Itza comes back as a chirp.", sources: ["https://www.nature.com/news/2004/041213/full/news041213-5.html"]}
+  - {id: c4, status: estimate, text: "Rows 1.75 m apart that crack together arrive 196 times a second, the note G; rows 2.62 m apart give C. Speed of sound divided by the gap.", sources: []}
+  - {id: c5, status: estimate, text: "Fourteen notes laid one behind the other take 343 m to 2,750 m of field, about 1,000 rows. Our design.", sources: []}
+  - {id: c6, status: estimate, text: "One metre to the side the song is about a sixth as loud and two metres to the side about a tenth, because the circles no longer line up. Our simulation (thunder.py).", sources: []}
+  - {id: c7, status: estimate, text: "The brothers and the wire field are our own story; the reel says on screen that nobody has built it.", sources: []}
+checks: []   # frames, sound and spoken words checked Jan 2 2027
+
+photos: {}
+shots: []
