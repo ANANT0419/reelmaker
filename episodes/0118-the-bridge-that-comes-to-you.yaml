@@ -1,0 +1,37 @@
+# Episode 0118: "Walk Off the Cliff. The Bridge Comes to You." 3D reel, narrator Leo.
+# Scenes, voice, sound and the claims table are in reelmaker-private, reels3d/bridge/; the finished file itself is
+# posted (release master-0118, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0118"
+slug: the-bridge-that-comes-to-you
+status: draft
+format: 3d
+reel3d: reels3d/bridge
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "Walk Off the Cliff. The Bridge Comes to You."
+voice: orpheus-leo
+hashtags: ["#Engineering", "#Drones", "#FloorIsLava", "#Shorts"]
+cover: {text: "*no bridge*", kicker: "THERE IS", file: covers/0118.jpg, color: subject}
+description: |
+  When they were kids, his sister slid a cushion under his foot at every step, because the floor was lava. Now she does it over a canyon, with 170 flying tiles.
+
+  The real parts: walking really is a kind of controlled falling, and your body gives the next step away. In a 2014 study, the movement of the hips halfway through a step explained over 80 percent of where the foot would land sideways. And flying machines have built a bridge people can walk on: in 2015, drones at ETH Zurich wove one out of rope.
+
+  Our own design: one foot-sized tile would have to blow air down at about 300 km/h to hold a person. Hook 170 together and each one carries about 0.4 kg of him, with a breeze instead of a hurricane. The tiles at the back keep flying to the front, and hook on before the foot lands. Nobody has built this, and the hooks, the timing and the catch are only sums on paper. Please don't walk off anything.
+
+  Sources: Wang and Srinivasan, Stepping in the direction of the fall, Biology Letters (2014); Robohub on the ETH Zurich rope bridge (2015). This is a 3D animation.
+
+  Would you take the first step?
+
+claims:
+  - {id: c1, status: fact, text: "The state of the pelvis at mid-stance explains over 80% of the variance of the next sideways foot position (about a third of the forward one).", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC4190959/"]}
+  - {id: c2, status: fact, text: "Walking can be described as falling forward and catching yourself with each step.", sources: ["https://www.discovermagazine.com/walking-really-is-just-falling-and-catching-yourself-12320"]}
+  - {id: c3, status: fact, text: "In 2015 flying machines at ETH Zurich wove a 7.4 m rope bridge that people walked across.", sources: ["https://robohub.org/watch-flying-machines-weave-a-rope-bridge-you-can-walk-on/"]}
+  - {id: c4, status: estimate, text: "One 40 cm tile holding a 70 kg person must push air down at about 300 km/h. Momentum theory, our own sum.", sources: []}
+  - {id: c5, status: estimate, text: "170 hooked tiles share 70 kg: about 0.4 kg each.", sources: []}
+  - {id: c6, status: estimate, text: "A light floor pushed up half a step away from the person's weight flips in about a third of a second. Our own sum.", sources: []}
+  - {id: c7, status: estimate, text: "A floor that first falls along with him and then slows down stops him gently; what hurts is the difference in speed.", sources: []}
+  - {id: c8, status: estimate, text: "The tiles, the sister and the canyon are our own story; the reel says on screen that nobody has built it.", sources: []}
+checks: []   # frames, sound and spoken words checked Jan 2 2027
+
+photos: {}
+shots: []
