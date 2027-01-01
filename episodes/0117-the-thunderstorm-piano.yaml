@@ -3,7 +3,7 @@
 # posted (release master-0117, reelmaker/handover.py), so GitHub must not draw this one.
 id: "0117"
 slug: the-thunderstorm-piano
-status: draft
+status: ready
 format: 3d
 reel3d: reels3d/piano
 master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
