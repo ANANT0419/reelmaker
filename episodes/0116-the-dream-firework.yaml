@@ -1,0 +1,36 @@
+# Episode 0116: "This Firework Knows What You Dreamed." 3D reel, narrator Leo.
+# Scenes, voice, sound and the claims table are in reelmaker-private, reels3d/dream/; the finished file itself is
+# posted (release master-0116, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0116"
+slug: the-dream-firework
+status: draft
+format: 3d
+reel3d: reels3d/dream
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "This Firework Knows What You Dreamed"
+voice: orpheus-leo
+hashtags: ["#Fireworks", "#Engineering", "#Dogs", "#Shorts"]
+cover: {text: "*firework*", kicker: "MY DOG IS A", file: covers/0116.jpg, color: subject}
+description: |
+  A girl dreams about her dog. The next night he runs over her house, two hundred metres long and made of fireworks. So how do you make a firework run?
+
+  The real parts: firework sparks fly out of a burst in straight lines and then fall. Ghost fireworks are real: their sparks light up at different times, so the light seems to travel across the sky while no single spark does, just like a stadium wave. And in 2013, scientists in Japan put sleeping people in a brain scanner and guessed what kind of thing they were seeing, a bit better than chance.
+
+  Our own design: the running dog, the hundred thousand dark sparks that light only where his body is, and aiming him uphill through a falling sky. Our sums: a spark about a centimetre wide falls at roughly 20 metres a second. Nobody has built this one, and no machine can tell whose dog you dreamed about.
+
+  Sources: Horikawa and others, Neural Decoding of Visual Imagery During Sleep (Science, 2013); Epic Fireworks, The Art and Science of the Ghost Shell Firework Effect. This is a 3D animation.
+
+  Who would you want to see up there?
+
+claims:
+  - {id: c1, status: fact, text: "Firework sparks fly outwards from the burst and cannot steer.", sources: ["https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors"]}
+  - {id: c2, status: fact, text: "Ghost shells are a real effect, traced to Japan, made by lighting stars at different, carefully calculated times.", sources: ["https://epicfireworks.com/blogs/news/the-art-and-science-of-the-ghost-shell-firework-effect"]}
+  - {id: c3, status: estimate, text: "A star can wait in the dark under a coat that burns without visible light, and a thicker coat waits longer. Known fireworks practice; no open source page read for this build.", sources: []}
+  - {id: c4, status: estimate, text: "A hundred thousand sparks about 3.3 m apart fill the 600 m by 130 m by 45 m strip of sky he runs through. Our sum and our design.", sources: []}
+  - {id: c5, status: estimate, text: "A 1 cm spark falls at about 20 m/s, about six floors a second. Our sum.", sources: []}
+  - {id: c6, status: fact, text: "In 2013 researchers in Japan decoded what kind of thing sleeping people saw from brain scans, better than chance (about 60% between two choices on average).", sources: ["https://bicr.atr.jp/dni/en/research-projects/neural-decoding-of-visual-imagery-during-sleep/"]}
+  - {id: c7, status: estimate, text: "The girl, her dog and the firework are our own story; the reel says on screen that it is our design and nobody has built it.", sources: []}
+checks: []   # frames, sound and spoken words checked Jan 1 2027
+
+photos: {}
+shots: []
