@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T00:23:47Z",
+ "at": "2027-01-01T01:23:43Z",
  "fire": [
   "world:King (2026 film)",
   "world:National Payments Corporation of India"
@@ -7,7 +7,6 @@
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:Harry Potter (TV series)",
   "world:Werwulf"
@@ -109,25 +108,6 @@
      "rank": 22,
      "views": 19000,
      "day": "2026-12-30",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
-     "url": "https://youtube.com/shorts/DASl5xInRfg",
-     "channel": "Sarcastic Sai",
-     "views": 356609,
-     "hours": 37,
-     "views_per_hour": 9710,
      "level": "hot"
     }
    ]
@@ -387,7 +367,7 @@
      "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
      "title": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
      "url": "https://archaeology.org/news/2026/12/31/new-dating-pinpoints-when-thousands-of-ancient-buddhist-texts-were-hidden/",
-     "hours": 6,
+     "hours": 7,
      "level": "rising"
     }
    ]
@@ -515,17 +495,6 @@
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
      "status": "stored",
      "level": "watch"
-    },
-    {
-     "source": "gtrends",
-     "geo": "IN",
-     "topic": "sankranti",
-     "query": "ஜனவரி",
-     "traffic": 200,
-     "news": [
-      "பொங்கல் பரிசுத் தொகுப்புடன் ரூ.1,000: 2.26 கோடி அரிசி குடும்ப அட்டைதாரா்களுக்கு வழங்க உத்தரவு"
-     ],
-     "level": "rising"
     }
    ]
   },
