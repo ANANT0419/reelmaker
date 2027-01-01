@@ -1,12 +1,11 @@
 {
- "at": "2027-01-01T06:24:05Z",
+ "at": "2027-01-01T07:23:43Z",
  "fire": [
   "world:King (2026 film)"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "vaikuntha-ekadashi",
   "world:Aakasamlo Oka Tara",
   "world:National Payments Corporation of India",
   "world:Werwulf"
@@ -76,25 +75,6 @@
      "rank": 19,
      "views": 21700,
      "day": "2026-12-31",
-     "level": "hot"
-    }
-   ]
-  },
-  {
-   "topic": "vaikuntha-ekadashi",
-   "name": "Vaikuntha Ekadashi",
-   "state": "hot",
-   "why": "1 hot sources",
-   "signals": [
-    {
-     "source": "youtube",
-     "topic": "vaikuntha-ekadashi",
-     "title": "Two times Vaikunta dharsanam cheskunna #tirumala #travel #funny #trending #shorts",
-     "url": "https://youtube.com/shorts/DASl5xInRfg",
-     "channel": "Sarcastic Sai",
-     "views": 360718,
-     "hours": 43,
-     "views_per_hour": 8441,
      "level": "hot"
     }
    ]
@@ -371,7 +351,7 @@
      "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
      "title": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
      "url": "https://archaeology.org/news/2026/12/31/new-dating-pinpoints-when-thousands-of-ancient-buddhist-texts-were-hidden/",
-     "hours": 12,
+     "hours": 13,
      "level": "rising"
     }
    ]
@@ -841,6 +821,8 @@
   ]
  },
  "source_errors": [],
- "source_notes": [],
+ "source_notes": [
+  "feeds failing: indianexpress-culture"
+ ],
  "_about": "Trend radar (reelmaker/trends.py, docs/16-trends.md). fire = worth a special batch; the trend chat proposes it to the owner first. Nothing here starts a batch by itself."
 }
