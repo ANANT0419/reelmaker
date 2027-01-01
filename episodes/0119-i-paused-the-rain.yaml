@@ -1,0 +1,36 @@
+# Episode 0119: "I Paused the Rain. Then Someone Walked Out of It." 3D reel, narrator Leo.
+# Scenes, voice, sound and the claims table are in reelmaker-private, reels3d/rain/; the finished file itself is
+# posted (release master-0119, reelmaker/handover.py), so GitHub must not draw this one.
+id: "0119"
+slug: i-paused-the-rain
+status: draft
+format: 3d
+reel3d: reels3d/rain
+master: natural     # quiet moments stay quiet (reelmaker/render3d.py)
+upload_title: "I Paused the Rain. Then Someone Walked Out of It."
+voice: orpheus-leo
+hashtags: ["#Engineering", "#Rain", "#Illusion", "#Shorts"]
+cover: {text: "*the rain*", kicker: "I PAUSED", file: covers/0119.jpg, color: subject}
+description: |
+  He stops the rain with nothing but blinking light, and lights only the drops that make a walking man. Then a real storm comes, and a car that can't see him.
+
+  The real parts: if a light blinks exactly as often as drops fall, they seem to hang in the air, and if it blinks a little faster, they climb. In 1973 a Swedish scientist showed that about a dozen dots on a moving body are enough to see a person, while the same dots standing still mean almost nothing. And in 2012 a Carnegie Mellon lab in Pittsburgh built a headlight that spots each raindrop, guesses where it will be a moment later, and keeps the light off it. They said it could remove 70 to 80 percent of the visible rain at low speed.
+
+  Our own design: 40,000 taps dripping on one beat, and a whole man made of lit drops. The same lab did show pictures on falling drops, but only a few layers deep. Nobody has built our yard, and the smart headlight is still a lab machine, not something in your car. So wear something bright in the rain.
+
+  Sources: Defying gravity with a simple stroboscope, Science in School (2022); Blake and Shiffrar, Perception of Human Motion (2007); de Charette and others, Fast Reactive Control for Illumination Through Rain and Snow (2012); Carnegie Mellon University news (2012); Barnum, Narasimhan and Kanade, A Multi-Layered Display with Water Drops (2010). This is a 3D animation. The blinking is slowed down, with no fast flashes.
+
+  Who would walk out of your rain?
+
+claims:
+  - {id: c1, status: fact, text: "A light flashing at the drop rate makes drops look still; slightly faster makes them appear to rise.", sources: ["https://scienceinschool.web.cern.ch/article/2022/defying-gravity-with-stroboscope"]}
+  - {id: c2, status: fact, text: "About twelve dots on the joints are seen as a person when they move; one still frame looks like a meaningless cluster.", sources: ["https://www.cs.princeton.edu/courses/archive/spring08/cos598B/Readings/BlakeShiffrar_2007.pdf"]}
+  - {id: c3, status: fact, text: "Carnegie Mellon's 2012 headlight tracks drops, predicts them and does not light them, about 13 ms after seeing them; 70 to 80% of visible rain could go at low speed for 5 to 6% of the light.", sources: ["https://www.cmu.edu/news/stories/archives/2012/july/july9_smartheadlights.html", "https://users.ece.cmu.edu/~agr/resources/publications/DTBRKN-ICCP12.pdf"]}
+  - {id: c4, status: fact, text: "Carnegie Mellon showed pictures on up to four layers of falling drops, up to 60 drops a second per nozzle.", sources: ["https://www.cs.cmu.edu/~ILIM/projects/IL/waterDisplay2"]}
+  - {id: c5, status: estimate, text: "63 blinks a second against 60 drops makes the rain climb about 0.3 m/s. Our own sum.", sources: []}
+  - {id: c6, status: estimate, text: "40,000 taps 2 cm apart put about 2,900 drops inside the shape of a man at any moment. Our own count.", sources: []}
+  - {id: c7, status: estimate, text: "The yard, the rain man and the walk home are our own story; the reel says on screen that the yard is on paper only and the headlight is a lab test.", sources: []}
+checks: []   # frames, sound and spoken words checked Jan 2 2027
+
+photos: {}
+shots: []
