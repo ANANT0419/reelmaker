@@ -1,4 +1,4 @@
-"""python lib/smooth.py reel.mp4 [cuts.json]: lists what a viewer feels as a crack, with times to go and look at.
+"""python lib/smooth.py reel.mp4 [cuts.json] [fps]: lists what a viewer feels as a crack, with times to go and look at.
 JUMP: something leaps between two frames inside a shot. FROZEN: nothing moves for a quarter second or more.
 DEAD CUT: a scene change with no melt (right on an impact, wrong elsewhere). Captions are left out. About 20 s for a minute of film."""
 import json
@@ -7,7 +7,7 @@ import sys
 
 import numpy as np
 
-W, H, FPS = 270, 480, 60
+W, H, FPS = 270, 480, int(sys.argv[3]) if len(sys.argv) > 3 else 60  # 20 for a small test film
 film = sys.argv[1]
 cuts = json.load(open(sys.argv[2]))["cuts"][1:] if len(sys.argv) > 2 else []
 pipe = subprocess.Popen(["ffmpeg", "-v", "error", "-i", film, "-vf", f"fps={FPS},scale={W}:{H}:flags=area", "-pix_fmt", "gray",

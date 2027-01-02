@@ -1,0 +1,56 @@
+# Draw a finished 3D reel on the owner's Mac at night, with its graphics chip (reels3d/README.md "On the Mac at night").
+# A chat starts it with the reel's folder and its branch in the private repo. In night mode (config mac_render) it waits in
+# status/night-queue.json for "Start night render", like every other Mac job. The film goes to ~/Movies/Reels on the Mac and,
+# in parts, to branch night/<reel> in the private repo, where a chat fetches it: python reels3d/lib/night.py get <reel>.
+# This repo is public and so are its logs: nothing from the reel (script, words, pictures) may be printed here.
+name: mac3d
+run-name: "3D reel on the Mac"
+on:
+  workflow_dispatch:
+    inputs:
+      reel: {description: "folder in reels3d/ of the private repo", required: true}
+      branch: {description: "branch in the private repo", required: true}
+      release: {description: "night render start: draw now even in night mode (set by night-render.yml)", type: boolean, default: false}
+      where: {description: "set by the queue; a private reel is never drawn on GitHub, so a late one waits for the next night", required: false}
+permissions: {contents: write}
+concurrency: {group: "mac3d-${{ inputs.reel }}", cancel-in-progress: true}
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs: {hold: "${{ steps.p.outputs.hold }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, sparse-checkout: "reelmaker\nconfig", sparse-checkout-cone-mode: false}
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REEL: ${{ inputs.reel }}
+          BRANCH: ${{ inputs.branch }}
+          REF: ${{ github.ref_name }}
+          RELEASE: ${{ inputs.release && inputs.where != 'github' }}
+        run: |
+          case "$REEL" in ''|*[!A-Za-z0-9_-]*) echo "bad reel"; exit 1;; esac
+          case "$BRANCH" in ''|*[!A-Za-z0-9/_-]*) echo "bad branch"; exit 1;; esac
+          hold=false
+          out=$(BUILDER=mac TEST=false EPISODES="" WHAT="3D reel $REEL" KEY="mac3d:$REEL" WORKFLOW=mac3d.yml INPUTS="{\"reel\":\"$REEL\",\"branch\":\"$BRANCH\"}" python3 -m reelmaker.night gate)
+          [ -n "$out" ] && hold=true   # HOLD: queued. "BUILDER github" (can't wait) can't happen without an episode time
+          echo "hold=$hold" | tee -a "$GITHUB_OUTPUT"
+  draw:
+    needs: pick
+    if: needs.pick.outputs.hold != 'true'
+    runs-on: reelmaker-mac
+    timeout-minutes: 240
+    env: {REEL: "${{ inputs.reel }}", DO_NOT_TRACK: "1"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: ANANT0419/reelmaker-private, token: "${{ secrets.PRIVATE_REPO_TOKEN }}", ref: "${{ inputs.branch }}", path: private}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - name: draw (its own log stays private)
+        run: |
+          for d in ~/.reelmaker/conda/bin /opt/homebrew/bin; do [ -d "$d" ] && PATH="$d:$PATH"; done
+          export PATH="$HOME/.reelmaker/venv/bin:$PATH" REELMAKER="$PWD" REEL_TOOLS="$HOME/.reelmaker/3d-tools" REEL_WORK="$HOME/.reelmaker/3d-work" REEL_GPU=metal NO_HEAR=1
+          caffeinate -i -w $$ &
+          bash reels3d/lib/night.sh "$REEL"
