@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const k=+(new URLSearchParams(location.search).get('k')||1);
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(1080*k,1920*k);
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.NeutralToneMapping;document.body.append(R.domElement);
+const {build}=await import('/'+(new URLSearchParams(location.search).get('s')||'scene.js'));
+const {scene,camera,update}=await build(R);camera.aspect=9/16;camera.updateProjectionMatrix();
+window.frame=t=>{update(t);R.render(scene,camera);return R.domElement.toDataURL('image/jpeg',.93)};
+window.INFO=()=>({triangles:R.info.render.triangles,calls:R.info.render.calls});window.READY=1;
+</script>
