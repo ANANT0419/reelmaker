@@ -8,6 +8,15 @@ The owner watches every film before its episode becomes `ready`.
 - `lib/`: shared parts. `stage.js` (camera, captions, labels, cues from the voice, water and rock looks), `kit.js` (boxes, textures, stains, arm reach), `body.js` (people), `voice_orpheus.py` (voice takes, about 15 s of work per second of speech), `join.py` (trim, join, speed), `pace.py` (re-spaces a joined track, with its own pause after each sentence, from `gap` and `gaps` in script.json), `words.py` (checks the words, writes `timeline.json`), `render.cjs`, `smooth.py` (finds jumps, frozen moments and dead cuts in a finished film).
 - `sea/`: "You Are The Sea".  `ship/`: "Why Is This Ship Falling Over?". `building/`: the first test.
 
+**New reels start from the kit** in the private repo: `reelmaker-private/reels3d/kit/README.md` (ready people, sets, labels, sounds, and one
+command per step). The steps below are what it does underneath.
+
+## On the Mac at night
+`python reels3d/lib/night.py queue <reel>` (reel committed and pushed in `reelmaker-private`) puts it in the night queue; "Start night render" on the
+dashboard draws everything queued, one after another, with the Mac's graphics chip (`REEL_GPU=metal`, `.github/workflows/mac3d.yml`, `lib/night.sh`).
+In the morning the film is in `~/Movies/Reels` on the Mac, and a chat fetches it with `night.py get <reel>`. The Mac must be awake and plugged in.
+A render that was cut off carries on from the frames it has. Logs of this public repo show times only.
+
 ## Make one
 1. `script.json`: `takes` for the voice, `sentences` in order.
 2. Voice ("dan"), then `python lib/join.py voice.wav 1.12 .3 .34 a.wav b.wav ...` and `python lib/words.py voice.wav sea/timeline.json sea/script.json`. Cuts and captions follow the timeline.
