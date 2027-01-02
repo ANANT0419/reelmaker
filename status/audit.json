@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T03:47:46Z",
+ "at": "2027-01-02T10:50:55Z",
  "state": "warn",
  "summary": "Everything runs; 10 warnings and 68 cleanup proposals to look at.",
  "score": 60,
@@ -7,12 +7,12 @@
   "wf.clock": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53243912901"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53287011106"
   },
   "wf.produce": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53236444776"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53285245619"
   },
   "wf.render-check": {
    "health": "ok",
@@ -22,7 +22,7 @@
   "wf.instagram": {
    "health": "warn",
    "note": "docs/15-instagram-setup.md:54 says instagram.yml runs every 15 min; it runs 7 and 67 min after each slot.",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53243080274"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53279038300"
   },
   "wf.instagram-token": {
    "health": "ok",
@@ -37,22 +37,22 @@
   "wf.watchdog": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53243385526"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53285966165"
   },
   "wf.trends": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53241617244"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53284197760"
   },
   "wf.stats": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53234541103"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53276922740"
   },
   "wf.covers-set": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53237266120"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53286069655"
   },
   "wf.schedule-public": {
    "health": "ok",
@@ -67,7 +67,7 @@
   "wf.audit": {
    "health": "ok",
    "note": "",
-   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53244094407"
+   "url": "https://github.com/ANANT0419/reelmaker/actions/runs/53287007657"
   },
   "mod.produce": {
    "health": "ok",
@@ -393,7 +393,7 @@
   {
    "id": "branch:blender/mac-test",
    "what": "delete branch blender/mac-test",
-   "why": "no commit for 10 days (4 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 11 days (4 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -413,7 +413,7 @@
   {
    "id": "branch:claude/blender-test",
    "what": "delete branch claude/blender-test",
-   "why": "no commit for 10 days (4 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 11 days (4 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -433,7 +433,7 @@
   {
    "id": "branch:claude/legend-looks",
    "what": "delete branch claude/legend-looks",
-   "why": "no commit for 20 days (1 commits not on main); needs the lead chat's OK",
+   "why": "no commit for 21 days (1 commits not on main); needs the lead chat's OK",
    "risk": "low",
    "owner": "lead",
    "needs_ok": "lead",
@@ -653,7 +653,7 @@
   {
    "id": "branch:render/cloud-test",
    "what": "delete branch render/cloud-test",
-   "why": "no commit for 22 days (2 commits not on main); needs the build chat's OK",
+   "why": "no commit for 23 days (2 commits not on main); needs the build chat's OK",
    "risk": "low",
    "owner": "build",
    "needs_ok": "build",
@@ -663,7 +663,7 @@
   {
    "id": "branch:render/editing-legendbeat",
    "what": "delete branch render/editing-legendbeat",
-   "why": "no commit for 20 days (3 commits not on main); needs the editing chat's OK",
+   "why": "no commit for 21 days (3 commits not on main); needs the editing chat's OK",
    "risk": "low",
    "owner": "editing",
    "needs_ok": "editing",
@@ -743,7 +743,7 @@
   {
    "id": "branch:render/maps-howrah",
    "what": "delete branch render/maps-howrah",
-   "why": "no commit for 12 days (22 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 13 days (22 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -753,7 +753,7 @@
   {
    "id": "branch:render/maps-sample",
    "what": "delete branch render/maps-sample",
-   "why": "no commit for 12 days (5 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 13 days (5 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -793,7 +793,7 @@
   {
    "id": "branch:render/scout1",
    "what": "delete branch render/scout1",
-   "why": "no commit for 23 days (6 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 24 days (6 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -803,7 +803,7 @@
   {
    "id": "branch:render/scout2",
    "what": "delete branch render/scout2",
-   "why": "no commit for 23 days (2 commits not on main); needs the ticks chat's OK",
+   "why": "no commit for 24 days (2 commits not on main); needs the ticks chat's OK",
    "risk": "low",
    "owner": "ticks",
    "needs_ok": "ticks",
@@ -863,7 +863,7 @@
   {
    "id": "branch:render/trend-christmas",
    "what": "delete branch render/trend-christmas",
-   "why": "no commit for 12 days (9 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 13 days (9 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -893,7 +893,7 @@
   {
    "id": "branch:render/trend-picks",
    "what": "delete branch render/trend-picks",
-   "why": "no commit for 10 days (3 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 11 days (3 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -903,7 +903,7 @@
   {
    "id": "branch:render/trend-picks-2",
    "what": "delete branch render/trend-picks-2",
-   "why": "no commit for 10 days (7 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 11 days (7 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -913,7 +913,7 @@
   {
    "id": "branch:render/trend-picks-3",
    "what": "delete branch render/trend-picks-3",
-   "why": "no commit for 10 days (5 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 11 days (5 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -923,7 +923,7 @@
   {
    "id": "branch:render/trend-picks-4",
    "what": "delete branch render/trend-picks-4",
-   "why": "no commit for 10 days (9 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 11 days (9 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -933,7 +933,7 @@
   {
    "id": "branch:render/trend-ramayana",
    "what": "delete branch render/trend-ramayana",
-   "why": "no commit for 22 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 23 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -943,7 +943,7 @@
   {
    "id": "branch:render/trend-solstice",
    "what": "delete branch render/trend-solstice",
-   "why": "no commit for 22 days (12 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 23 days (12 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -953,7 +953,7 @@
   {
    "id": "branch:render/trend-vaikuntha",
    "what": "delete branch render/trend-vaikuntha",
-   "why": "no commit for 22 days (21 commits not on main); needs the trends chat's OK",
+   "why": "no commit for 23 days (21 commits not on main); needs the trends chat's OK",
    "risk": "low",
    "owner": "trends",
    "needs_ok": "trends",
@@ -1255,19 +1255,19 @@
  ],
  "cost": {
   "window_h": 24,
-  "runs": 409,
+  "runs": 411,
   "github_min": 1169,
   "mac_min": 0,
   "by_workflow_min": {
    "clock.yml": 1100,
    "trends.yml": 19,
-   "stats.yml": 10,
    "watchdog.yml": 9,
-   "covers-set.yml": 8,
-   "produce.yml": 8,
+   "covers-set.yml": 9,
    "instagram.yml": 8,
+   "produce.yml": 8,
+   "stats.yml": 7,
    "masters.yml": 3,
-   "audit.yml": 1,
+   "audit.yml": 3,
    "traffic.yml": 1,
    "instagram-token.yml": 0
   },
@@ -1371,7 +1371,7 @@
   ],
   [
    "2027-01-02",
-   827768
+   827605
   ]
  ]
 }
