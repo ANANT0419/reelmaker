@@ -1,12 +1,13 @@
 {
- "at": "2027-01-01T07:23:43Z",
+ "at": "2027-01-02T03:23:46Z",
  "fire": [
-  "world:King (2026 film)"
+  "world:King (2026 film)",
+  "world:New Year's Day"
  ],
  "hot": [
   "niche:Ramayana (2026 film)",
   "niche:Vishnu Vishal",
-  "world:Aakasamlo Oka Tara",
+  "world:Alias Rukmini",
   "world:National Payments Corporation of India",
   "world:Werwulf"
  ],
@@ -23,9 +24,9 @@
      "topic": "world:King (2026 film)",
      "article": "King_(2026_film)",
      "project": null,
-     "rank": 6,
-     "views": 220669,
-     "ratio": 5.9,
+     "rank": 8,
+     "views": 196178,
+     "ratio": 5.0,
      "level": "hot",
      "world": true
     },
@@ -36,8 +37,40 @@
      "article": "King_(2026_film)",
      "project": "en.wikipedia",
      "rank": 3,
-     "views": 147900,
-     "ratio": 5.9,
+     "views": 130100,
+     "ratio": 5.0,
+     "level": "hot",
+     "world": true
+    }
+   ]
+  },
+  {
+   "topic": "world:New Year's Day",
+   "name": "New Year's Day",
+   "state": "fire",
+   "why": "2 hot sources",
+   "signals": [
+    {
+     "description": "First day of the year in the Gregorian calendar",
+     "source": "wikitop",
+     "topic": "world:New Year's Day",
+     "article": "New_Year's_Day",
+     "project": null,
+     "rank": 6,
+     "views": 248016,
+     "ratio": 44.1,
+     "level": "hot",
+     "world": true
+    },
+    {
+     "description": "First day of the year in the Gregorian calendar",
+     "source": "wikitop_in",
+     "topic": "world:New Year's Day",
+     "article": "New_Year's_Day",
+     "project": "en.wikipedia",
+     "rank": 4,
+     "views": 106000,
+     "ratio": 44.1,
      "level": "hot",
      "world": true
     }
@@ -54,9 +87,9 @@
      "topic": "niche:Ramayana (2026 film)",
      "article": "Ramayana_(2026_film)",
      "project": "en.wikipedia",
-     "rank": 17,
-     "views": 24100,
-     "day": "2026-12-31",
+     "rank": 20,
+     "views": 20600,
+     "day": "2027-01-01",
      "level": "hot"
     }
    ]
@@ -72,28 +105,28 @@
      "topic": "niche:Vishnu Vishal",
      "article": "Vishnu_Vishal",
      "project": "en.wikipedia",
-     "rank": 19,
-     "views": 21700,
-     "day": "2026-12-31",
+     "rank": 18,
+     "views": 21800,
+     "day": "2027-01-01",
      "level": "hot"
     }
    ]
   },
   {
-   "topic": "world:Aakasamlo Oka Tara",
-   "name": "Aakasamlo Oka Tara",
+   "topic": "world:Alias Rukmini",
+   "name": "Alias Rukmini",
    "state": "hot",
    "why": "1 hot sources",
    "signals": [
     {
-     "description": "2026 Indian film by Pavan Sadineni",
+     "description": "2026 Indian film by Muralikanth Devasoth",
      "source": "wikitop_in",
-     "topic": "world:Aakasamlo Oka Tara",
-     "article": "Aakasamlo_Oka_Tara",
+     "topic": "world:Alias Rukmini",
+     "article": "Alias_Rukmini",
      "project": "en.wikipedia",
-     "rank": 7,
-     "views": 46900,
-     "ratio": 7.4,
+     "rank": 10,
+     "views": 44600,
+     "ratio": 15.6,
      "level": "hot",
      "world": true
     }
@@ -112,8 +145,8 @@
      "article": "National_Payments_Corporation_of_India",
      "project": "en.wikipedia",
      "rank": 5,
-     "views": 88000,
-     "ratio": 18.9,
+     "views": 98900,
+     "ratio": 15.1,
      "level": "hot",
      "world": true
     }
@@ -131,9 +164,9 @@
      "topic": "world:Werwulf",
      "article": "Werwulf",
      "project": null,
-     "rank": 7,
-     "views": 184047,
-     "ratio": 5.2,
+     "rank": 9,
+     "views": 183810,
+     "ratio": 5.1,
      "level": "hot",
      "world": true
     }
@@ -151,7 +184,7 @@
      "name": "Burns Night (Scotland)",
      "date": "2027-01-25",
      "post_on": "2027-01-25",
-     "days_left": 24,
+     "days_left": 23,
      "peak_last_year": 30323,
      "kind": "festival",
      "angle": "Robert Burns and 'Auld Lang Syne' (sung worldwide, including in old Bollywood)",
@@ -170,13 +203,6 @@
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
-     "item": "Last Christmas",
-     "level": "rising"
-    },
-    {
-     "source": "roundup",
-     "via": "virlo",
-     "topic": "christmas-history",
      "item": "All I Want for Christmas Is You",
      "level": "rising"
     },
@@ -184,7 +210,7 @@
      "source": "roundup",
      "via": "virlo",
      "topic": "christmas-history",
-     "item": "Last Christmas (Instrumental)",
+     "item": "Last Christmas",
      "level": "rising"
     },
     {
@@ -229,7 +255,7 @@
      "name": "Annular 'ring of fire' solar eclipse (South America, W Africa)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 35,
+     "days_left": 34,
      "peak_last_year": 5849,
      "kind": "astronomy",
      "angle": "Rahu and Ketu vs the Inca and Chinese eclipse stories; nearly 8 minutes of ring",
@@ -250,7 +276,7 @@
      "name": "Guru Gobind Singh Prakash Purab",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 14,
+     "days_left": 13,
      "peak_last_year": 14171,
      "kind": "festival",
      "angle": "Takht Sri Patna Sahib, his birthplace",
@@ -271,7 +297,7 @@
      "name": "iPhone unveiled 20 years ago (Jan 9, 2007)",
      "date": "2027-01-09",
      "post_on": "2027-01-09",
-     "days_left": 8,
+     "days_left": 7,
      "peak_last_year": 7258,
      "kind": "anniversary",
      "angle": "20 years of phones; or the oldest 'pocket computer', the Antikythera mechanism",
@@ -292,7 +318,7 @@
      "name": "Lohri",
      "date": "2027-01-14",
      "post_on": "2027-01-13",
-     "days_left": 12,
+     "days_left": 11,
      "peak_last_year": 51335,
      "kind": "festival",
      "angle": "Dulla Bhatti folk story; bonfire festivals of the same week worldwide",
@@ -313,46 +339,12 @@
      "name": "Lunar New Year (Year of the Fire Goat)",
      "date": "2027-02-06",
      "post_on": "2027-02-05",
-     "days_left": 35,
+     "days_left": 34,
      "peak_last_year": 148558,
      "kind": "festival",
      "angle": "the 12 animals and the Buddhist race legend; Angkor/Chinese temple links",
      "status": "idea",
      "level": "watch"
-    }
-   ]
-  },
-  {
-   "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
-   "name": "NIUM, HYDRAA sign deal to protect heritage water structures",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "thehindu-national",
-     "topic": "niche:NIUM, HYDRAA sign deal to protect heritage water structures",
-     "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
-     "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
-     "hours": 0,
-     "level": "rising"
-    }
-   ]
-  },
-  {
-   "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
-   "name": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
-   "state": "watch",
-   "why": "rising or upcoming",
-   "signals": [
-    {
-     "source": "news",
-     "feed": "archaeology.org",
-     "topic": "niche:New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
-     "title": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
-     "url": "https://archaeology.org/news/2026/12/31/new-dating-pinpoints-when-thousands-of-ancient-buddhist-texts-were-hidden/",
-     "hours": 13,
-     "level": "rising"
     }
    ]
   },
@@ -368,7 +360,7 @@
      "name": "Orthodox Christmas / Ethiopian Genna",
      "date": "2027-01-07",
      "post_on": "2027-01-06",
-     "days_left": 5,
+     "days_left": 4,
      "peak_last_year": 856,
      "kind": "festival",
      "angle": "Lalibela's rock-cut churches vs Ellora's Kailasa: both carved top-down from one rock",
@@ -389,7 +381,7 @@
      "name": "Earth at perihelion (closest to the Sun)",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 2,
+     "days_left": 1,
      "peak_last_year": 154,
      "kind": "astronomy",
      "angle": "Earth is closest to the Sun in the middle of northern winter",
@@ -410,7 +402,7 @@
      "name": "Quadrantid meteor shower peak",
      "date": "2027-01-03",
      "post_on": "2027-01-03",
-     "days_left": 2,
+     "days_left": 1,
      "peak_last_year": 1453,
      "kind": "astronomy",
      "angle": "named after a constellation that no longer exists (Quadrans Muralis)",
@@ -431,7 +423,7 @@
      "name": "Ramadan begins",
      "date": "2027-02-08",
      "post_on": "2027-02-07",
-     "days_left": 37,
+     "days_left": 36,
      "peak_last_year": 151579,
      "kind": "festival",
      "angle": "the lunar calendar; India's oldest mosque (Cheraman Juma, Kodungallur: tradition says 629 AD, label tradition)",
@@ -452,7 +444,7 @@
      "name": "Republic Day (India)",
      "date": "2027-01-26",
      "post_on": "2027-01-25",
-     "days_left": 24,
+     "days_left": 23,
      "peak_last_year": 315731,
      "kind": "anniversary",
      "angle": "the hand-written, hand-illustrated Constitution (Nandalal Bose's art: Ajanta, Ramayana, Nataraja)",
@@ -473,7 +465,7 @@
      "name": "Makar Sankranti + Thai Pongal + Magh Bihu",
      "date": "2027-01-15",
      "post_on": "2027-01-14",
-     "days_left": 13,
+     "days_left": 12,
      "peak_last_year": 110609,
      "kind": "festival",
      "angle": "a solar festival on a lunar calendar; why the date drifted from Dec 21 to Jan 14 (precession)",
@@ -494,7 +486,7 @@
      "name": "Thaipusam (Batu Caves, Palani)",
      "date": "2027-01-22",
      "post_on": "2027-01-21",
-     "days_left": 20,
+     "days_left": 19,
      "peak_last_year": 32708,
      "kind": "festival",
      "angle": "Batu Caves' 272 steps and the 42.7 m Murugan statue; a Tamil festival bigger in Malaysia than in India",
@@ -515,7 +507,7 @@
      "name": "Valentine's Day",
      "date": "2027-02-14",
      "post_on": "2027-02-13",
-     "days_left": 43,
+     "days_left": 42,
      "peak_last_year": 354896,
      "kind": "festival",
      "angle": "the saint(s), Chaucer's 1382 poem that tied it to love",
@@ -536,7 +528,7 @@
      "name": "Vasant Panchami / Saraswati Puja",
      "date": "2027-02-11",
      "post_on": "2027-02-10",
-     "days_left": 40,
+     "days_left": 39,
      "peak_last_year": 96547,
      "kind": "festival",
      "angle": "the Saraswati river: myth, satellite paleochannels and Harappan sites",
@@ -557,7 +549,7 @@
      "name": "Swami Vivekananda's birthday (National Youth Day)",
      "date": "2027-01-12",
      "post_on": "2027-01-12",
-     "days_left": 11,
+     "days_left": 10,
      "peak_last_year": 49962,
      "kind": "anniversary",
      "angle": "Chicago 1893 and the rock memorial at Kanyakumari",
@@ -578,7 +570,7 @@
      "name": "Wikipedia launched (Jan 15, 2001)",
      "date": "2027-01-15",
      "post_on": "2027-01-15",
-     "days_left": 14,
+     "days_left": 13,
      "peak_last_year": 44367,
      "kind": "anniversary",
      "angle": "the Library of Alexandria and Nalanda as the first 'wikis'",
@@ -593,101 +585,101 @@
  "instagram_errors": [],
  "instagram_roundups": {
   "virlo": {
-   "fetched": "2027-01-01T00:23:47Z",
+   "fetched": "2027-01-02T03:23:46Z",
    "url": "https://virlo.ai/data/trending-songs-on-instagram",
    "items": [
     {
-     "name": "Last Christmas",
-     "by": "Wham!",
-     "n": 124
-    },
-    {
-     "name": "All I Want for Christmas Is You",
-     "by": "Mariah Carey",
-     "n": 104
-    },
-    {
      "name": "Kangana Tera Ni",
      "by": "Abeer Arora",
-     "n": 84
-    },
-    {
-     "name": "Snowman",
-     "by": "Sia",
-     "n": 66
-    },
-    {
-     "name": "Me And The Devil Instrumental",
-     "by": "Ergashov",
-     "n": 60
-    },
-    {
-     "name": "Training Season (Live from the Royal Albert Hall)",
-     "by": "Dua Lipa",
-     "n": 57
-    },
-    {
-     "name": "Не виновен",
-     "by": "ICEGERGERT, A-THIS 52",
-     "n": 56
-    },
-    {
-     "name": "Tu Mil Jaaye (From \"King\")",
-     "by": "Sachin-Jigar, Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi",
-     "n": 55
-    },
-    {
-     "name": "Solace",
-     "by": "Txmy",
-     "n": 53
-    },
-    {
-     "name": "Aura Farming",
-     "by": "Mustafa Saboori",
-     "n": 51
+     "n": 76
     },
     {
      "name": "Close Up (Sollos Relax Mix)",
      "by": "Olivia Dean",
-     "n": 51
+     "n": 68
     },
     {
-     "name": "The End Of The World (From “Avengers: Doomsday”)",
-     "by": "SIENNA SPIRO",
+     "name": "Solace",
+     "by": "Txmy",
+     "n": 66
+    },
+    {
+     "name": "is it new years yet?",
+     "by": "Sabrina Carpenter",
+     "n": 65
+    },
+    {
+     "name": "Dilruba Dilnasheen",
+     "by": "Rito Riba, Siddhant kaushal",
+     "n": 61
+    },
+    {
+     "name": "Не виновен",
+     "by": "ICEGERGERT, A-THIS 52",
+     "n": 59
+    },
+    {
+     "name": "Training Season (Live from the Royal Albert Hall)",
+     "by": "Dua Lipa",
+     "n": 58
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "by": "Mariah Carey",
+     "n": 56
+    },
+    {
+     "name": "Last Christmas",
+     "by": "Wham!",
+     "n": 56
+    },
+    {
+     "name": "Snowman",
+     "by": "Sia",
+     "n": 55
+    },
+    {
+     "name": "Tu Mil Jaaye (From \"King\")",
+     "by": "Sachin-Jigar, Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi",
+     "n": 53
+    },
+    {
+     "name": "Me And The Devil Instrumental",
+     "by": "Ergashov",
      "n": 51
     },
     {
      "name": "M83 Outro",
      "by": "alexcisse",
-     "n": 48
+     "n": 50
     },
     {
-     "name": "Last Christmas (Instrumental)",
-     "by": "Wham!",
-     "n": 47
+     "name": "2026 recap by @northernelg",
+     "by": "northernelg",
+     "n": 49
     },
     {
      "name": "I Know What You Want x Madison Calley",
      "by": "madisoncalley",
-     "n": 45
+     "n": 48
     }
    ]
   },
   "later": {
-   "fetched": "2027-01-01T00:23:47Z",
+   "fetched": "2027-01-02T03:23:46Z",
    "url": "https://later.com/blog/instagram-reels-trends/",
    "items": [
     {
-     "name": "Not right now honey",
-     "date": "December 25, 2026"
+     "name": "2027 I'm ready",
+     "date": "January 01, 2027"
     },
     {
-     "name": "Had a bad day, maybe I should go for a walk",
-     "date": "December 25, 2026"
+     "name": "Flop cake",
+     "date": "January 01, 2027"
     },
     {
-     "name": "What's it like being married to a...?",
-     "date": "December 25, 2026"
+     "name": "Preparing myself for 2027",
+     "date": "January 01, 2027"
     }
    ]
   },
@@ -702,7 +694,7 @@
    "error": "layout changed: no items parsed"
   },
   "metricool": {
-   "fetched": "2027-01-01T00:23:47Z",
+   "fetched": "2027-01-02T03:23:46Z",
    "url": "https://metricool.com/trending-instagram-songs/",
    "items": [
     {
@@ -748,7 +740,7 @@
    ]
   },
   "buffer": {
-   "fetched": "2027-01-01T00:23:47Z",
+   "fetched": "2027-01-02T03:23:46Z",
    "url": "https://buffer.com/resources/trending-audio-instagram/",
    "items": [
     {
@@ -793,9 +785,14 @@
    ]
   },
   "socialketchup": {
-   "fetched": "2027-01-01T00:23:47Z",
+   "fetched": "2027-01-02T03:23:46Z",
    "url": "https://www.socialketchup.in/rss",
    "items": [
+    {
+     "name": "From Indian Krillion to hitting quarter-life, these trends and conversations ruled social media this week",
+     "date": "Fri, 01 Jan 2027",
+     "url": "https://www.socialketchup.in/whats-trending/social-media-this-week-12970965"
+    },
     {
      "name": "From Doomsday reactions to Christmas celebrations, these trends and conversations ruled social media this week",
      "date": "Mon, 28 Dec 2026",
@@ -805,16 +802,16 @@
   },
   "_consensus": [
    {
-    "name": "last christmas",
+    "name": "all i want for christmas is you",
     "sources": [
-     "metricool",
+     "buffer",
      "virlo"
     ]
    },
    {
-    "name": "all i want for christmas is you",
+    "name": "last christmas",
     "sources": [
-     "buffer",
+     "metricool",
      "virlo"
     ]
    }
